@@ -1,0 +1,138 @@
+{
+ "id": "b-gaza-children",
+ "format": "short",
+ "style": "editorial",
+ "tone": "tragedy",
+ "comp": "studio",
+ "voice": "ms:en-US-BrianNeural",
+ "date": "Dec 11, 2026",
+ "region": "Gaza",
+ "title": "Gaza's Children Face Winter in Flooded Tents #shorts",
+ "story": "The situation of children in Gaza right now: malnutrition, health, schooling, shelter in winter, and children killed or injured, according to UNICEF, WHO, UN agencies and news reports in the past week. Gaza only. Do NOT cover Israel's new prime minister.",
+ "sources": [
+  "un.org: https://news.un.org/en/story/2026/12/1168981",
+  "nbmediacoop.org: https://nbmediacoop.org/2026/12/10/i-fear-that-the-worst-of-winter-is-yet-to-come/",
+  "thehindu.com: https://www.thehindu.com/news/international/five-palestinians-including-one-baby-die-in-rainstorms-in-gaza/article71801150.ece",
+  "unicef.org: https://www.unicef.org/sop/reports/unicef-state-palestine-winterization-plan-2026-2027",
+  "timesofisrael.com: https://www.timesofisrael.com/floods-hit-gaza-for-fourth-winter-straight-as-solutions-stall-along-with-reconstruction/",
+  "wafa.ps: https://english.wafa.ps/Pages/Details/177735"
+ ],
+ "image_queries": [
+  "Gaza displacement camp winter",
+  "Gaza humanitarian aid"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "Gaza's children are facing winter in flooded tents, and reports say storms have already killed children there.",
+   "src": "thehindu.com; un.org",
+   "vis": {
+    "type": "headline",
+    "kicker": "GAZA'S CHILDREN",
+    "big": "Winter in | flooded tents",
+    "sub": "UN and local reports",
+    "subAt": "reports",
+    "photo": "img-tents.jpg",
+    "credit": "File photo: Ashraf Amra, CC BY-SA 3.0 igo"
+   }
+  },
+  {
+   "id": "01-number",
+   "text": "UNICEF and OCHA report that nearly one million displaced people live in flood exposed areas.",
+   "src": "unicef.org; un.org",
+   "vis": {
+    "type": "number",
+    "title": "Displaced in Flood Areas",
+    "items": [
+     {
+      "value": "950,000",
+      "label": "people at risk",
+      "at": "million"
+     }
+    ]
+   }
+  },
+  {
+   "id": "02-list",
+   "text": "Palestinian Civil Defence reports that four people, including two children, were killed in building collapses.",
+   "src": "un.org",
+   "vis": {
+    "type": "list",
+    "title": "Building Collapses",
+    "items": [
+     {
+      "label": "Four people killed",
+      "at": "people"
+     },
+     {
+      "label": "Two children",
+      "at": "children"
+     }
+    ]
+   }
+  },
+  {
+   "id": "03-quote",
+   "text": "UN Spokesperson Farhan Haq stated that tens of thousands of families need tents and household items.",
+   "src": "un.org",
+   "vis": {
+    "type": "quote",
+    "quote": "tens of thousands of families need tents and household items",
+    "who": "Farhan Haq, UN Spokesperson",
+    "at": "families"
+   }
+  },
+  {
+   "id": "04-number",
+   "text": "Winter conditions have also disrupted learning spaces, leaving over ten thousand learners affected by temporary school closures.",
+   "src": "unicef.org",
+   "vis": {
+    "type": "number",
+    "title": "School Closures",
+    "items": [
+     {
+      "value": "10,367",
+      "label": "learners affected",
+      "at": "ten"
+     }
+    ]
+   }
+  },
+  {
+   "id": "05-photo",
+   "text": "Humanitarian agencies are attempting to scale up emergency responses, though operations face severe funding gaps.",
+   "src": "unicef.org; un.org",
+   "vis": {
+    "type": "photo",
+    "photo": "img-0.jpg",
+    "caption": "Humanitarian response operations",
+    "at": "agencies",
+    "credit": "File photo: U.S. Air Force AFCENT by Staff Sgt. Caleb Roland, Public domain"
+   }
+  },
+  {
+   "id": "06-outro",
+   "text": "Can aid reach families before the next storm? Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "Can aid reach families before the next storm?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: U.S. Air Force AFCENT by Staff Sgt. Caleb Roland, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:U_S_Air_Force_airdrops_humanitarian_aid_for_Gaza_from_C-17_(8314510).jpg",
+   "title": "U S Air Force airdrops humanitarian aid for Gaza from C-17 (8314510).jpg"
+  },
+  {
+   "file": "img-tents.jpg",
+   "credit": "File photo: Ashraf Amra, CC BY-SA 3.0 igo",
+   "page": "https://commons.wikimedia.org/wiki/File:Flooded_tents_of_displaced_Palestinians_due_to_heavy_rain_in_Deir_el-Balah,_Gaza_Strip.jpg",
+   "title": "Flooded tents of displaced Palestinians due to heavy rain in Deir el-Balah, Gaza Strip.jpg"
+  }
+ ]
+}

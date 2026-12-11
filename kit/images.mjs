@@ -14,7 +14,9 @@ async function search(q) {
 }
 const got = []; const used = new Set();
 for (const q of (spec.image_queries || []).slice(0, 4)) {
-  try { const r = (await search(q)).find((x) => !used.has(x.title)); if (!r) { console.log(`no free image for "${q}"`); continue; }
+  // the file title must contain the key words searched for, so a search for one person never returns another
+  const keys = q.toLowerCase().split(/\s+/).filter((w) => w.length > 3);
+  try { const r = (await search(q)).find((x) => !used.has(x.title) && keys.every((k) => x.title.toLowerCase().includes(k))); if (!r) { console.log(`no free image for "${q}"`); continue; }
     used.add(r.title); const file = `img-${got.length}.jpg`; const buf = Buffer.from(await (await fetch(r.url, { headers: UA })).arrayBuffer());
     fs.writeFileSync(`${D}/${file}`, buf); got.push({ file, credit: `File photo: ${r.artist || 'Wikimedia Commons'}, ${r.lic}`, page: r.page, title: r.title.replace(/^File:/, '') }); console.log(file, r.lic, r.title);
   } catch (e) { console.log(`image search failed for "${q}": ${e.message}`); }

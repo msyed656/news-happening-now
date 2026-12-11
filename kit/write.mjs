@@ -27,13 +27,15 @@ const similar = (a, b) => { const A = words(a), B = words(b); let n = 0; for (co
 const items = [
   ...(await feed('https://news.google.com/rss/headlines/section/topic/WORLD?hl=en-US&gl=US&ceid=US:en')).map((x, i) => ({ ...x, rank: i })),
   ...(await feed('https://news.google.com/rss?hl=en-US&gl=US&ceid=US:en')).map((x, i) => ({ ...x, rank: i + 0.5 })),
-  ...(TOPIC ? (await feed(`https://news.google.com/rss/search?q=${encodeURIComponent(process.env.TOPIC.split('|').map((w) => `"${w.replace(/[^\w ]/g, '')}"`).join(' OR ') + ' when:1d')}&hl=en-US&gl=US&ceid=US:en`)).map((x, i) => ({ ...x, rank: i * 0.3 })) : []),
-].filter((x) => Date.now() - Date.parse(x.date) < 36 * 3600e3 && (!TOPIC || TOPIC.test(x.title)));
+  ...(TOPIC ? (await feed(`https://news.google.com/rss/search?q=${encodeURIComponent(process.env.SEARCH ? process.env.SEARCH + ' when:1d' : process.env.TOPIC.split('|').map((w) => `"${w.replace(/[^\w ]/g, '')}"`).join(' OR ') + ' when:1d')}&hl=en-US&gl=US&ceid=US:en`)).map((x, i) => ({ ...x, rank: i * 0.3 })) : []),
+].filter((x) => Date.now() - Date.parse(x.date) < 36 * 3600e3 && (!TOPIC || TOPIC.test(x.title)) && !(process.env.EXCLUDE && new RegExp(process.env.EXCLUDE, 'i').test(x.title)));
 const recent = state.covered.slice(-60).map((c) => c.title);
 const seen = []; const cands = [];
 for (const it of items) { if (seen.some((s) => similar(s, it.title) > 0.5)) continue; seen.push(it.title); if (recent.some((r) => similar(r, it.title) > 0.45)) continue; cands.push({ ...it, score: it.outlets.length * 3 - it.rank }); }
 cands.sort((a, b) => b.score - a.score);
-if (!cands.length) throw new Error('no new trending world story found');
+// BRIEF: research exactly this subject (operator-chosen story) instead of the trending pick
+if (process.env.BRIEF) cands.unshift({ title: process.env.BRIEF, outlets: [], score: 99, rank: 0 });
+if (!cands.length && !process.env.BRIEF) throw new Error('no new trending world story found');
 console.log('top candidates:\n' + cands.slice(0, 6).map((c) => `  ${c.score.toFixed(1)}  ${c.title} (${c.outlets.slice(0, 4).join(', ')})`).join('\n'));
 
 // ---------- Gemini helpers ----------
@@ -55,7 +57,7 @@ const today = new Date().toISOString().slice(0, 10);
 let story = null;
 for (const c of cands.slice(0, 5)) {
   const j = await gemini({ contents: [{ role: 'user', parts: [{ text: `Today is ${today}. Research this news story using Google Search: "${c.title}".
-Report ONLY what news outlets have published in the last 48 hours. Write a plain fact sheet: what happened, who, where, when, key numbers, what officials said (short exact quotes with who said them), what is confirmed vs not yet confirmed, what happens next, and brief background. Name the outlet for every fact. If outlets disagree, say so. Do not add anything you did not find.` }] }], tools: [{ google_search: {} }] });
+Report ONLY what news outlets have published in the last 48 hours. Write a plain fact sheet: what happened, who, where, when, key numbers, what officials said (short exact quotes with who said them), what is confirmed vs not yet confirmed, what happens next, and brief background. Name the outlet for every fact. If outlets disagree, say so. Do not add anything you did not find.${process.env.EXCLUDE ? ` Leave out anything about: ${process.env.EXCLUDE.replace(/\|/g, ', ')} (covered already).` : ''}` }] }], tools: [{ google_search: {} }] });
   const facts = text(j); const chunks = j.candidates?.[0]?.groundingMetadata?.groundingChunks || [];
   const srcs = []; for (const ch of chunks) { const w = ch.web; if (!w?.uri) continue; const url = await realUrl(w.uri); const h = host(url) || w.title; if (srcs.some((s) => s.host === h)) continue; srcs.push({ outlet: w.title || h, host: h, url }); }
   const indep = srcs.filter((s) => !/wikipedia|youtube|reddit|x\.com|twitter|facebook|tiktok|instagram/.test(s.host));
@@ -75,6 +77,7 @@ ${story.facts}
 SOURCES (cite by outlet name): ${story.sources.map((s) => s.outlet).join('; ')}
 
 RULES
+- Killings, attacks and accusations are ALWAYS attributed in the same sentence ("witnesses say", "officials say", "the army says"); if one side has responded, include its response.
 - Every factual sentence must come from the fact sheet. Keep its certainty: "police say", "reports say", "not confirmed". No guesses, no opinions, no invented numbers or quotes. Neutral on politics: give each side's position in its own words.
 - Spoken like a person, for the ear: short sentences, contractions, plain words. No "not X, but Y" constructions, no dashes, no rhetorical triads, no hype words (shocking, game-changer), no "In a world". Write "AI" as AI. Write numbers the way they are said is NOT needed; use digits and $ normally.
 - Scene 1 is the hook: the single most surprising confirmed fact, said in the first sentence.${long ? `
@@ -100,6 +103,7 @@ let out = null;
 for (let k = 0; k < 3 && !out; k++) {
   const raw = text(await gemini({ contents: [{ role: 'user', parts: [{ text: prompt }] }], generationConfig: { responseMimeType: 'application/json', temperature: 0.6, maxOutputTokens: long ? 30000 : 6000 } }));
   try { out = JSON.parse(raw); } catch { try { out = repair(raw); } catch (e) { console.log(`script JSON unreadable (try ${k + 1}): ${e.message}`); } }
+  if (out && Array.isArray(out.scenes)) out.scenes = out.scenes.map((x) => ({ ...x, text: String(x.text || x.narration || x.say || '').trim() })).filter((x) => x.text);
   if (out) { const n = out.scenes?.length || 0; const w = (out.scenes || []).map((x) => x.text).join(' ').split(/\s+/).length;
     if (long ? n < 25 || w < 1100 : n < 5 || n > 8 || w < 75 || w > 160) { console.log(`script off-format (${n} scenes, ${w} words), retrying`); out = null; } }
 }
@@ -116,10 +120,11 @@ out.scenes.forEach((s, i) => {
   const ws = new Set(s.text.split(/\s+/).map(norm)); const fix = (o) => { if (o && o.at && !ws.has(norm(o.at))) delete o.at; };
   const v = s.vis || (s.vis = { type: 'headline', big: s.text.split(' ').slice(0, 4).join(' ') }); fix(v); (v.items || []).forEach(fix); (v.places || []).forEach(fix); fix(v.left); fix(v.right);
   if (v.type === 'number') v.items = (v.items || [v]).filter((it) => { const d = String(it.value).replace(/[^\d.]/g, ''); return d && factsN.includes(d.replace(/\.0+$/, '')); });
-  if (v.type === 'number' && !v.items.length) s.vis = { type: 'headline', big: s.text.split(' ').slice(0, 4).join(' '), photo: 'auto' };
+  if (v.type === 'number' && !v.items.length) s.vis = { type: 'photo', photo: 'auto', caption: v.title || '' };
   if (v.type === 'quote' && !story.facts.includes(String(v.quote).slice(0, 25))) s.vis = { type: 'headline', big: v.who || 'What they said', sub: '', photo: 'auto' };
   if (i < n - 1 && !s.src) s.src = story.sources[0].outlet;
 });
+{ const o = out.scenes.at(-1); if (!/follow for news every hour/i.test(o.text)) o.text = o.text.trim() + ' Follow for news every hour.'; o.vis = { ...(o.vis || {}), type: 'outro', q: o.vis?.q || o.text.split('?')[0] + '?', cta: 'Follow for news every hour' }; }
 // STYLE: the bang-motion style that best fits THIS story (operator: journalism = serious news, collage = weird/science/fun,
 // poster = big numbers, sketch = history, editorial = calm explainers), and never the same style as the previous video.
 // Tragedies and conflicts only ever get journalism or editorial.

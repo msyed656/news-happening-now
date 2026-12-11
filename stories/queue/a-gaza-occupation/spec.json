@@ -1,0 +1,121 @@
+{
+ "id": "a-gaza-occupation",
+ "format": "short",
+ "style": "journalism",
+ "tone": "tragedy",
+ "comp": "studio",
+ "voice": "af_heart",
+ "date": "Dec 11, 2026",
+ "region": "Gaza Strip",
+ "title": "Latest Updates From Gaza: Yellow Line and Aid #shorts",
+ "story": "Israel's military occupation of the Gaza Strip: the latest in the past 48 hours. How much of Gaza Israeli forces hold (the 'yellow line'), demolitions, strikes and deaths since the ceasefire, displacement, and aid access. Do NOT cover Israel's new prime minister or the change of government.",
+ "sources": [
+  "wafa.ps: https://english.wafa.ps/Pages/Details/177624",
+  "imemc.org: https://imemc.org/article/gaza-sees-more-israeli-attacks-deaths-and-injuries/",
+  "timesofisrael.com: https://www.timesofisrael.com/idf-completes-yellow-line-barrier-in-south-gaza-strikes-after-troops-come-under-fire/",
+  "jpost.com: https://www.jpost.com/israel-news/defense-news/article-917195",
+  "ochaopt.org: https://www.ochaopt.org/content/humanitarian-situation-report-3-december-2026"
+ ],
+ "image_queries": [
+  "Gaza Strip damage",
+  "tent displacement Gaza"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "The Israeli military announced the completion of a physical barrier along the Yellow Line in southern Gaza.",
+   "src": "The Times of Israel",
+   "vis": {
+    "type": "headline",
+    "kicker": "GAZA UPDATE",
+    "big": "Yellow Line Barrier | Completed",
+    "sub": "IDF finishes physical barrier in southern Gaza",
+    "subAt": "completed",
+    "photo": "img-0.jpg",
+    "credit": "File photo: WAFA in contract with a local company (APAimages)‏‏, CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "01-list",
+   "text": "Reports from WAFA and IMEMC News say airstrikes and artillery shelling hit multiple areas, including Gaza City and Khan Yunis.",
+   "src": "wafa.ps, imemc.org",
+   "vis": {
+    "type": "list",
+    "title": "Strike Locations",
+    "items": [
+     {
+      "label": "Gaza City",
+      "at": "City"
+     },
+     {
+      "label": "Khan Yunis",
+      "at": "Yunis"
+     }
+    ]
+   }
+  },
+  {
+   "id": "02-number",
+   "text": "The Ministry of Health says recent shelling and gunfire killed at least 2 Palestinians and injured 9 others.",
+   "src": "imemc.org",
+   "vis": {
+    "type": "number",
+    "title": "Casualties",
+    "items": [
+     {
+      "value": "2",
+      "label": "Palestinians killed",
+      "at": "Palestinians"
+     },
+     {
+      "value": "9",
+      "label": "Others injured",
+      "at": "injured"
+     }
+    ]
+   }
+  },
+  {
+   "id": "03-photo",
+   "text": "A severe winter storm flooded displacement tents, while COGAT states that more than 114,000 tents have entered Gaza.",
+   "src": "imemc.org, Associated Press",
+   "vis": {
+    "type": "photo",
+    "photo": "img-0.jpg",
+    "caption": "Winter storm floods displacement camps",
+    "at": "flooded",
+    "credit": "File photo: WAFA in contract with a local company (APAimages)‏‏, CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "04-quote",
+   "text": "The army says security forces are deployed in the area in accordance with the agreement and will continue to operate to remove any immediate threat.",
+   "src": "The Times of Israel",
+   "vis": {
+    "type": "quote",
+    "quote": "Security forces are deployed in the area in accordance with the agreement",
+    "who": "The Israeli Military",
+    "at": "deployed"
+   }
+  },
+  {
+   "id": "05-outro",
+   "text": "How will the humanitarian situation evolve? Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How will the situation evolve?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: WAFA in contract with a local company (APAimages)‏‏, CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Damage_in_Gaza_Strip_during_the_October_2023_-_29.jpg",
+   "title": "Damage in Gaza Strip during the October 2023 - 29.jpg"
+  }
+ ],
+ "speed": 1.03
+}

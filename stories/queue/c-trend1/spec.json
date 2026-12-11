@@ -1,0 +1,133 @@
+{
+ "id": "c-trend1",
+ "format": "short",
+ "style": "journalism",
+ "tone": "conflict",
+ "comp": "studio",
+ "voice": "af_heart",
+ "date": "Dec 11, 2026",
+ "region": "Moscow",
+ "title": "Putin Holds Year-End News Conference #shorts",
+ "story": "Putin boasts about Russia's position in Ukraine and nuclear arsenal in his year-end news conference",
+ "sources": [
+  "wsls.com: https://www.wsls.com/news/world/2026/12/09/putin-is-set-to-hold-his-annual-year-end-news-conference/",
+  "pbs.org: https://www.pbs.org/newshour/world/putin-boasts-about-russias-position-in-ukraine-and-nuclear-arsenal-in-his-year-end-news-conference"
+ ],
+ "image_queries": [
+  "Vladimir Putin Moscow",
+  "Gostiny Dvor Moscow"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "Russian President Vladimir Putin boasted about his battlefield nuclear arsenal during a roughly four hour news conference in Moscow.",
+   "src": "wsls.com; pbs.org",
+   "vis": {
+    "type": "headline",
+    "kicker": "YEAR-END BRIEFING",
+    "big": "Putin Boasts | Nuclear Arsenal",
+    "sub": "Annual news conference in Moscow",
+    "subAt": "Moscow",
+    "photo": "img-0.jpg",
+    "credit": "File photo: mos.ru, CC BY 4.0"
+   }
+  },
+  {
+   "id": "01-number",
+   "text": "Putin claimed Moscow's forces hold the strategic initiative along the front line in Ukraine.",
+   "src": "wsls.com; pbs.org",
+   "vis": {
+    "type": "headline",
+    "kicker": "PUTIN'S CLAIM",
+    "big": "Strategic | initiative",
+    "sub": "Along the front line in Ukraine",
+    "subAt": "Ukraine"
+   }
+  },
+  {
+   "id": "02-map",
+   "text": "Putin also pointed to a purported transcript of a conversation between the leaders of France and Britain about prolonging the fighting.",
+   "src": "wsls.com; pbs.org",
+   "vis": {
+    "type": "map",
+    "title": "Leaders Involved",
+    "places": [
+     {
+      "name": "France",
+      "label": "Macron",
+      "at": "France"
+     },
+     {
+      "name": "United Kingdom",
+      "label": "Burnham",
+      "at": "Britain"
+     }
+    ]
+   }
+  },
+  {
+   "id": "03-photo",
+   "text": "French President Emmanuel Macron and UK Prime Minister Andy Burnham issued a joint statement denying the claims.",
+   "src": "wsls.com; pbs.org",
+   "vis": {
+    "type": "photo",
+    "photo": "img-1.jpg",
+    "caption": "Leaders deny transcript claims",
+    "at": "denying",
+    "credit": "File photo: Юрий Д.К., CC BY 4.0"
+   }
+  },
+  {
+   "id": "04-quote",
+   "text": "Their joint statement said they vehemently deny the existence of this call, calling it a crude attempt at disinformation.",
+   "src": "wsls.com; pbs.org",
+   "vis": {
+    "type": "quote",
+    "quote": "vehemently deny the existence of this call",
+    "who": "Macron and Burnham, Joint Statement",
+    "at": "vehemently"
+   }
+  },
+  {
+   "id": "05-versus",
+   "text": "Western officials dismissed the alleged transcript as entirely fake while the conflict nears its fifth year.",
+   "src": "wsls.com; pbs.org",
+   "vis": {
+    "type": "versus",
+    "left": {
+     "label": "Moscow",
+     "value": "claims strategic initiative"
+    },
+    "right": {
+     "label": "West",
+     "value": "dismisses transcript as fake",
+     "at": "transcript"
+    }
+   }
+  },
+  {
+   "id": "06-outro",
+   "text": "Will these tensions impact the front line? Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "Will tensions escalate further?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: mos.ru, CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Vladimir_Putin_and_Sergey_Sobyanin_opening_Moscow_Central_Ring.jpg",
+   "title": "Vladimir Putin and Sergey Sobyanin opening Moscow Central Ring.jpg"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: Юрий Д.К., CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Old_Gostiny_Dvor_(Moscow).jpg",
+   "title": "Old Gostiny Dvor (Moscow).jpg"
+  }
+ ]
+}

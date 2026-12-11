@@ -115,9 +115,9 @@ BPM = 120; B = 60 / BPM; BAR = 4 * B
 CH = [(38, [62, 65, 69]), (34, [58, 62, 65]), (41, [60, 65, 69]), (36, [60, 64, 67])]  # Dm Bb F C (root, triad)
 ARP = [0, 2, 1, 2, 0, 2, 1, 2, 0, 2, 1, 2, 0, 2, 1, 0]
 sc = {s['id']: s for s in TL['scenes']}
-_ten = sc[TL.get('tension', 'radar')]
+_ten = sc.get(TL.get('tension', 'radar')) or TL['scenes'][len(TL['scenes']) // 2]
 radar0, radar1 = _ten['start'], _ten['start'] + _ten['dur']
-outro0 = sc['outro']['start']
+outro0 = (sc.get('outro') or next((x for x in TL['scenes'] if x.get('vis', {}).get('type') == 'outro'), TL['scenes'][-1]))['start']
 end_hit = T - 1.6
 nbars = int(np.ceil(T / BAR))
 for bi in range(nbars):

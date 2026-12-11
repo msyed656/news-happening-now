@@ -1,0 +1,128 @@
+{
+ "id": "d-trend2",
+ "format": "short",
+ "style": "editorial",
+ "tone": "conflict",
+ "comp": "studio",
+ "voice": "ms:en-US-BrianNeural",
+ "date": "Dec 11, 2026",
+ "region": "Washington D.C.",
+ "title": "Senate Poised to Pass Bill to Avoid Shutdown #shorts",
+ "story": "Senate poised to pass bill to avoid shutdown before midnight Friday deadline",
+ "sources": [
+  "wcnc.com: https://www.wcnc.com/article/news/nation-world/government-shutdown-senate-poised-to-pass-house-bill-friday-deadline/507-8632a06f-ce7f-40c4-98f1-eab75a89fa23",
+  "wsls.com: https://www.wsls.com/news/politics/2026/12/10/senate-poised-to-pass-bill-to-avoid-shutdown-before-midnight-friday-deadline/",
+  "ksat.com: https://www.ksat.com/news/politics/2026/12/10/senate-poised-to-pass-bill-to-avoid-shutdown-before-midnight-friday-deadline/",
+  "dailyjournal.net: https://dailyjournal.net/2026/12/10/senate-poised-to-pass-bill-to-avoid-shutdown-before-midnight-friday-deadline/"
+ ],
+ "image_queries": [
+  "US Capitol Washington DC",
+  "Senate chamber US Capitol"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "The Senate is poised to pass a narrower funding bill to avert a partial government shutdown before midnight Friday.",
+   "src": "AP, WCNC",
+   "vis": {
+    "type": "headline",
+    "kicker": "SHUTDOWN DEADLINE",
+    "big": "Senate Poised | To Pass Bill",
+    "sub": "Friday midnight deadline",
+    "subAt": "midnight",
+    "photo": "img-0.jpg",
+    "credit": "File photo: Alvesgaspar, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "01-versus",
+   "text": "Senate Majority Leader John Thune had wanted a broader package, but House Republicans pushed a narrower bill.",
+   "src": "WSLS, KSAT",
+   "vis": {
+    "type": "versus",
+    "left": {
+     "label": "Thune",
+     "value": "Wanted broader package",
+     "at": "broader"
+    },
+    "right": {
+     "label": "House",
+     "value": "Pushed narrower bill",
+     "at": "narrower"
+    }
+   }
+  },
+  {
+   "id": "02-headline",
+   "text": "Senate Democrats blocked the broader package, forcing Thune to move forward with the House bill.",
+   "src": "Daily Journal, AP",
+   "vis": {
+    "type": "headline",
+    "kicker": "LEGISLATIVE STALEMATE",
+    "big": "Democrats Block | Broader Package",
+    "sub": "House bill moves forward",
+    "subAt": "Democrats",
+    "photo": "img-0.jpg",
+    "credit": "File photo: Alvesgaspar, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "03-quote",
+   "text": "Senate Majority Leader John Thune said, It's unfortunate we are where we are, but we're going to keep the government open.",
+   "src": "WCNC, WSLS",
+   "vis": {
+    "type": "quote",
+    "quote": "It's unfortunate we are where we are, but we play the hand we're dealt, and we're going to keep the government open.",
+    "who": "John Thune, Senate Majority Leader",
+    "at": "unfortunate"
+   }
+  },
+  {
+   "id": "04-quote",
+   "text": "President Donald Trump said, We're all working to have no shutdown, and called the measure a simple extension.",
+   "src": "KSAT, Daily Journal (AP)",
+   "vis": {
+    "type": "quote",
+    "quote": "We're all working to have no shutdown.",
+    "who": "President Donald Trump",
+    "at": "shutdown"
+   }
+  },
+  {
+   "id": "05-list",
+   "text": "House Republicans are now trying to pass separate priorities individually, starting with a wide-ranging farm package.",
+   "src": "AP, WCNC",
+   "vis": {
+    "type": "list",
+    "title": "Individual Priorities",
+    "items": [
+     {
+      "label": "Pass separately"
+     },
+     {
+      "label": "Farm package",
+      "at": "farm"
+     }
+    ]
+   }
+  },
+  {
+   "id": "06-outro",
+   "text": "Will Congress pass the funding bill before the deadline? Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "Will Congress avoid a shutdown?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Alvesgaspar, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Capitol_Washington_October_2016-1.jpg",
+   "title": "Capitol Washington October 2016-1.jpg"
+  }
+ ]
+}

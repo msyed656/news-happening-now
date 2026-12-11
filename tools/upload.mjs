@@ -1,9 +1,9 @@
 // Upload one finished Short to the News Happening Now channel. Needs env: YT_CLIENT_ID, YT_CLIENT_SECRET, YT_REFRESH_TOKEN.
-// usage: node tools/upload.mjs <storyDir> [public|unlisted|private]   -> writes <storyDir>/upload.json
+// usage: node tools/upload.mjs <storyDir> [public|unlisted|private] [publishAt ISO]   -> writes <storyDir>/upload.json
 // Refuses: wrong channel, a title already uploaded, preview-only voice (edge), missing sources.
 import fs from 'node:fs'; import path from 'node:path';
 const CHANNEL = 'UCqXHSLUYg3D1P4K5jdkHqjg';
-const D = path.resolve(process.argv[2]); const vis = process.argv[3] || 'public';
+const D = path.resolve(process.argv[2]); const vis = process.argv[3] || 'public'; const publishAt = process.argv[4]; // optional ISO time: upload private, YouTube publishes it then
 const pkg = JSON.parse(fs.readFileSync(`${D}/package.json`, 'utf8')); const spec = JSON.parse(fs.readFileSync(`${D}/spec.json`, 'utf8'));
 const engine = fs.readFileSync(`${D}/vo/engine.txt`, 'utf8').trim();
 if (!['azure', 'kokoro'].includes(engine)) throw new Error(`voice engine "${engine}" is preview-only, not uploadable`);
@@ -18,11 +18,11 @@ const up = ch.items[0].contentDetails.relatedPlaylists.uploads;
 const recent = await api(`playlistItems?part=snippet&maxResults=50&playlistId=${up}`);
 if (recent.items.some((x) => x.snippet.title === pkg.title)) throw new Error('a video with this title is already on the channel');
 const file = fs.existsSync(`${D}/final.mp4`) ? `${D}/final.mp4` : (() => { throw new Error('no final.mp4'); })();
-const meta = { snippet: { title: pkg.title, description: pkg.description, tags: pkg.tags, categoryId: pkg.category || '25', defaultLanguage: 'en', defaultAudioLanguage: 'en' }, status: { privacyStatus: vis, selfDeclaredMadeForKids: false } };
+const meta = { snippet: { title: pkg.title, description: pkg.description, tags: pkg.tags, categoryId: pkg.category || '25', defaultLanguage: 'en', defaultAudioLanguage: 'en' }, status: publishAt ? { privacyStatus: 'private', publishAt, selfDeclaredMadeForKids: false } : { privacyStatus: vis, selfDeclaredMadeForKids: false } };
 const size = fs.statSync(file).size;
 const init = await fetch('https://www.googleapis.com/upload/youtube/v3/videos?uploadType=resumable&part=snippet,status', { method: 'POST', headers: { ...H, 'Content-Type': 'application/json; charset=UTF-8', 'X-Upload-Content-Length': String(size), 'X-Upload-Content-Type': 'video/mp4' }, body: JSON.stringify(meta) });
 if (!init.ok) throw new Error(`upload init ${init.status} ${await init.text()}`);
 const put = await fetch(init.headers.get('location'), { method: 'PUT', headers: { 'Content-Type': 'video/mp4', 'Content-Length': String(size) }, body: fs.readFileSync(file) });
 const v = await put.json(); if (!put.ok) throw new Error(`upload ${put.status} ${JSON.stringify(v.error)}`);
-const res = { id: v.id, url: `https://youtube.com/shorts/${v.id}`, title: v.snippet?.title, privacy: v.status?.privacyStatus, at: new Date().toISOString() };
+const res = { id: v.id, url: `https://youtube.com/shorts/${v.id}`, title: v.snippet?.title, privacy: v.status?.privacyStatus, publishAt: v.status?.publishAt, at: new Date().toISOString() };
 fs.writeFileSync(`${D}/upload.json`, JSON.stringify(res, null, 1) + '\n'); console.log(JSON.stringify(res));

@@ -9,10 +9,12 @@ on:
     inputs:
       kind: { description: 'short or long', default: 'short' }
       upload: { description: 'upload to YouTube (yes/no)', default: 'yes' }
+      story: { description: 'already-written story folder to render (stories/queue/...)', default: '' }
+      publish_at: { description: 'schedule time, ISO (optional)', default: '' }
 permissions:
   contents: write
 concurrency:
-  group: news-${{ github.event.schedule == '40 */4 * * *' && 'long' || 'short' }}
+  group: news-${{ inputs.story || (github.event.schedule == '40 */4 * * *' && 'long' || 'short') }}
   cancel-in-progress: false
 jobs:
   make:
@@ -37,7 +39,11 @@ jobs:
         with: { path: .cache, key: models-kokoro-v1 }
       - run: npm ci --no-audit --no-fund
       - name: Make the video
+        if: ${{ !inputs.story }}
         run: bash tools/run.sh "$KIND" ${{ inputs.upload == 'no' && '--no-upload' || '' }}
+      - name: Render + publish a written story
+        if: ${{ inputs.story }}
+        run: bash tools/run-ready.sh "${{ inputs.story }}" "${{ inputs.publish_at }}"
       - name: Keep the video (14 days)
         if: always()
         uses: actions/upload-artifact@v4
