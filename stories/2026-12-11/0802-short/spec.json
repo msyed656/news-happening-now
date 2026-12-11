@@ -1,0 +1,117 @@
+{
+ "id": "0802-short",
+ "format": "short",
+ "style": "journalism",
+ "tone": "conflict",
+ "comp": "studio",
+ "voice": "af_heart",
+ "date": "Dec 11, 2026",
+ "region": "Jerusalem",
+ "title": "Trump Invites Israel PM Eisenkot to White House #shorts",
+ "story": "Trump invites Eisenkot to White House, he tells Axios",
+ "sources": [
+  "axios.com: https://www.axios.com/2026/12/10/eisenkot-trump-call-white-house-visit",
+  "timesofisrael.com: https://www.timesofisrael.com/trump-invites-eisenkot-to-us-as-world-leaders-hail-israels-change-of-government/",
+  "clashreport.com: https://clashreport.com/world/articles/trump-invites-eisenkot-white-house-zj6jkxb4sg",
+  "adaderana.lk: https://adaderana.lk/news/253136",
+  "sbs.co.kr: https://news.sbs.co.kr/english/article.do?news_id=N1008888601",
+  "nst.com.my: https://www.nst.com.my/world/world/2026/12/1596754/trump-congratulates-eisenkot-invites-new-israeli-pm-white-house"
+ ],
+ "image_queries": [
+  "Donald Trump portrait",
+  "Gadi Eisenkot"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "US President Donald Trump invited newly sworn in Israeli Prime Minister Gadi Eisenkot to the United States.",
+   "src": "axios.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "WHITE HOUSE INVITE",
+    "big": "Trump Invites | Eisenkot to US",
+    "sub": "Axios reports phone call",
+    "subAt": "Axios",
+    "photo": "img-0.jpg",
+    "credit": "File photo: Shealeah Craighead, Public domain"
+   }
+  },
+  {
+   "id": "01-number",
+   "text": "The phone call followed Israel's new coalition government getting approved by the Knesset in a 58 to 50 vote.",
+   "src": "timesofindia.com",
+   "vis": {
+    "type": "photo",
+    "photo": "img-1.jpg",
+    "caption": "Knesset Vote",
+    "credit": "File photo: Ronen Horesh, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "02-quote",
+   "text": "Trump stated in an interview with Axios that it was a great call and that they are gonna see each other soon.",
+   "src": "axios.com",
+   "vis": {
+    "type": "quote",
+    "quote": "It was a great call. I congratulated him.",
+    "who": "Donald Trump, U.S. President",
+    "at": "great"
+   }
+  },
+  {
+   "id": "03-photo",
+   "text": "The Israeli Embassy stated that Eisenkot thanked Trump for his commitment to Israel's security.",
+   "src": "timesofisrael.com",
+   "vis": {
+    "type": "photo",
+    "photo": "img-0.jpg",
+    "caption": "Embassy issues statement",
+    "at": "Embassy",
+    "credit": "File photo: Shealeah Craighead, Public domain"
+   }
+  },
+  {
+   "id": "04-list",
+   "text": "The Times of Israel notes that outlets disagree on whether the meeting will strictly be at the White House or shift to Florida.",
+   "src": "timesofisrael.com",
+   "vis": {
+    "type": "list",
+    "title": "Meeting Location",
+    "items": [
+     {
+      "label": "White House mentioned",
+      "at": "White"
+     },
+     {
+      "label": "Florida possible",
+      "at": "Florida"
+     }
+    ]
+   }
+  },
+  {
+   "id": "05-outro",
+   "text": "Will the meeting happen in Washington? Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "Will they meet in Washington?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Shealeah Craighead, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Donald_Trump_official_portrait.jpg",
+   "title": "Donald Trump official portrait.jpg"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: Ronen Horesh, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Gadi_Eisenkot_(R_H_3639).jpg",
+   "title": "Gadi Eisenkot (R H 3639).jpg"
+  }
+ ]
+}
