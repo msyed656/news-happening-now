@@ -26,4 +26,4 @@ jobs:
         run: |
           git config user.name "news-bot"; git config user.email "news-bot@users.noreply.github.com"
           git add data/health.json
-          git diff --cached --quiet || (git commit -qm "watchdog: $(node -e "console.log(require('./data/health.json').status)")" && git pull -q --rebase && git push -q)
+          git diff --cached --quiet || (git commit -qm "watchdog check" && (git pull -q --rebase -X theirs && git push -q || echo "health record not saved this hour"))
