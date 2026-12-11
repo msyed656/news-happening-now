@@ -38,8 +38,17 @@ jobs:
     steps:
       - name: wait for start time
         if: ${{ inputs.start_after != '' }}
+        env: { GH_TOKEN: '${{ github.token }}' }
         run: |
           t=$(( $(date -u -d "${{ inputs.start_after }}" +%s) - $(date -u +%s) ))
+          # a job may run 6 h at most: a longer wait (e.g. a 24 h pause) sleeps 5 h, hands the same request to a fresh
+          # run, and cancels itself (the fresh run waits behind it in the queue)
+          if [ $t -gt 19800 ]; then
+            echo "relay: $t s to go, sleeping 5 h"; sleep 18000
+            gh workflow run news.yml -R "${{ github.repository }}" --ref "${{ github.ref_name }}" -f kind="${{ inputs.kind }}" -f upload="${{ inputs.upload }}" \
+              -f story="${{ inputs.story }}" -f publish_at="${{ inputs.publish_at }}" -f replaces="${{ inputs.replaces }}" -f start_after="${{ inputs.start_after }}" -f chain="${{ inputs.chain }}"
+            gh run cancel ${{ github.run_id }} -R "${{ github.repository }}"; sleep 300; exit 1
+          fi
           if [ $t -gt 0 ]; then echo "waiting ${t}s"; sleep $t; fi
       - name: queue the next run (chain)
         if: ${{ inputs.chain == 'yes' && !inputs.story }}
@@ -87,6 +96,6 @@ jobs:
           for i in 1 2 3 4 5; do git pull -q --rebase -X theirs && git push -q && exit 0; git rebase --abort 2>/dev/null; sleep $((RANDOM % 20 + 5)); done
           echo "could not save the story record after 5 tries (video is uploaded; record only)"
       - name: run the watchdog (its own cron never fired either)
-        if: ${{ always() && inputs.chain == 'yes' }}
+        if: ${{ !cancelled() && inputs.chain == 'yes' }}
         env: { GH_TOKEN: '${{ github.token }}' }
         run: gh workflow run watchdog.yml -R "${{ github.repository }}" --ref "${{ github.ref_name }}" || echo "watchdog not started"
