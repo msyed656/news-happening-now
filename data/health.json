@@ -117,7 +117,34 @@
     }
    ],
    "actions": []
+  },
+  {
+   "at": "2026-12-11T15:37:15.400Z",
+   "ok": false,
+   "problems": [
+    {
+     "what": "Hourly Short is late",
+     "detail": "last one uploaded 3.1 h ago: https://youtube.com/shorts/nQ2i02s8YkI"
+    },
+    {
+     "what": "4-hourly long-form is late",
+     "detail": "last one uploaded 7.1 h ago: https://youtube.com/shorts/Je9ja1QwyKY"
+    },
+    {
+     "what": "Run 48798900712 failed",
+     "detail": "Azure voice failed: check AZURE_SPEECH_KEY / region, or the free monthly limit.",
+     "fix": "human",
+     "log": "make\tMake the video\t2026-12-11T15:07:53.3726338Z UnboundLocalError: cannot access local variable 'urllib' where it is not associated with a value\nmake\tMake the video\t2026-12-11T15:07:53.3861735Z ##[error]Process completed with exit code 1."
+    },
+    {
+     "what": "Run 48788832412 failed",
+     "detail": "YouTube upload quota used up for today (resets at midnight Pacific). Videos are kept as run artifacts.",
+     "fix": "wait",
+     "log": "make\tUNKNOWN STEP\t2026-12-11T14:13:02.3069945Z         \"reason\": \"uploadLimitExceeded\"\nmake\tUNKNOWN STEP\t2026-12-11T14:13:02.3178470Z UPLOAD FAILED: \nmake\tUNKNOWN STEP\t2026-12-11T14:13:02.3570140Z ##[error]Process completed with exit code 1.\nmake\tUNKNOWN STEP\t2026-12-11T14:13:03.0978318Z (node:5984) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.\nmake\tUNKNOWN STEP\t2026-12-11T14:13:04.6287176Z ^[[36;1mgit commit -qm \"story: $(cat .last-story 2>/dev/null || echo failed run)\"^[[0m\nmake\tUNKNOWN STEP\t2026-12-11T14:13:04.6287839Z ^[[36;1m# several runs can finish together: retry, and on a clash keep this run's records (never fails the run)^[[0m"
+    }
+   ],
+   "actions": []
   }
  ],
- "status": "Hourly Short is late; 4-hourly long-form is late; Run 48798900712 failed; Run 48788832412 failed; Run 48782639978 failed"
+ "status": "Hourly Short is late; 4-hourly long-form is late; Run 48798900712 failed; Run 48788832412 failed"
 }
