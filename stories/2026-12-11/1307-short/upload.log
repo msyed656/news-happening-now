@@ -1,0 +1,22 @@
+file:///home/runner/work/news-happening-now/news-happening-now/tools/upload.mjs:25
+if (!init.ok) throw new Error(`upload init ${init.status} ${await init.text()}`);
+                    ^
+
+Error: upload init 400 {
+  "error": {
+    "code": 400,
+    "message": "The user has exceeded the number of videos they may upload.",
+    "errors": [
+      {
+        "message": "The user has exceeded the number of videos they may upload.",
+        "domain": "youtube.video",
+        "reason": "uploadLimitExceeded"
+      }
+    ]
+  }
+}
+
+    at file:///home/runner/work/news-happening-now/news-happening-now/tools/upload.mjs:25:21
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+
+Node.js v24.22.3
