@@ -1,7 +1,7 @@
 # News Happening Now v4 (copy of v3 + siren SFX for the neon alarm hook): ORIGINAL news-theme score + sound effects, synthesised in numpy ($0, no licences,
 # no Content ID risk), mixed under the narration with ducking. Every SFX lands on a timeline.json cue.
 # usage: python -I news_score.py <storyDir>     -> <dir>/render/mix.wav (48 kHz stereo, loudness-normalised)
-# Score: 120 BPM, D minor, i-VI-III-VII (Dm Bb F C). Ticking-clock 16ths, plucked pulse synth, sub bass,
+# Score: mood-driven (see MOODS); default 120 BPM, D minor, i-VI-III-VII (Dm Bb F C). Ticking-clock 16ths, plucked pulse synth, sub bass,
 # kick/clap, brass stabs + timpani + crash on every scene change, glock motif, risers. Tension drop in the
 # radar scene, lift in the outro.
 import json, os, subprocess, sys, wave
@@ -109,10 +109,27 @@ def ticks(n, gap=0.15, f0=700, f1=1500):
         i = int(k * gap * SR); out[i:i + len(x)] += x
     return out
 
-# ---------------- score ----------------
+# ---------------- score: mood follows the story (timeline "tone", from the writer) ----------------
+# tragedy: slow, soft, minor, no drums, no hits, quieter.  conflict: tense minor pulse + clock, light kick.
+# serious: steady neutral pulse.  science/light: bright major, full kit.  history: warm, slower, sparse.
+DM = [(38, [62, 65, 69]), (34, [58, 62, 65]), (41, [60, 65, 69]), (36, [60, 64, 67])]   # Dm Bb F C
+SAD = [(38, [62, 65, 69]), (34, [58, 62, 65]), (31, [55, 58, 62]), (33, [57, 61, 64])]  # Dm Bb Gm A
+MAJ = [(36, [60, 64, 67]), (43, [59, 62, 67]), (45, [57, 60, 64]), (41, [57, 60, 65])]  # C G Am F
+WARM = [(41, [57, 60, 65]), (36, [55, 60, 64]), (38, [57, 62, 65]), (34, [58, 62, 65])] # F C Dm Bb
+MOODS = {
+  'tragedy':  dict(bpm=66,  ch=SAD,  every=4, clock=False, kicks=[],            clap=False, glock=False, hits='none', pad=0.20, bed=0.75, sfx=0.45, motif=None),
+  'conflict': dict(bpm=92,  ch=SAD,  every=2, clock=True,  kicks=[0, 2],        clap=False, glock=False, hits='soft', pad=0.13, bed=0.95, sfx=0.8,  motif=None),
+  'serious':  dict(bpm=108, ch=DM,   every=2, clock=True,  kicks=[0, 2, 2.75],  clap=True,  glock=False, hits='soft', pad=0.11, bed=1.0,  sfx=0.9,  motif=None),
+  'science':  dict(bpm=120, ch=MAJ,  every=1, clock=False, kicks=[0, 2, 2.75],  clap=True,  glock=True,  hits='big',  pad=0.10, bed=1.0,  sfx=1.0,  motif=[72, 79, 76, 74]),
+  'light':    dict(bpm=124, ch=MAJ,  every=1, clock=False, kicks=[0, 1, 2, 3],  clap=True,  glock=True,  hits='big',  pad=0.10, bed=1.0,  sfx=1.0,  motif=[72, 76, 79, 84]),
+  'history':  dict(bpm=84,  ch=WARM, every=4, clock=False, kicks=[0],           clap=False, glock=True,  hits='soft', pad=0.16, bed=0.9,  sfx=0.7,  motif=[69, 72, 77, 76]),
+  'default':  dict(bpm=120, ch=DM,   every=1, clock=True,  kicks=[0, 2, 2.75],  clap=True,  glock=True,  hits='big',  pad=0.10, bed=1.0,  sfx=1.0,  motif=[74, 81, 77, 76]),
+}
+MOOD = TL.get('tone') if TL.get('tone') in MOODS else 'default'; M = MOODS[MOOD]
+print('music mood:', MOOD, M['bpm'], 'BPM')
 mus = np.zeros((N, 2)); drums = np.zeros((N, 2)); sfx = np.zeros((N, 2))
-BPM = 120; B = 60 / BPM; BAR = 4 * B
-CH = [(38, [62, 65, 69]), (34, [58, 62, 65]), (41, [60, 65, 69]), (36, [60, 64, 67])]  # Dm Bb F C (root, triad)
+BPM = M['bpm']; B = 60 / BPM; BAR = 4 * B
+CH = M['ch']
 ARP = [0, 2, 1, 2, 0, 2, 1, 2, 0, 2, 1, 2, 0, 2, 1, 0]
 sc = {s['id']: s for s in TL['scenes']}
 _ten = sc.get(TL.get('tension', 'radar')) or TL['scenes'][len(TL['scenes']) // 2]
@@ -122,32 +139,43 @@ end_hit = T - 1.6
 nbars = int(np.ceil(T / BAR))
 for bi in range(nbars):
     t0 = bi * BAR; root, tri = CH[bi % 4]
-    tension = radar0 <= t0 < radar1; lift = t0 >= outro0 - 0.5
+    tension = radar0 <= t0 < radar1; lift = t0 >= outro0 - 0.5 and MOOD != 'tragedy'
     if t0 > end_hit: break
-    add(mus, t0, pad([mtof(m - 12) for m in tri], BAR + 0.5), 0.10 if not lift else 0.16)
-    for k in range(16):  # plucked 16ths
+    add(mus, t0, pad([mtof(m - 12) for m in tri], BAR + 0.5), M['pad'] * (1.5 if lift else 1.0))
+    for k in range(0, 16, M['every']):  # plucks (16ths / 8ths / quarters by mood)
         tk = t0 + k * B / 4
         if tk >= end_hit: break
-        m = tri[ARP[k]] + (12 if (k % 8 == 6 and not tension) else 0)
-        add(mus, tk, pluck(mtof(m), 0.22, 1.4 if lift else 1.0), 0.16 if k % 4 == 0 else 0.11, pan=(-0.35 if k % 2 else 0.35))
-        add(drums, tk, tick(1.0 if k % 4 == 0 else 0.55), 0.10, pan=0.25)  # the clock
-    for k in range(8):  # bass 8ths
+        m = tri[ARP[k]] + (12 if (k % 8 == 6 and not tension and M['every'] == 1) else 0)
+        soft = 0.6 if MOOD in ('tragedy', 'history') else 1.0
+        add(mus, tk, pluck(mtof(m), 0.22 * (2 if M['every'] == 4 else 1), 1.4 if lift else 1.0), (0.16 if k % 4 == 0 else 0.11) * soft, pan=(-0.35 if (k // M['every']) % 2 else 0.35))
+        if M['clock']: add(drums, tk, tick(1.0 if k % 4 == 0 else 0.55), 0.10, pan=0.25)
+    for k in range(0, 8, 2 if M['every'] >= 2 else 1):  # bass
         tk = t0 + k * B / 2
-        if tk < end_hit: add(mus, tk, bass(mtof(root), B / 2 * 0.9), 0.34 if k % 2 == 0 else 0.24)
+        if tk < end_hit: add(mus, tk, bass(mtof(root), B / 2 * (1.8 if M['every'] >= 2 else 0.9)), (0.34 if k % 2 == 0 else 0.24) * (0.6 if MOOD == 'tragedy' else 1.0))
     if not tension:
-        for k in ([0, 1, 2, 3] if lift else [0, 2, 2.75]): add(drums, t0 + k * B, kick(), 0.55)
-        for k in (1, 3): add(drums, t0 + k * B, clap(), 0.33)
-    if bi % 4 == 0 and not tension:  # glock motif every 4 bars: D A F E
-        for k, m in enumerate([74, 81, 77, 76]): add(mus, t0 + k * B, glock(mtof(m)), 0.09, pan=0.2)
-# hits on every scene change (+ riser into it), big ending
+        for k in ([0, 1, 2, 3] if lift and M['kicks'] else M['kicks']): add(drums, t0 + k * B, kick(), 0.55)
+        if M['clap']:
+            for k in (1, 3): add(drums, t0 + k * B, clap(), 0.33)
+    if M['glock'] and M['motif'] and bi % 4 == 0 and not tension:
+        for k, m in enumerate(M['motif']): add(mus, t0 + k * B, glock(mtof(m)), 0.09, pan=0.2)
+# scene changes: big (brass stab + timpani + crash), soft (swell only), none (tragedy: silence, respect)
 for s in TL['scenes'][1:]:
     h = s['start']
-    add(mus, h - 1.0, riser(1.0), 0.18)
-    add(mus, h, stab([mtof(m) for m in CH[0][1]] + [mtof(50)], 0.9), 0.30)
-    add(drums, h, timp(73.4, 0.5), 1.0); add(drums, h, crash(0.35), 1.0)
-add(mus, 0.0, stab([mtof(m) for m in [50, 62, 65, 69]], 1.2), 0.42); add(drums, 0.0, crash(0.6, 3.0), 1.0); add(drums, 0.0, timp(73.4, 0.9), 1.0)
-for k in range(8): add(drums, end_hit - 0.5 + k * 0.06, timp(73.4, 0.25 + k * 0.05), 1.0)  # timpani roll
-add(mus, end_hit, stab([mtof(m) for m in [50, 62, 65, 69, 74]], 1.6), 0.5); add(drums, end_hit, crash(0.7, 3.0), 1.0); add(drums, end_hit, kick(1.3), 0.7)
+    if M['hits'] == 'none': continue
+    add(mus, h - 1.0, riser(1.0), 0.18 if M['hits'] == 'big' else 0.09)
+    if M['hits'] == 'big':
+        add(mus, h, stab([mtof(m) for m in CH[0][1]] + [mtof(CH[0][0] + 12)], 0.9), 0.30)
+        add(drums, h, timp(73.4, 0.5), 1.0); add(drums, h, crash(0.35), 1.0)
+    else: add(drums, h, timp(73.4, 0.5), 0.45)
+r0, t0s = CH[0]
+if MOOD == 'tragedy':
+    add(mus, 0.0, pad([mtof(m - 12) for m in t0s], 3.0), 0.25)
+    add(mus, end_hit, pad([mtof(m - 12) for m in t0s], 3.0), 0.22)
+else:
+    add(mus, 0.0, stab([mtof(m) for m in [r0 + 12] + t0s], 1.2), 0.42 if M['hits'] == 'big' else 0.25); add(drums, 0.0, crash(0.6, 3.0), 1.0 if M['hits'] == 'big' else 0.4); add(drums, 0.0, timp(73.4, 0.9), 1.0)
+    if M['hits'] == 'big':
+        for k in range(8): add(drums, end_hit - 0.5 + k * 0.06, timp(73.4, 0.25 + k * 0.05), 1.0)  # timpani roll
+    add(mus, end_hit, stab([mtof(m) for m in [r0 + 12] + t0s + [t0s[0] + 12]], 1.6), 0.5 if M['hits'] == 'big' else 0.3); add(drums, end_hit, crash(0.7, 3.0), 1.0 if M['hits'] == 'big' else 0.35)
 
 # ---------------- reverb on the music bus ----------------
 def reverb(x, d=1.5, wet=0.2):
@@ -165,6 +193,7 @@ G = {'stamp': 0.85, 'pop': 0.6, 'jet': 0.55, 'ping': 0.5, 'blip': 0.5, 'draw': 0
 whoosh = wav(os.path.join(KIT, 'whoosh.wav')); boom = wav(os.path.join(KIT, 'hook-boom.wav'))
 for name, c in TL['cues'].items():
     t0, k = c['t'], c['sfx']
+    if k in ('boom', 'siren') and MOOD == 'tragedy': continue  # no explosion/siren hook on a tragedy
     if k == 'boom': add(sfx, 0.0, boom, 1.4)
     elif k == 'siren': add(sfx, t0, sfx_siren(), 0.75)
     elif k == 'stamp': add(sfx, t0, sfx_stamp(), G[k])
@@ -199,7 +228,7 @@ for i in range(nb):
 env_[:nb * blk] = np.repeat(e, blk)
 duck = 1.0 - 0.6 * np.clip(env_ / 0.06, 0, 1)  # extra dip under speech
 bed = (mus * 0.9 + drums * 0.8) * duck[:, None]
-BED, FX = float(os.environ.get('BED', 0.26)), float(os.environ.get('FX', 0.42))
+BED, FX = float(os.environ.get('BED', 0.26)) * M['bed'], float(os.environ.get('FX', 0.42)) * M['sfx']
 mix = voice * 1.0 + bed * BED + sfx * FX
 mix = mix[:int(T * SR)]
 mix = np.tanh(mix * 1.1) / 1.1  # soft clip safety
