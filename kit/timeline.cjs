@@ -32,8 +32,7 @@ for (const sc of scenes) {
   if (v.type === 'worldmap') { c('title', sc.start + 0.15, 'stamp'); (v.places || []).forEach((p, i) => c(`p${i}`, W(sc, p.at), 'pop')); }
   if (v.type === 'flow') { c('from', sc.start + 0.2, 'stamp'); v.to.forEach((it, i) => c(`t${i}`, W(sc, it.at), 'draw')); }
   if (v.type === 'probe' && v.stampAt) { c('title', sc.start + 0.2, 'stamp'); c('stamp', W(sc, v.stampAt), 'thud'); c('q', W(sc, v.qAt), 'hit'); c('a', W(sc, v.aAt), 'stamp'); }
-  if (v.type === 'versus') { c('l', W(sc, v.left.at), 'stamp'); c('r', W(sc, v.right.at), 'stamp'); }
-  if (v.type === 'timeline') v.items.forEach((it, i) => c(`i${i}`, W(sc, it.at), 'pop'));
+  if (v.type === 'timeline') v.items.forEach((it, i) => { if (it.at) c(`i${i}`, W(sc, it.at), 'pop'); });
   // Studio scene types: sound hits on the words that trigger visuals (missing words are skipped, never invented)
   const Ws = (w) => { try { return w ? W(sc, w) : null; } catch { return null; } };
   const hit = (k, w, sfx) => { const x = Ws(w); if (x != null) c(k, x, sfx); };
@@ -44,7 +43,7 @@ for (const sc of scenes) {
   if (v.type === 'quote') hit('q', v.at, 'stamp');
   if (v.type === 'versus') { hit('l', v.left && v.left.at, 'stamp'); hit('r', v.right && v.right.at, 'stamp'); }
   // generic word-timed hits (bang-motion poster scenes): [key, word, sfx]
-  if (v.hits) v.hits.forEach(([k, w, sfx]) => c(k, W(sc, w), sfx));
+  if (v.hits) v.hits.forEach(([k, w, sfx]) => hit(k, w, sfx));
   if (v.type === 'outro') { c('q', sc.start + 0.1, 'stamp'); if (sc.sentences.length) c('cta', sc.sentences[sc.sentences.length - 1].start, 'pop'); }
 }
 const out = { fps: FPS, total, width: S.format === 'long' ? 1920 : 1080, height: S.format === 'long' ? 1080 : 1920, style: S.style, scenes, cues: Object.fromEntries(Object.entries(cues).map(([k, [tt, sfx]]) => [k, { t: r3(tt), sfx }])), sources: S.sources, date: S.date, region: S.region, tension: S.tension || scenes[Math.floor(scenes.length / 2)].id };
