@@ -144,7 +144,22 @@
     }
    ],
    "actions": []
+  },
+  {
+   "at": "2026-12-11T23:58:07.652Z",
+   "ok": false,
+   "problems": [
+    {
+     "what": "Hourly Short is late",
+     "detail": "last one uploaded 11.4 h ago: https://youtube.com/shorts/nQ2i02s8YkI"
+    },
+    {
+     "what": "4-hourly long-form is late",
+     "detail": "last one uploaded 15.5 h ago: https://youtube.com/shorts/Je9ja1QwyKY"
+    }
+   ],
+   "actions": []
   }
  ],
- "status": "Hourly Short is late; 4-hourly long-form is late; Run 48798900712 failed; Run 48788832412 failed"
+ "status": "Hourly Short is late; 4-hourly long-form is late"
 }
