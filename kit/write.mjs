@@ -123,6 +123,32 @@ for (let k = 0; k < (long ? 4 : 3) && !out; k++) {
 }
 if (!out) throw new Error('script failed the format gate');
 
+// ---------- 3b. final editor (journalism skills: fact-check-workflow, final-editor-review, newsroom-style) ----------
+// A strict second read against the fact sheet. Only scene TEXT/src/quote change; visuals and cue words stay valid.
+if (process.env.EDITOR !== 'off') try {
+  const draft = out.scenes.map((x, i) => ({ i, text: x.text, src: x.src, quote: x.vis?.type === 'quote' ? x.vis.quote : undefined }));
+  const ed = text(await gemini({ contents: [{ role: 'user', parts: [{ text: `You are the final editor of a neutral world-news channel. Assume every sentence will be challenged. Check this ${long ? 'long-form' : 'Short'} script against the FACT SHEET and fix only real problems:
+1. A fact, number, date or quote that is not in the fact sheet, or is stated with more certainty than the fact sheet gives: rewrite it to match the fact sheet, or remove it.
+2. A killing, attack, accusation or disputed figure without a named source in the same sentence: add who says it ("the Health Ministry says", "the army says").
+3. Motive or intent stated as fact ("aims to punish", "deliberately", "designed to"): change to what was observably done or said, attributed.
+4. Vague sources ("reports say", "officials note", "experts say", "analysts"): name the body or outlet from the fact sheet.
+5. Odds, chances or predictions not given by a named source in the fact sheet: remove them, or say no named source gave odds.
+6. Quotes: must be copied exactly from the fact sheet and be under 25 words; shorten by cutting, never by rewording.
+7. Loaded words (regime, terrorists unless quoted, massacre unless quoted, claimed used to doubt one side only): use neutral words.
+Keep each sentence's length and spoken style, keep every word that a visual cue may use where you can, never add new facts.
+FACT SHEET:
+${story.facts}
+
+SCRIPT (JSON):
+${JSON.stringify(draft)}
+
+Return ONLY JSON: {"changes":[{"i":scene index,"text":"new full narration","src":"outlet(s), optional","quote":"new quote, optional","why":"short reason"}]}  (empty list if nothing needs fixing)` }] }], generationConfig: { responseMimeType: 'application/json', temperature: 0.2, maxOutputTokens: 12000 } }, 4, long ? (process.env.WRITE_MODEL || 'gemini-3.5-flash') : MODEL));
+  const ch = (repair(ed).changes || []).filter((c) => out.scenes[c.i] && typeof c.text === 'string' && c.text.trim() && !(c.i === out.scenes.length - 1));
+  for (const c of ch) { const sc = out.scenes[c.i]; sc.text = c.text.trim(); if (c.src) sc.src = c.src; if (c.quote && sc.vis?.type === 'quote') sc.vis.quote = c.quote; console.log(`editor: scene ${c.i + 1}: ${c.why || 'fixed'}`); }
+  fs.mkdirSync(OUT, { recursive: true }); fs.writeFileSync(path.join(OUT, 'editor.json'), JSON.stringify(ch, null, 1));
+  console.log(`editor: ${ch.length} fix(es)`);
+} catch (e) { console.log(`editor pass skipped: ${e.message}`); }
+
 // ---------- 4. gates ----------
 const norm = (w) => w.toLowerCase().replace(/[^\p{L}\p{N}]/gu, '');
 const n = out.scenes?.length || 0; const spoken = out.scenes.map((s) => s.text).join(' ').split(/\s+/).length;
