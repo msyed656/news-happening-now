@@ -1,0 +1,141 @@
+{
+ "id": "e-gaza-economy-children",
+ "format": "short",
+ "style": "journalism",
+ "tone": "tragedy",
+ "comp": "studio",
+ "voice": "af_heart",
+ "date": "Dec 11, 2026",
+ "region": "Gaza",
+ "title": "Gaza's Economic Collapse Is Hitting Its Children #shorts",
+ "story": "Gaza's economy today and how its collapse affects children: jobs, prices, cash shortage, food, school, child labour",
+ "sources": [
+  "reliefweb.int: https://reliefweb.int/report/occupied-palestinian-territory/without-income-economic-realities-coping-strategies-and-livelihood-priorities-persons-and-without-disabilities-gaza-strip",
+  "i24news.tv: https://www.i24news.tv/en/news/middle-east/palestinian-territories/artc-hamas-tightens-grip-on-gaza-as-cash-shortages-deepen-report",
+  "aa.com.tr: https://www.aa.com.tr/en/middle-east/gaza-economy-has-entered-worlds-most-severe-crisis-on-record-un-report/4067909",
+  "worldbank.org: https://documents1.worldbank.org/curated/en/099606308062634715/pdf/Bulk-8edb8bdb-569a-45fd-bae4-c04e3d160866.pdf",
+  "unctad.org: https://unctad.org/system/files/official-document/gdsapp2026d1_en.pdf",
+  "www.gov.uk: https://www.gov.uk/government/publications/palestine-country-policy-and-information-notes/country-policy-and-information-note-humanitarian-situation-in-gaza-palestine-september-2026-accessible-version"
+ ],
+ "image_queries": [
+  "UNRWA school Gaza",
+  "Gaza City market",
+  "Gaza Strip"
+ ],
+ "scenes": [
+  {
+   "id": "00-number",
+   "text": "Almost one in three families in Gaza now send children to work, take them out of school, or marry daughters young, a December survey by the aid group ASDC found.",
+   "src": "ASDC survey, Dec 2026",
+   "vis": {
+    "type": "number",
+    "title": "Gaza's children",
+    "items": [
+     {
+      "value": "31.2%",
+      "label": "of families: child labour, school dropout or early marriage",
+      "at": "one"
+     }
+    ]
+   }
+  },
+  {
+   "id": "01-quote",
+   "text": "The reason is money. The UN trade body UNCTAD calls Gaza's economy the most severe crisis on record.",
+   "src": "UNCTAD",
+   "vis": {
+    "type": "quote",
+    "quote": "most severe crisis on record",
+    "who": "UNCTAD, UN trade and development body",
+    "at": "UNCTAD"
+   }
+  },
+  {
+   "id": "02-number",
+   "text": "Income per person fell to just $212 for the whole of 2025. That is 58 cents a day. And UNCTAD says prices are still 274% above 2022 levels.",
+   "src": "UNCTAD",
+   "vis": {
+    "type": "number",
+    "title": "Income vs prices",
+    "items": [
+     {
+      "value": "$212",
+      "label": "income per person, all of 2025",
+      "at": "$212"
+     },
+     {
+      "value": "274%",
+      "label": "prices above 2022",
+      "at": "274%"
+     }
+    ]
+   }
+  },
+  {
+   "id": "03-headline",
+   "text": "Palestinian statistics show more than 80% of people are out of work. And the ASDC survey found 81.1% of households struggle to get basics.",
+   "src": "PCBS; ASDC",
+   "vis": {
+    "type": "headline",
+    "kicker": "NO WORK, NO CASH",
+    "big": "80%|out of work",
+    "sub": "81.1% of households struggle to get basics",
+    "subAt": "households",
+    "photo": "img-1.jpg",
+    "credit": "File photo: WAFA in contract with a local company (APAimages)‏‏, CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "04-number",
+   "text": "UN agencies say about 1.4 million people, two thirds of Gaza, still face crisis levels of hunger. That's down from 1.6 million earlier.",
+   "src": "FAO, UNICEF, WFP",
+   "vis": {
+    "type": "number",
+    "title": "Hunger",
+    "items": [
+     {
+      "value": "1.4 million",
+      "label": "facing crisis-level hunger",
+      "at": "1.4"
+     }
+    ]
+   }
+  },
+  {
+   "id": "05-photo",
+   "text": "And UNICEF says 95.5% of Gaza's 815 schools are damaged or destroyed.",
+   "src": "UNICEF",
+   "vis": {
+    "type": "photo",
+    "photo": "img-0.jpg",
+    "caption": "Schools damaged or destroyed",
+    "at": "schools",
+    "credit": "File photo: Abedallah Alhaj, CC BY-SA 3.0 igo"
+   }
+  },
+  {
+   "id": "06-outro",
+   "text": "What would help Gaza's children most right now? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "What would help Gaza's children most?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Abedallah Alhaj, CC BY-SA 3.0 igo",
+   "page": "https://commons.wikimedia.org/wiki/File:Destruction_of_UNRWA_Zaitoun_Boys_School,_Gaza_Strip.jpg",
+   "title": "Destruction of UNRWA Zaitoun Boys School, Gaza Strip.jpg"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: WAFA in contract with a local company (APAimages)‏‏, CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Damage_in_Gaza_Strip_during_the_October_2023_-_29.jpg",
+   "title": "Damage in Gaza Strip during the October 2023 - 29.jpg"
+  }
+ ]
+}

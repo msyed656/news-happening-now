@@ -1,0 +1,912 @@
+{
+ "id": "f-gaza-future-long",
+ "format": "long",
+ "style": "journalism",
+ "tone": "tragedy",
+ "comp": "studio",
+ "voice": "af_heart",
+ "date": "Dec 11, 2026",
+ "region": "Gaza Strip",
+ "title": "Gaza's Future: Will Things Get Better or Worse?",
+ "story": "The future of Gaza after the war: ceasefire, US peace plan, Board of Peace, international stabilization force, Hamas disarmament, reconstruction, and whether things will get better or worse",
+ "sources": [
+  "responsiblestatecraft.org: https://responsiblestatecraft.org/international-stabilization-force-gaza/",
+  "middleeasteye.net: https://www.middleeasteye.net/news/new-israeli-government-destroying-hamas-expanding-settlements-securing-jewish-majority",
+  "israelhayom.com: https://www.israelhayom.com/2026/12/09/israel-warns-gaza-disarmament-plan-could-leave-hamas-armed/",
+  "washingtoninstitute.org: https://www.washingtoninstitute.org/policy-analysis/israel-risks-losing-influence-over-gazas-future",
+  "apnews.com: https://apnews.com/article/gaza-ceasefire-interview-mladenov-board-peace-a9a26a15dae6dd493e525a98005a4f46",
+  "un.org: https://press.un.org/en/2026/sc16520.doc.htm",
+  "un.org: https://www.un.org/unispal/document/final-gaza-press-release-20apr26/",
+  "worldbank.org: https://www.worldbank.org/en/news/press-release/2025/02/18/new-report-assesses-damages-losses-and-needs-in-gaza-and-the-west-bank",
+  "abna24.com: https://en.abna24.com/news/1897904/Israel-loots-Gaza-s-rubble-ships-scrap-metal-to-Europe-amid",
+  "umrelief.org: https://www.umrelief.org/rebuild-gaza-after-war/",
+  "rbc.ua: https://newsukraine.rbc.ua/news/un-outlines-timeline-and-cost-of-rebuilding-1760449357.html",
+  "mei.edu: https://mei.edu/report/the-gaza-plan-delivered-stalled-reversed/",
+  "jstreet.org: https://jstreet.org/resources/new-gaza-ceasefire-roadmap-hanging-balance",
+  "boardofpeace.org: https://boardofpeace.org/plans/gaza-peace-plan"
+ ],
+ "image_queries": [
+  "Gaza City",
+  "Khan Yunis",
+  "Rafah",
+  "Deir al-Balah",
+  "Gaza Strip",
+  "Jabalia",
+  "United Nations Security Council",
+  "UNRWA school Gaza",
+  "Gaza beach"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "Israel has agreed to allow an initial pilot deployment of up to 500 foreign troops into the Gaza Strip following pressure from the United States and the Board of Peace. Major-General Jasper Jeffers announced that troops from Morocco, Albania, and Kosovo will enter within the next 60 days to set up a headquarters near Rafah.",
+   "src": "apnews.com, boardofpeace.org",
+   "vis": {
+    "type": "headline",
+    "kicker": "POST-WAR GAZA",
+    "big": "Foreign Troops | Enter Gaza",
+    "sub": "Pilot deployment approved",
+    "subAt": "troops",
+    "photo": "img-4.jpg",
+    "credit": "File photo: WAFA in contract with a local company (APAimages)‏‏, CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "01-list",
+   "text": "The Israeli Foreign Ministry states the force has one defined mission: disarming Hamas. Israeli officials maintain that no reconstruction will start before Hamas is completely disarmed and Gaza is demilitarized.",
+   "src": "israelhayom.com, mei.edu",
+   "vis": {
+    "type": "list",
+    "title": "ISRAELI CONDITIONS",
+    "items": [
+     {
+      "label": "Disarm Hamas",
+      "at": "disarming"
+     },
+     {
+      "label": "Demilitarize Gaza",
+      "at": "demilitarized"
+     },
+     {
+      "label": "No rebuild before",
+      "at": "reconstruction"
+     }
+    ]
+   }
+  },
+  {
+   "id": "02-map",
+   "text": "Meanwhile, Israel Hayom reports that Board of Peace discussions produced a plan to divide the Gaza Strip into five zones. The plan would demilitarize them one by one over roughly a year, starting in Rafah.",
+   "src": "Israel Hayom",
+   "vis": {
+    "type": "map",
+    "title": "REGIONAL HUB",
+    "places": [
+     {
+      "name": "Israel",
+      "label": "Kiryat Gat HQ"
+     },
+     {
+      "name": "Egypt",
+      "label": "NCAG in Cairo"
+     }
+    ]
+   }
+  },
+  {
+   "id": "03-list",
+   "text": "So who is steering all this? The key players are the Board of Peace, the UN Security Council, the Israeli government, Hamas, and the National Committee for the Administration of Gaza.",
+   "src": "un.org, boardofpeace.org",
+   "vis": {
+    "type": "list",
+    "title": "KEY BODIES",
+    "items": [
+     {
+      "label": "Board of Peace",
+      "at": "Board"
+     },
+     {
+      "label": "UN Security Council",
+      "at": "Security"
+     },
+     {
+      "label": "NCAG Committee",
+      "at": "Administration"
+     }
+    ]
+   }
+  },
+  {
+   "id": "04-photo",
+   "text": "Leadership roles feature U.S. President Donald Trump, who chairs the Board of Peace, and ISF Commander Major-General Jasper Jeffers. High Representative for Gaza Nickolay Mladenov oversees international operations alongside Palestinian technocrats operating out of Cairo.",
+   "src": "boardofpeace.org, un.org",
+   "vis": {
+    "type": "photo",
+    "photo": "img-0.jpg",
+    "caption": "Gaza City",
+    "at": "Mladenov",
+    "credit": "File photo: OneArmedMan, Public domain"
+   }
+  },
+  {
+   "id": "05-map",
+   "text": "The physical headquarters of the Board of Peace operates out of Kiryat Gat in southern Israel. At the same time, the technocratic governing committee known as the NCAG works from Egypt's capital.",
+   "src": "israelhayom.com, mei.edu",
+   "vis": {
+    "type": "map",
+    "title": "HEADQUARTERS",
+    "places": [
+     {
+      "name": "Israel",
+      "label": "Board HQ",
+      "at": "Israel"
+     },
+     {
+      "name": "Egypt",
+      "label": "NCAG base"
+     }
+    ]
+   }
+  },
+  {
+   "id": "06-headline",
+   "text": "What do you think about foreign troops entering Gaza? Tell us in the comments. Now, the numbers that matter.",
+   "src": "apnews.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "YOUR OPINION",
+    "big": "Will foreign | forces work?",
+    "sub": "Share your thoughts",
+    "subAt": "troops",
+    "photo": "img-0.jpg",
+    "credit": "File photo: OneArmedMan, Public domain"
+   }
+  },
+  {
+   "id": "07-number",
+   "text": "The initial pilot entry involves exactly 500 soldiers from Morocco, Albania, and Kosovo. Major-General Jeffers projected their deployment window between 30 and 60 days from early December 2026.",
+   "src": "apnews.com, boardofpeace.org",
+   "vis": {
+    "type": "number",
+    "title": "PILOT FORCES",
+    "items": [
+     {
+      "value": "500",
+      "label": "Foreign soldiers",
+      "at": "500"
+     }
+    ]
+   }
+  },
+  {
+   "id": "08-number",
+   "text": "The scale of destruction inside Gaza presents astronomical economic figures. A joint assessment by the European Union, the United Nations, and the World Bank estimates total recovery needs over the next decade at $71.4 billion.",
+   "src": "worldbank.org, un.org",
+   "vis": {
+    "type": "number",
+    "title": "RECONSTRUCTION COST",
+    "items": [
+     {
+      "value": "$71.4 billion",
+      "label": "Decade-long total",
+      "at": "$71.4"
+     },
+     {
+      "value": "$26.3 billion",
+      "label": "First 18 months"
+     }
+    ]
+   }
+  },
+  {
+   "id": "09-list",
+   "text": "Physical infrastructure damages alone account for $35.2 billion, while economic and social losses reach $22.7 billion. The UN reports that Gaza's economy contracted by 84 percent, setting human development back an estimated 77 years.",
+   "src": "worldbank.org, un.org",
+   "vis": {
+    "type": "list",
+    "title": "ECONOMIC COLLAPSE",
+    "items": [
+     {
+      "label": "Infrastructure damages",
+      "at": "infrastructure"
+     },
+     {
+      "label": "84 percent contraction",
+      "at": "contracted"
+     },
+     {
+      "label": "77 years setback",
+      "at": "back"
+     }
+    ]
+   }
+  },
+  {
+   "id": "10-number",
+   "text": "Housing destruction is equally massive, with over 371,888 housing units destroyed or damaged. Reports show more than 60 percent of Gaza's population has lost their homes, leaving 65 percent living in tents or makeshift shelters.",
+   "src": "worldbank.org, un.org",
+   "vis": {
+    "type": "number",
+    "title": "HOUSING IMPACT",
+    "items": [
+     {
+      "value": "371,888",
+      "label": "Units damaged",
+      "at": "371,888"
+     },
+     {
+      "value": "65 Percent",
+      "label": "Living in tents",
+      "at": "tents"
+     }
+    ]
+   }
+  },
+  {
+   "id": "11-photo",
+   "text": "Debris clearance poses another huge obstacle before any rebuilding can begin safely. Official assessments count total rubble at 68 million tons, packed with unexploded ordnance, hazardous waste, and human remains.",
+   "src": "worldbank.org, un.org",
+   "vis": {
+    "type": "photo",
+    "photo": "img-3.jpg",
+    "caption": "Rubble clearance challenges",
+    "at": "rubble",
+    "credit": "File photo: Voice of America, Public domain"
+   }
+  },
+  {
+   "id": "12-number",
+   "text": "A report by Euro-Med Human Rights Monitor noted that by early December 2026, clearance operations cleared or relocated at least 10 million tons of debris across 66 percent of the Strip.",
+   "src": "middleeasteye.net",
+   "vis": {
+    "type": "number",
+    "title": "DEBRIS REMOVAL",
+    "items": [
+     {
+      "value": "10 million",
+      "label": "Tons processed"
+     },
+     {
+      "value": "66 Percent",
+      "label": "Area cleared",
+      "at": "66"
+     }
+    ]
+   }
+  },
+  {
+   "id": "13-list",
+   "text": "On the human side, people are still being killed after the ceasefire. The Washington Post cites Gaza's Health Ministry as saying over 1,700 Palestinians have been killed by Israeli strikes since October 2025. Israel's military told The Guardian it acts against militants and infrastructure that threaten its soldiers and citizens.",
+   "src": "Washington Post; The Guardian",
+   "vis": {
+    "type": "versus",
+    "left": {
+     "label": "Gaza Health Ministry",
+     "value": "1,700+ killed since ceasefire",
+     "at": "1,700"
+    },
+    "right": {
+     "label": "Israeli military",
+     "value": "Targets threats to its soldiers",
+     "at": "militants"
+    }
+   }
+  },
+  {
+   "id": "14-number",
+   "text": "The United Nations warns that 1.4 million people in Gaza face crisis-level or worse acute food insecurity. Furthermore, OCHA reported that at least 602 aid workers have been killed since October 2023, including 15 killed after the ceasefire.",
+   "src": "un.org",
+   "vis": {
+    "type": "number",
+    "title": "HUMANITARIAN CRISIS",
+    "items": [
+     {
+      "value": "1.4 million",
+      "label": "Acute food crisis",
+      "at": "1.4"
+     },
+     {
+      "value": "602",
+      "label": "Aid workers killed",
+      "at": "602"
+     }
+    ]
+   }
+  },
+  {
+   "id": "15-list",
+   "text": "To understand how Gaza reached this point, we must look at the timeline over the past 14 months. On October 10, 2025, a U.S.-backed ceasefire agreement was signed to halt major combat operations.",
+   "src": "boardofpeace.org, un.org",
+   "vis": {
+    "type": "list",
+    "title": "DIPLOMATIC TIMELINE",
+    "items": [
+     {
+      "label": "Oct 2025 Ceasefire",
+      "at": "October"
+     },
+     {
+      "label": "Jan 2026 Davos Charter"
+     },
+     {
+      "label": "July 2026 Roadmap"
+     }
+    ]
+   }
+  },
+  {
+   "id": "16-headline",
+   "text": "In January 2026, President Trump formally ratified the Board of Peace charter at Davos, and the board announced a framework for disarming Hamas. Then on July 30, 2026, most Palestinian factions accepted a roadmap to carry out the plan.",
+   "src": "boardofpeace.org, abna24.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "DAVOS CHARTER",
+    "big": "Board of Peace | Established",
+    "sub": "Framework ratified in Switzerland",
+    "subAt": "Davos",
+    "photo": "img-1.jpg",
+    "credit": "File photo: User:Dans, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "17-photo",
+   "text": "By November 30, 2026, following UN Security Council briefings and heavy U.S. pressure, Israel signed a status of forces agreement. That agreement opened the door for the initial pilot deployment of international stabilization forces.",
+   "src": "apnews.com, boardofpeace.org",
+   "vis": {
+    "type": "photo",
+    "photo": "img-6.jpg",
+    "caption": "UN Security Council",
+    "at": "agreement",
+    "credit": "File photo: Patrick Gruban, CC BY-SA 2.0"
+   }
+  },
+  {
+   "id": "18-headline",
+   "text": "Then, in early December 2026, details emerged of General Jeffers' 60 day timeline. All of this comes as Israel's leadership changes, with Gadi Eisenkot taking over from Benjamin Netanyahu.",
+   "src": "israelhayom.com, mei.edu",
+   "vis": {
+    "type": "headline",
+    "kicker": "POLITICAL SHIFTS",
+    "big": "Israel Policy | In Transition",
+    "sub": "Eisenkot and Netanyahu transition",
+    "subAt": "Eisenkot",
+    "photo": "img-5.jpg",
+    "credit": "File photo: ISM Palestine, CC BY-SA 2.0"
+   }
+  },
+  {
+   "id": "19-versus",
+   "text": "Now, let us examine the core arguments from each side in their own words. The United States maintains that its 20-point framework offers a definitive multilateral path to end hostilities, free hostages, and rebuild Gaza.",
+   "src": "boardofpeace.org, un.org",
+   "vis": {
+    "type": "versus",
+    "left": {
+     "label": "United States",
+     "value": "Multilateral 20-point peace plan",
+     "at": "States"
+    },
+    "right": {
+     "label": "Board of Peace",
+     "value": "Technocratic Gaza governance"
+    }
+   }
+  },
+  {
+   "id": "20-quote",
+   "text": "Israel's Foreign Ministry frames its position around strict security conditions. It says the force has one defined mission: disarming Hamas. And it says no reconstruction will begin before Hamas is disarmed.",
+   "src": "israelhayom.com, rbc.ua",
+   "vis": {
+    "type": "quote",
+    "quote": "one defined mission: disarming Hamas",
+    "who": "Israeli Foreign Ministry",
+    "at": "mission"
+   }
+  },
+  {
+   "id": "21-versus",
+   "text": "However, Hamas offers a contrasting view on the purpose of international forces. Hamas stated that the entry of foreign troops should not divert attention from central commitments, including a real ceasefire, lifting the blockade, and delivering aid.",
+   "src": "middleeasteye.net, abna24.com",
+   "vis": {
+    "type": "versus",
+    "left": {
+     "label": "Israel Demand",
+     "value": "Upfront total Hamas disarmament"
+    },
+    "right": {
+     "label": "Hamas Demand",
+     "value": "Real ceasefire and end blockade",
+     "at": "Hamas"
+    }
+   }
+  },
+  {
+   "id": "22-quote",
+   "text": "Skepticism remains high regarding whether Hamas will ever give up its weapons voluntarily. Senior Hamas leader Khalil al-Hayya publicly stressed that the group remains committed to continuing jihad to liberate Palestinian land and holy sites.",
+   "src": "mei.edu, abna24.com",
+   "vis": {
+    "type": "quote",
+    "quote": "remains committed to its pledge to continue the project of jihad to liberate our land and holy sites",
+    "who": "Khalil al-Hayya, Senior Hamas Official",
+    "at": "jihad"
+   }
+  },
+  {
+   "id": "23-list",
+   "text": "UN officials emphasize that humanitarian duties cannot wait for political disputes to resolve. UN Under-Secretary-General Tom Fletcher stated that medical care and civilian protection are non-negotiable legal obligations, not bargaining chips.",
+   "src": "un.org",
+   "vis": {
+    "type": "list",
+    "title": "UN HUMANITARIAN RULE",
+    "items": [
+     {
+      "label": "Medical care non-negotiable",
+      "at": "medical"
+     },
+     {
+      "label": "Civilian protection priority",
+      "at": "protection"
+     },
+     {
+      "label": "Not bargaining chips",
+      "at": "bargaining"
+     }
+    ]
+   }
+  },
+  {
+   "id": "24-quote",
+   "text": "High Representative Nickolay Mladenov informed the UN Security Council that Hamas has avoided meaningful engagement on a practical plan to disarm. He warned both sides that every unnecessary use of force sets the process back every day.",
+   "src": "un.org, boardofpeace.org",
+   "vis": {
+    "type": "quote",
+    "quote": "Every unnecessary use of force sets the process back every day",
+    "who": "Nickolay Mladenov, High Representative",
+    "at": "force"
+   }
+  },
+  {
+   "id": "25-headline",
+   "text": "Do you think an international force can bring stability without full agreement from all local factions? Drop your perspective in the comments below.",
+   "src": "responsiblestatecraft.org",
+   "vis": {
+    "type": "headline",
+    "kicker": "COMMUNITY POLL",
+    "big": "Can ISF Keep | The Peace?",
+    "sub": "Share your perspective",
+    "subAt": "perspective",
+    "photo": "img-7.jpg",
+    "credit": "File photo: Abedallah Alhaj, CC BY-SA 3.0 igo"
+   }
+  },
+  {
+   "id": "26-versus",
+   "text": "The central roadblock stalling progress today comes down to a bitter dispute over sequencing. The original Board of Peace framework planned a reciprocal process, linking Hamas weapon decommissioning to gradual Israeli military withdrawals.",
+   "src": "mei.edu, jstreet.org",
+   "vis": {
+    "type": "versus",
+    "left": {
+     "label": "Original Plan",
+     "value": "Phased weapons surrender for withdrawal",
+     "at": "original"
+    },
+    "right": {
+     "label": "Current Demand",
+     "value": "Full upfront disarmament first",
+     "at": "today"
+    }
+   }
+  },
+  {
+   "id": "27-list",
+   "text": "But Israeli leadership insisted that Hamas must hand over all heavy and light weapons upfront. Independent policy groups like J Street and the Middle East Institute report that the Board of Peace altered its roadmap language to fit Israel's demand.",
+   "src": "mei.edu, jstreet.org",
+   "vis": {
+    "type": "list",
+    "title": "ROADMAP CHANGES",
+    "items": [
+     {
+      "label": "Israel demands upfront surrender",
+      "at": "upfront"
+     },
+     {
+      "label": "Board alters roadmap text",
+      "at": "altered"
+     },
+     {
+      "label": "Sequencing talks stall"
+     }
+    ]
+   }
+  },
+  {
+   "id": "28-list",
+   "text": "Former U.S. diplomat Hady Amr argued that the ISF must do more than disarm Hamas. He stated it must protect civilians, facilitate Israeli withdrawal, and enable local Palestinian governance to emerge.",
+   "src": "responsiblestatecraft.org, washingtoninstitute.org",
+   "vis": {
+    "type": "list",
+    "title": "ISF MANDATE DEBATE",
+    "items": [
+     {
+      "label": "Protect civilian population",
+      "at": "protect"
+     },
+     {
+      "label": "Facilitate Israeli withdrawal",
+      "at": "facilitate"
+     },
+     {
+      "label": "Enable local governance",
+      "at": "enable"
+     }
+    ]
+   }
+  },
+  {
+   "id": "29-headline",
+   "text": "On the other hand, analysts like Marwan Bishara question whether foreign troops can function without a broad political settlement. Local Palestinian researchers warn the force could end up like UNIFIL in Lebanon, merely recording daily violations.",
+   "src": "middleeasteye.net, responsiblestatecraft.org",
+   "vis": {
+    "type": "headline",
+    "kicker": "ANALYST WARNINGS",
+    "big": "UNIFIL Scenario | In Gaza?",
+    "sub": "Risk of monitoring without power",
+    "subAt": "UNIFIL",
+    "photo": "img-1.jpg",
+    "credit": "File photo: User:Dans, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "30-list",
+   "text": "Inside the Board of Peace itself, sharp disagreements have surfaced publicly. At the Doha Forum on December 7, 2026, Gaza Executive Board member Sigrid Kaag criticized the U.S.-led panel's overall strategy.",
+   "src": "boardofpeace.org, un.org",
+   "vis": {
+    "type": "list",
+    "title": "INTERNAL CRITICISM",
+    "items": [
+     {
+      "label": "Doha Forum speech",
+      "at": "Forum"
+     },
+     {
+      "label": "Panel strategy challenged",
+      "at": "strategy"
+     },
+     {
+      "label": "Public dissent expressed",
+      "at": "criticized"
+     }
+    ]
+   }
+  },
+  {
+   "id": "31-list",
+   "text": "Kaag argued that the board is unwisely trying to detach Gaza from the broader Israeli-Palestinian conflict. She added that the oversight panel fails to work sufficiently with existing Palestinian authorities or exert enough pressure on Israel.",
+   "src": "un.org, boardofpeace.org",
+   "vis": {
+    "type": "list",
+    "title": "KAAG DOHA SPEECH",
+    "items": [
+     {
+      "label": "Detach Gaza conflict",
+      "at": "detach"
+     },
+     {
+      "label": "Bypass local bodies",
+      "at": "authorities"
+     },
+     {
+      "label": "Lack of leverage",
+      "at": "pressure"
+     }
+    ]
+   }
+  },
+  {
+   "id": "32-map",
+   "text": "While political leaders debate in international halls, the daily humanitarian conditions across Gaza remain catastrophic. UN OCHA reports that military access restrictions cover 65 percent of Gaza's land area.",
+   "src": "un.org, umrelief.org",
+   "vis": {
+    "type": "map",
+    "title": "RESTRICTED LAND",
+    "places": [
+     {
+      "name": "Israel",
+      "label": "Gaza border",
+      "at": "Gaza"
+     }
+    ]
+   }
+  },
+  {
+   "id": "33-list",
+   "text": "These restrictions cut off displaced families from higher ground and essential coastal areas. They also stop heavy machinery from clearing massive waste, unexploded bombs, and collapsed structures.",
+   "src": "un.org, umrelief.org",
+   "vis": {
+    "type": "list",
+    "title": "ACCESS IMPACTS",
+    "items": [
+     {
+      "label": "Area restricted",
+      "at": "restrictions"
+     },
+     {
+      "label": "Heavy machinery blocked",
+      "at": "machinery"
+     },
+     {
+      "label": "Waste clearance stalled",
+      "at": "waste"
+     }
+    ]
+   }
+  },
+  {
+   "id": "34-number",
+   "text": "Health conditions are deteriorating further as winter storms batter makeshift refugee camps. OCHA reported that 295,000 households need urgent winter shelter assistance, but only 10 percent of the required $283 million funding has been delivered.",
+   "src": "un.org, umrelief.org",
+   "vis": {
+    "type": "number",
+    "title": "WINTER SHELTER GAP",
+    "items": [
+     {
+      "value": "295,000",
+      "label": "Households needing help",
+      "at": "295,000"
+     },
+     {
+      "value": "10 Percent",
+      "label": "Funding delivered",
+      "at": "10"
+     }
+    ]
+   }
+  },
+  {
+   "id": "35-number",
+   "text": "Fuel shortages threaten to shut down remaining medical facilities within days. The UN Health Cluster warned that 26 health facilities, including 4 major referral hospitals, face total fuel exhaustion.",
+   "src": "un.org",
+   "vis": {
+    "type": "number",
+    "title": "HEALTHCARE AT RISK",
+    "items": [
+     {
+      "value": "26",
+      "label": "Facilities out of fuel",
+      "at": "26"
+     },
+     {
+      "value": "4",
+      "label": "Major referral hospitals",
+      "at": "hospitals"
+     }
+    ]
+   }
+  },
+  {
+   "id": "36-quote",
+   "text": "UN Spokesperson Stéphane Dujarric highlighted the extreme danger facing displaced families during winter rains. He noted that moving people from damaged structures to tents often increases their exposure to severe flooding.",
+   "src": "un.org",
+   "vis": {
+    "type": "quote",
+    "quote": "When people move from damaged structures to tents, their exposure to flooding often increases.",
+    "who": "Stéphane Dujarric, UN Spokesperson",
+    "at": "tents"
+   }
+  },
+  {
+   "id": "37-number",
+   "text": "The crisis takes a devastating toll on Gaza's children. UNICEF reported on October 16, 2026, that over 340 children have been killed and hundreds injured since the October 2025 ceasefire announcement.",
+   "src": "un.org",
+   "vis": {
+    "type": "number",
+    "title": "CHILD CASUALTIES",
+    "items": [
+     {
+      "value": "340+",
+      "label": "Children killed post-ceasefire",
+      "at": "340"
+     },
+     {
+      "value": "800,000",
+      "label": "Displaced children"
+     }
+    ]
+   }
+  },
+  {
+   "id": "38-list",
+   "text": "UNICEF estimates that 800,000 children remain displaced, living in tents or dangerous bombed-out ruins. Approximately 60,000 children have lost one or both parents during the war or since the ceasefire.",
+   "src": "un.org",
+   "vis": {
+    "type": "list",
+    "title": "CHILDREN IN GAZA",
+    "items": [
+     {
+      "label": "800,000 displaced",
+      "at": "800,000"
+     },
+     {
+      "label": "60,000 orphaned",
+      "at": "60,000"
+     },
+     {
+      "label": "Post-ceasefire toll",
+      "at": "ceasefire"
+     }
+    ]
+   }
+  },
+  {
+   "id": "39-quote",
+   "text": "Edouard Beigbeder, UNICEF Regional Director, condemned the ongoing loss of young lives. He stated that a ceasefire leaving an average of one child dead every day is failing children completely.",
+   "src": "un.org",
+   "vis": {
+    "type": "quote",
+    "quote": "A ceasefire that leaves an average of one child dead each and every day is failing children",
+    "who": "Edouard Beigbeder, UNICEF Regional Director",
+    "at": "failing"
+   }
+  },
+  {
+   "id": "40-number",
+   "text": "Infrastructure destruction directly harms children's health. UNICEF reports that 82 percent of families are water insecure, with 70 percent unable to access even 6 liters of water per person daily.",
+   "src": "un.org",
+   "vis": {
+    "type": "number",
+    "title": "WATER DEFICIT",
+    "items": [
+     {
+      "value": "82 Percent",
+      "label": "Water insecure families",
+      "at": "82"
+     },
+     {
+      "value": "70 Percent",
+      "label": "Below 6L per day",
+      "at": "70"
+     }
+    ]
+   }
+  },
+  {
+   "id": "41-photo",
+   "text": "Nearly 90 percent of water and sanitation networks are damaged or destroyed. That damage has created widespread sewage spills, drawing disease vectors like rats and spreading severe infections among young children.",
+   "src": "un.org",
+   "vis": {
+    "type": "photo",
+    "photo": "img-4.jpg",
+    "caption": "Damage in the Gaza Strip",
+    "at": "sewage",
+    "credit": "File photo: WAFA in contract with a local company (APAimages)‏‏, CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "42-quote",
+   "text": "Through UNICEF's Gaza We Want initiative, thousands of children shared drawings depicting clean streets, schools, and playgrounds. UNICEF noted these drawings represent direct appeals from children who simply want their childhoods back.",
+   "src": "un.org",
+   "vis": {
+    "type": "quote",
+    "quote": "They want their childhoods back.",
+    "who": "UNICEF Report"
+   }
+  },
+  {
+   "id": "43-list",
+   "text": "So, what comes next? The biggest open question is whether Hamas will fully hand over its weapons to the stabilization force, or keep some hidden.",
+   "src": "mei.edu, washingtoninstitute.org",
+   "vis": {
+    "type": "list",
+    "title": "THE OPEN QUESTION",
+    "items": [
+     {
+      "label": "Full handover of weapons?",
+      "at": "weapons"
+     },
+     {
+      "label": "Or some kept hidden?",
+      "at": "hidden"
+     }
+    ]
+   }
+  },
+  {
+   "id": "44-headline",
+   "text": "In the analyses we reviewed, the best case looks like this: exhaustion on both sides leads to a limited political deal, backed by the US, Arab partners and the technocratic committee, and rebuilding slowly begins.",
+   "src": "Washington Institute; Middle East Institute",
+   "vis": {
+    "type": "headline",
+    "kicker": "SCENARIO 1",
+    "big": "Best case|A limited deal",
+    "sub": "Then rebuilding slowly begins",
+    "subAt": "rebuilding",
+    "photo": "img-8.jpg",
+    "credit": "File photo: Gisha.org/Mohammed Yousif Azaiza, CC BY-SA 2.0"
+   }
+  },
+  {
+   "id": "45-headline",
+   "text": "The worst case, described in discussions convened by the Stimson Center and other regional security experts, is a permanent low-level insurgency, where the stabilization force is paralyzed or clashes with local groups, and the instability spreads.",
+   "src": "Stimson Center; Responsible Statecraft",
+   "vis": {
+    "type": "headline",
+    "kicker": "SCENARIO 2",
+    "big": "Worst case|Lasting insurgency",
+    "sub": "Force paralyzed, unrest spreads",
+    "subAt": "insurgency",
+    "photo": "img-3.jpg",
+    "credit": "File photo: Voice of America, Public domain"
+   }
+  },
+  {
+   "id": "46-list",
+   "text": "So what are the chances? None of the official bodies or named experts in the reporting we found gave odds for either outcome. Nickolay Mladenov says the July 30 roadmap still needs to be tested in reality.",
+   "src": "UN Security Council briefing",
+   "vis": {
+    "type": "quote",
+    "quote": "still needs to be tested in reality",
+    "who": "Nickolay Mladenov, High Representative for Gaza",
+    "at": "tested"
+   }
+  },
+  {
+   "id": "47-outro",
+   "text": "So, will Gaza get better or worse from here? Tell us what you think in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "Better or worse for Gaza?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: OneArmedMan, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Gaza_City.JPG",
+   "title": "Gaza City.JPG"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: User:Dans, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Khan_Yunis_panorama.jpg",
+   "title": "Khan Yunis panorama.jpg"
+  },
+  {
+   "file": "img-3.jpg",
+   "credit": "File photo: Voice of America, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Drone_Shows_Airstrike_Aftermath_in_Deir_al-Balah_1.png",
+   "title": "Drone Shows Airstrike Aftermath in Deir al-Balah 1.png"
+  },
+  {
+   "file": "img-4.jpg",
+   "credit": "File photo: WAFA in contract with a local company (APAimages)‏‏, CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Damage_in_Gaza_Strip_during_the_October_2023_-_29.jpg",
+   "title": "Damage in Gaza Strip during the October 2023 - 29.jpg"
+  },
+  {
+   "file": "img-5.jpg",
+   "credit": "File photo: ISM Palestine, CC BY-SA 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Jabalia_41.jpg",
+   "title": "Jabalia 41.jpg"
+  },
+  {
+   "file": "img-6.jpg",
+   "credit": "File photo: Patrick Gruban, CC BY-SA 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:United_Nations_Security_Council.jpg",
+   "title": "United Nations Security Council.jpg"
+  },
+  {
+   "file": "img-7.jpg",
+   "credit": "File photo: Abedallah Alhaj, CC BY-SA 3.0 igo",
+   "page": "https://commons.wikimedia.org/wiki/File:Destruction_of_UNRWA_Zaitoun_Boys_School,_Gaza_Strip.jpg",
+   "title": "Destruction of UNRWA Zaitoun Boys School, Gaza Strip.jpg"
+  },
+  {
+   "file": "img-8.jpg",
+   "credit": "File photo: Gisha.org/Mohammed Yousif Azaiza, CC BY-SA 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Gaza_Beach_9.8.2010_29.jpg",
+   "title": "Gaza Beach 9.8.2010 29.jpg"
+  }
+ ]
+}

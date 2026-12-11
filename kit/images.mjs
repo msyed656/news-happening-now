@@ -10,10 +10,10 @@ async function search(q) {
   const j = await (await fetch(u, { headers: UA })).json();
   return Object.values(j.query?.pages || {}).sort((a, b) => a.index - b.index).map((p) => { const ii = p.imageinfo?.[0] || {}; const m = ii.extmetadata || {};
     return { title: p.title, url: ii.thumburl || ii.url, w: ii.width, h: ii.height, mime: ii.mime, lic: strip(m.LicenseShortName?.value), artist: strip(m.Artist?.value).slice(0, 60), page: ii.descriptionurl }; })
-    .filter((x) => x.url && /jpeg|png/.test(x.mime) && x.w >= 900 && OK.test(x.lic) && !/logo|flag of|coat of arms|map|diagram|signature/i.test(x.title));
+    .filter((x) => x.url && /jpeg|png/.test(x.mime) && x.w >= 900 && OK.test(x.lic) && !/logo|flag of|coat of arms|emblem|seal of|map|diagram|signature/i.test(x.title));
 }
 const got = []; const used = new Set();
-for (const q of (spec.image_queries || []).slice(0, 4)) {
+for (const q of (spec.image_queries || []).slice(0, spec.format === 'long' ? 10 : 4)) {
   // the file title must contain the key words searched for, so a search for one person never returns another
   const keys = q.toLowerCase().split(/\s+/).filter((w) => w.length > 3);
   try { const r = (await search(q)).find((x) => !used.has(x.title) && keys.every((k) => x.title.toLowerCase().includes(k))); if (!r) { console.log(`no free image for "${q}"`); continue; }

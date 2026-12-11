@@ -34,14 +34,15 @@ const seen = []; const cands = [];
 for (const it of items) { if (seen.some((s) => similar(s, it.title) > 0.5)) continue; seen.push(it.title); if (recent.some((r) => similar(r, it.title) > 0.45)) continue; cands.push({ ...it, score: it.outlets.length * 3 - it.rank }); }
 cands.sort((a, b) => b.score - a.score);
 // BRIEF: research exactly this subject (operator-chosen story) instead of the trending pick
-if (process.env.BRIEF) cands.unshift({ title: process.env.BRIEF, outlets: [], score: 99, rank: 0 });
+// a BRIEF is the only candidate (tried 3 times): never swap the operator's subject for another story
+if (process.env.BRIEF) cands.splice(0, cands.length, ...[1, 2, 3].map(() => ({ title: process.env.BRIEF, outlets: [], score: 99, rank: 0, brief: true })));
 if (!cands.length && !process.env.BRIEF) throw new Error('no new trending world story found');
 console.log('top candidates:\n' + cands.slice(0, 6).map((c) => `  ${c.score.toFixed(1)}  ${c.title} (${c.outlets.slice(0, 4).join(', ')})`).join('\n'));
 
 // ---------- Gemini helpers ----------
-async function gemini(body, tries = 4) {
+async function gemini(body, tries = 4, model = MODEL) {
   for (let i = 0; i < tries; i++) {
-    const r = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${MODEL}:generateContent`, { method: 'POST', headers: { 'Content-Type': 'application/json', 'x-goog-api-key': KEY }, body: JSON.stringify(body) });
+    const r = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent`, { method: 'POST', headers: { 'Content-Type': 'application/json', 'x-goog-api-key': KEY }, body: JSON.stringify(body) });
     const j = await r.json(); if (r.ok) return j;
     if (r.status === 429 || r.status >= 500) { await new Promise((s) => setTimeout(s, 8000 * (i + 1))); continue; }
     throw new Error(`Gemini ${r.status}: ${j.error?.message}`);
@@ -57,7 +58,7 @@ const today = new Date().toISOString().slice(0, 10);
 let story = null;
 for (const c of cands.slice(0, 5)) {
   const j = await gemini({ contents: [{ role: 'user', parts: [{ text: `Today is ${today}. Research this news story using Google Search: "${c.title}".
-Report ONLY what news outlets have published in the last 48 hours. Write a plain fact sheet: what happened, who, where, when, key numbers, what officials said (short exact quotes with who said them), what is confirmed vs not yet confirmed, what happens next, and brief background. Name the outlet for every fact. If outlets disagree, say so. Do not add anything you did not find.${process.env.EXCLUDE ? ` Leave out anything about: ${process.env.EXCLUDE.replace(/\|/g, ', ')} (covered already).` : ''}` }] }], tools: [{ google_search: {} }] });
+${c.brief ? 'Report what news outlets and official bodies have published, newest first: the last 7 days first, then background from the last 12 months with dates.' : 'Report ONLY what news outlets have published in the last 48 hours.'} Write a plain fact sheet: what happened, who, where, when, key numbers, what officials said (short exact quotes with who said them), what is confirmed vs not yet confirmed, what happens next, and brief background. Name the outlet for every fact. If outlets disagree, say so. Do not add anything you did not find.${process.env.EXCLUDE ? ` Leave out anything about: ${process.env.EXCLUDE.replace(/\|/g, ', ')} (covered already).` : ''}` }] }], tools: [{ google_search: {} }] });
   const facts = text(j); const chunks = j.candidates?.[0]?.groundingMetadata?.groundingChunks || [];
   const srcs = []; for (const ch of chunks) { const w = ch.web; if (!w?.uri) continue; const url = await realUrl(w.uri); const h = host(url) || w.title; if (srcs.some((s) => s.host === h)) continue; srcs.push({ outlet: w.title || h, host: h, url }); }
   const indep = srcs.filter((s) => !/wikipedia|youtube|reddit|x\.com|twitter|facebook|tiktok|instagram/.test(s.host));
@@ -65,6 +66,18 @@ Report ONLY what news outlets have published in the last 48 hours. Write a plain
   if (indep.length >= 2 && facts.length > 600) { story = { ...c, facts, sources: indep.slice(0, 6) }; break; }
 }
 if (!story) throw new Error('no candidate had 2+ independent sources; nothing made');
+// ANGLES ('|'-separated research questions): extra grounded research passes, each with its own sources.
+// Long-forms always get them (default angles below); background may go back 12 months, labelled with dates.
+const angles = (process.env.ANGLES || (kind === 'long' ? 'the key numbers and official data (UN, World Bank, government figures) with dates|each side\'s official position and plan, in their own words|what named experts, think tanks and international bodies say could happen next, with any likelihood THEY gave' : '')).split('|').filter(Boolean);
+for (const q of angles) {
+  const j = await gemini({ contents: [{ role: 'user', parts: [{ text: `Today is ${today}. Using Google Search, research this for the story "${story.title}": ${q}.
+Use reporting and official documents from the last 12 months, newest first; give the date and the outlet or body for every fact. Short exact quotes with who said them. Mark anything disputed or unconfirmed. Do not add anything you did not find, and never invent a probability.` }] }], tools: [{ google_search: {} }] });
+  const f = text(j); if (f.length < 300) continue;
+  story.facts += `\n\n=== ${q.toUpperCase()} ===\n` + f;
+  for (const ch of j.candidates?.[0]?.groundingMetadata?.groundingChunks || []) { const w = ch.web; if (!w?.uri) continue; const url = await realUrl(w.uri); const h = host(url) || w.title; if (/wikipedia|youtube|reddit|x\.com|twitter|facebook|tiktok|instagram/.test(h) || story.sources.some((x) => x.host === h)) continue; story.sources.push({ outlet: w.title || h, host: h, url }); }
+  console.log(`angle "${q.slice(0, 50)}": +${f.length} chars, ${story.sources.length} sources`);
+}
+story.sources = story.sources.slice(0, kind === 'long' ? 14 : 6);
 
 // ---------- 3. write the script + visuals (style rotates; tragedies never get a playful style) ----------
 const long = kind === 'long';
@@ -81,7 +94,8 @@ RULES
 - Every factual sentence must come from the fact sheet. Keep its certainty: "police say", "reports say", "not confirmed". No guesses, no opinions, no invented numbers or quotes. Neutral on politics: give each side's position in its own words.
 - Spoken like a person, for the ear: short sentences, contractions, plain words. No "not X, but Y" constructions, no dashes, no rhetorical triads, no hype words (shocking, game-changer), no "In a world". Write "AI" as AI. Write numbers the way they are said is NOT needed; use digits and $ normally.
 - Scene 1 is the hook: the single most surprising confirmed fact, said in the first sentence.${long ? `
-- Long-form structure: hook (30 s) -> what happened -> who is involved -> the key numbers -> the timeline -> each side's case -> what is still unknown -> what happens next -> why it matters -> ask viewers 2 or 3 direct questions during the video ("What do you think...? Tell us in the comments") -> closing question. Give a full, balanced analysis using every useful fact.` : ''}
+- Long-form structure: hook (30 s) -> what happened -> who is involved -> the key numbers -> the timeline -> each side's case -> what is still unknown -> what happens next -> why it matters -> ask viewers 2 or 3 direct questions during the video ("What do you think...? Tell us in the comments") -> closing question. Give a full, balanced analysis using every useful fact.
+- Future / 'what are the chances' questions: present 2 to 4 scenarios that NAMED sources describe (who says it, what they say must happen for it). State a likelihood ONLY if a named source gave one, quoted with who said it. Never make up odds. Say clearly what nobody knows yet.` : ''}
 - Last scene is the outro: one question to the viewer, then "Follow for news every hour." (exact).
 - Each scene: "text" = narration (1 to 3 sentences), "src" = outlet name(s) for that scene's facts (empty only for the outro), "vis" = the picture.
 - vis types (choose what explains the sentence; vary them; never 3 of the same type in a row):
@@ -99,15 +113,15 @@ RULES
 Return ONLY JSON:
 {"tone":"...","region":"short place name","title":"YouTube title, under 70 characters, accurate, no clickbait${long ? '' : ', ends with #shorts'}","description_first":"2-3 neutral sentences summarising the confirmed facts","tags":["8 to 12 audience search terms"],"image_queries":["${long ? '4' : '2'} Wikimedia Commons search terms for real photos of the place, people or objects (e.g. 'Seoul skyline', 'Port of Rotterdam')"],"scenes":[{"id":"hook","text":"...","src":"...","vis":{...}}]}`;
 const repair = (t) => JSON.parse(t.replace(/^```(json)?|```$/gm, '').replace(/([{,]\s*)([A-Za-z_][\w]*)\s*:/g, '$1"$2":').replace(/,\s*([}\]])/g, '$1'));
-let out = null;
-for (let k = 0; k < 3 && !out; k++) {
-  const raw = text(await gemini({ contents: [{ role: 'user', parts: [{ text: prompt }] }], generationConfig: { responseMimeType: 'application/json', temperature: 0.6, maxOutputTokens: long ? 30000 : 6000 } }));
+let out = null; let fix = '';
+for (let k = 0; k < (long ? 4 : 3) && !out; k++) {
+  const raw = text(await gemini({ contents: [{ role: 'user', parts: [{ text: prompt + fix }] }], generationConfig: { responseMimeType: 'application/json', temperature: 0.6, maxOutputTokens: long ? 30000 : 6000 } }, 4, long ? (process.env.WRITE_MODEL || 'gemini-3.5-flash') : MODEL));
   try { out = JSON.parse(raw); } catch { try { out = repair(raw); } catch (e) { console.log(`script JSON unreadable (try ${k + 1}): ${e.message}`); } }
   if (out && Array.isArray(out.scenes)) out.scenes = out.scenes.map((x) => ({ ...x, text: String(x.text || x.narration || x.say || '').trim() })).filter((x) => x.text);
   if (out) { const n = out.scenes?.length || 0; const w = (out.scenes || []).map((x) => x.text).join(' ').split(/\s+/).length;
-    if (long ? n < 25 || w < 1100 : n < 5 || n > 8 || w < 75 || w > 160) { console.log(`script off-format (${n} scenes, ${w} words), retrying`); out = null; } }
+    if (long ? n < 25 || w < 1100 : n < 5 || n > 8 || w < 75 || w > 160) { console.log(`script off-format (${n} scenes, ${w} words), retrying`); fix = `\n\nYOUR LAST DRAFT HAD ${n} SCENES AND ${w} WORDS: that is wrong. Keep to the required number of scenes and spoken words.`; out = null; } }
 }
-if (!out) throw new Error('script failed the format gate 3 times');
+if (!out) throw new Error('script failed the format gate');
 
 // ---------- 4. gates ----------
 const norm = (w) => w.toLowerCase().replace(/[^\p{L}\p{N}]/gu, '');
