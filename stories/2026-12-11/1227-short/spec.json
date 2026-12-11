@@ -1,0 +1,146 @@
+{
+ "id": "1227-short",
+ "format": "short",
+ "style": "journalism",
+ "tone": "tragedy",
+ "comp": "studio",
+ "voice": "af_heart",
+ "date": "Dec 11, 2026",
+ "region": "Japan",
+ "title": "Punch the Famous Snow Monkey Dies in Japan #shorts",
+ "story": "Punch, the orphaned monkey in Japan that moved many worldwide, has died",
+ "sources": [
+  "ctvnews.ca: https://www.ctvnews.ca/climate-and-environment/article/punch-the-orphaned-monkey-in-japan-that-moved-many-worldwide-has-died-zoo-officials-say/",
+  "cbsnews.com: https://www.cbsnews.com/news/punch-the-monkey-dies-in-japan-zoo/",
+  "theguardian.com: https://www.theguardian.com/world/2026/dec/11/punch-the-monkey-dies-japan",
+  "abc10.com: https://www.abc10.com/article/syndication/associatedpress/punch-the-orphaned-monkey-in-japan-that-moved-many-worldwide-has-died-zoo-officials-say/616-34aea4a8-291e-4534-b2e2-50ef3b4b64ef",
+  "newsday.com: https://www.newsday.com/news/nation/punch-monkey-japan-dies-d73191",
+  "apnews.com: https://apnews.com/article/punch-monkey-japan-dies-cb1be432c7124d0c083ed882dac0c4c7"
+ ],
+ "image_queries": [
+  "Ichikawa City Zoological and Botanical Gardens",
+  "Japanese macaque snow monkey"
+ ],
+ "footage_queries": [
+  "Japan zoo",
+  "snow monkey Japan",
+  "Tokyo zoo"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "Punch, the globally famous orphaned snow monkey in Japan, has died at 16 months old.",
+   "src": "apnews.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "TRAGIC NEWS",
+    "big": "PUNCH THE MONKEY|HAS DIED",
+    "sub": "Famous snow monkey passes away in Japan",
+    "subAt": "Japan",
+    "photo": "clip-0.mp4",
+    "credit": "Footage: Yoh-Plus, 2021-05-08, CC BY 4.0"
+   }
+  },
+  {
+   "id": "01-photo",
+   "text": "Officials say Punch fell ill and lost his appetite, leading to his death on Friday at the animal hospital.",
+   "src": "ctvnews.ca",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-1.mp4",
+    "caption": "Ichikawa City Zoo animal hospital",
+    "at": "hospital",
+    "credit": "Footage: Tokyo Zoo, 2019-02-16, CC BY 3.0"
+   }
+  },
+  {
+   "id": "02-number",
+   "text": "Veterinarians diagnosed him with a rare intestinal infection and gave him medication, but his heartbeat weakened.",
+   "src": "cbsnews.com",
+   "vis": {
+    "type": "number",
+    "title": "Medical Details",
+    "items": [
+     {
+      "value": "16",
+      "label": "months old"
+     }
+    ]
+   }
+  },
+  {
+   "id": "03-quote",
+   "text": "Ichikawa Mayor Koh Tanaka said that veterinarians did everything they could, but sadly he showed no signs of recovery.",
+   "src": "apnews.com",
+   "vis": {
+    "type": "quote",
+    "quote": "Veterinarians did everything they could",
+    "who": "Mayor Koh Tanaka",
+    "at": "could"
+   }
+  },
+  {
+   "id": "04-photo",
+   "text": "Punch went viral globally after being abandoned by his mother and clinging tightly to an IKEA plush orangutan.",
+   "src": "theguardian.com",
+   "vis": {
+    "type": "photo",
+    "photo": "img-0.jpg",
+    "caption": "Japanese macaque",
+    "at": "orangutan",
+    "credit": "File photo: Lorie Shaull, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "05-list",
+   "text": "The zoo is planning a memorial service to honor the macaque that won hearts around the world.",
+   "src": "newsday.com",
+   "vis": {
+    "type": "list",
+    "title": "Next Steps",
+    "items": [
+     {
+      "label": "Memorial service planned",
+      "at": "memorial"
+     },
+     {
+      "label": "Cause under investigation"
+     }
+    ]
+   }
+  },
+  {
+   "id": "06-outro",
+   "text": "Did you follow Punch's story online? Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "Did you follow Punch's story?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Lorie Shaull, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Japanese_macaque_also_called_snow_monkey_01.jpg",
+   "title": "Japanese macaque also called snow monkey 01.jpg"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "Footage: Yoh-Plus, 2021-05-08, CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Ruffed_Lemur_at_Ikeda_zoo_Japan.mpg",
+   "title": "Ruffed Lemur at Ikeda zoo Japan.mpg"
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "Footage: Tokyo Zoo, 2019-02-16, CC BY 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Fossa%E3%80%90Ueno_zoo_in_Tokyo,_Japan_%E3%80%91.webm",
+   "title": "Fossa【Ueno zoo in Tokyo, Japan 】.webm"
+  }
+ ],
+ "speed": 1.03
+}
