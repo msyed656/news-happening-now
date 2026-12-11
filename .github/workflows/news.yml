@@ -1,0 +1,50 @@
+name: News Happening Now
+# Every hour: the most-covered world story right now -> a Short, published. Every 4 hours: the biggest story -> an
+# 8-10 minute investigation. Style and voice rotate automatically every video (see kit/write.mjs).
+on:
+  schedule:
+    - cron: '7 * * * *'      # Short, every hour
+    - cron: '40 */4 * * *'   # long-form, every 4 hours
+  workflow_dispatch:
+    inputs:
+      kind: { description: 'short or long', default: 'short' }
+      upload: { description: 'upload to YouTube (yes/no)', default: 'yes' }
+permissions:
+  contents: write
+concurrency:
+  group: news-${{ github.event.schedule == '40 */4 * * *' && 'long' || 'short' }}
+  cancel-in-progress: false
+jobs:
+  make:
+    runs-on: ubuntu-latest
+    timeout-minutes: 330
+    env:
+      KIND: ${{ github.event.schedule == '40 */4 * * *' && 'long' || inputs.kind || 'short' }}
+      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      AZURE_SPEECH_KEY: ${{ secrets.AZURE_SPEECH_KEY }}
+      AZURE_SPEECH_REGION: ${{ secrets.AZURE_SPEECH_REGION }}
+      YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+      YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+      YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 24, cache: npm }
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-noto-color-emoji > /dev/null && pip install -q numpy
+      - uses: actions/cache@v4
+        with: { path: .cache, key: models-kokoro-v1 }
+      - run: npm ci --no-audit --no-fund
+      - name: Make the video
+        run: bash tools/run.sh "$KIND" ${{ inputs.upload == 'no' && '--no-upload' || '' }}
+      - name: Keep the video (14 days)
+        if: always()
+        uses: actions/upload-artifact@v4
+        with: { name: video-${{ github.run_id }}, path: 'stories/**/final.mp4', retention-days: 14, if-no-files-found: ignore }
+      - name: Save the story record (script, sources, YouTube link) + rotation state
+        if: always()
+        run: |
+          git config user.name "news-bot"; git config user.email "news-bot@users.noreply.github.com"
+          git add data stories || true
+          git diff --cached --quiet || (git commit -qm "story: $(cat .last-story 2>/dev/null || echo failed run)" && git pull -q --rebase && git push -q)

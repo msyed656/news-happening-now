@@ -1,0 +1,143 @@
+// Story desk: finds what is trending in WORLD news right now, researches it with Google Search grounding, and writes
+// spec.json + package.json for one video. Facts come only from the sources found; 2+ independent outlets or no video.
+// usage: node kit/write.mjs <short|long> <outDir>   env: GEMINI_API_KEY [GEMINI_MODEL]   state: data/state.json
+import fs from 'node:fs'; import path from 'node:path';
+const [kind = 'short', OUT] = process.argv.slice(2);
+// optional TOPIC (regex), e.g. TOPIC='Gaza|West Bank|Palestin': only stories about it, from its own Google News search
+const TOPIC = process.env.TOPIC ? new RegExp(process.env.TOPIC, 'i') : null;
+const KEY = process.env.GEMINI_API_KEY; if (!KEY) throw new Error('GEMINI_API_KEY not set');
+const MODEL = process.env.GEMINI_MODEL || 'gemini-3.5-flash-lite';
+const ROOT = path.resolve(import.meta.dirname, '..'); const STATE = path.join(ROOT, 'data', 'state.json');
+const state = fs.existsSync(STATE) ? JSON.parse(fs.readFileSync(STATE, 'utf8')) : { covered: [], styleIdx: -1, voice: 'brian', log: [] };
+const STYLES = ['journalism', 'poster', 'editorial', 'collage', 'sketch'];
+const UA = { 'User-Agent': 'Mozilla/5.0 (compatible; NewsHappeningNowBot/1.0)' };
+
+// ---------- 1. what is trending: Google News world + top stories, ranked by how many outlets carry the story ----------
+const dec = (s) => s.replace(/<!\[CDATA\[|\]\]>/g, '').replace(/&amp;/g, '&').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&quot;/g, '"').replace(/&#39;/g, "'").replace(/&nbsp;/g, ' ');
+async function feed(u) {
+  const x = await (await fetch(u, { headers: UA })).text();
+  return [...x.matchAll(/<item>([\s\S]*?)<\/item>/g)].map(([, it]) => {
+    const g = (t) => dec((it.match(new RegExp(`<${t}[^>]*>([\\s\\S]*?)</${t}>`)) || [])[1] || '');
+    const desc = g('description'); const outlets = [...desc.matchAll(/<font[^>]*>([^<]+)<\/font>/g)].map((m) => m[1].trim());
+    return { title: g('title').replace(/\s+-\s+[^-]+$/, ''), outlet: g('source'), outlets: [...new Set([g('source'), ...outlets].filter(Boolean))], date: g('pubDate') };
+  });
+}
+const words = (s) => new Set(s.toLowerCase().replace(/[^a-z0-9 ]/g, ' ').split(/\s+/).filter((w) => w.length > 3));
+const similar = (a, b) => { const A = words(a), B = words(b); let n = 0; for (const w of A) if (B.has(w)) n++; return n / Math.max(1, Math.min(A.size, B.size)); };
+const items = [
+  ...(await feed('https://news.google.com/rss/headlines/section/topic/WORLD?hl=en-US&gl=US&ceid=US:en')).map((x, i) => ({ ...x, rank: i })),
+  ...(await feed('https://news.google.com/rss?hl=en-US&gl=US&ceid=US:en')).map((x, i) => ({ ...x, rank: i + 0.5 })),
+  ...(TOPIC ? (await feed(`https://news.google.com/rss/search?q=${encodeURIComponent(process.env.TOPIC.split('|').map((w) => `"${w.replace(/[^\w ]/g, '')}"`).join(' OR ') + ' when:1d')}&hl=en-US&gl=US&ceid=US:en`)).map((x, i) => ({ ...x, rank: i * 0.3 })) : []),
+].filter((x) => Date.now() - Date.parse(x.date) < 36 * 3600e3 && (!TOPIC || TOPIC.test(x.title)));
+const recent = state.covered.slice(-60).map((c) => c.title);
+const seen = []; const cands = [];
+for (const it of items) { if (seen.some((s) => similar(s, it.title) > 0.5)) continue; seen.push(it.title); if (recent.some((r) => similar(r, it.title) > 0.45)) continue; cands.push({ ...it, score: it.outlets.length * 3 - it.rank }); }
+cands.sort((a, b) => b.score - a.score);
+if (!cands.length) throw new Error('no new trending world story found');
+console.log('top candidates:\n' + cands.slice(0, 6).map((c) => `  ${c.score.toFixed(1)}  ${c.title} (${c.outlets.slice(0, 4).join(', ')})`).join('\n'));
+
+// ---------- Gemini helpers ----------
+async function gemini(body, tries = 4) {
+  for (let i = 0; i < tries; i++) {
+    const r = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${MODEL}:generateContent`, { method: 'POST', headers: { 'Content-Type': 'application/json', 'x-goog-api-key': KEY }, body: JSON.stringify(body) });
+    const j = await r.json(); if (r.ok) return j;
+    if (r.status === 429 || r.status >= 500) { await new Promise((s) => setTimeout(s, 8000 * (i + 1))); continue; }
+    throw new Error(`Gemini ${r.status}: ${j.error?.message}`);
+  }
+  throw new Error('Gemini kept failing');
+}
+const text = (j) => (j.candidates?.[0]?.content?.parts || []).map((p) => p.text || '').join('');
+const host = (u) => { try { return new URL(u).hostname.replace(/^www\./, ''); } catch { return ''; } };
+async function realUrl(u) { try { const r = await fetch(u, { method: 'HEAD', redirect: 'manual', headers: UA }); return r.headers.get('location') || u; } catch { return u; } }
+
+// ---------- 2. research the top candidate that 2+ independent outlets confirm ----------
+const today = new Date().toISOString().slice(0, 10);
+let story = null;
+for (const c of cands.slice(0, 5)) {
+  const j = await gemini({ contents: [{ role: 'user', parts: [{ text: `Today is ${today}. Research this news story using Google Search: "${c.title}".
+Report ONLY what news outlets have published in the last 48 hours. Write a plain fact sheet: what happened, who, where, when, key numbers, what officials said (short exact quotes with who said them), what is confirmed vs not yet confirmed, what happens next, and brief background. Name the outlet for every fact. If outlets disagree, say so. Do not add anything you did not find.` }] }], tools: [{ google_search: {} }] });
+  const facts = text(j); const chunks = j.candidates?.[0]?.groundingMetadata?.groundingChunks || [];
+  const srcs = []; for (const ch of chunks) { const w = ch.web; if (!w?.uri) continue; const url = await realUrl(w.uri); const h = host(url) || w.title; if (srcs.some((s) => s.host === h)) continue; srcs.push({ outlet: w.title || h, host: h, url }); }
+  const indep = srcs.filter((s) => !/wikipedia|youtube|reddit|x\.com|twitter|facebook|tiktok|instagram/.test(s.host));
+  console.log(`research "${c.title}": ${indep.length} independent sources`);
+  if (indep.length >= 2 && facts.length > 600) { story = { ...c, facts, sources: indep.slice(0, 6) }; break; }
+}
+if (!story) throw new Error('no candidate had 2+ independent sources; nothing made');
+
+// ---------- 3. write the script + visuals (style rotates; tragedies never get a playful style) ----------
+const long = kind === 'long';
+const prompt = `You write for "News Happening Now", a neutral, fact-checked world news channel on YouTube. Write ONE ${long ? 'long-form investigative video (8 to 10 minutes, 1300 to 1550 spoken words, 40 to 60 scenes, landscape 16:9)' : 'YouTube Short (35 to 50 seconds, 95 to 135 spoken words, exactly 6 or 7 scenes, vertical 9:16)'} about this story.
+
+STORY: ${story.title}
+FACT SHEET (the ONLY facts you may use):
+${story.facts}
+
+SOURCES (cite by outlet name): ${story.sources.map((s) => s.outlet).join('; ')}
+
+RULES
+- Every factual sentence must come from the fact sheet. Keep its certainty: "police say", "reports say", "not confirmed". No guesses, no opinions, no invented numbers or quotes. Neutral on politics: give each side's position in its own words.
+- Spoken like a person, for the ear: short sentences, contractions, plain words. No "not X, but Y" constructions, no dashes, no rhetorical triads, no hype words (shocking, game-changer), no "In a world". Write "AI" as AI. Write numbers the way they are said is NOT needed; use digits and $ normally.
+- Scene 1 is the hook: the single most surprising confirmed fact, said in the first sentence.${long ? `
+- Long-form structure: hook (30 s) -> what happened -> who is involved -> the key numbers -> the timeline -> each side's case -> what is still unknown -> what happens next -> why it matters -> ask viewers 2 or 3 direct questions during the video ("What do you think...? Tell us in the comments") -> closing question. Give a full, balanced analysis using every useful fact.` : ''}
+- Last scene is the outro: one question to the viewer, then "Follow for news every hour." (exact).
+- Each scene: "text" = narration (1 to 3 sentences), "src" = outlet name(s) for that scene's facts (empty only for the outro), "vis" = the picture.
+- vis types (choose what explains the sentence; vary them; never 3 of the same type in a row):
+  {"type":"headline","kicker":"2-3 WORDS","big":"2-5 punchy words, use | to break lines","sub":"short line","subAt":"word from text","photo":"auto"}
+  {"type":"number","title":"short label","items":[{"value":"$14.5B or 17 or 3,000","label":"what it counts","at":"word in the text where the number is said"}]}  (1 to 3 items; value must appear in the fact sheet)
+  {"type":"map","title":"short","places":[{"name":"COUNTRY name in English","label":"short label","at":"word in text"}]}  (countries only, 1 to 5)
+  {"type":"quote","quote":"exact quote from the fact sheet, under 25 words","who":"name, role","at":"word in text"}
+  {"type":"list","title":"short","items":[{"label":"under 6 words","at":"word in text"}]}  (2 to 5 items)
+  {"type":"versus","left":{"label":"side A","value":"their position, under 6 words","at":"word"},"right":{"label":"side B","value":"...","at":"word"}}
+  {"type":"photo","photo":"auto","caption":"2-6 words","at":"word"}
+  {"type":"outro","q":"the question (under 8 words)","cta":"Follow for news every hour"}
+  Every "at" must be ONE word copied exactly from that scene's text. Use "photo":"auto" on at most ${long ? '12' : '3'} scenes.
+- tone: "tragedy" if people died or were hurt, a disaster, war casualties or crime victims; "conflict" for war/politics without casualties; "history" if it is mainly about the past; "science" for science/space/health discoveries; "light" for odd/fun stories; else "serious".
+
+Return ONLY JSON:
+{"tone":"...","region":"short place name","title":"YouTube title, under 70 characters, accurate, no clickbait${long ? '' : ', ends with #shorts'}","description_first":"2-3 neutral sentences summarising the confirmed facts","tags":["8 to 12 audience search terms"],"image_queries":["${long ? '4' : '2'} Wikimedia Commons search terms for real photos of the place, people or objects (e.g. 'Seoul skyline', 'Port of Rotterdam')"],"scenes":[{"id":"hook","text":"...","src":"...","vis":{...}}]}`;
+const repair = (t) => JSON.parse(t.replace(/^```(json)?|```$/gm, '').replace(/([{,]\s*)([A-Za-z_][\w]*)\s*:/g, '$1"$2":').replace(/,\s*([}\]])/g, '$1'));
+let out = null;
+for (let k = 0; k < 3 && !out; k++) {
+  const raw = text(await gemini({ contents: [{ role: 'user', parts: [{ text: prompt }] }], generationConfig: { responseMimeType: 'application/json', temperature: 0.6, maxOutputTokens: long ? 30000 : 6000 } }));
+  try { out = JSON.parse(raw); } catch { try { out = repair(raw); } catch (e) { console.log(`script JSON unreadable (try ${k + 1}): ${e.message}`); } }
+  if (out) { const n = out.scenes?.length || 0; const w = (out.scenes || []).map((x) => x.text).join(' ').split(/\s+/).length;
+    if (long ? n < 25 || w < 1100 : n < 5 || n > 8 || w < 75 || w > 160) { console.log(`script off-format (${n} scenes, ${w} words), retrying`); out = null; } }
+}
+if (!out) throw new Error('script failed the format gate 3 times');
+
+// ---------- 4. gates ----------
+const norm = (w) => w.toLowerCase().replace(/[^\p{L}\p{N}]/gu, '');
+const n = out.scenes?.length || 0; const spoken = out.scenes.map((s) => s.text).join(' ').split(/\s+/).length;
+if (long ? n < 25 : n < 5 || n > 8) throw new Error(`bad scene count ${n}`);
+if (long ? spoken < 1100 : spoken < 80 || spoken > 160) throw new Error(`bad length ${spoken} words`);
+const factsN = story.facts.replace(/,/g, '');
+out.scenes.forEach((s, i) => {
+  s.id = `${String(i).padStart(2, '0')}-${(s.vis?.type || 'x')}`;
+  const ws = new Set(s.text.split(/\s+/).map(norm)); const fix = (o) => { if (o && o.at && !ws.has(norm(o.at))) delete o.at; };
+  const v = s.vis || (s.vis = { type: 'headline', big: s.text.split(' ').slice(0, 4).join(' ') }); fix(v); (v.items || []).forEach(fix); (v.places || []).forEach(fix); fix(v.left); fix(v.right);
+  if (v.type === 'number') v.items = (v.items || [v]).filter((it) => { const d = String(it.value).replace(/[^\d.]/g, ''); return d && factsN.includes(d.replace(/\.0+$/, '')); });
+  if (v.type === 'number' && !v.items.length) s.vis = { type: 'headline', big: s.text.split(' ').slice(0, 4).join(' '), photo: 'auto' };
+  if (v.type === 'quote' && !story.facts.includes(String(v.quote).slice(0, 25))) s.vis = { type: 'headline', big: v.who || 'What they said', sub: '', photo: 'auto' };
+  if (i < n - 1 && !s.src) s.src = story.sources[0].outlet;
+});
+// STYLE: the bang-motion style that best fits THIS story (operator: journalism = serious news, collage = weird/science/fun,
+// poster = big numbers, sketch = history, editorial = calm explainers), and never the same style as the previous video.
+// Tragedies and conflicts only ever get journalism or editorial.
+const nums = out.scenes.filter((s) => s.vis?.type === 'number').length;
+const fit = ['tragedy', 'conflict'].includes(out.tone) ? ['journalism', 'editorial']
+  : out.tone === 'history' ? ['sketch', 'editorial', 'journalism']
+  : ['science', 'light'].includes(out.tone) ? ['collage', 'poster', 'editorial']
+  : nums >= 2 ? ['poster', 'editorial', 'journalism'] : ['journalism', 'editorial', 'poster'];
+const style = fit.find((x) => x !== state.lastStyle) || fit[0]; const si = STYLES.indexOf(style);
+const voice = state.voice === 'brian' ? 'female' : 'brian';
+
+// ---------- 5. write the story folder ----------
+const date = new Date().toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric', timeZone: 'UTC' });
+const spec = { id: path.basename(OUT), format: long ? 'long' : 'short', style, tone: out.tone, comp: 'studio', voice: voice === 'female' ? 'af_heart' : 'ms:en-US-BrianNeural', date, region: out.region, title: out.title, story: story.title,
+  sources: story.sources.map((s) => `${s.outlet}: ${s.url}`), image_queries: out.image_queries, scenes: out.scenes };
+fs.mkdirSync(OUT, { recursive: true });
+fs.writeFileSync(`${OUT}/spec.json`, JSON.stringify(spec, null, 1));
+fs.writeFileSync(`${OUT}/research.md`, `# ${story.title}\n\n${story.facts}\n\n## Sources\n${story.sources.map((s) => `- ${s.outlet}: ${s.url}`).join('\n')}\n`);
+fs.writeFileSync(`${OUT}/package.json`, JSON.stringify({ title: out.title.slice(0, 100), description_first: out.description_first, tags: out.tags, category: '25' }, null, 1));
+fs.writeFileSync(`${OUT}/rotation.json`, JSON.stringify({ styleIdx: si, style, voice, story: story.title }));
+console.log(`wrote ${OUT}: "${out.title}" style=${style} voice=${voice} tone=${out.tone} scenes=${n} words=${spoken}`);

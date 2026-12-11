@@ -1,0 +1,34 @@
+# News Now narration with Microsoft neural voice (operator 10 Dec picked voice 6 = en-US-GuyNeural).
+# PRODUCTION = Azure Speech (free F0 tier, 0.5M chars/month) when AZURE_SPEECH_KEY + AZURE_SPEECH_REGION are set.
+# Without them it falls back to edge-tts (Edge read-aloud) and marks the audio PREVIEW ONLY: never upload that.
+# usage: python newsnow/kit/tts_ms.py <storyDir>   writes vo/scene-N.wav, vo/timing.json, vo/engine.txt (same shape as tts.ts)
+import asyncio, json, os, subprocess, sys, urllib.request
+from xml.sax.saxutils import escape
+d = sys.argv[1]; spec = json.load(open(f'{d}/spec.json', encoding='utf-8')); os.makedirs(f'{d}/vo', exist_ok=True)
+voice = spec.get('ms_voice', 'en-US-GuyNeural'); rate = spec.get('ms_rate', '+6%'); pitch = spec.get('ms_pitch', '+0Hz'); vol = spec.get('ms_volume', '+0%'); style = spec.get('ms_style')
+key, region = os.environ.get('AZURE_SPEECH_KEY'), os.environ.get('AZURE_SPEECH_REGION')
+engine = 'azure' if key and region else 'edge-preview'
+def azure(text, mp3):
+    body = f"<prosody rate='{rate}' pitch='{pitch}' volume='{vol}'>{escape(text)}</prosody>"
+    if style: body = f"<mstts:express-as style='{style}'>{body}</mstts:express-as>"
+    ssml = f"<speak version='1.0' xmlns='http://www.w3.org/2001/10/synthesis' xmlns:mstts='https://www.w3.org/2001/mstts' xml:lang='en-US'><voice name='{voice}'>{body}</voice></speak>"
+    req = urllib.request.Request(f'https://{region}.tts.speech.microsoft.com/cognitiveservices/v1', data=ssml.encode(), method='POST',
+        headers={'Ocp-Apim-Subscription-Key': key, 'Content-Type': 'application/ssml+xml', 'X-Microsoft-OutputFormat': 'audio-24khz-160kbitrate-mono-mp3', 'User-Agent': 'newsnow-tts'})
+    open(mp3, 'wb').write(urllib.request.urlopen(req).read())
+async def edge(text, mp3):
+    import edge_tts
+    for n in range(5):  # the preview service drops connections now and then
+        try: return await edge_tts.Communicate(text, voice, rate=rate, pitch=pitch, volume=vol).save(mp3)
+        except Exception as e:
+            if n == 4: raise
+            print('retry', n + 1, type(e).__name__); await asyncio.sleep(4 * (n + 1))
+out = []
+for i, s in enumerate(spec['scenes']):
+    t = s.get('say') or s['text']; mp3 = f'{d}/vo/scene-{i}.mp3'; wav = f'{d}/vo/scene-{i}.wav'
+    azure(t, mp3) if engine == 'azure' else asyncio.run(edge(t, mp3))
+    # trim leading/trailing silence like the Kokoro path
+    subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-i', mp3, '-af', 'silenceremove=start_periods=1:start_threshold=-45dB,areverse,silenceremove=start_periods=1:start_threshold=-45dB,areverse', '-ar', '24000', '-ac', '1', wav] if not spec.get('ms_punch') else ['ffmpeg', '-y', '-loglevel', 'error', '-i', mp3, '-af', 'silenceremove=start_periods=1:start_threshold=-45dB,areverse,silenceremove=start_periods=1:start_threshold=-45dB,areverse,highpass=f=80,equalizer=f=3000:t=q:w=1.4:g=2,acompressor=threshold=-20dB:ratio=3:attack=8:release=120:makeup=3,alimiter=limit=0.97', '-ar', '24000', '-ac', '1', wav] if spec.get('ms_punch') == 'soft' else ['ffmpeg', '-y', '-loglevel', 'error', '-i', mp3, '-af', 'silenceremove=start_periods=1:start_threshold=-45dB,areverse,silenceremove=start_periods=1:start_threshold=-45dB,areverse,highpass=f=90,equalizer=f=2800:t=q:w=1.2:g=4,equalizer=f=5500:t=q:w=1.5:g=2,acompressor=threshold=-24dB:ratio=6:attack=3:release=80:makeup=6,alimiter=limit=0.97', '-ar', '24000', '-ac', '1', wav], check=True)
+    dur = float(subprocess.run(['ffprobe', '-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', wav], capture_output=True, text=True).stdout)
+    os.remove(mp3); out.append({'i': i, 'file': wav, 'dur': round(dur, 3), 'sentences': [{'index': 0, 'text': t, 'start': 0, 'end': round(dur, 3)}]})
+    print(i, round(dur, 3), t[:50])
+json.dump(out, open(f'{d}/vo/timing.json', 'w'), indent=1); open(f'{d}/vo/engine.txt', 'w').write(engine + '\n'); print('engine', engine)

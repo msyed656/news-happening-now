@@ -1,0 +1,18 @@
+{
+ "name": "news-happening-now",
+ "private": true,
+ "type": "module",
+ "description": "News Happening Now: automated, sourced world-news Shorts and long-form videos, made in code at $0.",
+ "scripts": { "short": "bash tools/run.sh short", "long": "bash tools/run.sh long" },
+ "dependencies": {
+  "@huggingface/transformers": "3.8.1",
+  "@remotion/bundler": "4.0.527",
+  "@remotion/renderer": "4.0.527",
+  "d3-geo": "2.0.2",
+  "kokoro-js": "1.2.1",
+  "phonemizer": "1.2.1",
+  "react": "19.3.0",
+  "react-dom": "19.3.0",
+  "remotion": "4.0.527"
+ }
+}

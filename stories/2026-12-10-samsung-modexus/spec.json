@@ -1,0 +1,36 @@
+{
+ "id": "s-samsung-modexus",
+ "kind": "short",
+ "style": "poster-colorblock",
+ "title": "Samsung's Biggest Deal Ever: $14.5B for an AI Cooling Company #shorts",
+ "date": "Dec. 10, 2026",
+ "region": "Business",
+ "voice": "ms:en-US-BrianNeural", "ms_voice": "en-US-BrianNeural", "ms_rate": "+12%", "ms_pitch": "+5Hz", "ms_volume": "+8%", "ms_punch": "soft",
+ "sources": [
+  "Modexus Solutions & Samsung press release, SEC Form 8-K Ex. 99.1, 8 Dec 2026: https://www.sec.gov/Archives/edgar/data/67347/000110465926135799/tm2631533d1_ex99-1.htm",
+  "Money Today (mt.co.kr), 9 Dec 2026: https://www.mt.co.kr/en/industry/2026/12/09/2026120908024285460",
+  "Herald Business, Dec 2026: https://mbiz.heraldcorp.com/article/10963294",
+  "Bloomberg Government, Dec 2026: https://news.bgov.com/esg/samsung-is-said-to-near-15-billion-deal-for-modexus-solutions",
+  "Photo: \"Rear of rack at NERSC data center - closeup\" by Derrick Coetzee, Wikimedia Commons, CC0"
+ ],
+ "scenes": [
+  { "id": "hook", "text": "Samsung just made the biggest purchase in its history.",
+    "src": "SEC filing, Dec. 8 · Money Today · Herald",
+    "vis": { "type": "poster", "kind": "hook", "hits": [["big", "biggest", "thud"], ["hist", "history", "stamp"]] } },
+  { "id": "deal", "text": "It's paying $14.5 billion, in cash, for Modexus Solutions, a company from Racine, Wisconsin.",
+    "src": "Modexus & Samsung release, SEC filing, Dec. 8",
+    "vis": { "type": "poster", "kind": "deal", "hits": [["num", "$14.5", "thud"], ["cash", "cash,", "stamp"], ["name", "Modexus", "pop"], ["pin", "Racine,", "pop"]] } },
+  { "id": "why", "text": "Modexus makes the cooling systems that keep AI data centers from overheating.",
+    "src": "SEC filing, Dec. 8 · Photo: D. Coetzee, CC0",
+    "vis": { "type": "poster", "kind": "why", "hits": [["cool", "cooling", "whoosh"], ["dc", "data", "pop"], ["heat", "overheating.", "hit"]] } },
+  { "id": "record", "text": "That's way bigger than Samsung's $8 billion Harman deal back in 2016.",
+    "src": "Money Today · Herald Business",
+    "vis": { "type": "poster", "kind": "record", "hits": [["a", "$8", "pop"], ["b", "bigger", "thud"]] } },
+  { "id": "pending", "text": "It's not done yet. Regulators have to sign off, including a U.S. national security review. It's expected to close in mid-2027.",
+    "src": "SEC filing, Dec. 8 (HSR + CFIUS review)",
+    "vis": { "type": "poster", "kind": "pending", "hits": [["stamp", "yet.", "stamp"], ["c1", "Regulators", "pop"], ["c2", "security", "pop"], ["date", "mid-2027.", "thud"]] } },
+  { "id": "outro", "text": "Smart buy, or way too much? Tell us in the comments, and follow for more.",
+    "src": "News Happening Now",
+    "vis": { "type": "outro" } }
+ ]
+}
