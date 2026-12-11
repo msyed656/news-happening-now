@@ -1,0 +1,136 @@
+{
+ "id": "1507-short",
+ "format": "short",
+ "style": "journalism",
+ "tone": "serious",
+ "comp": "studio",
+ "voice": "ms:en-US-BrianNeural",
+ "date": "Dec 11, 2026",
+ "region": "London",
+ "title": "Passport Data Breach Exposes Public Figures #shorts",
+ "story": "Harry and Meghan among millions whose passport data may have been breached",
+ "sources": [
+  "cbsnews.com: https://www.cbsnews.com/news/passport-hack-harry-world-leaders-nigeria/",
+  "newsweek.com: https://www.newsweek.com/entertainment/celebrity-news/prince-harry-meghan-bill-gates-passports-appear-to-be-exposed-in-hack-12815828",
+  "cnn.com: https://www.cnn.com/2026/12/11/world/harry-meghan-passports-cyber-security-intl-hnk",
+  "cbc.ca: https://www.cbc.ca/news/world/nigeria-immigration-agency-hack-9.7457056",
+  "forbesmiddleeast.com: https://forbesmiddleeast.com/innovation/cybersecurity/bill-gates-sam-altman-and-prince-harry-among-millions-with-passport-data-exposed-by-security-flaws",
+  "theguardian.com: https://www.theguardian.com/world/2026/dec/11/uk-urgently-investigating-claims-passport-details-royals-world-leaders-exposed"
+ ],
+ "image_queries": [
+  "UK Home Office London",
+  "Black Hat conference"
+ ],
+ "footage_queries": [
+  "London government building",
+  "cyber security server",
+  "passport control immigration"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "Prince Harry and Meghan are among individuals whose passport data was allegedly exposed online.",
+   "src": "cnn.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "SECURITY ALERT",
+    "big": "Passport Data | Breached Online",
+    "sub": "Millions of records exposed",
+    "subAt": "millions",
+    "photo": "img-0.jpg",
+    "credit": "File photo: Lewis Clarke, CC BY-SA 2.0"
+   }
+  },
+  {
+   "id": "01-map",
+   "text": "Researcher Eaton Zveare published passport images after exploiting security flaws in border control systems across six countries.",
+   "src": "theguardian.com",
+   "vis": {
+    "type": "map",
+    "title": "Impacted Nations",
+    "places": [
+     {
+      "name": "Nigeria",
+      "label": "Breached",
+      "at": "countries"
+     },
+     {
+      "name": "Zambia",
+      "label": "Breached",
+      "at": "countries"
+     }
+    ]
+   }
+  },
+  {
+   "id": "02-list",
+   "text": "Other prominent figures whose data was exposed include Bill Gates, Sam Altman, and French President Emmanuel Macron.",
+   "src": "newsweek.com",
+   "vis": {
+    "type": "list",
+    "title": "Exposed Figures",
+    "items": [
+     {
+      "label": "Bill Gates",
+      "at": "Gates"
+     },
+     {
+      "label": "Sam Altman",
+      "at": "Altman"
+     },
+     {
+      "label": "Emmanuel Macron",
+      "at": "Macron"
+     }
+    ]
+   }
+  },
+  {
+   "id": "03-quote",
+   "text": "The UK government says it is urgently investigating the potential breach of British nationals data from international databases.",
+   "src": "cnn.com",
+   "vis": {
+    "type": "quote",
+    "quote": "We are urgently investigating a potential breach of British nationals' data.",
+    "who": "UK Government Spokesperson",
+    "at": "investigating"
+   }
+  },
+  {
+   "id": "04-photo",
+   "text": "Newsweek reported it has not independently verified the authenticity of the leaked passport images posted online.",
+   "src": "newsweek.com",
+   "vis": {
+    "type": "photo",
+    "photo": "img-0.jpg",
+    "caption": "Verification pending on leaked images",
+    "at": "verified",
+    "credit": "File photo: Lewis Clarke, CC BY-SA 2.0"
+   }
+  },
+  {
+   "id": "05-outro",
+   "text": "Are you concerned about online passport security? Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "Are you concerned about online passport security?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Lewis Clarke, CC BY-SA 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:London_,_Westminster_-_Home_Office_-_geograph.org.uk_-_5058745.jpg",
+   "title": "London , Westminster - Home Office - geograph.org.uk - 5058745.jpg"
+  }
+ ],
+ "clips": [],
+ "ms_voice": "en-US-BrianNeural",
+ "ms_rate": "+12%",
+ "ms_pitch": "+5Hz",
+ "ms_volume": "+8%",
+ "ms_punch": "soft"
+}
