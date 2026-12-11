@@ -2,7 +2,7 @@
 # PRODUCTION = Azure Speech (free F0 tier, 0.5M chars/month) when AZURE_SPEECH_KEY + AZURE_SPEECH_REGION are set.
 # Without them it falls back to edge-tts (Edge read-aloud) and marks the audio PREVIEW ONLY: never upload that.
 # usage: python newsnow/kit/tts_ms.py <storyDir>   writes vo/scene-N.wav, vo/timing.json, vo/engine.txt (same shape as tts.ts)
-import asyncio, json, os, subprocess, sys, urllib.request
+import asyncio, json, os, subprocess, sys, time, urllib.error, urllib.request
 from xml.sax.saxutils import escape
 d = sys.argv[1]; spec = json.load(open(f'{d}/spec.json', encoding='utf-8')); os.makedirs(f'{d}/vo', exist_ok=True)
 voice = spec.get('ms_voice', 'en-US-GuyNeural'); rate = spec.get('ms_rate', '+6%'); pitch = spec.get('ms_pitch', '+0Hz'); vol = spec.get('ms_volume', '+0%'); style = spec.get('ms_style')
@@ -15,7 +15,6 @@ def azure(text, mp3):
     req = urllib.request.Request(f'https://{region}.tts.speech.microsoft.com/cognitiveservices/v1', data=ssml.encode(), method='POST',
         headers={'Ocp-Apim-Subscription-Key': key, 'Content-Type': 'application/ssml+xml', 'X-Microsoft-OutputFormat': 'audio-24khz-160kbitrate-mono-mp3', 'User-Agent': 'newsnow-tts'})
     # Azure F0 allows ~20 requests a minute; a 48-scene long-form bursts past that (HTTP 429, 11 Dec): wait and retry
-    import time, urllib.error
     for n in range(8):
         try: return open(mp3, 'wb').write(urllib.request.urlopen(req).read())
         except urllib.error.HTTPError as e:
