@@ -108,7 +108,8 @@ RULES
   {"type":"photo","photo":"auto","caption":"2-6 words","at":"word"}
   {"type":"outro","q":"the question (under 8 words)","cta":"Follow for news every hour"}
   Every "at" must be ONE word copied exactly from that scene's text. Use "photo":"auto" on at most ${long ? 'every scene except map and outro scenes' : '3 scenes'}.${long ? `
-- PICTURES (long-form): show the person or thing each scene talks about. On EVERY headline, photo, quote, number, list and versus scene add "photo":"auto" and "see":"the Wikimedia Commons search term for exactly that person, place, organisation or object", e.g. "Benjamin Netanyahu", "Kfar Aza", "UNRWA", "Rafah crossing", "Gaza Strip rubble". For a quote, "see" is the speaker's full name. For a number, the place or thing being counted. Use full proper names, never generic words like "politician" or "war".` : ''}
+- PICTURES (long-form): show the person or thing each scene talks about. On EVERY headline, photo, quote, number, list and versus scene add "photo":"auto" and "see":"the Wikimedia Commons search term for exactly that person, place, organisation or object", e.g. "Benjamin Netanyahu", "Kfar Aza", "UNRWA", "Rafah crossing", "Gaza Strip rubble". For a quote, "see" is the speaker's full name. For a number, the place or thing being counted. Use full proper names, never generic words like "politician" or "war".` : `
+- PICTURES (Short): when a scene names a person, place or organisation, show them: use a headline or photo scene with "photo":"auto" and "see":"their full proper name" (e.g. "Benjamin Netanyahu"). Do not put the named person in a quote scene unless a headline or photo scene also shows them.`}
 - tone: "tragedy" if people died or were hurt, a disaster, war casualties or crime victims; "conflict" for war/politics without casualties; "history" if it is mainly about the past; "science" for science/space/health discoveries; "light" for odd/fun stories; else "serious".
 
 Return ONLY JSON:
