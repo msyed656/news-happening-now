@@ -16,7 +16,8 @@ const api = async (u, o = {}) => { const r = await fetch(`https://www.googleapis
 const ch = await api('channels?part=id,contentDetails&mine=true'); if (ch.items?.[0]?.id !== CHANNEL) throw new Error('token is not for News Happening Now');
 const up = ch.items[0].contentDetails.relatedPlaylists.uploads;
 const recent = await api(`playlistItems?part=snippet&maxResults=50&playlistId=${up}`);
-if (recent.items.some((x) => x.snippet.title === pkg.title)) throw new Error('a video with this title is already on the channel');
+// REPLACES=<videoId>: a new version of that (unpublished) video may reuse its title
+if (recent.items.some((x) => x.snippet.title === pkg.title && x.snippet.resourceId?.videoId !== process.env.REPLACES)) throw new Error('a video with this title is already on the channel');
 const file = fs.existsSync(`${D}/final.mp4`) ? `${D}/final.mp4` : (() => { throw new Error('no final.mp4'); })();
 const meta = { snippet: { title: pkg.title, description: pkg.description, tags: pkg.tags, categoryId: pkg.category || '25', defaultLanguage: 'en', defaultAudioLanguage: 'en' }, status: publishAt ? { privacyStatus: 'private', publishAt, selfDeclaredMadeForKids: false } : { privacyStatus: vis, selfDeclaredMadeForKids: false } };
 const size = fs.statSync(file).size;

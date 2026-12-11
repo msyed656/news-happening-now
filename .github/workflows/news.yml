@@ -11,6 +11,7 @@ on:
       upload: { description: 'upload to YouTube (yes/no)', default: 'yes' }
       story: { description: 'already-written story folder to render (stories/queue/...)', default: '' }
       publish_at: { description: 'schedule time, ISO (optional)', default: '' }
+      replaces: { description: 'video id this upload replaces (optional)', default: '' }
 permissions:
   contents: write
 concurrency:
@@ -28,6 +29,7 @@ jobs:
       YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
       YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
       YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+      REPLACES: ${{ inputs.replaces }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
