@@ -1,0 +1,137 @@
+{
+ "id": "1407-short",
+ "format": "short",
+ "style": "collage",
+ "tone": "light",
+ "comp": "studio",
+ "voice": "af_heart",
+ "date": "Dec 11, 2026",
+ "region": "Japan",
+ "title": "Viral Monkey Punch Dies in Japan #shorts",
+ "story": "Punch the monkey, who won hearts for bonding with cuddly toy, dies in Japan",
+ "sources": [
+  "theguardian.com: https://www.theguardian.com/world/2026/dec/11/punch-the-monkey-dies-japan",
+  "newsweek.com: https://www.newsweek.com/punch-the-monkey-who-went-viral-with-stuffed-toy-best-friend-dies-12815477",
+  "click2houston.com: https://www.click2houston.com/news/world/2026/12/11/punch-the-viral-monkey-who-captured-hearts-around-the-world-dies-at-1/",
+  "straitstimes.com: https://www.straitstimes.com/asia/east-asia/punch-the-monkey-dies-japans-ichikawa-zoo-says",
+  "washingtonpost.com: https://www.washingtonpost.com/world/2026/12/11/punch-monkey-who-captured-hearts-around-world-dies-japan/"
+ ],
+ "image_queries": [
+  "Ichikawa City Zoological and Botanical Garden",
+  "Japanese macaque snow monkey"
+ ],
+ "footage_queries": [
+  "Japan zoo",
+  "Tokyo zoo",
+  "zoo enclosure"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "Punch the viral baby Japanese macaque has died at a zoo facility in Japan after falling ill.",
+   "src": "washingtonpost.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "VIRAL MONKEY",
+    "big": "Punch Dies | in Japan",
+    "sub": "Beloved baby macaque passes away",
+    "subAt": "Punch",
+    "photo": "img-0.jpg",
+    "credit": "File photo: Lorie Shaull, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "01-number",
+   "text": "He passed away on Friday, December 11, 2026, at the zoo's animal hospital at 1 year old.",
+   "src": "straitstimes.com",
+   "vis": {
+    "type": "number",
+    "title": "Age at Death",
+    "items": [
+     {
+      "value": "1",
+      "label": "years old",
+      "at": "1"
+     }
+    ]
+   }
+  },
+  {
+   "id": "02-quote",
+   "text": "Ichikawa Mayor Ko Tanaka stated that Punch was loved by so many people around the world.",
+   "src": "newsweek.com",
+   "vis": {
+    "type": "quote",
+    "quote": "Punch, who was loved by so many people around the world, has passed away.",
+    "who": "Ko Tanaka, Ichikawa Mayor",
+    "at": "Tanaka"
+   }
+  },
+  {
+   "id": "03-list",
+   "text": "Zoo officials state they believe he had a suspected case of a parasitic infection that inflamed his intestines.",
+   "src": "click2houston.com",
+   "vis": {
+    "type": "list",
+    "title": "Suspected Health Issue",
+    "items": [
+     {
+      "label": "Parasitic infection",
+      "at": "infection"
+     },
+     {
+      "label": "Inflamed intestines",
+      "at": "intestines"
+     }
+    ]
+   }
+  },
+  {
+   "id": "04-photo",
+   "text": "Officials state the exact cause of death is still under investigation, and further details are expected soon.",
+   "src": "theguardian.com",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-0.mp4",
+    "caption": "Investigation underway",
+    "at": "investigation",
+    "credit": "FILE FOOTAGE: Yoh-Plus, 2021, CC BY 4.0"
+   }
+  },
+  {
+   "id": "05-outro",
+   "text": "Will you visit the zoo when a farewell date is announced? Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "Will you visit the zoo?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Lorie Shaull, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Japanese_macaque_also_called_snow_monkey_01.jpg",
+   "title": "Japanese macaque also called snow monkey 01.jpg"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: Yoh-Plus, 2021, CC BY 4.0",
+   "old": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Ruffed_Lemur_at_Ikeda_zoo_Japan.mpg",
+   "title": "Ruffed Lemur at Ikeda zoo Japan.mpg"
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: Tokyo Zoo, 2019, CC BY 3.0",
+   "old": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Fossa%E3%80%90Ueno_zoo_in_Tokyo,_Japan_%E3%80%91.webm",
+   "title": "Fossa【Ueno zoo in Tokyo, Japan 】.webm"
+  }
+ ],
+ "speed": 1.03
+}
