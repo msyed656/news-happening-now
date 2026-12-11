@@ -22,7 +22,36 @@
     }
    ],
    "actions": []
+  },
+  {
+   "at": "2026-12-11T13:12:35.283Z",
+   "ok": false,
+   "problems": [
+    {
+     "what": "4-hourly long-form is late",
+     "detail": "last one uploaded 4.7 h ago: https://youtube.com/shorts/Je9ja1QwyKY"
+    },
+    {
+     "what": "Run 48782639978 failed",
+     "detail": "The script did not pass the format gate.",
+     "fix": "retry",
+     "log": "make\tMake the video\t2026-12-11T12:46:18.2274730Z     response = self.parent.error(\nmake\tMake the video\t2026-12-11T12:46:18.2276016Z   File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/urllib/request.py\", line 559, in error\nmake\tMake the video\t2026-12-11T12:46:18.2280920Z   File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/urllib/request.py\", line 639, in http_error_default\nmake\tMake the video\t2026-12-11T12:46:18.2281655Z     raise HTTPError(req.full_url, code, msg, hdrs, fp)\nmake\tMake the video\t2026-12-11T12:46:18.2282226Z urllib.error.HTTPError: HTTP Error 429: Too Many Requests\nmake\tMake the video\t2026-12-11T12:46:18.2451937Z ##[error]Process completed with exit code 1."
+    },
+    {
+     "what": "Run 48782634825 failed",
+     "detail": "YouTube upload quota used up for today (resets at midnight Pacific). Videos are kept as run artifacts.",
+     "fix": "wait",
+     "log": "make\tMake the video\t2026-12-11T13:12:15.1083063Z     \"message\": \"The user has exceeded the number of videos they may upload.\",\nmake\tMake the video\t2026-12-11T13:12:15.1083892Z     \"errors\": [\nmake\tMake the video\t2026-12-11T13:12:15.1085017Z         \"message\": \"The user has exceeded the number of videos they may upload.\",\nmake\tMake the video\t2026-12-11T13:12:15.1086483Z         \"reason\": \"uploadLimitExceeded\"\nmake\tMake the video\t2026-12-11T13:12:15.1195908Z UPLOAD FAILED: \nmake\tMake the video\t2026-12-11T13:12:15.1536551Z ##[error]Process completed with exit code 1."
+    },
+    {
+     "what": "Run 48781198780 failed",
+     "detail": "YouTube upload quota used up for today (resets at midnight Pacific). Videos are kept as run artifacts.",
+     "fix": "wait",
+     "log": "make\tMake the video\t2026-12-11T12:33:39.2360163Z     \"message\": \"The user has exceeded the number of videos they may upload.\",\nmake\tMake the video\t2026-12-11T12:33:39.2360639Z     \"errors\": [\nmake\tMake the video\t2026-12-11T12:33:39.2361375Z         \"message\": \"The user has exceeded the number of videos they may upload.\",\nmake\tMake the video\t2026-12-11T12:33:39.2362626Z         \"reason\": \"uploadLimitExceeded\"\nmake\tMake the video\t2026-12-11T12:33:39.2456097Z UPLOAD FAILED: \nmake\tMake the video\t2026-12-11T12:33:39.2837214Z ##[error]Process completed with exit code 1."
+    }
+   ],
+   "actions": []
   }
  ],
- "status": "Hourly Short is late; Run 48782639978 failed; Run 48781198780 failed"
+ "status": "4-hourly long-form is late; Run 48782639978 failed; Run 48782634825 failed; Run 48781198780 failed"
 }
