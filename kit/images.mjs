@@ -31,6 +31,9 @@ async function searchVideo(q) {
       lic: strip(m.LicenseShortName?.value), artist: strip(m.Artist?.value).slice(0, 60), page: v.descriptionurl, date: strip(m.DateTimeOriginal?.value).slice(0, 10) }; })
     .filter((x) => x.url && x.h >= 480 && x.dur >= CLIP + 2 && x.dur <= 900 && OK.test(x.lic) && !TALK.test(x.title) && !GORE.test(x.title));
 }
+// footage older than 60 days is labelled FILE FOOTAGE with its year, so a 2018 clip never reads as today's event;
+// file footage only goes on background scenes, the hook gets current footage or a still (Netanyahu-Duterte 2018 clip, 11 Dec)
+const old = (d) => !d || Date.now() - Date.parse(d) > 60 * 86400e3;
 const clips = []; const usedV = new Set();
 for (const q of [...(spec.footage_queries || []), ...(spec.image_queries || [])].slice(0, spec.format === 'long' ? 12 : 5)) {
   if (clips.length >= (spec.format === 'long' ? 8 : 3)) break;
@@ -41,7 +44,7 @@ for (const q of [...(spec.footage_queries || []), ...(spec.image_queries || [])]
     const ss = Math.min(Math.max(2, r.dur * 0.2), r.dur - CLIP - 1).toFixed(1);
     execFileSync('ffmpeg', ['-y', '-loglevel', 'error', '-ss', ss, '-i', raw, '-t', String(CLIP), '-an', '-vf', 'crop=iw:trunc(ih*0.63/2)*2:0:0,scale=1080:-2,fps=30', '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '20', '-pix_fmt', 'yuv420p', `${D}/${file}`]);
     fs.rmSync(raw, { force: true });
-    clips.push({ file, credit: `Footage: ${r.artist || 'Wikimedia Commons'}${r.date ? `, ${r.date}` : ''}, ${r.lic}`, page: r.page, title: r.title.replace(/^File:/, '') }); console.log(file, r.lic, r.title);
+    clips.push({ file, credit: `${old(r.date) ? 'FILE FOOTAGE' : 'Footage'}: ${r.artist || 'Wikimedia Commons'}${r.date ? `, ${r.date.slice(0, 4)}` : ''}, ${r.lic}`, old: old(r.date), page: r.page, title: r.title.replace(/^File:/, '') }); console.log(file, r.lic, r.title);
   } catch (e) { console.log(`footage failed for "${q}": ${e.message}`); }
 }
 const got = []; const used = new Set();
@@ -57,5 +60,8 @@ let k = 0;
 // footage first: each clip goes to one 'auto' picture slot (a clip is never shown twice); stills fill the rest
 let c = 0;
 for (const sc of spec.scenes) { const v = sc.vis || {}; if (v.photo !== 'auto') continue;
-  const g = c < clips.length ? clips[c++] : got[k++ % Math.max(1, got.length)]; if (g) { v.photo = g.file; v.credit = g.credit; } else delete v.photo; }
+  const first = sc === spec.scenes[0]; let g;
+  if (c < clips.length && !(first && clips[c].old)) g = clips[c++];
+  else if (c < clips.length && first) { const i = clips.findIndex((x, j) => j >= c && !x.old); if (i >= 0) { [clips[c], clips[i]] = [clips[i], clips[c]]; g = clips[c++]; } }
+  g ||= got[k++ % Math.max(1, got.length)]; if (g) { v.photo = g.file; v.credit = g.credit; } else delete v.photo; }
 spec.photos = got; spec.clips = clips; fs.writeFileSync(`${D}/spec.json`, JSON.stringify(spec, null, 1));
