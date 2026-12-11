@@ -47,7 +47,11 @@ jobs:
       - name: Keep the video (14 days)
         if: always()
         uses: actions/upload-artifact@v4
-        with: { name: video-${{ github.run_id }}, path: 'stories/**/final.mp4', retention-days: 14, if-no-files-found: ignore }
+        with:
+          name: video-${{ github.run_id }}
+          path: 'stories/**/final.mp4'
+          retention-days: 14
+          if-no-files-found: ignore
       - name: Save the story record (script, sources, YouTube link) + rotation state
         if: always()
         run: |
