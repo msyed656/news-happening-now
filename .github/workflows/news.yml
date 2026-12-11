@@ -1,10 +1,11 @@
 name: News Happening Now
 # Every hour: the most-covered world story right now -> a Short, published. Every 4 hours: the biggest story -> an
 # 8-10 minute investigation. Style and voice rotate automatically every video (see kit/write.mjs).
+# GitHub never fired the cron lines on this repo (11 Dec), so the plan runs as a CHAIN instead: a run with chain=yes
+# first queues its successor (Short: :07 next hour; long-form: 4 hours on), then makes its own video, so a failed
+# video never breaks the chain. A workflow may only hold one pending run per concurrency group, so a second chain
+# started by mistake cancels itself instead of doubling uploads. Start or restart: run with chain=yes.
 on:
-  schedule:
-    - cron: '7 * * * *'      # Short, every hour
-    - cron: '40 */4 * * *'   # long-form, every 4 hours
   workflow_dispatch:
     inputs:
       kind: { description: 'short or long', default: 'short' }
@@ -13,17 +14,20 @@ on:
       publish_at: { description: 'schedule time, ISO (optional)', default: '' }
       replaces: { description: 'video id this upload replaces (optional)', default: '' }
       start_after: { description: 'wait until this UTC time before starting, ISO (optional)', default: '' }
+      chain: { description: 'yes = queue the next run of this kind (keeps the hourly / 4-hourly plan going)', default: '' }
 permissions:
   contents: write
+  actions: write
 concurrency:
-  group: news-${{ inputs.story || (github.event.schedule == '40 */4 * * *' && 'long' || 'short') }}
+  # one-off runs queue separately, so they never displace the chain's one pending run
+  group: news-${{ inputs.story || inputs.kind || 'short' }}${{ inputs.chain == 'yes' && '-chain' || '' }}
   cancel-in-progress: false
 jobs:
   make:
     runs-on: ubuntu-latest
     timeout-minutes: 330
     env:
-      KIND: ${{ github.event.schedule == '40 */4 * * *' && 'long' || inputs.kind || 'short' }}
+      KIND: ${{ inputs.kind || 'short' }}
       GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
       AZURE_SPEECH_KEY: ${{ secrets.AZURE_SPEECH_KEY }}
       AZURE_SPEECH_REGION: ${{ secrets.AZURE_SPEECH_REGION }}
@@ -37,6 +41,18 @@ jobs:
         run: |
           t=$(( $(date -u -d "${{ inputs.start_after }}" +%s) - $(date -u +%s) ))
           if [ $t -gt 0 ]; then echo "waiting ${t}s"; sleep $t; fi
+      - name: queue the next run (chain)
+        if: ${{ inputs.chain == 'yes' && !inputs.story }}
+        env: { GH_TOKEN: '${{ github.token }}' }
+        run: |
+          base=$(date -u -d "${{ inputs.start_after || 'now' }}" +%s)
+          if [ "$KIND" = long ]; then next=$(( base + 4*3600 )); else next=$(( (base/3600 + 1)*3600 + 7*60 )); fi
+          # a run that started very late (queue backlog) must not schedule its successor in the past
+          step=3600; [ "$KIND" = long ] && step=14400
+          now=$(date -u +%s); while [ $next -le $now ]; do next=$(( next + step )); done
+          at=$(date -u -d @$next +%Y-%m-%dT%H:%M:00Z)
+          gh workflow run news.yml -R "${{ github.repository }}" --ref "${{ github.ref_name }}" -f kind="$KIND" -f chain=yes -f start_after="$at"
+          echo "next $KIND queued for $at"
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with: { node-version: 24, cache: npm }
@@ -70,3 +86,7 @@ jobs:
           # several runs can finish together: retry, and on a clash keep this run's records (never fails the run)
           for i in 1 2 3 4 5; do git pull -q --rebase -X theirs && git push -q && exit 0; git rebase --abort 2>/dev/null; sleep $((RANDOM % 20 + 5)); done
           echo "could not save the story record after 5 tries (video is uploaded; record only)"
+      - name: run the watchdog (its own cron never fired either)
+        if: ${{ always() && inputs.chain == 'yes' }}
+        env: { GH_TOKEN: '${{ github.token }}' }
+        run: gh workflow run watchdog.yml -R "${{ github.repository }}" --ref "${{ github.ref_name }}" || echo "watchdog not started"
