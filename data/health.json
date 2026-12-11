@@ -84,7 +84,40 @@
     }
    ],
    "actions": []
+  },
+  {
+   "at": "2026-12-11T15:08:11.064Z",
+   "ok": false,
+   "problems": [
+    {
+     "what": "Hourly Short is late",
+     "detail": "last one uploaded 2.6 h ago: https://youtube.com/shorts/nQ2i02s8YkI"
+    },
+    {
+     "what": "4-hourly long-form is late",
+     "detail": "last one uploaded 6.6 h ago: https://youtube.com/shorts/Je9ja1QwyKY"
+    },
+    {
+     "what": "Run 48798900712 failed",
+     "detail": "Azure voice failed: check AZURE_SPEECH_KEY / region, or the free monthly limit.",
+     "fix": "human",
+     "log": "make\tMake the video\t2026-12-11T15:07:53.3726338Z UnboundLocalError: cannot access local variable 'urllib' where it is not associated with a value\nmake\tMake the video\t2026-12-11T15:07:53.3861735Z ##[error]Process completed with exit code 1."
+    },
+    {
+     "what": "Run 48788832412 failed",
+     "detail": "YouTube upload quota used up for today (resets at midnight Pacific). Videos are kept as run artifacts.",
+     "fix": "wait",
+     "log": "make\tMake the video\t2026-12-11T14:13:02.3067141Z     \"message\": \"The user has exceeded the number of videos they may upload.\",\nmake\tMake the video\t2026-12-11T14:13:02.3067773Z     \"errors\": [\nmake\tMake the video\t2026-12-11T14:13:02.3068693Z         \"message\": \"The user has exceeded the number of videos they may upload.\",\nmake\tMake the video\t2026-12-11T14:13:02.3069930Z         \"reason\": \"uploadLimitExceeded\"\nmake\tMake the video\t2026-12-11T14:13:02.3178448Z UPLOAD FAILED: \nmake\tMake the video\t2026-12-11T14:13:02.3570114Z ##[error]Process completed with exit code 1."
+    },
+    {
+     "what": "Run 48782639978 failed",
+     "detail": "The script did not pass the format gate.",
+     "fix": "retry",
+     "log": "make\tUNKNOWN STEP\t2026-12-11T12:46:18.2280923Z   File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/urllib/request.py\", line 639, in http_error_default\nmake\tUNKNOWN STEP\t2026-12-11T12:46:18.2281658Z     raise HTTPError(req.full_url, code, msg, hdrs, fp)\nmake\tUNKNOWN STEP\t2026-12-11T12:46:18.2282229Z urllib.error.HTTPError: HTTP Error 429: Too Many Requests\nmake\tUNKNOWN STEP\t2026-12-11T12:46:18.2451957Z ##[error]Process completed with exit code 1.\nmake\tUNKNOWN STEP\t2026-12-11T12:46:18.4519867Z ^[[36;1mgit commit -qm \"story: $(cat .last-story 2>/dev/null || echo failed run)\"^[[0m\nmake\tUNKNOWN STEP\t2026-12-11T12:46:18.4520973Z ^[[36;1m# several runs can finish together: retry, and on a clash keep this run's records (never fails the run)^[[0m"
+    }
+   ],
+   "actions": []
   }
  ],
- "status": "Hourly Short is late; 4-hourly long-form is late; Run 48788832412 failed; Run 48782639978 failed; Run 48782634825 failed"
+ "status": "Hourly Short is late; 4-hourly long-form is late; Run 48798900712 failed; Run 48788832412 failed; Run 48782639978 failed"
 }
