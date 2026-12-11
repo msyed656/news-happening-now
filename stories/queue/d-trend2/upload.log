@@ -1,0 +1,9 @@
+file:///home/runner/work/news-happening-now/news-happening-now/tools/upload.mjs:13
+if (!tok.access_token) throw new Error('YouTube auth failed: ' + (tok.error || 'no token'));
+                             ^
+
+Error: YouTube auth failed: invalid_client
+    at file:///home/runner/work/news-happening-now/news-happening-now/tools/upload.mjs:13:30
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+
+Node.js v24.22.3
