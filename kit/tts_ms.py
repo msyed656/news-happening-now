@@ -14,7 +14,13 @@ def azure(text, mp3):
     ssml = f"<speak version='1.0' xmlns='http://www.w3.org/2001/10/synthesis' xmlns:mstts='https://www.w3.org/2001/mstts' xml:lang='en-US'><voice name='{voice}'>{body}</voice></speak>"
     req = urllib.request.Request(f'https://{region}.tts.speech.microsoft.com/cognitiveservices/v1', data=ssml.encode(), method='POST',
         headers={'Ocp-Apim-Subscription-Key': key, 'Content-Type': 'application/ssml+xml', 'X-Microsoft-OutputFormat': 'audio-24khz-160kbitrate-mono-mp3', 'User-Agent': 'newsnow-tts'})
-    open(mp3, 'wb').write(urllib.request.urlopen(req).read())
+    # Azure F0 allows ~20 requests a minute; a 48-scene long-form bursts past that (HTTP 429, 11 Dec): wait and retry
+    import time, urllib.error
+    for n in range(8):
+        try: return open(mp3, 'wb').write(urllib.request.urlopen(req).read())
+        except urllib.error.HTTPError as e:
+            if e.code not in (429, 503) or n == 7: raise
+            w = int(e.headers.get('Retry-After') or 0) or 10 * (n + 1); print(f'azure {e.code}: waiting {w}s'); time.sleep(w)
 async def edge(text, mp3):
     import edge_tts
     for n in range(5):  # the preview service drops connections now and then
