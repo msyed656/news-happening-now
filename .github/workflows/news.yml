@@ -12,6 +12,7 @@ on:
       story: { description: 'already-written story folder to render (stories/queue/...)', default: '' }
       publish_at: { description: 'schedule time, ISO (optional)', default: '' }
       replaces: { description: 'video id this upload replaces (optional)', default: '' }
+      start_after: { description: 'wait until this UTC time before starting, ISO (optional)', default: '' }
 permissions:
   contents: write
 concurrency:
@@ -31,6 +32,11 @@ jobs:
       YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
       REPLACES: ${{ inputs.replaces }}
     steps:
+      - name: wait for start time
+        if: ${{ inputs.start_after != '' }}
+        run: |
+          t=$(( $(date -u -d "${{ inputs.start_after }}" +%s) - $(date -u +%s) ))
+          if [ $t -gt 0 ]; then echo "waiting ${t}s"; sleep $t; fi
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with: { node-version: 24, cache: npm }
