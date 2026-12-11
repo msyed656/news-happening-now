@@ -6,6 +6,9 @@ UPFAIL=
 cd "$(dirname "$0")/.."
 KIND=${1:-short}; UP=${2:-}
 D="stories/$(date -u +%Y-%m-%d)/$(date -u +%H%M)-$KIND"
+# runs can start before the previous run's record is pushed (a chained run waits in the queue with an old checkout):
+# read the newest covered-stories list, so two runs never make the same story (two "Punch the monkey" Shorts, 11 Dec)
+git pull -q --rebase 2>/dev/null || git pull -q 2>/dev/null || echo "could not refresh the covered-stories list"
 node kit/write.mjs "$KIND" "$D"
 node kit/images.mjs "$D"
 bash kit/make.sh "$D"
