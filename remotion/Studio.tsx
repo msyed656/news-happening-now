@@ -7,7 +7,7 @@ import { AbsoluteFill, Img, continueRender, delayRender, staticFile, useCurrentF
 
 type Word = { w: string; k: string; start: number; end: number };
 type Scene = { id: string; start: number; voStart: number; dur: number; text: string; src: string; words: Word[]; vis: any };
-type TL = { fps: number; total: number; width: number; height: number; scenes: Scene[]; style?: string; date?: string; region?: string; credits?: string[] };
+type TL = { fps: number; total: number; width: number; height: number; scenes: Scene[]; style?: string; backdrop?: string; date?: string; region?: string; credits?: string[] };
 type Pal = { bg: string; fg: string; acc: string; dark: boolean };
 type Theme = { pals: Pal[]; display: string; dw: number; upper: boolean; body: string; mono: string; serifQuote: boolean; photo: string; texture: 'grain' | 'paper' | 'none'; motif: 'ring' | 'sweep' | 'grid' | 'vignette' | 'dots' };
 
@@ -112,7 +112,7 @@ const fmt = (v: string, p: number) => { const m = String(v).match(/^([^\d-]*)([\
 const NumberS: React.FC<SP> = ({ sc, t, th, pal, W, P }) => {
   const v = sc.vis; const items = v.items || [{ value: v.value, label: v.label, at: v.at }];
   return (<>{v.title && <Slam t={t} t0={sc.start} dir="left" style={{ position: 'absolute', left: 70, top: P ? 200 : 110, fontFamily: th.mono, fontWeight: 700, fontSize: 36, letterSpacing: 2, color: pal.acc }}>{v.title.toUpperCase()}</Slam>}
-    {items.slice(0, 3).map((it: any, i: number) => { const t0 = at(sc, it.at, 0.3 + i * 1.2); const p = outExpo(clamp((t - t0) / 1.0)); const fs = big(th, P, items.length > 1 ? 170 : 230) * (String(it.value).length > 6 ? 0.72 : 1);
+    {items.slice(0, 3).map((it: any, i: number) => { const said = at(sc, it.at, 0.3 + i * 1.2); const t0 = Math.min(said, sc.start + 0.35 + i * 0.5); const p = outExpo(clamp((t - t0) / Math.max(0.8, said - t0 + 0.4))); const fs = big(th, P, items.length > 1 ? 170 : 230) * (String(it.value).length > 6 ? 0.72 : 1);
       return (<div key={i} style={{ position: 'absolute', left: 70, top: (P ? 300 : 190) + i * (P ? 380 : 270), width: W - 140 }}>
         <Slam t={t} t0={t0} back dist={140} style={{ fontFamily: th.display, fontWeight: th.dw, fontSize: fs, lineHeight: 1, color: i % 2 ? pal.acc : pal.fg, fontVariantNumeric: 'tabular-nums', letterSpacing: -4 }}>{fmt(it.value, p)}</Slam>
         <Slam t={t} t0={t0 + 0.35} dir="left" style={{ fontFamily: th.body, fontWeight: 800, fontSize: P ? 52 : 44, color: pal.fg, marginTop: 6 }}>{it.label}</Slam>
@@ -169,7 +169,7 @@ const PhotoS: React.FC<SP> = ({ sc, t, th, pal, W, H, P }) => {
   const v = sc.vis; const box: [number, number, number, number] = P ? [0, 0, W, 1250] : [0, 0, W, H];
   return (<>{v.photo && <Photo file={v.photo} th={th} t={t} t0={sc.start} box={box} pal={pal} cutout={false} />}
     <div style={{ position: 'absolute', left: 0, top: P ? 760 : H * 0.45, width: W, height: P ? 520 : H * 0.55, background: `linear-gradient(transparent, ${pal.bg})` }} />
-    {v.caption && <Slam t={t} t0={at(sc, v.at, 0.4)} back style={{ position: 'absolute', left: 70, top: P ? 1000 : H * 0.62, width: W - 140, fontFamily: th.display, fontWeight: th.dw, fontSize: big(th, P, 96), lineHeight: 1, color: pal.fg }}>{T(th, v.caption)}</Slam>}</>);
+    {v.caption && <Slam t={t} t0={at(sc, v.at, 0.4)} back style={{ position: 'absolute', left: 70, bottom: P ? H - 1390 : 210, width: W - 140, fontFamily: th.display, fontWeight: th.dw, fontSize: big(th, P, String(v.caption).length > 22 ? 72 : 96), lineHeight: 1, color: pal.fg }}>{T(th, v.caption)}</Slam>}</>);
 };
 
 const OutroS: React.FC<SP> = ({ sc, t, th, pal, W, P }) => {
@@ -192,6 +192,7 @@ const Chrome: React.FC<{ tl: TL; sc: Scene; t: number; th: Theme; pal: Pal; W: n
 const SceneView: React.FC<{ tl: TL; sc: Scene; i: number; t: number; th: Theme; W: number; H: number; P: boolean; f: number }> = ({ tl, sc, i, t, th, W, H, P, f }) => {
   const pal = th.pals[i % th.pals.length]; const V = VIEWS[sc.vis.type] || Headline; const push = 1 + clamp((t - sc.start) / Math.max(1, sc.dur)) * 0.03;
   return (<AbsoluteFill style={{ background: pal.bg, overflow: 'hidden' }}>
+    {tl.backdrop && !sc.vis.photo && sc.vis.type !== 'map' && <Img src={staticFile(tl.backdrop)} style={{ position: 'absolute', inset: -40, width: W + 80, height: H + 80, objectFit: 'cover', filter: `${th.photo} blur(7px)`, opacity: pal.dark ? 0.22 : 0.12, transform: `scale(${1.08 + (t % 30) * 0.004}) translateX(${Math.sin(t * 0.15) * 20}px)` }} />}
     <Motif th={th} t={t} W={W} H={H} pal={pal} />
     <AbsoluteFill style={{ transform: `scale(${push})` }}><V sc={sc} t={t} th={th} pal={pal} W={W} H={H} P={P} /></AbsoluteFill>
     <Chrome tl={tl} sc={sc} t={t} th={th} pal={pal} W={W} H={H} P={P} />

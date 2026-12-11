@@ -46,6 +46,6 @@ for (const sc of scenes) {
   if (v.hits) v.hits.forEach(([k, w, sfx]) => hit(k, w, sfx));
   if (v.type === 'outro') { c('q', sc.start + 0.1, 'stamp'); if (sc.sentences.length) c('cta', sc.sentences[sc.sentences.length - 1].start, 'pop'); }
 }
-const out = { fps: FPS, total, width: S.format === 'long' ? 1920 : 1080, height: S.format === 'long' ? 1080 : 1920, style: S.style, scenes, cues: Object.fromEntries(Object.entries(cues).map(([k, [tt, sfx]]) => [k, { t: r3(tt), sfx }])), sources: S.sources, date: S.date, region: S.region, tension: S.tension || scenes[Math.floor(scenes.length / 2)].id };
+const out = { fps: FPS, total, width: S.format === 'long' ? 1920 : 1080, height: S.format === 'long' ? 1080 : 1920, style: S.style, backdrop: (S.photos && S.photos[0] && S.photos[0].file) || undefined, scenes, cues: Object.fromEntries(Object.entries(cues).map(([k, [tt, sfx]]) => [k, { t: r3(tt), sfx }])), sources: S.sources, date: S.date, region: S.region, tension: S.tension || scenes[Math.floor(scenes.length / 2)].id };
 fs.writeFileSync(`${D}/timeline.json`, JSON.stringify(out, null, 1));
 console.log('total', total, scenes.map((s) => `${s.id}@${s.start}+${s.dur}`).join(' '));
