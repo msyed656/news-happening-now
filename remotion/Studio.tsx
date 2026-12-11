@@ -112,9 +112,10 @@ const Headline: React.FC<SP> = ({ sc, t, th, pal, W, H, P }) => {
 };
 
 const fmt = (v: string, p: number) => { const m = String(v).match(/^([^\d-]*)([\d,.]+)(.*)$/); if (!m) return v; const n = parseFloat(m[2].replace(/,/g, '')); const dec = (m[2].split('.')[1] || '').length; const cur = n * p; return m[1] + (dec ? cur.toFixed(dec) : Math.round(cur).toLocaleString('en-US')) + m[3]; };
-const NumberS: React.FC<SP> = ({ sc, t, th, pal, W, P }) => {
-  const v = sc.vis; const items = v.items || [{ value: v.value, label: v.label, at: v.at }];
-  return (<>{v.title && <Slam t={t} t0={sc.start} dir="left" style={{ position: 'absolute', left: 70, top: P ? 200 : 110, fontFamily: th.mono, fontWeight: 700, fontSize: 36, letterSpacing: 2, color: pal.acc }}>{v.title.toUpperCase()}</Slam>}
+const NumberS: React.FC<SP> = ({ sc, t, th, pal, W: W0, H, P }) => {
+  // operator 11 Dec: long-forms show the person or thing being talked about, so a number scene can carry its picture
+  const v = sc.vis; const items = v.items || [{ value: v.value, label: v.label, at: v.at }]; const side = !!v.photo && !P; const W = side ? W0 * 0.6 : W0;
+  return (<>{side && <Photo file={v.photo} th={th} t={t} t0={sc.start + 0.2} box={[W0 * 0.6, 150, W0 * 0.36, H * 0.62]} pal={pal} cutout={false} />}{v.title && <Slam t={t} t0={sc.start} dir="left" style={{ position: 'absolute', left: 70, top: P ? 200 : 110, fontFamily: th.mono, fontWeight: 700, fontSize: 36, letterSpacing: 2, color: pal.acc }}>{v.title.toUpperCase()}</Slam>}
     {items.slice(0, 3).map((it: any, i: number) => { const said = at(sc, it.at, 0.3 + i * 1.2); const t0 = Math.min(said, sc.start + 0.35 + i * 0.5); const p = outExpo(clamp((t - t0) / Math.max(0.8, said - t0 + 0.4))); const fs = big(th, P, items.length > 1 ? 170 : 230) * (String(it.value).length > 6 ? 0.72 : 1);
       return (<div key={i} style={{ position: 'absolute', left: 70, top: (P ? 300 : 190) + i * (P ? 380 : 270), width: W - 140 }}>
         <Slam t={t} t0={t0} back dist={140} style={{ fontFamily: th.display, fontWeight: th.dw, fontSize: fs, lineHeight: 1, color: i % 2 ? pal.acc : pal.fg, fontVariantNumeric: 'tabular-nums', letterSpacing: -4 }}>{fmt(it.value, p)}</Slam>
@@ -138,13 +139,14 @@ const MapS: React.FC<SP> = ({ sc, t, th, pal, W, H, P }) => {
   </>);
 };
 
-const QuoteS: React.FC<SP> = ({ sc, t, th, pal, W, P }) => {
-  const v = sc.vis; const t0 = at(sc, v.at, 0.2);
-  return (<div style={{ position: 'absolute', left: 80, top: P ? 300 : 170, width: W - 160 }}>
+const QuoteS: React.FC<SP> = ({ sc, t, th, pal, W: W0, H, P }) => {
+  // the speaker's picture beside their words (landscape long-forms)
+  const v = sc.vis; const t0 = at(sc, v.at, 0.2); const side = !!v.photo && !P; const W = side ? W0 * 0.62 : W0;
+  return (<>{side && <Photo file={v.photo} th={th} t={t} t0={sc.start + 0.2} box={[W0 * 0.63, 140, W0 * 0.33, H * 0.66]} pal={pal} cutout={false} />}<div style={{ position: 'absolute', left: 80, top: P ? 300 : 170, width: W - 160 }}>
     <Slam t={t} t0={sc.start} style={{ fontFamily: 'Tinos', fontSize: 260, lineHeight: 0.6, color: pal.acc }}>“</Slam>
     <Slam t={t} t0={t0} back style={{ fontFamily: th.serifQuote ? 'Tinos' : th.display, fontStyle: th.serifQuote ? 'italic' : 'normal', fontWeight: th.serifQuote ? 400 : th.dw, fontSize: big(th, P, String(v.quote).length > 70 ? 64 : 84), lineHeight: 1.12, color: pal.fg }}>{T(th, v.quote)}</Slam>
     <Slam t={t} t0={t0 + 0.6} dir="left" style={{ marginTop: 34, fontFamily: th.mono, fontWeight: 700, fontSize: 36, color: pal.acc }}>— {v.who}</Slam>
-  </div>);
+  </div></>);
 };
 
 const ListS: React.FC<SP> = ({ sc, t, th, pal, W, P }) => {

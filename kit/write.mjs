@@ -107,7 +107,8 @@ RULES
   {"type":"versus","left":{"label":"side A","value":"their position, under 6 words","at":"word"},"right":{"label":"side B","value":"...","at":"word"}}
   {"type":"photo","photo":"auto","caption":"2-6 words","at":"word"}
   {"type":"outro","q":"the question (under 8 words)","cta":"Follow for news every hour"}
-  Every "at" must be ONE word copied exactly from that scene's text. Use "photo":"auto" on at most ${long ? '12' : '3'} scenes.
+  Every "at" must be ONE word copied exactly from that scene's text. Use "photo":"auto" on at most ${long ? 'every scene except map and outro scenes' : '3 scenes'}.${long ? `
+- PICTURES (long-form): show the person or thing each scene talks about. On EVERY headline, photo, quote, number, list and versus scene add "photo":"auto" and "see":"the Wikimedia Commons search term for exactly that person, place, organisation or object", e.g. "Benjamin Netanyahu", "Kfar Aza", "UNRWA", "Rafah crossing", "Gaza Strip rubble". For a quote, "see" is the speaker's full name. For a number, the place or thing being counted. Use full proper names, never generic words like "politician" or "war".` : ''}
 - tone: "tragedy" if people died or were hurt, a disaster, war casualties or crime victims; "conflict" for war/politics without casualties; "history" if it is mainly about the past; "science" for science/space/health discoveries; "light" for odd/fun stories; else "serious".
 
 Return ONLY JSON:
@@ -160,8 +161,8 @@ out.scenes.forEach((s, i) => {
   const ws = new Set(s.text.split(/\s+/).map(norm)); const fix = (o) => { if (o && o.at && !ws.has(norm(o.at))) delete o.at; };
   const v = s.vis || (s.vis = { type: 'headline', big: s.text.split(' ').slice(0, 4).join(' ') }); fix(v); (v.items || []).forEach(fix); (v.places || []).forEach(fix); fix(v.left); fix(v.right);
   if (v.type === 'number') v.items = (v.items || [v]).filter((it) => { const d = String(it.value).replace(/[^\d.]/g, ''); return d && factsN.includes(d.replace(/\.0+$/, '')); });
-  if (v.type === 'number' && !v.items.length) s.vis = { type: 'photo', photo: 'auto', caption: v.title || '' };
-  if (v.type === 'quote' && !story.facts.includes(String(v.quote).slice(0, 25))) s.vis = { type: 'headline', big: v.who || 'What they said', sub: '', photo: 'auto' };
+  if (v.type === 'number' && !v.items.length) s.vis = { type: 'photo', photo: 'auto', caption: v.title || '', see: v.see };
+  if (v.type === 'quote' && !story.facts.includes(String(v.quote).slice(0, 25))) s.vis = { type: 'headline', big: v.who || 'What they said', sub: '', photo: 'auto', see: v.see || String(v.who || '').split(',')[0] };
   if (i < n - 1 && !s.src) s.src = story.sources[0].outlet;
 });
 { const o = out.scenes.at(-1); if (!/follow for news every hour/i.test(o.text)) o.text = o.text.trim() + ' Follow for news every hour.'; o.vis = { ...(o.vis || {}), type: 'outro', q: o.vis?.q || o.text.split('?')[0] + '?', cta: 'Follow for news every hour' }; }
