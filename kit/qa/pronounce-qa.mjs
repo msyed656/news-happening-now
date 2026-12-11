@@ -14,10 +14,13 @@ const norm = (s) => s.replace(/[\/ˈˌːˑ.\s\-ʔ]/g, '').replace(/ɚ/g, 'ɜɹ')
 const dir = process.argv[2]; const spec = JSON.parse(fs.readFileSync(path.join(dir, 'spec.json'), 'utf8'));
 // read the word inside a carrier sentence, as the voice reads it (an isolated "AP" is read "ap")
 const say = async (w) => { const t = (await phonemize(`the ${w} said it`, 'en-us')).join(' ').trim().split(/\s+/); return t.slice(1, -2).join(' '); };
-let fail = 0; const rows = [];
+// operator 11 Dec: a wrong reading is fixed, not a stopped video. The respelling goes into the scene's `say`
+// (what the voice reads; the screen keeps `text`) and the spec is saved, so the hourly run carries on.
+let fail = 0, fixed = 0; const rows = [];
+const esc = (w) => w.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
 for (const sc of spec.scenes) {
   const text = sc.say ?? sc.text;
-  const sp = text.match(/\b[A-Z](?: [A-Z])+\b/g); if (sp) { fail++; rows.push(`FAIL ${sc.id}: spaced capitals "${sp[0]}" are read letter-by-letter wrong; write "${sp[0].replace(/ /g, '')}"`); }
+  const sp = text.match(/\b[A-Z](?: [A-Z])+\b/g); if (sp) { for (const x of sp) sc.say = (sc.say ?? sc.text).replace(x, x.replace(/ /g, '')); fixed++; rows.push(`FIXED ${sc.id}: spaced capitals "${sp[0]}" joined`); }
   for (const w of new Set(text.match(/[A-Za-z][A-Za-z0-9'.\-]*[A-Za-z0-9]|[A-Za-z]/g) || [])) {
     const clean = w.replace(/'s$/, ''); const d = dict.get(clean.toLowerCase());
     // case-sensitive for short all-caps entries, so "us" the pronoun is not checked as "US"
@@ -28,11 +31,15 @@ for (const sc of spec.scenes) {
       // community-consensus entries are close variants (e.g. million /mˈɪliən/ vs /ˈmɪljən/): warn; news/creator entries still fail
       const soft = !ok && d.conf === 'community-consensus';
       rows.push(`${ok ? 'ok  ' : soft ? 'WARN' : 'FAIL'} ${sc.id}: ${clean} -> /${got}/  dictionary /${d.ipa.replace(/\//g, '')}/ (${d.conf})${ok ? '' : `  fix: say "${d.say}"`}`);
-      if (!ok && !soft) fail++;
+      if (!ok && !soft) {
+        if (d.say) { sc.say = (sc.say ?? sc.text).replace(new RegExp(`\\b${esc(clean)}\\b`, 'g'), d.say); fixed++; rows[rows.length - 1] = rows[rows.length - 1].replace(/^FAIL/, 'FIXED'); }
+        else fail++;
+      }
     } else if (/^[A-Z]{2,}$/.test(clean)) {
       rows.push(`WARN ${sc.id}: ${clean} not in dictionary -> /${await say(clean)}/  check by ear, add to news-terms.tsv`);
     }
   }
 }
-console.log(rows.join('\n') || 'no dictionary words'); console.log(fail ? `PRONOUNCE QA: FAIL (${fail})` : 'PRONOUNCE QA: PASS');
+if (fixed) fs.writeFileSync(path.join(dir, 'spec.json'), JSON.stringify(spec, null, 2));
+console.log(rows.join('\n') || 'no dictionary words'); console.log(fail ? `PRONOUNCE QA: FAIL (${fail})` : `PRONOUNCE QA: PASS${fixed ? ` (${fixed} respelled in say)` : ''}`);
 process.exit(fail ? 1 : 0);

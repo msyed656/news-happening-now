@@ -3,7 +3,7 @@
 // Every scene is data (spec.json vis), so the hourly bot can fill it. Works 9:16 (Shorts) and 16:9 (long-form).
 // Deterministic: everything is a pure function of the frame (no Date.now / Math.random).
 import React from 'react';
-import { AbsoluteFill, Img, continueRender, delayRender, staticFile, useCurrentFrame, useVideoConfig } from 'remotion';
+import { AbsoluteFill, Img, OffthreadVideo, Sequence, continueRender, delayRender, staticFile, useCurrentFrame, useVideoConfig } from 'remotion';
 
 type Word = { w: string; k: string; start: number; end: number };
 type Scene = { id: string; start: number; voStart: number; dur: number; text: string; src: string; words: Word[]; vis: any };
@@ -69,11 +69,14 @@ const Motif: React.FC<{ th: Theme; t: number; W: number; H: number; pal: Pal }> 
 };
 
 const Photo: React.FC<{ file: string; th: Theme; t: number; t0: number; box: [number, number, number, number]; cutout?: boolean; pal: Pal }> = ({ file, th, t, t0, box, cutout, pal }) => {
-  const [x, y, w, h] = box; const p = outExpo(clamp((t - t0) / 0.6)); const push = 1.06 + (t - t0) * 0.012;
+  const { fps } = useVideoConfig(); const [x, y, w, h] = box; const p = outExpo(clamp((t - t0) / 0.6)); const push = 1.06 + (t - t0) * 0.012;
   const tilt = cutout ? -2.5 + Math.sin(t * 0.7) * 0.6 : 0;
   return (
     <div style={{ position: 'absolute', left: x, top: y, width: w, height: h, transform: `translateY(${(1 - p) * 70}px) rotate(${tilt}deg) scale(${0.94 + p * 0.06})`, opacity: p, boxShadow: cutout ? '0 22px 50px rgba(0,0,0,0.28)' : 'none', border: cutout ? '14px solid #fff' : 'none', overflow: 'hidden', borderRadius: th.motif === 'grid' ? 6 : 0 }}>
-      <Img src={staticFile(file)} style={{ width: '100%', height: '100%', objectFit: 'cover', objectPosition: '50% 22%', filter: th.photo, transform: `scale(${push})` }} />
+      {/\.mp4$/.test(file)
+        // real footage (operator 11 Dec): licensed clip, muted, starts when the scene's picture comes in
+        ? <Sequence from={Math.max(0, Math.round(t0 * fps))} layout="none"><OffthreadVideo src={staticFile(file)} muted style={{ width: '100%', height: '100%', objectFit: 'cover', filter: th.photo.replace(/brightness\([^)]*\)/, 'brightness(0.85)'), transform: `scale(${1.02 + (t - t0) * 0.004})` }} /></Sequence>
+        : <Img src={staticFile(file)} style={{ width: '100%', height: '100%', objectFit: 'cover', objectPosition: '50% 22%', filter: th.photo, transform: `scale(${push})` }} />}
       {cutout && <div style={{ position: 'absolute', top: -20, left: w / 2 - 80, width: 160, height: 48, background: `${pal.acc}cc`, transform: 'rotate(-4deg)' }} />}
     </div>
   );

@@ -111,7 +111,7 @@ RULES
 - tone: "tragedy" if people died or were hurt, a disaster, war casualties or crime victims; "conflict" for war/politics without casualties; "history" if it is mainly about the past; "science" for science/space/health discoveries; "light" for odd/fun stories; else "serious".
 
 Return ONLY JSON:
-{"tone":"...","region":"short place name","title":"YouTube title, under 70 characters, accurate, no clickbait${long ? '' : ', ends with #shorts'}","description_first":"2-3 neutral sentences summarising the confirmed facts","tags":["8 to 12 audience search terms"],"image_queries":["${long ? '4' : '2'} Wikimedia Commons search terms for real photos of the place, people or objects (e.g. 'Seoul skyline', 'Port of Rotterdam')"],"scenes":[{"id":"hook","text":"...","src":"...","vis":{...}}]}`;
+{"tone":"...","region":"short place name","title":"YouTube title, under 70 characters, accurate, no clickbait${long ? '' : ', ends with #shorts'}","description_first":"2-3 neutral sentences summarising the confirmed facts","tags":["8 to 12 audience search terms"],"image_queries":["${long ? '4' : '2'} Wikimedia Commons search terms for real photos of the place, people or objects (e.g. 'Seoul skyline', 'Port of Rotterdam')"],"footage_queries":["${long ? '6' : '3'} short Wikimedia Commons search terms (2-3 words, place first) for REAL news footage of the place and event, e.g. 'Gaza aid trucks', 'Gaza rubble', 'Khan Younis', 'Kyiv air raid'; real footage is shown before photos, so make these concrete"],"scenes":[{"id":"hook","text":"...","src":"...","vis":{...}}]}`;
 const repair = (t) => JSON.parse(t.replace(/^```(json)?|```$/gm, '').replace(/([{,]\s*)([A-Za-z_][\w]*)\s*:/g, '$1"$2":').replace(/,\s*([}\]])/g, '$1'));
 let out = null; let fix = '';
 for (let k = 0; k < (long ? 4 : 3) && !out; k++) {
@@ -179,7 +179,7 @@ const voice = state.voice === 'brian' ? 'female' : 'brian';
 // ---------- 5. write the story folder ----------
 const date = new Date().toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric', timeZone: 'UTC' });
 const spec = { id: path.basename(OUT), format: long ? 'long' : 'short', style, tone: out.tone, comp: 'studio', voice: voice === 'female' ? 'af_heart' : 'ms:en-US-BrianNeural', date, region: out.region, title: out.title, story: story.title,
-  sources: story.sources.map((s) => `${s.outlet}: ${s.url}`), image_queries: out.image_queries, scenes: out.scenes };
+  sources: story.sources.map((s) => `${s.outlet}: ${s.url}`), image_queries: out.image_queries, footage_queries: out.footage_queries || [], scenes: out.scenes };
 fs.mkdirSync(OUT, { recursive: true });
 fs.writeFileSync(`${OUT}/spec.json`, JSON.stringify(spec, null, 1));
 fs.writeFileSync(`${OUT}/research.md`, `# ${story.title}\n\n${story.facts}\n\n## Sources\n${story.sources.map((s) => `- ${s.outlet}: ${s.url}`).join('\n')}\n`);
