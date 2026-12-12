@@ -1,0 +1,129 @@
+{
+ "id": "0907-short",
+ "format": "short",
+ "style": "editorial",
+ "tone": "tragedy",
+ "comp": "studio",
+ "voice": "af_heart",
+ "date": "Dec 12, 2026",
+ "region": "Serbia",
+ "title": "Explosion and Fire Rip Through Serbian Industrial Area #shorts",
+ "story": "Powerful explosion rips through industrial area in Serbia",
+ "sources": [
+  "theguardian.com: https://www.theguardian.com/world/live/2026/dec/12/serbia-explosvies-factory-blast-belgrade-baric-explosion-latest-news-updates",
+  "cbsnews.com: https://www.cbsnews.com/news/serbia-explosives-factory-explosion/",
+  "investing.com: https://www.investing.com/news/world-news/powerful-explosion-rips-through-industrial-area-in-serbia-5083373",
+  "aljazeera.com: https://www.aljazeera.com/news/liveblog/2026/12/12/serbia-live-explosion-at-serbia-defence-facility-injures-700",
+  "thehindu.com: https://www.thehindu.com/news/international/huge-blast-at-serbian-explosives-factory-injures-many-forcing-evacuations/article71807113.ece",
+  "cnn.com: https://www.cnn.com/2026/12/12/europe/explosion-serbia-explosives-manufacturer-intl-hnk"
+ ],
+ "image_queries": [
+  "Belgrade Serbia skyline",
+  "industrial factory facility"
+ ],
+ "footage_queries": [
+  "industrial fire smoke",
+  "emergency rescue vehicles",
+  "damaged residential buildings"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "Hundreds of people were injured after a powerful explosion ripped through an industrial area in Serbia.",
+   "src": "The Guardian, CNN, Reuters",
+   "vis": {
+    "type": "headline",
+    "kicker": "EXPLOSION IN SERBIA",
+    "big": "Hundreds Injured | In Massive Blast",
+    "sub": "Explosives factory hit",
+    "subAt": "explosion",
+    "see": "Prva Iskra factory"
+   }
+  },
+  {
+   "id": "01-number",
+   "text": "The primary blast occurred at approximately 3:30 a.m. on Saturday at the Prva Iskra explosives factory in Barič.",
+   "src": "The Guardian, CBS News",
+   "vis": {
+    "type": "photo",
+    "caption": "Blast Time"
+   }
+  },
+  {
+   "id": "02-quote",
+   "text": "Officials say the initial detonation triggered a chain reaction where explosives were stored, destroying parts of the plant and nearby homes.",
+   "src": "Reuters, Al Jazeera",
+   "vis": {
+    "type": "headline",
+    "big": "Stanoje Biocanin, General Manager",
+    "sub": "",
+    "see": "Stanoje Biocanin"
+   }
+  },
+  {
+   "id": "03-number",
+   "text": "The Serbian Health Ministry reports more than 600 people received medical treatment at Belgrade hospitals, including 60 children.",
+   "src": "The Hindu, The Guardian",
+   "vis": {
+    "type": "number",
+    "title": "Medical Treatment",
+    "items": [
+     {
+      "value": "600",
+      "label": "people injured",
+      "at": "600"
+     },
+     {
+      "value": "60",
+      "label": "children treated",
+      "at": "60"
+     }
+    ]
+   }
+  },
+  {
+   "id": "04-headline",
+   "text": "Authorities confirmed fatalities, including a firefighter, while a complete official death toll has not yet been finalized.",
+   "src": "The Guardian, CNN",
+   "vis": {
+    "type": "headline",
+    "kicker": "CASUALTIES REPORTED",
+    "big": "Firefighter Among | Confirmed Dead",
+    "sub": "Death toll not finalized",
+    "subAt": "fatalities",
+    "see": "Serbian firefighter"
+   }
+  },
+  {
+   "id": "05-list",
+   "text": "Authorities ordered a total evacuation of Barič due to ongoing fears of secondary explosions and spreading fires.",
+   "src": "The Guardian, CBS News",
+   "vis": {
+    "type": "list",
+    "title": "Evacuation Order",
+    "items": [
+     {
+      "label": "Town of Baric"
+     },
+     {
+      "label": "Secondary explosions",
+      "at": "explosions"
+     }
+    ]
+   }
+  },
+  {
+   "id": "06-outro",
+   "text": "What steps should be taken to secure industrial explosive plants near residential areas? Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How to secure industrial explosive plants?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [],
+ "clips": [],
+ "speed": 1.03
+}
