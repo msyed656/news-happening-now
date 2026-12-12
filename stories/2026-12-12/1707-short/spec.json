@@ -1,0 +1,137 @@
+{
+ "id": "1707-short",
+ "format": "short",
+ "style": "editorial",
+ "tone": "conflict",
+ "comp": "studio",
+ "voice": "af_heart",
+ "date": "Dec 12, 2026",
+ "region": "Jerusalem",
+ "title": "Israel's New Government Sworn In With Historic Cabinet #shorts",
+ "story": "Moroccan, Tunisian and Libyan Jewish heritage in Israel’s new cabinet",
+ "sources": [
+  "africanews.info: https://www.africanews.info/en/index.php/2026/12/11/4527/",
+  "themedialine.org: https://themedialine.org/top-stories/whos-who-in-israels-new-government/",
+  "al-monitor.com: https://www.al-monitor.com/originals/2026/12/eisenkot-becomes-israels-prime-minister-ousting-netanyahu",
+  "egyptindependent.com: https://www.egyptindependent.com/egypt-and-five-arab-states-how-descendants-of-arab-jewish-migrations-shape-israels-new-leadership/",
+  "wsws.org: https://www.wsws.org/en/articles/2026/12/12/ppll-d12.html",
+  "newarab.com: https://www.newarab.com/news/who-are-main-ministers-eisenkots-new-israeli-government"
+ ],
+ "image_queries": [
+  "Israeli Knesset Jerusalem",
+  "Gadi Eisenkot portrait"
+ ],
+ "footage_queries": [
+  "Jerusalem Israeli Knesset",
+  "Knesset plenary hall",
+  "Jerusalem exterior buildings"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "Israel's newly sworn-in government features cabinet members with Moroccan, Tunisian, and Libyan Jewish heritage.",
+   "src": "africanews.info; themedialine.org",
+   "vis": {
+    "type": "headline",
+    "kicker": "NEW CABINET",
+    "big": "Moroccan and Tunisian | Roots in Cabinet",
+    "sub": "Approved in Jerusalem",
+    "subAt": "Jerusalem",
+    "photo": "img-0.jpg",
+    "see": "Gadi Eisenkot",
+    "credit": "File photo: יהב טרודלר (Yahav Trudler - Yahav Studio‬‏), CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "01-number",
+   "text": "Prime Minister Gadi Eisenkot unseats Benjamin Netanyahu after the Knesset approved his government 58 to 50 on Thursday, December 10, 2026.",
+   "src": "al-monitor.com; wsws.org",
+   "vis": {
+    "type": "number",
+    "title": "Knesset Vote",
+    "items": [
+     {
+      "value": "58",
+      "label": "Yes votes",
+      "at": "58"
+     },
+     {
+      "value": "50",
+      "label": "No votes",
+      "at": "50"
+     },
+     {
+      "value": "11",
+      "label": "Abstentions"
+     }
+    ]
+   }
+  },
+  {
+   "id": "02-photo",
+   "text": "Africanews, The New Arab, and World Socialist Web Site report that Eisenkot is Israel's first prime minister of Mizrahi and Moroccan descent.",
+   "src": "africanews.info; newarab.com; wsws.org",
+   "vis": {
+    "type": "photo",
+    "photo": "img-1.jpg",
+    "caption": "Prime Minister Gadi Eisenkot",
+    "at": "Eisenkot",
+    "see": "Gadi Eisenkot",
+    "credit": "File photo: Ronen Horesh, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "03-number",
+   "text": "Liran Avisar Ben Horin serves as finance minister, noted as the first woman in the role, with a family from Morocco and Tunisia.",
+   "src": "themedialine.org; timesofisrael.com",
+   "vis": {
+    "type": "number",
+    "title": "Cabinet Record",
+    "items": [
+     {
+      "value": "10",
+      "label": "Women at table"
+     }
+    ]
+   }
+  },
+  {
+   "id": "04-quote",
+   "text": "Prime Minister Eisenkot told lawmakers that new leadership is needed to close the chapter of division. Follow for news every hour.",
+   "src": "al-monitor.com",
+   "vis": {
+    "type": "outro",
+    "quote": "New leadership is needed to close the chapter of Oct. 7, division and internal rifts... Israeli society is bleeding.",
+    "who": "Gadi Eisenkot, Prime Minister",
+    "at": "leadership",
+    "q": "Prime Minister Eisenkot told lawmakers that new leadership is needed to close the chapter of division. Follow for news every hour.?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: יהב טרודלר (Yahav Trudler - Yahav Studio‬‏), CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Gadi_Eisenkot_2_(cropped2).jpg",
+   "title": "Gadi Eisenkot 2 (cropped2).jpg",
+   "q": "Gadi Eisenkot"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: Ronen Horesh, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Gadi_Eisenkot_(R_H_3639).jpg",
+   "title": "Gadi Eisenkot (R H 3639).jpg",
+   "q": "Gadi Eisenkot"
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: ישראל פרקר, CC BY 2.5",
+   "page": "https://commons.wikimedia.org/wiki/File:134100_jerusalem_israeli_knesset_PikiWiki_Israel.jpg",
+   "title": "134100 jerusalem israeli knesset PikiWiki Israel.jpg",
+   "q": "Israeli Knesset Jerusalem"
+  }
+ ],
+ "clips": [],
+ "speed": 1.03
+}
