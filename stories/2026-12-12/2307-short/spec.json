@@ -1,0 +1,153 @@
+{
+ "id": "2307-short",
+ "format": "short",
+ "style": "editorial",
+ "tone": "tragedy",
+ "comp": "studio",
+ "voice": "af_heart",
+ "date": "Dec 12, 2026",
+ "region": "Milwaukee",
+ "title": "Milwaukee Mosque Shooting Details Released #shorts",
+ "story": "Details emerge of deadly Milwaukee mosque shooting – and heroic response of security guards",
+ "sources": [
+  "theguardian.com: https://www.theguardian.com/us-news/2026/dec/12/milwaukee-dawa-mosque-shooting",
+  "cbs58.com: https://www.cbs58.com/news/milwaukee-police-ask-public-to-avoid-area-near-51st-and-teutonia-due-to-active-situation",
+  "pbs.org: https://www.pbs.org/newshour/nation/police-respond-to-shooting-at-milwaukee-islamic-center-with-possibly-multiple-victims",
+  "themirror.com: https://www.themirror.com/news/us-news/breaking-hero-security-guards-took-2133702",
+  "fox5ny.com: https://www.fox5ny.com/news/nyc-muslim-leaders-mourn-21-year-old-guard-killed-milwaukee-mosque-urge-stronger-mosque-security",
+  "fox26houston.com: https://www.fox26houston.com/news/milwaukee-islamic-dawah-center-shooting-what-we-know-about-victims"
+ ],
+ "image_queries": [
+  "Milwaukee mosque",
+  "Milwaukee skyline"
+ ],
+ "footage_queries": [
+  "Milwaukee police car",
+  "Milwaukee street",
+  "Wisconsin police"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "According to police and reports, a gunman wearing ballistic armor bearing a swastika opened fire outside a Milwaukee mosque as Friday afternoon prayers were concluding.",
+   "src": "Associated Press",
+   "vis": {
+    "type": "headline",
+    "kicker": "MILWAUKEE ATTACK",
+    "big": "Gunman Opens Fire | At Mosque",
+    "sub": "Friday prayers",
+    "subAt": "prayers",
+    "photo": "img-1.jpg",
+    "see": "Milwaukee Islamic Dawa Center",
+    "credit": "File photo: Michael Barera, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "01-number",
+   "text": "Relatives, mosque officials, and community leaders stated that 21-year-old security guard David Alston was working or volunteering at the door on his first shift when he was killed.",
+   "src": "Associated Press",
+   "vis": {
+    "type": "number",
+    "title": "Casualties",
+    "items": [
+     {
+      "value": "21",
+      "label": "guard age",
+      "at": "Alston"
+     },
+     {
+      "value": "2",
+      "label": "total deaths",
+      "at": "killed"
+     }
+    ],
+    "photo": "img-0.jpg",
+    "see": "David Alston",
+    "credit": "File photo: Gage Skidmore from Peoria, AZ, United States of America, CC BY-SA 2.0"
+   }
+  },
+  {
+   "id": "02-number",
+   "text": "The Mirror US stated that the security guards took down the gunman within 26 seconds.",
+   "src": "The Mirror US",
+   "vis": {
+    "type": "number",
+    "title": "Response Time",
+    "items": [
+     {
+      "value": "26",
+      "label": "seconds",
+      "at": "26"
+     }
+    ],
+    "photo": "img-1.jpg",
+    "credit": "File photo: Michael Barera, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "03-quote",
+   "text": "Milwaukee Police Chief Jeffrey Norman said, \"By his quick and courageous actions, the individual prevented multiple casualties.\"",
+   "src": "Milwaukee Police Chief Jeffrey Norman",
+   "vis": {
+    "type": "quote",
+    "quote": "By his quick and courageous actions, the individual prevented multiple casualties",
+    "who": "Jeffrey Norman, Police Chief",
+    "at": "actions",
+    "photo": "img-0.jpg",
+    "see": "Jeffrey Norman",
+    "credit": "File photo: Gage Skidmore from Peoria, AZ, United States of America, CC BY-SA 2.0"
+   }
+  },
+  {
+   "id": "04-headline",
+   "text": "Milwaukee Police Chief Jeffrey Norman said that, based on their preliminary investigation, they believe this was a targeted attack on the Muslim community.",
+   "src": "Milwaukee Police Chief Jeffrey Norman",
+   "vis": {
+    "type": "headline",
+    "kicker": "INVESTIGATION",
+    "big": "Targeted Attack | On Muslims",
+    "sub": "Hate crime",
+    "subAt": "attack",
+    "photo": "img-0.jpg",
+    "credit": "File photo: Gage Skidmore from Peoria, AZ, United States of America, CC BY-SA 2.0"
+   }
+  },
+  {
+   "id": "05-outro",
+   "text": "Will authorities release more details soon? Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "Will authorities release more details?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Gage Skidmore from Peoria, AZ, United States of America, CC BY-SA 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Jeffrey_Dean_Morgan,_Andrew_Lincoln_%26_Norman_Reedus_(27958763904).jpg",
+   "title": "Jeffrey Dean Morgan, Andrew Lincoln & Norman Reedus (27958763904).jpg",
+   "q": "Jeffrey Norman"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: Michael Barera, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Milwaukee_March_2024_4_(Milwaukee_skyline_and_Milwaukee_River).jpg",
+   "title": "Milwaukee March 2024 4 (Milwaukee skyline and Milwaukee River).jpg",
+   "q": "Milwaukee skyline"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: CCTV, 2025, Public domain",
+   "old": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Driver_Crashes_into_Police_Cars_During_100-mph_Chase_from_Wisconsin_to_Illinois.webm",
+   "title": "Driver Crashes into Police Cars During 100-mph Chase from Wisconsin to Illinois.webm",
+   "q": "Wisconsin police"
+  }
+ ],
+ "speed": 1.03
+}
