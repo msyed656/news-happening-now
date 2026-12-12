@@ -1,0 +1,180 @@
+{
+ "id": "2107-short",
+ "format": "short",
+ "style": "editorial",
+ "tone": "conflict",
+ "comp": "studio",
+ "voice": "af_heart",
+ "date": "Dec 12, 2026",
+ "region": "Washington D.C.",
+ "title": "Senate Passes Stopgap Funding Bill to Avert Shutdown #shorts",
+ "story": "Senate clears key hurdle to avert government shutdown",
+ "sources": [
+  "axios.com: https://www.axios.com/2026/12/11/government-shutdown-senate-congress-midnight-deadline",
+  "livemint.com: https://www.livemint.com/news/us-news/us-senate-passes-bill-to-avert-government-shutdown-hours-before-deadline-sending-it-to-trump-11797044681519.html",
+  "ceoeconomy.com: https://ceoeconomy.com/article/senate-clears-path-to-avert-shutdown-after-sen-rick-scott-drops-daylig",
+  "cbs58.com: https://cbs58.com/news/senate-takes-key-step-toward-averting-a-midnight-government-shutdown",
+  "latimes.com: https://www.latimes.com/politics/story/2026-12-11/senators-poised-to-vote-on-bill-to-avert-shutdown-pushing-key-decisions-into-next-year",
+  "theguardian.com: https://www.theguardian.com/us-news/2026/dec/11/us-senate-passes-bill-avoid-government-shutdown"
+ ],
+ "image_queries": [
+  "United States Capitol building",
+  "Senate chamber Washington DC"
+ ],
+ "footage_queries": [
+  "Washington DC Capitol",
+  "US Senate building",
+  "Congress capitol steps"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "The U.S. Senate cleared a key hurdle to avert a government shutdown before a midnight deadline.",
+   "src": "axios.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "GOVERNMENT FUNDING",
+    "big": "Senate Clears | Key Hurdle",
+    "sub": "Averting midnight shutdown",
+    "subAt": "shutdown",
+    "photo": "img-0.jpg",
+    "see": "United States Capitol",
+    "credit": "File photo: Tyler Merbler from USA, CC BY 2.0"
+   }
+  },
+  {
+   "id": "01-number",
+   "text": "The procedural vote to advance the bill passed 85-14, followed by a final approval vote of 82-14.",
+   "src": "reuters.com",
+   "vis": {
+    "type": "photo",
+    "photo": "img-3.jpg",
+    "caption": "Senate Votes",
+    "credit": "File photo: Albert Berghaus, after Edward Jump, artist, Public domain"
+   }
+  },
+  {
+   "id": "02-photo",
+   "text": "Senator Rick Scott dropped his hold regarding daylight saving time, allowing the vote to proceed.",
+   "src": "axios.com",
+   "vis": {
+    "type": "photo",
+    "photo": "img-1.jpg",
+    "see": "Rick Scott",
+    "caption": "Senator Rick Scott",
+    "at": "Scott",
+    "credit": "File photo: United States Senate Photographic Studio, Public domain"
+   }
+  },
+  {
+   "id": "03-quote",
+   "text": "President Donald Trump posted on social media that we don't want to do anything to stop the Senate from keeping the Government open.",
+   "src": "foxnews.com",
+   "vis": {
+    "type": "headline",
+    "big": "Donald Trump, President",
+    "sub": "",
+    "photo": "img-2.jpg",
+    "see": "Donald Trump",
+    "credit": "File photo: Shealeah Craighead, Public domain"
+   }
+  },
+  {
+   "id": "04-quote",
+   "text": "Senate Majority Leader John Thune commented that legislative prospects moving forward get challenging unless people want to be here on Christmas Eve.",
+   "src": "axios.com",
+   "vis": {
+    "type": "quote",
+    "quote": "gets challenging, as you know",
+    "who": "John Thune, Senate Majority Leader",
+    "at": "challenging"
+   }
+  },
+  {
+   "id": "05-list",
+   "text": "The stopgap bill extends federal funding through March 19, and was sent to President Trump to be signed into law.",
+   "src": "theguardian.com",
+   "vis": {
+    "type": "list",
+    "title": "Bill Details",
+    "items": [
+     {
+      "label": "Through March 19",
+      "at": "March"
+     },
+     {
+      "label": "Sent to President Trump",
+      "at": "Trump"
+     }
+    ]
+   }
+  },
+  {
+   "id": "06-outro",
+   "text": "Will Congress reach a long term budget deal next year? Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "Will Congress reach a budget deal?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Tyler Merbler from USA, CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:2021_storming_of_the_United_States_Capitol_DSC09254-2_(50820534063)_(retouched).jpg",
+   "title": "2021 storming of the United States Capitol DSC09254-2 (50820534063) (retouched).jpg",
+   "q": "United States Capitol"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: United States Senate Photographic Studio, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Official_Portrait_of_Senator_Rick_Scott_(R-FL).jpg",
+   "title": "Official Portrait of Senator Rick Scott (R-FL).jpg",
+   "q": "Rick Scott"
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: Shealeah Craighead, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Donald_Trump_official_portrait.jpg",
+   "title": "Donald Trump official portrait.jpg",
+   "q": "Donald Trump"
+  },
+  {
+   "file": "img-3.jpg",
+   "credit": "File photo: Albert Berghaus, after Edward Jump, artist, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:The_ladies%27_gallery_in_the_Senate_chamber,_Washington,_D.C._The_gentlemen%27s_gallery_in_the_Senate_chamber,_Washington,_D.C._-_-_Bgms_(or_Brgms),_from_a_sketch_by_E._Jump._LCCN2011645260.jpg",
+   "title": "The ladies' gallery in the Senate chamber, Washington, D.C. The gentlemen's gallery in the Senate chamber, Washington, D.C. - - Bgms (or Brgms), from a sketch by E. Jump. LCCN2011645260.jpg",
+   "q": "Senate chamber Washington DC"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: Bill Cassidy, 2021, Public domain",
+   "old": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Bill_Cassidy_during_the_2021_storming_of_the_United_States_Capitol.ogv",
+   "title": "Bill Cassidy during the 2021 storming of the United States Capitol.ogv",
+   "q": "United States Capitol"
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: VOA, 2017, Public domain",
+   "old": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Florida_Governor_Rick_Scott_on_Evacuations.webmsd.webm",
+   "title": "Florida Governor Rick Scott on Evacuations.webmsd.webm",
+   "q": "Rick Scott"
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "FILE FOOTAGE: Trump White House Archived, Take, Public domain",
+   "old": true,
+   "page": "https://commons.wikimedia.org/wiki/File:President_Donald_J._Trump_Departure_Ceremony.webm",
+   "title": "President Donald J. Trump Departure Ceremony.webm",
+   "q": "Donald Trump"
+  }
+ ],
+ "speed": 1.03
+}
