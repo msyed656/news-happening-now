@@ -230,7 +230,24 @@
     }
    ],
    "actions": []
+  },
+  {
+   "at": "2026-12-12T07:14:55.133Z",
+   "ok": false,
+   "problems": [
+    {
+     "what": "Hourly Short is late",
+     "detail": "last one uploaded 2.0 h ago: https://youtube.com/shorts/KRvJdB3JE14"
+    },
+    {
+     "what": "Run 48934440207 failed",
+     "detail": "The script did not pass the format gate.",
+     "fix": "retry",
+     "log": "make\tUNKNOWN STEP\t2026-12-12T06:07:23.9147534Z (node:4146) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.\nmake\tUNKNOWN STEP\t2026-12-12T06:07:47.4702115Z if (long ? spoken < 1100 : spoken < 80 || spoken > 160) throw new Error(`bad length ${spoken} words`);\nmake\tUNKNOWN STEP\t2026-12-12T06:07:47.4703708Z Error: bad length 78 words\nmake\tUNKNOWN STEP\t2026-12-12T06:07:47.4792757Z ##[error]Process completed with exit code 1.\nmake\tUNKNOWN STEP\t2026-12-12T06:07:47.7094341Z ^[[36;1mgit commit -qm \"story: $(cat .last-story 2>/dev/null || echo failed run)\"^[[0m\nmake\tUNKNOWN STEP\t2026-12-12T06:07:47.7095476Z ^[[36;1m# several runs can finish together: retry, and on a clash keep this run's records (never fails the run)^[[0m"
+    }
+   ],
+   "actions": []
   }
  ],
- "status": "Run 48934440207 failed"
+ "status": "Hourly Short is late; Run 48934440207 failed"
 }
