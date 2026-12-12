@@ -1,0 +1,137 @@
+{
+ "id": "1807-short",
+ "format": "short",
+ "style": "journalism",
+ "tone": "tragedy",
+ "comp": "studio",
+ "voice": "ms:en-US-BrianNeural",
+ "date": "Dec 12, 2026",
+ "region": "Gaza Strip",
+ "title": "Gaza Strikes Kill 15, Including National Athlete #shorts",
+ "story": "Palestinian basketball player among 10 killed in Israeli strikes in Gaza",
+ "sources": [
+  "newarab.com: https://www.newarab.com/news/israeli-strikes-kill-dozens-gaza-including-basketball-player",
+  "timesofisrael.com: https://www.timesofisrael.com/strikes-in-gaza-said-to-kill-15-including-girl-idf-says-terror-operatives-targeted/",
+  "thenational.scot: https://www.thenational.scot/news/26813031.10-palestinians-killed-gadi-eisenkots-first-day-prime-minister/",
+  "trtworld.com: https://www.trtworld.com/article/1e0ea59d3364",
+  "internazionale.it: https://www.internazionale.it/ultime-notizie-reuters/2026/12/11/palestinian-basketball-player-among-10-killed-in-israeli-strikes-in-gaza"
+ ],
+ "image_queries": [
+  "Gaza Strip rubble",
+  "Gaza City street"
+ ],
+ "footage_queries": [
+  "Gaza rubble",
+  "Khan Younis destruction",
+  "Gaza airstrike damage"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "Israeli airstrikes across Gaza killed at least 10 people on Friday, including a national basketball player.",
+   "src": "The New Arab, The Times of Israel, The National",
+   "vis": {
+    "type": "headline",
+    "kicker": "GAZA STRIKES",
+    "big": "10 Killed | Friday Strikes",
+    "sub": "National basketball player among victims",
+    "subAt": "basketball",
+    "photo": "img-0.jpg",
+    "credit": "File photo: Ashraf Amra, CC BY-SA 3.0 igo"
+   }
+  },
+  {
+   "id": "01-map",
+   "text": "Strikes hit a tent in Zeitoun, killing a newly married couple, along with sites in Maghazi, Saftawi, Darraj, Khan Younis, and Nuseirat.",
+   "src": "The National, The Times of Israel",
+   "vis": {
+    "type": "headline",
+    "big": "Strike Locations"
+   }
+  },
+  {
+   "id": "02-number",
+   "text": "The Palestine Olympic Committee reports 1,023 people from Palestinian sporting and youth movements have been killed since the war began.",
+   "src": "The New Arab, The Times of Israel",
+   "vis": {
+    "type": "number",
+    "title": "Sporting Movement Casualties",
+    "items": [
+     {
+      "value": "1,023",
+      "label": "Total killed from sports",
+      "at": "1,023"
+     }
+    ]
+   }
+  },
+  {
+   "id": "03-versus",
+   "text": "The Israel Defense Forces say forces targeted operatives in a number of strikes and identified player Musa Khaled Musa as a commander in Islamic Jihad.",
+   "src": "The Times of Israel, The National, The New Arab",
+   "vis": {
+    "type": "versus",
+    "left": {
+     "label": "IDF",
+     "value": "Targeted operatives",
+     "at": "targeted"
+    },
+    "right": {
+     "label": "Officials",
+     "value": "National athlete",
+     "at": "player"
+    }
+   }
+  },
+  {
+   "id": "04-quote",
+   "text": "Civil defence spokesperson Mahmoud Bassal says the escalation continues despite expectations that it might subside following a new government.",
+   "src": "The New Arab",
+   "vis": {
+    "type": "quote",
+    "quote": "The escalation of Israeli aggression continues",
+    "who": "Mahmoud Bassal, Civil Defence",
+    "at": "escalation"
+   }
+  },
+  {
+   "id": "05-headline",
+   "text": "The strikes occurred on the first full day in office of Israel's new prime minister, Gadi Eisenkot.",
+   "src": "The New Arab, TRT World, The National",
+   "vis": {
+    "type": "headline",
+    "kicker": "NEW LEADERSHIP",
+    "big": "Gadi Eisenkot | Prime Minister",
+    "sub": "First full day in office",
+    "subAt": "Eisenkot",
+    "photo": "img-0.jpg",
+    "credit": "File photo: Ashraf Amra, CC BY-SA 3.0 igo"
+   }
+  },
+  {
+   "id": "06-outro",
+   "text": "Will these strikes impact the ongoing ceasefire framework? Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "Will strikes impact the ceasefire?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Ashraf Amra, CC BY-SA 3.0 igo",
+   "page": "https://commons.wikimedia.org/wiki/File:Palestinians_under_the_rubble_after_Israeli_airstrike_of_homes_in_the_Gaza_Strip.jpg",
+   "title": "Palestinians under the rubble after Israeli airstrike of homes in the Gaza Strip.jpg",
+   "q": "Gaza Strip rubble"
+  }
+ ],
+ "clips": [],
+ "ms_voice": "en-US-BrianNeural",
+ "ms_rate": "+12%",
+ "ms_pitch": "+5Hz",
+ "ms_volume": "+8%",
+ "ms_punch": "soft"
+}
