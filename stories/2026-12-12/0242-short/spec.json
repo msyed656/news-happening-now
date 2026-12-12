@@ -1,0 +1,124 @@
+{
+ "id": "0242-short",
+ "format": "short",
+ "style": "journalism",
+ "tone": "tragedy",
+ "comp": "studio",
+ "voice": "ms:en-US-BrianNeural",
+ "date": "Dec 12, 2026",
+ "region": "Milwaukee",
+ "title": "Milwaukee Islamic Center Shooting Leaves Two Dead #shorts",
+ "story": "Two dead as gunman bearing a swastika opens fire at Milwaukee Islamic center, police say",
+ "sources": [
+  "genocidewatch.com: https://www.genocidewatch.com/single-post/two-dead-including-swastika-clad-shooter-who-livestreamed-attack-on-wisconsin-mosque",
+  "fox6now.com: https://www.fox6now.com/live-blog/news/milwaukee-police-dec-11-2026",
+  "channelnewsasia.com: https://www.channelnewsasia.com/world/two-dead-gunman-opens-fire-milwaukee-islamic-centre-police-say-6711411"
+ ],
+ "image_queries": [
+  "Milwaukee police cars",
+  "Islamic Dawa Center Milwaukee"
+ ],
+ "footage_queries": [
+  "Milwaukee police department",
+  "Milwaukee street",
+  "Wisconsin police car"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "Associated Press reports a 19-year-old heavily armed gunman wearing a tactical vest, helmet, and clothing or ballistic armor emblazoned with a swastika stopped his vehicle outside a mosque, got out, and immediately began firing an assault-style rifle.",
+   "src": "Associated Press",
+   "vis": {
+    "type": "headline",
+    "kicker": "MILWAUKEE SHOOTING",
+    "big": "GUNMAN WEARING SWASTIKA | OPENS FIRE AT MOSQUE",
+    "sub": "Two dead in attack",
+    "subAt": "two"
+   }
+  },
+  {
+   "id": "01-photo",
+   "text": "Fox6 News Milwaukee reports the attack happened on Friday afternoon, December 11, 2026, as prayer services were ending.",
+   "src": "Fox6 News Milwaukee",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-0.mp4",
+    "caption": "Islamic Dawa Center Milwaukee",
+    "at": "Friday",
+    "credit": "FILE FOOTAGE: CCTV, 2025, Public domain"
+   }
+  },
+  {
+   "id": "02-number",
+   "text": "Channel NewsAsia reports the gunman livestreamed the onslaught.",
+   "src": "Channel NewsAsia (CNA)",
+   "vis": {
+    "type": "number",
+    "title": "Casualties and Age",
+    "items": [
+     {
+      "value": "2",
+      "label": "Dead"
+     },
+     {
+      "value": "1",
+      "label": "Injured"
+     },
+     {
+      "value": "19",
+      "label": "Suspect age"
+     }
+    ]
+   }
+  },
+  {
+   "id": "03-quote",
+   "text": "Milwaukee Police Chief Jeffrey Norman praised the person who stopped the shooter, calling the individual's actions \"courageous\" and \"heroic,\" and adding that \"His actions were heroic, and we're grateful as he prevented others from harm\".",
+   "src": "Associated Press",
+   "vis": {
+    "type": "quote",
+    "quote": "His actions were heroic, and we're grateful as he prevented others from harm",
+    "who": "Milwaukee Police Chief Jeffrey Norman",
+    "at": "heroic"
+   }
+  },
+  {
+   "id": "04-headline",
+   "text": "Milwaukee Police Chief Jeffrey Norman states investigators believe it was \"a targeted attack on the Muslim community\".",
+   "src": "Fox6 News Milwaukee",
+   "vis": {
+    "type": "headline",
+    "kicker": "TARGETED ATTACK",
+    "big": "INVESTIGATORS SAY | TARGETED MUSLIM COMMUNITY",
+    "sub": "Active investigation continues",
+    "subAt": "investigators"
+   }
+  },
+  {
+   "id": "05-outro",
+   "text": "Will the ongoing FBI investigation reveal more details? Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "Will the FBI reveal more details?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: CCTV, 2025, Public domain",
+   "old": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Driver_Crashes_into_Police_Cars_During_100-mph_Chase_from_Wisconsin_to_Illinois.webm",
+   "title": "Driver Crashes into Police Cars During 100-mph Chase from Wisconsin to Illinois.webm",
+   "q": "Wisconsin police car"
+  }
+ ],
+ "ms_voice": "en-US-BrianNeural",
+ "ms_rate": "+12%",
+ "ms_pitch": "+5Hz",
+ "ms_volume": "+8%",
+ "ms_punch": "soft"
+}
