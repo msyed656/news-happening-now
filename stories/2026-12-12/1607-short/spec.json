@@ -1,0 +1,139 @@
+{
+ "id": "1607-short",
+ "format": "short",
+ "style": "journalism",
+ "tone": "tragedy",
+ "comp": "studio",
+ "voice": "ms:en-US-BrianNeural",
+ "date": "Dec 12, 2026",
+ "region": "Serbia",
+ "title": "Explosion at Serbian Defense Plant Causes Casualties #shorts",
+ "story": "Serbian Authorities Are Not Ruling Out Sabotage as Possible Cause of Explosion",
+ "sources": [
+  "kyivpost.com: https://www.kyivpost.com/post/92794",
+  "pravda.com.ua: https://www.pravda.com.ua/eng/news/2026/12/12/8067435/",
+  "tvpworld.com: https://tvpworld.com/97011469/serbia-explosives-plant-blasts-leave-11-dead-over-1600-injured",
+  "sbs.co.kr: https://news.sbs.co.kr/english/article.do?news_id=N1008890122",
+  "channelnewsasia.com: https://www.channelnewsasia.com/world/serbia-belgrade-explosion-prva-iskra-industrial-6711821",
+  "cbsnews.com: https://www.cbsnews.com/news/serbia-explosives-factory-explosion/"
+ ],
+ "image_queries": [
+  "Belgrade Serbia skyline",
+  "Serbian military factory"
+ ],
+ "footage_queries": [
+  "Serbia factory explosion",
+  "Baric Serbia smoke",
+  "Belgrade emergency responders"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "An explosion at a state-owned defense plant in Barič, Serbia, triggered a town-wide evacuation.",
+   "src": "Kyiv Post",
+   "vis": {
+    "type": "headline",
+    "kicker": "SERBIA BLAST",
+    "big": "Plant Explosion | Triggers Evacuation",
+    "sub": "Massive blast rocks Barič",
+    "subAt": "Barič",
+    "photo": "img-0.jpg",
+    "credit": "File photo: Bruno Toič, CC BY 3.0"
+   }
+  },
+  {
+   "id": "01-number",
+   "text": "Officials confirm at least 11 people died in the blast, and over 1,600 people sought medical treatment.",
+   "src": "SBS News",
+   "vis": {
+    "type": "number",
+    "title": "Casualties reported",
+    "items": [
+     {
+      "value": "11",
+      "label": "Confirmed deaths",
+      "at": "11"
+     },
+     {
+      "value": "1,600",
+      "label": "People injured",
+      "at": "1,600"
+     }
+    ]
+   }
+  },
+  {
+   "id": "02-quote",
+   "text": "Acting Defense Minister Bratislav Gašić states that the version of sabotage is not excluded.",
+   "src": "Kyiv Post",
+   "vis": {
+    "type": "headline",
+    "big": "Bratislav Gašić, Acting Defense Minister",
+    "sub": "",
+    "photo": "img-0.jpg",
+    "see": "Bratislav Gašić",
+    "credit": "File photo: Bruno Toič, CC BY 3.0"
+   }
+  },
+  {
+   "id": "03-photo",
+   "text": "Emergency teams stopped the fire from spreading to another sector containing hundreds of tons of explosives.",
+   "src": "Financial Times",
+   "vis": {
+    "type": "photo",
+    "photo": "img-0.jpg",
+    "caption": "Emergency response teams",
+    "at": "teams",
+    "credit": "File photo: Bruno Toič, CC BY 3.0"
+   }
+  },
+  {
+   "id": "04-list",
+   "text": "Authorities including the police, army, and the prosecutor for organized crime are conducting a joint investigation.",
+   "src": "OPB",
+   "vis": {
+    "type": "list",
+    "title": "Investigating agencies",
+    "items": [
+     {
+      "label": "Police",
+      "at": "police"
+     },
+     {
+      "label": "Army",
+      "at": "army"
+     },
+     {
+      "label": "Prosecutor for organized crime",
+      "at": "prosecutor"
+     }
+    ]
+   }
+  },
+  {
+   "id": "05-outro",
+   "text": "Will the investigation confirm sabotage? Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "Will the investigation confirm sabotage?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Bruno Toič, CC BY 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Na_uradnem_obisku_v_Sloveniji_minister_za_obrambo_Republike_Srbije_Bratislav_Ga%C5%A1i%C4%87_10.jpg",
+   "title": "Na uradnem obisku v Sloveniji minister za obrambo Republike Srbije Bratislav Gašić 10.jpg",
+   "q": "Bratislav Gašić"
+  }
+ ],
+ "clips": [],
+ "ms_voice": "en-US-BrianNeural",
+ "ms_rate": "+12%",
+ "ms_pitch": "+5Hz",
+ "ms_volume": "+8%",
+ "ms_punch": "soft"
+}

@@ -1,0 +1,781 @@
+{
+ "fps": 30,
+ "total": 35.633,
+ "width": 1080,
+ "height": 1920,
+ "style": "journalism",
+ "tone": "tragedy",
+ "backdrop": "img-0.jpg",
+ "scenes": [
+  {
+   "id": "00-headline",
+   "start": 0,
+   "voStart": 0.55,
+   "dur": 6.32,
+   "text": "An explosion at a state-owned defense plant in Barič, Serbia, triggered a town-wide evacuation.",
+   "src": "Kyiv Post",
+   "file": "stories/2026-12-12/1607-short/vo/scene-0.wav",
+   "sentences": [
+    {
+     "text": "An explosion at a state-owned defense plant in Barič, Serbia, triggered a town-wide evacuation.",
+     "start": 0.55,
+     "end": 6.1
+    }
+   ],
+   "words": [
+    {
+     "w": "An",
+     "k": "an",
+     "start": 0.55,
+     "end": 0.725
+    },
+    {
+     "w": "explosion",
+     "k": "explosion",
+     "start": 0.725,
+     "end": 1.309
+    },
+    {
+     "w": "at",
+     "k": "at",
+     "start": 1.309,
+     "end": 1.485
+    },
+    {
+     "w": "a",
+     "k": "a",
+     "start": 1.485,
+     "end": 1.602
+    },
+    {
+     "w": "state-owned",
+     "k": "stateowned",
+     "start": 1.602,
+     "end": 2.303
+    },
+    {
+     "w": "defense",
+     "k": "defense",
+     "start": 2.303,
+     "end": 2.77
+    },
+    {
+     "w": "plant",
+     "k": "plant",
+     "start": 2.77,
+     "end": 3.121
+    },
+    {
+     "w": "in",
+     "k": "in",
+     "start": 3.121,
+     "end": 3.296
+    },
+    {
+     "w": "Barič,",
+     "k": "barič",
+     "start": 3.296,
+     "end": 3.705
+    },
+    {
+     "w": "Serbia,",
+     "k": "serbia",
+     "start": 3.705,
+     "end": 4.172
+    },
+    {
+     "w": "triggered",
+     "k": "triggered",
+     "start": 4.172,
+     "end": 4.756
+    },
+    {
+     "w": "a",
+     "k": "a",
+     "start": 4.756,
+     "end": 4.873
+    },
+    {
+     "w": "town-wide",
+     "k": "townwide",
+     "start": 4.873,
+     "end": 5.457
+    },
+    {
+     "w": "evacuation.",
+     "k": "evacuation",
+     "start": 5.457,
+     "end": 6.1
+    }
+   ],
+   "vis": {
+    "type": "headline",
+    "kicker": "SERBIA BLAST",
+    "big": "Plant Explosion | Triggers Evacuation",
+    "sub": "Massive blast rocks Barič",
+    "subAt": "Barič",
+    "photo": "img-0.jpg",
+    "credit": "File photo: Bruno Toič, CC BY 3.0"
+   }
+  },
+  {
+   "id": "01-number",
+   "start": 6.32,
+   "voStart": 6.42,
+   "dur": 6.532,
+   "text": "Officials confirm at least 11 people died in the blast, and over 1,600 people sought medical treatment.",
+   "src": "SBS News",
+   "file": "stories/2026-12-12/1607-short/vo/scene-1.wav",
+   "sentences": [
+    {
+     "text": "Officials confirm at least 11 people died in the blast, and over 1,600 people sought medical treatment.",
+     "start": 6.42,
+     "end": 12.632
+    }
+   ],
+   "words": [
+    {
+     "w": "Officials",
+     "k": "officials",
+     "start": 6.42,
+     "end": 7.023
+    },
+    {
+     "w": "confirm",
+     "k": "confirm",
+     "start": 7.023,
+     "end": 7.506
+    },
+    {
+     "w": "at",
+     "k": "at",
+     "start": 7.506,
+     "end": 7.687
+    },
+    {
+     "w": "least",
+     "k": "least",
+     "start": 7.687,
+     "end": 8.048
+    },
+    {
+     "w": "11",
+     "k": "11",
+     "start": 8.048,
+     "end": 8.229
+    },
+    {
+     "w": "people",
+     "k": "people",
+     "start": 8.229,
+     "end": 8.651
+    },
+    {
+     "w": "died",
+     "k": "died",
+     "start": 8.651,
+     "end": 8.953
+    },
+    {
+     "w": "in",
+     "k": "in",
+     "start": 8.953,
+     "end": 9.134
+    },
+    {
+     "w": "the",
+     "k": "the",
+     "start": 9.134,
+     "end": 9.375
+    },
+    {
+     "w": "blast,",
+     "k": "blast",
+     "start": 9.375,
+     "end": 9.797
+    },
+    {
+     "w": "and",
+     "k": "and",
+     "start": 9.797,
+     "end": 10.039
+    },
+    {
+     "w": "over",
+     "k": "over",
+     "start": 10.039,
+     "end": 10.34
+    },
+    {
+     "w": "1,600",
+     "k": "1600",
+     "start": 10.34,
+     "end": 10.702
+    },
+    {
+     "w": "people",
+     "k": "people",
+     "start": 10.702,
+     "end": 11.124
+    },
+    {
+     "w": "sought",
+     "k": "sought",
+     "start": 11.124,
+     "end": 11.546
+    },
+    {
+     "w": "medical",
+     "k": "medical",
+     "start": 11.546,
+     "end": 12.029
+    },
+    {
+     "w": "treatment.",
+     "k": "treatment",
+     "start": 12.029,
+     "end": 12.632
+    }
+   ],
+   "vis": {
+    "type": "number",
+    "title": "Casualties reported",
+    "items": [
+     {
+      "value": "11",
+      "label": "Confirmed deaths",
+      "at": "11"
+     },
+     {
+      "value": "1,600",
+      "label": "People injured",
+      "at": "1,600"
+     }
+    ]
+   }
+  },
+  {
+   "id": "02-quote",
+   "start": 12.852,
+   "voStart": 12.952,
+   "dur": 5.153,
+   "text": "Acting Defense Minister Bratislav Gašić states that the version of sabotage is not excluded.",
+   "src": "Kyiv Post",
+   "file": "stories/2026-12-12/1607-short/vo/scene-2.wav",
+   "sentences": [
+    {
+     "text": "Acting Defense Minister Bratislav Gašić states that the version of sabotage is not excluded.",
+     "start": 12.952,
+     "end": 17.785
+    }
+   ],
+   "words": [
+    {
+     "w": "Acting",
+     "k": "acting",
+     "start": 12.952,
+     "end": 13.32
+    },
+    {
+     "w": "Defense",
+     "k": "defense",
+     "start": 13.32,
+     "end": 13.74
+    },
+    {
+     "w": "Minister",
+     "k": "minister",
+     "start": 13.74,
+     "end": 14.213
+    },
+    {
+     "w": "Bratislav",
+     "k": "bratislav",
+     "start": 14.213,
+     "end": 14.738
+    },
+    {
+     "w": "Gašić",
+     "k": "gašić",
+     "start": 14.738,
+     "end": 15.053
+    },
+    {
+     "w": "states",
+     "k": "states",
+     "start": 15.053,
+     "end": 15.421
+    },
+    {
+     "w": "that",
+     "k": "that",
+     "start": 15.421,
+     "end": 15.684
+    },
+    {
+     "w": "the",
+     "k": "the",
+     "start": 15.684,
+     "end": 15.894
+    },
+    {
+     "w": "version",
+     "k": "version",
+     "start": 15.894,
+     "end": 16.314
+    },
+    {
+     "w": "of",
+     "k": "of",
+     "start": 16.314,
+     "end": 16.472
+    },
+    {
+     "w": "sabotage",
+     "k": "sabotage",
+     "start": 16.472,
+     "end": 16.944
+    },
+    {
+     "w": "is",
+     "k": "is",
+     "start": 16.944,
+     "end": 17.102
+    },
+    {
+     "w": "not",
+     "k": "not",
+     "start": 17.102,
+     "end": 17.312
+    },
+    {
+     "w": "excluded.",
+     "k": "excluded",
+     "start": 17.312,
+     "end": 17.785
+    }
+   ],
+   "vis": {
+    "type": "headline",
+    "big": "Bratislav Gašić, Acting Defense Minister",
+    "sub": "",
+    "photo": "img-0.jpg",
+    "see": "Bratislav Gašić",
+    "credit": "File photo: Bruno Toič, CC BY 3.0"
+   }
+  },
+  {
+   "id": "03-photo",
+   "start": 18.005,
+   "voStart": 18.105,
+   "dur": 5.615,
+   "text": "Emergency teams stopped the fire from spreading to another sector containing hundreds of tons of explosives.",
+   "src": "Financial Times",
+   "file": "stories/2026-12-12/1607-short/vo/scene-3.wav",
+   "sentences": [
+    {
+     "text": "Emergency teams stopped the fire from spreading to another sector containing hundreds of tons of explosives.",
+     "start": 18.105,
+     "end": 23.4
+    }
+   ],
+   "words": [
+    {
+     "w": "Emergency",
+     "k": "emergency",
+     "start": 18.105,
+     "end": 18.595
+    },
+    {
+     "w": "teams",
+     "k": "teams",
+     "start": 18.595,
+     "end": 18.889
+    },
+    {
+     "w": "stopped",
+     "k": "stopped",
+     "start": 18.889,
+     "end": 19.282
+    },
+    {
+     "w": "the",
+     "k": "the",
+     "start": 19.282,
+     "end": 19.478
+    },
+    {
+     "w": "fire",
+     "k": "fire",
+     "start": 19.478,
+     "end": 19.723
+    },
+    {
+     "w": "from",
+     "k": "from",
+     "start": 19.723,
+     "end": 19.968
+    },
+    {
+     "w": "spreading",
+     "k": "spreading",
+     "start": 19.968,
+     "end": 20.458
+    },
+    {
+     "w": "to",
+     "k": "to",
+     "start": 20.458,
+     "end": 20.605
+    },
+    {
+     "w": "another",
+     "k": "another",
+     "start": 20.605,
+     "end": 20.998
+    },
+    {
+     "w": "sector",
+     "k": "sector",
+     "start": 20.998,
+     "end": 21.341
+    },
+    {
+     "w": "containing",
+     "k": "containing",
+     "start": 21.341,
+     "end": 21.88
+    },
+    {
+     "w": "hundreds",
+     "k": "hundreds",
+     "start": 21.88,
+     "end": 22.321
+    },
+    {
+     "w": "of",
+     "k": "of",
+     "start": 22.321,
+     "end": 22.468
+    },
+    {
+     "w": "tons",
+     "k": "tons",
+     "start": 22.468,
+     "end": 22.714
+    },
+    {
+     "w": "of",
+     "k": "of",
+     "start": 22.714,
+     "end": 22.861
+    },
+    {
+     "w": "explosives.",
+     "k": "explosives",
+     "start": 22.861,
+     "end": 23.4
+    }
+   ],
+   "vis": {
+    "type": "photo",
+    "photo": "img-0.jpg",
+    "caption": "Emergency response teams",
+    "at": "teams",
+    "credit": "File photo: Bruno Toič, CC BY 3.0"
+   }
+  },
+  {
+   "id": "04-list",
+   "start": 23.62,
+   "voStart": 23.72,
+   "dur": 6.589,
+   "text": "Authorities including the police, army, and the prosecutor for organized crime are conducting a joint investigation.",
+   "src": "OPB",
+   "file": "stories/2026-12-12/1607-short/vo/scene-4.wav",
+   "sentences": [
+    {
+     "text": "Authorities including the police, army, and the prosecutor for organized crime are conducting a joint investigation.",
+     "start": 23.72,
+     "end": 29.989
+    }
+   ],
+   "words": [
+    {
+     "w": "Authorities",
+     "k": "authorities",
+     "start": 23.72,
+     "end": 24.369
+    },
+    {
+     "w": "including",
+     "k": "including",
+     "start": 24.369,
+     "end": 24.909
+    },
+    {
+     "w": "the",
+     "k": "the",
+     "start": 24.909,
+     "end": 25.125
+    },
+    {
+     "w": "police,",
+     "k": "police",
+     "start": 25.125,
+     "end": 25.557
+    },
+    {
+     "w": "army,",
+     "k": "army",
+     "start": 25.557,
+     "end": 25.882
+    },
+    {
+     "w": "and",
+     "k": "and",
+     "start": 25.882,
+     "end": 26.098
+    },
+    {
+     "w": "the",
+     "k": "the",
+     "start": 26.098,
+     "end": 26.314
+    },
+    {
+     "w": "prosecutor",
+     "k": "prosecutor",
+     "start": 26.314,
+     "end": 26.909
+    },
+    {
+     "w": "for",
+     "k": "for",
+     "start": 26.909,
+     "end": 27.125
+    },
+    {
+     "w": "organized",
+     "k": "organized",
+     "start": 27.125,
+     "end": 27.665
+    },
+    {
+     "w": "crime",
+     "k": "crime",
+     "start": 27.665,
+     "end": 27.989
+    },
+    {
+     "w": "are",
+     "k": "are",
+     "start": 27.989,
+     "end": 28.206
+    },
+    {
+     "w": "conducting",
+     "k": "conducting",
+     "start": 28.206,
+     "end": 28.8
+    },
+    {
+     "w": "a",
+     "k": "a",
+     "start": 28.8,
+     "end": 28.908
+    },
+    {
+     "w": "joint",
+     "k": "joint",
+     "start": 28.908,
+     "end": 29.232
+    },
+    {
+     "w": "investigation.",
+     "k": "investigation",
+     "start": 29.232,
+     "end": 29.989
+    }
+   ],
+   "vis": {
+    "type": "list",
+    "title": "Investigating agencies",
+    "items": [
+     {
+      "label": "Police",
+      "at": "police"
+     },
+     {
+      "label": "Army",
+      "at": "army"
+     },
+     {
+      "label": "Prosecutor for organized crime",
+      "at": "prosecutor"
+     }
+    ]
+   }
+  },
+  {
+   "id": "05-outro",
+   "start": 30.209,
+   "voStart": 30.309,
+   "dur": 5.424,
+   "text": "Will the investigation confirm sabotage? Follow for news every hour.",
+   "src": "",
+   "file": "stories/2026-12-12/1607-short/vo/scene-5.wav",
+   "sentences": [
+    {
+     "text": "Will the investigation confirm sabotage? Follow for news every hour.",
+     "start": 30.309,
+     "end": 34.533
+    }
+   ],
+   "words": [
+    {
+     "w": "Will",
+     "k": "will",
+     "start": 30.309,
+     "end": 30.62
+    },
+    {
+     "w": "the",
+     "k": "the",
+     "start": 30.62,
+     "end": 30.868
+    },
+    {
+     "w": "investigation",
+     "k": "investigation",
+     "start": 30.868,
+     "end": 31.738
+    },
+    {
+     "w": "confirm",
+     "k": "confirm",
+     "start": 31.738,
+     "end": 32.235
+    },
+    {
+     "w": "sabotage?",
+     "k": "sabotage",
+     "start": 32.235,
+     "end": 32.856
+    },
+    {
+     "w": "Follow",
+     "k": "follow",
+     "start": 32.856,
+     "end": 33.291
+    },
+    {
+     "w": "for",
+     "k": "for",
+     "start": 33.291,
+     "end": 33.539
+    },
+    {
+     "w": "news",
+     "k": "news",
+     "start": 33.539,
+     "end": 33.85
+    },
+    {
+     "w": "every",
+     "k": "every",
+     "start": 33.85,
+     "end": 34.222
+    },
+    {
+     "w": "hour.",
+     "k": "hour",
+     "start": 34.222,
+     "end": 34.533
+    }
+   ],
+   "vis": {
+    "type": "outro",
+    "q": "Will the investigation confirm sabotage?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "cues": {
+  "boom": {
+   "t": 0,
+   "sfx": "boom"
+  },
+  "01-number.in": {
+   "t": 6.32,
+   "sfx": "whoosh"
+  },
+  "01-number.n0": {
+   "t": 8.048,
+   "sfx": "ticks12"
+  },
+  "01-number.n0end": {
+   "t": 9.048,
+   "sfx": "stamp"
+  },
+  "01-number.n1": {
+   "t": 10.34,
+   "sfx": "ticks12"
+  },
+  "01-number.n1end": {
+   "t": 11.34,
+   "sfx": "stamp"
+  },
+  "02-quote.in": {
+   "t": 12.852,
+   "sfx": "whoosh"
+  },
+  "02-quote.big": {
+   "t": 12.902,
+   "sfx": "thud"
+  },
+  "03-photo.in": {
+   "t": 18.005,
+   "sfx": "whoosh"
+  },
+  "04-list.in": {
+   "t": 23.62,
+   "sfx": "whoosh"
+  },
+  "04-list.i0": {
+   "t": 25.125,
+   "sfx": "pop"
+  },
+  "04-list.i1": {
+   "t": 25.557,
+   "sfx": "pop"
+  },
+  "04-list.i2": {
+   "t": 26.314,
+   "sfx": "pop"
+  },
+  "05-outro.in": {
+   "t": 30.209,
+   "sfx": "whoosh"
+  },
+  "05-outro.q": {
+   "t": 30.309,
+   "sfx": "stamp"
+  },
+  "05-outro.cta": {
+   "t": 30.309,
+   "sfx": "pop"
+  }
+ },
+ "sources": [
+  "kyivpost.com: https://www.kyivpost.com/post/92794",
+  "pravda.com.ua: https://www.pravda.com.ua/eng/news/2026/12/12/8067435/",
+  "tvpworld.com: https://tvpworld.com/97011469/serbia-explosives-plant-blasts-leave-11-dead-over-1600-injured",
+  "sbs.co.kr: https://news.sbs.co.kr/english/article.do?news_id=N1008890122",
+  "channelnewsasia.com: https://www.channelnewsasia.com/world/serbia-belgrade-explosion-prva-iskra-industrial-6711821",
+  "cbsnews.com: https://www.cbsnews.com/news/serbia-explosives-factory-explosion/"
+ ],
+ "date": "Dec 12, 2026",
+ "region": "Serbia",
+ "tension": "03-photo"
+}
