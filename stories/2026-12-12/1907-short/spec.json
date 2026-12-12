@@ -1,0 +1,132 @@
+{
+ "id": "1907-short",
+ "format": "short",
+ "style": "editorial",
+ "tone": "tragedy",
+ "comp": "studio",
+ "voice": "af_heart",
+ "date": "Dec 12, 2026",
+ "region": "Serbia",
+ "title": "11 Killed in Massive Serbian Explosives Plant Blasts #shorts",
+ "story": "Blasts at Serbian explosives plant kill 11, injure more than 1,700",
+ "sources": [
+  "cbsnews.com: https://www.cbsnews.com/news/serbia-explosives-factory-explosion/",
+  "channelnewsasia.com: https://www.channelnewsasia.com/world/serbia-belgrade-explosion-prva-iskra-industrial-6711821",
+  "united24media.com: https://united24media.com/world/deadly-blasts-rock-serbian-explosives-plant-linked-to-firms-russia-accused-of-arming-ukraine-25174",
+  "itv.com: https://www.itv.com/news/2026-12-12/huge-blast-at-a-serbian-explosives-factory-injures-many-forcing-evacuations",
+  "wkms.org: https://www.wkms.org/npr-news/2026-12-12/huge-blast-at-serbian-explosives-factory-kills-at-least-11-and-injures-over-1-700",
+  "2news.com: https://www.2news.com/news/national/huge-blast-levels-serbian-explosives-factory-killing-at-least-11-and-injuring-over-1-700/article_62531c8b-582e-596f-9ad7-f6aa59fd50d9.html"
+ ],
+ "image_queries": [
+  "Belgrade skyline",
+  "Sava River Serbia"
+ ],
+ "footage_queries": [
+  "Serbia factory",
+  "factory fire disaster",
+  "rescue emergency workers"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "At least 11 people are dead following massive explosions at an explosives plant in Barič, Serbia.",
+   "src": "cbsnews.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "FACTORY BLAST",
+    "big": "11 DEAD IN | SERBIA",
+    "sub": "Massive explosions rock plant",
+    "subAt": "explosions",
+    "photo": "img-0.jpg",
+    "credit": "File photo: BelgradeBobcat, Public domain"
+   }
+  },
+  {
+   "id": "01-number",
+   "text": "CBS News and other reports say more than 1,700 people were injured or sought medical help after the early Saturday blasts.",
+   "src": "cbsnews.com",
+   "vis": {
+    "type": "number",
+    "title": "Casualties",
+    "items": [
+     {
+      "value": "11",
+      "label": "Deaths"
+     },
+     {
+      "value": "1,700",
+      "label": "Injured",
+      "at": "1,700"
+     }
+    ]
+   }
+  },
+  {
+   "id": "02-quote",
+   "text": "Defense Minister Bratislav Gasic says authorities do not exclude any possibility, including a sabotage as the investigation begins.",
+   "src": "channelnewsasia.com",
+   "vis": {
+    "type": "quote",
+    "quote": "We do not exclude any possibility, including a sabotage.",
+    "who": "Bratislav Gasic, Defense Minister",
+    "at": "sabotage"
+   }
+  },
+  {
+   "id": "03-headline",
+   "text": "Prime Minister Djuro Macut announced three days of national mourning starting Sunday.",
+   "src": "itv.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "NATIONAL MOURNING",
+    "big": "THREE DAYS | OF MOURNING",
+    "sub": "Announced by Prime Minister Djuro Macut",
+    "subAt": "mourning",
+    "photo": "img-1.jpg",
+    "credit": "File photo: Petar Milošević, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "04-headline",
+   "text": "European Commission President Ursula von der Leyen stated she was deeply affected by the devastating explosion.",
+   "src": "itv.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "EU RESPONSE",
+    "big": "DEEPLY | AFFECTED",
+    "sub": "Stated Ursula von der Leyen",
+    "subAt": "affected",
+    "photo": "img-0.jpg",
+    "credit": "File photo: BelgradeBobcat, Public domain"
+   }
+  },
+  {
+   "id": "05-outro",
+   "text": "What steps should be taken to secure industrial plants? Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "Secure industrial plants?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: BelgradeBobcat, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Belgrade,_MT_2000s_skyline.jpg",
+   "title": "Belgrade, MT 2000s skyline.jpg",
+   "q": "Belgrade skyline"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: Petar Milošević, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Pylon_of_Ada_Bridge_by_night_(Sava_river,_Belgrade,_Serbia).jpg",
+   "title": "Pylon of Ada Bridge by night (Sava river, Belgrade, Serbia).jpg",
+   "q": "Sava River Serbia"
+  }
+ ],
+ "clips": [],
+ "speed": 1.03
+}
