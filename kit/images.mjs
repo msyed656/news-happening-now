@@ -77,6 +77,8 @@ for (const q of (spec.image_queries || []).slice(0, LONG ? 10 : 4)) await getPho
 let k = 0;
 for (const sc of spec.scenes) { const v = sc.vis || {}; if (v.photo !== 'auto') continue;
   const first = sc === spec.scenes[0];
-  const g = clips.find((x) => !taken.has(x.file) && !(first && x.old)) || got.find((x) => !taken.has(x.file)) || got[k++ % Math.max(1, got.length)];
+  // old footage from a GENERAL search is never filler: a "Wisconsin police car" search gave a 2025 police chase for a
+  // 2026 mosque shooting (12 Dec). Old clips appear only as their named subject (step 1); the pool uses current footage.
+  const g = clips.find((x) => !taken.has(x.file) && !x.old) || got.find((x) => !taken.has(x.file)) || got[k++ % Math.max(1, got.length)];
   if (g) set(v, g); else delete v.photo; }
 spec.photos = got; spec.clips = clips; fs.writeFileSync(`${D}/spec.json`, JSON.stringify(spec, null, 1));
