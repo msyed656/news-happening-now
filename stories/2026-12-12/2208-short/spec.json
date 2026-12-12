@@ -1,0 +1,128 @@
+{
+ "id": "2208-short",
+ "format": "short",
+ "style": "journalism",
+ "tone": "tragedy",
+ "comp": "studio",
+ "voice": "ms:en-US-BrianNeural",
+ "date": "Dec 12, 2026",
+ "region": "Serbia",
+ "title": "Explosions At Serbian Factory Kill 11 #shorts",
+ "story": "Serbia declares three days of mourning after explosives factory blast kills 11 and injures over 1,770",
+ "sources": [
+  "theguardian.com: https://www.theguardian.com/world/live/2026/dec/12/serbia-explosvies-factory-blast-belgrade-baric-explosion-latest-news-updates",
+  "cnn.com: https://www.cnn.com/2026/12/12/europe/serbia-explosives-factory-intl",
+  "cbsnews.com: https://www.cbsnews.com/news/serbia-explosives-factory-explosion/",
+  "pbs.org: https://www.pbs.org/newshour/world/huge-blast-levels-serbian-explosives-factory-killing-at-least-11-and-injuring-over-1700",
+  "aa.com.tr: https://aa.com.tr/en/europe/serbia-declares-3-days-of-national-mourning-after-deadly-explosives-plant-blast/4156952",
+  "barrie360.com: https://barrie360.com/serbia-explosives-factory-explosion-kills-injures/"
+ ],
+ "image_queries": [
+  "Belgrade Serbia skyline",
+  "Sava River Serbia"
+ ],
+ "footage_queries": [
+  "Serbia factory smoke",
+  "Belgrade street",
+  "factory rubble"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "Over 1700 people sought medical help after powerful explosions leveled the Prva Iskra factory in Barič.",
+   "src": "cnn.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "FACTORY BLAST",
+    "big": "1,770 Injured | In Serbia",
+    "sub": "Explosions level facility",
+    "subAt": "explosions",
+    "photo": "img-0.jpg",
+    "credit": "File photo: Petar Milošević, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "01-number",
+   "text": "The disaster struck early Saturday morning on December 12, 2026, triggering local seismic tremors measured at a 2.8 magnitude.",
+   "src": "ap.com",
+   "vis": {
+    "type": "number",
+    "title": "Tremor Magnitude",
+    "items": [
+     {
+      "value": "2.8",
+      "label": "Magnitude",
+      "at": "2.8"
+     }
+    ]
+   }
+  },
+  {
+   "id": "02-number",
+   "text": "At least 11 people died, including one firefighter who died responding to the incident.",
+   "src": "theguardian.com",
+   "vis": {
+    "type": "number",
+    "title": "Confirmed Fatalities",
+    "items": [
+     {
+      "value": "11",
+      "label": "People killed",
+      "at": "11"
+     }
+    ]
+   }
+  },
+  {
+   "id": "03-quote",
+   "text": "Defense Minister Bratislav Gašić states that authorities do not exclude any possibility, including a sabotage.",
+   "src": "cbsnews.com",
+   "vis": {
+    "type": "quote",
+    "quote": "We do not exclude any possibility, including a sabotage.",
+    "who": "Bratislav Gašić, Defense Minister",
+    "at": "sabotage",
+    "see": "Bratislav Gasic"
+   }
+  },
+  {
+   "id": "04-headline",
+   "text": "Serbia declared three days of national mourning starting from Sunday, December 13 to Tuesday, December 15, 2026.",
+   "src": "cnn.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "NATIONAL MOURNING",
+    "big": "Three Days | Of Mourning",
+    "sub": "Serbia honors victims",
+    "subAt": "mourning",
+    "photo": "img-0.jpg",
+    "credit": "File photo: Petar Milošević, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "05-outro",
+   "text": "What caused this massive industrial catastrophe? Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "What caused this catastrophe?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Petar Milošević, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Pylon_of_Ada_Bridge_by_night_(Sava_river,_Belgrade,_Serbia).jpg",
+   "title": "Pylon of Ada Bridge by night (Sava river, Belgrade, Serbia).jpg",
+   "q": "Sava River Serbia"
+  }
+ ],
+ "clips": [],
+ "ms_voice": "en-US-BrianNeural",
+ "ms_rate": "+12%",
+ "ms_pitch": "+5Hz",
+ "ms_volume": "+8%",
+ "ms_punch": "soft"
+}
