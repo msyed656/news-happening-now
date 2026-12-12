@@ -1,0 +1,151 @@
+{
+ "id": "0707-short",
+ "format": "short",
+ "style": "editorial",
+ "tone": "conflict",
+ "comp": "studio",
+ "voice": "af_heart",
+ "date": "Dec 12, 2026",
+ "region": "Saudi Arabia",
+ "title": "Houthi Threats Target Riyadh and Jeddah #shorts",
+ "story": "Yemen's Houthis threaten attacks on Riyadh financial district, Jeddah port",
+ "sources": [
+  "bastillepost.com: https://www.bastillepost.com/global/article/6450142-houthis-declare-jeddah-port-legitimate-target-after-saudi-led-airstrikes-in-yemen",
+  "turkiyetoday.com: https://www.turkiyetoday.com/region/houthi-missiles-target-riyadh-after-evacuation-warnings-for-saudi-capital-3234343",
+  "gulfnews.com: https://gulfnews.com/world/gulf/middle-east-war-houthis-threaten-jeddah-port-and-riyadh-towers-gaza-strikes-kill-10-1.500780930",
+  "kelo.com: https://kelo.com/2026/12/11/yemens-houthis-threaten-saudi-capitals-towers-jeddah-port/",
+  "cbsnews.com: https://www.cbsnews.com/news/iran-saudi-arabia-houthis-second-shutdown-threaten-financial-district/",
+  "nation.com.pk: https://www.nation.com.pk/12-Dec-2026/houthis-threaten-saudi-capital-s-towers-jeddah-port"
+ ],
+ "image_queries": [
+  "King Abdullah Financial District Riyadh",
+  "Jeddah Islamic Port"
+ ],
+ "footage_queries": [
+  "Riyadh skyline",
+  "Jeddah port",
+  "Saudi air defense"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "Yemen's Houthis issued public evacuation warnings for Saudi Arabia's Jeddah port and towers in Riyadh's financial district.",
+   "src": "turkiyetoday.com; gulfnews.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "SAUDI ARABIA",
+    "big": "Houthi Threats | Target Riyadh",
+    "sub": "Evacuation warnings issued",
+    "subAt": "warnings",
+    "photo": "img-0.jpg",
+    "see": "King Abdullah Financial District",
+    "credit": "File photo: Ahmed, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "01-number",
+   "text": "Following the threats, the Saudi-led coalition reported intercepting and destroying two ballistic missiles and two drones.",
+   "src": "turkiyetoday.com; gulfnews.com",
+   "vis": {
+    "type": "number",
+    "title": "Intercepted Targets",
+    "items": [
+     {
+      "value": "2",
+      "label": "ballistic missiles",
+      "at": "two"
+     },
+     {
+      "value": "2",
+      "label": "drones",
+      "at": "two"
+     }
+    ]
+   }
+  },
+  {
+   "id": "02-quote",
+   "text": "Houthi military spokesperson Yahya Saree described Jeddah port as a legitimate target and urged shipping to stay away.",
+   "src": "turkiyetoday.com; gulfnews.com",
+   "vis": {
+    "type": "headline",
+    "big": "Yahya Saree, Houthi spokesperson",
+    "sub": "",
+    "photo": "img-1.jpg",
+    "see": "Yahya Saree",
+    "credit": "File photo: You may select the license of your choice., CC BY 4.0"
+   }
+  },
+  {
+   "id": "03-photo",
+   "text": "Coalition spokesperson Turki al-Maliki stated that air defenses intercepted and destroyed missiles launched toward Riyadh.",
+   "src": "turkiyetoday.com; gulfnews.com",
+   "vis": {
+    "type": "photo",
+    "photo": "img-2.jpg",
+    "caption": "Saudi-led coalition air defense operations",
+    "at": "defenses",
+    "see": "Turki al-Maliki",
+    "credit": "File photo: B.alotaby, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "04-number",
+   "text": "Houthi health officials alleged that a Saudi-led airstrike in Yemen killed at least 32 prisoners.",
+   "src": "gulfnews.com",
+   "vis": {
+    "type": "number",
+    "title": "Reported Casualties",
+    "items": [
+     {
+      "value": "32",
+      "label": "prisoners killed",
+      "at": "32"
+     }
+    ]
+   }
+  },
+  {
+   "id": "05-outro",
+   "text": "Will regional tensions escalate further across the Middle East? Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "Will regional tensions escalate further?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Ahmed, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:King_Abdullah_Financial_District_184713.jpg",
+   "title": "King Abdullah Financial District 184713.jpg",
+   "q": "King Abdullah Financial District"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: You may select the license of your choice., CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:2026._Yahya_Saree.jpg",
+   "title": "2026. Yahya Saree.jpg",
+   "q": "Yahya Saree"
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: B.alotaby, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Riyadh_Skyline_showing_the_King_Abdullah_Financial_District_(KAFD)_and_the_famous_Kingdom_Tower_.jpg",
+   "title": "Riyadh Skyline showing the King Abdullah Financial District (KAFD) and the famous Kingdom Tower .jpg",
+   "q": "King Abdullah Financial District Riyadh"
+  },
+  {
+   "file": "img-3.jpg",
+   "credit": "File photo: Meshari Alawfi, CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Jeddah_Islamic_Port.jpg",
+   "title": "Jeddah Islamic Port.jpg",
+   "q": "Jeddah Islamic Port"
+  }
+ ],
+ "clips": [],
+ "speed": 1.03
+}
