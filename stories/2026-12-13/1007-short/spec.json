@@ -1,0 +1,125 @@
+{
+ "id": "1007-short",
+ "format": "short",
+ "style": "journalism",
+ "tone": "conflict",
+ "comp": "studio",
+ "voice": "ms:en-US-BrianNeural",
+ "date": "Dec 13, 2026",
+ "region": "Tel Aviv",
+ "title": "Thousands Protest Israel's New Government #shorts",
+ "story": "Thousands Heed Netanyahu’s Call to Protest Israel’s New Government",
+ "sources": [
+  "timesofisrael.com: https://www.timesofisrael.com/30-arrested-as-right-wing-protest-blocks-tel-aviv-highway-for-5-hours-netanyahu-were-just-getting-started/",
+  "channelnewsasia.com: https://www.channelnewsasia.com/world/netanyahu-urge-israel-voice-heard-new-government-6712471",
+  "thedailystar.net: https://www.thedailystar.net/news/world/news/thousands-join-tel-aviv-rallies-and-against-new-israeli-govt-4359446",
+  "efe.com: https://efe.com/english/latest-news/2026-12-12/thousands-of-israelis-rally-in-tel-aviv-for-and-against-eisenkot-government/",
+  "tvcnews.tv: https://www.tvcnews.tv/netanyahu-vows-political-comeback-as-thousands-protest-new-israeli-government/",
+  "aa.com.tr: https://www.aa.com.tr/en/world/netanyahu-declares-start-of-struggle-against-israels-new-government-amid-street-protests/4157156"
+ ],
+ "image_queries": [
+  "Tel Aviv protest",
+  "Benjamin Netanyahu official portrait"
+ ],
+ "footage_queries": [
+  "Tel Aviv street protest",
+  "Ayalon Highway Tel Aviv",
+  "Israel police water cannon"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "Thousands of Israelis joined rival protests in Tel Aviv on Saturday night, as right-wing demonstrations turned into riots on the Ayalon Highway.",
+   "src": "timesofisrael.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "TEL AVIV UNREST",
+    "big": "Thousands Protest | New Government",
+    "sub": "Rival demonstrations in central Tel Aviv",
+    "subAt": "demonstrations",
+    "photo": "img-0.jpg",
+    "credit": "File photo: Roi Boshi, CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "01-number",
+   "text": "The fact sheet states hundreds of demonstrators poured onto the Ayalon Highway, blocking traffic in both directions of Israel's busiest road for roughly five hours.",
+   "src": "timesofisrael.com",
+   "vis": {
+    "type": "number",
+    "title": "Highway Blockade",
+    "items": [
+     {
+      "value": "5",
+      "label": "hours blocked",
+      "at": "five"
+     }
+    ]
+   }
+  },
+  {
+   "id": "02-number",
+   "text": "The Times of Israel reports police used water cannons and arrested thirty-two people during the highway unrest.",
+   "src": "timesofisrael.com",
+   "vis": {
+    "type": "number",
+    "title": "Police Action",
+    "items": [
+     {
+      "value": "32",
+      "label": "people arrested",
+      "at": "thirty-two"
+     }
+    ]
+   }
+  },
+  {
+   "id": "03-quote",
+   "text": "Former Prime Minister Benjamin Netanyahu called for the protest on X, stating, \"We will fight for our beloved country, and we will win!\"",
+   "src": "thedailystar.net",
+   "vis": {
+    "type": "quote",
+    "quote": "We will fight for our beloved country, and we will win!",
+    "who": "Benjamin Netanyahu, Opposition Leader",
+    "at": "win"
+   }
+  },
+  {
+   "id": "04-photo",
+   "text": "Blocks away, supporters of Prime Minister Gadi Eisenkot's newly approved administration held a separate rally at Hostages Square.",
+   "src": "tvcnews.tv",
+   "vis": {
+    "type": "photo",
+    "photo": "img-0.jpg",
+    "caption": "Hostages Square rally in Tel Aviv",
+    "at": "rally",
+    "credit": "File photo: Roi Boshi, CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "05-outro",
+   "text": "Will this political struggle weaken the new government? Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "Will this political struggle weaken the new government?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Roi Boshi, CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Protest_encampment_in_Lewinsky%27s_garden._South_Tel_Aviv._Sep._2011.jpg",
+   "title": "Protest encampment in Lewinsky's garden. South Tel Aviv. Sep. 2011.jpg",
+   "q": "Tel Aviv protest"
+  }
+ ],
+ "clips": [],
+ "ms_voice": "en-US-BrianNeural",
+ "ms_rate": "+12%",
+ "ms_pitch": "+5Hz",
+ "ms_volume": "+8%",
+ "ms_punch": "soft"
+}
