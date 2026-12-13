@@ -1,0 +1,136 @@
+{
+ "id": "0407-short",
+ "format": "short",
+ "style": "journalism",
+ "tone": "conflict",
+ "comp": "studio",
+ "voice": "ms:en-US-BrianNeural",
+ "date": "Dec 13, 2026",
+ "region": "Israel",
+ "title": "Tel Aviv Highway Blocked by Right-Wing Riot #shorts",
+ "story": "30 arrested as right-wing protest blocks Tel Aviv highway for 5 hours; Netanyahu: ‘We’re just getting started’",
+ "sources": [
+  "timesofisrael.com: https://www.timesofisrael.com/30-arrested-as-right-wing-protest-blocks-tel-aviv-highway-for-5-hours-netanyahu-were-just-getting-started/",
+  "middleeasteye.net: https://www.middleeasteye.net/live-blog/live-blog-update/netanyahu-says-we-have-only-begun-police-arrest-30-protesters",
+  "jewishrhody.com: https://www.jewishrhody.com/stories/watch-thirty-arrested-as-pro-netanyahu-protests-turn-violent-on-tel-avivs-ayalon-highway,195816",
+  "sfgate.com: https://www.sfgate.com/business/article/death-toll-from-strike-on-houthi-run-prison-22577470.php",
+  "breakingthenews.net: https://breakingthenews.net/Article/Police-arrest-30-in-Tel-Aviv-protest/67758850"
+ ],
+ "image_queries": [
+  "Tel Aviv skyline",
+  "Ayalon Highway Tel Aviv"
+ ],
+ "footage_queries": [
+  "Tel Aviv protest",
+  "Israel police water cannon",
+  "Ayalon Highway traffic"
+ ],
+ "scenes": [
+  {
+   "id": "00-number",
+   "text": "Thirty people were arrested after a right-wing protest blocked Israel's busiest highway for five hours in Tel Aviv.",
+   "src": "The Times of Israel, SFGATE, Breaking The News",
+   "vis": {
+    "type": "number",
+    "title": "Arrested and Blocked",
+    "items": [
+     {
+      "value": "30",
+      "label": "people arrested",
+      "at": "Thirty"
+     },
+     {
+      "value": "5",
+      "label": "hours blocked",
+      "at": "five"
+     }
+    ]
+   }
+  },
+  {
+   "id": "01-headline",
+   "text": "The Times of Israel reports that protesters burned tires, threw stones and bottles at police, and smashed a vehicle windscreen.",
+   "src": "The Times of Israel",
+   "vis": {
+    "type": "headline",
+    "kicker": "TEL AVIV RIOT",
+    "big": "Tires Burned | Stones Thrown",
+    "sub": "Highway blocked for hours",
+    "subAt": "protesters",
+    "photo": "img-1.jpg",
+    "credit": "File photo: Ynhockey, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "02-number",
+   "text": "Israel Police say five officers were wounded during the clashes and used water cannons and stun grenades to clear the road.",
+   "src": "The Times of Israel, SFGATE",
+   "vis": {
+    "type": "number",
+    "title": "Police Response",
+    "items": [
+     {
+      "value": "5",
+      "label": "officers wounded",
+      "at": "five"
+     }
+    ]
+   }
+  },
+  {
+   "id": "03-quote",
+   "text": "Middle East Eye reports former Prime Minister Benjamin Netanyahu posted on X that they have only just begun.",
+   "src": "Middle East Eye, The Times of Israel",
+   "vis": {
+    "type": "quote",
+    "quote": "We're just getting started",
+    "who": "Benjamin Netanyahu, former Prime Minister",
+    "at": "Netanyahu"
+   }
+  },
+  {
+   "id": "04-quote",
+   "text": "SFGATE reports new Interior Security Minister Yair Golan wrote on X that calls such as Death to the Arabs are a red line. Follow for news every hour.",
+   "src": "SFGATE",
+   "vis": {
+    "type": "outro",
+    "big": "Yair Golan, Interior Security Minister",
+    "sub": "",
+    "photo": "img-0.jpg",
+    "see": "Yair Golan",
+    "q": "SFGATE reports new Interior Security Minister Yair Golan wrote on X that calls such as Death to the Arabs are a red line. Follow for news every hour.?",
+    "cta": "Follow for news every hour",
+    "credit": "File photo: Shlomi Amsalem, CC BY-SA 4.0"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Shlomi Amsalem, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Yair_Golan_(SHL_9404).jpg",
+   "title": "Yair Golan (SHL 9404).jpg",
+   "q": "Yair Golan"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: Ynhockey, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Tel_Aviv_Skyline_02.jpg",
+   "title": "Tel Aviv Skyline 02.jpg",
+   "q": "Tel Aviv skyline"
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: Chenspec, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Ayalon_Highway_-_Tel_Aviv,_January_2025_05.jpg",
+   "title": "Ayalon Highway - Tel Aviv, January 2025 05.jpg",
+   "q": "Ayalon Highway Tel Aviv"
+  }
+ ],
+ "clips": [],
+ "ms_voice": "en-US-BrianNeural",
+ "ms_rate": "+12%",
+ "ms_pitch": "+5Hz",
+ "ms_volume": "+8%",
+ "ms_punch": "soft"
+}
