@@ -1,0 +1,152 @@
+{
+ "id": "1607-short",
+ "format": "short",
+ "style": "journalism",
+ "tone": "tragedy",
+ "comp": "studio",
+ "voice": "ms:en-US-BrianNeural",
+ "date": "Dec 13, 2026",
+ "region": "Serbia",
+ "title": "Serbia Seeks Cause of Arms Factory Explosions #shorts",
+ "story": "Serbia seeks cause of arms factory explosions as death toll rises",
+ "sources": [
+  "channelnewsasia.com: https://www.channelnewsasia.com/world/serbia-explosives-factory-blast-death-toll-6712921",
+  "aljazeera.com: https://www.aljazeera.com/news/2026/12/12/serbia-factory-blast-what-we-know-about-the-disaster-and-its-implications",
+  "pbs.org: https://www.pbs.org/newshour/world/huge-blast-levels-serbian-explosives-factory-killing-at-least-11-and-injuring-over-1700",
+  "cbc.ca: https://www.cbc.ca/lite/story/9.7459608",
+  "wincountry.com: https://wincountry.com/2026/12/13/serbia-seeks-cause-of-blasts-at-explosives-plant-residents-sift-rubble/",
+  "alarabiya.net: https://english.alarabiya.net/News/world/2026/12/13/death-toll-from-serbian-blasts-rises-to-13-government-seeks-cause"
+ ],
+ "image_queries": [
+  "Belgrade Serbia",
+  "factory explosion rubble"
+ ],
+ "footage_queries": [
+  "Belgrade factory explosion",
+  "Serbia emergency response",
+  "factory disaster rubble"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "A series of massive explosions tore through a state owned defense manufacturing complex in Serbia, completely leveling the facility.",
+   "src": "channelnewsasia.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "FACTORY BLAST",
+    "big": "BLAST LEVELS|DEFENSE PLANT",
+    "sub": "Serbia explosives facility destroyed",
+    "subAt": "facility",
+    "photo": "img-1.jpg",
+    "see": "Prva Iskra-Namenska Proizvodnja",
+    "credit": "File photo: Petar Milošević, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "01-number",
+   "text": "Emergency officials state that 13 people were killed and over 1,700 were injured.",
+   "src": "alarabiya.net",
+   "vis": {
+    "type": "number",
+    "title": "Casualties Reported",
+    "items": [
+     {
+      "value": "13",
+      "label": "Confirmed dead",
+      "at": "13"
+     },
+     {
+      "value": "1,700",
+      "label": "People injured",
+      "at": "1,700"
+     }
+    ]
+   }
+  },
+  {
+   "id": "02-quote",
+   "text": "The entire town of Barič was evacuated, with emergency sector head Luka Čaušić stating that life will no longer be possible there because most homes were wiped out.",
+   "src": "cbc.ca",
+   "vis": {
+    "type": "quote",
+    "quote": "life will no longer be possible there because most of the houses were wiped out",
+    "who": "Luka Čaušić, Emergency Sector Head",
+    "at": "Čaušić",
+    "see": "Luka Čaušić"
+   }
+  },
+  {
+   "id": "03-quote",
+   "text": "Caretaker Defence Minister Bratislav Gašić stated that the possibility of sabotage has not been ruled out.",
+   "src": "aljazeera.com",
+   "vis": {
+    "type": "headline",
+    "big": "Bratislav Gašić, Caretaker Defence Minister",
+    "sub": "",
+    "photo": "img-0.jpg",
+    "see": "Bratislav Gašić",
+    "credit": "File photo: Bruno Toič, CC BY 3.0"
+   }
+  },
+  {
+   "id": "04-list",
+   "text": "Prosecutors and security agencies are conducting an active investigation into the cause, while Serbia observes three days of national mourning.",
+   "src": "pbs.org",
+   "vis": {
+    "type": "list",
+    "title": "Next Steps",
+    "items": [
+     {
+      "label": "Active investigation",
+      "at": "investigation"
+     },
+     {
+      "label": "National mourning",
+      "at": "mourning"
+     }
+    ]
+   }
+  },
+  {
+   "id": "05-outro",
+   "text": "Will investigators find the cause of the blasts? Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "Will investigators find the cause of the blasts?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Bruno Toič, CC BY 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Na_uradnem_obisku_v_Sloveniji_minister_za_obrambo_Republike_Srbije_Bratislav_Ga%C5%A1i%C4%87_10.jpg",
+   "title": "Na uradnem obisku v Sloveniji minister za obrambo Republike Srbije Bratislav Gašić 10.jpg",
+   "q": "Bratislav Gašić"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: Petar Milošević, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Church_of_Saint_Sava_(Belgrade,_Serbia).jpg",
+   "title": "Church of Saint Sava (Belgrade, Serbia).jpg",
+   "q": "Belgrade Serbia"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: TECHNOKRATIA, 1998, CC BY-SA 4.0",
+   "old": true,
+   "page": "https://commons.wikimedia.org/wiki/File:19980417_MIRANDA_Live,_Kolos,_Belgrade,_Serbia_-_VJ_TECHNO.webm",
+   "title": "19980417 MIRANDA Live, Kolos, Belgrade, Serbia - VJ TECHNO.webm",
+   "q": "Belgrade Serbia"
+  }
+ ],
+ "ms_voice": "en-US-BrianNeural",
+ "ms_rate": "+12%",
+ "ms_pitch": "+5Hz",
+ "ms_volume": "+8%",
+ "ms_punch": "soft"
+}
