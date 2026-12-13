@@ -1,0 +1,185 @@
+{
+ "id": "2207-short",
+ "format": "short",
+ "style": "journalism",
+ "tone": "conflict",
+ "comp": "studio",
+ "voice": "ms:en-US-BrianNeural",
+ "date": "Dec 13, 2026",
+ "region": "Mar-a-Lago",
+ "title": "Trump and Eisenkot Set for Mar-a-Lago Meeting #shorts",
+ "story": "Trump to meet Israel's Eisenkot at Mar-a-Lago as he weighs Iran strikes",
+ "sources": [
+  "axios.com: https://www.axios.com/2026/12/13/trump-eisenkot-israel-mar-a-lago-iran",
+  "aninews.in: https://www.aninews.in/news/world/middle-east/trump-to-meet-israels-new-pm-eisenkot-at-mar-a-lago-residence-in-florida-next-week-reports-axios20261214021546/",
+  "wsls.com: https://www.wsls.com/news/world/2026/12/13/trump-will-host-new-israeli-pm-eisenkot-for-upcoming-talks-in-florida/",
+  "mlq.ai: https://mlq.ai/news/trump-to-host-israels-eisenkot-at-mar-a-lago-next-week-as-iran-looms/",
+  "middleeasteye.net: https://www.middleeasteye.net/live-blog/live-blog-update/trump-eisenkot-meet-us-next-week",
+  "cnn.com: https://www.cnn.com/2026/12/13/politics/eisenkot-trump-mar-a-lago"
+ ],
+ "image_queries": [
+  "Donald Trump Mar-a-Lago",
+  "Gadi Eisenkot"
+ ],
+ "footage_queries": [
+  "Mar-a-Lago resort",
+  "White House Washington",
+  "Knesset Jerusalem"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "Reports say U.S. President Donald Trump is planning to host newly appointed Israeli Prime Minister Gadi Eisenkot at Mar-a-Lago next week.",
+   "src": "axios.com, aninews.in",
+   "vis": {
+    "type": "headline",
+    "kicker": "MAR-A-LAGO MEETING",
+    "big": "Trump and Eisenkot | Set to Meet",
+    "sub": "First in-person talks next week",
+    "subAt": "week",
+    "photo": "img-0.jpg",
+    "see": "Donald Trump",
+    "credit": "File photo: Shealeah Craighead, Public domain"
+   }
+  },
+  {
+   "id": "01-photo",
+   "text": "According to Axios, Trump initially wanted Eisenkot at the G20 Summit, but Eisenkot declined to form his new government.",
+   "src": "aninews.in, mlq.ai",
+   "vis": {
+    "type": "photo",
+    "photo": "img-1.jpg",
+    "see": "Gadi Eisenkot",
+    "caption": "Eisenkot forms government",
+    "at": "government",
+    "credit": "File photo: יהב טרודלר (Yahav Trudler - Yahav Studio‬‏), CC BY-SA 3.0"
+   },
+   "say": "According to ak see ose, Trump initially wanted Eisenkot at the G20 Summit, but Eisenkot declined to form his new government."
+  },
+  {
+   "id": "02-headline",
+   "text": "Discussions are expected to focus on Iran, where Trump is weighing whether to resume major combat operations and strikes.",
+   "src": "middleeasteye.net, cnn.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "IRAN STRIKES",
+    "big": "Combat Operations | Under Review",
+    "sub": "Focus on nuclear facilities",
+    "subAt": "strikes",
+    "photo": "img-2.jpg",
+    "see": "Iran",
+    "credit": "File photo: Ghazarians, Public domain"
+   }
+  },
+  {
+   "id": "03-number",
+   "text": "Eisenkot became prime minister last week after winning a parliamentary confidence vote, replacing long-serving Benjamin Netanyahu.",
+   "src": "wsls.com",
+   "vis": {
+    "type": "number",
+    "title": "Knesset Vote",
+    "items": [
+     {
+      "value": "58",
+      "label": "approval votes",
+      "at": "vote"
+     },
+     {
+      "value": "50",
+      "label": "opposition votes",
+      "at": "vote"
+     }
+    ]
+   }
+  },
+  {
+   "id": "04-quote",
+   "text": "Trump stated of Eisenkot that I’ve had numerous conversations with him and I think he will be excellent.",
+   "src": "cnn.com",
+   "vis": {
+    "type": "quote",
+    "quote": "I’ve had numerous conversations with him... I think he'll be excellent.",
+    "who": "Donald Trump, U.S. President",
+    "at": "excellent"
+   }
+  },
+  {
+   "id": "05-outro",
+   "text": "Will this meeting shift policy on Iran? Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "Will this meeting shift policy on Iran?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Shealeah Craighead, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Donald_Trump_official_portrait.jpg",
+   "title": "Donald Trump official portrait.jpg",
+   "q": "Donald Trump"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: יהב טרודלר (Yahav Trudler - Yahav Studio‬‏), CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Gadi_Eisenkot_2_(cropped2).jpg",
+   "title": "Gadi Eisenkot 2 (cropped2).jpg",
+   "q": "Gadi Eisenkot"
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: Ghazarians, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Shahbanu_of_Iran.jpg",
+   "title": "Shahbanu of Iran.jpg",
+   "q": "Iran"
+  },
+  {
+   "file": "img-3.jpg",
+   "credit": "File photo: The White House, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:President_Donald_J._Trump_oversees_Operation_Epic_Fury_at_Mar-a-Lago_(55124355922)_(cropped).jpg",
+   "title": "President Donald J. Trump oversees Operation Epic Fury at Mar-a-Lago (55124355922) (cropped).jpg",
+   "q": "Donald Trump Mar-a-Lago"
+  },
+  {
+   "file": "img-4.jpg",
+   "credit": "File photo: Ronen Horesh, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Gadi_Eisenkot_(R_H_3639).jpg",
+   "title": "Gadi Eisenkot (R H 3639).jpg",
+   "q": "Gadi Eisenkot"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: Trump White House Archived, Take, Public domain",
+   "old": true,
+   "page": "https://commons.wikimedia.org/wiki/File:President_Donald_J._Trump_Departure_Ceremony.webm",
+   "title": "President Donald J. Trump Departure Ceremony.webm",
+   "q": "Donald Trump"
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: Revayat-e Fath Institute, 10 M, Public domain",
+   "old": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Iran_propaganda_LEGO_AI_video_on_2026_Iran_war.webm",
+   "title": "Iran propaganda LEGO AI video on 2026 Iran war.webm",
+   "q": "Iran"
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "FILE FOOTAGE: G. Edward Johnson, 2025, CC BY 4.0",
+   "old": true,
+   "page": "https://commons.wikimedia.org/wiki/File:2025-12-17_White_House_ballroom_construction_Washington_DC_11-23-28_1.webm",
+   "title": "2025-12-17 White House ballroom construction Washington DC 11-23-28 1.webm",
+   "q": "White House Washington"
+  }
+ ],
+ "ms_voice": "en-US-BrianNeural",
+ "ms_rate": "+12%",
+ "ms_pitch": "+5Hz",
+ "ms_volume": "+8%",
+ "ms_punch": "soft"
+}
