@@ -1,0 +1,150 @@
+{
+ "id": "0907-short",
+ "format": "short",
+ "style": "poster",
+ "tone": "serious",
+ "comp": "studio",
+ "voice": "af_heart",
+ "date": "Dec 13, 2026",
+ "region": "Ottawa",
+ "title": "Canada and India Clinch Trade Deal #shorts",
+ "story": "Canada, India clinch trade deal with farm tariff concessions, investment pledges",
+ "sources": [
+  "thestandard.com.hk: https://www.thestandard.com.hk/finance/article/351253/Canada-clinches-India-trade-deal-with-farm-tariff-concessions-investment-pledges",
+  "cbsnews.com: https://www.cbsnews.com/news/canada-india-free-trade-deal-tariffs/",
+  "tbsnews.net: https://www.tbsnews.net/world/canada-clinches-india-trade-deal-farm-tariff-concessions-investment-pledges-1631366",
+  "economictimes.com: https://m.economictimes.com/news/economy/foreign-trade/india-canada-trade-agreement-highlights-tariff-cuts-100-billion-investment-plan-and-more/articleshow/136692481.cms",
+  "ptinews.com: https://www.ptinews.com/story/BUSINESS/india-canada-clinch-50-billion-trade-pact-open-way-for-more-than-100-billion-investment-push/4349915",
+  "newsbreak.com: https://www.newsbreak.com/reuters-555486/5066448008171-canada-india-clinch-trade-deal-with-farm-tariff-concessions-investment-pledges"
+ ],
+ "image_queries": [
+  "Ottawa Parliament Hill",
+  "Narendra Modi portrait"
+ ],
+ "footage_queries": [
+  "Parliament Hill Ottawa",
+  "Indian Parliament Delhi",
+  "cargo container port"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "Canada and India have finalized a major free trade agreement after concluding negotiations on the Comprehensive Economic Partnership Agreement.",
+   "src": "cbsnews.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "TRADE DEAL",
+    "big": "CANADA & INDIA | REACH PACT",
+    "sub": "CEPA negotiations concluded",
+    "subAt": "Comprehensive",
+    "photo": "img-0.jpg",
+    "credit": "File photo: Óðinn, CC BY-SA 2.5 ca"
+   }
+  },
+  {
+   "id": "01-quote",
+   "text": "Prime Minister Mark Carney says, \"It will be among the most important agreements to Canada's ambitious strategy to diversify our partners.\"",
+   "src": "thestandard.com.hk",
+   "vis": {
+    "type": "quote",
+    "quote": "It will be among the most important agreements to Canada's ambitious strategy to diversify our partners.",
+    "who": "Mark Carney, Prime Minister",
+    "at": "among"
+   }
+  },
+  {
+   "id": "02-number",
+   "text": "India agreed to permit the import of specific Canadian crops such as lentils and yellow peas up to certain volumes without imposing tariffs.",
+   "src": "economictimes.com",
+   "vis": {
+    "type": "photo",
+    "photo": "img-1.jpg",
+    "caption": "Farm Concessions",
+    "credit": "File photo: Sachin Jha/@sachinjhaartist, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "03-number",
+   "text": "Tariffs will be reduced or eliminated on over 95% of bilateral trade as part of the pact.",
+   "src": "ptinews.com",
+   "vis": {
+    "type": "number",
+    "title": "Tariff Cuts",
+    "items": [
+     {
+      "value": "95%",
+      "label": "trade lines",
+      "at": "95%"
+     }
+    ]
+   }
+  },
+  {
+   "id": "04-number",
+   "text": "The PTI and The Times of India report the pact aims to more than double bilateral trade to $50 billion by 2030.",
+   "src": "tbsnews.net",
+   "vis": {
+    "type": "number",
+    "title": "Target Goal",
+    "items": [
+     {
+      "value": "$50 Billion",
+      "label": "trade by 2030",
+      "at": "50"
+     }
+    ]
+   }
+  },
+  {
+   "id": "05-list",
+   "text": "The agreement must now undergo a formal legal review and be debated and approved in Canada's Parliament before being formally signed.",
+   "src": "cbsnews.com",
+   "vis": {
+    "type": "list",
+    "title": "Next Steps",
+    "items": [
+     {
+      "label": "Legal review",
+      "at": "review"
+     },
+     {
+      "label": "Parliament vote",
+      "at": "Parliament"
+     },
+     {
+      "label": "Signing in 2027",
+      "at": "signed"
+     }
+    ]
+   }
+  },
+  {
+   "id": "06-outro",
+   "text": "Will this deal help Canada successfully diversify its economy? Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "Will this deal help Canada?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Óðinn, CC BY-SA 2.5 ca",
+   "page": "https://commons.wikimedia.org/wiki/File:Parliament_Hill_from_the_Ottawa_River.JPG",
+   "title": "Parliament Hill from the Ottawa River.JPG",
+   "q": "Ottawa Parliament Hill"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: Sachin Jha/@sachinjhaartist, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Portrait_of_Narendra_Modi_(Prime_Minister_of_India)_-_Art_by_Sachin_Jha_20190524_162138.jpg",
+   "title": "Portrait of Narendra Modi (Prime Minister of India) - Art by Sachin Jha 20190524 162138.jpg",
+   "q": "Narendra Modi portrait"
+  }
+ ],
+ "clips": [],
+ "speed": 1.03
+}
