@@ -1,0 +1,138 @@
+{
+ "id": "1707-short",
+ "format": "short",
+ "style": "editorial",
+ "tone": "tragedy",
+ "comp": "studio",
+ "voice": "af_heart",
+ "date": "Dec 13, 2026",
+ "region": "Serbia",
+ "title": "Serbia Boosts Military Security After Blasts #shorts",
+ "story": "Serbia increases security at military facilities following deadly blasts, acting president says",
+ "sources": [
+  "ctvnews.ca: https://www.ctvnews.ca/world/article/serbian-rescuers-find-2-more-bodies-after-explosives-factory-blast-raising-death-toll-to-13/",
+  "rferl.org: https://www.rferl.org/a/three-days-of-mourning-after-deadly-serbian-explosives-factory-blasts/33918812.html",
+  "cnn.com: https://edition.cnn.com/2026/12/12/europe/serbia-explosives-factory-intl",
+  "dailyrecordnews.com: https://www.dailyrecordnews.com/ap_news/us/ap-news-in-brief-at-11-04-p-m-est/article_e2d959cb-0434-50ba-9fbf-97a9ccb247e7.html",
+  "cnn.com: https://www.cnn.com/2026/12/12/world/live-news/serbia-explosions-factory-baric-intl",
+  "caledonianrecord.com: https://www.caledonianrecord.com/news/world/serbia-increases-security-at-military-facilities-following-deadly-blasts-acting-president-says/article_d5503976-b9bf-5550-bbf1-e782384e614a.html"
+ ],
+ "image_queries": [
+  "Belgrade skyline",
+  "Serbia flag"
+ ],
+ "footage_queries": [
+  "factory explosion rubble",
+  "police security checkpoint",
+  "emergency rescue vehicles"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "Massive early morning explosions leveled large parts of the town of Baric in Serbia.",
+   "src": "cnn.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "DEADLY BLASTS",
+    "big": "Explosions Level | Town in Serbia",
+    "sub": "Prva Iskra plant destroyed",
+    "subAt": "Serbia",
+    "photo": "img-0.jpg",
+    "credit": "File photo: BelgradeBobcat, Public domain"
+   }
+  },
+  {
+   "id": "01-number",
+   "text": "Associated Press reports that 13 people were killed and over 1,700 were injured.",
+   "src": "caledonianrecord.com",
+   "vis": {
+    "type": "number",
+    "title": "Casualty Count",
+    "items": [
+     {
+      "value": "13",
+      "label": "dead",
+      "at": "13"
+     },
+     {
+      "value": "1,700",
+      "label": "injured",
+      "at": "1,700"
+     }
+    ]
+   }
+  },
+  {
+   "id": "02-headline",
+   "text": "Acting President Aleksandar Cupic announced that security is now increased at military and defense facilities.",
+   "src": "rferl.org",
+   "vis": {
+    "type": "headline",
+    "kicker": "SECURITY BOOST",
+    "big": "Military Sites | Under High Guard",
+    "sub": "Aleksandar Cupic leads council",
+    "subAt": "Cupic",
+    "photo": "img-1.jpg",
+    "credit": "File photo: ImStevan, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "03-quote",
+   "text": "Local resident Nenad Jevdjenovic says that it was a disaster and everything is destroyed.",
+   "src": "ctvnews.ca",
+   "vis": {
+    "type": "quote",
+    "quote": "It was a disaster, everything is destroyed",
+    "who": "Nenad Jevdjenovic, Resident",
+    "at": "disaster"
+   }
+  },
+  {
+   "id": "04-list",
+   "text": "Authorities have declared three days of national mourning while prosecutors investigate all possible causes.",
+   "src": "dailyrecordnews.com",
+   "vis": {
+    "type": "list",
+    "title": "Official Actions",
+    "items": [
+     {
+      "label": "3 days mourning",
+      "at": "mourning"
+     },
+     {
+      "label": "Joint investigation",
+      "at": "investigate"
+     }
+    ]
+   }
+  },
+  {
+   "id": "05-outro",
+   "text": "What caused these tragic explosions? Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "What caused these tragic explosions?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: BelgradeBobcat, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Belgrade,_MT_2000s_skyline.jpg",
+   "title": "Belgrade, MT 2000s skyline.jpg",
+   "q": "Belgrade skyline"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: ImStevan, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Gay_man_pride_flag_Serbia_basic.png",
+   "title": "Gay man pride flag Serbia basic.png",
+   "q": "Serbia flag"
+  }
+ ],
+ "clips": [],
+ "speed": 1.03
+}
