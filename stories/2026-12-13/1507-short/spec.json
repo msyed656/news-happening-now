@@ -1,0 +1,143 @@
+{
+ "id": "1507-short",
+ "format": "short",
+ "style": "editorial",
+ "tone": "conflict",
+ "comp": "studio",
+ "voice": "af_heart",
+ "date": "Dec 13, 2026",
+ "region": "Washington D.C.",
+ "title": "Judge blocks Trump's DC golf course redo #shorts",
+ "story": "Judge blocks Trump's DC golf course redo, in latest setback for the president's Washington revamp",
+ "sources": [
+  "kare11.com: https://www.kare11.com/article/syndication/associatedpress/judge-blocks-trumps-dc-golf-course-redo-in-latest-setback-for-the-presidents-washington-revamp/616-d5f1b831-69b6-48a6-99c1-0668bb826efc",
+  "theguardian.com: https://www.theguardian.com/us-news/2026/dec/13/judge-blocks-trumps-dc-golf-course-renovation",
+  "timesofisrael.com: https://www.timesofisrael.com/liveblog_entry/judge-blocks-trumps-dc-golf-course-redo-in-latest-blow-to-us-presidents-washington-revamp/",
+  "thehindu.com: https://www.thehindu.com/news/international/judge-blocks-us-president-trumps-dc-golf-course-redo-in-latest-setback-for-his-washington-revamp/article71810150.ece"
+ ],
+ "image_queries": [
+  "East Potomac Golf Course",
+  "Washington DC federal court"
+ ],
+ "footage_queries": [
+  "Washington DC golf course",
+  "East Potomac Park",
+  "US District Court"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "A federal judge just blocked President Donald Trump's planned renovation of a historic public golf course in Washington, D.C.",
+   "src": "theguardian.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "COURT RULING",
+    "big": "Judge Blocks | Golf Redo",
+    "sub": "Historic public course stays open",
+    "subAt": "historic",
+    "photo": "img-0.jpg",
+    "credit": "File photo: Tim Evanson, CC BY-SA 2.0"
+   }
+  },
+  {
+   "id": "01-headline",
+   "text": "U.S. District Judge Ana Reyes issued a preliminary injunction requiring the federal government to keep East Potomac Golf Course open to the public.",
+   "src": "timesofisrael.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "INJUNCTION",
+    "big": "East Potomac | Must Stay Open",
+    "sub": "Preliminary order issued",
+    "subAt": "open",
+    "photo": "img-1.jpg",
+    "credit": "File photo: G. Edward Johnson, CC BY 4.0"
+   }
+  },
+  {
+   "id": "02-number",
+   "text": "Testimony revealed the park would have been closed for 51 months if the administration's shutdown plan had proceeded.",
+   "src": "kare11.com",
+   "vis": {
+    "type": "number",
+    "title": "Planned Closure Length",
+    "items": [
+     {
+      "value": "51 months",
+      "label": "Shutdown duration",
+      "at": "51"
+     }
+    ]
+   }
+  },
+  {
+   "id": "03-number",
+   "text": "The 67 page ruling allows exceptions for routine seasonal practices, public safety threats, or necessary repairs to the seawall.",
+   "src": "thehindu.com",
+   "vis": {
+    "type": "number",
+    "title": "Ruling Details",
+    "items": [
+     {
+      "value": "67 pages",
+      "label": "Court order length",
+      "at": "67"
+     }
+    ]
+   }
+  },
+  {
+   "id": "04-versus",
+   "text": "Supporters of the injunction say the court is protecting a treasured park from closure while the legal challenge moves toward a trial.",
+   "src": "theguardian.com",
+   "vis": {
+    "type": "versus",
+    "left": {
+     "label": "Administration",
+     "value": "Redevelop site"
+    },
+    "right": {
+     "label": "Plaintiffs",
+     "value": "Protect park",
+     "at": "injunction"
+    }
+   }
+  },
+  {
+   "id": "05-outro",
+   "text": "Will the administration appeal this federal court decision? Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "Will they appeal?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Tim Evanson, CC BY-SA 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Looking_S_across_Blue_Course_at_Red_Course_-_East_Potomac_Golf_Course_-_East_Potomac_Park_-_2013-08-25.jpg",
+   "title": "Looking S across Blue Course at Red Course - East Potomac Golf Course - East Potomac Park - 2013-08-25.jpg",
+   "q": "East Potomac Golf Course"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: G. Edward Johnson, CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Court_of_Federal_Claims_Markey_Washington_DC_2025-05-03_15-02-48.jpg",
+   "title": "Court of Federal Claims Markey Washington DC 2025-05-03 15-02-48.jpg",
+   "q": "Washington DC federal court"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: G. Edward Johnson, 2024, CC BY 4.0",
+   "old": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Area_Closed_East_Potomac_Park_Washington_DC_2024-01-13_08-43-36_1.webm",
+   "title": "Area Closed East Potomac Park Washington DC 2024-01-13 08-43-36 1.webm",
+   "q": "East Potomac Park"
+  }
+ ],
+ "speed": 1.03
+}
