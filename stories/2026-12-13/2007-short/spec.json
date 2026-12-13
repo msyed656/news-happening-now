@@ -1,0 +1,124 @@
+{
+ "id": "2007-short",
+ "format": "short",
+ "style": "journalism",
+ "tone": "serious",
+ "comp": "studio",
+ "voice": "ms:en-US-BrianNeural",
+ "date": "Dec 13, 2026",
+ "region": "Florida",
+ "title": "Diplomacy in Florida During the Trump Era #shorts",
+ "story": "To influence diplomacy in the Trump era, nothing beats a trip to Florida",
+ "sources": [
+  "washingtonpost.com: https://www.washingtonpost.com/politics/2026/12/13/trumps-florida-diplomacy-happens-over-dinner/",
+  "theguardian.com: https://www.theguardian.com/us-news/2026/dec/12/donald-trump-foreign-policy-era-coming-to-an-end",
+  "apnews.com: https://apnews.com/article/g20-miami-florida-diplomacy-trump-def32f14f2666a8849fd10be01f79bd4"
+ ],
+ "image_queries": [
+  "Mar-a-Lago exterior",
+  "Doral Florida golf resort"
+ ],
+ "footage_queries": [
+  "Florida palm trees",
+  "South Florida aerial view",
+  "Palm Beach coast"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "Foreign officials are descending on Florida properties to seek influence on international diplomacy during Donald Trump's presidency.",
+   "src": "washingtonpost.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "DIPLOMACY SHIFT",
+    "big": "Delegations Flock | To Florida",
+    "sub": "Seeking face-time",
+    "subAt": "Florida",
+    "photo": "clip-0.mp4",
+    "see": "Mar-a-Lago",
+    "credit": "Footage: The White House, 2026, Public domain"
+   }
+  },
+  {
+   "id": "01-number",
+   "text": "Dozens of international delegations are arriving in the area as South Florida hosts the Group of 20 summit.",
+   "src": "washingtonpost.com",
+   "vis": {
+    "type": "number",
+    "title": "Summit Events",
+    "items": [
+     {
+      "value": "20",
+      "label": "G20 summit host",
+      "at": "summit"
+     }
+    ]
+   }
+  },
+  {
+   "id": "02-quote",
+   "text": "Former U.S. Representative Ileana Ros-Lehtinen notes that in Miami, everyone acts as secretary of state.",
+   "src": "washingtonpost.com",
+   "vis": {
+    "type": "quote",
+    "quote": "In Miami, everyone is a secretary of state, especially at las ventanitas.",
+    "who": "Ileana Ros-Lehtinen, Former U.S. Representative",
+    "at": "Miami",
+    "see": "Ileana Ros-Lehtinen"
+   }
+  },
+  {
+   "id": "03-photo",
+   "text": "Richard Gowan of the International Crisis Group states that leaders are trooping to Florida to pay their respects.",
+   "src": "washingtonpost.com",
+   "vis": {
+    "type": "photo",
+    "photo": "img-0.jpg",
+    "caption": "International Crisis Group analysis",
+    "at": "Florida",
+    "see": "Richard Gowan",
+    "credit": "File photo: J. Cook for US National Park Service, Public domain"
+   }
+  },
+  {
+   "id": "04-headline",
+   "text": "Specific private outcomes from these impromptu meetings remain to be fully seen. Follow for news every hour.",
+   "src": "washingtonpost.com",
+   "vis": {
+    "type": "outro",
+    "kicker": "FUTURE OUTCOMES",
+    "big": "Private Results | Not Yet Confirmed",
+    "sub": "Pending updates",
+    "subAt": "outcomes",
+    "photo": "img-0.jpg",
+    "q": "Specific private outcomes from these impromptu meetings remain to be fully seen. Follow for news every hour.?",
+    "cta": "Follow for news every hour",
+    "credit": "File photo: J. Cook for US National Park Service, Public domain"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: J. Cook for US National Park Service, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Mar-A-Lago,_Palm_Beach,_Florida,_United_States_-_Exterior,_March_1999.jpg",
+   "title": "Mar-A-Lago, Palm Beach, Florida, United States - Exterior, March 1999.jpg",
+   "q": "Mar-a-Lago exterior"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "Footage: The White House, 2026, Public domain",
+   "old": false,
+   "page": "https://commons.wikimedia.org/wiki/File:President_Trump_Gaggles_with_Press_at_a_Halloween_Party_at_Mar-a-Lago,_Oct._31,_2026.webm",
+   "title": "President Trump Gaggles with Press at a Halloween Party at Mar-a-Lago, Oct. 31, 2026.webm",
+   "q": "Mar-a-Lago"
+  }
+ ],
+ "ms_voice": "en-US-BrianNeural",
+ "ms_rate": "+12%",
+ "ms_pitch": "+5Hz",
+ "ms_volume": "+8%",
+ "ms_punch": "soft"
+}
