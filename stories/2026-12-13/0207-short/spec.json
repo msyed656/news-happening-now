@@ -1,0 +1,140 @@
+{
+ "id": "0207-short",
+ "format": "short",
+ "style": "journalism",
+ "tone": "tragedy",
+ "comp": "studio",
+ "voice": "ms:en-US-BrianNeural",
+ "date": "Dec 13, 2026",
+ "region": "Milwaukee",
+ "title": "Milwaukee Mosque Shooting Victim Honored #shorts",
+ "story": "Mosque shooting victim was working his first day as a volunteer security guard",
+ "sources": [
+  "washingtonpost.com: https://www.washingtonpost.com/nation/2026/12/12/mosque-shooting-victim-was-his-first-day-volunteer-security-guard/",
+  "canadatodaylive.ca: https://www.canadatodaylive.ca/milwaukee-mosque-shooting/",
+  "themedialine.org: https://themedialine.org/headlines/milwaukee-mosque-reopens-after-deadly-anti-muslim-attack-kills-security-volunteer/",
+  "newsbreak.com: https://www.newsbreak.com/the-mirror-us-1900780/5065619549749-milwaukee-mosque-shooting-victim-named-as-security-guard-working-his-first-shift",
+  "2news.com: https://www.2news.com/news/national/shooting-that-killed-1-person-at-a-milwaukee-mosque-was-a-targeted-attack-police-say/article_0e9b0c64-c927-590f-8250-f395facaae24.html",
+  "cbsnews.com: https://www.cbsnews.com/chicago/news/milwaukee-islamic-center-shooting-david-alston-aurora-illinois/"
+ ],
+ "image_queries": [
+  "Milwaukee Islamic Dawa Center",
+  "Milwaukee police"
+ ],
+ "footage_queries": [
+  "Milwaukee police car",
+  "Milwaukee street",
+  "Milwaukee skyline"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "A volunteer security guard died on his first day working at a Milwaukee mosque.",
+   "src": "Associated Press",
+   "vis": {
+    "type": "headline",
+    "kicker": "MILWAUKEE NEWS",
+    "big": "MOSQUE GUARD | KILLED ON DAY ONE",
+    "sub": "First day on the job",
+    "subAt": "day",
+    "photo": "img-0.jpg",
+    "see": "Milwaukee Islamic Dawa Center",
+    "credit": "File photo: Michael Barera, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "01-number",
+   "text": "Police say nineteen-year-old Kaiden Fitterer opened fire during afternoon prayers.",
+   "src": "CNN",
+   "vis": {
+    "type": "number",
+    "title": "Suspect Age",
+    "items": [
+     {
+      "value": "19",
+      "label": "suspect age",
+      "at": "nineteen-year-old"
+     }
+    ]
+   }
+  },
+  {
+   "id": "02-number",
+   "text": "Twenty-one-year-old David Alston was killed, and another person was injured.",
+   "src": "NBC News",
+   "vis": {
+    "type": "number",
+    "title": "Victim Age",
+    "items": [
+     {
+      "value": "21",
+      "label": "victim age",
+      "at": "Twenty-one-year-old"
+     }
+    ]
+   }
+  },
+  {
+   "id": "03-quote",
+   "text": "Milwaukee Police Chief Jeffrey Norman states the suspect succumbed to injuries after being shot by an armed civilian.",
+   "src": "CBS News",
+   "vis": {
+    "type": "quote",
+    "quote": "The suspect was transported to the hospital and he has succumbed to his injuries.",
+    "who": "Jeffrey Norman, Police Chief",
+    "at": "succumbed"
+   }
+  },
+  {
+   "id": "04-number",
+   "text": "The Associated Press and CNN report that authorities are investigating a 14-page white nationalist manifesto allegedly written by the suspect, which expressed white supremacist views and racial grievances.",
+   "src": "The Associated Press and CNN",
+   "vis": {
+    "type": "number",
+    "title": "Manifesto Length",
+    "items": [
+     {
+      "value": "14",
+      "label": "pages"
+     }
+    ]
+   }
+  },
+  {
+   "id": "05-quote",
+   "text": "Board president Burhan Clark calls the victim a true hero who saved the lives of others.",
+   "src": "The Washington Post",
+   "vis": {
+    "type": "quote",
+    "quote": "Br. Dawud is a true hero. He gave his life today to save the lives of others.",
+    "who": "Burhan Clark, Board President",
+    "at": "hero"
+   }
+  },
+  {
+   "id": "06-outro",
+   "text": "How should communities improve local security? Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How should communities improve local security?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Michael Barera, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:2022_Christmas_in_the_Ward_02_(Milwaukee_Police_Band).jpg",
+   "title": "2022 Christmas in the Ward 02 (Milwaukee Police Band).jpg",
+   "q": "Milwaukee police"
+  }
+ ],
+ "clips": [],
+ "ms_voice": "en-US-BrianNeural",
+ "ms_rate": "+12%",
+ "ms_pitch": "+5Hz",
+ "ms_volume": "+8%",
+ "ms_punch": "soft"
+}
