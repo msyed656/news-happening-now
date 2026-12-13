@@ -1,0 +1,195 @@
+{
+ "id": "0507-short",
+ "format": "short",
+ "style": "editorial",
+ "tone": "conflict",
+ "comp": "studio",
+ "voice": "af_heart",
+ "date": "Dec 13, 2026",
+ "region": "Louisiana",
+ "title": "Republicans Win Final House Runoffs in Louisiana #shorts",
+ "story": "Republicans win two House runoffs in Louisiana",
+ "sources": [
+  "cbsnews.com: https://www.cbsnews.com/news/louisiana-house-runoffs-republicans-win-midterm-seats/",
+  "americanpress.com: https://americanpress.com/2026/12/12/republicans-win-2-louisiana-runoffs-the-last-us-house-contests-of-the-midterms/",
+  "washingtonpost.com: https://www.washingtonpost.com/elections/results/2026/12/12/louisiana-house-districts-5-6-runoff-election-results-2026-live-updates/",
+  "theguardian.com: https://www.theguardian.com/us-news/2026/dec/13/louisiana-house-midterm-runoff-elections",
+  "cnn.com: https://www.cnn.com/2026/12/12/politics/louisiana-house-runoffs",
+  "9news.com: https://www.9news.com/article/news/nation-world/republicans-win-louisiana-runoffs-house-midterms/507-00933e34-e3f4-4e30-8c59-5d42299da674"
+ ],
+ "image_queries": [
+  "Louisiana State Capitol",
+  "US Capitol building"
+ ],
+ "footage_queries": [
+  "Louisiana State Capitol",
+  "Baton Rouge skyline",
+  "US House of Representatives"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "Republicans won the final two U.S. House runoff elections in Louisiana, securing a net GOP gain of one seat.",
+   "src": "cbsnews.com, americanpress.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "LOUISIANA RUNOFFS",
+    "big": "GOP WINS | FINAL SEATS",
+    "sub": "Net gain of one seat",
+    "subAt": "gain",
+    "photo": "img-0.jpg",
+    "see": "Louisiana State Capitol",
+    "credit": "File photo: Chrismiceli, CC0"
+   }
+  },
+  {
+   "id": "01-list",
+   "text": "In the 5th District, Republican Gabe Firment defeated Democrat Pat Moore. In the 6th District, Republican Blake Miguez defeated Democrat Chauna Banks.",
+   "src": "cbsnews.com, theguardian.com",
+   "vis": {
+    "type": "list",
+    "title": "District Winners",
+    "items": [
+     {
+      "label": "Gabe Firment wins 5th",
+      "at": "Firment"
+     },
+     {
+      "label": "Blake Miguez wins 6th",
+      "at": "Miguez"
+     }
+    ]
+   }
+  },
+  {
+   "id": "02-versus",
+   "text": "President Donald Trump endorsed both Republicans. Democrats were backed by former Vice President Kamala Harris, and Illinois Governor JB Pritzker’s super PAC helped them financially.",
+   "src": "cbsnews.com, cnn.com",
+   "vis": {
+    "type": "versus",
+    "left": {
+     "label": "Trump",
+     "value": "Endorsed Republicans",
+     "at": "Trump"
+    },
+    "right": {
+     "label": "Harris",
+     "value": "Backed Democrats",
+     "at": "Harris"
+    }
+   }
+  },
+  {
+   "id": "03-quote",
+   "text": "President Donald Trump posted on Truth Social that they will be fantastic new Members of Congress.",
+   "src": "americanpress.com, washingtonpost.com",
+   "vis": {
+    "type": "quote",
+    "quote": "So proud of them — They will be fantastic new Members of Congress!",
+    "who": "Donald Trump, President",
+    "at": "Congress"
+   }
+  },
+  {
+   "id": "04-number",
+   "text": "The final breakdown for the U.S. House puts Democrats holding 260 seats to Republicans' 175 seats.",
+   "src": "cbsnews.com, theguardian.com, americanpress.com",
+   "vis": {
+    "type": "number",
+    "title": "House Seats Breakdown",
+    "items": [
+     {
+      "value": "260",
+      "label": "Democrats",
+      "at": "260"
+     },
+     {
+      "value": "175",
+      "label": "Republicans",
+      "at": "175"
+     }
+    ]
+   }
+  },
+  {
+   "id": "05-photo",
+   "text": "The runoff elections were held on Saturday, December 12, 2026, following an initial multi-party ballot on November 3, 2026.",
+   "src": "cbsnews.com, cnn.com",
+   "vis": {
+    "type": "photo",
+    "photo": "img-1.jpg",
+    "see": "US Capitol building",
+    "caption": "December 12 runoff elections",
+    "at": "December",
+    "credit": "File photo: Noclip, Public domain"
+   }
+  },
+  {
+   "id": "06-outro",
+   "text": "Will these new congressional members shift future House votes? Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "Will these new members shift House votes?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Chrismiceli, CC0",
+   "page": "https://commons.wikimedia.org/wiki/File:Louisiana_State_Capitol_Building.jpg",
+   "title": "Louisiana State Capitol Building.jpg",
+   "q": "Louisiana State Capitol"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: Noclip, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Capitol_Building_Full_View.jpg",
+   "title": "Capitol Building Full View.jpg",
+   "q": "US Capitol building"
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: Jami430, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Old_Louisiana_State_Capitol_stained_glass_dome,_view_from_ground_floor.jpg",
+   "title": "Old Louisiana State Capitol stained glass dome, view from ground floor.jpg",
+   "q": "Louisiana State Capitol"
+  },
+  {
+   "file": "img-3.jpg",
+   "credit": "File photo: Diliff, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:US_Capitol_Building_at_night_Jan_2006.jpg",
+   "title": "US Capitol Building at night Jan 2006.jpg",
+   "q": "US Capitol building"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: The White House, 2026, Public domain",
+   "old": true,
+   "page": "https://commons.wikimedia.org/wiki/File:President_Trump_Gaggles_with_Press_upon_Arrival_at_the_Capitol_Building,_Jun._24,_2026.webm",
+   "title": "President Trump Gaggles with Press upon Arrival at the Capitol Building, Jun. 24, 2026.webm",
+   "q": "US Capitol building"
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: U.S. House of Representatives, 2025, Public domain",
+   "old": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Thomas_Massie_on_Epstein_Files_Transparency_Act,_U.S._House_of_Representatives,_November_18,_2025.ogg",
+   "title": "Thomas Massie on Epstein Files Transparency Act, U.S. House of Representatives, November 18, 2025.ogg",
+   "q": "US House of Representatives"
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "FILE FOOTAGE: The White House, 2026, Public domain",
+   "old": true,
+   "page": "https://commons.wikimedia.org/wiki/File:President_Trump_Gaggles_with_Press_upon_Departure_at_the_Capitol_Building,_Jun._24,_2026.webm",
+   "title": "President Trump Gaggles with Press upon Departure at the Capitol Building, Jun. 24, 2026.webm",
+   "q": "US Capitol building"
+  }
+ ],
+ "speed": 1.03
+}
