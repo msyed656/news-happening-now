@@ -1,0 +1,160 @@
+{
+ "id": "1207-short",
+ "format": "short",
+ "style": "journalism",
+ "tone": "tragedy",
+ "comp": "studio",
+ "voice": "ms:en-US-BrianNeural",
+ "date": "Dec 13, 2026",
+ "region": "Serbia",
+ "title": "Explosions at Explosives Plant in Serbia #shorts",
+ "story": "Serbia seeks cause of blasts at explosives plant, residents sift rubble",
+ "sources": [
+  "theguardian.com: https://www.theguardian.com/world/live/2026/dec/13/serbia-aftermath-deadly-blast-explosive-factory-prva-iskra-baric-belgrade-latest-updates",
+  "ground.news: https://ground.news/article/death-toll-in-obrenovac-explosion-rises-to-13-bodies-found-in-houses-near-factory"
+ ],
+ "image_queries": [
+  "Belgrade Serbia",
+  "Obrenovac Serbia"
+ ],
+ "footage_queries": [
+  "Serbia factory",
+  "industrial explosion",
+  "rescue rubble"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "At least 11 people were killed and over 1700 injured after powerful explosions leveled parts of a state-owned explosives plant in Baric, Serbia.",
+   "src": "theguardian.com; ground.news",
+   "vis": {
+    "type": "headline",
+    "kicker": "SERBIA BLASTS",
+    "big": "11 DEAD | 1700 INJURED",
+    "sub": "Explosives plant leveled in Baric",
+    "subAt": "Baric",
+    "photo": "img-0.jpg",
+    "credit": "File photo: Petar Milošević, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "01-number",
+   "text": "The initial blast hit at 3:00 AM on Saturday, triggering a 2.8 magnitude tremor and heavily damaging a nearby residential neighborhood.",
+   "src": "theguardian.com",
+   "vis": {
+    "type": "number",
+    "title": "Earth Tremor Recorded",
+    "items": [
+     {
+      "value": "2.8",
+      "label": "Magnitude tremor",
+      "at": "2.8"
+     }
+    ]
+   }
+  },
+  {
+   "id": "02-number",
+   "text": "Over 20 Chinese workers were among the injured, and hundreds of evacuees found temporary shelter in elementary schools.",
+   "src": "theguardian.com; ground.news",
+   "vis": {
+    "type": "number",
+    "title": "Foreign Workers Affected",
+    "items": [
+     {
+      "value": "20",
+      "label": "Chinese workers injured",
+      "at": "20"
+     }
+    ]
+   }
+  },
+  {
+   "id": "03-quote",
+   "text": "Acting President Aleksandar Cupic stated that our citizens deserve the truth and timely information about the response of state authorities.",
+   "src": "ground.news",
+   "vis": {
+    "type": "quote",
+    "quote": "Our citizens deserve the truth and timely information",
+    "who": "Aleksandar Cupic, Acting President",
+    "at": "truth"
+   }
+  },
+  {
+   "id": "04-quote",
+   "text": "Acting Defence Minister Bratislav Gasic stated that he had not ruled out the possibility of sabotage while investigations continue.",
+   "src": "theguardian.com",
+   "vis": {
+    "type": "quote",
+    "quote": "sabotage",
+    "who": "Bratislav Gasic, Acting Defence Minister",
+    "at": "sabotage"
+   }
+  },
+  {
+   "id": "05-number",
+   "text": "Three days of official mourning began on Sunday as authorities convene the National Security Council to investigate the cause.",
+   "src": "ground.news",
+   "vis": {
+    "type": "number",
+    "title": "Days of Mourning",
+    "items": [
+     {
+      "value": "3",
+      "label": "Days declared",
+      "at": "Three"
+     }
+    ]
+   }
+  },
+  {
+   "id": "06-outro",
+   "text": "Will authorities find the exact cause of this disaster? Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "Will authorities find the exact cause?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Petar Milošević, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Church_of_Saint_Sava_(Belgrade,_Serbia).jpg",
+   "title": "Church of Saint Sava (Belgrade, Serbia).jpg",
+   "q": "Belgrade Serbia"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: Unknown photographer, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:The_former_tunnel_of_the_narrow-gauge_railroad_Belgrade_(%C4%8Cukarica%E2%80%93Obrenovac)_in_%C4%8Cukarica,_Serbia.jpg",
+   "title": "The former tunnel of the narrow-gauge railroad Belgrade (Čukarica–Obrenovac) in Čukarica, Serbia.jpg",
+   "q": "Obrenovac Serbia"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: Mehr News Agency, 2025, CC BY 4.0",
+   "old": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Rescuers_try_to_remove_rubble_and_search_for_missing_people_in_Shahid_Rajaee_port_Mehr.webm",
+   "title": "Rescuers try to remove rubble and search for missing people in Shahid Rajaee port Mehr.webm",
+   "q": "rescue rubble"
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: TECHNOKRATIA, 1998, CC BY-SA 4.0",
+   "old": true,
+   "page": "https://commons.wikimedia.org/wiki/File:19980417_MIRANDA_Live,_Kolos,_Belgrade,_Serbia_-_VJ_TECHNO.webm",
+   "title": "19980417 MIRANDA Live, Kolos, Belgrade, Serbia - VJ TECHNO.webm",
+   "q": "Belgrade Serbia"
+  }
+ ],
+ "ms_voice": "en-US-BrianNeural",
+ "ms_rate": "+12%",
+ "ms_pitch": "+5Hz",
+ "ms_volume": "+8%",
+ "ms_punch": "soft"
+}
