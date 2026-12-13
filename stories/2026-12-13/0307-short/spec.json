@@ -1,0 +1,184 @@
+{
+ "id": "0307-short",
+ "format": "short",
+ "style": "editorial",
+ "tone": "conflict",
+ "comp": "studio",
+ "voice": "af_heart",
+ "date": "Dec 13, 2026",
+ "region": "Louisiana",
+ "title": "Louisiana Holds Final 2026 House Runoff #shorts",
+ "story": "Live results: Louisana holds House runoff for redistricted Fields seat",
+ "sources": [
+  "washingtonpost.com: https://www.washingtonpost.com/elections/results/2026/12/12/louisiana-house-districts-5-6-runoff-election-results-2026-live-updates/",
+  "thehill.com: https://thehill.com/homenews/house/6265873-live-results-louisiana-house-runoff-firment-moore/"
+ ],
+ "image_queries": [
+  "Louisiana State Capitol",
+  "U.S. Capitol building"
+ ],
+ "footage_queries": [
+  "Louisiana Capitol building",
+  "voting booths election",
+  "U.S. Capitol dome"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "Louisiana is holding runoff elections today to resolve its final two U.S. House seats of the 2026 midterm cycle.",
+   "src": "The Hill, PBS News",
+   "vis": {
+    "type": "headline",
+    "kicker": "FINAL RUNOFFS",
+    "big": "LOUISIANA VOTES | TODAY",
+    "sub": "Resolving final House seats",
+    "subAt": "today",
+    "photo": "img-0.jpg",
+    "see": "Louisiana State Capitol",
+    "credit": "File photo: Chrismiceli, CC0"
+   }
+  },
+  {
+   "id": "01-headline",
+   "text": "The contests in the 5th and 6th districts follow a Supreme Court decision that struck down a previous map for being an unconstitutional racial gerrymander.",
+   "src": "PBS News, The Washington Post",
+   "vis": {
+    "type": "headline",
+    "kicker": "REDISTRICTING",
+    "big": "COURT STRIKES | DOWN MAP",
+    "sub": "New boundaries drawn",
+    "subAt": "map",
+    "photo": "img-1.jpg",
+    "see": "Supreme Court of the United States",
+    "credit": "File photo: Joe Ravi, CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "02-versus",
+   "text": "In the 6th District, Democrat Chauna Banks faces Republican state Senator Blake Miguez.",
+   "src": "The Hill, AP",
+   "vis": {
+    "type": "versus",
+    "left": {
+     "label": "Democrat",
+     "value": "Chauna Banks",
+     "at": "Banks"
+    },
+    "right": {
+     "label": "Republican",
+     "value": "Blake Miguez",
+     "at": "Miguez"
+    }
+   }
+  },
+  {
+   "id": "03-versus",
+   "text": "In the 5th District, Republican state Representative Gabe Firment takes on Democrat state Representative Pat Moore.",
+   "src": "The Hill, PBS News",
+   "vis": {
+    "type": "versus",
+    "left": {
+     "label": "Republican",
+     "value": "Gabe Firment",
+     "at": "Firment"
+    },
+    "right": {
+     "label": "Democrat",
+     "value": "Pat Moore",
+     "at": "Moore"
+    }
+   }
+  },
+  {
+   "id": "04-quote",
+   "text": "Political scientist Robert Hogan says Republicans have the upper hand given the way the districts were drawn.",
+   "src": "CNN",
+   "vis": {
+    "type": "quote",
+    "quote": "Republicans have the upper hand, given the way the districts were drawn",
+    "who": "Robert Hogan, political scientist",
+    "at": "Republicans"
+   }
+  },
+  {
+   "id": "05-photo",
+   "text": "Final vote tallies are not yet confirmed as polls close and results come in.",
+   "src": "The Hill, PBS News",
+   "vis": {
+    "type": "photo",
+    "photo": "img-2.jpg",
+    "caption": "Polls close at 8 p.m. EST",
+    "at": "polls",
+    "see": "voting poll",
+    "credit": "File photo: Nick-D, CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "06-outro",
+   "text": "Who will win these final House seats? Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "Who will win these final House seats?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Chrismiceli, CC0",
+   "page": "https://commons.wikimedia.org/wiki/File:Louisiana_State_Capitol_Building.jpg",
+   "title": "Louisiana State Capitol Building.jpg",
+   "q": "Louisiana State Capitol"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: Joe Ravi, CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg",
+   "title": "Panorama of United States Supreme Court Building at Dusk.jpg",
+   "q": "Supreme Court of the United States"
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: Nick-D, CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Canberra_pre-poll_voting_station_in_August_2010.jpg",
+   "title": "Canberra pre-poll voting station in August 2010.jpg",
+   "q": "voting poll"
+  },
+  {
+   "file": "img-3.jpg",
+   "credit": "File photo: Jami430, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Old_Louisiana_State_Capitol_stained_glass_dome,_view_from_ground_floor.jpg",
+   "title": "Old Louisiana State Capitol stained glass dome, view from ground floor.jpg",
+   "q": "Louisiana State Capitol"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: The White House, 2017, Public domain",
+   "old": true,
+   "page": "https://commons.wikimedia.org/wiki/File:President_Trump_Announces_Supreme_Court_of_the_United_States_Nominee.webm",
+   "title": "President Trump Announces Supreme Court of the United States Nominee.webm",
+   "q": "Supreme Court of the United States"
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: User:JSutherland (WMF), 2024, CC BY-SA 3.0",
+   "old": true,
+   "page": "https://commons.wikimedia.org/wiki/File:SecurePoll_voting_-_STV_-_2024_-_mobile.webm",
+   "title": "SecurePoll voting - STV - 2024 - mobile.webm",
+   "q": "voting poll"
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "FILE FOOTAGE: U.S. Capitol, 2015, Public domain",
+   "old": true,
+   "page": "https://commons.wikimedia.org/wiki/File:New_U.S._Capitol_Dome_Cupola_Windows.webm",
+   "title": "New U.S. Capitol Dome Cupola Windows.webm",
+   "q": "U.S. Capitol dome"
+  }
+ ],
+ "speed": 1.03
+}
