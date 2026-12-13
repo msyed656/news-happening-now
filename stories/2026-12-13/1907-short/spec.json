@@ -1,0 +1,161 @@
+{
+ "id": "1907-short",
+ "format": "short",
+ "style": "editorial",
+ "tone": "conflict",
+ "comp": "studio",
+ "voice": "af_heart",
+ "date": "Dec 13, 2026",
+ "region": "Israel",
+ "title": "Eisenkot Begins Work Amid Israel Protests #shorts",
+ "story": "Eisenkot Gets to Work in Israel Even as Protests Erupt",
+ "sources": [
+  "zaobao.com.sg: https://www.zaobao.com.sg/en/news/world/clashes-erupt-tel-aviv-protest-against-new-government-netanyahu-says-struggle-has-only-just-begun",
+  "iheart.com: https://newstalk1090.iheart.com/content/2026-12-13-protests-erupt-in-israel-after-netanyahus-ouster/",
+  "theguardian.com: https://www.theguardian.com/world/2026/dec/13/violence-chants-of-death-to-arabs-israeli-anti-government-protest",
+  "washingtonexaminer.com: https://www.washingtonexaminer.com/news/world/4832891/netanyahu-eisenkot-israel-government-violent-protests/",
+  "timesofisrael.com: https://www.timesofisrael.com/liveblog_entry/hundreds-protest-against-government-with-terrorists-blocks-away-from-pro-eisenkot-rally/",
+  "i24news.tv: https://www.i24news.tv/en/news/israel/politics/artc-we-are-just-getting-started-netanyahu-declares-after-major-right-wing-protests-in-tel-aviv"
+ ],
+ "image_queries": [
+  "Tel Aviv protests",
+  "Gadi Eisenkot"
+ ],
+ "footage_queries": [
+  "Tel Aviv highway protest",
+  "Israel police water cannon",
+  "Jerusalem Prime Minister Office"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "Thousands of right-wing demonstrators gathered in Tel Aviv to protest Israel's newly sworn-in government.",
+   "src": "timesofisrael.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "TEL AVIV PROTESTS",
+    "big": "Thousands Protest | New Government",
+    "sub": "Demonstrators block Ayalon Highway",
+    "subAt": "highway",
+    "photo": "img-0.jpg",
+    "see": "Tel Aviv",
+    "credit": "File photo: Taken either by the American Colony Photo Department or its , Public domain"
+   }
+  },
+  {
+   "id": "01-number",
+   "text": "Israeli news reports cited by Reuters state protesters blocked the Ayalon Highway for roughly 5 hours and clashed with police.",
+   "src": "reuters.com",
+   "vis": {
+    "type": "number",
+    "title": "Highway Blockade Duration",
+    "items": [
+     {
+      "value": "~5 hours",
+      "label": "traffic stopped",
+      "at": "5"
+     }
+    ]
+   }
+  },
+  {
+   "id": "02-number",
+   "text": "Police used mounted officers and water cannons, leading to between 30 and 32 arrests and 5 injured police officers, according to The Times of Israel and Reuters.",
+   "src": "reuters.com",
+   "vis": {
+    "type": "number",
+    "title": "Police Actions and Casualties",
+    "items": [
+     {
+      "value": "32",
+      "label": "people arrested",
+      "at": "32"
+     },
+     {
+      "value": "5",
+      "label": "police injured",
+      "at": "police"
+     }
+    ]
+   }
+  },
+  {
+   "id": "03-quote",
+   "text": "Former Prime Minister Benjamin Netanyahu described Eisenkot's government in a video message as \"the most dangerous government in Israel's history.”",
+   "src": "washingtonexaminer.com",
+   "vis": {
+    "type": "quote",
+    "quote": "the most dangerous government in Israel's history",
+    "who": "Benjamin Netanyahu, former Prime Minister",
+    "at": "dangerous",
+    "see": "Benjamin Netanyahu"
+   }
+  },
+  {
+   "id": "04-headline",
+   "text": "Simultaneously, Prime Minister Gadi Eisenkot held his first official working meeting in Jerusalem. Follow for news every hour.",
+   "src": "i24news.tv",
+   "vis": {
+    "type": "outro",
+    "kicker": "OFFICIAL MEETINGS",
+    "big": "Eisenkot Starts | First Working Meeting",
+    "sub": "Held in Jerusalem office",
+    "subAt": "Jerusalem",
+    "photo": "img-1.jpg",
+    "see": "Gadi Eisenkot",
+    "q": "Simultaneously, Prime Minister Gadi Eisenkot held his first official working meeting in Jerusalem. Follow for news every hour.?",
+    "cta": "Follow for news every hour",
+    "credit": "File photo: יהב טרודלר (Yahav Trudler - Yahav Studio‬‏), CC BY-SA 3.0"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Taken either by the American Colony Photo Department or its , Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Ship_Pollux_stranded_off_Tel-Aviv_coast,1934.jpg",
+   "title": "Ship Pollux stranded off Tel-Aviv coast,1934.jpg",
+   "q": "Tel Aviv"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: יהב טרודלר (Yahav Trudler - Yahav Studio‬‏), CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Gadi_Eisenkot_2_(cropped2).jpg",
+   "title": "Gadi Eisenkot 2 (cropped2).jpg",
+   "q": "Gadi Eisenkot"
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: Unknown authorUnknown author, CC0",
+   "page": "https://commons.wikimedia.org/wiki/File:Tel_Aviv_protests_2023-01-14.jpg",
+   "title": "Tel Aviv protests 2023-01-14.jpg",
+   "q": "Tel Aviv protests"
+  },
+  {
+   "file": "img-3.jpg",
+   "credit": "File photo: Ronen Horesh, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Gadi_Eisenkot_(R_H_3639).jpg",
+   "title": "Gadi Eisenkot (R H 3639).jpg",
+   "q": "Gadi Eisenkot"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: Deror_avi, CC BY-SA 3.0",
+   "old": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Beaches_of_Tel_Aviv_P1140113.ogv",
+   "title": "Beaches of Tel Aviv P1140113.ogv",
+   "q": "Tel Aviv"
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: U.S. Civilian USETA by Ziv Sokolov, Take, Public domain",
+   "old": true,
+   "page": "https://commons.wikimedia.org/wiki/File:U_S_Secretary_of_State_Marco_Rubio_arrives_to_the_Israeli_Prime_Minister%E2%80%99s_Office_in_Jerusalem_on_February_16,_2025_(952591).webm",
+   "title": "U S Secretary of State Marco Rubio arrives to the Israeli Prime Minister’s Office in Jerusalem on February 16, 2025 (952591).webm",
+   "q": "Jerusalem Prime Minister Office"
+  }
+ ],
+ "speed": 1.03
+}
