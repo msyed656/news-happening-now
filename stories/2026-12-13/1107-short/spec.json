@@ -1,0 +1,128 @@
+{
+ "id": "1107-short",
+ "format": "short",
+ "style": "editorial",
+ "tone": "tragedy",
+ "comp": "studio",
+ "voice": "af_heart",
+ "date": "Dec 13, 2026",
+ "region": "Serbia",
+ "title": "Serbia Investigates Deadly Plant Blasts #shorts",
+ "story": "Serbia seeks cause of blasts at explosives plant, residents sift rubble",
+ "sources": [
+  "theguardian.com: https://www.theguardian.com/world/live/2026/dec/13/serbia-aftermath-deadly-blast-explosive-factory-prva-iskra-baric-belgrade-latest-updates",
+  "asiaone.com: https://www.asiaone.com/world/serbia-seeks-cause-blasts-explosives-plant-residents-sift-rubble",
+  "tbsnews.net: https://www.tbsnews.net/world/serbia-seeks-cause-blasts-explosives-plant-residents-sift-rubble-1631736",
+  "cyprus-mail.com: https://cyprus-mail.com/2026/12/13/death-toll-from-serbian-blasts-rises-to-13",
+  "jpost.com: https://www.jpost.com/international/article-917993",
+  "wmbdradio.com: https://wmbdradio.com/2026/12/12/more-than-20-chinese-workers-injured-in-blast-at-serbian-defence-facility-embassy-says/"
+ ],
+ "image_queries": [
+  "Belgrade Serbia",
+  "factory rubble"
+ ],
+ "footage_queries": [
+  "Serbia explosion",
+  "factory rubble",
+  "rescue workers"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "A series of powerful blasts and secondary explosions destroyed an explosives factory in Barič, Serbia.",
+   "src": "theguardian.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "FACTORY BLAST",
+    "big": "Explosions Destroy|Explosives Plant",
+    "sub": "Investigation underway in Serbia",
+    "subAt": "Serbia",
+    "photo": "img-0.jpg",
+    "see": "Prva Iskra-Namenska Proizvodnja",
+    "credit": "File photo: Petar Milošević, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "01-number",
+   "text": "Reuters and other outlets report at least 13 people were killed and more than 1,700 were injured.",
+   "src": "cyprus-mail.com",
+   "vis": {
+    "type": "number",
+    "title": "Casualties",
+    "items": [
+     {
+      "value": "13",
+      "label": "deaths",
+      "at": "13"
+     },
+     {
+      "value": "1,700",
+      "label": "injured",
+      "at": "1,700"
+     }
+    ]
+   }
+  },
+  {
+   "id": "02-number",
+   "text": "Serbia's national seismological institute recorded a 2.8-magnitude tremor in the area following the explosion.",
+   "src": "theguardian.com",
+   "vis": {
+    "type": "number",
+    "title": "Seismic Activity",
+    "items": [
+     {
+      "value": "2.8",
+      "label": "magnitude tremor",
+      "at": "2.8-magnitude"
+     }
+    ]
+   }
+  },
+  {
+   "id": "03-quote",
+   "text": "Acting Defence Minister Bratislav Gašić stated that he had not ruled out the possibility of sabotage.",
+   "src": "theguardian.com",
+   "vis": {
+    "type": "quote",
+    "quote": "had not ruled out the possibility of sabotage",
+    "who": "Bratislav Gašić, Acting Defence Minister",
+    "at": "sabotage"
+   }
+  },
+  {
+   "id": "04-photo",
+   "text": "Acting President Aleksandar Cupic urged people to avoid speculation while authorities continue their investigation.",
+   "src": "theguardian.com",
+   "vis": {
+    "type": "photo",
+    "photo": "img-0.jpg",
+    "caption": "Authorities investigate plant blasts",
+    "at": "investigation",
+    "see": "Aleksandar Cupic",
+    "credit": "File photo: Petar Milošević, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "05-outro",
+   "text": "Will an official cause be found soon? Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "Will an official cause be found?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Petar Milošević, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Church_of_Saint_Sava_(Belgrade,_Serbia).jpg",
+   "title": "Church of Saint Sava (Belgrade, Serbia).jpg",
+   "q": "Belgrade Serbia"
+  }
+ ],
+ "clips": [],
+ "speed": 1.03
+}
