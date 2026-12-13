@@ -1,0 +1,174 @@
+{
+ "id": "0707-short",
+ "format": "short",
+ "style": "editorial",
+ "tone": "tragedy",
+ "comp": "studio",
+ "voice": "af_heart",
+ "date": "Dec 13, 2026",
+ "region": "New York City",
+ "title": "Slain NYC Chef's Family Arrives For Funeral #shorts",
+ "story": "Family of slain NYC chef arrives for funeral after joint effort by Trump and Mamdani",
+ "sources": [
+  "newsbreak.com: https://www.newsbreak.com/nbc-news-510074/5066626821142-family-of-slain-nyc-chef-arrives-for-funeral-after-joint-effort-by-trump-and-mamdani",
+  "ground.news: https://ground.news/article/family-of-chinese-immigrant-killed-on-new-york-subway-has-arrived-in-us-trump-says",
+  "themarysue.com: https://www.themarysue.com/chinese-immigrant-chef-died-9-days-after-a-brooklyn-subway-attack-now-trump-will-let-his-family-into-the-us-to-mourn-mamdani-says/",
+  "whmi.com: https://www.whmi.com/news/fox/mayor-zohran-mamdani-visits-jacky-liang-family-chef-dies-subway-attack-injuries",
+  "kcentv.com: https://www.kcentv.com/article/news/nation-world/president-donald-trump-grants-visas-liang-jie-cai-family-brooklyn-new-york-chef-killed-subway-attack-teens/507-15806dd0-ffd0-4f5a-8b33-7707bf539679",
+  "qz.com: https://qz.com/mamdani-visits-family-chef-died-subway-attack-120526"
+ ],
+ "image_queries": [
+  "New York City subway",
+  "Brooklyn subway station"
+ ],
+ "footage_queries": [
+  "New York City subway",
+  "Brooklyn street",
+  "NYC skyline"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "The family of slain NYC chef Liang Jie Cai has arrived in New York City from China following a joint effort by President Trump and Mayor Mamdani.",
+   "src": "newsbreak.com; ground.news",
+   "vis": {
+    "type": "headline",
+    "kicker": "NYC NEWS",
+    "big": "Family Arrives | For Funeral",
+    "sub": "Effort by Trump and Mamdani",
+    "subAt": "effort",
+    "photo": "img-0.jpg",
+    "credit": "File photo: Phelan, A. B., photographer, Public domain"
+   }
+  },
+  {
+   "id": "01-number",
+   "text": "The 42-year-old immigrant was heading home on Thanksgiving Eve when police say three minors attacked him on a Brooklyn subway platform.",
+   "src": "themarysue.com; qz.com",
+   "vis": {
+    "type": "number",
+    "title": "Victim Age",
+    "items": [
+     {
+      "value": "42",
+      "label": "years old",
+      "at": "42-year-old"
+     }
+    ]
+   }
+  },
+  {
+   "id": "02-number",
+   "text": "Officials say he survived in the hospital for 9 days before passing away from his injuries on December 4, 2025.",
+   "src": "whmi.com; kcentv.com",
+   "vis": {
+    "type": "number",
+    "title": "Hospital Stay",
+    "items": [
+     {
+      "value": "9",
+      "label": "days survived",
+      "at": "9"
+     }
+    ]
+   }
+  },
+  {
+   "id": "03-quote",
+   "text": "Mayor Zohran Mamdani stated he requested visas from the president for the family and son.",
+   "src": "newsbreak.com; ground.news",
+   "vis": {
+    "type": "quote",
+    "quote": "I requested that he grant visas to the family and son of Liang Jie Cai",
+    "who": "Zohran Mamdani, Mayor",
+    "at": "requested"
+   }
+  },
+  {
+   "id": "04-headline",
+   "text": "President Trump noted calling Chinese President Xi Jinping to facilitate the travel for the family.",
+   "src": "themarysue.com; qz.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "DIPLOMACY",
+    "big": "Travel Facilitated | For Family",
+    "sub": "Trump and Xi Jinping",
+    "subAt": "facilitate",
+    "photo": "img-1.jpg",
+    "credit": "File photo: Wil540 art, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "05-list",
+   "text": "Police say three juvenile suspects have been arrested and charged in connection with the attack.",
+   "src": "whmi.com; kcentv.com",
+   "vis": {
+    "type": "list",
+    "title": "Suspects Charged",
+    "items": [
+     {
+      "label": "Three minors arrested",
+      "at": "three"
+     },
+     {
+      "label": "Subway attack charges",
+      "at": "charged"
+     }
+    ]
+   }
+  },
+  {
+   "id": "06-outro",
+   "text": "How can cities improve transit safety? Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How can cities improve transit safety?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Phelan, A. B., photographer, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Reclining_man_looming_over_New_York_City_subway_station_LCCN2017645506.jpg",
+   "title": "Reclining man looming over New York City subway station LCCN2017645506.jpg",
+   "q": "New York City subway"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: Wil540 art, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:05_30_2022_Ocean_Parkway_Subway_station_Brooklyn_NYC.jpg",
+   "title": "05 30 2022 Ocean Parkway Subway station Brooklyn NYC.jpg",
+   "q": "Brooklyn subway station"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: GK tramrunner RU, 2021, CC BY-SA 4.0",
+   "old": true,
+   "page": "https://commons.wikimedia.org/wiki/File:New_York_City_Subway_-_Train_of_R46_cars.webm",
+   "title": "New York City Subway - Train of R46 cars.webm",
+   "q": "New York City subway"
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: GK tramrunner RU, 2018, CC BY-SA 4.0",
+   "old": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Bensonhurst_18th_Avenue_%26_85th_Street_Brooklyn_NY.webm",
+   "title": "Bensonhurst 18th Avenue & 85th Street Brooklyn NY.webm",
+   "q": "Brooklyn street"
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "FILE FOOTAGE: the Dronalist, 2022, CC BY 3.0",
+   "old": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_MTA_Subway_Trains_on_Williamsburg_Bridge,_The_East_River,_Downtown_Manhattan,_Williamsburg_Brooklyn,_420_Kent,_Brooklyn_Shipyard,_Williamsburg_Bank,_New_York_City,_USA.webm",
+   "title": "Aerial view of MTA Subway Trains on Williamsburg Bridge, The East River, Downtown Manhattan, Williamsburg Brooklyn, 420 Kent, Brooklyn Shipyard, Williamsburg Bank, New York City, USA.webm",
+   "q": "New York City subway"
+  }
+ ],
+ "speed": 1.03
+}
