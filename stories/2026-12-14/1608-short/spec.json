@@ -1,0 +1,131 @@
+{
+ "id": "1608-short",
+ "format": "short",
+ "style": "poster",
+ "tone": "serious",
+ "comp": "studio",
+ "voice": "ms:en-US-BrianNeural",
+ "date": "Dec 14, 2026",
+ "region": "Central Florida",
+ "title": "Severe Weather Threats Track Across Central Florida #shorts",
+ "story": "Tracking severe weather threats across Central Florida Monday | Heavy rain, tornadoes possible",
+ "sources": [
+  "patch.com: https://patch.com/florida/southtampa/fl-faces-tornado-watch-flooding-threat-strong-storms-move-across-state",
+  "fox35orlando.com: https://www.fox35orlando.com/news/orlando-weather-strong-storms-heavy-rain-increased-flooding-threat-central-florida",
+  "jaxtoday.org: https://jaxtoday.org/2026/12/14/tornadoes-flooding-north-florida/",
+  "ryanhallyall.com: https://ryanhallyall.com/news/florida-flash-flooding-and-level-2-storms-monday-snow-from-the-ozarks-to-michigan",
+  "weathernationtv.com: https://www.weathernationtv.com/news/tornado-flooding-threat-continues-in-florida",
+  "clickorlando.com: https://www.clickorlando.com/weather/alerts/"
+ ],
+ "image_queries": [
+  "Central Florida highway rain",
+  "Florida severe storm clouds"
+ ],
+ "footage_queries": [
+  "Florida heavy rain",
+  "Florida storm clouds",
+  "flooded Florida street"
+ ],
+ "scenes": [
+  {
+   "id": "00-number",
+   "text": "Twenty-three counties in Florida are under an initial morning tornado watch.",
+   "src": "WESH 2 News",
+   "vis": {
+    "type": "number",
+    "title": "Tornado Watch",
+    "items": [
+     {
+      "value": "23",
+      "label": "Counties affected",
+      "at": "Twenty-three"
+     }
+    ]
+   }
+  },
+  {
+   "id": "01-number",
+   "text": "Roughly 11.6 million people are placed in a Level 2 risk area for severe weather.",
+   "src": "Patch",
+   "vis": {
+    "type": "number",
+    "title": "Severe Risk",
+    "items": [
+     {
+      "value": "11.6",
+      "label": "Millions at risk",
+      "at": "11.6"
+     }
+    ]
+   }
+  },
+  {
+   "id": "02-quote",
+   "text": "National Weather Service advisories note that clusters of thunderstorms are expected to track across the state in a strongly sheared environment.",
+   "src": "WeatherNation",
+   "vis": {
+    "type": "quote",
+    "quote": "Clusters of thunderstorms are expected to track across central and northern Florida this morning",
+    "who": "Storm Prediction Center",
+    "at": "advisories"
+   }
+  },
+  {
+   "id": "03-headline",
+   "text": "The flash flood risk level is upgraded to Level 3 of 4 for portions of northern and Central Florida.",
+   "src": "ClickOrlando",
+   "vis": {
+    "type": "headline",
+    "kicker": "FLOOD RISK",
+    "big": "Level 3 of 4 | Flash Flood Risk",
+    "sub": "Upgraded for northern and Central Florida",
+    "subAt": "upgraded"
+   }
+  },
+  {
+   "id": "04-number",
+   "text": "Projected rainfall totals may reach 3 to 8 inches along the I-4 corridor.",
+   "src": "FOX 13",
+   "vis": {
+    "type": "photo",
+    "caption": "Rainfall Totals"
+   }
+  },
+  {
+   "id": "05-photo",
+   "text": "Sunshine and chilly air are forecast to return to the region by Wednesday.",
+   "src": "Jacksonville Today",
+   "vis": {
+    "type": "photo",
+    "caption": "Clearing by Wednesday",
+    "at": "Sunshine"
+   }
+  },
+  {
+   "id": "06-outro",
+   "text": "Will these storms impact your area this week? Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "Impact your area?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: GOES imagery: CSU/CIRA &amp; NOAA, Take, Public domain",
+   "old": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Two-Day_Time_Lapse_of_Heavy_Rain_Pummeling_South_Florida_(CIRA_2023-11-16_-_nolabels).webm",
+   "title": "Two-Day Time Lapse of Heavy Rain Pummeling South Florida (CIRA 2023-11-16 - nolabels).webm",
+   "q": "Florida heavy rain"
+  }
+ ],
+ "ms_voice": "en-US-BrianNeural",
+ "ms_rate": "+12%",
+ "ms_pitch": "+5Hz",
+ "ms_volume": "+8%",
+ "ms_punch": "soft"
+}
