@@ -1,0 +1,175 @@
+{
+ "id": "0207-short",
+ "format": "short",
+ "style": "poster",
+ "tone": "serious",
+ "comp": "studio",
+ "voice": "ms:en-US-BrianNeural",
+ "date": "Dec 14, 2026",
+ "region": "India",
+ "title": "Escaped Tiger Captured After 8 Days in India #shorts",
+ "story": "After 8 days on the lam in an Indian forest, an escaped tiger has been captured",
+ "sources": [
+  "iowapublicradio.org: https://www.iowapublicradio.org/news-from-npr/2026-12-13/after-8-days-on-the-lam-in-an-indian-forest-an-escaped-tiger-has-been-captured",
+  "hindustantimes.com: https://www.hindustantimes.com/india-news/escaped-tiger-captured-alive-after-days-long-search-in-tamil-nadu-s-vandalur-101797123451866.html",
+  "cbsnews.com: https://www.cbsnews.com/news/man-eater-bengal-tiger-captured-india/",
+  "2news.com: https://www.2news.com/news/world/rescuers-capture-an-elusive-tiger-after-a-frustrating-8-day-search-in-southern-india/article_4e324f3b-5fc6-56c8-a60c-75131800ad13.html",
+  "thehindu.com: https://www.thehindu.com/news/cities/chennai/escaped-vandalur-tiger-safely-recaptured-alive-tamil-nadu-minister-chennai-updates/article71809871.ece",
+  "theprint.in: https://theprint.in/india/vandalur-tiger-finally-captured-after-8-days-on-the-run/3125160/"
+ ],
+ "image_queries": [
+  "Bengal tiger",
+  "Arignar Anna Zoological Park"
+ ],
+ "footage_queries": [
+  "Indian forest wildlife",
+  "zoo enclosure India",
+  "rescue operation India"
+ ],
+ "scenes": [
+  {
+   "id": "00-number",
+   "text": "An escaped 12-year-old male Bengal tiger was safely recaptured alive after spending eight days on the run in a forest.",
+   "src": "cbsnews.com, hindustantimes.com",
+   "vis": {
+    "type": "number",
+    "title": "On The Lam",
+    "items": [
+     {
+      "value": "12",
+      "label": "years old",
+      "at": "12-year-old"
+     },
+     {
+      "value": "8",
+      "label": "days free",
+      "at": "eight"
+     }
+    ]
+   }
+  },
+  {
+   "id": "01-headline",
+   "text": "Rescuers tracked the tiger, hit it with a tranquilizer dart at 4:31 a.m. on Sunday, and put it in a cage by 5:18 a.m.",
+   "src": "iowapublicradio.org, cbsnews.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "Sunday Capture",
+    "big": "Tranquilized | At Dawn",
+    "sub": "Quick team response",
+    "subAt": "Sunday,",
+    "photo": "img-0.jpg",
+    "see": "Bengal tiger",
+    "credit": "File photo: Charles J. Sharp, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "02-number",
+   "text": "Over 350 personnel searched the Vandalur Reserve Forest, including commandos, police, veterinarians, and handlers with trained elephants.",
+   "src": "thehindu.com, theprint.in",
+   "vis": {
+    "type": "number",
+    "title": "Search Team",
+    "items": [
+     {
+      "value": "350+",
+      "label": "personnel deployed",
+      "at": "350"
+     }
+    ]
+   }
+  },
+  {
+   "id": "03-quote",
+   "text": "R.V. Ranjithkumar, Minister for Forests of Tamil Nadu, stated on social media that the tiger is safe and in good health.",
+   "src": "hindustantimes.com, thehindu.com",
+   "vis": {
+    "type": "quote",
+    "quote": "The tiger is safe and in good health.",
+    "who": "R.V. Ranjithkumar, Minister for Forests",
+    "at": "safe"
+   }
+  },
+  {
+   "id": "04-photo",
+   "text": "The tiger was previously linked to the deaths of two people in September before its initial capture in the Nilgiri Hills.",
+   "src": "cbsnews.com, iowapublicradio.org",
+   "vis": {
+    "type": "photo",
+    "photo": "img-1.jpg",
+    "see": "Nilgiri Hills",
+    "caption": "Prior capture in September",
+    "at": "September",
+    "credit": "File photo: Ashish K Gupta, CC BY 4.0"
+   }
+  },
+  {
+   "id": "05-headline",
+   "text": "Authorities report the tiger will now stay permanently at the Arignar Anna Zoological Park rescue center without public display.",
+   "src": "hindustantimes.com, cbsnews.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "Permanent Home",
+    "big": "No Public | Display",
+    "sub": "Rescue center stay",
+    "subAt": "display.",
+    "photo": "img-2.jpg",
+    "see": "Arignar Anna Zoological Park",
+    "credit": "File photo: Yakshitha, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "06-outro",
+   "text": "Will security arrangements be successfully upgraded at wildlife rescue centers? Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "Will security be upgraded?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Charles J. Sharp, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Bengal_tiger_(Panthera_tigris_tigris)_female_3.jpg",
+   "title": "Bengal tiger (Panthera tigris tigris) female 3.jpg",
+   "q": "Bengal tiger"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: Ashish K Gupta, CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Nilgiri_Hills_from_Bandipur.jpg",
+   "title": "Nilgiri Hills from Bandipur.jpg",
+   "q": "Nilgiri Hills"
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: Yakshitha, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Arignar_Anna_Zoological_Park,_Vandalur_Zoo_13.jpg",
+   "title": "Arignar Anna Zoological Park, Vandalur Zoo 13.jpg",
+   "q": "Arignar Anna Zoological Park"
+  },
+  {
+   "file": "img-3.jpg",
+   "credit": "File photo: Tisha Mukherjee, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Bengal_tiger_in_Sanjay_Dubri_Tiger_Reserve_December_2024_by_Tisha_Mukherjee_15.jpg",
+   "title": "Bengal tiger in Sanjay Dubri Tiger Reserve December 2024 by Tisha Mukherjee 15.jpg",
+   "q": "Bengal tiger"
+  },
+  {
+   "file": "img-4.jpg",
+   "credit": "File photo: Yakshitha, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Arignar_Anna_Zoological_Park,_Vandalur_Zoo_11.jpg",
+   "title": "Arignar Anna Zoological Park, Vandalur Zoo 11.jpg",
+   "q": "Arignar Anna Zoological Park"
+  }
+ ],
+ "clips": [],
+ "ms_voice": "en-US-BrianNeural",
+ "ms_rate": "+12%",
+ "ms_pitch": "+5Hz",
+ "ms_volume": "+8%",
+ "ms_punch": "soft"
+}
