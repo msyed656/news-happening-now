@@ -1,0 +1,157 @@
+{
+ "id": "0407-short",
+ "format": "short",
+ "style": "editorial",
+ "tone": "conflict",
+ "comp": "studio",
+ "voice": "ms:en-US-BrianNeural",
+ "date": "Dec 14, 2026",
+ "region": "Philadelphia",
+ "title": "Philadelphia to Host 2028 Democratic National Convention #shorts",
+ "story": "Democrats Choose Philadelphia to Host 2028 National Convention",
+ "sources": [
+  "theguardian.com: https://www.theguardian.com/us-news/2026/dec/13/philadelphia-democratic-national-convention-2028",
+  "washingtonpost.com: https://www.washingtonpost.com/politics/2026/12/13/democratic-national-convention-will-be-philadelphia-2028-dnc-says/",
+  "democrats.org: https://democrats.org/what-they-are-saying-democrats-across-pennsylvania-celebrate-philadelphia-hosting-the-2028-democratic-national-convention/",
+  "houstonchronicle.com: https://www.houstonchronicle.com/news/politics/article/democrats-choose-philadelphia-to-host-the-party-s-22579397.php",
+  "2news.com: https://www.2news.com/news/national/democrats-choose-philadelphia-to-host-the-partys-2028-national-convention/article_d22f3d13-0481-5c84-a4aa-7dc14388da44.html",
+  "washingtontimes.com: https://www.washingtontimes.com/news/2026/dec/13/democrats-choose-philadelphia-host-2028-national-convention/"
+ ],
+ "image_queries": [
+  "Philadelphia skyline",
+  "Independence Hall Philadelphia"
+ ],
+ "footage_queries": [
+  "Xfinity Mobile Arena Philadelphia",
+  "Philadelphia city hall",
+  "Pennsylvania state capitol"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "Philadelphia is set to host the 2028 Democratic National Convention.",
+   "src": "theguardian.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "2028 DNC",
+    "big": "Philadelphia | 2028 Convention",
+    "sub": "Official DNC announcement",
+    "subAt": "Convention",
+    "photo": "img-0.jpg",
+    "see": "Philadelphia",
+    "credit": "File photo: Chuck Homler d/b/a Focus On Wildlife, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "01-number",
+   "text": "The DNC announced the event will take place from August 7 to 10, 2028, at the Xfinity Mobile Arena.",
+   "src": "democrats.org",
+   "vis": {
+    "type": "photo",
+    "photo": "img-3.jpg",
+    "caption": "Convention Dates",
+    "credit": "File photo: TECHNICALINTERFACE, CC0"
+   }
+  },
+  {
+   "id": "02-quote",
+   "text": "DNC Chair Ken Martin stated that Democrats will gather just miles from Independence Hall to write the next chapter of our nation.",
+   "src": "washingtonpost.com",
+   "vis": {
+    "type": "quote",
+    "quote": "More than 250 years ago, the American experiment took root in this city.",
+    "who": "Ken Martin, DNC Chair"
+   }
+  },
+  {
+   "id": "03-photo",
+   "text": "Pennsylvania Governor Josh Shapiro said the convention reaffirms that the road to the White House runs through Pennsylvania.",
+   "src": "houstonchronicle.com",
+   "vis": {
+    "type": "photo",
+    "photo": "img-1.jpg",
+    "caption": "Governor Josh Shapiro",
+    "see": "Josh Shapiro",
+    "at": "Shapiro",
+    "credit": "File photo: Governor Tom Wolf from Harrisburg, PA, CC BY 2.0"
+   }
+  },
+  {
+   "id": "04-headline",
+   "text": "Philadelphia Mayor Cherelle Parker stated that together, as one, they brought the Democratic National Convention home.",
+   "src": "2news.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "Mayor Parker",
+    "big": "Bringing The | Convention Home",
+    "sub": "Philadelphia Mayor",
+    "subAt": "Parker",
+    "photo": "img-2.jpg",
+    "see": "Cherelle Parker",
+    "credit": "File photo: Jared Piper/PHLCouncil, CC BY 2.0"
+   }
+  },
+  {
+   "id": "05-outro",
+   "text": "Will Philadelphia be ready for the 2028 election? Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "Will Philadelphia be ready for the 2028 election?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Chuck Homler d/b/a Focus On Wildlife, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Brown_Rat_(Rattus_norvegicus)_also_called_Norway_Rat_or_Common_Rat_-with_food_container_-_Mathias_Baldwin_Park,_Philadelphia,_Pennsylvania,_USA.jpg",
+   "title": "Brown Rat (Rattus norvegicus) also called Norway Rat or Common Rat -with food container - Mathias Baldwin Park, Philadelphia, Pennsylvania, USA.jpg",
+   "q": "Philadelphia"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: Governor Tom Wolf from Harrisburg, PA, CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Josh_Shapiro_in_2019.jpg",
+   "title": "Josh Shapiro in 2019.jpg",
+   "q": "Josh Shapiro"
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: Jared Piper/PHLCouncil, CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Councilmember_Cherelle_Parker.jpg",
+   "title": "Councilmember Cherelle Parker.jpg",
+   "q": "Cherelle Parker"
+  },
+  {
+   "file": "img-3.jpg",
+   "credit": "File photo: TECHNICALINTERFACE, CC0",
+   "page": "https://commons.wikimedia.org/wiki/File:Philadelphia_Skyline_Amtrak.jpg",
+   "title": "Philadelphia Skyline Amtrak.jpg",
+   "q": "Philadelphia skyline"
+  },
+  {
+   "file": "img-4.jpg",
+   "credit": "File photo: 颐园居, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Independence_Hall,_Philadelphia_20240528.jpg",
+   "title": "Independence Hall, Philadelphia 20240528.jpg",
+   "q": "Independence Hall Philadelphia"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: A.Classical-Futurist, 2026, CC BY-SA 4.0",
+   "old": true,
+   "page": "https://commons.wikimedia.org/wiki/File:The_Philadelphia_Orchestra,_March_14,_2026.webm",
+   "title": "The Philadelphia Orchestra, March 14, 2026.webm",
+   "q": "Philadelphia"
+  }
+ ],
+ "ms_voice": "en-US-BrianNeural",
+ "ms_rate": "+12%",
+ "ms_pitch": "+5Hz",
+ "ms_volume": "+8%",
+ "ms_punch": "soft"
+}
