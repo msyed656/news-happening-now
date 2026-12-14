@@ -1,0 +1,153 @@
+{
+ "id": "0007-short",
+ "format": "short",
+ "style": "journalism",
+ "tone": "tragedy",
+ "comp": "studio",
+ "voice": "ms:en-US-BrianNeural",
+ "date": "Dec 14, 2026",
+ "region": "Serbia",
+ "title": "Explosion Levels Serbian Explosives Factory #shorts",
+ "story": "Prva Iskra explosives factory blast: What drives Serbia’s arms trade?",
+ "sources": [
+  "aljazeera.com: https://www.aljazeera.com/news/2026/12/13/sheer-luck-were-still-alive-serbia-blast-survivors-recall-shock-horror",
+  "cbsnews.com: https://www.cbsnews.com/news/serbia-explosives-factory-explosion/",
+  "theguardian.com: https://www.theguardian.com/world/2026/dec/13/serbia-three-days-of-mourning-deadly-blast-explosives-factory",
+  "pbs.org: https://www.pbs.org/newshour/world/serbia-increases-security-at-military-facilities-following-deadly-blasts-acting-president-says",
+  "triblive.com: https://triblive.com/news/world/heres-what-to-know-about-the-deadly-blasts-at-a-serbian-explosives-factory/",
+  "fortune.com: https://fortune.com/2026/12/13/us-european-military-supply-chains-defense-industrial-base-serbia-explosives-plant-russia-sobotage-hybrid-war/"
+ ],
+ "image_queries": [
+  "Sava River Belgrade",
+  "Serbian flag"
+ ],
+ "footage_queries": [
+  "Belgrade industrial area",
+  "factory explosion smoke",
+  "emergency response Serbia"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "A massive series of explosions leveled the Prva Iskra explosives complex in Barič, Serbia.",
+   "src": "cbsnews.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "FACTORY BLAST",
+    "big": "Explosion Levels | Serbian Plant",
+    "sub": "Massive blasts destroy facility",
+    "subAt": "leveled",
+    "photo": "img-0.jpg",
+    "see": "Prva Iskra",
+    "credit": "File photo: Bjoertvedt, CC BY 4.0"
+   }
+  },
+  {
+   "id": "01-number",
+   "text": "The Guardian reports that at least 11 to 14 people were killed, and more than 1,700 people sought medical assistance.",
+   "src": "theguardian.com",
+   "vis": {
+    "type": "number",
+    "title": "Casualties",
+    "items": [
+     {
+      "value": "1,700",
+      "label": "Injured",
+      "at": "more"
+     }
+    ]
+   }
+  },
+  {
+   "id": "02-headline",
+   "text": "Roughly 6,000 residents of Barič were evacuated after the initial blast struck on Saturday, December 12, 2026, at approximately 3:40 a.m. local time.",
+   "src": "aljazeera.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "TOWN EVACUATED",
+    "big": "6,000 Residents | Forced to Flee",
+    "sub": "Barič residents evacuated",
+    "subAt": "residents",
+    "photo": "img-1.jpg",
+    "see": "Barič",
+    "credit": "File photo: Mickey Mystique, CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "03-quote",
+   "text": "Caretaker Defense Minister Bratislav Gašić stated that authorities would thoroughly investigate all circumstances, including sabotage.",
+   "src": "cbsnews.com",
+   "vis": {
+    "type": "quote",
+    "quote": "Relevant authorities will thoroughly investigate all the circumstances",
+    "who": "Bratislav Gašić, Caretaker Defense Minister",
+    "at": "investigate"
+   }
+  },
+  {
+   "id": "04-list",
+   "text": "Officials declared three days of national mourning in Serbia for the victims, and security was increased at defense facilities.",
+   "src": "pbs.org",
+   "vis": {
+    "type": "list",
+    "title": "Official Actions",
+    "items": [
+     {
+      "label": "National mourning declared",
+      "at": "mourning"
+     },
+     {
+      "label": "Security increased nationwide",
+      "at": "security"
+     }
+    ]
+   }
+  },
+  {
+   "id": "05-outro",
+   "text": "What does this disaster mean for regional arms supply chains? Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "What does this disaster mean?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Bjoertvedt, CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Explosives_factory_Prva_Iskra_in_Bari%C4%8D_2015.jpg",
+   "title": "Explosives factory Prva Iskra in Barič 2015.jpg",
+   "q": "Prva Iskra"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: Mickey Mystique, CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Bari%C4%8D,_Crkva_svetog_arhangela_Mihaila,_15.JPG",
+   "title": "Barič, Crkva svetog arhangela Mihaila, 15.JPG",
+   "q": "Barič"
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: Petar Milošević, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Ada_Bridge_pylon_(Sava_river,_Belgrade).jpg",
+   "title": "Ada Bridge pylon (Sava river, Belgrade).jpg",
+   "q": "Sava River Belgrade"
+  },
+  {
+   "file": "img-3.jpg",
+   "credit": "File photo: Petar Milošević, CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Serbian_flag_on_Kalemegdan.JPG",
+   "title": "Serbian flag on Kalemegdan.JPG",
+   "q": "Serbian flag"
+  }
+ ],
+ "clips": [],
+ "ms_voice": "en-US-BrianNeural",
+ "ms_rate": "+12%",
+ "ms_pitch": "+5Hz",
+ "ms_volume": "+8%",
+ "ms_punch": "soft"
+}
