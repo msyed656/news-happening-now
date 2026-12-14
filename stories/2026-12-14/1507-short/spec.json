@@ -1,0 +1,101 @@
+{
+ "id": "1507-short",
+ "format": "short",
+ "style": "editorial",
+ "tone": "serious",
+ "comp": "studio",
+ "voice": "af_heart",
+ "date": "Dec 14, 2026",
+ "region": "Central Florida",
+ "title": "Central Florida Hit by Severe Storms and Flood Watch #shorts",
+ "story": "Tracking severe weather threats across Central Florida Monday | Heavy rain, tornadoes possible",
+ "sources": [
+  "fox35orlando.com: https://www.fox35orlando.com/news/orlando-weather-strong-storms-heavy-rain-increased-flooding-threat-central-florida",
+  "aroundprague.cz: https://aroundprague.cz/en/news/us/flood-watch-and-tornado-threat-in-florida-monday-areas-timing-rain-totals",
+  "fox13news.com: https://www.fox13news.com/news/tampa-weather-flood-watch-issued-heavy-rain-severe-storms-move-south",
+  "beinsure.com: https://beinsure.com/news/florida-tornado-watch-storms-flooding-22-counties/",
+  "weathernationtv.com: http://www.weathernationtv.com/news/breaking-clouds-could-ramp-up-severe-threat-in-the-southeast"
+ ],
+ "image_queries": [
+  "Central Florida landscape",
+  "severe weather clouds"
+ ],
+ "footage_queries": [
+  "Florida heavy rain",
+  "Florida storm radar",
+  "Flooded Florida street"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "A major storm system brought heavy rainfall and a flood watch to Central and Northern Florida.",
+   "src": "fox13news.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "SEVERE WEATHER",
+    "big": "Massive Rainmaker | Soaks Central Florida",
+    "sub": "Flood watch issued",
+    "subAt": "soaking",
+    "see": "Dave Osterberg"
+   }
+  },
+  {
+   "id": "01-quote",
+   "text": "FOX 13 meteorologist Dave Osterberg stated that a massive rainmaker is set to soak Central Florida over the next few days.",
+   "src": "fox13news.com",
+   "vis": {
+    "type": "quote",
+    "quote": "massive rainmaker is set to soak Central Florida over the next few days",
+    "who": "Dave Osterberg, Meteorologist",
+    "at": "days"
+   }
+  },
+  {
+   "id": "02-number",
+   "text": "The Weather Prediction Center and Storm Prediction Center upgraded parts of the region to a Level 3 of 4 moderate risk for excessive rainfall, according to WESH 2 News, FOX 13, and Prague/NWS Jacksonville reporting.",
+   "src": "weathernationtv.com",
+   "vis": {
+    "type": "number",
+    "title": "Risk Levels",
+    "items": [
+     {
+      "value": "3",
+      "label": "Moderate flood risk",
+      "at": "moderate"
+     },
+     {
+      "value": "2",
+      "label": "Slight severe risk"
+     }
+    ]
+   }
+  },
+  {
+   "id": "03-photo",
+   "text": "Stronger storms brought damaging wind gusts of 40 to 60 plus miles per hour on Monday.",
+   "src": "weathernationtv.com",
+   "vis": {
+    "type": "photo",
+    "caption": "Damaging winds across the region",
+    "at": "gusts"
+   }
+  },
+  {
+   "id": "04-headline",
+   "text": "Officials report the heavy rain system will slide south and east through Tuesday night. Follow for news every hour.",
+   "src": "aroundprague.cz",
+   "vis": {
+    "type": "outro",
+    "kicker": "WEATHER UPDATE",
+    "big": "System Moves | South And East",
+    "sub": "Rain ends Tuesday",
+    "subAt": "system",
+    "q": "Officials report the heavy rain system will slide south and east through Tuesday night. Follow for news every hour.?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [],
+ "clips": [],
+ "speed": 1.03
+}
