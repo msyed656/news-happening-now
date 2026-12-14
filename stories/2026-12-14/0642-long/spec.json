@@ -1,0 +1,1048 @@
+{
+ "id": "0642-long",
+ "format": "long",
+ "style": "journalism",
+ "tone": "tragedy",
+ "comp": "studio",
+ "voice": "af_heart",
+ "date": "Dec 14, 2026",
+ "region": "Milwaukee, Wisconsin, USA",
+ "title": "Milwaukee Mosque Shooting Survivor Describes Attack as Probe Continues",
+ "story": "Milwaukee Islamic center shooting survivor felt ‘excruciating pain’ after being shot",
+ "sources": [
+  "washingtonpost.com: https://www.washingtonpost.com/nation/2026/12/13/milwaukee-islamic-center-shooting-survivor-felt-excruciating-pain-after-being-shot/",
+  "eastidahonews.com: https://www.eastidahonews.com/2026/12/community-grieving-after-gunman-kills-volunteer-security-guard-in-targeted-attack-on-milwaukee-mosque/",
+  "usacarry.com: https://www.usacarry.com/armed-witness-kills-body-armor-clad-attacker-who-opened-fire-outside-milwaukee-mosque-as-150-worshipers-finished-friday-prayers/",
+  "newsbreak.com: https://www.newsbreak.com/the-mirror-us-1900780/5066359487876-gofundme-for-milwaukee-mosque-shooting-victim-dawud-alston-close-to-150k-goal-in-just-one-day",
+  "newsfromthestates.com: https://www.newsfromthestates.com/article/2-dead-after-milwaukee-mosque-attacked-gunman-tactical-gear",
+  "cbsnews.com: https://www.cbsnews.com/news/milwaukee-islamic-center-mourns-comes-together-fatal-targeted-shooting/",
+  "theguardian.com: https://www.theguardian.com/us-news/2026/dec/11/milwaukee-shooting-islamic-center",
+  "lacrossetribune.com: https://lacrossetribune.com/news/state-regional/wisconsin/article_b61210d7-b7b2-5cf1-b0e7-a51250cbab52.html",
+  "icna.org: https://icna.org/icna-press-statement-milwaukee-islamic-dawah-center-shooting/"
+ ],
+ "image_queries": [
+  "Milwaukee skyline",
+  "Milwaukee Police Department vehicle",
+  "Islamic Da'wa Center Milwaukee",
+  "Federal Bureau of Investigation building"
+ ],
+ "footage_queries": [
+  "Milwaukee police press conference",
+  "Milwaukee street police vehicles",
+  "FBI counterterrorism agents",
+  "Mosque exterior prayer",
+  "Security guard patrol",
+  "Crowdfunding website LaunchGood"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "Milwaukee police and mosque officials say a 21-year-old volunteer security guard was killed on his very first day of work while confronting an armed 19-year-old gunman outside a Milwaukee mosque on Friday afternoon, December 11, 2026.",
+   "src": "cbsnews.com, washingtonpost.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "MILWAUKEE ATTACK",
+    "big": "MOSQUE GUARD KILLED | ON FIRST DAY",
+    "sub": "Tragic shooting at Islamic center",
+    "subAt": "Milwaukee",
+    "photo": "img-0.jpg",
+    "see": "Milwaukee",
+    "credit": "File photo: Dori, CC BY-SA 3.0 us"
+   }
+  },
+  {
+   "id": "01-photo",
+   "text": "Milwaukee police reported that 19-year-old Kaiden Fitterer of Edgerton, Wisconsin, drove up to the Islamic Da'wa Center on North Teutonia Avenue and immediately opened fire as worshippers were concluding their afternoon prayers.",
+   "src": "cbsnews.com, cnn.com",
+   "vis": {
+    "type": "photo",
+    "photo": "img-1.jpg",
+    "see": "Milwaukee Police Department",
+    "caption": "Shooter attacked Milwaukee mosque",
+    "at": "prayers",
+    "credit": "File photo: Michael Barera, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "02-list",
+   "text": "Milwaukee police confirmed that the gunman was wearing tactical ballistic armor marked with swastikas and livestreamed the violent assault as approximately 150 worshippers gathered inside the facility on Milwaukee's north side.",
+   "src": "washingtonpost.com, usacarry.com",
+   "vis": {
+    "type": "list",
+    "title": "Gunman Gear",
+    "items": [
+     {
+      "label": "Ballistic armor worn",
+      "at": "armor"
+     },
+     {
+      "label": "Swastika symbols displayed",
+      "at": "swastikas"
+     }
+    ],
+    "photo": "img-2.jpg",
+    "see": "Swastika",
+    "credit": "File photo: P199, Public domain"
+   }
+  },
+  {
+   "id": "03-number",
+   "text": "Reports from USA Carry state that around 150 worshippers were inside the mosque during Friday afternoon prayers when the shooter exited his vehicle and opened fire outside.",
+   "src": "usacarry.com, washingtonpost.com",
+   "vis": {
+    "type": "number",
+    "title": "Worshippers Inside",
+    "items": [
+     {
+      "value": "150+",
+      "label": "worshippers inside mosque",
+      "at": "worshippers"
+     }
+    ],
+    "photo": "img-3.jpg",
+    "see": "Mosque",
+    "credit": "File photo: Azim Khan Ronnie, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "04-quote",
+   "text": "Milwaukee Police Chief Jeffrey B. Norman detailed the initial attack, stating that the 19-year-old shooter drove directly to the center, got out of his vehicle, and immediately opened fire.",
+   "src": "cnn.com, washingtonpost.com",
+   "vis": {
+    "type": "quote",
+    "quote": "The 19-year-old shooter drove to the center, got out of his vehicle and immediately opened fire.",
+    "who": "Jeffrey B. Norman, Milwaukee Police Chief",
+    "at": "Norman",
+    "photo": "img-20.jpg",
+    "see": "Jeffrey B. Norman",
+    "credit": "File photo: Michael Barera, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "05-photo",
+   "text": "Police and mosque officials confirmed that 21-year-old volunteer security guard David Alston, also known as Dawud Alston, stepped forward to confront the gunman and was killed during the confrontation.",
+   "src": "washingtonpost.com, cnn.com",
+   "vis": {
+    "type": "photo",
+    "photo": "img-0.jpg",
+    "see": "David Alston",
+    "caption": "Volunteer guard David Alston",
+    "at": "Alston",
+    "credit": "File photo: Dori, CC BY-SA 3.0 us"
+   }
+  },
+  {
+   "id": "06-list",
+   "text": "Islamic Da'wa Center board president Burhan Clark stated that Alston engaged with the shooter first, giving his life to protect community members on what was his first day of volunteer guard duty.",
+   "src": "cnn.com, newsbreak.com",
+   "vis": {
+    "type": "list",
+    "title": "Mosque Leadership",
+    "items": [
+     {
+      "label": "Burhan Clark board president",
+      "at": "Clark"
+     },
+     {
+      "label": "Dawud Alston volunteer guard",
+      "at": "Alston"
+     }
+    ],
+    "photo": "img-1.jpg",
+    "see": "Burhan Clark",
+    "credit": "File photo: Michael Barera, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "07-photo",
+   "text": "The Washington Post and CNN reported that 40-year-old Antonio McGee, who has been a member of the mosque community for ten years, was shot in the arm while attempting to escape the gunfire.",
+   "src": "washingtonpost.com, cnn.com",
+   "vis": {
+    "type": "photo",
+    "photo": "img-2.jpg",
+    "see": "Antonio McGee",
+    "caption": "Survivor Antonio McGee injured",
+    "at": "McGee",
+    "credit": "File photo: P199, Public domain"
+   }
+  },
+  {
+   "id": "08-list",
+   "text": "Police reported that an armed witness or second security guard on the scene shot the attacker, who was subsequently taken by emergency services to a hospital where he later died.",
+   "src": "cbsnews.com, washingtonpost.com",
+   "vis": {
+    "type": "list",
+    "title": "Response at Scene",
+    "items": [
+     {
+      "label": "Armed witness returned fire",
+      "at": "witness"
+     },
+     {
+      "label": "Gunman died at hospital",
+      "at": "hospital"
+     }
+    ],
+    "photo": "img-4.jpg",
+    "see": "Milwaukee Police Department",
+    "credit": "File photo: Michael Barera, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "09-headline",
+   "text": "Milwaukee Police Chief Jeffrey B. Norman publicly characterized the shooting as a targeted attack directed specifically against the Muslim community on the most sacred day of their week.",
+   "src": "cnn.com, washingtonpost.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "POLICE STATEMENT",
+    "big": "TARGETED HATE ATTACK | ON MUSLIM COMMUNITY",
+    "sub": "Official statement by police chief",
+    "subAt": "community",
+    "photo": "img-5.jpg",
+    "see": "Jeffrey B. Norman",
+    "credit": "File photo: Nick Number, CC BY 4.0"
+   }
+  },
+  {
+   "id": "10-number",
+   "text": "Key numbers from official reporting highlight the scale of the incident, including the suspect's age of 19, the slain guard's age of 21, and survivor Antonio McGee's age of 40.",
+   "src": "washingtonpost.com, cbsnews.com",
+   "vis": {
+    "type": "number",
+    "title": "Key Figures",
+    "items": [
+     {
+      "value": "19",
+      "label": "gunman age",
+      "at": "19"
+     },
+     {
+      "value": "21",
+      "label": "slain guard age",
+      "at": "21"
+     },
+     {
+      "value": "40",
+      "label": "survivor age",
+      "at": "40"
+     }
+    ],
+    "photo": "img-3.jpg",
+    "see": "Antonio McGee",
+    "credit": "File photo: Azim Khan Ronnie, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "11-number",
+   "text": "The Washington Post reported that survivor Antonio McGee spent six hours at the hospital on Friday receiving treatment for a gunshot wound to his arm.",
+   "src": "washingtonpost.com, lacrossetribune.com",
+   "vis": {
+    "type": "number",
+    "title": "Hospital Stay",
+    "items": [
+     {
+      "value": "6 hours",
+      "label": "treatment duration",
+      "at": "hours"
+     }
+    ],
+    "photo": "img-6.jpg",
+    "see": "Hospital",
+    "credit": "File photo: Sixflashphoto, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "12-photo",
+   "text": "Describing his immediate reaction during the assault to reporters, McGee explained how a sudden surge of adrenaline kept him moving right after he felt the bullet strike his arm.",
+   "src": "washingtonpost.com, cnn.com",
+   "vis": {
+    "type": "photo",
+    "photo": "img-4.jpg",
+    "see": "Antonio McGee",
+    "caption": "McGee recounted initial reaction",
+    "at": "McGee",
+    "credit": "File photo: Michael Barera, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "13-list",
+   "text": "McGee stated that he was trying to get out of harm's way as he fled the gunfire.",
+   "src": "washingtonpost.com, cnn.com",
+   "vis": {
+    "type": "list",
+    "title": "Immediate Actions",
+    "items": [
+     {
+      "label": "Scrambled for cover"
+     },
+     {
+      "label": "Avoided line of fire"
+     }
+    ],
+    "photo": "img-5.jpg",
+    "see": "Antonio McGee",
+    "credit": "File photo: Nick Number, CC BY 4.0"
+   }
+  },
+  {
+   "id": "14-quote",
+   "text": "McGee told reporters, \"Once my adrenaline was pumping, all I was thinking about [was], 'Okay, you shot, but you ain't dead.'\"",
+   "src": "washingtonpost.com, cnn.com",
+   "vis": {
+    "type": "quote",
+    "quote": "Once my adrenaline was pumping, all I was thinking about [was], 'Okay, you shot, but you ain't dead.'",
+    "who": "Antonio McGee, Survivor",
+    "at": "McGee",
+    "photo": "img-6.jpg",
+    "see": "Antonio McGee",
+    "credit": "File photo: Sixflashphoto, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "15-photo",
+   "text": "McGee added that he focused entirely on escaping the immediate danger before the temporary high of adrenaline began to fade and severe physical pain set in.",
+   "src": "washingtonpost.com, cnn.com",
+   "vis": {
+    "type": "photo",
+    "photo": "img-7.jpg",
+    "see": "Antonio McGee",
+    "caption": "McGee described escaping harm",
+    "at": "adrenaline",
+    "credit": "File photo: Towpilot, CC BY 3.0"
+   }
+  },
+  {
+   "id": "16-quote",
+   "text": "The survivor described the intense physical toll, stating, 'Once the adrenaline went down, I was in excruciating pain. It felt like a burning sensation from the bullet.'",
+   "src": "washingtonpost.com, cnn.com",
+   "vis": {
+    "type": "headline",
+    "big": "Antonio McGee, Survivor",
+    "sub": "",
+    "photo": "img-8.jpg",
+    "see": "Antonio McGee",
+    "credit": "File photo: Michael Barera, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "17-headline",
+   "text": "McGee expressed deep grief for his slain colleague David Alston, telling journalists, 'I lost a good brother. He's going to be forever missed.'",
+   "src": "washingtonpost.com, lacrossetribune.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "SURVIVOR TRIBUTE",
+    "big": "LOST A GOOD BROTHER | FOREVER MISSED",
+    "sub": "Antonio McGee honors David Alston",
+    "subAt": "Alston",
+    "photo": "img-9.jpg",
+    "see": "Antonio McGee",
+    "credit": "File photo: Smallbones, Public domain"
+   }
+  },
+  {
+   "id": "18-list",
+   "text": "What do you think about the courage shown by these volunteer guards and armed witnesses during the shooting? Share your thoughts in the comments section below.",
+   "src": "washingtonpost.com, cbsnews.com",
+   "vis": {
+    "type": "list",
+    "title": "Community Reaction",
+    "items": [
+     {
+      "label": "Honoring volunteer bravery",
+      "at": "courage"
+     },
+     {
+      "label": "Viewer opinions welcomed",
+      "at": "comments"
+     }
+    ],
+    "photo": "img-7.jpg",
+    "see": "Milwaukee",
+    "credit": "File photo: Towpilot, CC BY 3.0"
+   }
+  },
+  {
+   "id": "19-photo",
+   "text": "Official police timelines indicate that the attack occurred at approximately 1:15 to 1:18 p.m. on Friday, December 11, 2026, as Friday prayers were coming to an end.",
+   "src": "usacarry.com, eastidahonews.com",
+   "vis": {
+    "type": "photo",
+    "photo": "img-8.jpg",
+    "see": "Milwaukee Police Department",
+    "caption": "Timeline confirmed by police",
+    "credit": "File photo: Michael Barera, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "20-photo",
+   "text": "The location of the assault was the Islamic Da'wa Center, situated at 5135 North Teutonia Avenue on the north side of Milwaukee in the state of Wisconsin.",
+   "src": "washingtonpost.com, lacrossetribune.com",
+   "vis": {
+    "type": "photo",
+    "photo": "img-0.jpg",
+    "see": "Milwaukee",
+    "caption": "Location on N Teutonia Ave",
+    "at": "Teutonia",
+    "credit": "File photo: Dori, CC BY-SA 3.0 us"
+   }
+  },
+  {
+   "id": "21-list",
+   "text": "Survivor accounts and detailed updates from police and hospital officials were published across national news outlets on Saturday, December 12, and Sunday, December 13, 2026.",
+   "src": "washingtonpost.com, cnn.com",
+   "vis": {
+    "type": "list",
+    "title": "Media Timeline",
+    "items": [
+     {
+      "label": "December 12 updates",
+      "at": "Saturday"
+     },
+     {
+      "label": "December 13 interviews",
+      "at": "Sunday"
+     }
+    ],
+    "photo": "img-9.jpg",
+    "see": "Media",
+    "credit": "File photo: Smallbones, Public domain"
+   }
+  },
+  {
+   "id": "22-photo",
+   "text": "Authorities officially confirmed that 21-year-old David Alston died while confronting the attacker on his very first day working as a volunteer security guard at the mosque.",
+   "src": "washingtonpost.com, cnn.com",
+   "vis": {
+    "type": "photo",
+    "photo": "img-10.jpg",
+    "see": "David Alston",
+    "caption": "David Alston killed on duty",
+    "at": "Alston",
+    "credit": "File photo: U.S. House Office of Photography, Public domain"
+   }
+  },
+  {
+   "id": "23-photo",
+   "text": "U.S. Representative Gwen Moore of Milwaukee praised Alston's selflessness, stating that his heroic intervention saved lives and that he will be remembered for his courage and bravery.",
+   "src": "newsfromthestates.com, theguardian.com",
+   "vis": {
+    "type": "photo",
+    "photo": "img-10.jpg",
+    "see": "Gwen Moore",
+    "caption": "Rep. Gwen Moore issued statement",
+    "at": "Moore",
+    "credit": "File photo: U.S. House Office of Photography, Public domain"
+   }
+  },
+  {
+   "id": "24-quote",
+   "text": "Representative Moore stated, \"As we mourn this tragedy, we remember David Alston, whose heroic intervention saved lives.\"",
+   "src": "newsfromthestates.com, theguardian.com",
+   "vis": {
+    "type": "quote",
+    "quote": "As we mourn this tragedy, we remember David Alston, whose heroic intervention saved lives.",
+    "who": "Gwen Moore, U.S. Representative",
+    "at": "Moore",
+    "photo": "img-11.jpg",
+    "see": "Gwen Moore",
+    "credit": "File photo: Commission on Security and Cooperation in Europe, United Sta, Public domain"
+   }
+  },
+  {
+   "id": "25-photo",
+   "text": "Milwaukee Police Chief Jeffrey B. Norman also commended the armed witness who shot the attacker at the scene, publicly expressing gratitude for the individual's heroic actions.",
+   "src": "theguardian.com, cnn.com",
+   "vis": {
+    "type": "photo",
+    "photo": "img-5.jpg",
+    "see": "Jeffrey B. Norman",
+    "caption": "Police Chief praised armed witness",
+    "at": "Norman",
+    "credit": "File photo: Nick Number, CC BY 4.0"
+   }
+  },
+  {
+   "id": "26-quote",
+   "text": "Chief Norman stated to news outlets, 'We believe this was a targeted attack on the Muslim community... His actions were heroic and we are grateful.'",
+   "src": "cnn.com, theguardian.com",
+   "vis": {
+    "type": "quote",
+    "quote": "We believe this was a targeted attack on the Muslim community... His actions were heroic and we are grateful.",
+    "who": "Jeffrey B. Norman, Milwaukee Police Chief",
+    "at": "Norman",
+    "photo": "img-5.jpg",
+    "see": "Jeffrey B. Norman",
+    "credit": "File photo: Nick Number, CC BY 4.0"
+   }
+  },
+  {
+   "id": "27-list",
+   "text": "Chief Norman described the physical evidence recovered by investigators outside the mosque, confirming that 'Some of the gear displayed swastikas.'",
+   "src": "cnn.com, washingtonpost.com",
+   "vis": {
+    "type": "list",
+    "title": "Evidence Recovered",
+    "items": [
+     {
+      "label": "Multiple firearms found",
+      "at": "investigators"
+     },
+     {
+      "label": "Swastika-marked gear",
+      "at": "swastikas"
+     }
+    ],
+    "photo": "img-5.jpg",
+    "see": "Jeffrey B. Norman",
+    "credit": "File photo: Nick Number, CC BY 4.0"
+   }
+  },
+  {
+   "id": "28-headline",
+   "text": "The Islamic Da'wa Center paid tribute to Alston on its official website, stating that he gave his life protecting this community on his first day of duty.",
+   "src": "cnn.com, washingtonpost.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "MOSQUE TRIBUTE",
+    "big": "HE GAVE HIS LIFE | PROTECTING COMMUNITY",
+    "sub": "Official Islamic Da'wa Center tribute",
+    "subAt": "community",
+    "photo": "img-12.jpg",
+    "see": "Mosque",
+    "credit": "File photo: Phillip Maiwald (Nikopol), CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "29-list",
+   "text": "Former executive director Will Perry and current board president Burhan Clark have been working alongside police and community members following the tragic events.",
+   "src": "cnn.com, newsbreak.com",
+   "vis": {
+    "type": "list",
+    "title": "Mosque Officials",
+    "items": [
+     {
+      "label": "Burhan Clark board president",
+      "at": "Clark"
+     },
+     {
+      "label": "Will Perry former director",
+      "at": "Perry"
+     }
+    ],
+    "photo": "img-11.jpg",
+    "see": "Burhan Clark",
+    "credit": "File photo: Commission on Security and Cooperation in Europe, United Sta, Public domain"
+   }
+  },
+  {
+   "id": "30-photo",
+   "text": "Data compiled by the Council on American-Islamic Relations highlights a broader pattern of rising anti-Muslim hate incidents targeting mosques and Islamic institutions across the country.",
+   "src": "cnn.com, icna.org",
+   "vis": {
+    "type": "photo",
+    "photo": "img-13.jpg",
+    "see": "Council on American-Islamic Relations",
+    "caption": "CAIR tracks national data",
+    "at": "Relations",
+    "credit": "File photo: Wruizlaw, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "31-number",
+   "text": "The Council on American-Islamic Relations reported more than 70 anti-Muslim hate incidents targeting mosques or Islamic institutions in 2026, marking a significant national increase.",
+   "src": "cnn.com, icna.org",
+   "vis": {
+    "type": "number",
+    "title": "Incidents in 2026",
+    "items": [
+     {
+      "value": "70+",
+      "label": "hate incidents tracked",
+      "at": "70"
+     }
+    ],
+    "photo": "img-13.jpg",
+    "see": "Council on American-Islamic Relations",
+    "credit": "File photo: Wruizlaw, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "32-photo",
+   "text": "The Council on American-Islamic Relations tracked these anti-Muslim incidents targeting Islamic institutions nationwide.",
+   "src": "cnn.com, icna.org",
+   "vis": {
+    "type": "photo",
+    "photo": "img-3.jpg",
+    "see": "Mosque",
+    "caption": "Targeting during worship times",
+    "credit": "File photo: Azim Khan Ronnie, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "33-number",
+   "text": "CAIR statistics show that this figure represents a sharp rise from 2025, when the civil rights organization documented 33 such anti-Muslim incidents targeting Islamic institutions.",
+   "src": "cnn.com, icna.org",
+   "vis": {
+    "type": "number",
+    "title": "Incidents in 2025",
+    "items": [
+     {
+      "value": "33",
+      "label": "incidents recorded",
+      "at": "33"
+     }
+    ],
+    "photo": "img-13.jpg",
+    "see": "Council on American-Islamic Relations",
+    "credit": "File photo: Wruizlaw, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "34-headline",
+   "text": "How should local communities and law enforcement work together to address this rising wave of targeted incidents? Let us know your thoughts in the comments.",
+   "src": "washingtonpost.com, cnn.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "VIEWER ENGAGEMENT",
+    "big": "HOW CAN COMMUNITIES | STOP TARGETED HATE?",
+    "sub": "Join the conversation below",
+    "subAt": "comments",
+    "photo": "img-0.jpg",
+    "see": "Milwaukee",
+    "credit": "File photo: Dori, CC BY-SA 3.0 us"
+   }
+  },
+  {
+   "id": "35-photo",
+   "text": "Milwaukee police and federal agents note that while core facts are confirmed, several key details regarding the attack remain under active investigation.",
+   "src": "cnn.com, washingtonpost.com",
+   "vis": {
+    "type": "photo",
+    "photo": "img-14.jpg",
+    "see": "Federal Bureau of Investigation",
+    "caption": "Ongoing investigation by authorities",
+    "at": "investigation",
+    "credit": "File photo: Tony Webster from Minneapolis, Minnesota, United States, CC BY-SA 2.0"
+   }
+  },
+  {
+   "id": "36-list",
+   "text": "Police officials have not yet publicly released the exact identity or name of the armed witness or second security guard who shot the attacker.",
+   "src": "cnn.com, cbsnews.com",
+   "vis": {
+    "type": "list",
+    "title": "Unconfirmed Details",
+    "items": [
+     {
+      "label": "Identity of armed witness",
+      "at": "witness"
+     },
+     {
+      "label": "Exact sequence details",
+      "at": "attacker"
+     }
+    ],
+    "photo": "img-15.jpg",
+    "see": "Milwaukee Police Department",
+    "credit": "File photo: Michael Barera, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "37-photo",
+   "text": "Law enforcement sources told CNN that FBI counterterrorism agents are actively investigating the 19-year-old suspect's background, online writings, and potential associates.",
+   "src": "cnn.com, washingtonpost.com",
+   "vis": {
+    "type": "photo",
+    "photo": "img-16.jpg",
+    "see": "Federal Bureau of Investigation",
+    "caption": "FBI counterterrorism agents involved",
+    "at": "counterterrorism",
+    "credit": "File photo: Raymond Wambsgans, CC BY-SA 2.0"
+   }
+  },
+  {
+   "id": "38-list",
+   "text": "Investigators state it is not yet confirmed whether the gunman had active co-conspirators or direct organizational ties assisting his actions.",
+   "src": "cnn.com, washingtonpost.com",
+   "vis": {
+    "type": "list",
+    "title": "Federal Probe",
+    "items": [
+     {
+      "label": "Checking co-conspirators",
+      "at": "co-conspirators"
+     },
+     {
+      "label": "Reviewing online writings",
+      "at": "gunman"
+     }
+    ],
+    "photo": "img-14.jpg",
+    "see": "Federal Bureau of Investigation",
+    "credit": "File photo: Tony Webster from Minneapolis, Minnesota, United States, CC BY-SA 2.0"
+   }
+  },
+  {
+   "id": "39-photo",
+   "text": "On December 12, 2026, the Islamic Circle of North America issued an official press statement outlining key demands and recommendations for authorities.",
+   "src": "icna.org",
+   "vis": {
+    "type": "photo",
+    "photo": "img-12.jpg",
+    "see": "Islamic Circle of North America",
+    "caption": "ICNA issued press statement",
+    "at": "Islamic",
+    "credit": "File photo: Phillip Maiwald (Nikopol), CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "40-list",
+   "text": "The Islamic Circle of North America called on the FBI and Justice Department to investigate the shooting as a hate crime and domestic terrorism.",
+   "src": "icna.org",
+   "vis": {
+    "type": "list",
+    "title": "ICNA Demands",
+    "items": [
+     {
+      "label": "Hate crime investigation",
+      "at": "hate"
+     },
+     {
+      "label": "Domestic terrorism classification",
+      "at": "terrorism"
+     }
+    ],
+    "photo": "img-17.jpg",
+    "see": "United States Department of Justice",
+    "credit": "File photo: DHSgov, Public domain"
+   }
+  },
+  {
+   "id": "41-photo",
+   "text": "The organization urged federal investigators to determine whether anyone helped the shooter, while requesting that law enforcement protect mosques, especially during Friday prayers.",
+   "src": "icna.org",
+   "vis": {
+    "type": "photo",
+    "photo": "img-3.jpg",
+    "see": "Mosque",
+    "caption": "ICNA calls for protection",
+    "at": "mosques",
+    "credit": "File photo: Azim Khan Ronnie, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "42-headline",
+   "text": "The ICNA statement added that elected officials must condemn this attack, end Islamophobic rhetoric, and actively confront youth radicalization.",
+   "src": "icna.org",
+   "vis": {
+    "type": "headline",
+    "kicker": "ICNA DEMANDS",
+    "big": "END ISLAMOPHOBIC RHETORIC | CONFRONT RADICALIZATION",
+    "sub": "Call for leadership action",
+    "subAt": "rhetoric",
+    "photo": "img-18.jpg",
+    "see": "Capitol",
+    "credit": "File photo: Martin Falbisoner, CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "43-photo",
+   "text": "Mosque members and community leaders are currently collaborating with Milwaukee police on heightened security measures to safeguard worshippers during future services.",
+   "src": "washingtonpost.com, cnn.com",
+   "vis": {
+    "type": "photo",
+    "photo": "img-0.jpg",
+    "see": "Milwaukee",
+    "caption": "Heightened security measures implemented",
+    "at": "security",
+    "credit": "File photo: Dori, CC BY-SA 3.0 us"
+   }
+  },
+  {
+   "id": "44-list",
+   "text": "Online crowdfunding campaigns on LaunchGood and GoFundMe have been established to help cover funeral expenses and medical costs for the victims.",
+   "src": "washingtonpost.com, cbsnews.com",
+   "vis": {
+    "type": "list",
+    "title": "Fundraising Efforts",
+    "items": [
+     {
+      "label": "LaunchGood campaigns set up",
+      "at": "LaunchGood"
+     },
+     {
+      "label": "GoFundMe medical expense aid",
+      "at": "GoFundMe"
+     }
+    ],
+    "photo": "img-19.jpg",
+    "see": "Donation",
+    "credit": "File photo: The Eloquent Peasant, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "45-headline",
+   "text": "As investigations proceed, community advocates continue calling on government officials to formally classify the deadly assault as an act of domestic terrorism.",
+   "src": "icna.org, washingtonpost.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "ADVOCACY GOALS",
+    "big": "PUSH FOR TERRORISM | OFFICIAL CLASSIFICATION",
+    "sub": "Community demands formal recognition",
+    "subAt": "classification",
+    "photo": "img-0.jpg",
+    "see": "Milwaukee",
+    "credit": "File photo: Dori, CC BY-SA 3.0 us"
+   }
+  },
+  {
+   "id": "46-headline",
+   "text": "What measures do you think are most important for protecting places of worship today? Share your perspective in the comments below.",
+   "src": "icna.org, cnn.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "FINAL QUESTION",
+    "big": "HOW CAN WE BETTER | PROTECT HOUSES OF WORSHIP?",
+    "sub": "Share your view below",
+    "subAt": "comments",
+    "photo": "img-3.jpg",
+    "see": "Mosque",
+    "credit": "File photo: Azim Khan Ronnie, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "47-outro",
+   "text": "We will continue following official updates on this investigation as law enforcement agencies release new findings. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "What do you think?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Dori, CC BY-SA 3.0 us",
+   "page": "https://commons.wikimedia.org/wiki/File:Water_fountain_near_the_art_museum_in_Milwaukee,_Wisconsin_6178.jpg",
+   "title": "Water fountain near the art museum in Milwaukee, Wisconsin 6178.jpg",
+   "q": "Milwaukee"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: Michael Barera, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Milwaukee_July_2025_8_(Milwaukee_Police_Department_boat).jpg",
+   "title": "Milwaukee July 2025 8 (Milwaukee Police Department boat).jpg",
+   "q": "Milwaukee Police Department"
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: P199, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Swastika_ON.JPG",
+   "title": "Swastika ON.JPG",
+   "q": "Swastika"
+  },
+  {
+   "file": "img-3.jpg",
+   "credit": "File photo: Azim Khan Ronnie, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:201_Dome_Mosque_02.jpg",
+   "title": "201 Dome Mosque 02.jpg",
+   "q": "Mosque"
+  },
+  {
+   "file": "img-4.jpg",
+   "credit": "File photo: Michael Barera, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Milwaukee_July_2023_072_(Milwaukee_Police_Department_administration_building).jpg",
+   "title": "Milwaukee July 2023 072 (Milwaukee Police Department administration building).jpg",
+   "q": "Milwaukee Police Department"
+  },
+  {
+   "file": "img-5.jpg",
+   "credit": "File photo: Nick Number, CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Grave_of_Norman_Jeffrey_Healey_(1966%E2%80%932008)_at_Park_Lawn_Cemetery,_Toronto.jpg",
+   "title": "Grave of Norman Jeffrey Healey (1966–2008) at Park Lawn Cemetery, Toronto.jpg",
+   "q": "Jeffrey B. Norman"
+  },
+  {
+   "file": "img-6.jpg",
+   "credit": "File photo: Sixflashphoto, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Doctors_Hospital_from_the_Southwest_1.jpg",
+   "title": "Doctors Hospital from the Southwest 1.jpg",
+   "q": "Hospital"
+  },
+  {
+   "file": "img-7.jpg",
+   "credit": "File photo: Towpilot, CC BY 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Milwaukeedowntown.jpg",
+   "title": "Milwaukeedowntown.jpg",
+   "q": "Milwaukee"
+  },
+  {
+   "file": "img-8.jpg",
+   "credit": "File photo: Michael Barera, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Milwaukee_July_2026_060_(Milwaukee_Police_Department_station).jpg",
+   "title": "Milwaukee July 2026 060 (Milwaukee Police Department station).jpg",
+   "q": "Milwaukee Police Department"
+  },
+  {
+   "file": "img-9.jpg",
+   "credit": "File photo: Smallbones, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Media_PA_old_bank_State_St.JPG",
+   "title": "Media PA old bank State St.JPG",
+   "q": "Media"
+  },
+  {
+   "file": "img-10.jpg",
+   "credit": "File photo: U.S. House Office of Photography, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Gwen_Moore_official_photo.jpg",
+   "title": "Gwen Moore official photo.jpg",
+   "q": "Gwen Moore"
+  },
+  {
+   "file": "img-11.jpg",
+   "credit": "File photo: Commission on Security and Cooperation in Europe, United Sta, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Representative_Gwen_Moore_and_Representative_Robert_Aderholt.jpg",
+   "title": "Representative Gwen Moore and Representative Robert Aderholt.jpg",
+   "q": "Gwen Moore"
+  },
+  {
+   "file": "img-12.jpg",
+   "credit": "File photo: Phillip Maiwald (Nikopol), CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Isfahan_Lotfollah_mosque_ceiling_symmetric.jpg",
+   "title": "Isfahan Lotfollah mosque ceiling symmetric.jpg",
+   "q": "Mosque"
+  },
+  {
+   "file": "img-13.jpg",
+   "credit": "File photo: Wruizlaw, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Wilfredo_A._Ruiz,_Communications_Director,_Council_on_American-Islamic_Relations_Florida.jpg",
+   "title": "Wilfredo A. Ruiz, Communications Director, Council on American-Islamic Relations Florida.jpg",
+   "q": "Council on American-Islamic Relations"
+  },
+  {
+   "file": "img-14.jpg",
+   "credit": "File photo: Tony Webster from Minneapolis, Minnesota, United States, CC BY-SA 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Federal_Bureau_of_Investigation_(FBI)_Minneapolis_Division_Field_Office_(48343597171).jpg",
+   "title": "Federal Bureau of Investigation (FBI) Minneapolis Division Field Office (48343597171).jpg",
+   "q": "Federal Bureau of Investigation"
+  },
+  {
+   "file": "img-15.jpg",
+   "credit": "File photo: Michael Barera, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Milwaukee_July_2023_070_(Milwaukee_Police_Department_administration_building).jpg",
+   "title": "Milwaukee July 2023 070 (Milwaukee Police Department administration building).jpg",
+   "q": "Milwaukee Police Department"
+  },
+  {
+   "file": "img-16.jpg",
+   "credit": "File photo: Raymond Wambsgans, CC BY-SA 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Federal_Bureau_of_Investigation_(FBI)_Crisis_Negotiation_Team.jpg",
+   "title": "Federal Bureau of Investigation (FBI) Crisis Negotiation Team.jpg",
+   "q": "Federal Bureau of Investigation"
+  },
+  {
+   "file": "img-17.jpg",
+   "credit": "File photo: DHSgov, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:United_States_Attorney_General_Merrick_Garland_speaks_during_a_fentanyl_Press_Conference_at_the_Department_of_Justice_on_October_3,_2023_10.jpg",
+   "title": "United States Attorney General Merrick Garland speaks during a fentanyl Press Conference at the Department of Justice on October 3, 2023 10.jpg",
+   "q": "United States Department of Justice"
+  },
+  {
+   "file": "img-18.jpg",
+   "credit": "File photo: Martin Falbisoner, CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:US_Capitol_west_side.JPG",
+   "title": "US Capitol west side.JPG",
+   "q": "Capitol"
+  },
+  {
+   "file": "img-19.jpg",
+   "credit": "File photo: The Eloquent Peasant, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Donation_center_in_Florida.jpg",
+   "title": "Donation center in Florida.jpg",
+   "q": "Donation"
+  },
+  {
+   "file": "img-20.jpg",
+   "credit": "File photo: Michael Barera, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Milwaukee_March_2024_4_(Milwaukee_skyline_and_Milwaukee_River).jpg",
+   "title": "Milwaukee March 2024 4 (Milwaukee skyline and Milwaukee River).jpg",
+   "q": "Milwaukee skyline"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: Yourusernamewillbepublic2, 2018, CC0",
+   "old": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Milwaukee_Art_Museum_Exhibition.webm",
+   "title": "Milwaukee Art Museum Exhibition.webm",
+   "q": "Milwaukee"
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: الدبوني, 2025, CC BY-SA 4.0",
+   "old": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Mahmud_al-Numa_Mosque_Mosul_May_2025.webm",
+   "title": "Mahmud al-Numa Mosque Mosul May 2025.webm",
+   "q": "Mosque"
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "FILE FOOTAGE: Ready Street, 2024, CC BY-SA 4.0",
+   "old": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Isolo_General_Hospital_Entrance.webm",
+   "title": "Isolo General Hospital Entrance.webm",
+   "q": "Hospital"
+  },
+  {
+   "file": "clip-3.mp4",
+   "credit": "FILE FOOTAGE: Fred Evad, 2013, CC BY 3.0",
+   "old": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Amtrak_Hiawatha_334_Dome_View_Milwaukee_To_Airport.webm",
+   "title": "Amtrak Hiawatha 334 Dome View Milwaukee To Airport.webm",
+   "q": "Milwaukee"
+  },
+  {
+   "file": "clip-4.mp4",
+   "credit": "FILE FOOTAGE: الدبوني, 2025, CC BY-SA 4.0",
+   "old": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Umar_al-Aswad_Shahr_Souq_Mosque_Mosul_Video.webm",
+   "title": "Umar al-Aswad Shahr Souq Mosque Mosul Video.webm",
+   "q": "Mosque"
+  },
+  {
+   "file": "clip-5.mp4",
+   "credit": "FILE FOOTAGE: FBI, Public domain",
+   "old": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Unabomber_Cabin_-_Federal_Bureau_of_Investigation_(1).webm",
+   "title": "Unabomber Cabin - Federal Bureau of Investigation (1).webm",
+   "q": "Federal Bureau of Investigation"
+  },
+  {
+   "file": "clip-6.mp4",
+   "credit": "FILE FOOTAGE: The Trump White House, 2025, Public domain",
+   "old": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Swearing-In_Ceremony_of_Kash_Patel_as_Director_of_the_Federal_Bureau_of_Investigation.webm",
+   "title": "Swearing-In Ceremony of Kash Patel as Director of the Federal Bureau of Investigation.webm",
+   "q": "Federal Bureau of Investigation"
+  },
+  {
+   "file": "clip-7.mp4",
+   "credit": "FILE FOOTAGE: FBI, 2021, Public domain",
+   "old": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Capitol-violence-91-afo-010621.ogv",
+   "title": "Capitol-violence-91-afo-010621.ogv",
+   "q": "Capitol"
+  },
+  {
+   "file": "clip-8.mp4",
+   "credit": "FILE FOOTAGE: Etan J. Tal, 2019, CC BY-SA 3.0",
+   "old": true,
+   "page": "https://commons.wikimedia.org/wiki/File:SuleDonation.webm",
+   "title": "SuleDonation.webm",
+   "q": "Donation"
+  }
+ ],
+ "speed": 1.03
+}
