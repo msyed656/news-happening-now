@@ -1,0 +1,177 @@
+{
+ "id": "0507-short",
+ "format": "short",
+ "style": "journalism",
+ "tone": "conflict",
+ "comp": "studio",
+ "voice": "af_heart",
+ "date": "Dec 14, 2026",
+ "region": "Los Angeles",
+ "title": "Nithya Raman Sworn In As LA Mayor #shorts",
+ "story": "Democratic socialist Nithya Raman sworn in as Los Angeles mayor",
+ "sources": [
+  "apnews.com: https://apnews.com/article/los-angeles-nithya-raman-socialist-mayor-325dce3273208b3eb6320822950808d8",
+  "sfgate.com: https://www.sfgate.com/news/politics/article/democratic-socialist-nithya-raman-to-be-sworn-in-22579170.php",
+  "theguardian.com: https://www.theguardian.com/us-news/2026/dec/13/nithya-raman-los-angeles-mayor-swearing-in",
+  "latimes.com: https://www.latimes.com/california/story/2026-12-13/nithya-raman-is-sworn-in-as-los-angeles-mayor"
+ ],
+ "image_queries": [
+  "Los Angeles City Hall",
+  "Nithya Raman"
+ ],
+ "footage_queries": [
+  "Los Angeles City Hall",
+  "Los Angeles downtown",
+  "Los Angeles streets"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "Nithya Raman is now the 44th mayor of Los Angeles, making history as the city's first democratic socialist and first India-born mayor.",
+   "src": "apnews.com; theguardian.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "NEW MAYOR",
+    "big": "Nithya Raman | Sworn In",
+    "sub": "44th mayor of Los Angeles",
+    "subAt": "Los",
+    "photo": "img-0.jpg",
+    "see": "Nithya Raman",
+    "credit": "File photo: Nithya Raman, Public domain"
+   }
+  },
+  {
+   "id": "01-photo",
+   "text": "The outdoor inauguration took place on Sunday afternoon on the Spring Street steps outside City Hall.",
+   "src": "apnews.com; latimes.com",
+   "vis": {
+    "type": "photo",
+    "photo": "img-1.jpg",
+    "caption": "City Hall steps ceremony",
+    "at": "City",
+    "see": "Los Angeles City Hall",
+    "credit": "File photo: Another Believer, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "02-list",
+   "text": "Her twin children administered the oath of office, with outgoing mayor Karen Bass and former mayor Eric Garcetti present.",
+   "src": "apnews.com; theguardian.com",
+   "vis": {
+    "type": "list",
+    "title": "In Attendance",
+    "items": [
+     {
+      "label": "Twin children administered oath",
+      "at": "children"
+     },
+     {
+      "label": "Karen Bass present",
+      "at": "Karen"
+     },
+     {
+      "label": "Eric Garcetti present",
+      "at": "Eric"
+     }
+    ]
+   }
+  },
+  {
+   "id": "03-quote",
+   "text": "The Guardian reports Raman stated that it is the honor of her life to be your next mayor.",
+   "src": "theguardian.com",
+   "vis": {
+    "type": "quote",
+    "quote": "It is the honor of my life to be your next mayor.",
+    "who": "Nithya Raman, Mayor",
+    "at": "honor"
+   }
+  },
+  {
+   "id": "04-headline",
+   "text": "The Los Angeles Times says Raman takes over the city following cascading budget crises that reduced the city workforce and diminished public services.",
+   "src": "latimes.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "CITY BUDGET",
+    "big": "Cascading Crises | Diminished Services",
+    "sub": "Workforce reduced",
+    "subAt": "workforce",
+    "photo": "img-2.jpg",
+    "credit": "File photo: Daniel L. Lu (user:dllu), CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "05-number",
+   "text": "Her four-year term officially begins on Monday, facing urban challenges and preparation for the 2028 Olympic Games.",
+   "src": "latimes.com; theguardian.com; sfgate.com",
+   "vis": {
+    "type": "number",
+    "title": "Upcoming Term",
+    "items": [
+     {
+      "value": "4",
+      "label": "year term",
+      "at": "four-year"
+     },
+     {
+      "value": "2028",
+      "label": "Olympic Games",
+      "at": "2028"
+     }
+    ]
+   }
+  },
+  {
+   "id": "06-outro",
+   "text": "Can Raman tackle Los Angeles budget crises? Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "Can Raman tackle LA budget crises?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Nithya Raman, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Nithya_Raman,_2022.jpg",
+   "title": "Nithya Raman, 2022.jpg",
+   "q": "Nithya Raman"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: Another Believer, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Los_Angeles_City_Hall,_2022.jpg",
+   "title": "Los Angeles City Hall, 2022.jpg",
+   "q": "Los Angeles City Hall"
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: Daniel L. Lu (user:dllu), CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Los_Angeles_City_Hall_dllu.jpg",
+   "title": "Los Angeles City Hall dllu.jpg",
+   "q": "Los Angeles City Hall"
+  },
+  {
+   "file": "img-3.jpg",
+   "credit": "File photo: Los Angeles City Council District 4, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Nithya_Raman_sworn_in_for_second_term,_2024.jpg",
+   "title": "Nithya Raman sworn in for second term, 2024.jpg",
+   "q": "Nithya Raman"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: the Dronalist, 2022, CC BY 3.0",
+   "old": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Aerial_views_of_Downtown_Los_Angeles_California_USA_at_sunrise.webm",
+   "title": "Aerial views of Downtown Los Angeles California USA at sunrise.webm",
+   "q": "Los Angeles downtown"
+  }
+ ],
+ "speed": 1.03
+}
