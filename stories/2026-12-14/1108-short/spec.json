@@ -1,0 +1,158 @@
+{
+ "id": "1108-short",
+ "format": "short",
+ "style": "journalism",
+ "tone": "tragedy",
+ "comp": "studio",
+ "voice": "af_heart",
+ "date": "Dec 14, 2026",
+ "region": "China",
+ "title": "China Earthquake Leaves 61 Dead in Gansu Province #shorts",
+ "story": "China: 61 dead in earthquake in Gansu, state media report",
+ "sources": [
+  "apnews.com: https://apnews.com/article/china-earthquake-gansu-17c515ea2df9f7b137cbeb358d00471f",
+  "washingtonpost.com: https://www.washingtonpost.com/world/2026/12/14/deadly-earthquake-kills-least-61-northwest-china/",
+  "enca.com: https://www.enca.com/news/china-earthquake-kills-61-injures-121",
+  "kurdistan24.net: https://www.kurdistan24.net/en/story/960017/deadly-earthquake-strikes-northwest-china-killing-at-least-61",
+  "asianews.it: https://www.asianews.it/en/news/press-review/earthquake-in-gansu-at-least-61-dead-and-over-100-injured",
+  "wglt.org: https://www.wglt.org/2026-12-14/earthquake-in-china-kills-at-least-61-as-rescuers-search-in-freezing-temperatures"
+ ],
+ "image_queries": [
+  "Gansu landscape",
+  "Tibetan Plateau mountains"
+ ],
+ "footage_queries": [
+  "China earthquake rubble",
+  "Gansu rescue workers",
+  "snowy mountainous terrain"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "An earthquake in northwestern China left at least 61 people dead in sub-zero conditions, according to state media reports.",
+   "src": "AP News, eNCA",
+   "vis": {
+    "type": "headline",
+    "kicker": "CHINA QUAKE",
+    "big": "61 DEAD | IN GANSU",
+    "sub": "Sub-zero conditions hit region",
+    "subAt": "sub-zero",
+    "photo": "img-0.jpg",
+    "see": "Gansu Province",
+    "credit": "File photo: Unknown authorUnknown author, Public domain"
+   }
+  },
+  {
+   "id": "01-number",
+   "text": "The 5.8 magnitude earthquake struck Huining County on Monday morning, triggering landslides and causing rural homes to collapse.",
+   "src": "AsiaNews, eNCA",
+   "vis": {
+    "type": "number",
+    "title": "Magnitude",
+    "items": [
+     {
+      "value": "5.8",
+      "label": "Magnitude",
+      "at": "5.8"
+     }
+    ]
+   }
+  },
+  {
+   "id": "02-number",
+   "text": "Over 900 rescue personnel were deployed to carry out door-to-door checks and pull people from the rubble in snowy weather.",
+   "src": "The Washington Post, eNCA",
+   "vis": {
+    "type": "number",
+    "title": "Personnel Deployed",
+    "items": [
+     {
+      "value": "900",
+      "label": "Rescuers",
+      "at": "900"
+     }
+    ]
+   }
+  },
+  {
+   "id": "03-quote",
+   "text": "Chinese President Xi Jinping urged all-out efforts to rescue victims and ensure survivors are kept warm in the cold weather.",
+   "src": "The Washington Post, WGLT",
+   "vis": {
+    "type": "quote",
+    "quote": "kept warm in the cold weather.",
+    "who": "Xi Jinping, Chinese President",
+    "at": "warm"
+   }
+  },
+  {
+   "id": "04-number",
+   "text": "Beijing pledged nearly $21 million in disaster relief funds along with roughly 14000 pieces of emergency equipment.",
+   "src": "The Washington Post, eNCA",
+   "vis": {
+    "type": "number",
+    "title": "Relief Funds",
+    "items": [
+     {
+      "value": "$21 million",
+      "label": "Disaster relief",
+      "at": "$21"
+     },
+     {
+      "value": "14000",
+      "label": "Emergency equipment",
+      "at": "14000"
+     }
+    ]
+   }
+  },
+  {
+   "id": "05-photo",
+   "text": "State news agency Xinhua reported that search and rescue operations have basically concluded, shifting toward localized recovery.",
+   "src": "eNCA, WGLT",
+   "vis": {
+    "type": "photo",
+    "photo": "img-1.jpg",
+    "caption": "Search and rescue operations",
+    "at": "operations",
+    "see": "Xinhua",
+    "credit": "File photo: Charlie fong, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "06-outro",
+   "text": "Will winter weather complicate the recovery efforts? Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "Will winter weather complicate recovery efforts?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Unknown authorUnknown author, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Workers_hired_by_Langdon_Warner_pose_for_a_picture_with_%E2%80%98Kneeling_Attendant_Bodhisattva%E2%80%99_after_they_moved_it_out_of_Cave_328_in_Dunhuang,_Gansu_province,_1924.jpg",
+   "title": "Workers hired by Langdon Warner pose for a picture with ‘Kneeling Attendant Bodhisattva’ after they moved it out of Cave 328 in Dunhuang, Gansu province, 1924.jpg",
+   "q": "Gansu Province"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: Charlie fong, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Main_Building_of_Xinhua_News_Agency.jpg",
+   "title": "Main Building of Xinhua News Agency.jpg",
+   "q": "Xinhua"
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: Jan Kranendonk (https://www.jankranendonk.nl), CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Mountains_on_the_Tibetan_plateau.jpg",
+   "title": "Mountains on the Tibetan plateau.jpg",
+   "q": "Tibetan Plateau mountains"
+  }
+ ],
+ "clips": [],
+ "speed": 1.03
+}
