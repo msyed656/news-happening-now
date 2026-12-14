@@ -1,0 +1,165 @@
+{
+ "id": "0807-short",
+ "format": "short",
+ "style": "editorial",
+ "tone": "conflict",
+ "comp": "studio",
+ "voice": "ms:en-US-BrianNeural",
+ "date": "Dec 14, 2026",
+ "region": "Florida",
+ "title": "Trump Hosts G20 Summit in Florida #shorts",
+ "story": "Trump’s Florida G20 summit will have a Mar-a-Lago dinner party but some missing leaders",
+ "sources": [
+  "lanacion.com.ar: https://www.lanacion.com.ar/usa/trumps-florida-g20-summit-will-have-a-mar-a-lago-dinner-party-but-some-missing-leaders-nid14122026/",
+  "clickondetroit.com: https://www.clickondetroit.com/news/national/2026/12/14/trumps-florida-g20-summit-will-have-a-mar-a-lago-dinner-party-but-some-missing-leaders/",
+  "unn.ua: https://unn.ua/en/news/leaders-refuse-to-stay-at-trumps-resort-in-florida-during-the-g20-summit-politico",
+  "cbsnews.com: https://www.cbsnews.com/miami/news/trump-putin-g20-summit-doral-lavrov-russia-delegation-mar-a-lago-dinner/",
+  "rawstory.com: https://www.rawstory.com/trump-2678715701/",
+  "pbs.org: https://www.pbs.org/newshour/politics/trump-mixes-his-properties-with-the-presidency-for-the-g20-and-some-decry-bad-optics"
+ ],
+ "image_queries": [
+  "Mar-a-Lago aerial",
+  "Trump National Doral Miami"
+ ],
+ "footage_queries": [
+  "Miami traffic",
+  "Florida highway patrol",
+  "Miami International Airport"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "Major world leaders are skipping Trump's Florida G20 summit while others gather for a dinner party at Mar-a-Lago.",
+   "src": "Associated Press",
+   "vis": {
+    "type": "headline",
+    "kicker": "G20 SUMMIT",
+    "big": "Leaders Skip | Florida G20",
+    "sub": "Mar-a-Lago dinner party",
+    "subAt": "dinner",
+    "photo": "clip-0.mp4",
+    "see": "Mar-a-Lago",
+    "credit": "Footage: The White House, 2026, Public domain"
+   }
+  },
+  {
+   "id": "01-photo",
+   "text": "The two-day summit opens at Trump National Doral with sessions on economic growth and deregulation.",
+   "src": "Associated Press",
+   "vis": {
+    "type": "photo",
+    "photo": "img-0.jpg",
+    "caption": "Trump National Doral Miami",
+    "at": "Doral",
+    "see": "Trump National Doral",
+    "credit": "File photo: Albert Boneta, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "02-quote",
+   "text": "President Donald Trump stated that they're going to focus on peace as opposed to war.",
+   "src": "Associated Press",
+   "vis": {
+    "type": "headline",
+    "big": "Donald Trump, U.S. President",
+    "sub": "",
+    "photo": "img-1.jpg",
+    "see": "Donald Trump",
+    "credit": "File photo: Shealeah Craighead, Public domain"
+   }
+  },
+  {
+   "id": "03-number",
+   "text": "State troopers are closing a 70-mile stretch of Florida's Turnpike to accommodate motorcades moving between Doral and Mar-a-Lago.",
+   "src": "Politico",
+   "vis": {
+    "type": "number",
+    "title": "Turnpike Closure",
+    "items": [
+     {
+      "value": "70-mile",
+      "label": "road stretch closed",
+      "at": "70-mile"
+     }
+    ]
+   }
+  },
+  {
+   "id": "04-quote",
+   "text": "Miami-Dade Mayor Daniella Levine Cava said they're preparing for transportation disruptions on a scale never before experienced in the county.",
+   "src": "Latin Times",
+   "vis": {
+    "type": "headline",
+    "big": "Daniella Levine Cava, Miami-Dade Mayor",
+    "sub": "",
+    "photo": "img-2.jpg",
+    "see": "Daniella Levine Cava",
+    "credit": "File photo: Ryan Holloway/ Armando Rodriguez Miami-Dade County Photograp, Public domain"
+   }
+  },
+  {
+   "id": "05-outro",
+   "text": "Will these massive road closures cause severe delays for local residents? Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "Will these road closures cause delays?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Albert Boneta, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Trump_National_Doral.jpg",
+   "title": "Trump National Doral.jpg",
+   "q": "Trump National Doral"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: Shealeah Craighead, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Donald_Trump_official_portrait.jpg",
+   "title": "Donald Trump official portrait.jpg",
+   "q": "Donald Trump"
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: Ryan Holloway/ Armando Rodriguez Miami-Dade County Photograp, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Mayor_Daniella_Levine_Cava_headshot-high-res.jpg",
+   "title": "Mayor Daniella Levine Cava headshot-high-res.jpg",
+   "q": "Daniella Levine Cava"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "Footage: The White House, 2026, Public domain",
+   "old": false,
+   "page": "https://commons.wikimedia.org/wiki/File:President_Trump_Gaggles_with_Press_at_a_Halloween_Party_at_Mar-a-Lago,_Oct._31,_2026.webm",
+   "title": "President Trump Gaggles with Press at a Halloween Party at Mar-a-Lago, Oct. 31, 2026.webm",
+   "q": "Mar-a-Lago"
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: The White House, 2025, Public domain",
+   "old": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Donald_Trump_signs_executive_orders_on_January_30,_2025.webm",
+   "title": "Donald Trump signs executive orders on January 30, 2025.webm",
+   "q": "Donald Trump"
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "FILE FOOTAGE: Florida Highway Patrol, 2020, Public domain",
+   "old": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Men_caught_racing_at_130_mph_on_Courtney_Campbell_Causeway_by_Florida_Highway_Patrol_(2020).ogv",
+   "title": "Men caught racing at 130 mph on Courtney Campbell Causeway by Florida Highway Patrol (2020).ogv",
+   "q": "Florida highway patrol"
+  }
+ ],
+ "ms_voice": "en-US-BrianNeural",
+ "ms_rate": "+12%",
+ "ms_pitch": "+5Hz",
+ "ms_volume": "+8%",
+ "ms_punch": "soft"
+}
