@@ -1,0 +1,128 @@
+{
+ "id": "2007-short",
+ "format": "short",
+ "style": "journalism",
+ "tone": "tragedy",
+ "comp": "studio",
+ "voice": "ms:en-US-BrianNeural",
+ "date": "Dec 14, 2026",
+ "region": "Brooklyn",
+ "title": "Teen to Be Tried as Adult in Chef's Killing #shorts",
+ "story": "17-year-old will be tried as an adult in Liang ‘Jacky’ Jie Cai’s killing, judge rules as tears flow in court",
+ "sources": [
+  "pbs.org: https://www.pbs.org/newshour/nation/judge-rules-17-year-old-charged-in-nyc-subway-killing-should-be-tried-in-adult-court",
+  "washingtonpost.com: https://www.washingtonpost.com/nation/2026/12/14/naizaya-gaddist-teen-accused-liang-subway-death-case-faces-adult-court/",
+  "cbsnews.com: https://www.cbsnews.com/newyork/news/jacky-liang-nyc-subway-attack-teen-suspects-court/",
+  "fox5ny.com: https://www.fox5ny.com/news/jacky-liang-murder-suspect-17-year-old-in-court",
+  "theguardian.com: https://www.theguardian.com/us-news/2026/dec/11/girl-custody-jacky-jie-cai-liang-attack",
+  "thecrimewire.com: https://thecrimewire.com/court/a-17-year-old-faces-life-in-prison-while-his-13-year-old-co-defendant-goes-to-family-court-heres-why"
+ ],
+ "image_queries": [
+  "Brooklyn Supreme Court",
+  "New York City subway"
+ ],
+ "footage_queries": [
+  "Brooklyn courthouse exterior",
+  "New York subway station",
+  "courtroom gavel"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "A 17-year-old will be tried as an adult in the killing of a 42-year-old Brooklyn restaurant chef, a judge rules.",
+   "src": "cbsnews.com; pbs.org",
+   "vis": {
+    "type": "headline",
+    "kicker": "COURT RULING",
+    "big": "TEEN TRIED | AS ADULT",
+    "sub": "Brooklyn murder case",
+    "subAt": "Brooklyn"
+   }
+  },
+  {
+   "id": "01-number",
+   "text": "Judge Craig Walker stated the video evidence was very hard to watch, showing the youths delivering 10 severe blows.",
+   "src": "washingtonpost.com; fox5ny.com",
+   "vis": {
+    "type": "number",
+    "title": "Severe Blows",
+    "items": [
+     {
+      "value": "10",
+      "label": "blows",
+      "at": "10"
+     }
+    ]
+   }
+  },
+  {
+   "id": "02-quote",
+   "text": "State prosecutor Robert Schwartz called the defendant the primary antagonist in this murder.",
+   "src": "theguardian.com; pbs.org",
+   "vis": {
+    "type": "quote",
+    "quote": "Mr. Gaddist is at the center of everything.",
+    "who": "Robert Schwartz, State Prosecutor",
+    "at": "defendant"
+   }
+  },
+  {
+   "id": "03-number",
+   "text": "Court records show the defendant pleaded not guilty to 2 counts of second-degree murder and other charges.",
+   "src": "cbsnews.com; washingtonpost.com",
+   "vis": {
+    "type": "number",
+    "title": "Murder Counts",
+    "items": [
+     {
+      "value": "2",
+      "label": "murder counts",
+      "at": "2"
+     }
+    ]
+   }
+  },
+  {
+   "id": "04-number",
+   "text": "The 17-year-old faces 25 years to life in prison if convicted.",
+   "src": "fox5ny.com; theguardian.com",
+   "vis": {
+    "type": "number",
+    "title": "Potential Sentence",
+    "items": [
+     {
+      "value": "25",
+      "label": "years to life",
+      "at": "25"
+     }
+    ]
+   }
+  },
+  {
+   "id": "05-outro",
+   "text": "Should juvenile suspects be tried as adults in violent crimes? Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "Tried as adults?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: GK tramrunner RU, 2021, CC BY-SA 4.0",
+   "old": true,
+   "page": "https://commons.wikimedia.org/wiki/File:New_York_City_Subway_-_Train_of_R46_cars.webm",
+   "title": "New York City Subway - Train of R46 cars.webm",
+   "q": "New York City subway"
+  }
+ ],
+ "ms_voice": "en-US-BrianNeural",
+ "ms_rate": "+12%",
+ "ms_pitch": "+5Hz",
+ "ms_volume": "+8%",
+ "ms_punch": "soft"
+}
