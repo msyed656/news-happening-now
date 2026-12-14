@@ -1,0 +1,120 @@
+{
+ "id": "1708-short",
+ "format": "short",
+ "style": "journalism",
+ "tone": "conflict",
+ "comp": "studio",
+ "voice": "af_heart",
+ "date": "Dec 14, 2026",
+ "region": "United States",
+ "title": "Supreme Court Acts on Ten Commandments in Classrooms #shorts",
+ "story": "Ten Commandments Can Be Required in Some Classrooms After Supreme Court Acts",
+ "sources": [
+  "apnews.com: https://apnews.com/article/supreme-court-ten-commandments-school-2bf3bdbf1cfe2ef33d3b02b5a950fa3c",
+  "fox4news.com: https://www.fox4news.com/news/supreme-court-leaves-ten-commandments-school-laws-intact",
+  "washingtonpost.com: https://www.washingtonpost.com/politics/2026/12/14/supreme-court-declines-challenge-ten-commandments-classrooms/",
+  "becketfund.org: https://becketfund.org/media/supreme-court-leaves-ten-commandments-laws-in-place/",
+  "scotusblog.com: https://www.scotusblog.com/2026/12/court-declines-to-hear-cases-on-ten-commandments-in-public-schools/",
+  "cbsnews.com: https://www.cbsnews.com/news/supreme-court-texas-louisiana-ten-commandments-public-schools/"
+ ],
+ "image_queries": [
+  "US Supreme Court building",
+  "Texas State Capitol"
+ ],
+ "footage_queries": [
+  "US Supreme Court building",
+  "Texas classroom",
+  "Louisiana state capitol"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "The Supreme Court has declined to hear appeals regarding Ten Commandments displays in classrooms.",
+   "src": "apnews.com, scotusblog.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "SUPREME COURT",
+    "big": "Ten Commandments | in Classrooms",
+    "sub": "Appeals declined by high court",
+    "subAt": "declined",
+    "photo": "img-0.jpg",
+    "credit": "File photo: Unknown author, Public domain"
+   }
+  },
+  {
+   "id": "01-map",
+   "text": "On Monday, the high court left in place lower-court rulings allowing Texas and Louisiana public schools to require the displays.",
+   "src": "apnews.com",
+   "vis": {
+    "type": "headline",
+    "big": "Affected States"
+   }
+  },
+  {
+   "id": "02-list",
+   "text": "Families and civil rights groups challenged the laws, arguing they violate religious freedom.",
+   "src": "cbsnews.com, washingtonpost.com",
+   "vis": {
+    "type": "list",
+    "title": "Challengers",
+    "items": [
+     {
+      "label": "Families of various faiths",
+      "at": "Families"
+     },
+     {
+      "label": "ACLU and civil rights groups",
+      "at": "civil"
+     }
+    ]
+   }
+  },
+  {
+   "id": "03-quote",
+   "text": "Plaintiff Rabbi Mara Nathan said they are devastated that Texas politicians got away with violating religious freedom.",
+   "src": "fox4news.com",
+   "vis": {
+    "type": "quote",
+    "quote": "We are devastated that the Supreme Court will not hear our case",
+    "who": "Rabbi Mara Nathan, Plaintiff",
+    "at": "devastated"
+   }
+  },
+  {
+   "id": "04-quote",
+   "text": "Defense attorneys say the laws acknowledge religious influences on history and culture.",
+   "src": "becketfund.org, apnews.com",
+   "vis": {
+    "type": "quote",
+    "quote": "Treating passive religious symbols as radioactive to students is patently absurd and ahistorical",
+    "who": "Joseph Davis, Senior Counsel at Becket",
+    "at": "say"
+   }
+  },
+  {
+   "id": "05-photo",
+   "text": "Public schools in Texas and Louisiana are now cleared to move forward with the requirements. Follow for news every hour.",
+   "src": "apnews.com, scotusblog.com",
+   "vis": {
+    "type": "outro",
+    "photo": "img-0.jpg",
+    "caption": "Public schools cleared to proceed",
+    "at": "cleared",
+    "q": "Public schools in Texas and Louisiana are now cleared to move forward with the requirements. Follow for news every hour.?",
+    "cta": "Follow for news every hour",
+    "credit": "File photo: Unknown author, Public domain"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Unknown author, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Interior_of_the_Supreme_Court_Building_during_a_session,_June_7,_1937.jpg",
+   "title": "Interior of the Supreme Court Building during a session, June 7, 1937.jpg",
+   "q": "US Supreme Court building"
+  }
+ ],
+ "clips": [],
+ "speed": 1.03
+}
