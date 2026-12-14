@@ -1,0 +1,174 @@
+{
+ "id": "0307-short",
+ "format": "short",
+ "style": "journalism",
+ "tone": "conflict",
+ "comp": "studio",
+ "voice": "af_heart",
+ "date": "Dec 14, 2026",
+ "region": "Miami",
+ "title": "Trump Hosts G20 Summit At Doral Resort #shorts",
+ "story": "His power waning, Trump summons world leaders to his golf resort for G20",
+ "sources": [
+  "electionlawblog.org: https://electionlawblog.org/2026/g20-summit-becomes-latest-opportunity-for-trump-to-use-his-office-to-enrich-himself/",
+  "chosun.com: https://biz.chosun.com/en/en-international/2026/12/13/X27P7WEVIZCEHJANUYF4QGFBEM/",
+  "pbs.org: https://www.pbs.org/newshour/politics/trump-mixes-his-properties-with-the-presidency-for-the-g20-and-some-decry-bad-optics",
+  "unian.info: https://www.unian.info/en/politics/trump-is-forcing-g20-leaders-to-stay-at-his-resort-which-pre-5243",
+  "newsday.com: https://www.newsday.com/long-island/politics/trump-doral-club-g20-world-leaders-g68648"
+ ],
+ "image_queries": [
+  "Trump National Doral Miami",
+  "G20 summit leaders"
+ ],
+ "footage_queries": [
+  "Miami golf resort",
+  "White House press",
+  "world leaders meeting"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "President Trump is hosting the G20 summit at his own golf resort in Miami, Florida.",
+   "src": "electionlawblog.org",
+   "vis": {
+    "type": "headline",
+    "kicker": "G20 SUMMIT",
+    "big": "Trump Hosts G20 | At Doral Resort",
+    "sub": "Dec 14 and 15",
+    "subAt": "December",
+    "photo": "img-2.jpg",
+    "see": "Trump National Doral Miami",
+    "credit": "File photo: Presidential Press and Information Office, CC BY 4.0"
+   }
+  },
+  {
+   "id": "01-number",
+   "text": "Federal spending records show $2.5 million for tents and over $48,000 for photocopiers at the property.",
+   "src": "electionlawblog.org",
+   "vis": {
+    "type": "number",
+    "title": "Federal Spending",
+    "items": [
+     {
+      "value": "$2.5 million",
+      "label": "G20 Doral tents",
+      "at": "million"
+     },
+     {
+      "value": "$48,002.76",
+      "label": "Xerox photocopiers",
+      "at": "photocopiers"
+     }
+    ]
+   }
+  },
+  {
+   "id": "02-quote",
+   "text": "The White House stated the resort would host the event at cost without making a profit.",
+   "src": "newsday.com",
+   "vis": {
+    "type": "quote",
+    "quote": "at cost without making a profit",
+    "who": "White House official",
+    "at": "cost"
+   }
+  },
+  {
+   "id": "03-photo",
+   "text": "Rep. Jamie Raskin said: \"We will inevitably investigate this,\" adding that claims about ordinary transaction room rates do not resolve the issue.",
+   "src": "ChosunBiz / AP",
+   "vis": {
+    "type": "photo",
+    "photo": "img-0.jpg",
+    "caption": "Rep. Jamie Raskin",
+    "at": "Raskin",
+    "see": "Jamie Raskin",
+    "credit": "File photo: Leah Herman, Public domain"
+   }
+  },
+  {
+   "id": "04-photo",
+   "text": "Republican Senator Thom Tillis called the venue choice bad optics and absurd.",
+   "src": "newsday.com",
+   "vis": {
+    "type": "photo",
+    "photo": "img-1.jpg",
+    "caption": "Sen. Thom Tillis",
+    "at": "Tillis",
+    "see": "Thom Tillis",
+    "credit": "File photo: United States Senate Photography, Public domain"
+   }
+  },
+  {
+   "id": "05-list",
+   "text": "Several foreign delegations chose not to stay at the resort, while others accepted accommodations.",
+   "src": "pbs.org",
+   "vis": {
+    "type": "list",
+    "title": "Delegations",
+    "items": [
+     {
+      "label": "Some stayed at resort",
+      "at": "accommodations"
+     },
+     {
+      "label": "Others stayed elsewhere",
+      "at": "stay"
+     }
+    ]
+   }
+  },
+  {
+   "id": "06-outro",
+   "text": "Should leaders stay at private properties during summits? Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "Should leaders use private properties?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Leah Herman, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Jamie_Raskin_Official_Portrait_2019.jpg",
+   "title": "Jamie Raskin Official Portrait 2019.jpg",
+   "q": "Jamie Raskin"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: United States Senate Photography, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Senator_Thom_Tillis_Official_Portrait.jpg",
+   "title": "Senator Thom Tillis Official Portrait.jpg",
+   "q": "Thom Tillis"
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: Presidential Press and Information Office, CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Meeting_between_leaders_of_Russia,_India_and_China_on_the_sidelines_of_the_2019_G20_summit_in_Osaka_02.jpg",
+   "title": "Meeting between leaders of Russia, India and China on the sidelines of the 2019 G20 summit in Osaka 02.jpg",
+   "q": "G20 summit leaders"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: C-SPAN, 2026, Public domain",
+   "old": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Heated_Exchange_Between_Rep._Jamie_Raskin_and_Attorney_General_Pam_Bondi.webm",
+   "title": "Heated Exchange Between Rep. Jamie Raskin and Attorney General Pam Bondi.webm",
+   "q": "Jamie Raskin"
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: Senate Republican Thom Tillis, 2025, Public domain",
+   "old": true,
+   "page": "https://commons.wikimedia.org/wiki/File:%E2%80%9DRussia_is_a_spreading_cancer,%E2%80%9C_said_Senate_Republican_Thom_Tillis,_who_just_returned_from_Ukraine.webm",
+   "title": "”Russia is a spreading cancer,“ said Senate Republican Thom Tillis, who just returned from Ukraine.webm",
+   "q": "Thom Tillis"
+  }
+ ],
+ "speed": 1.03
+}
