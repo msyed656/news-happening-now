@@ -1,0 +1,147 @@
+{
+ "id": "1807-short",
+ "format": "short",
+ "style": "editorial",
+ "tone": "conflict",
+ "comp": "studio",
+ "voice": "ms:en-US-BrianNeural",
+ "date": "Dec 14, 2026",
+ "region": "Florida",
+ "title": "Trump Opens G20 Summit in Florida #shorts",
+ "story": "Trump opens G20 Florida summit with trade push, tensions over Ukraine",
+ "sources": [
+  "latimes.com: https://www.latimes.com/world-nation/story/2026-12-14/trumps-florida-g20-summit-will-have-mar-a-lago-dinner-party-but-some-missing-leaders",
+  "ukrmedia.news: https://ukrmedia.news/en/main-news/trump-g20-miami-truce-prisoner-swap/",
+  "dailysabah.com: https://www.dailysabah.com/world/americas/trade-tensions-ukraine-divisions-loom-over-g20-summit-in-miami",
+  "indiatoday.in: https://www.indiatoday.in/world/story/g20-summit-donald-trump-xi-modi-trade-talks-ukraine-divisions-3061311-2026-12-14",
+  "newsday.com: https://www.newsday.com/news/nation/g20-summit-trump-russia-ukraine-ai-trade-a57223",
+  "thestandard.com.hk: https://www.thestandard.com.hk/world/article/351375/Trump-opens-G20-amid-tensions-over-Russia"
+ ],
+ "image_queries": [
+  "Trump National Doral Miami",
+  "G20 leaders summit"
+ ],
+ "footage_queries": [
+  "Florida highway motorcade",
+  "G20 summit meeting",
+  "Donald Trump speech"
+ ],
+ "scenes": [
+  {
+   "id": "00-number",
+   "text": "A 70-mile stretch of highway was closed down for motorcades as world leaders arrived for the G20 summit in Florida, according to The Washington Post.",
+   "src": "The Washington Post",
+   "vis": {
+    "type": "number",
+    "title": "Road Closures",
+    "items": [
+     {
+      "value": "70",
+      "label": "miles of highway closed",
+      "at": "70-mile"
+     }
+    ]
+   }
+  },
+  {
+   "id": "01-quote",
+   "text": "U.S. President Donald Trump opened the talks, saying, “And we're going to focus on peace as opposed to war.”",
+   "src": "The Washington Post / India Today",
+   "vis": {
+    "type": "quote",
+    "quote": "And we're going to focus on peace as opposed to war",
+    "who": "Donald Trump, U.S. President",
+    "at": "peace"
+   }
+  },
+  {
+   "id": "02-quote",
+   "text": "Chinese President Xi Jinping warned against economic restrictions, saying, “Unfettered trade is critical to the metabolism of a healthy global economy.”",
+   "src": "The Washington Post / Daily Sabah",
+   "vis": {
+    "type": "quote",
+    "quote": "Unfettered trade is critical to the metabolism of a healthy global economy",
+    "who": "Xi Jinping, Chinese President",
+    "at": "unfettered"
+   }
+  },
+  {
+   "id": "03-quote",
+   "text": "UK Prime Minister Andy Burnham stated that, “There was one person who could end the killing now and bring about a permanent ceasefire, and that is President Putin.”",
+   "src": "The Washington Post",
+   "vis": {
+    "type": "quote",
+    "quote": "There was one person who could end the killing now and bring about a permanent ceasefire, and that is President Putin",
+    "who": "Andy Burnham, UK Prime Minister",
+    "at": "killing"
+   }
+  },
+  {
+   "id": "04-headline",
+   "text": "Russian President Vladimir Putin addressed the summit virtually by videolink.",
+   "src": "Fact Sheet",
+   "vis": {
+    "type": "headline",
+    "kicker": "G20 SUMMIT",
+    "big": "Putin Speaks | Via Videolink",
+    "sub": "Virtual address to leaders",
+    "subAt": "virtually",
+    "photo": "img-0.jpg",
+    "see": "Vladimir Putin",
+    "credit": "File photo: Presidential Press and Information Office, CC BY 4.0"
+   }
+  },
+  {
+   "id": "05-versus",
+   "text": "The White House stated that expectations for major breakthroughs are low as talks continue, according to The Washington Post / Daily Sabah.",
+   "src": "The Washington Post / Daily Sabah",
+   "vis": {
+    "type": "versus",
+    "left": {
+     "label": "White House",
+     "value": "Low expectations for breakthroughs",
+     "at": "low"
+    },
+    "right": {
+     "label": "Leaders",
+     "value": "Continuing talks",
+     "at": "continue"
+    }
+   }
+  },
+  {
+   "id": "06-outro",
+   "text": "Will the G20 reach any trade agreements? Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "Will the G20 reach any trade agreements?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Presidential Press and Information Office, CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Vladimir_Putin_taking_the_Presidential_Oath,_7_May_2000.jpg",
+   "title": "Vladimir Putin taking the Presidential Oath, 7 May 2000.jpg",
+   "q": "Vladimir Putin"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: The Presidential Press and Information Office, 2019, CC BY 4.0",
+   "old": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Vladimir_Putin_New_Year_2020_Address_to_the_Nation.ogv",
+   "title": "Vladimir Putin New Year 2020 Address to the Nation.ogv",
+   "q": "Vladimir Putin"
+  }
+ ],
+ "ms_voice": "en-US-BrianNeural",
+ "ms_rate": "+12%",
+ "ms_pitch": "+5Hz",
+ "ms_volume": "+8%",
+ "ms_punch": "soft"
+}
