@@ -1,0 +1,170 @@
+{
+ "id": "1408-short",
+ "format": "short",
+ "style": "journalism",
+ "tone": "conflict",
+ "comp": "studio",
+ "voice": "ms:en-US-BrianNeural",
+ "date": "Dec 14, 2026",
+ "region": "Florida",
+ "title": "Trump Hosts G20 Summit in Florida With Notable Absences #shorts",
+ "story": "Trump’s Florida G20 summit begins Monday with some notable absences",
+ "sources": [
+  "voiceofmscs.com: https://voiceofmscs.com/news/trumps-g20-arrives-with-notable-absences-and-low-expectations-but-it-could-signal-a-future-of-smaller-more-focused-summits/",
+  "cbsnews.com: https://www.cbsnews.com/miami/live-updates/g20-summit-miami-doral-2026-live-updates-road-closures/",
+  "independent.co.uk: https://www.independent.co.uk/news/world/americas/us-politics/trump-g20-summit-miami-ukraine-b3102106.html",
+  "northernpublicradio.org: https://www.northernpublicradio.org/2026-12-14/trumps-florida-g20-summit-begins-monday-with-some-notable-absences",
+  "apnews.com: https://apnews.com/live/trump-g20-politics-news-updates-12-14-2026",
+  "cbc.ca: https://www.cbc.ca/news/world/trump-g20-summit-preview-9.7457745"
+ ],
+ "image_queries": [
+  "Trump National Doral Miami",
+  "Mar-a-Lago Palm Beach"
+ ],
+ "footage_queries": [
+  "Miami motorcade",
+  "Florida Turnpike",
+  "Trump Doral"
+ ],
+ "scenes": [
+  {
+   "id": "00-number",
+   "text": "Trump's G20 summit started in Florida with 35 participating countries and several notable absences.",
+   "src": "apnews.com",
+   "vis": {
+    "type": "number",
+    "title": "G20 Summit",
+    "items": [
+     {
+      "value": "35",
+      "label": "countries",
+      "at": "35"
+     }
+    ]
+   }
+  },
+  {
+   "id": "01-headline",
+   "text": "Monday's events included daytime sessions in Miami followed by an evening dinner hosted at Mar-a-Lago in Palm Beach.",
+   "src": "cbsnews.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "DAY ONE",
+    "big": "Miami Sessions | Palm Beach Dinner",
+    "sub": "Summit venues in Florida",
+    "subAt": "Florida",
+    "photo": "clip-0.mp4",
+    "see": "Mar-a-Lago",
+    "credit": "Footage: The White House, 2026, Public domain"
+   }
+  },
+  {
+   "id": "02-number",
+   "text": "Logistics required major transit shifts, including the temporary closure of a 70-mile stretch of Florida's Turnpike.",
+   "src": "apnews.com",
+   "vis": {
+    "type": "number",
+    "title": "Turnpike Closure",
+    "items": [
+     {
+      "value": "70 miles",
+      "label": "highway closure",
+      "at": "70-mile"
+     }
+    ]
+   }
+  },
+  {
+   "id": "03-quote",
+   "text": "President Trump stated upon arriving at Miami International Airport, \"And we're going to focus on peace as opposed to war.\", according to AP News and The Independent.",
+   "src": "AP News, The Independent",
+   "vis": {
+    "type": "quote",
+    "quote": "And we're going to focus on peace as opposed to war.",
+    "who": "Donald Trump, U.S. President",
+    "at": "peace"
+   }
+  },
+  {
+   "id": "04-list",
+   "text": "Absences include South African President Cyril Ramaphosa, barred by President Trump, and Ukrainian President Volodymyr Zelenskyy, who was not invited.",
+   "src": "apnews.com",
+   "vis": {
+    "type": "list",
+    "title": "Notable Absences",
+    "items": [
+     {
+      "label": "Cyril Ramaphosa barred",
+      "at": "Ramaphosa"
+     },
+     {
+      "label": "Volodymyr Zelenskyy not invited",
+      "at": "Zelenskyy"
+     }
+    ]
+   }
+  },
+  {
+   "id": "05-photo",
+   "text": "The summit continues through Tuesday with further discussions and one-on-one meetings between world leaders.",
+   "src": "cbc.ca",
+   "vis": {
+    "type": "photo",
+    "photo": "img-0.jpg",
+    "see": "Donald Trump",
+    "caption": "Summit continues Tuesday",
+    "at": "Tuesday",
+    "credit": "File photo: Shealeah Craighead, Public domain"
+   }
+  },
+  {
+   "id": "06-outro",
+   "text": "Will bilateral trade deals be finalized before Tuesday ends? Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "Will trade deals be finalized?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Shealeah Craighead, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Donald_Trump_official_portrait.jpg",
+   "title": "Donald Trump official portrait.jpg",
+   "q": "Donald Trump"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: Jud McCranie, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Mar-a-Lago,_Palm_Beach._FL,_US.jpg",
+   "title": "Mar-a-Lago, Palm Beach. FL, US.jpg",
+   "q": "Mar-a-Lago Palm Beach"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "Footage: The White House, 2026, Public domain",
+   "old": false,
+   "page": "https://commons.wikimedia.org/wiki/File:President_Trump_Gaggles_with_Press_at_a_Halloween_Party_at_Mar-a-Lago,_Oct._31,_2026.webm",
+   "title": "President Trump Gaggles with Press at a Halloween Party at Mar-a-Lago, Oct. 31, 2026.webm",
+   "q": "Mar-a-Lago"
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: Trump White House Archived, Take, Public domain",
+   "old": true,
+   "page": "https://commons.wikimedia.org/wiki/File:President_Donald_J._Trump_Departure_Ceremony.webm",
+   "title": "President Donald J. Trump Departure Ceremony.webm",
+   "q": "Donald Trump"
+  }
+ ],
+ "ms_voice": "en-US-BrianNeural",
+ "ms_rate": "+12%",
+ "ms_pitch": "+5Hz",
+ "ms_volume": "+8%",
+ "ms_punch": "soft"
+}
