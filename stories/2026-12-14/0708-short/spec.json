@@ -1,0 +1,156 @@
+{
+ "id": "0708-short",
+ "format": "short",
+ "style": "journalism",
+ "tone": "tragedy",
+ "comp": "studio",
+ "voice": "af_heart",
+ "date": "Dec 14, 2026",
+ "region": "Milwaukee",
+ "title": "Milwaukee Islamic Center Shooting Survivor Details Pain #shorts",
+ "story": "Milwaukee Islamic center shooting survivor felt ‘excruciating pain’ after being shot",
+ "sources": [
+  "washingtonpost.com: https://www.washingtonpost.com/nation/2026/12/13/milwaukee-islamic-center-shooting-survivor-felt-excruciating-pain-after-being-shot/",
+  "eastidahonews.com: https://www.eastidahonews.com/2026/12/community-grieving-after-gunman-kills-volunteer-security-guard-in-targeted-attack-on-milwaukee-mosque/",
+  "newsfromthestates.com: https://www.newsfromthestates.com/article/2-dead-after-milwaukee-mosque-attacked-gunman-tactical-gear",
+  "thv11.com: https://www.thv11.com/article/news/nation-world/milwaukee-mosque-urges-members-not-to-give-in-to-fear-as-it-opens-doors-a-day-after-deadly-attack/616-94670d89-3c4b-461c-9948-84b177679e2b",
+  "cnn.com: https://www.cnn.com/2026/12/12/us/milwaukee-mosque-shooter-white-supremacist-views",
+  "cbsnews.com: https://www.cbsnews.com/news/milwaukee-islamic-center-mourns-comes-together-fatal-targeted-shooting/"
+ ],
+ "image_queries": [
+  "Milwaukee skyline",
+  "Islamic Dawah Center Milwaukee"
+ ],
+ "footage_queries": [
+  "Milwaukee police department",
+  "Milwaukee street",
+  "police car flashing lights"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "A 19-year-old gunman livestreamed and opened fire at a Milwaukee Islamic center during Friday prayers, police say.",
+   "src": "The Washington Post, CNN, The Associated Press",
+   "vis": {
+    "type": "headline",
+    "kicker": "MILWAUKEE ATTACK",
+    "big": "Gunman Opens Fire | At Islamic Center",
+    "sub": "Friday afternoon prayers",
+    "subAt": "prayers",
+    "photo": "img-1.jpg",
+    "see": "Kaiden Fitterer",
+    "credit": "File photo: Michael Barera, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "01-number",
+   "text": "David Alston, a 21-year-old volunteer security guard, was killed after engaging the shooter, according to The Washington Post, The Associated Press, and FOX6.",
+   "src": "The Washington Post, The Associated Press, FOX6",
+   "vis": {
+    "type": "number",
+    "title": "Casualties",
+    "items": [
+     {
+      "value": "21",
+      "label": "years old guard",
+      "at": "21-year-old"
+     },
+     {
+      "value": "2",
+      "label": "people dead"
+     }
+    ]
+   }
+  },
+  {
+   "id": "02-quote",
+   "text": "Milwaukee Police Chief Jeffrey B. Norman stated that the suspect wounded a first victim before being shot by an armed witness.",
+   "src": "The Washington Post, FOX6",
+   "vis": {
+    "type": "quote",
+    "quote": "His actions were heroic and we're grateful as he prevented others from harm.",
+    "who": "Jeffrey B. Norman, Milwaukee Police Chief"
+   }
+  },
+  {
+   "id": "03-number",
+   "text": "Surviving victim Antonio McGee spent 6 hours at the hospital being treated for his gunshot wound.",
+   "src": "The Washington Post, FOX6",
+   "vis": {
+    "type": "number",
+    "title": "Hospital Treatment",
+    "items": [
+     {
+      "value": "6",
+      "label": "hours at hospital",
+      "at": "6"
+     },
+     {
+      "value": "40",
+      "label": "years old survivor"
+     }
+    ]
+   }
+  },
+  {
+   "id": "04-quote",
+   "text": "Antonio McGee described the aftermath, stating it felt like a burning sensation from the bullet.",
+   "src": "The Washington Post",
+   "vis": {
+    "type": "quote",
+    "quote": "Once the adrenaline went down, I was in excruciating pain.",
+    "who": "Antonio McGee, survivor"
+   }
+  },
+  {
+   "id": "05-photo",
+   "text": "Counterterrorism agents from the FBI and local agencies are actively investigating the gunman's background.",
+   "src": "CNN",
+   "vis": {
+    "type": "photo",
+    "photo": "img-0.jpg",
+    "caption": "FBI investigating background",
+    "at": "investigating",
+    "see": "Federal Bureau of Investigation",
+    "credit": "File photo: Tony Webster from Minneapolis, Minnesota, United States, CC BY-SA 2.0"
+   }
+  },
+  {
+   "id": "06-outro",
+   "text": "What steps should be taken to protect community centers? Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "What steps to protect community centers?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Tony Webster from Minneapolis, Minnesota, United States, CC BY-SA 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Federal_Bureau_of_Investigation_(FBI)_Minneapolis_Division_Field_Office_(48343597171).jpg",
+   "title": "Federal Bureau of Investigation (FBI) Minneapolis Division Field Office (48343597171).jpg",
+   "q": "Federal Bureau of Investigation"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: Michael Barera, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Milwaukee_March_2024_4_(Milwaukee_skyline_and_Milwaukee_River).jpg",
+   "title": "Milwaukee March 2024 4 (Milwaukee skyline and Milwaukee River).jpg",
+   "q": "Milwaukee skyline"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: FBI, Public domain",
+   "old": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Unabomber_Cabin_-_Federal_Bureau_of_Investigation_(1).webm",
+   "title": "Unabomber Cabin - Federal Bureau of Investigation (1).webm",
+   "q": "Federal Bureau of Investigation"
+  }
+ ],
+ "speed": 1.03
+}
