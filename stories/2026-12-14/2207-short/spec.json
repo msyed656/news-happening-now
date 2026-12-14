@@ -1,0 +1,131 @@
+{
+ "id": "2207-short",
+ "format": "short",
+ "style": "journalism",
+ "tone": "conflict",
+ "comp": "studio",
+ "voice": "ms:en-US-BrianNeural",
+ "date": "Dec 14, 2026",
+ "region": "Washington, D.C.",
+ "title": "Judge Dismisses DOJ Case Against James Comey #shorts",
+ "story": "Judge tosses another Trump administration effort to charge James Comey",
+ "sources": [
+  "cbsnews.com: https://www.cbsnews.com/news/judge-dismisses-doj-attempt-charge-james-comey/",
+  "democracydocket.com: https://www.democracydocket.com/news-alerts/judge-throws-out-trump-dojs-latest-attempt-to-prosecute-james-comey/",
+  "ft.com: https://www.ft.com/content/5d04c8ae-5ebe-4433-8257-1c1e774503b2?syn-25a6b1a6=1",
+  "alternet.org: https://www.alternet.org/uphill-battle/",
+  "cbc.ca: https://www.cbc.ca/news/world/james-comey-charges-thrown-out-classified-info-leak-9.7461339",
+  "nbcpalmsprings.com: https://www.nbcpalmsprings.com/ca-us-and-world/2026/12/14/judge-dismisses-charges-against-former-fbi-director-james-comey-over-alleged-information-leak"
+ ],
+ "image_queries": [
+  "James Comey",
+  "Donald Trump portrait"
+ ],
+ "footage_queries": [
+  "Washington DC federal court",
+  "Department of Justice building",
+  "U.S. Capitol building"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "A federal judge just dismissed the Department of Justice's third criminal attempt to charge former FBI Director James Comey.",
+   "src": "cbsnews.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "CASE DISMISSED",
+    "big": "Judge Throws Out | Comey Charges",
+    "sub": "Washington, D.C. federal court",
+    "subAt": "court",
+    "photo": "img-0.jpg",
+    "see": "James Comey",
+    "credit": "File photo: Federal Bureau of Investigation, Public domain"
+   }
+  },
+  {
+   "id": "01-quote",
+   "text": "U.S. District Judge Trevor McFadden ruled that prosecutors missed the legal deadline and statute of limitations to charge Comey.",
+   "src": "ft.com",
+   "vis": {
+    "type": "quote",
+    "quote": "The Court simply holds that the current information is a legal nullity.",
+    "who": "U.S. District Judge Trevor McFadden"
+   }
+  },
+  {
+   "id": "02-number",
+   "text": "The judge found that the government improperly used a criminal information instead of obtaining a grand jury indictment to freeze the 10-year statute of limitations.",
+   "src": "democracydocket.com",
+   "vis": {
+    "type": "number",
+    "title": "STATUTE OF LIMITATIONS",
+    "items": [
+     {
+      "value": "10",
+      "label": "years time span",
+      "at": "10-year"
+     }
+    ]
+   }
+  },
+  {
+   "id": "03-number",
+   "text": "The 28-page ruling called the Department of Justice legal strategy a Frankenstein's monster approach.",
+   "src": "nbcpalmsprings.com",
+   "vis": {
+    "type": "number",
+    "title": "COURT ORDER",
+    "items": [
+     {
+      "value": "28",
+      "label": "pages in ruling",
+      "at": "28-page"
+     }
+    ]
+   }
+  },
+  {
+   "id": "04-quote",
+   "text": "President Donald Trump told reporters, \"From what I understand, they'll refile it.\"",
+   "src": "cbsnews.com",
+   "vis": {
+    "type": "quote",
+    "quote": "From what I understand, they'll refile it.",
+    "who": "President Donald Trump",
+    "at": "refile"
+   }
+  },
+  {
+   "id": "05-outro",
+   "text": "Will prosecutors successfully refile charges against Comey? Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "Will prosecutors refile charges?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Federal Bureau of Investigation, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:James_Comey_official_portrait.jpg",
+   "title": "James Comey official portrait.jpg",
+   "q": "James Comey"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: Federal Bureau of Investigation, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:James_Comey_official_portrait_(3x4_cropped).jpg",
+   "title": "James Comey official portrait (3x4 cropped).jpg",
+   "q": "James Comey"
+  }
+ ],
+ "clips": [],
+ "ms_voice": "en-US-BrianNeural",
+ "ms_rate": "+12%",
+ "ms_pitch": "+5Hz",
+ "ms_volume": "+8%",
+ "ms_punch": "soft"
+}
