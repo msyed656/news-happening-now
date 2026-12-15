@@ -45,12 +45,12 @@ const recentRetries = (health.checks || []).filter((c) => now - Date.parse(c.at)
 const wantsRetry = problems.some((p) => p.fix === 'retry') || problems.some((p) => /late/.test(p.what) && !problems.some((q) => ['wait', 'human'].includes(q.fix)));
 if (wantsRetry && !running && recentRetries < 2) { sh('gh workflow run news.yml -f kind=short'); actions.push('re-ran the hourly Short'); }
 // The hourly chain itself can break (15 Dec: the step that queues the next run hit a network timeout). `running` above
-// is always true while the long-form chain waits, so check the Short directly: no Short uploaded for 2.5 h -> restart
+// is always true while the long-form chain waits, so check the Short directly: no Short uploaded for 1.5 h -> restart
 // the Short chain (a duplicate chain cancels itself through the concurrency group).
 const lastShort = last('short');
-if (!lastShort || now - Date.parse(lastShort.at) > 2.5 * H) {
+if (!lastShort || now - Date.parse(lastShort.at) > 1.5 * H) {
   const restarts = (health.checks || []).filter((c) => now - Date.parse(c.at) < 3 * H).flatMap((c) => c.actions || []).filter((a) => a.startsWith('restarted')).length;
-  if (restarts < 1) { sh('gh workflow run news.yml -f kind=short -f chain=yes'); actions.push('restarted the hourly Short chain'); }
+  if (restarts < 2) { sh('gh workflow run news.yml -f kind=short -f chain=yes'); actions.push('restarted the hourly Short chain'); }
 }
 // 5. record + one issue
 const ok = problems.length === 0;
