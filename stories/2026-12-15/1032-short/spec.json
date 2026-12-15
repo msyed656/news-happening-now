@@ -1,0 +1,158 @@
+{
+ "id": "1032-short",
+ "format": "short",
+ "style": "editorial",
+ "tone": "conflict",
+ "comp": "studio",
+ "voice": "ms:en-US-BrianNeural",
+ "date": "Dec 15, 2026",
+ "region": "Bogotá",
+ "title": "Colombia Severs Ties With Cuba and Nicaragua #shorts",
+ "story": "Colombia cuts ties with Cuba and Nicaragua, orders diplomats to leave",
+ "sources": [
+  "aljazeera.com: https://www.aljazeera.com/news/2026/12/15/colombia-cuts-ties-with-cuba-and-nicaragua-orders-diplomats-to-leave",
+  "turkiyetoday.com: https://www.turkiyetoday.com/world/colombia-cuts-diplomatic-ties-with-cuba-nicaragua-3234560",
+  "wtvbam.com: https://wtvbam.com/2026/12/14/colombia-announces-further-spending-cuts-to-tackle-widening-fiscal-deficit/",
+  "telesurenglish.net: https://www.telesurenglish.net/colombia-severs-ties-with-cuba-nicaragua/",
+  "myind.net: https://myind.net/Home/viewArticle/colombia-severs-ties-with-cuba-nicaragua-orders-diplomats-to-leave",
+  "intellinews.com: https://www.intellinews.com/colombia-breaks-diplomatic-ties-with-cuba-and-nicaragua/"
+ ],
+ "image_queries": [
+  "Bogotá skyline",
+  "Casa de Nariño Bogotá"
+ ],
+ "footage_queries": [
+  "Bogotá city view",
+  "Colombian flag",
+  "Havana street"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "Colombian President Abelardo de la Espriella just severed diplomatic relations with Cuba and Nicaragua.",
+   "src": "Al Jazeera",
+   "vis": {
+    "type": "headline",
+    "kicker": "COLOMBIA DIPLOMACY",
+    "big": "TIES CUT WITH | CUBA & NICARAGUA",
+    "sub": "President Abelardo de la Espriella acts",
+    "subAt": "Abelardo",
+    "photo": "img-0.jpg",
+    "see": "Abelardo de la Espriella",
+    "credit": "File photo: Abelardo de la Espriella, CC0"
+   }
+  },
+  {
+   "id": "01-number",
+   "text": "Diplomatic personnel from both countries are ordered to leave Colombia within 24 hours.",
+   "src": "Al Jazeera, Anadolu Ajansı",
+   "vis": {
+    "type": "number",
+    "title": "EXPULSION DEADLINE",
+    "items": [
+     {
+      "value": "24",
+      "label": "hours to leave",
+      "at": "24"
+     }
+    ]
+   }
+  },
+  {
+   "id": "02-quote",
+   "text": "President De La Espriella stated in a televised address that Colombia will not have any kind of relations with authoritarian regimes.",
+   "src": "MYind.net",
+   "vis": {
+    "type": "quote",
+    "quote": "Colombia will not have any kind of relations with authoritarian regimes.",
+    "who": "Abelardo de la Espriella, President of Colombia",
+    "at": "regimes"
+   }
+  },
+  {
+   "id": "03-list",
+   "text": "Officials say the decision is not against the peoples of Cuba and Nicaragua, but against the tyrants.",
+   "src": "Anadolu Ajansı",
+   "vis": {
+    "type": "list",
+    "title": "OFFICIAL STATED",
+    "items": [
+     {
+      "label": "Not against the peoples",
+      "at": "peoples"
+     },
+     {
+      "label": "Against the tyrants",
+      "at": "tyrants"
+     }
+    ]
+   }
+  },
+  {
+   "id": "04-photo",
+   "text": "Reports say Cuban Ambassador Carlos de Céspedes Piedra posted a defiant message on social media following the announcement.",
+   "src": "CiberCuba",
+   "vis": {
+    "type": "photo",
+    "photo": "img-1.jpg",
+    "see": "Carlos de Céspedes Piedra",
+    "caption": "Ambassador posts on X",
+    "at": "posted",
+    "credit": "File photo: EEIM, CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "05-headline",
+   "text": "It has not yet been confirmed whether the targeted diplomatic personnel have physically departed Colombian territory.",
+   "src": "CiberCuba",
+   "vis": {
+    "type": "headline",
+    "kicker": "STATUS UNCONFIRMED",
+    "big": "DEPARTURES NOT YET | CONFIRMED",
+    "sub": "Monitoring ongoing situation",
+    "subAt": "confirmed",
+    "photo": "img-2.jpg",
+    "credit": "File photo: EEIM, CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "06-outro",
+   "text": "Will other nations follow this decision? Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "Will other nations follow this decision?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Abelardo de la Espriella, CC0",
+   "page": "https://commons.wikimedia.org/wiki/File:Abelardo_de_la_Espriella_Candidato_presidencial_Colombia.jpg",
+   "title": "Abelardo de la Espriella Candidato presidencial Colombia.jpg",
+   "q": "Abelardo de la Espriella"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: EEIM, CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Skyline_de_Bogot%C3%A1_desde_El_Tunal.jpeg",
+   "title": "Skyline de Bogotá desde El Tunal.jpeg",
+   "q": "Bogotá skyline"
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: EEIM, CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Casa_de_Nari%C3%B1o_Bogot%C3%A1_abril_2017.jpg",
+   "title": "Casa de Nariño Bogotá abril 2017.jpg",
+   "q": "Casa de Nariño Bogotá"
+  }
+ ],
+ "clips": [],
+ "ms_voice": "en-US-BrianNeural",
+ "ms_rate": "+12%",
+ "ms_pitch": "+5Hz",
+ "ms_volume": "+8%",
+ "ms_punch": "soft"
+}
