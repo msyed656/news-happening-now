@@ -1,0 +1,127 @@
+{
+ "id": "1907-short",
+ "format": "short",
+ "style": "journalism",
+ "tone": "conflict",
+ "comp": "studio",
+ "voice": "af_heart",
+ "date": "Dec 15, 2026",
+ "region": "Miami",
+ "title": "G20 Summit Concludes in Florida #shorts",
+ "story": "Trump puts himself at the center of G20 in Miami",
+ "sources": [
+  "wfsu.org: https://news.wfsu.org/npr-news/2026-12-15/trump-puts-himself-at-the-center-of-g20-in-miami",
+  "beritajejaring.co.id: https://beritajejaring.co.id/en/trump-dominates-miami-g20-summit",
+  "theguardian.com: https://www.theguardian.com/us-news/2026/dec/15/trump-branded-g20-summit-miami-resorts",
+  "cbsnews.com: https://www.cbsnews.com/miami/news/trump-opens-g20-summit-in-south-florida-as-world-leaders-arrive-in-miami/",
+  "thehill.com: https://thehill.com/homenews/administration/6280443-watch-live-trump-hosts-g20-banquet-dinner-at-mar-a-lago/",
+  "scmp.com: https://www.scmp.com/news/us/diplomacy/article/3377918/g20-miami-summit-opens-xi-jinping-and-donald-trump-prepare-meet-again"
+ ],
+ "image_queries": [
+  "Trump National Doral Miami",
+  "Mar-a-Lago estate"
+ ],
+ "footage_queries": [
+  "Miami G20 summit",
+  "Donald Trump Florida",
+  "G20 world leaders"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "The G20 Leaders' Summit wrapped up in South Florida with Trump-branded merchandise and a golden statue greeting.",
+   "src": "wfsu.org",
+   "vis": {
+    "type": "headline",
+    "kicker": "G20 SUMMIT",
+    "big": "Trump Puts Self At Center | Of G20 In Miami",
+    "sub": "Summit concludes in Florida",
+    "subAt": "Summit",
+    "photo": "img-0.jpg",
+    "see": "Donald Trump",
+    "credit": "File photo: Presidential Press and Information Office, CC BY 4.0"
+   }
+  },
+  {
+   "id": "01-number",
+   "text": "Delegations from 34 economies attended the events hosted at Trump National Doral Miami and Mar-a-Lago.",
+   "src": "theguardian.com",
+   "vis": {
+    "type": "number",
+    "title": "Delegations Attending",
+    "items": [
+     {
+      "value": "34",
+      "label": "Delegations",
+      "at": "34"
+     }
+    ]
+   }
+  },
+  {
+   "id": "02-quote",
+   "text": "U.S. President Donald Trump stated upon arriving, \"We're going to focus on peace as opposed to war.\"",
+   "src": "cbsnews.com",
+   "vis": {
+    "type": "quote",
+    "quote": "We're going to focus on peace as opposed to war.",
+    "who": "Donald Trump, U.S. President",
+    "at": "peace"
+   }
+  },
+  {
+   "id": "03-quote",
+   "text": "European Union Commissioner Ursula von der Leyen challenged Vladimir Putin over the war in Ukraine, saying, \"You chose to start this war, so you can end it any day. Why not today?\"",
+   "src": "thehill.com",
+   "vis": {
+    "type": "quote",
+    "quote": "You chose to start this war, so you can end it any day. Why not today?",
+    "who": "Ursula von der Leyen, EU Commissioner",
+    "at": "challenged"
+   }
+  },
+  {
+   "id": "04-photo",
+   "text": "The fact sheet confirms Russian President Vladimir Putin participated via video conference after being invited by Trump.",
+   "src": "scmp.com",
+   "vis": {
+    "type": "photo",
+    "photo": "img-0.jpg",
+    "caption": "Putin participates via video",
+    "at": "Putin",
+    "see": "Vladimir Putin",
+    "credit": "File photo: Presidential Press and Information Office, CC BY 4.0"
+   }
+  },
+  {
+   "id": "05-outro",
+   "text": "President Trump held a closing afternoon press conference followed by a meeting with Chinese leader Xi Jinping. Will final trade outcomes be reached soon? Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "Will final trade outcomes be reached soon?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Presidential Press and Information Office, CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Vladimir_Putin_taking_the_Presidential_Oath,_7_May_2000.jpg",
+   "title": "Vladimir Putin taking the Presidential Oath, 7 May 2000.jpg",
+   "q": "Vladimir Putin"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: The Republican Accountability Project, 2020, CC BY 3.0",
+   "old": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Florida_Republican_knows_Donald_Trump_is_embarrassing_the_nation.webm",
+   "title": "Florida Republican knows Donald Trump is embarrassing the nation.webm",
+   "q": "Donald Trump Florida"
+  }
+ ],
+ "speed": 1.03
+}
