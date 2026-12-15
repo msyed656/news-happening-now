@@ -198,7 +198,7 @@ const SceneView: React.FC<{ tl: TL; sc: Scene; i: number; t: number; th: Theme; 
   const pal = th.pals[i % th.pals.length]; const V = VIEWS[sc.vis.type] || Headline; const push = 1 + clamp((t - sc.start) / Math.max(1, sc.dur)) * 0.03;
   return (<AbsoluteFill style={{ background: pal.bg, overflow: 'hidden' }}>
     {sc.vis.bg && <Sequence from={Math.max(0, Math.round(sc.start * 30))} layout="none"><OffthreadVideo src={staticFile(sc.vis.bg)} muted style={{ position: 'absolute', inset: 0, width: W, height: H, objectFit: 'cover', filter: th.photo.replace(/brightness\([^)]*\)/, ''), transform: `scale(${1.04 + (t - sc.start) * 0.006})` }} /></Sequence>}
-    {sc.vis.bg && <AbsoluteFill style={{ background: pal.bg, opacity: pal.dark ? 0.5 : 0.62 }} />}
+    {sc.vis.bg && <AbsoluteFill style={{ background: pal.bg, opacity: pal.dark ? 0.42 : 0.5 }} />}
     {tl.backdrop && !sc.vis.photo && !sc.vis.bg && sc.vis.type !== 'map' && <Img src={staticFile(tl.backdrop)} style={{ position: 'absolute', inset: -40, width: W + 80, height: H + 80, objectFit: 'cover', filter: `${th.photo} blur(7px)`, opacity: pal.dark ? 0.22 : 0.12, transform: `scale(${1.08 + (t % 30) * 0.004}) translateX(${Math.sin(t * 0.15) * 20}px)` }} />}
     <Motif th={th} t={t} W={W} H={H} pal={pal} />
     <AbsoluteFill style={{ transform: `scale(${push})` }}><V sc={sc} t={t} th={th} pal={pal} W={W} H={H} P={P} /></AbsoluteFill>
