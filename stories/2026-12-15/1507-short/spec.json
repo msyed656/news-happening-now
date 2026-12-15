@@ -1,0 +1,177 @@
+{
+ "id": "1507-short",
+ "format": "short",
+ "style": "journalism",
+ "tone": "conflict",
+ "comp": "studio",
+ "voice": "af_heart",
+ "date": "Dec 15, 2026",
+ "region": "Florida",
+ "title": "Trump and Xi Meet at G20 Amid Trade Truce Expiry #shorts",
+ "story": "Trump, Xi take centre stage at G20 as trade truce nears expiry",
+ "sources": [
+  "internazionale.it: https://www.internazionale.it/ultime-notizie-reuters/2026/12/15/trump-xi-take-centre-stage-at-g20-as-trade-truce-nears-expiry",
+  "aaj.tv: https://english.aaj.tv/news/330484963/trump-xi-take-centre-stage-at-g20-as-trade-truce-nears-expiry",
+  "astroawani.com: https://international.astroawani.com/business-news/xi-trump-split-tariffs-ahead-trade-talks-g20-summit",
+  "scmp.com: https://www.scmp.com/news/us/article/3377911/xi-jinping-lands-miami-g20-fourth-trump-meeting-takes-centre-stage",
+  "newscord.org: https://newscord.org/article/trump-to-host-xi-for-g20-dinner-as-china-trade-truce-extension-remains-unconfirm--Story_20261215_TrumpXitakecentrestad2f06dce",
+  "jpost.com: https://www.jpost.com/international/article-918242"
+ ],
+ "image_queries": [
+  "Donald Trump official portrait",
+  "Xi Jinping official portrait"
+ ],
+ "footage_queries": [
+  "G20 summit venue",
+  "Florida press conference",
+  "White House meeting"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "Trump and Xi just held their fourth meeting of the year in Florida for high-stakes trade talks.",
+   "src": "reuters.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "G20 SUMMIT",
+    "big": "TRUMP & XI | MEET IN FLORIDA",
+    "sub": "Fourth encounter this year",
+    "subAt": "fourth",
+    "photo": "img-1.jpg",
+    "see": "Donald Trump",
+    "credit": "File photo: Daniel Torok, Public domain"
+   }
+  },
+  {
+   "id": "01-number",
+   "text": "The current trade truce between the two nations faces an expiry deadline on January 10.",
+   "src": "reuters.com",
+   "vis": {
+    "type": "number",
+    "title": "TRUCE DEADLINE",
+    "items": [
+     {
+      "value": "January 10",
+      "label": "Trade truce expiry",
+      "at": "January"
+     }
+    ]
+   }
+  },
+  {
+   "id": "02-quote",
+   "text": "Chinese President Xi Jinping stated that the way to address trade imbalances was through greater cooperation, not new restrictions.",
+   "src": "astroawani.com",
+   "vis": {
+    "type": "quote",
+    "quote": "The way to address trade imbalances was through greater cooperation, not new restrictions",
+    "who": "Xi Jinping, Chinese President",
+    "at": "cooperation"
+   }
+  },
+  {
+   "id": "03-headline",
+   "text": "U.S. President Donald Trump defended tariffs as a driver of investment and growth.",
+   "src": "astroawani.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "U.S. POLICY",
+    "big": "TARIFFS DEFENDED | AS GROWTH DRIVER",
+    "sub": "Donald Trump position",
+    "subAt": "tariffs",
+    "photo": "img-0.jpg",
+    "see": "Donald Trump",
+    "credit": "File photo: Shealeah Craighead, Public domain"
+   }
+  },
+  {
+   "id": "04-versus",
+   "text": "Josh Lipsky of the Atlantic Council think tank noted that uncertainty around returning to peak tariff levels would shock markets.",
+   "src": "reuters.com",
+   "vis": {
+    "type": "versus",
+    "left": {
+     "label": "China",
+     "value": "Greater cooperation",
+     "at": "markets"
+    },
+    "right": {
+     "label": "U.S.",
+     "value": "Tariffs drive growth",
+     "at": "markets"
+    }
+   }
+  },
+  {
+   "id": "05-list",
+   "text": "News outlets note that while Trump predicted an extension, Trump stopped short of explicitly confirming whether Beijing had formally agreed to extend the trade truce.",
+   "src": "scmp.com",
+   "vis": {
+    "type": "list",
+    "title": "STATUS",
+    "items": [
+     {
+      "label": "Trump predicted extension",
+      "at": "extension"
+     },
+     {
+      "label": "Beijing confirmation pending"
+     }
+    ]
+   }
+  },
+  {
+   "id": "06-outro",
+   "text": "Will they extend the trade truce before time runs out? Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "Will the trade truce be extended?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Shealeah Craighead, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Donald_Trump_official_portrait.jpg",
+   "title": "Donald Trump official portrait.jpg",
+   "q": "Donald Trump"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: Daniel Torok, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:President-Donald-Trump-Official-Presidential-Portrait.png",
+   "title": "President-Donald-Trump-Official-Presidential-Portrait.png",
+   "q": "Donald Trump official portrait"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: Trump White House Archived, Take, Public domain",
+   "old": true,
+   "page": "https://commons.wikimedia.org/wiki/File:President_Donald_J._Trump_Departure_Ceremony.webm",
+   "title": "President Donald J. Trump Departure Ceremony.webm",
+   "q": "Donald Trump"
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: The White House, 2025, Public domain",
+   "old": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Donald_Trump_signs_executive_orders_on_January_30,_2025.webm",
+   "title": "Donald Trump signs executive orders on January 30, 2025.webm",
+   "q": "Donald Trump"
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "FILE FOOTAGE: The Trump White House, 2025, Public domain",
+   "old": true,
+   "page": "https://commons.wikimedia.org/wiki/File:First_Lady_Melania_Trump_Hosts_a_Meeting_of_the_White_House_Task_Force_on_AI_Education.webm",
+   "title": "First Lady Melania Trump Hosts a Meeting of the White House Task Force on AI Education.webm",
+   "q": "White House meeting"
+  }
+ ],
+ "speed": 1.03
+}
