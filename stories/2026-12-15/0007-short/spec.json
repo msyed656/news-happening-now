@@ -1,0 +1,146 @@
+{
+ "id": "0007-short",
+ "format": "short",
+ "style": "journalism",
+ "tone": "conflict",
+ "comp": "studio",
+ "voice": "ms:en-US-BrianNeural",
+ "date": "Dec 15, 2026",
+ "region": "Florida",
+ "title": "G20 Summit Hosted at Florida Golf Club #shorts",
+ "story": "Gold, golf and a grilling for Putin: Takeaways from Trump's G20 summit in Florida",
+ "sources": [
+  "tradingview.com: https://www.tradingview.com/news/reuters.com,2026:newsml_L6N47P11Q:0-gold-golf-and-a-grilling-for-putin-takeaways-from-trump-s-g20-summit-in-florida/",
+  "kelo.com: https://kelo.com/2026/12/14/trump-gathers-world-leaders-in-south-florida-for-g20-summit/",
+  "hindustantimes.com: https://www.hindustantimes.com/world-news/us-news/donald-trump-appears-to-fall-asleep-at-g20-summit-round-table-with-world-leaders-watch-101797278679254.html",
+  "wmbdradio.com: https://wmbdradio.com/2026/12/14/trump-says-turkey-wants-to-buy-large-number-of-f-35s-talks-ongoing/",
+  "whbl.com: https://whbl.com/2026/12/14/saudi-arabia-expected-to-host-g20-summit-in-2030-sources-say/",
+  "wtvbam.com: https://wtvbam.com/2026/12/14/trump-invites-tech-ceos-to-g20-dinner-but-jensen-huang-will-not-attend-source-says/"
+ ],
+ "image_queries": [
+  "Trump National Doral Miami",
+  "G20 summit meeting"
+ ],
+ "footage_queries": [
+  "G20 summit leaders",
+  "Donald Trump speech",
+  "Florida golf club"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "World leaders gathered at a golf club in Doral, Florida, for the G20 summit on Monday.",
+   "src": "tradingview.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "G20 SUMMIT",
+    "big": "Leaders Meet | In Florida",
+    "sub": "Doral gathering",
+    "subAt": "summit",
+    "photo": "img-0.jpg",
+    "see": "Trump National Doral Miami",
+    "credit": "File photo: Håkan Dahlström from Malmö, Sweden, CC BY 2.0"
+   }
+  },
+  {
+   "id": "01-versus",
+   "text": "President Trump stated that Turkey made a deal to get rid of its Russian S-400 missile defense systems.",
+   "src": "kelo.com",
+   "vis": {
+    "type": "versus",
+    "left": {
+     "label": "Trump",
+     "value": "Turkey made deal",
+     "at": "stated"
+    },
+    "right": {
+     "label": "Turkey",
+     "value": "Pending comment",
+     "at": "Turkey"
+    }
+   }
+  },
+  {
+   "id": "02-headline",
+   "text": "According to sources, Saudi Crown Prince Mohammed bin Salman attended via videolink due to escalating cross-border attacks involving Yemen's Houthi movement.",
+   "src": "Reuters and partner wire networks",
+   "vis": {
+    "type": "headline",
+    "kicker": "SAUDI ARABIA",
+    "big": "Prince Attends | Via Videolink",
+    "sub": "Remote participation",
+    "subAt": "videolink",
+    "photo": "clip-0.mp4",
+    "see": "Mohammed bin Salman",
+    "credit": "FILE FOOTAGE: Philippine Government - Radio Television Malacañang, 2022, Public domain"
+   }
+  },
+  {
+   "id": "03-headline",
+   "text": "Tensions over Russia and Ukraine surfaced quickly as European allies condemned an address by Russian officials.",
+   "src": "wmbdradio.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "UKRAINE TENSIONS",
+    "big": "Address Draws | Condemnation",
+    "sub": "European allies respond",
+    "subAt": "condemned",
+    "photo": "img-0.jpg",
+    "see": "European Union flag",
+    "credit": "File photo: Håkan Dahlström from Malmö, Sweden, CC BY 2.0"
+   }
+  },
+  {
+   "id": "04-list",
+   "text": "Trump also announced a new trade deal with India and invited tech executives like Elon Musk to dinner.",
+   "src": "whbl.com",
+   "vis": {
+    "type": "list",
+    "title": "Summit Updates",
+    "items": [
+     {
+      "label": "Trade deal with India",
+      "at": "deal"
+     },
+     {
+      "label": "Tech CEOs invited"
+     }
+    ]
+   }
+  },
+  {
+   "id": "05-outro",
+   "text": "Will leaders finalize the consensus communique? Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "Will leaders finalize the communique?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Håkan Dahlström from Malmö, Sweden, CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:European_Union_Flag_(4768764591).jpg",
+   "title": "European Union Flag (4768764591).jpg",
+   "q": "European Union flag"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: Philippine Government - Radio Television Malacañang, 2022, Public domain",
+   "old": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Bilateral_Meeting_between_the_Crown_Prince_Mohammed_bin_Salman,_Prime_Minister_of_Saudi_Arabia_and_President_Bongbong_Marcos_of_the_Philippines_-_18_November_2022.webm",
+   "title": "Bilateral Meeting between the Crown Prince Mohammed bin Salman, Prime Minister of Saudi Arabia and President Bongbong Marcos of the Philippines - 18 November 2022.webm",
+   "q": "Mohammed bin Salman"
+  }
+ ],
+ "ms_voice": "en-US-BrianNeural",
+ "ms_rate": "+12%",
+ "ms_pitch": "+5Hz",
+ "ms_volume": "+8%",
+ "ms_punch": "soft"
+}

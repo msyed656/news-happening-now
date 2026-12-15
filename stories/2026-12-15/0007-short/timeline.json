@@ -1,0 +1,845 @@
+{
+ "fps": 30,
+ "total": 37.123,
+ "width": 1080,
+ "height": 1920,
+ "style": "journalism",
+ "tone": "conflict",
+ "backdrop": "img-0.jpg",
+ "scenes": [
+  {
+   "id": "00-headline",
+   "start": 0,
+   "voStart": 0.55,
+   "dur": 6.303,
+   "text": "World leaders gathered at a golf club in Doral, Florida, for the G20 summit on Monday.",
+   "src": "tradingview.com",
+   "file": "stories/2026-12-15/0007-short/vo/scene-0.wav",
+   "sentences": [
+    {
+     "text": "World leaders gathered at a golf club in Doral, Florida, for the G20 summit on Monday.",
+     "start": 0.55,
+     "end": 6.083
+    }
+   ],
+   "words": [
+    {
+     "w": "World",
+     "k": "world",
+     "start": 0.55,
+     "end": 0.936
+    },
+    {
+     "w": "leaders",
+     "k": "leaders",
+     "start": 0.936,
+     "end": 1.451
+    },
+    {
+     "w": "gathered",
+     "k": "gathered",
+     "start": 1.451,
+     "end": 2.03
+    },
+    {
+     "w": "at",
+     "k": "at",
+     "start": 2.03,
+     "end": 2.223
+    },
+    {
+     "w": "a",
+     "k": "a",
+     "start": 2.223,
+     "end": 2.351
+    },
+    {
+     "w": "golf",
+     "k": "golf",
+     "start": 2.351,
+     "end": 2.673
+    },
+    {
+     "w": "club",
+     "k": "club",
+     "start": 2.673,
+     "end": 2.995
+    },
+    {
+     "w": "in",
+     "k": "in",
+     "start": 2.995,
+     "end": 3.188
+    },
+    {
+     "w": "Doral,",
+     "k": "doral",
+     "start": 3.188,
+     "end": 3.638
+    },
+    {
+     "w": "Florida,",
+     "k": "florida",
+     "start": 3.638,
+     "end": 4.217
+    },
+    {
+     "w": "for",
+     "k": "for",
+     "start": 4.217,
+     "end": 4.475
+    },
+    {
+     "w": "the",
+     "k": "the",
+     "start": 4.475,
+     "end": 4.732
+    },
+    {
+     "w": "G20",
+     "k": "g20",
+     "start": 4.732,
+     "end": 4.989
+    },
+    {
+     "w": "summit",
+     "k": "summit",
+     "start": 4.989,
+     "end": 5.44
+    },
+    {
+     "w": "on",
+     "k": "on",
+     "start": 5.44,
+     "end": 5.633
+    },
+    {
+     "w": "Monday.",
+     "k": "monday",
+     "start": 5.633,
+     "end": 6.083
+    }
+   ],
+   "vis": {
+    "type": "headline",
+    "kicker": "G20 SUMMIT",
+    "big": "Leaders Meet | In Florida",
+    "sub": "Doral gathering",
+    "subAt": "summit",
+    "photo": "img-0.jpg",
+    "see": "Trump National Doral Miami",
+    "credit": "File photo: Håkan Dahlström from Malmö, Sweden, CC BY 2.0"
+   }
+  },
+  {
+   "id": "01-versus",
+   "start": 6.303,
+   "voStart": 6.403,
+   "dur": 5.491,
+   "text": "President Trump stated that Turkey made a deal to get rid of its Russian S-400 missile defense systems.",
+   "src": "kelo.com",
+   "file": "stories/2026-12-15/0007-short/vo/scene-1.wav",
+   "sentences": [
+    {
+     "text": "President Trump stated that Turkey made a deal to get rid of its Russian S-400 missile defense systems.",
+     "start": 6.403,
+     "end": 11.574
+    }
+   ],
+   "words": [
+    {
+     "w": "President",
+     "k": "president",
+     "start": 6.403,
+     "end": 6.905
+    },
+    {
+     "w": "Trump",
+     "k": "trump",
+     "start": 6.905,
+     "end": 7.206
+    },
+    {
+     "w": "stated",
+     "k": "stated",
+     "start": 7.206,
+     "end": 7.558
+    },
+    {
+     "w": "that",
+     "k": "that",
+     "start": 7.558,
+     "end": 7.809
+    },
+    {
+     "w": "Turkey",
+     "k": "turkey",
+     "start": 7.809,
+     "end": 8.16
+    },
+    {
+     "w": "made",
+     "k": "made",
+     "start": 8.16,
+     "end": 8.411
+    },
+    {
+     "w": "a",
+     "k": "a",
+     "start": 8.411,
+     "end": 8.512
+    },
+    {
+     "w": "deal",
+     "k": "deal",
+     "start": 8.512,
+     "end": 8.763
+    },
+    {
+     "w": "to",
+     "k": "to",
+     "start": 8.763,
+     "end": 8.913
+    },
+    {
+     "w": "get",
+     "k": "get",
+     "start": 8.913,
+     "end": 9.114
+    },
+    {
+     "w": "rid",
+     "k": "rid",
+     "start": 9.114,
+     "end": 9.315
+    },
+    {
+     "w": "of",
+     "k": "of",
+     "start": 9.315,
+     "end": 9.465
+    },
+    {
+     "w": "its",
+     "k": "its",
+     "start": 9.465,
+     "end": 9.666
+    },
+    {
+     "w": "Russian",
+     "k": "russian",
+     "start": 9.666,
+     "end": 10.068
+    },
+    {
+     "w": "S-400",
+     "k": "s400",
+     "start": 10.068,
+     "end": 10.369
+    },
+    {
+     "w": "missile",
+     "k": "missile",
+     "start": 10.369,
+     "end": 10.771
+    },
+    {
+     "w": "defense",
+     "k": "defense",
+     "start": 10.771,
+     "end": 11.172
+    },
+    {
+     "w": "systems.",
+     "k": "systems",
+     "start": 11.172,
+     "end": 11.574
+    }
+   ],
+   "vis": {
+    "type": "versus",
+    "left": {
+     "label": "Trump",
+     "value": "Turkey made deal",
+     "at": "stated"
+    },
+    "right": {
+     "label": "Turkey",
+     "value": "Pending comment",
+     "at": "Turkey"
+    }
+   }
+  },
+  {
+   "id": "02-headline",
+   "start": 11.794,
+   "voStart": 11.894,
+   "dur": 8.53,
+   "text": "According to sources, Saudi Crown Prince Mohammed bin Salman attended via videolink due to escalating cross-border attacks involving Yemen's Houthi movement.",
+   "src": "Reuters and partner wire networks",
+   "file": "stories/2026-12-15/0007-short/vo/scene-2.wav",
+   "sentences": [
+    {
+     "text": "According to sources, Saudi Crown Prince Mohammed bin Salman attended via videolink due to escalating cross-border attacks involving Yemen's Houthi movement.",
+     "start": 11.894,
+     "end": 20.104
+    }
+   ],
+   "words": [
+    {
+     "w": "According",
+     "k": "according",
+     "start": 11.894,
+     "end": 12.417
+    },
+    {
+     "w": "to",
+     "k": "to",
+     "start": 12.417,
+     "end": 12.574
+    },
+    {
+     "w": "sources,",
+     "k": "sources",
+     "start": 12.574,
+     "end": 13.044
+    },
+    {
+     "w": "Saudi",
+     "k": "saudi",
+     "start": 13.044,
+     "end": 13.358
+    },
+    {
+     "w": "Crown",
+     "k": "crown",
+     "start": 13.358,
+     "end": 13.672
+    },
+    {
+     "w": "Prince",
+     "k": "prince",
+     "start": 13.672,
+     "end": 14.038
+    },
+    {
+     "w": "Mohammed",
+     "k": "mohammed",
+     "start": 14.038,
+     "end": 14.509
+    },
+    {
+     "w": "bin",
+     "k": "bin",
+     "start": 14.509,
+     "end": 14.718
+    },
+    {
+     "w": "Salman",
+     "k": "salman",
+     "start": 14.718,
+     "end": 15.084
+    },
+    {
+     "w": "attended",
+     "k": "attended",
+     "start": 15.084,
+     "end": 15.555
+    },
+    {
+     "w": "via",
+     "k": "via",
+     "start": 15.555,
+     "end": 15.764
+    },
+    {
+     "w": "videolink",
+     "k": "videolink",
+     "start": 15.764,
+     "end": 16.287
+    },
+    {
+     "w": "due",
+     "k": "due",
+     "start": 16.287,
+     "end": 16.496
+    },
+    {
+     "w": "to",
+     "k": "to",
+     "start": 16.496,
+     "end": 16.653
+    },
+    {
+     "w": "escalating",
+     "k": "escalating",
+     "start": 16.653,
+     "end": 17.228
+    },
+    {
+     "w": "cross-border",
+     "k": "crossborder",
+     "start": 17.228,
+     "end": 17.908
+    },
+    {
+     "w": "attacks",
+     "k": "attacks",
+     "start": 17.908,
+     "end": 18.326
+    },
+    {
+     "w": "involving",
+     "k": "involving",
+     "start": 18.326,
+     "end": 18.849
+    },
+    {
+     "w": "Yemen's",
+     "k": "yemens",
+     "start": 18.849,
+     "end": 19.267
+    },
+    {
+     "w": "Houthi",
+     "k": "houthi",
+     "start": 19.267,
+     "end": 19.633
+    },
+    {
+     "w": "movement.",
+     "k": "movement",
+     "start": 19.633,
+     "end": 20.104
+    }
+   ],
+   "vis": {
+    "type": "headline",
+    "kicker": "SAUDI ARABIA",
+    "big": "Prince Attends | Via Videolink",
+    "sub": "Remote participation",
+    "subAt": "videolink",
+    "photo": "clip-0.mp4",
+    "see": "Mohammed bin Salman",
+    "credit": "FILE FOOTAGE: Philippine Government - Radio Television Malacañang, 2022, Public domain"
+   }
+  },
+  {
+   "id": "03-headline",
+   "start": 20.324,
+   "voStart": 20.424,
+   "dur": 5.906,
+   "text": "Tensions over Russia and Ukraine surfaced quickly as European allies condemned an address by Russian officials.",
+   "src": "wmbdradio.com",
+   "file": "stories/2026-12-15/0007-short/vo/scene-3.wav",
+   "sentences": [
+    {
+     "text": "Tensions over Russia and Ukraine surfaced quickly as European allies condemned an address by Russian officials.",
+     "start": 20.424,
+     "end": 26.01
+    }
+   ],
+   "words": [
+    {
+     "w": "Tensions",
+     "k": "tensions",
+     "start": 20.424,
+     "end": 20.877
+    },
+    {
+     "w": "over",
+     "k": "over",
+     "start": 20.877,
+     "end": 21.129
+    },
+    {
+     "w": "Russia",
+     "k": "russia",
+     "start": 21.129,
+     "end": 21.481
+    },
+    {
+     "w": "and",
+     "k": "and",
+     "start": 21.481,
+     "end": 21.682
+    },
+    {
+     "w": "Ukraine",
+     "k": "ukraine",
+     "start": 21.682,
+     "end": 22.085
+    },
+    {
+     "w": "surfaced",
+     "k": "surfaced",
+     "start": 22.085,
+     "end": 22.538
+    },
+    {
+     "w": "quickly",
+     "k": "quickly",
+     "start": 22.538,
+     "end": 22.94
+    },
+    {
+     "w": "as",
+     "k": "as",
+     "start": 22.94,
+     "end": 23.091
+    },
+    {
+     "w": "European",
+     "k": "european",
+     "start": 23.091,
+     "end": 23.544
+    },
+    {
+     "w": "allies",
+     "k": "allies",
+     "start": 23.544,
+     "end": 23.896
+    },
+    {
+     "w": "condemned",
+     "k": "condemned",
+     "start": 23.896,
+     "end": 24.4
+    },
+    {
+     "w": "an",
+     "k": "an",
+     "start": 24.4,
+     "end": 24.551
+    },
+    {
+     "w": "address",
+     "k": "address",
+     "start": 24.551,
+     "end": 24.953
+    },
+    {
+     "w": "by",
+     "k": "by",
+     "start": 24.953,
+     "end": 25.104
+    },
+    {
+     "w": "Russian",
+     "k": "russian",
+     "start": 25.104,
+     "end": 25.507
+    },
+    {
+     "w": "officials.",
+     "k": "officials",
+     "start": 25.507,
+     "end": 26.01
+    }
+   ],
+   "vis": {
+    "type": "headline",
+    "kicker": "UKRAINE TENSIONS",
+    "big": "Address Draws | Condemnation",
+    "sub": "European allies respond",
+    "subAt": "condemned",
+    "photo": "img-0.jpg",
+    "see": "European Union flag",
+    "credit": "File photo: Håkan Dahlström from Malmö, Sweden, CC BY 2.0"
+   }
+  },
+  {
+   "id": "04-list",
+   "start": 26.23,
+   "voStart": 26.33,
+   "dur": 5.22,
+   "text": "Trump also announced a new trade deal with India and invited tech executives like Elon Musk to dinner.",
+   "src": "whbl.com",
+   "file": "stories/2026-12-15/0007-short/vo/scene-4.wav",
+   "sentences": [
+    {
+     "text": "Trump also announced a new trade deal with India and invited tech executives like Elon Musk to dinner.",
+     "start": 26.33,
+     "end": 31.23
+    }
+   ],
+   "words": [
+    {
+     "w": "Trump",
+     "k": "trump",
+     "start": 26.33,
+     "end": 26.618
+    },
+    {
+     "w": "also",
+     "k": "also",
+     "start": 26.618,
+     "end": 26.858
+    },
+    {
+     "w": "announced",
+     "k": "announced",
+     "start": 26.858,
+     "end": 27.339
+    },
+    {
+     "w": "a",
+     "k": "a",
+     "start": 27.339,
+     "end": 27.435
+    },
+    {
+     "w": "new",
+     "k": "new",
+     "start": 27.435,
+     "end": 27.627
+    },
+    {
+     "w": "trade",
+     "k": "trade",
+     "start": 27.627,
+     "end": 27.915
+    },
+    {
+     "w": "deal",
+     "k": "deal",
+     "start": 27.915,
+     "end": 28.155
+    },
+    {
+     "w": "with",
+     "k": "with",
+     "start": 28.155,
+     "end": 28.396
+    },
+    {
+     "w": "India",
+     "k": "india",
+     "start": 28.396,
+     "end": 28.684
+    },
+    {
+     "w": "and",
+     "k": "and",
+     "start": 28.684,
+     "end": 28.876
+    },
+    {
+     "w": "invited",
+     "k": "invited",
+     "start": 28.876,
+     "end": 29.26
+    },
+    {
+     "w": "tech",
+     "k": "tech",
+     "start": 29.26,
+     "end": 29.501
+    },
+    {
+     "w": "executives",
+     "k": "executives",
+     "start": 29.501,
+     "end": 30.029
+    },
+    {
+     "w": "like",
+     "k": "like",
+     "start": 30.029,
+     "end": 30.269
+    },
+    {
+     "w": "Elon",
+     "k": "elon",
+     "start": 30.269,
+     "end": 30.509
+    },
+    {
+     "w": "Musk",
+     "k": "musk",
+     "start": 30.509,
+     "end": 30.75
+    },
+    {
+     "w": "to",
+     "k": "to",
+     "start": 30.75,
+     "end": 30.894
+    },
+    {
+     "w": "dinner.",
+     "k": "dinner",
+     "start": 30.894,
+     "end": 31.23
+    }
+   ],
+   "vis": {
+    "type": "list",
+    "title": "Summit Updates",
+    "items": [
+     {
+      "label": "Trade deal with India",
+      "at": "deal"
+     },
+     {
+      "label": "Tech CEOs invited"
+     }
+    ]
+   }
+  },
+  {
+   "id": "05-outro",
+   "start": 31.45,
+   "voStart": 31.55,
+   "dur": 5.673,
+   "text": "Will leaders finalize the consensus communique? Follow for news every hour.",
+   "src": "",
+   "file": "stories/2026-12-15/0007-short/vo/scene-5.wav",
+   "sentences": [
+    {
+     "text": "Will leaders finalize the consensus communique? Follow for news every hour.",
+     "start": 31.55,
+     "end": 36.023
+    }
+   ],
+   "words": [
+    {
+     "w": "Will",
+     "k": "will",
+     "start": 31.55,
+     "end": 31.848
+    },
+    {
+     "w": "leaders",
+     "k": "leaders",
+     "start": 31.848,
+     "end": 32.325
+    },
+    {
+     "w": "finalize",
+     "k": "finalize",
+     "start": 32.325,
+     "end": 32.862
+    },
+    {
+     "w": "the",
+     "k": "the",
+     "start": 32.862,
+     "end": 33.101
+    },
+    {
+     "w": "consensus",
+     "k": "consensus",
+     "start": 33.101,
+     "end": 33.697
+    },
+    {
+     "w": "communique?",
+     "k": "communique",
+     "start": 33.697,
+     "end": 34.413
+    },
+    {
+     "w": "Follow",
+     "k": "follow",
+     "start": 34.413,
+     "end": 34.83
+    },
+    {
+     "w": "for",
+     "k": "for",
+     "start": 34.83,
+     "end": 35.069
+    },
+    {
+     "w": "news",
+     "k": "news",
+     "start": 35.069,
+     "end": 35.367
+    },
+    {
+     "w": "every",
+     "k": "every",
+     "start": 35.367,
+     "end": 35.725
+    },
+    {
+     "w": "hour.",
+     "k": "hour",
+     "start": 35.725,
+     "end": 36.023
+    }
+   ],
+   "vis": {
+    "type": "outro",
+    "q": "Will leaders finalize the communique?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "cues": {
+  "boom": {
+   "t": 0,
+   "sfx": "boom"
+  },
+  "01-versus.in": {
+   "t": 6.303,
+   "sfx": "whoosh"
+  },
+  "01-versus.l": {
+   "t": 7.206,
+   "sfx": "stamp"
+  },
+  "01-versus.r": {
+   "t": 7.809,
+   "sfx": "stamp"
+  },
+  "02-headline.in": {
+   "t": 11.794,
+   "sfx": "whoosh"
+  },
+  "02-headline.big": {
+   "t": 11.844,
+   "sfx": "thud"
+  },
+  "03-headline.in": {
+   "t": 20.324,
+   "sfx": "whoosh"
+  },
+  "03-headline.big": {
+   "t": 20.374,
+   "sfx": "thud"
+  },
+  "04-list.in": {
+   "t": 26.23,
+   "sfx": "whoosh"
+  },
+  "04-list.i0": {
+   "t": 27.915,
+   "sfx": "pop"
+  },
+  "05-outro.in": {
+   "t": 31.45,
+   "sfx": "whoosh"
+  },
+  "05-outro.q": {
+   "t": 31.55,
+   "sfx": "stamp"
+  },
+  "05-outro.cta": {
+   "t": 31.55,
+   "sfx": "pop"
+  }
+ },
+ "sources": [
+  "tradingview.com: https://www.tradingview.com/news/reuters.com,2026:newsml_L6N47P11Q:0-gold-golf-and-a-grilling-for-putin-takeaways-from-trump-s-g20-summit-in-florida/",
+  "kelo.com: https://kelo.com/2026/12/14/trump-gathers-world-leaders-in-south-florida-for-g20-summit/",
+  "hindustantimes.com: https://www.hindustantimes.com/world-news/us-news/donald-trump-appears-to-fall-asleep-at-g20-summit-round-table-with-world-leaders-watch-101797278679254.html",
+  "wmbdradio.com: https://wmbdradio.com/2026/12/14/trump-says-turkey-wants-to-buy-large-number-of-f-35s-talks-ongoing/",
+  "whbl.com: https://whbl.com/2026/12/14/saudi-arabia-expected-to-host-g20-summit-in-2030-sources-say/",
+  "wtvbam.com: https://wtvbam.com/2026/12/14/trump-invites-tech-ceos-to-g20-dinner-but-jensen-huang-will-not-attend-source-says/"
+ ],
+ "date": "Dec 15, 2026",
+ "region": "Florida",
+ "tension": "03-headline"
+}
