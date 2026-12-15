@@ -1,0 +1,211 @@
+{
+ "id": "2207-short",
+ "format": "short",
+ "style": "editorial",
+ "tone": "tragedy",
+ "comp": "studio",
+ "voice": "ms:en-US-BrianNeural",
+ "date": "Dec 15, 2026",
+ "region": "Minneapolis",
+ "title": "Federal Agent Charged with Murder of Alex Pretti #shorts",
+ "story": "Minnesota prosecutors charge federal agent with murder of Alex Pretti",
+ "sources": [
+  "axios.com: https://www.axios.com/local/twin-cities/2026/12/15/alex-pretti-federal-agent-shooting-charges-metro-surge",
+  "startribune.com: https://www.startribune.com/pretti-murder-charges/601945185",
+  "cbc.ca: https://www.cbc.ca/news/world/federal-officer-charged-death-alex-pretti-9.7462754",
+  "theguardian.com: https://www.theguardian.com/us-news/2026/dec/15/alex-pretti-jesus-ochoa-charge-murder",
+  "washingtonpost.com: https://www.washingtonpost.com/immigration/2026/12/15/border-patrol-agent-charged-with-second-degree-murder-alex-pretti-shooting/",
+  "pbs.org: https://www.pbs.org/newshour/nation/immigration-officer-charged-with-murder-in-shooting-death-of-alex-pretti-in-minneapolis"
+ ],
+ "image_queries": [
+  "Nicollet Avenue Minneapolis",
+  "Minneapolis skyline"
+ ],
+ "footage_queries": [
+  "Nicollet Avenue Minneapolis",
+  "Minneapolis street",
+  "police car Minneapolis",
+  "protest Minneapolis",
+  "CBP agent",
+  "courtroom Minnesota"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "Minnesota prosecutors charged a federal immigration agent with murder in the fatal shooting of Alex Pretti.",
+   "src": "Star Tribune",
+   "vis": {
+    "type": "headline",
+    "kicker": "MINNEAPOLIS CHARGES",
+    "big": "FEDERAL AGENT | CHARGED WITH MURDER",
+    "sub": "Alex Pretti killing case",
+    "subAt": "charged",
+    "photo": "img-0.jpg",
+    "see": "Nicollet Avenue Minneapolis",
+    "credit": "File photo: Tony Webster, CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "01-photo",
+   "text": "Charging documents say Pretti had been disarmed and was being restrained on his knees when agent Jesus Ochoa pressed his gun to Pretti's back and opened fire.",
+   "src": "CBC News",
+   "vis": {
+    "type": "photo",
+    "photo": "img-1.jpg",
+    "caption": "Federal agent charged in shooting",
+    "at": "disarmed",
+    "see": "Minneapolis police",
+    "credit": "File photo: Riche23, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "02-number",
+   "text": "State records show Ochoa fired 8 of the 10 total shots into Pretti within a span of 5 seconds.",
+   "src": "CBC News",
+   "vis": {
+    "type": "number",
+    "title": "Shots Fired",
+    "items": [
+     {
+      "value": "10",
+      "label": "total shots",
+      "at": "10"
+     },
+     {
+      "value": "8",
+      "label": "shots by Ochoa",
+      "at": "Ochoa"
+     },
+     {
+      "value": "5",
+      "label": "seconds",
+      "at": "5"
+     }
+    ],
+    "bg": "clip-1.mp4",
+    "credit": "FILE FOOTAGE: TruthMattersMedia, 2026, CC BY 4.0"
+   }
+  },
+  {
+   "id": "03-quote",
+   "text": "Pretti's parents said in a joint statement that the path to justice has been torturous and cruel for their family.",
+   "src": "The Washington Post",
+   "vis": {
+    "type": "quote",
+    "quote": "The path to justice for Alex has been torturous and cruel for our family.",
+    "who": "Michael and Susan Pretti, parents",
+    "at": "statement",
+    "bg": "clip-2.mp4",
+    "credit": "FILE FOOTAGE: TruthMattersMedia, 2026, CC BY 4.0"
+   }
+  },
+  {
+   "id": "04-headline",
+   "text": "A nationwide arrest warrant has now been issued for Jesus Ochoa as the legal battle over federal immunity begins. Follow for news every hour.",
+   "src": "Star Tribune",
+   "vis": {
+    "type": "outro",
+    "kicker": "LEGAL BATTLE",
+    "big": "ARREST WARRANT | ISSUED FOR AGENT",
+    "sub": "Federal immunity dispute",
+    "subAt": "warrant",
+    "photo": "clip-0.mp4",
+    "see": "Minneapolis courtroom",
+    "q": "A nationwide arrest warrant has now been issued for Jesus Ochoa as the legal battle over federal immunity begins. Follow for news every hour.?",
+    "cta": "Follow for news every hour",
+    "credit": "FILE FOOTAGE: TruthMattersMedia, 2026, CC BY 4.0"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Tony Webster, CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Nicollet_Avenue_Minneapolis_at_Night_3087124812_o.jpg",
+   "title": "Nicollet Avenue Minneapolis at Night 3087124812 o.jpg",
+   "q": "Nicollet Avenue Minneapolis"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: Riche23, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Minneapolis_Police_Department_Ford_Police_Interceptor_Utility_(Explorer).jpg",
+   "title": "Minneapolis Police Department Ford Police Interceptor Utility (Explorer).jpg",
+   "q": "Minneapolis police"
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: Tony Webster from Minneapolis, Minnesota, United States, CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:South_Minneapolis_Strip_Mall_-_Lake_Blaisdell_Nicollet_Avenue_(26207632707).jpg",
+   "title": "South Minneapolis Strip Mall - Lake Blaisdell Nicollet Avenue (26207632707).jpg",
+   "q": "Nicollet Avenue Minneapolis"
+  },
+  {
+   "file": "img-3.jpg",
+   "credit": "File photo: AlexiusHoratius, CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Minneapolis_skyline_51.JPG",
+   "title": "Minneapolis skyline 51.JPG",
+   "q": "Minneapolis skyline"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: TruthMattersMedia, 2026, CC BY 4.0",
+   "old": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Minneapolis_Federal_Building_Protest_(2026-01-09).webm",
+   "title": "Minneapolis Federal Building Protest (2026-01-09).webm",
+   "q": "protest Minneapolis",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: TruthMattersMedia, 2026, CC BY 4.0",
+   "old": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Minneapolis_Federal_Building_Protest_(2026-01-09).webm",
+   "title": "Minneapolis Federal Building Protest (2026-01-09).webm",
+   "q": "protest Minneapolis",
+   "seg": 1
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "FILE FOOTAGE: TruthMattersMedia, 2026, CC BY 4.0",
+   "old": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Minneapolis_Federal_Building_Protest_(2026-01-09).webm",
+   "title": "Minneapolis Federal Building Protest (2026-01-09).webm",
+   "q": "protest Minneapolis",
+   "seg": 2
+  },
+  {
+   "file": "clip-3.mp4",
+   "credit": "FILE FOOTAGE: Johnny Q, Take, CC BY 3.0",
+   "old": true,
+   "page": "https://commons.wikimedia.org/wiki/File:DJI_Mavc_Pro_Footage_4K_-_Stunning_Video_Of_Minneapolis_Skyline_-_DJI_Mavic_Pro_4K.webm",
+   "title": "DJI Mavc Pro Footage 4K - Stunning Video Of Minneapolis Skyline - DJI Mavic Pro 4K.webm",
+   "q": "Minneapolis skyline",
+   "seg": 0
+  },
+  {
+   "file": "clip-4.mp4",
+   "credit": "FILE FOOTAGE: Johnny Q, Take, CC BY 3.0",
+   "old": true,
+   "page": "https://commons.wikimedia.org/wiki/File:DJI_Mavc_Pro_Footage_4K_-_Stunning_Video_Of_Minneapolis_Skyline_-_DJI_Mavic_Pro_4K.webm",
+   "title": "DJI Mavc Pro Footage 4K - Stunning Video Of Minneapolis Skyline - DJI Mavic Pro 4K.webm",
+   "q": "Minneapolis skyline",
+   "seg": 1
+  },
+  {
+   "file": "clip-5.mp4",
+   "credit": "FILE FOOTAGE: Johnny Q, Take, CC BY 3.0",
+   "old": true,
+   "page": "https://commons.wikimedia.org/wiki/File:DJI_Mavc_Pro_Footage_4K_-_Stunning_Video_Of_Minneapolis_Skyline_-_DJI_Mavic_Pro_4K.webm",
+   "title": "DJI Mavc Pro Footage 4K - Stunning Video Of Minneapolis Skyline - DJI Mavic Pro 4K.webm",
+   "q": "Minneapolis skyline",
+   "seg": 2
+  }
+ ],
+ "ms_voice": "en-US-BrianNeural",
+ "ms_rate": "+12%",
+ "ms_pitch": "+5Hz",
+ "ms_volume": "+8%",
+ "ms_punch": "soft"
+}
