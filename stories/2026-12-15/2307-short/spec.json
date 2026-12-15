@@ -1,0 +1,223 @@
+{
+ "id": "2307-short",
+ "format": "short",
+ "style": "journalism",
+ "tone": "conflict",
+ "comp": "studio",
+ "voice": "af_heart",
+ "date": "Dec 15, 2026",
+ "region": "Florida",
+ "title": "Is Russia’s diplomatic isolation ending at the G20? #shorts",
+ "story": "Putin in, Zelenskyy out: Is Russia’s isolation ending at the G20?",
+ "sources": [
+  "japantoday.com: https://japantoday.com/category/world/russia's-lavrov-tells-g20-that-kyiv-heads-a-'nazi-regime'",
+  "alarabiya.net: https://english.alarabiya.net/News/world/2026/12/16/rubio-defends-russia-engagement-after-photos-show-chat-with-lavrov",
+  "indiatoday.in: https://www.indiatoday.in/world/story/zelenskyy-cautions-g20-leaders-against-bringing-russia-back-into-international-fold-3060591-2026-12-14",
+  "ground.news: https://ground.news/article/western-leaders-denounce-putin-over-ukraine-at-trumps-g20_b509bc",
+  "theguardian.com: https://www.theguardian.com/world/2026/dec/15/trump-g20-speeches",
+  "atlanticcouncil.org: https://www.atlanticcouncil.org/blogs/ukrainealert/putin-just-confirmed-at-g20-that-he-has-no-interest-whatsoever-in-peace/"
+ ],
+ "image_queries": [
+  "Vladimir Putin",
+  "Sergei Lavrov"
+ ],
+ "footage_queries": [
+  "G20 summit",
+  "Doral golf club",
+  "Mar-a-Lago",
+  "White House press",
+  "European Parliament",
+  "United Nations assembly"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "Ukrainian President Volodymyr Zelenskyy was not invited to the G20 summit, sparking debate over whether Russia is escaping isolation.",
+   "src": "ground.news",
+   "vis": {
+    "type": "headline",
+    "kicker": "G20 SUMMIT",
+    "big": "Zelenskyy excluded | from G20 guest list",
+    "sub": "Isolation debate",
+    "subAt": "debate",
+    "photo": "clip-0.mp4",
+    "see": "Volodymyr Zelenskyy",
+    "credit": "Footage: The White House, 2026, Public domain"
+   }
+  },
+  {
+   "id": "01-photo",
+   "text": "Russian President Vladimir Putin addressed the summit virtually, while Foreign Minister Sergei Lavrov attended in person in Florida.",
+   "src": "alarabiya.net",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-1.mp4",
+    "caption": "Putin and Lavrov at G20",
+    "at": "Florida",
+    "see": "Sergei Lavrov",
+    "credit": "Footage: The White House, 2026, Public domain"
+   }
+  },
+  {
+   "id": "02-versus",
+   "text": "During the summit, European leaders strongly condemned Russia's war in Ukraine, while U.S. officials engaged directly with Lavrov.",
+   "src": "theguardian.com",
+   "vis": {
+    "type": "versus",
+    "left": {
+     "label": "Europe",
+     "value": "Strongly condemned war",
+     "at": "war"
+    },
+    "right": {
+     "label": "US Officials",
+     "value": "Engaged with Lavrov",
+     "at": "Lavrov"
+    },
+    "bg": "clip-3.mp4",
+    "credit": "FILE FOOTAGE: European Parliament, 2023, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "03-quote",
+   "text": "U.S. Secretary of State Marco Rubio described his interaction with Lavrov as mostly casual and social.",
+   "src": "indiatoday.in",
+   "vis": {
+    "type": "quote",
+    "quote": "mostly casual and social.",
+    "who": "Marco Rubio, U.S. Secretary of State",
+    "at": "social.",
+    "bg": "clip-0.mp4",
+    "credit": "Footage: The White House, 2026, Public domain"
+   }
+  },
+  {
+   "id": "04-headline",
+   "text": "The final G20 declaration omitted any mention of the Ukraine war after controversy arose.",
+   "src": "japantoday.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "G20 DECLARATION",
+    "big": "Ukraine war | omitted from text",
+    "sub": "Summit controversy",
+    "subAt": "controversy",
+    "photo": "clip-2.mp4",
+    "see": "G20 summit",
+    "credit": "Footage: The White House, 2026, Public domain"
+   }
+  },
+  {
+   "id": "05-outro",
+   "text": "Is this the end of Russia's diplomatic isolation? Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "End of isolation?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: President of Ukraine from Україна, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Volodymyr_Zelenskyy_in_2022.jpg",
+   "title": "Volodymyr Zelenskyy in 2022.jpg",
+   "q": "Volodymyr Zelenskyy"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: The Presidential Press and Information Office, CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Vladimir_Putin,_Sergei_Lavrov_and_Sergei_Shoigu_(2019-02-02)_05.jpg",
+   "title": "Vladimir Putin, Sergei Lavrov and Sergei Shoigu (2019-02-02) 05.jpg",
+   "q": "Sergei Lavrov"
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: Shariquejamalworld, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Madina_Abaeva,_Delegate_of_the_Russian_Federation,_at_G20_Startup20_Summit_2023.jpg",
+   "title": "Madina Abaeva, Delegate of the Russian Federation, at G20 Startup20 Summit 2023.jpg",
+   "q": "G20 summit"
+  },
+  {
+   "file": "img-3.jpg",
+   "credit": "File photo: Presidential Press and Information Office, CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Vladimir_Putin_taking_the_Presidential_Oath,_7_May_2000.jpg",
+   "title": "Vladimir Putin taking the Presidential Oath, 7 May 2000.jpg",
+   "q": "Vladimir Putin"
+  },
+  {
+   "file": "img-4.jpg",
+   "credit": "File photo: The Presidential Press and Information Office, CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Vladimir_Putin,_Sergei_Lavrov_and_Sergei_Shoigu_(2019-02-02)_03.jpg",
+   "title": "Vladimir Putin, Sergei Lavrov and Sergei Shoigu (2019-02-02) 03.jpg",
+   "q": "Sergei Lavrov"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "Footage: The White House, 2026, Public domain",
+   "old": false,
+   "page": "https://commons.wikimedia.org/wiki/File:President_Trump_Gaggles_with_Press_at_a_Halloween_Party_at_Mar-a-Lago,_Oct._31,_2026.webm",
+   "title": "President Trump Gaggles with Press at a Halloween Party at Mar-a-Lago, Oct. 31, 2026.webm",
+   "q": "Mar-a-Lago",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "Footage: The White House, 2026, Public domain",
+   "old": false,
+   "page": "https://commons.wikimedia.org/wiki/File:President_Trump_Gaggles_with_Press_at_a_Halloween_Party_at_Mar-a-Lago,_Oct._31,_2026.webm",
+   "title": "President Trump Gaggles with Press at a Halloween Party at Mar-a-Lago, Oct. 31, 2026.webm",
+   "q": "Mar-a-Lago",
+   "seg": 1
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "Footage: The White House, 2026, Public domain",
+   "old": false,
+   "page": "https://commons.wikimedia.org/wiki/File:President_Trump_Gaggles_with_Press_at_a_Halloween_Party_at_Mar-a-Lago,_Oct._31,_2026.webm",
+   "title": "President Trump Gaggles with Press at a Halloween Party at Mar-a-Lago, Oct. 31, 2026.webm",
+   "q": "Mar-a-Lago",
+   "seg": 2
+  },
+  {
+   "file": "clip-3.mp4",
+   "credit": "FILE FOOTAGE: European Parliament, 2023, CC BY-SA 4.0",
+   "old": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Proposal_for_a_Democratic_Digitalisation_of_Europe_-_European_Parliament_-_Simona_Levi_3.webm",
+   "title": "Proposal for a Democratic Digitalisation of Europe - European Parliament - Simona Levi 3.webm",
+   "q": "European Parliament",
+   "seg": 0
+  },
+  {
+   "file": "clip-4.mp4",
+   "credit": "FILE FOOTAGE: Canal Youtube de Télam, 2014, CC BY 3.0",
+   "old": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Vladimir_Putin_y_Cristina_Kirchner_en_el_Museo_del_Bicentenario.ogv",
+   "title": "Vladimir Putin y Cristina Kirchner en el Museo del Bicentenario.ogv",
+   "q": "Vladimir Putin",
+   "seg": 0
+  },
+  {
+   "file": "clip-5.mp4",
+   "credit": "FILE FOOTAGE: Canal Youtube de Télam, 2014, CC BY 3.0",
+   "old": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Vladimir_Putin_y_Cristina_Kirchner_en_el_Museo_del_Bicentenario.ogv",
+   "title": "Vladimir Putin y Cristina Kirchner en el Museo del Bicentenario.ogv",
+   "q": "Vladimir Putin",
+   "seg": 1
+  },
+  {
+   "file": "clip-6.mp4",
+   "credit": "FILE FOOTAGE: Canal Youtube de Télam, 2014, CC BY 3.0",
+   "old": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Vladimir_Putin_y_Cristina_Kirchner_en_el_Museo_del_Bicentenario.ogv",
+   "title": "Vladimir Putin y Cristina Kirchner en el Museo del Bicentenario.ogv",
+   "q": "Vladimir Putin",
+   "seg": 2
+  }
+ ],
+ "speed": 1.03
+}
