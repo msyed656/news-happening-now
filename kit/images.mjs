@@ -36,12 +36,12 @@ async function searchVideo(q) {
 const old = (d) => !d || Date.now() - Date.parse(d) > 60 * 86400e3;
 // old footage of a PLACE (skyline, aerial, street, harbour) shows no event, so it may stand in after the hook, labelled
 // FILE FOOTAGE with its year (15 Dec: a 2017 Minneapolis drone video sat unused while the Short showed stills)
-const PLACE = /\b(skyline|aerial|drone|downtown|city ?scape|cityscape|panorama|timelapse|time-lapse|street|streets|avenue|river|harbou?r|port|bridge|square|view of|walking tour|walk|driving|skyscrapers?|coast|beach|mountains?|landscape)\b/i;
+const PLACE = /\b(skyline|aerial|drone|downtown|city ?scape|cityscape|panorama|timelapse|time-lapse|street|streets|avenue|river|harbou?r|port|bridge|square|view of|walking tour|walk|driving|skyscrapers?|coast|beach|mountains?|landscape|building|exterior|memorial|monument|capitol|cemetery|campus|headquarters|palace|cathedral|tower|park|parliament|embassy|airport|station)\b/i;
 const usable = (x, first) => !x.old || (!first && PLACE.test(x.title));
 const clips = []; const usedV = new Set(); const got = []; const used = new Set();
-const LONG = spec.format === 'long'; const MAXCLIPS = LONG ? 14 : 12;
+const LONG = spec.format === 'long'; const MAXCLIPS = LONG ? 40 : 12;
 // a Short shows several different moments of one find (operator 15 Dec: "more videos related to the topic than images")
-const SEGS = LONG ? 1 : 3;
+const SEGS = 3;
 const keysOf = (q) => q.toLowerCase().split(/\s+/).filter((w) => w.length > 3 && !/^\d+$/.test(w));
 // YouTube, OFFICIAL publishers only (15 Dec: a "CC BY" upload by a small news channel turned out to be the G20 pool
 // feed re-posted with its own headline and burned captions; anyone can tick CC on footage they do not own). Allowed:
@@ -115,7 +115,7 @@ for (const sc of spec.scenes) { const v = sc.vis || {}; if (v.photo !== 'auto' |
   g ||= have.find((x) => !x.old) || (!first && have.find((x) => !taken.has(x.file))) || (!first && have[0]);
   if (g) set(v, g); }
 // 2) the story-wide pool fills the rest: footage first (a clip is shown once), then photos
-for (const q of [...(spec.footage_queries || []), ...(spec.image_queries || [])].slice(0, LONG ? 12 : 8)) { if (clips.length >= (LONG ? 8 + bySee.size : MAXCLIPS)) break; await getClip(q); }
+for (const q of [...(spec.footage_queries || []), ...(spec.image_queries || [])].slice(0, LONG ? 20 : 8)) { if (clips.length >= MAXCLIPS) break; await getClip(q); }
 for (const q of (spec.image_queries || []).slice(0, LONG ? 10 : 4)) await getPhoto(q);
 let k = 0;
 for (const sc of spec.scenes) { const v = sc.vis || {}; if (v.photo !== 'auto') continue;
@@ -124,6 +124,17 @@ for (const sc of spec.scenes) { const v = sc.vis || {}; if (v.photo !== 'auto') 
   // 2026 mosque shooting (12 Dec). Old clips appear only as their named subject (step 1); the pool uses current footage.
   const g = clips.find((x) => !taken.has(x.file) && usable(x, first)) || got.find((x) => !taken.has(x.file)) || got[k++ % Math.max(1, got.length)];
   if (g) set(v, g); else delete v.photo; }
+// VIDEO OVER PHOTOS (operator 15 Dec): a scene still on a photo takes an unused clip of the SAME subject, or current
+// footage of the story; old place footage only replaces a photo that is itself a place picture (not a person).
+for (const sc of spec.scenes) { const v = sc.vis || {}; if (!v.photo || /\.mp4$/.test(v.photo)) continue;
+  const first = sc === spec.scenes[0]; const same = (x) => v.see && x.q === String(v.see).trim();
+  const ph = got.find((x) => x.file === v.photo); const placePic = ph && PLACE.test(ph.title);
+  const g = clips.find((x) => !taken.has(x.file) && (!first || !x.old) && same(x)) || clips.find((x) => !taken.has(x.file) && !x.old) || (placePic && clips.find((x) => !taken.has(x.file) && usable(x, first)));
+  if (g) set(v, g); }
+// LONG: list / versus scenes have no picture of their own, so the story's footage plays behind them
+if (LONG) { const cur = clips.filter((x) => usable(x, false)); let j = 0;
+  for (const sc of spec.scenes) { const v = sc.vis || {}; if (!['list', 'versus'].includes(v.type) || v.photo || sc === spec.scenes[0]) continue;
+    const g = cur.find((x) => !taken.has(x.file)) || cur[j++ % Math.max(1, cur.length)]; if (g) { v.bg = g.file; taken.add(g.file); v.credit = g.credit; } } }
 // Shorts: number / quote / list / versus scenes hide their side picture in portrait, so they get the story's
 // footage playing BEHIND the graphic instead (vis.bg), unused clips first. Maps and the outro stay clean.
 if (!LONG) { const cur = clips.filter((x) => usable(x, false)); let j = 0;
