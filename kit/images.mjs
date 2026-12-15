@@ -34,6 +34,10 @@ async function searchVideo(q) {
 // footage older than 60 days is labelled FILE FOOTAGE with its year, so a 2018 clip never reads as today's event;
 // file footage only goes on background scenes, the hook gets current footage or a still (Netanyahu-Duterte 2018 clip, 11 Dec)
 const old = (d) => !d || Date.now() - Date.parse(d) > 60 * 86400e3;
+// old footage of a PLACE (skyline, aerial, street, harbour) shows no event, so it may stand in after the hook, labelled
+// FILE FOOTAGE with its year (15 Dec: a 2017 Minneapolis drone video sat unused while the Short showed stills)
+const PLACE = /\b(skyline|aerial|drone|downtown|city ?scape|cityscape|panorama|timelapse|time-lapse|street|streets|avenue|river|harbou?r|port|bridge|square|view of|walking tour|walk|driving|skyscrapers?|coast|beach|mountains?|landscape)\b/i;
+const usable = (x, first) => !x.old || (!first && PLACE.test(x.title));
 const clips = []; const usedV = new Set(); const got = []; const used = new Set();
 const LONG = spec.format === 'long'; const MAXCLIPS = LONG ? 14 : 12;
 // a Short shows several different moments of one find (operator 15 Dec: "more videos related to the topic than images")
@@ -106,8 +110,8 @@ for (const sc of spec.scenes) { const v = sc.vis || {}; if (v.photo !== 'auto' |
   // order: unused CURRENT footage or photo of the subject -> a new find (current footage, else a photo) -> the subject's
   // photo again -> old footage, labelled FILE FOOTAGE and never on the hook. A person's 2018 state visit is a worse
   // picture of them than their portrait (Netanyahu-Duterte clip, 11 Dec).
-  let g = have.find((x) => !taken.has(x.file) && !x.old);
-  if (!g && have.length < 4) { const c = await getClip(q); if (c) have.push(c); if (c && !c.old) g = c; else { g = await getPhoto(q); if (g) have.push(g); } }
+  let g = have.find((x) => !taken.has(x.file) && usable(x, first));
+  if (!g && have.length < 4) { const c = await getClip(q); if (c) have.push(c); if (c && usable(c, first)) g = c; else { g = await getPhoto(q); if (g) have.push(g); } }
   g ||= have.find((x) => !x.old) || (!first && have.find((x) => !taken.has(x.file))) || (!first && have[0]);
   if (g) set(v, g); }
 // 2) the story-wide pool fills the rest: footage first (a clip is shown once), then photos
@@ -118,14 +122,15 @@ for (const sc of spec.scenes) { const v = sc.vis || {}; if (v.photo !== 'auto') 
   const first = sc === spec.scenes[0];
   // old footage from a GENERAL search is never filler: a "Wisconsin police car" search gave a 2025 police chase for a
   // 2026 mosque shooting (12 Dec). Old clips appear only as their named subject (step 1); the pool uses current footage.
-  const g = clips.find((x) => !taken.has(x.file) && !x.old) || got.find((x) => !taken.has(x.file)) || got[k++ % Math.max(1, got.length)];
+  const g = clips.find((x) => !taken.has(x.file) && usable(x, first)) || got.find((x) => !taken.has(x.file)) || got[k++ % Math.max(1, got.length)];
   if (g) set(v, g); else delete v.photo; }
 // Shorts: number / quote / list / versus scenes hide their side picture in portrait, so they get the story's
 // footage playing BEHIND the graphic instead (vis.bg), unused clips first. Maps and the outro stay clean.
-if (!LONG) { const cur = clips.filter((x) => !x.old); let j = 0;
+if (!LONG) { const cur = clips.filter((x) => usable(x, false)); let j = 0;
   for (const sc of spec.scenes) { const v = sc.vis || {}; if (['map', 'outro'].includes(v.type)) continue;
     if (['headline', 'photo'].includes(v.type) && v.photo) continue;
     if (v.photo && /\.mp4$/.test(v.photo)) { v.bg = v.photo; continue; }
-    const g = cur.find((x) => !taken.has(x.file)) || cur[j++ % Math.max(1, cur.length)];
+    const pool = sc === spec.scenes[0] ? cur.filter((x) => !x.old) : cur;
+    const g = pool.find((x) => !taken.has(x.file)) || pool[j++ % Math.max(1, pool.length)];
     if (g) { v.bg = g.file; taken.add(g.file); v.credit = g.credit; } } }
 spec.photos = got; spec.clips = clips; fs.writeFileSync(`${D}/spec.json`, JSON.stringify(spec, null, 1));
