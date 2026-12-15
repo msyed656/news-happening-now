@@ -1,0 +1,153 @@
+{
+ "id": "1808-short",
+ "format": "short",
+ "style": "editorial",
+ "tone": "conflict",
+ "comp": "studio",
+ "voice": "ms:en-US-BrianNeural",
+ "date": "Dec 15, 2026",
+ "region": "Miami",
+ "title": "European Leaders Rebuke Putin at G20 #shorts",
+ "story": "Europe's rebuke of Putin at the G20 sends a message to Trump",
+ "sources": [
+  "newscord.org: https://newscord.org/article/european-leaders-challenge-putin-over-ukraine-war-at-trumps-g20-summit--Story_20261215_Rebukeoverabsencescl8591610b",
+  "taipeitimes.com: https://www.taipeitimes.com/News/front/archives/2026/12/16/2003869544",
+  "clashreport.com: https://clashreport.com/world/articles/merz-putin-g20-normalizing-pressure-e0et9v7ukcq",
+  "kyivpost.com: https://www.kyivpost.com/post/92971",
+  "yomiuri.co.jp: https://japannews.yomiuri.co.jp/politics/politics-government/20261215-364227/",
+  "24tv.ua: https://24tv.ua/geopolitics/en/the-g20-summit-in-miami-putins-speech-meloni-and-merzs-reactions-and-trumps-bizarre-organization_n3226814"
+ ],
+ "image_queries": [
+  "Donald Trump",
+  "Vladimir Putin"
+ ],
+ "footage_queries": [
+  "Trump National Doral Miami",
+  "Mar-a-Lago",
+  "G20 summit"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "European leaders confronted Russian President Vladimir Putin during the opening plenary session of the G20 summit.",
+   "src": "newscord.org",
+   "vis": {
+    "type": "headline",
+    "kicker": "G20 SUMMIT",
+    "big": "European Leaders | Rebuke Putin",
+    "sub": "Summit opens in Miami",
+    "subAt": "leaders",
+    "photo": "clip-2.mp4",
+    "see": "Vladimir Putin",
+    "credit": "Footage: The White House, 2026, Public domain"
+   }
+  },
+  {
+   "id": "01-photo",
+   "text": "Putin participated remotely via video link while Russian Foreign Minister Sergey Lavrov attended in-person.",
+   "src": "newscord.org",
+   "vis": {
+    "type": "photo",
+    "caption": "Sergey Lavrov attends in-person",
+    "at": "Lavrov"
+   }
+  },
+  {
+   "id": "02-quote",
+   "text": "Putin defended Russia's actions in Ukraine, claiming they were a matter of self-determination.",
+   "src": "newscord.org",
+   "vis": {
+    "type": "headline",
+    "big": "Vladimir Putin, Russian President",
+    "sub": "",
+    "photo": "clip-0.mp4",
+    "see": "Vladimir Putin",
+    "credit": "FILE FOOTAGE: The Presidential Press and Information Office, 2019, CC BY 4.0"
+   }
+  },
+  {
+   "id": "03-quote",
+   "text": "European Commission President Ursula von der Leyen addressed Putin directly, asking why he cannot end the war today.",
+   "src": "kyivpost.com",
+   "vis": {
+    "type": "quote",
+    "quote": "Why not today?",
+    "who": "Ursula von der Leyen, European Commission President",
+    "at": "Leyen"
+   }
+  },
+  {
+   "id": "04-versus",
+   "text": "U.S. President Donald Trump pushed back on the idea that only Moscow can stop the war, stating that it takes two to tango.",
+   "src": "taipeitimes.com",
+   "vis": {
+    "type": "versus",
+    "left": {
+     "label": "Europe",
+     "value": "Putin must end war",
+     "at": "Moscow"
+    },
+    "right": {
+     "label": "Trump",
+     "value": "It takes two to tango",
+     "at": "tango"
+    }
+   }
+  },
+  {
+   "id": "05-headline",
+   "text": "Kremlin spokesman Dmitry Peskov stated that the criticism was expected and that Europeans adopt a stance of totally rejecting Russia.",
+   "src": "clashreport.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "KREMLIN RESPONSE",
+    "big": "Criticism Was | Expected",
+    "sub": "Peskov responds",
+    "subAt": "Peskov",
+    "see": "Dmitry Peskov"
+   }
+  },
+  {
+   "id": "06-outro",
+   "text": "Will European pressure change the course of the conflict? Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "Will European pressure change the conflict?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: The Presidential Press and Information Office, 2019, CC BY 4.0",
+   "old": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Vladimir_Putin_New_Year_2020_Address_to_the_Nation.ogv",
+   "title": "Vladimir Putin New Year 2020 Address to the Nation.ogv",
+   "q": "Vladimir Putin"
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: Canal Youtube de Télam, 2014, CC BY 3.0",
+   "old": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Vladimir_Putin_y_Cristina_Kirchner_en_el_Museo_del_Bicentenario.ogv",
+   "title": "Vladimir Putin y Cristina Kirchner en el Museo del Bicentenario.ogv",
+   "q": "Vladimir Putin"
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "Footage: The White House, 2026, Public domain",
+   "old": false,
+   "page": "https://commons.wikimedia.org/wiki/File:President_Trump_Gaggles_with_Press_at_a_Halloween_Party_at_Mar-a-Lago,_Oct._31,_2026.webm",
+   "title": "President Trump Gaggles with Press at a Halloween Party at Mar-a-Lago, Oct. 31, 2026.webm",
+   "q": "Mar-a-Lago"
+  }
+ ],
+ "ms_voice": "en-US-BrianNeural",
+ "ms_rate": "+12%",
+ "ms_pitch": "+5Hz",
+ "ms_volume": "+8%",
+ "ms_punch": "soft"
+}
