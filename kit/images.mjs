@@ -19,7 +19,7 @@ async function search(q) {
 // (YouTube age-restricts or removes that, which ends a Short's reach). A clip is muted, cut to CLIP s from past the
 // opening title cards, the bottom third cropped off (agencies burn subtitles and name tags there), and made 1080 wide H.264, so it plays in the scene's picture frame with the credit under it.
 const CLIP = spec.format === 'long' ? 16 : 10;
-const TALK = /\b(speaks?|speech|interview|lecture|talks?|conference|summit|podcast|debate|panel|press briefing|q&a|discusses|explains|on the war|genocide is)\b|\bcornel|finkelstein|pappe|maté\b/i;
+const TALK = /\b(speaks?|speech|remarks|address(es)?|statement|live|livestream|session|interview|lecture|talks?|conference|summit|podcast|debate|panel|press briefing|press conference|q&a|discusses|explains|on the war|genocide is)\b|\bcornel|finkelstein|pappe|maté\b/i;
 const GORE = /\b(bodies|body of|corpse|killing|killed|martyrs?|dead|massacre|beheading|execution|graphic)\b/i;
 async function searchVideo(q) {
   const u = `https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=20&gsrsearch=${encodeURIComponent(q + ' filetype:video')}&prop=videoinfo&viprop=url|extmetadata|size|mime|derivatives`;
@@ -35,19 +35,58 @@ async function searchVideo(q) {
 // file footage only goes on background scenes, the hook gets current footage or a still (Netanyahu-Duterte 2018 clip, 11 Dec)
 const old = (d) => !d || Date.now() - Date.parse(d) > 60 * 86400e3;
 const clips = []; const usedV = new Set(); const got = []; const used = new Set();
-const LONG = spec.format === 'long'; const MAXCLIPS = LONG ? 14 : 3;
+const LONG = spec.format === 'long'; const MAXCLIPS = LONG ? 14 : 12;
+// a Short shows several different moments of one find (operator 15 Dec: "more videos related to the topic than images")
+const SEGS = LONG ? 1 : 3;
 const keysOf = (q) => q.toLowerCase().split(/\s+/).filter((w) => w.length > 3 && !/^\d+$/.test(w));
+// YouTube, OFFICIAL publishers only (15 Dec: a "CC BY" upload by a small news channel turned out to be the G20 pool
+// feed re-posted with its own headline and burned captions; anyone can tick CC on footage they do not own). Allowed:
+// EU institutions that publish under CC BY (licence re-checked on the video) and US federal channels (federal works are
+// public domain). Recent uploads only, never speeches (TALK), and the title must name what was searched.
+const PUBLISHERS = [
+  [/^(european commission|european parliament|council of the eu|eu council|european council|europe by satellite)$/i, 'cc'],
+  [/^(the white house|u\.?s\.? department of state|u\.?s\.? department of defense|department of defense|u\.?s\.? army|u\.?s\.? navy|u\.?s\.? air force|u\.?s\.? marine corps|u\.?s\.? coast guard|fema|noaa|nasa|nasa video|u\.?s\.? customs and border protection|national guard)$/i, 'pd'],
+];
+const ytOK = (() => { try { execFileSync('yt-dlp', ['--version'], { stdio: 'ignore' }); return true; } catch { return false; } })();
+async function searchYouTube(q) {
+  if (!ytOK) return [];
+  let list = [];
+  try { list = JSON.parse(execFileSync('yt-dlp', ['--flat-playlist', '--playlist-end', '15', '-J', `ytsearch15:${q}`], { maxBuffer: 64e6, timeout: 90000 })).entries || []; }
+  catch (e) { console.log(`youtube search failed for "${q}"`); return []; }
+  const out = [];
+  for (const e of list) {
+    const ch = e.channel || e.uploader || ''; const pub = PUBLISHERS.find(([re]) => re.test(ch.trim()));
+    if (out.length >= 3 || !e.id || !pub) continue; const page = `https://www.youtube.com/watch?v=${e.id}`;
+    let m; try { m = JSON.parse(execFileSync('yt-dlp', ['-J', '--no-warnings', page], { maxBuffer: 64e6, timeout: 90000 })); } catch { continue; }
+    if (pub[1] === 'cc' && !/creative commons/i.test(m.license || '')) continue;
+    const date = m.upload_date ? `${m.upload_date.slice(0, 4)}-${m.upload_date.slice(4, 6)}-${m.upload_date.slice(6, 8)}` : '';
+    if (!date || Date.now() - Date.parse(date) > 21 * 86400e3) continue; // news footage must be from the last 3 weeks
+    out.push({ yt: true, title: m.title, url: page, h: m.height || 720, dur: +m.duration || 0, lic: pub[1] === 'cc' ? 'CC BY' : 'Public domain (US government)', artist: ch.slice(0, 60), page, date });
+  }
+  return out.filter((x) => x.dur >= CLIP + 2 && x.dur <= 3600 && !TALK.test(x.title) && !GORE.test(x.title));
+}
 // the file title must contain every key word searched for, so a search for one person never returns another
 async function getClip(q) {
   if (clips.length >= MAXCLIPS) return null; const keys = keysOf(q); if (!keys.length) return null;
-  try { const r = (await searchVideo(q)).find((x) => !usedV.has(x.title) && keys.every((k) => x.title.toLowerCase().includes(k))); if (!r) { console.log(`no free footage for "${q}"`); return null; }
-    usedV.add(r.title); const file = `clip-${clips.length}.mp4`, raw = `${D}/.raw-${clips.length}.webm`;
-    fs.writeFileSync(raw, Buffer.from(await (await fetch(r.url, { headers: UA })).arrayBuffer()));
-    const ss = Math.min(Math.max(2, r.dur * 0.2), r.dur - CLIP - 1).toFixed(1);
-    execFileSync('ffmpeg', ['-y', '-loglevel', 'error', '-ss', ss, '-i', raw, '-t', String(CLIP), '-an', '-vf', 'crop=iw:trunc(ih*0.63/2)*2:0:0,scale=1080:-2,fps=30', '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '20', '-pix_fmt', 'yuv420p', `${D}/${file}`]);
-    fs.rmSync(raw, { force: true });
-    const g = { file, credit: `${old(r.date) ? 'FILE FOOTAGE' : 'Footage'}: ${r.artist || 'Wikimedia Commons'}${r.date ? `, ${r.date.slice(0, 4)}` : ''}, ${r.lic}`, old: old(r.date), page: r.page, title: r.title.replace(/^File:/, ''), q };
-    clips.push(g); console.log(file, r.lic, r.title); return g;
+  const match = (x) => !usedV.has(x.title) && keys.every((k) => x.title.toLowerCase().includes(k));
+  try { let r = (await searchVideo(q)).find(match); if (!r) r = (await searchYouTube(q)).find(match);
+    if (!r) { console.log(`no free footage for "${q}"`); return null; }
+    usedV.add(r.title); const n0 = clips.length, raw = `${D}/.raw-${n0}${r.yt ? '.mp4' : '.webm'}`;
+    if (r.yt) execFileSync('yt-dlp', ['-q', '--no-warnings', '--js-runtimes', 'node', '-f', 'bv*[height<=720][ext=mp4]/bv*[height<=720]/b[height<=720]/b', '--download-sections', `*0-${Math.min(r.dur, 240)}`, '--force-keyframes-at-cuts', '-o', raw, r.page], { stdio: 'ignore', timeout: 300000 });
+    else fs.writeFileSync(raw, Buffer.from(await (await fetch(r.url, { headers: UA })).arrayBuffer()));
+    const len = r.yt ? Math.min(r.dur, 240) : r.dur;
+    // SEGS different moments spread through the clip (past its opening title cards), each its own scene clip
+    const segs = Math.max(1, Math.min(SEGS, Math.floor((len - 3) / (CLIP + 2))));
+    let first = null;
+    for (let s = 0; s < segs && clips.length < MAXCLIPS; s++) {
+      const ss = Math.min(Math.max(2, len * (0.15 + 0.7 * s / Math.max(1, segs))), len - CLIP - 1).toFixed(1);
+      const file = `clip-${clips.length}.mp4`;
+      try { execFileSync('ffmpeg', ['-y', '-loglevel', 'error', '-ss', ss, '-i', raw, '-t', String(CLIP), '-an', '-vf', 'crop=iw:trunc(ih*0.63/2)*2:0:0,scale=1080:-2,fps=30', '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '20', '-pix_fmt', 'yuv420p', `${D}/${file}`]); }
+      catch { continue; }
+      const g = { file, credit: `${old(r.date) ? 'FILE FOOTAGE' : 'Footage'}: ${r.artist || 'Wikimedia Commons'}${r.date ? `, ${r.date.slice(0, 4)}` : ''}, ${r.lic}`, old: old(r.date), page: r.page, title: r.title.replace(/^File:/, ''), q, seg: s };
+      clips.push(g); first ||= g; console.log(file, r.lic, r.title, `@${ss}s`);
+    }
+    fs.rmSync(raw, { force: true }); return first;
   } catch (e) { console.log(`footage failed for "${q}": ${e.message}`); return null; }
 }
 async function getPhoto(q) {
@@ -72,7 +111,7 @@ for (const sc of spec.scenes) { const v = sc.vis || {}; if (v.photo !== 'auto' |
   g ||= have.find((x) => !x.old) || (!first && have.find((x) => !taken.has(x.file))) || (!first && have[0]);
   if (g) set(v, g); }
 // 2) the story-wide pool fills the rest: footage first (a clip is shown once), then photos
-for (const q of [...(spec.footage_queries || []), ...(spec.image_queries || [])].slice(0, LONG ? 12 : 5)) { if (clips.length >= (LONG ? 8 + bySee.size : 3)) break; await getClip(q); }
+for (const q of [...(spec.footage_queries || []), ...(spec.image_queries || [])].slice(0, LONG ? 12 : 8)) { if (clips.length >= (LONG ? 8 + bySee.size : MAXCLIPS)) break; await getClip(q); }
 for (const q of (spec.image_queries || []).slice(0, LONG ? 10 : 4)) await getPhoto(q);
 let k = 0;
 for (const sc of spec.scenes) { const v = sc.vis || {}; if (v.photo !== 'auto') continue;
@@ -81,4 +120,12 @@ for (const sc of spec.scenes) { const v = sc.vis || {}; if (v.photo !== 'auto') 
   // 2026 mosque shooting (12 Dec). Old clips appear only as their named subject (step 1); the pool uses current footage.
   const g = clips.find((x) => !taken.has(x.file) && !x.old) || got.find((x) => !taken.has(x.file)) || got[k++ % Math.max(1, got.length)];
   if (g) set(v, g); else delete v.photo; }
+// Shorts: number / quote / list / versus scenes hide their side picture in portrait, so they get the story's
+// footage playing BEHIND the graphic instead (vis.bg), unused clips first. Maps and the outro stay clean.
+if (!LONG) { const cur = clips.filter((x) => !x.old); let j = 0;
+  for (const sc of spec.scenes) { const v = sc.vis || {}; if (['map', 'outro'].includes(v.type)) continue;
+    if (['headline', 'photo'].includes(v.type) && v.photo) continue;
+    if (v.photo && /\.mp4$/.test(v.photo)) { v.bg = v.photo; continue; }
+    const g = cur.find((x) => !taken.has(x.file)) || cur[j++ % Math.max(1, cur.length)];
+    if (g) { v.bg = g.file; taken.add(g.file); v.credit = g.credit; } } }
 spec.photos = got; spec.clips = clips; fs.writeFileSync(`${D}/spec.json`, JSON.stringify(spec, null, 1));
