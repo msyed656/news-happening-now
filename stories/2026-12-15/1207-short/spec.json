@@ -1,0 +1,141 @@
+{
+ "id": "1207-short",
+ "format": "short",
+ "style": "editorial",
+ "tone": "conflict",
+ "comp": "studio",
+ "voice": "ms:en-US-BrianNeural",
+ "date": "Dec 15, 2026",
+ "region": "Israel",
+ "title": "Gadi Eisenkot Becomes Israel's Prime Minister #shorts",
+ "story": "How Gadi Eisenkot Navigated Intrigue and Deception to Become Israel’s Prime Minister",
+ "sources": [
+  "britannica.com: https://www.britannica.com/biography/Gadi-Eisenkot",
+  "cfr.org: https://www.cfr.org/articles/eisenkot-takes-a-key-step-toward-leading-israel-and-tough-tests-ahead",
+  "newscord.org: https://newscord.org/article/netanyahu-faces-new-obstacles-to-returning-as-israeli-prime-minister--Story_20261215_fb84f51f_fa09ff93610e",
+  "jpost.com: https://www.jpost.com/opinion/article-917861",
+  "openthemagazine.com: https://openthemagazine.com/columns/the-general-in-bibis-labyrinth",
+  "indianexpress.com: https://indianexpress.com/article/explained/explained-global/gadi-eisenkot-israel-prime-minister-profile-11000099/"
+ ],
+ "image_queries": [
+  "Gadi Eisenkot",
+  "Knesset building Jerusalem"
+ ],
+ "footage_queries": [
+  "Knesset Jerusalem",
+  "Israel parliament session",
+  "Jerusalem government buildings"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "Gadi Eisenkot has unseated long-serving Prime Minister Benjamin Netanyahu after winning a confidence vote in the Knesset.",
+   "src": "jpost.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "POLITICAL UPSET",
+    "big": "EISENKOT OUSTS | NETANYAHU",
+    "sub": "New prime minister sworn in",
+    "subAt": "prime",
+    "photo": "img-0.jpg",
+    "see": "Gadi Eisenkot",
+    "credit": "File photo: יהב טרודלר (Yahav Trudler - Yahav Studio‬‏), CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "01-number",
+   "text": "Eisenkot secured the position after forming a new minority government approved by 58 to 50 votes.",
+   "src": "jpost.com",
+   "vis": {
+    "type": "photo",
+    "photo": "img-1.jpg",
+    "caption": "Knesset Vote",
+    "credit": "File photo: Chris Yunker from St. Louis, United States, CC BY-SA 2.0"
+   }
+  },
+  {
+   "id": "02-photo",
+   "text": "Reports say the political maneuvering involved intricate strategy and behind-the-scenes negotiations.",
+   "src": "jpost.com",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-0.mp4",
+    "caption": "Knesset in Jerusalem",
+    "at": "maneuvering",
+    "see": "Knesset",
+    "credit": "FILE FOOTAGE: Daniel Rosehill, 2022, CC BY 3.0"
+   }
+  },
+  {
+   "id": "03-quote",
+   "text": "Addressing the Knesset during the transition, Eisenkot said, We hear your concerns. I ask you to judge us by our actions.",
+   "src": "jpost.com",
+   "vis": {
+    "type": "quote",
+    "quote": "We hear your concerns. I ask you to judge us by our actions.",
+    "who": "Gadi Eisenkot, Prime Minister",
+    "at": "Eisenkot"
+   }
+  },
+  {
+   "id": "04-list",
+   "text": "Outlets note that his fragile minority government faces immediate domestic and foreign policy tests.",
+   "src": "jpost.com",
+   "vis": {
+    "type": "list",
+    "title": "Initial Tests",
+    "items": [
+     {
+      "label": "West Bank security",
+      "at": "tests"
+     },
+     {
+      "label": "Coalition unity",
+      "at": "government"
+     }
+    ]
+   }
+  },
+  {
+   "id": "05-outro",
+   "text": "Will this fragile minority government survive the opposition pressure from Netanyahu's camp? Follow for news every hour.",
+   "src": "jpost.com",
+   "vis": {
+    "type": "outro",
+    "q": "Can the new coalition survive?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: יהב טרודלר (Yahav Trudler - Yahav Studio‬‏), CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Gadi_Eisenkot_2_(cropped2).jpg",
+   "title": "Gadi Eisenkot 2 (cropped2).jpg",
+   "q": "Gadi Eisenkot"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: Chris Yunker from St. Louis, United States, CC BY-SA 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Jerusalem_Knesset_Building_(2067268685).jpg",
+   "title": "Jerusalem Knesset Building (2067268685).jpg",
+   "q": "Knesset building Jerusalem"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: Daniel Rosehill, 2022, CC BY 3.0",
+   "old": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Israel_Ukraine_Solidarity_Protest_In_Jerusalem_(Knesset,_Feb_28).webm",
+   "title": "Israel Ukraine Solidarity Protest In Jerusalem (Knesset, Feb 28).webm",
+   "q": "Knesset"
+  }
+ ],
+ "ms_voice": "en-US-BrianNeural",
+ "ms_rate": "+12%",
+ "ms_pitch": "+5Hz",
+ "ms_volume": "+8%",
+ "ms_punch": "soft"
+}
