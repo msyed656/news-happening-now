@@ -1,0 +1,156 @@
+{
+ "id": "1838-short",
+ "flavor": "mystery",
+ "format": "short",
+ "style": "editorial",
+ "tone": "conflict",
+ "comp": "studio",
+ "voice": "af_heart",
+ "date": "Dec 16, 2026",
+ "region": "United States",
+ "title": "G20 Leaders Skip Trump Resort For Stays #shorts",
+ "story": "Some G20 leaders chose not to stay at Trump’s resort: Why that matters",
+ "sources": [
+  "forbes.com: https://www.forbes.com/sites/suzannerowankelleher/2026/12/14/half-g20-leaders-not-staying-doral/",
+  "unn.ua: https://unn.ua/en/news/leaders-refuse-to-stay-at-trumps-resort-in-florida-during-the-g20-summit-politico"
+ ],
+ "image_queries": [
+  "Trump National Doral Miami",
+  "G20 summit leaders"
+ ],
+ "footage_queries": [
+  "Trump National Doral golf resort",
+  "Miami Florida skyline",
+  "White House press briefing",
+  "G20 summit meeting room"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "Several G20 leaders chose not to stay at President Donald Trump's Doral resort during the summit.",
+   "src": "forbes.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "G20 SUMMIT",
+    "big": "Leaders Skip | Trump Resort",
+    "sub": "Doral hotel stays",
+    "subAt": "summit",
+    "photo": "img-0.jpg",
+    "see": "Trump National Doral Miami",
+    "credit": "File photo: Photo Claude TRUONG-NGOC, CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "01-photo",
+   "text": "Leaders like China's Xi Jinping and France's Emmanuel Macron opted for other local hotels instead.",
+   "src": "unn.ua",
+   "vis": {
+    "type": "photo",
+    "photo": "img-0.jpg",
+    "caption": "Leaders chose other hotels",
+    "subAt": "hotels",
+    "see": "Emmanuel Macron",
+    "credit": "File photo: Photo Claude TRUONG-NGOC, CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "02-list",
+   "text": "Other leaders, including German Chancellor Friedrich Merz and Italian Prime Minister Giorgia Meloni, did stay at Doral.",
+   "src": "forbes.com",
+   "vis": {
+    "type": "list",
+    "title": "Leaders at Doral",
+    "items": [
+     {
+      "label": "Friedrich Merz",
+      "at": "Merz"
+     },
+     {
+      "label": "Giorgia Meloni",
+      "at": "Meloni"
+     }
+    ]
+   }
+  },
+  {
+   "id": "03-quote",
+   "text": "A White House official defended the setup, stating that all leaders were offered rooms at cost with no profits to the Trump Organization.",
+   "src": "forbes.com",
+   "vis": {
+    "type": "quote",
+    "quote": "All G20 leaders and their delegations were offered a set amount of rooms.",
+    "who": "White House official",
+    "at": "cost",
+    "photo": "clip-0.mp4",
+    "see": "White House Washington DC",
+    "credit": "FILE FOOTAGE: G. Edward Johnson, 2025, CC BY 4.0",
+    "bg": "clip-0.mp4"
+   }
+  },
+  {
+   "id": "04-photo",
+   "text": "Republican Senator Thom Tillis criticized the venue choice, calling it bad optics after the election.",
+   "src": "unn.ua",
+   "vis": {
+    "type": "photo",
+    "photo": "img-2.jpg",
+    "caption": "Republican Senator Thom Tillis",
+    "subAt": "optics",
+    "see": "Thom Tillis",
+    "credit": "File photo: United States Senate Photography, Public domain"
+   }
+  },
+  {
+   "id": "05-headline",
+   "text": "The exact total tally of net revenue generated for the Trump Organization from foreign delegations remains unconfirmed. What do you think? Tell us in the comments. Follow for news every hour.",
+   "src": "forbes.com",
+   "vis": {
+    "type": "outro",
+    "kicker": "REVENUE TALLY",
+    "big": "Financial Profit | Unconfirmed",
+    "sub": "Exact totals unknown",
+    "subAt": "unconfirmed",
+    "photo": "img-1.jpg",
+    "see": "Trump Organization headquarters",
+    "q": "What do you think?",
+    "cta": "Follow for news every hour",
+    "credit": "File photo: Ad Meskens, CC BY-SA 3.0"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Photo Claude TRUONG-NGOC, CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Emmanuel_Macron_par_Claude_Truong-Ngoc_avril_2015.jpg",
+   "title": "Emmanuel Macron par Claude Truong-Ngoc avril 2015.jpg",
+   "q": "Emmanuel Macron"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: Ad Meskens, CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:South_facade_of_the_White_House,_Washington_DC,_as_seen_from_the_Washington_Monument.jpg",
+   "title": "South facade of the White House, Washington DC, as seen from the Washington Monument.jpg",
+   "q": "White House Washington DC"
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: United States Senate Photography, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Senator_Thom_Tillis_Official_Portrait.jpg",
+   "title": "Senator Thom Tillis Official Portrait.jpg",
+   "q": "Thom Tillis"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: G. Edward Johnson, 2025, CC BY 4.0",
+   "old": true,
+   "page": "https://commons.wikimedia.org/wiki/File:2025-12-17_White_House_ballroom_construction_Washington_DC_11-23-28_1.webm",
+   "title": "2025-12-17 White House ballroom construction Washington DC 11-23-28 1.webm",
+   "q": "White House Washington DC",
+   "seg": 0
+  }
+ ],
+ "speed": 1.03
+}
