@@ -1,0 +1,157 @@
+{
+ "id": "2237-short",
+ "flavor": "news",
+ "format": "short",
+ "style": "editorial",
+ "tone": "conflict",
+ "comp": "studio",
+ "voice": "ms:en-US-BrianNeural",
+ "date": "Dec 16, 2026",
+ "region": "Washington",
+ "title": "Commerce Secretary Howard Lutnick Faces Senate Banking Committee #shorts",
+ "story": "Howard Lutnick will testify Thursday. He's already started answering questions",
+ "sources": [
+  "iheart.com: https://wbznewsradio.iheart.com/content/2026-12-16-commerce-secretary-lutnick-appears-before-senate-thursday/",
+  "cryptonews.net: https://cryptonews.net/news/legal/33911521/",
+  "forbes.com: https://www.forbes.com/sites/saradorn/2026/12/16/lutnicks-cantor-fitzgerald-hits-back-against-inaccurate-allegations--ahead-of-his-nvidia-testimony/",
+  "washingtonsun.com: https://www.washingtonsun.com/whitehouse/confusion-howard-lutnick-lawyer-senate-banking-committee-huang-chips-congress-testimony",
+  "seekingalpha.com: https://seekingalpha.com/news/4683452-lutnicks-senate-testimony-to-reportedly-focus-on-his-ai-oversight-nvidia-chip-controls",
+  "wgcu.org: https://www.wgcu.org/2026-12-16/screwed-up-situation-firm-tied-to-lutnick-has-secretive-pentagon-funded-customer"
+ ],
+ "image_queries": [
+  "U.S. Capitol building",
+  "Howard Lutnick"
+ ],
+ "footage_queries": [
+  "US Senate Banking Committee",
+  "Washington D.C. Capitol",
+  "U.S. Capitol exterior",
+  "US Senate hearing room",
+  "Washington D.C. street",
+  "US Capitol dome"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "Commerce Secretary Howard Lutnick is preparing to testify before the Senate Banking Committee on Thursday.",
+   "src": "iheart.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "TESTIMONY SET",
+    "big": "Lutnick Faces | Senate Panel",
+    "sub": "Thursday hearing",
+    "subAt": "Thursday",
+    "photo": "img-0.jpg",
+    "see": "Howard Lutnick",
+    "credit": "File photo: Daniel Torok, CC BY 3.0"
+   }
+  },
+  {
+   "id": "01-photo",
+   "text": "Media reports note he has already begun answering questions publicly on social media rather than under oath.",
+   "src": "iheart.com",
+   "vis": {
+    "type": "photo",
+    "photo": "img-1.jpg",
+    "caption": "Answering on social media",
+    "at": "social",
+    "see": "U.S. Capitol building",
+    "credit": "File photo: Daniel Torok, Public domain"
+   }
+  },
+  {
+   "id": "02-quote",
+   "text": "Cantor Fitzgerald issued a fact sheet to dispute inaccurate allegations regarding its associations with Nvidia.",
+   "src": "forbes.com",
+   "vis": {
+    "type": "quote",
+    "quote": "Cantor's interests in NVIDIA have been misreported",
+    "who": "Cantor Fitzgerald, Fact Sheet",
+    "at": "Nvidia",
+    "photo": "img-0.jpg",
+    "see": "Cantor Fitzgerald",
+    "credit": "File photo: Daniel Torok, CC BY 3.0"
+   }
+  },
+  {
+   "id": "03-number",
+   "text": "Lutnick cited export control enforcement numbers, noting penalties jumped from $16 million to $324 million in 2025.",
+   "src": "cryptonews.net",
+   "vis": {
+    "type": "number",
+    "title": "Export Penalties",
+    "items": [
+     {
+      "value": "$16 million",
+      "label": "final year of Biden administration",
+      "at": "million"
+     },
+     {
+      "value": "$324 million",
+      "label": "in 2025",
+      "at": "324"
+     }
+    ]
+   }
+  },
+  {
+   "id": "04-headline",
+   "text": "Confusion also emerged regarding legal representation after a notice was issued over statements made by lawyer Y. David Scharf.",
+   "src": "washingtonsun.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "LEGAL NOTICE",
+    "big": "Dispute Over | Representation",
+    "sub": "Statements challenged",
+    "subAt": "representation",
+    "photo": "img-1.jpg",
+    "see": "Washington D.C.",
+    "credit": "File photo: Daniel Torok, Public domain"
+   }
+  },
+  {
+   "id": "05-photo",
+   "text": "Reports surfaced indicating Lutnick raised late-stage alarms over OpenAI’s GPT-6.2 model safety reviews in November.",
+   "src": "wgcu.org",
+   "vis": {
+    "type": "photo",
+    "photo": "img-0.jpg",
+    "caption": "OpenAI safety reviews",
+    "see": "OpenAI logo",
+    "credit": "File photo: Daniel Torok, CC BY 3.0"
+   }
+  },
+  {
+   "id": "06-outro",
+   "text": "Will Lutnick satisfy lawmakers during Thursday's hearing? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "Will Lutnick satisfy lawmakers?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Daniel Torok, CC BY 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Howard_Lutnick_2025_(cropped).jpg",
+   "title": "Howard Lutnick 2025 (cropped).jpg",
+   "q": "Howard Lutnick"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: Daniel Torok, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Howard_Lutnick_2025.jpg",
+   "title": "Howard Lutnick 2025.jpg",
+   "q": "Howard Lutnick"
+  }
+ ],
+ "clips": [],
+ "ms_voice": "en-US-BrianNeural",
+ "ms_rate": "+12%",
+ "ms_pitch": "+5Hz",
+ "ms_volume": "+8%",
+ "ms_punch": "soft"
+}
