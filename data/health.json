@@ -1908,7 +1908,38 @@
     }
    ],
    "actions": []
+  },
+  {
+   "at": "2026-12-16T14:44:23.081Z",
+   "ok": false,
+   "problems": [
+    {
+     "what": "Hourly Short is late",
+     "detail": "last one uploaded 4.5 h ago: https://youtube.com/shorts/N2wKP-VbJEc"
+    },
+    {
+     "what": "Run 49815453822 failed",
+     "detail": "Azure voice failed: check AZURE_SPEECH_KEY / region, or the free monthly limit.",
+     "fix": "human",
+     "log": "make\tMake the video\t2026-12-16T14:38:35.9666195Z ERROR: [youtube] MEFXHDHgveQ: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies\nmake\tMake the video\t2026-12-16T14:38:36.9813364Z ERROR: [youtube] MdTS1i_zDsw: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies\nmake\tMake the video\t2026-12-16T14:43:39.3294243Z if (spec.pronunciation_hold?.length) throw new Error(`pronunciation still wrong for: ${spec.pronunciation_hold.join(', ')} (add a respelling to kit/qa/news-terms.tsv); not uploaded`);\nmake\tMake the video\t2026-12-16T14:43:39.3296753Z Error: pronunciation still wrong for: Chinakuri (add a respelling to kit/qa/news-terms.tsv); not uploaded\nmake\tMake the video\t2026-12-16T14:43:39.3368232Z UPLOAD FAILED: \nmake\tMake the video\t2026-12-16T14:43:39.3780124Z ##[error]Process completed with exit code 1."
+    },
+    {
+     "what": "Run 49809552453 failed",
+     "detail": "The script did not pass the format gate.",
+     "fix": "retry",
+     "log": "make\tMake the video\t2026-12-16T14:08:35.7963946Z ERROR: [youtube] 9JYvcEVlu3s: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies\nmake\tMake the video\t2026-12-16T14:08:36.6498784Z ERROR: [youtube] 8ytbAVpDBXs: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies\nmake\tMake the video\t2026-12-16T14:11:53.1767736Z if (spec.pronunciation_hold?.length) throw new Error(`pronunciation still wrong for: ${spec.pronunciation_hold.join(', ')} (add a respelling to kit/qa/news-terms.tsv); not uploaded`);\nmake\tMake the video\t2026-12-16T14:11:53.1769359Z Error: pronunciation still wrong for: Novaya, Zelenskyy (add a respelling to kit/qa/news-terms.tsv); not uploaded\nmake\tMake the video\t2026-12-16T14:11:53.1834126Z UPLOAD FAILED: \nmake\tMake the video\t2026-12-16T14:11:53.2181647Z ##[error]Process completed with exit code 1."
+    },
+    {
+     "what": "Run 49798221498 failed",
+     "detail": "The script did not pass the format gate.",
+     "fix": "retry",
+     "log": "make\tUNKNOWN STEP\t2026-12-16T13:07:53.0209389Z (node:3787) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.\nmake\tUNKNOWN STEP\t2026-12-16T13:08:17.3748702Z if (long ? spoken < 1100 : spoken < 80 || spoken > 160) throw new Error(`bad length ${spoken} words`);\nmake\tUNKNOWN STEP\t2026-12-16T13:08:17.3749753Z Error: bad length 188 words\nmake\tUNKNOWN STEP\t2026-12-16T13:08:17.3845825Z ##[error]Process completed with exit code 1.\nmake\tUNKNOWN STEP\t2026-12-16T13:08:17.7735723Z ^[[36;1mgit commit -qm \"story: $(cat .last-story 2>/dev/null || echo failed run)\"^[[0m\nmake\tUNKNOWN STEP\t2026-12-16T13:08:17.7736355Z ^[[36;1m# several runs can finish together: retry, and on a clash keep this run's records (never fails the run)^[[0m"
+    }
+   ],
+   "actions": [
+    "restarted the hourly Short chain"
+   ]
   }
  ],
- "status": "Hourly Short is late; Run 49809552453 failed; Run 49798221498 failed; Run 49791844160 failed"
+ "status": "Hourly Short is late; Run 49815453822 failed; Run 49809552453 failed; Run 49798221498 failed"
 }
