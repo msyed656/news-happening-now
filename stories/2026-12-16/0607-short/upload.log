@@ -1,1 +1,11 @@
-{"id":"EIJvDM7AtS0","url":"https://youtube.com/shorts/EIJvDM7AtS0","title":"Nvidia CEO Jensen Huang Admits To More Foreign Affairs #shorts","privacy":"public","at":"2026-12-16T06:13:44.584Z"}
+file:///home/runner/work/news-happening-now/news-happening-now/tools/upload.mjs:9
+if (spec.pronunciation_hold?.length) throw new Error(`pronunciation still wrong for: ${spec.pronunciation_hold.join(', ')} (add a respelling to kit/qa/news-terms.tsv); not uploaded`);
+                                           ^
+
+Error: pronunciation still wrong for: Nvidia, Reports (add a respelling to kit/qa/news-terms.tsv); not uploaded
+    at file:///home/runner/work/news-happening-now/news-happening-now/tools/upload.mjs:9:44
+    at ModuleJob.run (node:internal/modules/esm/module_job:561:25)
+    at async node:internal/modules/esm/loader:647:26
+    at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:101:5)
+
+Node.js v24.22.3
