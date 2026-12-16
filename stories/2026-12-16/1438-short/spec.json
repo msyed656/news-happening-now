@@ -1,0 +1,128 @@
+{
+ "id": "1438-short",
+ "flavor": "care",
+ "format": "short",
+ "style": "journalism",
+ "tone": "tragedy",
+ "comp": "studio",
+ "voice": "af_heart",
+ "date": "Dec 16, 2026",
+ "region": "India",
+ "title": "India Coal Mine Blast Traps Dozens Underground Near Asansol #shorts",
+ "story": "Rescuers in India race to reach dozens trapped underground after mine blast",
+ "sources": [
+  "wgcu.org: https://www.wgcu.org/2026-12-15/rescuers-in-india-race-to-reach-dozens-trapped-underground-after-mine-blast",
+  "theprint.in: https://theprint.in/world/rescuers-race-to-reach-at-least-50-miners-after-blast-at-mine-in-eastern-india/3126466/",
+  "opb.org: https://www.opb.org/article/2026/12/15/rescuers-in-india-race-to-reach-dozens-trapped-underground-after-mine-blast/",
+  "wsls.com: https://www.wsls.com/news/world/2026/12/15/rescuers-in-india-race-to-reach-dozens-of-workers-trapped-underground-after-coal-mine-explosion/"
+ ],
+ "image_queries": [
+  "West Bengal coal mine",
+  "Asansol city India"
+ ],
+ "footage_queries": [
+  "India coal mine",
+  "West Bengal coal mine",
+  "Asansol coal mining",
+  "India disaster rescue",
+  "National Disaster Response Force",
+  "Coal India mine"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "More than 50 coal miners are trapped over 300 meters underground following a powerful explosion in India.",
+   "src": "wgcu.org",
+   "vis": {
+    "type": "headline",
+    "kicker": "MINE BLAST",
+    "big": "50 Miners Trapped | Underground in India",
+    "sub": "Explosion hits West Bengal",
+    "subAt": "India",
+    "see": "West Bengal coal mine"
+   }
+  },
+  {
+   "id": "01-photo",
+   "text": "The blast happened on Sunday evening at the Chinakuri mine in West Bengal, more than two kilometers from the entrance.",
+   "src": "theprint.in",
+   "vis": {
+    "type": "photo",
+    "caption": "Chinakuri mine in West Bengal",
+    "see": "Asansol India",
+    "at": "West"
+   }
+  },
+  {
+   "id": "02-headline",
+   "text": "Reuters states that dangerous concentrations of toxic methane gas are severely slowing rescue efforts underground.",
+   "src": "opb.org",
+   "vis": {
+    "type": "headline",
+    "kicker": "RESCUE DELAY",
+    "big": "Toxic Methane Gas | Slows Operations",
+    "sub": "Rescuers face extreme danger",
+    "subAt": "operations",
+    "see": "India coal mining"
+   }
+  },
+  {
+   "id": "03-quote",
+   "text": "Eastern Coalfields states that ventilation has been restored up to the 27th level as teams push toward the 32nd level.",
+   "src": "wsls.com",
+   "vis": {
+    "type": "quote",
+    "quote": "restored ventilation up to the 27th level",
+    "who": "Eastern Coalfields Ltd.",
+    "at": "level",
+    "see": "Coal India"
+   }
+  },
+  {
+   "id": "04-x",
+   "text": "Outside the mine, anxious relatives clashed with police and at least five rescue personnel sustained injuries during Tuesday's operations.",
+   "src": "wgcu.org",
+   "vis": {
+    "number": {
+     "title": "Injured Rescuers",
+     "items": [
+      {
+       "value": "5",
+       "label": "Rescuers injured",
+       "at": "five"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "05-headline",
+   "text": "Officials have provided conflicting figures on casualties, leaving the exact death toll and final number of trapped workers unconfirmed.",
+   "src": "opb.org",
+   "vis": {
+    "type": "headline",
+    "kicker": "CASUALTY COUNTS",
+    "big": "Conflicting Figures | From Officials",
+    "sub": "Death toll unconfirmed",
+    "subAt": "unconfirmed",
+    "see": "National Disaster Response Force India"
+   }
+  },
+  {
+   "id": "06-outro",
+   "text": "Will rescue teams reach the trapped miners in time? Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "Will rescue teams reach the trapped miners in time?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [],
+ "clips": [],
+ "pronunciation_hold": [
+  "Chinakuri"
+ ],
+ "speed": 1.03
+}
