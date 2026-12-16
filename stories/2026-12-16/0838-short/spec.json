@@ -1,0 +1,225 @@
+{
+ "id": "0838-short",
+ "flavor": "care",
+ "format": "short",
+ "style": "editorial",
+ "tone": "tragedy",
+ "comp": "studio",
+ "voice": "ms:en-US-BrianNeural",
+ "date": "Dec 16, 2026",
+ "region": "San Francisco",
+ "title": "San Francisco Officer Shoots Olivia Kim Quinn After Road Rage #shorts",
+ "story": "Full Video Shows Olivia Kim Quinn Following, Threatening CBP Officer Before Killing",
+ "sources": [
+  "missionlocal.org: https://missionlocal.org/2026/12/olivia-kim-quinn-family-statement-cbp-shooting-video/",
+  "kvue.com: https://www.kvue.com/article/news/nation-world/san-francisco-road-rage-olivia-kim-quinn-cbp-officer-fatal-shooting-dashcam-video/507-414a7f90-34a1-4d14-afc5-fa8d46fd31e4",
+  "axios.com: https://www.axios.com/local/san-francisco/2026/12/15/sf-olivia-kim-quinn-dashcam-video-cbp-officer-shooting",
+  "sfstandard.com: https://sfstandard.com/2026/12/15/olivia-kim-quinn-rally-city-hall-video-family-statement/",
+  "ktvu.com: https://www.ktvu.com/news/off-duty-cbp-officer-olivia-quinn-shooting-san-francisco",
+  "latimes.com: https://www.latimes.com/california/story/2026-12-15/video-shows-san-francisco-road-rage-incident-before-off-duty-cbp-officer-shoots-olivia-kim-quinn"
+ ],
+ "image_queries": [
+  "San Francisco cityscape",
+  "Lowell High School"
+ ],
+ "footage_queries": [
+  "San Francisco street",
+  "San Francisco police car",
+  "San Francisco police headquarters",
+  "Sunset District San Francisco",
+  "California state capitol",
+  "San Francisco traffic"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "Newly released video shows 50-year-old Olivia Kim Quinn following an off-duty officer and shouting death threats before a fatal shooting.",
+   "src": "missionlocal.org; sfstandard.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "FATAL ROAD RAGE",
+    "big": "Dashcam Video | Shows Threats",
+    "sub": "San Francisco shooting details",
+    "subAt": "shooting",
+    "photo": "img-0.jpg",
+    "see": "San Francisco street",
+    "credit": "File photo: Dllu, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "01-photo",
+   "text": "The incident took place in San Francisco when Quinn approached the officer's sedan and struck it with an umbrella.",
+   "src": "kvue.com; ktvu.com",
+   "vis": {
+    "type": "photo",
+    "photo": "img-1.jpg",
+    "caption": "Sunset District confrontation",
+    "at": "umbrella",
+    "see": "Sunset District San Francisco",
+    "credit": "File photo: Thomas Bros, Public domain"
+   }
+  },
+  {
+   "id": "02-number",
+   "text": "Within seconds, a single gunshot was fired from inside the vehicle, striking Quinn and causing her to fall to the ground.",
+   "src": "axios.com; latimes.com",
+   "vis": {
+    "type": "number",
+    "title": "Shots fired",
+    "items": [
+     {
+      "value": "1",
+      "label": "single gunshot",
+      "at": "gunshot"
+     }
+    ],
+    "bg": "clip-0.mp4",
+    "credit": "FILE FOOTAGE: JanGerber, 2012, CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "03-quote",
+   "text": "San Francisco Police Chief Derrick Lew stated that the off-duty officer called police to report that he feared for his life.",
+   "src": "sfstandard.com; missionlocal.org",
+   "vis": {
+    "type": "quote",
+    "quote": "There are certain facts about the case that include the claim of self-defense.",
+    "who": "Chief Derrick Lew, SFPD",
+    "at": "life",
+    "bg": "clip-1.mp4",
+    "credit": "FILE FOOTAGE: JanGerber, 2012, CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "04-versus",
+   "text": "Teacher union and city officials are demanding an independent investigation by the California Attorney General's office.",
+   "src": "kvue.com; latimes.com",
+   "vis": {
+    "type": "versus",
+    "left": {
+     "label": "Unions",
+     "value": "Want state review"
+    },
+    "right": {
+     "label": "Prosecutors",
+     "value": "Weighing self defense",
+     "at": "Attorney"
+    },
+    "bg": "clip-2.mp4",
+    "credit": "FILE FOOTAGE: JanGerber, 2012, CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "05-outro",
+   "text": "Should the California Attorney General take over this case? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "Should the state take over this case?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Dllu, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:128_Balconies_of_1390_Market_Street,_San_Francisco.jpg",
+   "title": "128 Balconies of 1390 Market Street, San Francisco.jpg",
+   "q": "San Francisco street"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: Thomas Bros, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Sunset_District,_San_Francisco_1938.jpg",
+   "title": "Sunset District, San Francisco 1938.jpg",
+   "q": "Sunset District San Francisco"
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: Emw, CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Lowell_High_School_with_walkways_over_rail_tracks;_Lowell,_MA;_2011-08-20.JPG",
+   "title": "Lowell High School with walkways over rail tracks; Lowell, MA; 2011-08-20.JPG",
+   "q": "Lowell High School"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: JanGerber, 2012, CC BY-SA 3.0",
+   "old": true,
+   "page": "https://commons.wikimedia.org/wiki/File:2012-07-18_Market_Street_-_San_Francisco.webm",
+   "title": "2012-07-18 Market Street - San Francisco.webm",
+   "q": "San Francisco street",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: JanGerber, 2012, CC BY-SA 3.0",
+   "old": true,
+   "page": "https://commons.wikimedia.org/wiki/File:2012-07-18_Market_Street_-_San_Francisco.webm",
+   "title": "2012-07-18 Market Street - San Francisco.webm",
+   "q": "San Francisco street",
+   "seg": 1
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "FILE FOOTAGE: JanGerber, 2012, CC BY-SA 3.0",
+   "old": true,
+   "page": "https://commons.wikimedia.org/wiki/File:2012-07-18_Market_Street_-_San_Francisco.webm",
+   "title": "2012-07-18 Market Street - San Francisco.webm",
+   "q": "San Francisco street",
+   "seg": 2
+  },
+  {
+   "file": "clip-3.mp4",
+   "credit": "FILE FOOTAGE: JanGerber, 2012, CC BY-SA 3.0",
+   "old": true,
+   "page": "https://commons.wikimedia.org/wiki/File:2012-07-18_Market_Street_-_San_Francisco.ogv",
+   "title": "2012-07-18 Market Street - San Francisco.ogv",
+   "q": "San Francisco street",
+   "seg": 0
+  },
+  {
+   "file": "clip-4.mp4",
+   "credit": "FILE FOOTAGE: JanGerber, 2012, CC BY-SA 3.0",
+   "old": true,
+   "page": "https://commons.wikimedia.org/wiki/File:2012-07-18_Market_Street_-_San_Francisco.ogv",
+   "title": "2012-07-18 Market Street - San Francisco.ogv",
+   "q": "San Francisco street",
+   "seg": 1
+  },
+  {
+   "file": "clip-5.mp4",
+   "credit": "FILE FOOTAGE: JanGerber, 2012, CC BY-SA 3.0",
+   "old": true,
+   "page": "https://commons.wikimedia.org/wiki/File:2012-07-18_Market_Street_-_San_Francisco.ogv",
+   "title": "2012-07-18 Market Street - San Francisco.ogv",
+   "q": "San Francisco street",
+   "seg": 2
+  },
+  {
+   "file": "clip-6.mp4",
+   "credit": "FILE FOOTAGE: Government of California, 2019, Public domain",
+   "old": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Transgender_pride_flag_at_the_California_State_Capitol_on_the_Trans_Day_of_Remembrance_2019.ogv",
+   "title": "Transgender pride flag at the California State Capitol on the Trans Day of Remembrance 2019.ogv",
+   "q": "California state capitol",
+   "seg": 0
+  },
+  {
+   "file": "clip-7.mp4",
+   "credit": "FILE FOOTAGE: Government of California, 2019, Public domain",
+   "old": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Transgender_pride_flag_at_the_California_State_Capitol_on_the_Trans_Day_of_Remembrance_2019.ogv",
+   "title": "Transgender pride flag at the California State Capitol on the Trans Day of Remembrance 2019.ogv",
+   "q": "California state capitol",
+   "seg": 1
+  }
+ ],
+ "ms_voice": "en-US-BrianNeural",
+ "ms_rate": "+12%",
+ "ms_pitch": "+5Hz",
+ "ms_volume": "+8%",
+ "ms_punch": "soft"
+}
