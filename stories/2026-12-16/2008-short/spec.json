@@ -1,0 +1,154 @@
+{
+ "id": "2008-short",
+ "flavor": "mystery",
+ "format": "short",
+ "style": "journalism",
+ "tone": "tragedy",
+ "comp": "studio",
+ "voice": "af_heart",
+ "date": "Dec 16, 2026",
+ "region": "Haiti",
+ "title": "Thousands Flee Carrefour by Sea Amid Anti Gang Assault #shorts",
+ "story": "Thousands Flee by Sea as Anti-Gang Assault Compounds Crisis in Haitian City",
+ "sources": [
+  "hjnews.com: https://www.hjnews.com/news/national/thousands-evacuated-from-a-city-near-haitis-capital-as-international-forces-battle-local-gangs/article_1383e740-71d1-53c5-9df3-ad0fddf967e9.html",
+  "investing.com: https://www.investing.com/news/world-news/haitians-fleeing-gang-violence-ferried-to-safety-as-fighting-displaces-thousands-5083738",
+  "ukrmedia.news: https://ukrmedia.news/en/world/haiti-thousands-evacuate-by-boat-gang-offensive/",
+  "newsbreak.com: https://www.newsbreak.com/the-independent-517119/5066480710377-thousands-evacuated-from-a-city-near-haiti-s-capital-as-international-forces-battle-local-gangs",
+  "bdnews24.com: https://bdnews24.com/world/americas/tpqffx31tq",
+  "timesnownews.com: https://www.timesnownews.com/world/boats-packed-with-families-as-gang-violence-drives-people-away-from-haiti-article-156662733"
+ ],
+ "image_queries": [
+  "Port-au-Prince harbor",
+  "Carrefour Haiti coast"
+ ],
+ "footage_queries": [
+  "Haiti police patrol",
+  "Port-au-Prince street",
+  "Haiti boat transport",
+  "Haiti refugee camp",
+  "Port-au-Prince downtown",
+  "Haiti security forces"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "Thousands of residents are fleeing by sea from Carrefour in Haiti amid an intense military offensive against local gangs.",
+   "src": "Associated Press",
+   "vis": {
+    "type": "headline",
+    "kicker": "HAITI CRISIS",
+    "big": "THOUSANDS FLEE | BY SEA",
+    "sub": "Carrefour evacuation underway",
+    "subAt": "Carrefour",
+    "photo": "img-1.jpg",
+    "see": "Carrefour Haiti",
+    "credit": "File photo: CGC Forward, Public domain"
+   }
+  },
+  {
+   "id": "01-headline",
+   "text": "Families crowd onto boat decks with limited capacity, while humanitarian groups note severe shortages of drinking water and food.",
+   "src": "Reuters",
+   "vis": {
+    "type": "headline",
+    "kicker": "BOAT ESCAPE",
+    "big": "CROWDED DECKS | NO WATER",
+    "sub": "Severe humanitarian shortages",
+    "subAt": "shortages",
+    "photo": "img-0.jpg",
+    "see": "Port-au-Prince harbor",
+    "credit": "File photo: U.S. Department of Defense Current Photos, Public domain"
+   }
+  },
+  {
+   "id": "02-number",
+   "text": "The United Nations International Organization for Migration and the UN Office for the Coordination of Humanitarian Affairs recorded over 2800 displacements in Port-au-Prince and Carrefour early this month.",
+   "src": "Associated Press",
+   "vis": {
+    "type": "number",
+    "title": "UN Recorded Displacements",
+    "items": [
+     {
+      "value": "2,800",
+      "label": "displaced people",
+      "at": "2800"
+     }
+    ]
+   }
+  },
+  {
+   "id": "03-headline",
+   "text": "Haitian police and soldiers are working alongside troops from El Salvador and a private security firm in the operation.",
+   "src": "investing.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "SECURITY FORCES",
+    "big": "TROOPS DEPLOYED | IN CARREFOUR",
+    "sub": "Joint military operation",
+    "subAt": "operation",
+    "photo": "img-0.jpg",
+    "see": "Haitian National Police",
+    "credit": "File photo: U.S. Department of Defense Current Photos, Public domain"
+   }
+  },
+  {
+   "id": "04-quote",
+   "text": "Resident King Boumkweck tells Reuters that authorities are sending people to Léogâne where some have nowhere else to go.",
+   "src": "Reuters",
+   "vis": {
+    "type": "quote",
+    "quote": "Some of them don't know anyone there, and some have nowhere else to go.",
+    "who": "King Boumkweck, Carrefour resident",
+    "at": "Boumkweck"
+   },
+   "say": "Resident King Boom kweck tells Reuters that authorities are sending people to Léogâne where some have nowhere else to go."
+  },
+  {
+   "id": "05-headline",
+   "text": "Officials state that displaced residents are being housed in local schools utilized as temporary shelters, though final totals from Saturday remain unconfirmed.",
+   "src": "Associated Press",
+   "vis": {
+    "type": "headline",
+    "kicker": "SHELTERS",
+    "big": "SCHOOLS USED | AS SHELTERS",
+    "sub": "Evacuation totals unconfirmed",
+    "subAt": "unconfirmed",
+    "photo": "img-1.jpg",
+    "see": "Leogane Haiti",
+    "credit": "File photo: CGC Forward, Public domain"
+   }
+  },
+  {
+   "id": "06-outro",
+   "text": "Can international forces stabilize Carrefour? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "Can international forces stabilize Carrefour?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: U.S. Department of Defense Current Photos, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Members_of_the_Haitian_National_Police_Force_marching_band_stand_at_parade.jpg",
+   "title": "Members of the Haitian National Police Force marching band stand at parade.jpg",
+   "q": "Haitian National Police"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: CGC Forward, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Damage_to_Port-au-Prince_harbor_2010-01-13_1.JPG",
+   "title": "Damage to Port-au-Prince harbor 2010-01-13 1.JPG",
+   "q": "Port-au-Prince harbor"
+  }
+ ],
+ "clips": [],
+ "pronunciation_hold": [
+  "Carrefour"
+ ],
+ "speed": 1.03
+}
