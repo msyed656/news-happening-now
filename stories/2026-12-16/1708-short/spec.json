@@ -1,0 +1,180 @@
+{
+ "id": "1708-short",
+ "flavor": "mystery",
+ "format": "short",
+ "style": "journalism",
+ "tone": "tragedy",
+ "comp": "studio",
+ "voice": "af_heart",
+ "date": "Dec 16, 2026",
+ "region": "Minneapolis, Minnesota",
+ "title": "Border Agent Charged With Murder in Death of Alex Pretti #shorts",
+ "story": "Officer charged with murder in death of Alex Pretti. And, takeaways from G20",
+ "sources": [
+  "pbs.org: https://www.pbs.org/newshour/nation/immigration-officer-charged-with-murder-in-shooting-death-of-alex-pretti-in-minneapolis",
+  "dailyadvance.com: https://www.dailyadvance.com/news/national/ap-news-in-brief-at-6-04-p-m-est/article_83649bb2-27cd-517c-8d64-9fc1dad05567.html",
+  "mediaite.com: https://www.mediaite.com/media/news/federal-officer-charged-with-murder-over-shooting-of-ice-protester-alex-pretti/",
+  "cbsnews.com: https://www.cbsnews.com/minnesota/news/border-patrol-officer-charged-murder-alex-pretti-killing-minneapolis/",
+  "theguardian.com: https://www.theguardian.com/us-news/2026/dec/15/alex-pretti-jesus-ochoa-charge-murder",
+  "globalnews.ca: https://globalnews.ca/news/12194648/alex-pretti-shooting-immigration-officer-charged-murder-minneapolis/"
+ ],
+ "image_queries": [
+  "Minneapolis skyline",
+  "US Customs and Border Protection"
+ ],
+ "footage_queries": [
+  "Minneapolis street",
+  "Minnesota Capitol",
+  "police car lights",
+  "protest sign",
+  "courthouse building",
+  "federal building"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "A federal agent shot a kneeling nurse eight times while his own gun was already disarmed, according to court documents.",
+   "src": "cbsnews.com, theguardian.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "MINNEAPOLIS SHOOTING",
+    "big": "Agent Charged | With Murder",
+    "sub": "Alex Pretti case",
+    "subAt": "agent",
+    "photo": "img-0.jpg",
+    "see": "Minneapolis",
+    "credit": "File photo: shannonpatric17, CC BY 2.0"
+   }
+  },
+  {
+   "id": "01-photo",
+   "text": "On January 24, 2026, 37-year-old intensive care nurse Alex Pretti was killed by federal immigration officers on Nicollet Avenue in Minneapolis.",
+   "src": "pbs.org, cbsnews.com",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-0.mp4",
+    "caption": "Nicollet Avenue shooting",
+    "see": "Nicollet Avenue Minneapolis",
+    "at": "Minneapolis",
+    "credit": "FILE FOOTAGE: [1], 2013, CC BY 2.0"
+   }
+  },
+  {
+   "id": "02-number",
+   "text": "Prosecutors say Border Patrol agent Jesus Ochoa fired eight of the 10 bullets that struck Pretti within a span of about five seconds.",
+   "src": "mediaite.com, cbsnews.com",
+   "vis": {
+    "type": "number",
+    "title": "Shots Fired",
+    "items": [
+     {
+      "value": "8",
+      "label": "bullets fired by Ochoa",
+      "at": "eight"
+     },
+     {
+      "value": "5",
+      "label": "seconds of shooting",
+      "at": "five"
+     }
+    ],
+    "bg": "clip-0.mp4",
+    "credit": "FILE FOOTAGE: [1], 2013, CC BY 2.0"
+   }
+  },
+  {
+   "id": "03-quote",
+   "text": "Hennepin County Attorney Mary Moriarty stated that Alex showed up for his community and was shot in the back through the heart.",
+   "src": "theguardian.com, cbsnews.com",
+   "vis": {
+    "type": "quote",
+    "quote": "Alex showed up for his community. And he was shot in the back, through the heart.",
+    "who": "Mary Moriarty, Hennepin County Attorney",
+    "at": "Moriarty",
+    "bg": "clip-0.mp4",
+    "credit": "FILE FOOTAGE: [1], 2013, CC BY 2.0"
+   }
+  },
+  {
+   "id": "04-versus",
+   "text": "The Department of Homeland Security dismissed the charges as politically motivated retaliation and blamed local sanctuary city policies.",
+   "src": "pbs.org, globalnews.ca",
+   "vis": {
+    "type": "versus",
+    "left": {
+     "label": "Prosecutors",
+     "value": "Second-degree murder charges",
+     "at": "charges"
+    },
+    "right": {
+     "label": "DHS",
+     "value": "Politically motivated retaliation",
+     "at": "retaliation"
+    },
+    "bg": "clip-0.mp4",
+    "credit": "FILE FOOTAGE: [1], 2013, CC BY 2.0"
+   }
+  },
+  {
+   "id": "05-number",
+   "text": "Ochoa faces up to forty years in prison if convicted, though his exact whereabouts are currently unknown while a nationwide arrest warrant is active.",
+   "src": "dailyadvance.com, cbsnews.com",
+   "vis": {
+    "type": "number",
+    "title": "Legal Status",
+    "items": [
+     {
+      "value": "40",
+      "label": "years maximum prison sentence",
+      "at": "forty"
+     },
+     {
+      "value": "$1 Million",
+      "label": "bail amount on arrest warrant",
+      "at": "warrant"
+     }
+    ],
+    "bg": "clip-0.mp4",
+    "credit": "FILE FOOTAGE: [1], 2013, CC BY 2.0"
+   }
+  },
+  {
+   "id": "06-outro",
+   "text": "Should federal officers face state prosecution for actions during local operations? Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "Should federal officers face state prosecution?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: shannonpatric17, CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Downtown_minneapolis_kansas_2009.jpg",
+   "title": "Downtown minneapolis kansas 2009.jpg",
+   "q": "Minneapolis"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: AlexiusHoratius, CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Minneapolis_skyline_51.JPG",
+   "title": "Minneapolis skyline 51.JPG",
+   "q": "Minneapolis skyline"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: [1], 2013, CC BY 2.0",
+   "old": true,
+   "page": "https://commons.wikimedia.org/wiki/File:VIDEO-_Rally_for_the_same_sex_marriage_in_the_Minnesota_capitol.webm",
+   "title": "VIDEO- Rally for the same sex marriage in the Minnesota capitol.webm",
+   "q": "Minnesota Capitol",
+   "seg": 0
+  }
+ ],
+ "speed": 1.03
+}
