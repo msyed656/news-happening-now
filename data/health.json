@@ -2076,7 +2076,32 @@
     }
    ],
    "actions": []
+  },
+  {
+   "at": "2026-12-16T16:13:50.436Z",
+   "ok": false,
+   "problems": [
+    {
+     "what": "Run 49835008442 failed",
+     "detail": "Azure voice failed: check AZURE_SPEECH_KEY / region, or the free monthly limit.",
+     "fix": "human",
+     "log": "make\tMake the video\t2026-12-16T16:08:51.6788075Z ERROR: [youtube] 9JYvcEVlu3s: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies\nmake\tMake the video\t2026-12-16T16:08:55.2038064Z ERROR: [youtube] ffiXKXGZ57Q: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies\nmake\tMake the video\t2026-12-16T16:13:09.5874597Z if (spec.pronunciation_hold?.length) throw new Error(`pronunciation still wrong for: ${spec.pronunciation_hold.join(', ')} (add a respelling to kit/qa/news-terms.tsv); not uploaded`);\nmake\tMake the video\t2026-12-16T16:13:09.5877041Z Error: pronunciation still wrong for: Zelenskyy (add a respelling to kit/qa/news-terms.tsv); not uploaded\nmake\tMake the video\t2026-12-16T16:13:09.5946818Z UPLOAD FAILED: \nmake\tMake the video\t2026-12-16T16:13:09.6337635Z ##[error]Process completed with exit code 1."
+    },
+    {
+     "what": "Run 49821800197 failed",
+     "detail": "Network or Gemini rate-limit hiccup.",
+     "fix": "retry",
+     "log": "make\tUNKNOWN STEP\t2026-12-16T15:10:38.5045485Z Error: pronunciation still wrong for: Mwarogo, Karembo (add a respelling to kit/qa/news-terms.tsv); not uploaded\nmake\tUNKNOWN STEP\t2026-12-16T15:10:38.5102525Z UPLOAD FAILED: \nmake\tUNKNOWN STEP\t2026-12-16T15:10:38.5406300Z ##[error]Process completed with exit code 1.\nmake\tUNKNOWN STEP\t2026-12-16T15:10:39.2060255Z (node:5448) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.\nmake\tUNKNOWN STEP\t2026-12-16T15:10:40.1631225Z ^[[36;1mgit commit -qm \"story: $(cat .last-story 2>/dev/null || echo failed run)\"^[[0m\nmake\tUNKNOWN STEP\t2026-12-16T15:10:40.1631591Z ^[[36;1m# several runs can finish together: retry, and on a clash keep this run's records (never fails the run)^[[0m"
+    },
+    {
+     "what": "Run 49815453822 failed",
+     "detail": "Azure voice failed: check AZURE_SPEECH_KEY / region, or the free monthly limit.",
+     "fix": "human",
+     "log": "make\tUNKNOWN STEP\t2026-12-16T14:43:39.3296759Z Error: pronunciation still wrong for: Chinakuri (add a respelling to kit/qa/news-terms.tsv); not uploaded\nmake\tUNKNOWN STEP\t2026-12-16T14:43:39.3368250Z UPLOAD FAILED: \nmake\tUNKNOWN STEP\t2026-12-16T14:43:39.3780150Z ##[error]Process completed with exit code 1.\nmake\tUNKNOWN STEP\t2026-12-16T14:43:40.2893391Z (node:4969) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.\nmake\tUNKNOWN STEP\t2026-12-16T14:43:42.1452686Z ^[[36;1mgit commit -qm \"story: $(cat .last-story 2>/dev/null || echo failed run)\"^[[0m\nmake\tUNKNOWN STEP\t2026-12-16T14:43:42.1453341Z ^[[36;1m# several runs can finish together: retry, and on a clash keep this run's records (never fails the run)^[[0m"
+    }
+   ],
+   "actions": []
   }
  ],
- "status": "Run 49821800197 failed; Run 49815453822 failed; Run 49809552453 failed"
+ "status": "Run 49835008442 failed; Run 49821800197 failed; Run 49815453822 failed"
 }
