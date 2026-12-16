@@ -1,0 +1,146 @@
+{
+ "id": "1408-short",
+ "flavor": "mystery",
+ "format": "short",
+ "style": "editorial",
+ "tone": "tragedy",
+ "comp": "studio",
+ "voice": "af_heart",
+ "date": "Dec 16, 2026",
+ "region": "Belarus",
+ "title": "U.S. Envoys Oversee Major Prisoner Swap in Belarus #shorts",
+ "story": "Trump envoys oversee major prisoner swap even as U.S. warmth with Russia dismays Ukraine",
+ "sources": [
+  "cbc.ca: https://www.cbc.ca/news/world/belarus-russia-ukraine-swap-day2-witkoff-kushner-9.7463475",
+  "reflector.com: https://www.reflector.com/news/national/trump-envoys-go-to-belarus-to-see-major-russia-ukraine-prisoner-exchange/article_e72d1f4d-f0b4-5d82-ada3-2fe6f2438a52.html",
+  "theguardian.com: https://www.theguardian.com/world/2026/dec/15/russia-ukraine-prisoner-exchange",
+  "cbsnews.com: https://www.cbsnews.com/news/russia-ukraine-war-kushner-witkoff-prisoner-swap-second-day/",
+  "kyivindependent.com: https://kyivindependent.com/exclusive-trumps-envoys-expected-to-attend-major-ukraine-russia-pow-exchange-on-dec-16/",
+  "cnn.com: https://www.cnn.com/2026/12/15/europe/russia-ukraine-prisoner-swap-intl"
+ ],
+ "image_queries": [
+  "Jared Kushner",
+  "Steve Witkoff"
+ ],
+ "footage_queries": [
+  "Belarus border crossing",
+  "Homel airport",
+  "Kyiv street",
+  "White House press conference",
+  "United Nations headquarters",
+  "Moscow Kremlin"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "U.S. envoys Steve Witkoff and Jared Kushner traveled to Belarus to oversee a massive prisoner exchange.",
+   "src": "cnn.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "PRISONER SWAP",
+    "big": "U.S. Envoys Oversee | Exchange in Belarus",
+    "sub": "Thousands return home",
+    "subAt": "Thousands",
+    "see": "Jared Kushner"
+   }
+  },
+  {
+   "id": "01-number",
+   "text": "The first wave involved 500 prisoners from each side at the Novaya Guta border crossing.",
+   "src": "kyivindependent.com",
+   "vis": {
+    "type": "number",
+    "title": "First Wave",
+    "items": [
+     {
+      "value": "500",
+      "label": "prisoners from each side",
+      "at": "500"
+     }
+    ]
+   }
+  },
+  {
+   "id": "02-number",
+   "text": "A total of 3,404 prisoners are slated to return home under the finalized agreement.",
+   "src": "cbsnews.com",
+   "vis": {
+    "type": "number",
+    "title": "Total Deal",
+    "items": [
+     {
+      "value": "3,404",
+      "label": "total prisoners",
+      "at": "3,404"
+     }
+    ]
+   }
+  },
+  {
+   "id": "03-quote",
+   "text": "Ukrainian President Volodymyr Zelenskyy noted that seriously ill and wounded soldiers held since 2022 are among those released.",
+   "src": "cnn.com",
+   "vis": {
+    "type": "quote",
+    "quote": "Among those released are some who are seriously ill or severely wounded.",
+    "who": "Volodymyr Zelenskyy, Ukrainian President",
+    "at": "released"
+   }
+  },
+  {
+   "id": "04-photo",
+   "text": "Meanwhile, The Guardian reported that Russian drones and missiles killed 12 people in Ukraine from late Tuesday to early Wednesday.",
+   "src": "theguardian.com",
+   "vis": {
+    "type": "photo",
+    "caption": "Ongoing attacks in Ukraine",
+    "see": "Kyiv skyline",
+    "at": "killed"
+   }
+  },
+  {
+   "id": "05-versus",
+   "text": "While this humanitarian breakthrough occurs, U.S. warmth toward Russia continues to cause anxiety in Kyiv.",
+   "src": "The Guardian",
+   "vis": {
+    "type": "versus",
+    "left": {
+     "label": "Washington",
+     "value": "Diplomatic warmth"
+    },
+    "right": {
+     "label": "Kyiv",
+     "value": "Growing unease",
+     "at": "Kyiv"
+    }
+   }
+  },
+  {
+   "id": "06-outro",
+   "text": "Will these prisoner swaps lead to lasting peace? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "Will these swaps lead to lasting peace?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: The White House, 2025, Public domain",
+   "old": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Steve_Witkoff_Sworn_In_at_the_Oval_Office,_May_6,_2025.webm",
+   "title": "Steve Witkoff Sworn In at the Oval Office, May 6, 2025.webm",
+   "q": "Steve Witkoff",
+   "seg": 0
+  }
+ ],
+ "pronunciation_hold": [
+  "Novaya",
+  "Zelenskyy"
+ ],
+ "speed": 1.03
+}
