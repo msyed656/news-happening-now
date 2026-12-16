@@ -200,6 +200,9 @@ out.scenes.forEach((s, i) => {
 });
 { const o = out.scenes.at(-1); if (!/follow for news every hour/i.test(o.text)) o.text = o.text.trim() + ' Follow for news every hour.'; if (!o.text.includes('?')) o.text = o.text.replace(/\s*Follow for news every hour\.?\s*$/i, '') + ' What do you think? Tell us in the comments. Follow for news every hour.';
   o.vis = { ...(o.vis || {}), type: 'outro', q: o.vis?.q || o.text.split('?')[0].split(/[.!]\s+/).pop() + '?', cta: 'Follow for news every hour' }; }
+// TONE GUARD (16 Dec): a story where someone was killed, died or was shot is a tragedy whatever the writer chose, so it
+// gets the quiet score, no graphic sound effects and a serious style
+if (out.tone !== 'tragedy' && /\b(killed|killing|dead|died|dies|death toll|shot dead|fatally|murder(ed)?|shooting|victims?|massacre|casualties)\b/i.test(out.scenes.map((s) => s.text).join(' '))) { console.log(`tone ${out.tone} -> tragedy (deaths in the story)`); out.tone = 'tragedy'; }
 // STYLE: the bang-motion style that best fits THIS story (operator: journalism = serious news, collage = weird/science/fun,
 // poster = big numbers, sketch = history, editorial = calm explainers), and never the same style as the previous video.
 // Tragedies and conflicts only ever get journalism or editorial.

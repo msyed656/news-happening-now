@@ -191,9 +191,12 @@ mus = reverb(mus, 1.6, 0.9)
 # ---------------- SFX on cues ----------------
 G = {'stamp': 0.85, 'pop': 0.6, 'jet': 0.55, 'ping': 0.5, 'blip': 0.5, 'draw': 0.9, 'thud': 1.0, 'switch': 0.8, 'hit': 0.6, 'whoosh': 0.55, 'ticks12': 0.8, 'ticks6': 0.8}
 whoosh = wav(os.path.join(KIT, 'whoosh.wav')); boom = wav(os.path.join(KIT, 'hook-boom.wav'))
+muted = 0
 for name, c in TL['cues'].items():
     t0, k = c['t'], c['sfx']
-    if k in ('boom', 'siren') and MOOD == 'tragedy': continue  # no explosion/siren hook on a tragedy
+    # operator 16 Dec (San Francisco shooting Short: counter ticks + stamp under a number at 15-17 s): a tragedy gets NO
+    # graphic sound effects at all, only the soft scene whoosh. Counted and logged so QA can see it held.
+    if MOOD == 'tragedy' and k != 'whoosh': muted += 1; continue
     if k == 'boom': add(sfx, 0.0, boom, 1.4)
     elif k == 'siren': add(sfx, t0, sfx_siren(), 0.75)
     elif k == 'stamp': add(sfx, t0, sfx_stamp(), G[k])
@@ -209,6 +212,7 @@ for name, c in TL['cues'].items():
     elif k == 'ticks12': add(sfx, t0, ticks(12), G[k])
     elif k == 'ticks6': add(sfx, t0, ticks(3, f0=700, f1=900), G[k]); add(sfx, t0 + 0.45, ticks(3, f0=700, f1=900), G[k])
 
+if MOOD == 'tragedy': print(f'QA tragedy sound: {muted} graphic sound effect(s) left out (only soft whooshes)')
 # ---------------- narration ----------------
 voice = np.zeros((N, 2))
 for s in TL['scenes']:
