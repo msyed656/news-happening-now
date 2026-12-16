@@ -1,0 +1,222 @@
+{
+ "id": "0637-short",
+ "flavor": "mystery",
+ "format": "short",
+ "style": "journalism",
+ "tone": "tragedy",
+ "comp": "studio",
+ "voice": "af_heart",
+ "date": "Dec 16, 2026",
+ "region": "Washington D.C.",
+ "title": "House Panel Accuses US Agencies Of Downplaying Havana Syndrome #shorts",
+ "story": "The Havana Syndrome Mystery Is Getting Harder for Washington to Ignore",
+ "sources": [
+  "cbsnews.com: https://www.cbsnews.com/news/lawmakers-havana-syndrome-medical-report/",
+  "dailyrecordnews.com: https://www.dailyrecordnews.com/ap_news/us/house-panel-says-intelligence-agencies-interfered-with-medical-findings-about-havana-syndrome/article_89f35aa1-786f-508e-a200-53d42c80dd7d.html",
+  "casrai.org: https://casrai.org/news/house-intelligence-report-nih-havana-syndrome-studies-2026",
+  "theguardian.com: https://www.theguardian.com/world/2026/dec/09/havana-syndrome-house-committee-report-findings-cia",
+  "kanw.org: https://www.kanw.org/npr-news/2026-12-08/house-panel-says-cia-interfered-with-findings-about-havana-syndrome",
+  "house.gov: https://intelligence.house.gov/2026/12/08/chairman-crawford-house-intelligence-committee-release-unclassified-investigative-report-into-ics-mishandling-of-anomalous-health-incidents/"
+ ],
+ "image_queries": [
+  "Washington D.C. Capitol",
+  "CIA headquarters"
+ ],
+ "footage_queries": [
+  "US Capitol building exterior",
+  "US House of Representatives chamber",
+  "Washington DC street view",
+  "CIA headquarters Langley",
+  "NIH building exterior",
+  "US government press conference"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "Over 1,400 federal personnel have reported unexplained neurological symptoms from Havana Syndrome over the last decade.",
+   "src": "Associated Press, CBS News",
+   "vis": {
+    "type": "headline",
+    "kicker": "MYSTERY ILLNESS",
+    "big": "1,400+ Personnel | Report Symptoms",
+    "sub": "Decade-long investigation into brain injuries",
+    "subAt": "personnel",
+    "photo": "img-0.jpg",
+    "see": "Washington DC Capitol",
+    "credit": "File photo: Diego Delso, CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "01-headline",
+   "text": "The Republican-led House Permanent Select Committee on Intelligence released an 83-page unclassified report on December 8, 2026.",
+   "src": "Associated Press",
+   "vis": {
+    "type": "headline",
+    "kicker": "CONGRESSIONAL REPORT",
+    "big": "83-Page Report | Released by House",
+    "sub": "Intelligence Committee findings published",
+    "subAt": "report",
+    "photo": "clip-0.mp4",
+    "see": "US House of Representatives chamber",
+    "credit": "FILE FOOTAGE: USDAgov, Take, Public domain"
+   }
+  },
+  {
+   "id": "02-versus",
+   "text": "The panel stated that U.S. intelligence agencies and the CIA engaged in a years-long effort to interfere with medical findings.",
+   "src": "Associated Press, CASRAI",
+   "vis": {
+    "type": "versus",
+    "left": {
+     "label": "House Panel",
+     "value": "Agencies interfered with findings",
+     "at": "panel"
+    },
+    "right": {
+     "label": "The CIA",
+     "value": "Disputes mishandling research",
+     "at": "CIA"
+    },
+    "bg": "clip-3.mp4",
+    "credit": "FILE FOOTAGE: Central Intelligence Agency, Take, Public domain"
+   }
+  },
+  {
+   "id": "03-quote",
+   "text": "House Intelligence Committee Chairman Rick Crawford pointed to the selective exclusion of intelligence and an ethically flawed medical study.",
+   "src": "CBS News",
+   "vis": {
+    "type": "quote",
+    "quote": "selective exclusion of intelligence",
+    "who": "Rick Crawford, Chairman",
+    "at": "selective",
+    "photo": "clip-1.mp4",
+    "see": "Rick Crawford politician",
+    "credit": "FILE FOOTAGE: USDAgov, Take, Public domain",
+    "bg": "clip-1.mp4"
+   }
+  },
+  {
+   "id": "04-quote",
+   "text": "Former CIA officer Marc Polymeropoulos described the findings as vindication for victims, adding his medical care was delayed almost a year.",
+   "src": "CBS News",
+   "vis": {
+    "type": "quote",
+    "quote": "vindication for the victims, as it should be clear that our feelings of abandonment and betrayal have been quite warranted",
+    "who": "Marc Polymeropoulos, Former CIA Officer",
+    "at": "vindication",
+    "photo": "clip-2.mp4",
+    "see": "CIA headquarters Langley",
+    "credit": "FILE FOOTAGE: USDAgov, Take, Public domain",
+    "bg": "clip-2.mp4"
+   }
+  },
+  {
+   "id": "05-list",
+   "text": "While the unclassified report left the underlying cause and foreign adversary involvement unanswered, the Department of Justice will review two criminal referrals.",
+   "src": "Associated Press, CASRAI",
+   "vis": {
+    "type": "list",
+    "title": "Next Steps",
+    "items": [
+     {
+      "label": "DOJ reviews criminal referrals",
+      "at": "Department"
+     },
+     {
+      "label": "NIH reviews past studies"
+     },
+     {
+      "label": "Cause remains unconfirmed",
+      "at": "cause"
+     }
+    ],
+    "bg": "clip-4.mp4",
+    "credit": "FILE FOOTAGE: Central Intelligence Agency, Take, Public domain"
+   }
+  },
+  {
+   "id": "06-outro",
+   "text": "Should the Department of Justice pursue criminal charges over these findings? Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "Should DOJ pursue criminal charges?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Diego Delso, CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Capitol,_Washington,_D.C._USA4.jpg",
+   "title": "Capitol, Washington, D.C. USA4.jpg",
+   "q": "Washington DC Capitol"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: Carol M. Highsmith, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_CIA_headquarters,_Langley,_Virginia_14762v.jpg",
+   "title": "Aerial view of CIA headquarters, Langley, Virginia 14762v.jpg",
+   "q": "CIA headquarters"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: USDAgov, Take, Public domain",
+   "old": true,
+   "page": "https://commons.wikimedia.org/wiki/File:World_War_II_aircraft_fly_above_the_skies_of_Washington,_D_C_on_Friday,_May_8,_2015_on_the_70th_anniversary_of_Victory_in_Europe_(VE)_Day,_as_part_of_the_Arsenal_of_Democracy_World_War_II_Victory_Capitol_Flyove_(20150508-OC-LSC-0105).webm",
+   "title": "World War II aircraft fly above the skies of Washington, D C on Friday, May 8, 2015 on the 70th anniversary of Victory in Europe (VE) Day, as part of the Arsenal of Democracy World War II Victory Capitol Flyove (20150508-OC-LSC-0105).webm",
+   "q": "Washington DC Capitol",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: USDAgov, Take, Public domain",
+   "old": true,
+   "page": "https://commons.wikimedia.org/wiki/File:World_War_II_aircraft_fly_above_the_skies_of_Washington,_D_C_on_Friday,_May_8,_2015_on_the_70th_anniversary_of_Victory_in_Europe_(VE)_Day,_as_part_of_the_Arsenal_of_Democracy_World_War_II_Victory_Capitol_Flyove_(20150508-OC-LSC-0105).webm",
+   "title": "World War II aircraft fly above the skies of Washington, D C on Friday, May 8, 2015 on the 70th anniversary of Victory in Europe (VE) Day, as part of the Arsenal of Democracy World War II Victory Capitol Flyove (20150508-OC-LSC-0105).webm",
+   "q": "Washington DC Capitol",
+   "seg": 1
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "FILE FOOTAGE: USDAgov, Take, Public domain",
+   "old": true,
+   "page": "https://commons.wikimedia.org/wiki/File:World_War_II_aircraft_fly_above_the_skies_of_Washington,_D_C_on_Friday,_May_8,_2015_on_the_70th_anniversary_of_Victory_in_Europe_(VE)_Day,_as_part_of_the_Arsenal_of_Democracy_World_War_II_Victory_Capitol_Flyove_(20150508-OC-LSC-0105).webm",
+   "title": "World War II aircraft fly above the skies of Washington, D C on Friday, May 8, 2015 on the 70th anniversary of Victory in Europe (VE) Day, as part of the Arsenal of Democracy World War II Victory Capitol Flyove (20150508-OC-LSC-0105).webm",
+   "q": "Washington DC Capitol",
+   "seg": 2
+  },
+  {
+   "file": "clip-3.mp4",
+   "credit": "FILE FOOTAGE: Central Intelligence Agency, Take, Public domain",
+   "old": true,
+   "page": "https://commons.wikimedia.org/wiki/File:President_Carter_Speaking_at_CIA_Headquarters,_16_August_1978.webm",
+   "title": "President Carter Speaking at CIA Headquarters, 16 August 1978.webm",
+   "q": "CIA headquarters",
+   "seg": 0
+  },
+  {
+   "file": "clip-4.mp4",
+   "credit": "FILE FOOTAGE: Central Intelligence Agency, Take, Public domain",
+   "old": true,
+   "page": "https://commons.wikimedia.org/wiki/File:President_Carter_Speaking_at_CIA_Headquarters,_16_August_1978.webm",
+   "title": "President Carter Speaking at CIA Headquarters, 16 August 1978.webm",
+   "q": "CIA headquarters",
+   "seg": 1
+  },
+  {
+   "file": "clip-5.mp4",
+   "credit": "FILE FOOTAGE: Central Intelligence Agency, Take, Public domain",
+   "old": true,
+   "page": "https://commons.wikimedia.org/wiki/File:President_Carter_Speaking_at_CIA_Headquarters,_16_August_1978.webm",
+   "title": "President Carter Speaking at CIA Headquarters, 16 August 1978.webm",
+   "q": "CIA headquarters",
+   "seg": 2
+  }
+ ],
+ "speed": 1.03
+}
