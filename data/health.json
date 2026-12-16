@@ -1215,7 +1215,20 @@
     }
    ],
    "actions": []
+  },
+  {
+   "at": "2026-12-16T05:15:40.641Z",
+   "ok": false,
+   "problems": [
+    {
+     "what": "Run 49707246739 failed",
+     "detail": "No story passed the fact check this hour (fewer than 2 independent outlets). Nothing was published, on purpose.",
+     "fix": "retry",
+     "log": "make\tUNKNOWN STEP\t2026-12-16T04:07:57.1098022Z (node:3829) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.\nmake\tUNKNOWN STEP\t2026-12-16T04:08:26.7515256Z if (!cands.length && !process.env.BRIEF) throw new Error('no new trending world story found');\nmake\tUNKNOWN STEP\t2026-12-16T04:08:26.7515912Z Error: no new trending world story found\nmake\tUNKNOWN STEP\t2026-12-16T04:08:26.7562940Z ##[error]Process completed with exit code 1.\nmake\tUNKNOWN STEP\t2026-12-16T04:08:26.9588052Z ^[[36;1mgit commit -qm \"story: $(cat .last-story 2>/dev/null || echo failed run)\"^[[0m\nmake\tUNKNOWN STEP\t2026-12-16T04:08:26.9588683Z ^[[36;1m# several runs can finish together: retry, and on a clash keep this run's records (never fails the run)^[[0m"
+    }
+   ],
+   "actions": []
   }
  ],
- "status": "Hourly Short is late; Run 49707246739 failed"
+ "status": "Run 49707246739 failed"
 }
