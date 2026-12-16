@@ -1,0 +1,168 @@
+{
+ "id": "0537-short",
+ "flavor": "care",
+ "format": "short",
+ "style": "journalism",
+ "tone": "tragedy",
+ "comp": "studio",
+ "voice": "ms:en-US-BrianNeural",
+ "date": "Dec 16, 2026",
+ "region": "San Francisco",
+ "title": "Off-Duty CBP Officer Fatally Shoots Educator in San Francisco #shorts",
+ "story": "Off-duty CBP officer feared for his and daughter's life before fatally shooting educator in San Francisco, police say",
+ "sources": [
+  "cbsnews.com: https://www.cbsnews.com/sanfrancisco/news/san-francisco-cbp-shooting-border-patrol-officer-educator-killed/",
+  "missionlocal.org: https://missionlocal.org/2026/12/customs-border-protection-shooting-san-francisco-olivia-kim-quinn/",
+  "kvue.com: https://www.kvue.com/article/news/nation-world/san-francisco-road-rage-olivia-kim-quinn-cbp-officer-fatal-shooting-dashcam-video/507-414a7f90-34a1-4d14-afc5-fa8d46fd31e4",
+  "kqed.org: https://www.kqed.org/news/12114267/san-francisco-educators-demand-independent-investigation-into-olivia-kim-quinn-shooting",
+  "ktvu.com: https://www.ktvu.com/news/off-duty-cbp-officer-olivia-quinn-shooting-san-francisco",
+  "iheart.com: https://wibafm.iheart.com/content/2026-12-14-hundreds-mourn-educator-killed-by-border-officer/"
+ ],
+ "image_queries": [
+  "San Francisco City Hall",
+  "Lowell High School"
+ ],
+ "footage_queries": [
+  "San Francisco Sunset District",
+  "San Francisco police car",
+  "San Francisco City Hall",
+  "San Francisco street traffic",
+  "San Francisco courthouse",
+  "San Francisco protest"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "An off-duty Customs and Border Protection officer fatally shot a motorist in San Francisco after a road rage encounter.",
+   "src": "cbsnews.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "SAN FRANCISCO",
+    "big": "OFFICER SHOOTS | MOTORIST DEAD",
+    "sub": "Road rage turns fatal",
+    "subAt": "fatal",
+    "photo": "img-0.jpg",
+    "see": "San Francisco Sunset District",
+    "credit": "File photo: Thomas Bros, Public domain"
+   }
+  },
+  {
+   "id": "01-photo",
+   "text": "Police say 50-year-old Olivia Kim Quinn followed the officer's vehicle while screaming death threats, then struck his car with an umbrella.",
+   "src": "kqed.com",
+   "vis": {
+    "type": "photo",
+    "photo": "img-2.jpg",
+    "caption": "Road rage incident in San Francisco",
+    "at": "Quinn",
+    "see": "San Francisco street traffic",
+    "credit": "File photo: Dllu, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "02-number",
+   "text": "The off-duty officer called 911 before firing a single shot through his window, and police confirm his daughter was inside the car.",
+   "src": "kvue.com",
+   "vis": {
+    "type": "number",
+    "title": "Key Details",
+    "items": [
+     {
+      "value": "1",
+      "label": "shot fired",
+      "at": "shot"
+     },
+     {
+      "value": "50",
+      "label": "victim age"
+     }
+    ]
+   }
+  },
+  {
+   "id": "03-quote",
+   "text": "San Francisco Police Chief Derrick Lew states the officer feared for his life, and that the verbal threats were independently corroborated by video.",
+   "src": "ktvu.com",
+   "vis": {
+    "type": "quote",
+    "quote": "There are certain facts about the case that include the claim of self-defense.",
+    "who": "Derrick Lew, San Francisco Police Chief",
+    "at": "life"
+   }
+  },
+  {
+   "id": "04-headline",
+   "text": "Colleagues remember Quinn as a dedicated special education paraeducator at Lowell High School and a mother of two.",
+   "src": "missionlocal.org",
+   "vis": {
+    "type": "headline",
+    "kicker": "VICTIM PROFILE",
+    "big": "DEDICATED EDUCATOR | MOTHER OF TWO",
+    "sub": "Lowell High School staff",
+    "subAt": "educator",
+    "photo": "img-1.jpg",
+    "see": "Lowell High School",
+    "credit": "File photo: Emw, CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "05-quote",
+   "text": "Leslie Hu of the United Educators of San Francisco says they cannot trust local authorities, demanding the California Attorney General take over.",
+   "src": "iheart.com",
+   "vis": {
+    "type": "headline",
+    "big": "Leslie Hu, Union Secretary",
+    "sub": "",
+    "photo": "img-3.jpg",
+    "see": "Leslie Hu",
+    "credit": "File photo: SilentRevisions, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "06-outro",
+   "text": "Should the state take over this investigation? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "State investigation needed?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Thomas Bros, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Sunset_District,_San_Francisco_1938.jpg",
+   "title": "Sunset District, San Francisco 1938.jpg",
+   "q": "San Francisco Sunset District"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: Emw, CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Lowell_High_School_with_walkways_over_rail_tracks;_Lowell,_MA;_2011-08-20.JPG",
+   "title": "Lowell High School with walkways over rail tracks; Lowell, MA; 2011-08-20.JPG",
+   "q": "Lowell High School"
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: Dllu, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:San_Francisco_City_Hall_as_seen_from_100_Van_Ness_at_dusk_(wide).jpg",
+   "title": "San Francisco City Hall as seen from 100 Van Ness at dusk (wide).jpg",
+   "q": "San Francisco City Hall"
+  },
+  {
+   "file": "img-3.jpg",
+   "credit": "File photo: SilentRevisions, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Lowell_High_School_West_Building_Lowell_MA_June_2025.jpg",
+   "title": "Lowell High School West Building Lowell MA June 2025.jpg",
+   "q": "Lowell High School"
+  }
+ ],
+ "clips": [],
+ "ms_voice": "en-US-BrianNeural",
+ "ms_rate": "+12%",
+ "ms_pitch": "+5Hz",
+ "ms_volume": "+8%",
+ "ms_punch": "soft"
+}
