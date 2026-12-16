@@ -8,8 +8,8 @@ import fs from 'node:fs'; import path from 'node:path'; import { phonemize } fro
 const D = process.argv[2]; const P = path.join(D, 'spec.json'); const spec = JSON.parse(fs.readFileSync(P, 'utf8'));
 const KEY = process.env.GEMINI_API_KEY; if (!KEY) { console.log('pronounce-ai: no GEMINI_API_KEY, skipped'); process.exit(0); }
 const read = async (w) => { const t = (await phonemize(`the ${w} said it`, 'en-us')).join(' ').trim().split(/\s+/); return t.slice(1, -2).join(' '); };
-const norm = (s) => s.replace(/[\/ˈˌːˑ.\s\-ʔ]/g, '').replace(/ɚ/g, 'ɜɹ').replace(/[əɐʌᵻɪ]/g, 'ə').replace(/oʊ/g, 'o').replace(/r/g, 'ɹ').replace(/ɾ/g, 't').replace(/ɑ/g, 'a').replace(/ɔ/g, 'a');
-const stress = (s) => (s.match(/[ˈˌ]?[^ˈˌ]*/g) || []).findIndex((x) => x.startsWith('ˈ')); // which syllable chunk carries main stress
+const norm = (s) => s.replace(/[\/ˈˌːˑ.\s\-ʔ]/g, '').replace(/ɚ/g, 'ɜɹ').replace(/[əɐʌᵻɪ]/g, 'ə').replace(/oʊ/g, 'o').replace(/r/g, 'ɹ').replace(/ɾ/g, 't').replace(/ɑ/g, 'a').replace(/ɔ/g, 'a').replace(/ŋ(?=[kɡ])/g, 'n').replace(/ɜ(?!ɹ)/g, 'ɜɹ');
+const stress = (s) => { const t = s.replace(/[\/\s]/g, ''); const i = t.indexOf('ˈ'); return i < 0 ? -1 : (t.slice(0, i).match(/[aeiouæɑɒɔəɐɛɜɪʊʌɚ]/g) || []).length; }; // vowels before the main stress
 const dist = (a, b) => { const m = a.length, n = b.length; const d = Array.from({ length: m + 1 }, (_, i) => [i, ...Array(n).fill(0)]); for (let j = 1; j <= n; j++) d[0][j] = j;
   for (let i = 1; i <= m; i++) for (let j = 1; j <= n; j++) d[i][j] = Math.min(d[i - 1][j] + 1, d[i][j - 1] + 1, d[i - 1][j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1)); return d[m][n]; };
 const score = (got, want) => dist(norm(got), norm(want)) + (stress(got) === stress(want) ? 0 : 2);
