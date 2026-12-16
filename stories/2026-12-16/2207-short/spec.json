@@ -1,0 +1,142 @@
+{
+ "id": "2207-short",
+ "flavor": "care",
+ "format": "short",
+ "style": "journalism",
+ "tone": "serious",
+ "comp": "studio",
+ "voice": "af_heart",
+ "date": "Dec 16, 2026",
+ "region": "Washington D.C.",
+ "title": "Supreme Court Takes Up Trump Defamation Case Appeal #shorts",
+ "story": "SCOTUS takes up Trump's bid to overturn E. Jean Carroll defamation judgment",
+ "sources": [
+  "axios.com: https://www.axios.com/2026/12/16/supreme-court-trump-e-jean-carroll-appeal",
+  "washingtonpost.com: https://www.washingtonpost.com/politics/2026/12/16/supreme-court-hear-trumps-bid-toss-83m-judgment-e-jean-carroll-case/",
+  "aljazeera.com: https://www.aljazeera.com/news/2026/12/16/us-supreme-court-to-review-doj-push-to-shield-trump-from-defamation-verdict",
+  "thewrap.com: https://www.thewrap.com/industry-news/public-policy-legal/supreme-court-trump-e-jean-carroll-defamation-appeal/",
+  "scotusblog.com: https://www.scotusblog.com/2026/12/court-agrees-to-decide-whether-federal-government-may-take-president-trumps-place-in-and-dispose/",
+  "theguardian.com: https://www.theguardian.com/us-news/2026/dec/16/e-jean-carroll-supreme-court-trump-review"
+ ],
+ "image_queries": [
+  "US Supreme Court building",
+  "Donald Trump"
+ ],
+ "footage_queries": [
+  "US Supreme Court building",
+  "Washington D.C. capital",
+  "Donald Trump press conference",
+  "New York courthouse",
+  "US Department of Justice",
+  "Supreme Court justices"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "The U.S. Supreme Court has agreed to hear an appeal regarding an $83.3 million defamation judgment against Donald Trump.",
+   "src": "axios.com; washingtonpost.com; aljazeera.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "COURT APPEAL",
+    "big": "Supreme Court Takes Up | Defamation Judgment",
+    "sub": "Decision announced Wednesday",
+    "subAt": "Wednesday",
+    "photo": "img-0.jpg",
+    "see": "US Supreme Court building",
+    "credit": "File photo: Unknown author, Public domain"
+   }
+  },
+  {
+   "id": "01-photo",
+   "text": "The high court took up a petition filed by the Department of Justice supporting Trump, which asks if the federal government should replace him as the defendant.",
+   "src": "washingtonpost.com; theguardian.com",
+   "vis": {
+    "type": "photo",
+    "photo": "img-0.jpg",
+    "caption": "Department of Justice petition",
+    "at": "petition",
+    "see": "US Department of Justice",
+    "credit": "File photo: Unknown author, Public domain"
+   }
+  },
+  {
+   "id": "02-number",
+   "text": "The civil defamation judgment was awarded to writer E. Jean Carroll by a New York jury in January 2024.",
+   "src": "washingtonpost.com; aljazeera.com",
+   "vis": {
+    "type": "number",
+    "title": "Defamation Judgment",
+    "items": [
+     {
+      "value": "$83.3 million",
+      "label": "jury award"
+     }
+    ]
+   }
+  },
+  {
+   "id": "03-quote",
+   "text": "The Department of Justice argues that the sitting President faced personal liability for conduct well within the scope of his federal office.",
+   "src": "washingtonpost.com; theguardian.com",
+   "vis": {
+    "type": "quote",
+    "quote": "Absent this Court's intervention, the sitting President is facing nearly a hundred million dollars of personal liability",
+    "who": "U.S. Department of Justice",
+    "at": "liability"
+   }
+  },
+  {
+   "id": "04-photo",
+   "text": "Attorneys for E. Jean Carroll stated in court filings that substitution by the federal government is unjustified here.",
+   "src": "washingtonpost.com",
+   "vis": {
+    "type": "photo",
+    "photo": "img-0.jpg",
+    "caption": "Attorneys file response",
+    "at": "filings",
+    "see": "New York courthouse",
+    "credit": "File photo: Unknown author, Public domain"
+   }
+  },
+  {
+   "id": "05-list",
+   "text": "The Supreme Court is expected to hear oral arguments next year, with a final ruling anticipated by the end of June.",
+   "src": "theguardian.com; thewrap.com",
+   "vis": {
+    "type": "list",
+    "title": "Next Steps",
+    "items": [
+     {
+      "label": "Oral arguments next year",
+      "at": "year"
+     },
+     {
+      "label": "Ruling by end of June",
+      "at": "June"
+     }
+    ]
+   }
+  },
+  {
+   "id": "06-outro",
+   "text": "Should the federal government replace Trump as the defendant? Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "Should the federal government replace Trump?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Unknown author, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Interior_of_the_Supreme_Court_Building_during_a_session,_June_7,_1937.jpg",
+   "title": "Interior of the Supreme Court Building during a session, June 7, 1937.jpg",
+   "q": "US Supreme Court building"
+  }
+ ],
+ "clips": [],
+ "speed": 1.03
+}
