@@ -1,0 +1,197 @@
+{
+ "id": "0007-short",
+ "format": "short",
+ "style": "editorial",
+ "tone": "tragedy",
+ "comp": "studio",
+ "voice": "ms:en-US-BrianNeural",
+ "date": "Dec 16, 2026",
+ "region": "Kyiv",
+ "title": "Russian Ballistic Missiles Strike Kyiv #shorts",
+ "story": "Russians attack Kyiv with ballistic missiles: several people killed and injured",
+ "sources": [
+  "pravda.com.ua: https://www.pravda.com.ua/eng/news/2026/12/15/8067939/",
+  "kyivpost.com: https://www.kyivpost.com/post/93060",
+  "ukrmedia.news: https://ukrmedia.news/en/viyna/russian-strike-kyiv-seven-killed/",
+  "apa.az: https://en.apa.az/europe/kyiv-comes-under-russian-ballistic-missile-attack-five-killed-542564",
+  "newscord.org: https://newscord.org/article/russian-ballistic-missiles-kill-seven-people-in-kyiv-injuring-10-or-12--Story_20261215_UkraineKriegIndergan220916de",
+  "kyivindependent.com: https://kyivindependent.com/russian-ballistic-missiles-slam-kyiv-in-massive-attack-as-prisoner-exchange-underway/"
+ ],
+ "image_queries": [
+  "Kyiv skyline",
+  "Obolon Kyiv"
+ ],
+ "footage_queries": [
+  "Kyiv air raid",
+  "Kyiv destruction",
+  "Kyiv missile strike",
+  "Ukraine damaged building",
+  "Kyiv street damage",
+  "Ukraine emergency services"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "Russian ballistic missiles struck Kyiv on the evening of December 15, 2026.",
+   "src": "Kyiv Independent, The Hindu",
+   "vis": {
+    "type": "headline",
+    "kicker": "KYIV ATTACK",
+    "big": "Ballistic Missiles|Hit Capital",
+    "sub": "December 15, 2026",
+    "subAt": "December",
+    "photo": "clip-0.mp4",
+    "see": "Kyiv skyline",
+    "credit": "Footage: No author (video from surveillance camera), 2026, Public domain"
+   }
+  },
+  {
+   "id": "01-quote",
+   "text": "Kyiv Mayor Vitali Klitschko states that the capital is under ballistic missile attack.",
+   "src": "Kyiv Independent, The Hindu",
+   "vis": {
+    "type": "quote",
+    "quote": "The capital is the target of ballistic missile attacks.",
+    "who": "Vitali Klitschko, Kyiv Mayor",
+    "at": "attack",
+    "photo": "img-0.jpg",
+    "see": "Vitali Klitschko",
+    "credit": "Footage: No author (video from surveillance camera), 2026, Public domain",
+    "bg": "clip-0.mp4"
+   }
+  },
+  {
+   "id": "02-photo",
+   "text": "Debris fell onto a roadway in the Obolonskyi district, setting public transport and vehicles on fire.",
+   "src": "pravda.com.ua, kyivpost.com",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-1.mp4",
+    "caption": "Roadway debris and vehicle fires",
+    "see": "Obolon Kyiv",
+    "at": "district",
+    "credit": "FILE FOOTAGE: No author (video from surveillance cameras), 2022, Public domain"
+   }
+  },
+  {
+   "id": "03-number",
+   "text": "The Kyiv Independent and Reuters report 7 people were killed, including victims waiting at a bus stop.",
+   "src": "Kyiv Independent, Reuters",
+   "vis": {
+    "type": "number",
+    "title": "Reported Casualties",
+    "items": [
+     {
+      "value": "7",
+      "label": "People killed",
+      "at": "7"
+     }
+    ],
+    "bg": "clip-1.mp4",
+    "credit": "FILE FOOTAGE: No author (video from surveillance cameras), 2022, Public domain"
+   }
+  },
+  {
+   "id": "04-quote",
+   "text": "Ukrainian President Volodymyr Zelenskyy says that Russia is doing everything to ensure peace does not come closer.",
+   "src": "Kyiv Post, Reuters",
+   "vis": {
+    "type": "headline",
+    "big": "Volodymyr Zelensky, President",
+    "sub": "",
+    "photo": "clip-2.mp4",
+    "see": "Volodymyr Zelenskyy",
+    "credit": "FILE FOOTAGE: No author (video from surveillance cameras), 2022, Public domain"
+   }
+  },
+  {
+   "id": "05-photo",
+   "text": "Emergency crews continue recovery operations as repairs begin on damaged heating pipelines.",
+   "src": "newscord.org, ukrmedia.news",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-3.mp4",
+    "caption": "Emergency crews at impact site",
+    "see": "Ukraine emergency services",
+    "at": "pipelines",
+    "credit": "FILE FOOTAGE: No author (video from surveillance cameras), 2022, Public domain"
+   }
+  },
+  {
+   "id": "06-outro",
+   "text": "Will repairs restore heating supplies to the affected districts? Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "Will repairs restore heating supplies?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Sven Teschke, CC BY-SA 3.0 de",
+   "page": "https://commons.wikimedia.org/wiki/File:2014-09-12_-_Vitali_Klitschko_-_9019.jpg",
+   "title": "2014-09-12 - Vitali Klitschko - 9019.jpg",
+   "q": "Vitali Klitschko"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: Sergey Galyonkin from Raleigh, USA, CC BY-SA 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Kyiv_skyline_(15688086793).jpg",
+   "title": "Kyiv skyline (15688086793).jpg",
+   "q": "Kyiv skyline"
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: Ввласенко, CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Bank_of_the_Dnieper_River_near_Obolon._Kyiv,_Ukraine.jpg",
+   "title": "Bank of the Dnieper River near Obolon. Kyiv, Ukraine.jpg",
+   "q": "Obolon Kyiv"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "Footage: No author (video from surveillance camera), 2026, Public domain",
+   "old": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Destructions_in_Kyiv_after_Russian_attack,_2026-12-02_(000).webm",
+   "title": "Destructions in Kyiv after Russian attack, 2026-12-02 (000).webm",
+   "q": "Kyiv destruction",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: No author (video from surveillance cameras), 2022, Public domain",
+   "old": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Missile_strike_near_the_bridge_over_Saint_Volodymyr_Descent,_Kyiv.webm",
+   "title": "Missile strike near the bridge over Saint Volodymyr Descent, Kyiv.webm",
+   "q": "Kyiv missile strike",
+   "seg": 0
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "FILE FOOTAGE: No author (video from surveillance cameras), 2022, Public domain",
+   "old": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Missile_strike_near_the_bridge_over_Saint_Volodymyr_Descent,_Kyiv.webm",
+   "title": "Missile strike near the bridge over Saint Volodymyr Descent, Kyiv.webm",
+   "q": "Kyiv missile strike",
+   "seg": 1
+  },
+  {
+   "file": "clip-3.mp4",
+   "credit": "FILE FOOTAGE: No author (video from surveillance cameras), 2022, Public domain",
+   "old": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Missile_strike_near_the_bridge_over_Saint_Volodymyr_Descent,_Kyiv.webm",
+   "title": "Missile strike near the bridge over Saint Volodymyr Descent, Kyiv.webm",
+   "q": "Kyiv missile strike",
+   "seg": 2
+  }
+ ],
+ "ms_voice": "en-US-BrianNeural",
+ "ms_rate": "+12%",
+ "ms_pitch": "+5Hz",
+ "ms_volume": "+8%",
+ "ms_punch": "soft"
+}
