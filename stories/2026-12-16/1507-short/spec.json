@@ -1,0 +1,179 @@
+{
+ "id": "1507-short",
+ "flavor": "news",
+ "format": "short",
+ "style": "editorial",
+ "tone": "tragedy",
+ "comp": "studio",
+ "voice": "ms:en-US-BrianNeural",
+ "date": "Dec 16, 2026",
+ "region": "Kenya",
+ "title": "Anthrax-Infected Hippo Meat Kills 5 In Kenya #shorts",
+ "story": "Anthrax-infected hippo meat kills 5 people and sends 23 others to hospital in Kenya",
+ "sources": [
+  "ctvnews.ca: https://www.ctvnews.ca/health/article/anthrax-infected-hippo-meat-kills-5-people-and-sends-23-others-to-hospital-in-kenya/",
+  "morningagclips.com: https://www.morningagclips.com/anthrax-infected-hippo-meat-kills-5-people-and-sends-23-others-to-hospital-in-kenya/",
+  "aa.com.tr: https://www.aa.com.tr/en/africa/5-dead-23-hospitalized-after-eating-anthrax-infected-hippo-meat-in-kenya/4161372"
+ ],
+ "image_queries": [
+  "Sabaki River",
+  "hippopotamus"
+ ],
+ "footage_queries": [
+  "Kenya river landscape",
+  "rural Kenya village",
+  "African hippopotamus",
+  "Kenya medical team",
+  "rural health clinic",
+  "African wildlife river"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "Five people died and twenty three others were hospitalized in Kenya after eating anthrax contaminated hippo meat.",
+   "src": "ctvnews.ca",
+   "vis": {
+    "type": "headline",
+    "kicker": "FATAL OUTBREAK",
+    "big": "5 Dead From | Hippo Meat",
+    "sub": "Kilifi County, Kenya",
+    "subAt": "Kenya",
+    "see": "Sabaki River"
+   }
+  },
+  {
+   "id": "01-photo",
+   "text": "Villagers discovered a sick hippopotamus along the Sabaki River, killed it, and shared the meat.",
+   "src": "morningagclips.com",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-0.mp4",
+    "see": "hippopotamus",
+    "caption": "Found along Sabaki River",
+    "at": "River",
+    "credit": "FILE FOOTAGE: Corpse Reviver, 2010, Public domain"
+   }
+  },
+  {
+   "id": "02-number",
+   "text": "Health officials report that one hundred fifty six people are showing symptoms of illness.",
+   "src": "aa.com.tr",
+   "vis": {
+    "type": "number",
+    "title": "Showing Symptoms",
+    "items": [
+     {
+      "value": "156",
+      "label": "People sick",
+      "at": "fifty"
+     }
+    ]
+   }
+  },
+  {
+   "id": "03-quote",
+   "text": "Kilifi County health official Peter Mwarogo stated that more than one thousand people are at risk.",
+   "src": "ctvnews.ca",
+   "vis": {
+    "type": "quote",
+    "quote": "more than 1,000 people living in the affected area are believed to have consumed the contaminated meat and are at risk of infection.",
+    "who": "Peter Mwarogo, Kilifi County health official",
+    "at": "thousand"
+   }
+  },
+  {
+   "id": "04-list",
+   "text": "Authorities opened two treatment centers, searched door to door, and administered preventive antibiotics.",
+   "src": "morningagclips.com",
+   "vis": {
+    "type": "list",
+    "title": "Response Actions",
+    "items": [
+     {
+      "label": "Opened treatment centers",
+      "at": "centers"
+     },
+     {
+      "label": "Door to door searches",
+      "at": "door"
+     },
+     {
+      "label": "Administered antibiotics",
+      "at": "antibiotics"
+     }
+    ]
+   }
+  },
+  {
+   "id": "05-headline",
+   "text": "Livestock official Agnetta Karembo urged residents to avoid slaughtering livestock at home during the festive season.",
+   "src": "aa.com.tr",
+   "vis": {
+    "type": "headline",
+    "kicker": "OFFICIAL WARNING",
+    "big": "Avoid Home | Slaughter",
+    "sub": "Festive season safety",
+    "subAt": "season",
+    "see": "Kenya rural scene"
+   }
+  },
+  {
+   "id": "06-outro",
+   "text": "Should wild animal carcasses be strictly banned from consumption? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "Ban wild animal meat consumption?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: Corpse Reviver, 2010, Public domain",
+   "old": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Hippopotamus.ogv",
+   "title": "Hippopotamus.ogv",
+   "q": "hippopotamus",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: Спасимир, 2015, CC BY-SA 3.0",
+   "old": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Hippopotamus,_Skopje_zoo.webmhd.webm",
+   "title": "Hippopotamus, Skopje zoo.webmhd.webm",
+   "q": "hippopotamus",
+   "seg": 0
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "FILE FOOTAGE: Спасимир, 2015, CC BY-SA 3.0",
+   "old": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Hippopotamus,_Skopje_zoo.webmhd.webm",
+   "title": "Hippopotamus, Skopje zoo.webmhd.webm",
+   "q": "hippopotamus",
+   "seg": 1
+  },
+  {
+   "file": "clip-3.mp4",
+   "credit": "FILE FOOTAGE: Спасимир, 2015, CC BY-SA 3.0",
+   "old": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Hippopotamus,_Skopje_zoo.webmhd.webm",
+   "title": "Hippopotamus, Skopje zoo.webmhd.webm",
+   "q": "hippopotamus",
+   "seg": 2
+  }
+ ],
+ "pronunciation_hold": [
+  "Mwarogo",
+  "Karembo"
+ ],
+ "ms_voice": "en-US-BrianNeural",
+ "ms_rate": "+12%",
+ "ms_pitch": "+5Hz",
+ "ms_volume": "+8%",
+ "ms_punch": "soft"
+}
