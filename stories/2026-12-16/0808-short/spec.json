@@ -1,0 +1,171 @@
+{
+ "id": "0808-short",
+ "flavor": "mystery",
+ "format": "short",
+ "style": "journalism",
+ "tone": "tragedy",
+ "comp": "studio",
+ "voice": "af_heart",
+ "date": "Dec 16, 2026",
+ "region": "Saudi Arabia",
+ "title": "Tanker Struck In Strait Of Hormuz Amid Mideast Tensions #shorts",
+ "story": "Saudi Arabia intercepts Houthi missile and drones headed for Riyadh, and other Mideast news",
+ "sources": [
+  "apnews.com: https://apnews.com/article/saudi-arabia-yemen-houthis-strait-hormuz-december-15-2026-eb82c77adf0e1bda46ce251a1779ed60",
+  "thehill.com: https://thehill.com/homenews/ap/ap-international/ap-saudi-arabia-intercepts-a-houthi-missile-headed-for-riyadh-and-other-mideast-news/"
+ ],
+ "image_queries": [
+  "Strait of Hormuz",
+  "Riyadh skyline"
+ ],
+ "footage_queries": [
+  "Strait of Hormuz tanker",
+  "Riyadh skyline",
+  "Yemen Sanaa",
+  "Saudi Arabia military",
+  "Red Sea shipping",
+  "Persian Gulf tanker"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "A liquefied natural gas tanker was hit by an unidentified entity in the Strait of Hormuz.",
+   "src": "apnews.com; thehill.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "MYSTERY STRIKE",
+    "big": "Tanker Hit | In Hormuz",
+    "sub": "Unidentified entity strikes",
+    "subAt": "entity",
+    "photo": "img-0.jpg",
+    "see": "Strait of Hormuz",
+    "credit": "File photo: NASA, Public domain"
+   }
+  },
+  {
+   "id": "01-headline",
+   "text": "Early Tuesday, Saudi air defenses intercepted and destroyed a missile and three drones headed for Riyadh.",
+   "src": "apnews.com; thehill.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "ATTACK REPELLED",
+    "big": "Missile And Drones | Over Riyadh",
+    "sub": "Intercepted by Saudi defenses",
+    "subAt": "Riyadh",
+    "photo": "img-2.jpg",
+    "see": "Riyadh skyline",
+    "credit": "File photo: Almajidy, CC BY-SA 4.0"
+   },
+   "say": "Early Tuesday, Saudi air defenses intercepted and destroyed a missile and three drones headed for ree AHHD."
+  },
+  {
+   "id": "02-quote",
+   "text": "Maj. Gen. Turki al-Maliki described it as an attempted attack coming hours after residents heard explosions.",
+   "src": "apnews.com; thehill.com",
+   "vis": {
+    "type": "quote",
+    "quote": "attempted missile attack came hours after two residents of Riyadh heard explosions",
+    "who": "Maj. Gen. Turki al-Maliki, coalition spokesperson",
+    "at": "attack"
+   }
+  },
+  {
+   "id": "03-number",
+   "text": "At the same time, an airstrike in Yemen's Taiz hit a house, killing a man and three children, according to reports.",
+   "src": "apnews.com; thehill.com",
+   "vis": {
+    "type": "number",
+    "title": "Taiz Airstrike Casualties",
+    "items": [
+     {
+      "value": "4",
+      "label": "people killed"
+     }
+    ]
+   }
+  },
+  {
+   "id": "04-versus",
+   "text": "Anees al-Asbahi blamed Saudi Arabia for the airstrike, while the Saudi government has not issued an immediate comment.",
+   "src": "apnews.com; thehill.com",
+   "vis": {
+    "type": "versus",
+    "left": {
+     "label": "Houthi Health Ministry",
+     "value": "Blames Saudi Arabia",
+     "at": "blamed"
+    },
+    "right": {
+     "label": "Saudi Government",
+     "value": "No immediate comment",
+     "at": "comment"
+    }
+   }
+  },
+  {
+   "id": "05-headline",
+   "text": "The identity behind the tanker strike remains unspecified as regional tensions continue.",
+   "src": "apnews.com; thehill.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "UNCONFIRMED ATTACKER",
+    "big": "Tanker Strike | Remains A Mystery",
+    "sub": "Identity not yet confirmed",
+    "subAt": "unspecified",
+    "photo": "img-1.jpg",
+    "see": "Oil tanker",
+    "credit": "File photo: Pierre André Leclercq, CC BY 4.0"
+   }
+  },
+  {
+   "id": "06-outro",
+   "text": "Will the identity of the tanker attacker be revealed soon? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "Will tanker attacker be revealed soon?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: NASA, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:STS004-37-716_-_Strait_of_Hormuz.jpg",
+   "title": "STS004-37-716 - Strait of Hormuz.jpg",
+   "q": "Strait of Hormuz"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: Pierre André Leclercq, CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Anna_Chemical_Oil_tanker_-_IMO_7384986_on_De%C3%BBle_(3).jpg",
+   "title": "Anna Chemical Oil tanker - IMO 7384986 on Deûle (3).jpg",
+   "q": "Oil tanker"
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: Almajidy, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Strait_of_Hormuz_ARZ.png",
+   "title": "Strait of Hormuz ARZ.png",
+   "q": "Strait of Hormuz"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: NAVCENT Public Affairs, 2022, Public domain",
+   "old": true,
+   "page": "https://commons.wikimedia.org/wiki/File:%22Unsafe_and_Unprofessional_Interaction_with_IRGCN_FIAC_in_Strait_of_Hormuz%22_May_10_2021_(2).webm",
+   "title": "\"Unsafe and Unprofessional Interaction with IRGCN FIAC in Strait of Hormuz\" May 10 2021 (2).webm",
+   "q": "Strait of Hormuz",
+   "seg": 0
+  }
+ ],
+ "pronunciation_hold": [
+  "Taiz",
+  "al-Asbahi",
+  "Arabia"
+ ],
+ "speed": 1.03
+}
