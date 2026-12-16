@@ -1,0 +1,158 @@
+{
+ "id": "2137-short",
+ "flavor": "mystery",
+ "format": "short",
+ "style": "sketch",
+ "tone": "history",
+ "comp": "studio",
+ "voice": "af_heart",
+ "date": "Dec 16, 2026",
+ "region": "United States",
+ "title": "White House Email Reveals 1960s UFO And Alien Recovery Claim #shorts",
+ "story": "New UFO Files Reveal White House Email About Alleged Alien Recovery",
+ "sources": [
+  "newsbreak.com: https://local.newsbreak.com/daily-mail-560402/5063021583145-new-ufo-files-reveal-face-to-face-encounter-with-alien-bodies-at-us-military-base",
+  "timesnownews.com: https://www.timesnownews.com/world/us/us-news/alien-body-recovered-new-ufo-files-reveal-2006-white-house-email-article-156685339",
+  "ijr.com: https://ijr.com/journals/andrew-powell/2006-white-house-email-reveals-strange-account-of-alleged-ufo-recovery-in-north--e900c4c4",
+  "vice.com: https://www.vice.com/en/article/is-the-us-government-hiding-alien-bodies-heres-what-the-latest-ufo-files-actually-reveal/",
+  "brobible.com: https://brobible.com/culture/article/pentagon-ufo-files-alien-body-email/"
+ ],
+ "image_queries": [
+  "George W. Bush Presidential Library",
+  "Minot Air Force Base"
+ ],
+ "footage_queries": [
+  "US White House exterior",
+  "Pentagon building exterior",
+  "North Dakota landscape",
+  "Canadian border sign",
+  "US National Archives",
+  "declassified documents government"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "Newly declassified records reveal a 2006 White House email detailing an alleged alien body recovery.",
+   "src": "newsbreak.com; timesnownews.com; ijr.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "UAP FILES",
+    "big": "WHITE HOUSE | ALIEN EMAIL",
+    "sub": "Declassified records emerge",
+    "subAt": "records",
+    "see": "White House"
+   }
+  },
+  {
+   "id": "01-number",
+   "text": "Retired investigator Robert Biby sent the email to White House official Kurt Schmid in March 2006.",
+   "src": "vice.com; brobible.com",
+   "vis": {
+    "type": "number",
+    "title": "Email Date",
+    "items": [
+     {
+      "value": "2006",
+      "label": "Year sent",
+      "at": "2006"
+     }
+    ]
+   }
+  },
+  {
+   "id": "02-photo",
+   "text": "The message claims a close friend saw a crashed flying saucer and an alien near Minot Air Force Base.",
+   "src": "newsbreak.com; timesnownews.com",
+   "vis": {
+    "type": "photo",
+    "caption": "Minot Air Force Base area",
+    "at": "Base",
+    "see": "Minot Air Force Base"
+   }
+  },
+  {
+   "id": "03-quote",
+   "text": "Robert Biby wrote that his friend \"Actually saw an alien body\" up close and personal.",
+   "src": "ijr.com; vice.com",
+   "vis": {
+    "type": "quote",
+    "quote": "Actually saw an alien body",
+    "who": "Robert Biby, investigator",
+    "at": "body"
+   }
+  },
+  {
+   "id": "04-headline",
+   "text": "The existence of the email in the George W. Bush Presidential Library is confirmed.",
+   "src": "brobible.com; newsbreak.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "ARCHIVES",
+    "big": "BUSH LIBRARY | EMAIL FOUND",
+    "sub": "Official archives confirmed",
+    "subAt": "confirmed",
+    "see": "George W. Bush Presidential Library"
+   }
+  },
+  {
+   "id": "05-list",
+   "text": "However, news outlets emphasize that whether the crash happened remains unconfirmed with no physical evidence.",
+   "src": "timesnownews.com; vice.com",
+   "vis": {
+    "type": "list",
+    "title": "Unconfirmed Details",
+    "items": [
+     {
+      "label": "No crash proof",
+      "at": "unconfirmed"
+     },
+     {
+      "label": "Agent identity hidden",
+      "at": "evidence"
+     }
+    ]
+   }
+  },
+  {
+   "id": "06-outro",
+   "text": "Should the government release more historical UFO files? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "Release more UFO files?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: US National Archives, 2012, Public domain",
+   "old": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Emancipation_Proclamation_150th_Anniversary_at_the_National_Archives.webm",
+   "title": "Emancipation Proclamation 150th Anniversary at the National Archives.webm",
+   "q": "US National Archives",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: US National Archives, 2012, Public domain",
+   "old": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Emancipation_Proclamation_150th_Anniversary_at_the_National_Archives.webm",
+   "title": "Emancipation Proclamation 150th Anniversary at the National Archives.webm",
+   "q": "US National Archives",
+   "seg": 1
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "FILE FOOTAGE: US National Archives, 2012, Public domain",
+   "old": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Emancipation_Proclamation_150th_Anniversary_at_the_National_Archives.webm",
+   "title": "Emancipation Proclamation 150th Anniversary at the National Archives.webm",
+   "q": "US National Archives",
+   "seg": 2
+  }
+ ],
+ "speed": 1.03
+}
