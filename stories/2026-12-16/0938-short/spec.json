@@ -1,0 +1,152 @@
+{
+ "id": "0938-short",
+ "flavor": "mystery",
+ "format": "short",
+ "style": "editorial",
+ "tone": "tragedy",
+ "comp": "studio",
+ "voice": "af_heart",
+ "date": "Dec 16, 2026",
+ "region": "Minneapolis",
+ "title": "CBP Officer Charged After Alex Pretti Shooting #shorts",
+ "story": "Alex Pretti's apparent last words were \"We didn't do anything,\" new murder complaint against CBP officer says",
+ "sources": [
+  "cbsnews.com: https://www.cbsnews.com/minnesota/news/border-patrol-officer-charged-murder-alex-pretti-killing-minneapolis/",
+  "theguardian.com: https://www.theguardian.com/us-news/2026/dec/15/alex-pretti-jesus-ochoa-charge-murder",
+  "fox9.com: https://www.fox9.com/news/alex-prettis-final-words-revealed-murder-charges-against-border-patrol-agent",
+  "wsoctv.com: https://www.wsoctv.com/news/national/immigration-officer/B4KC56ZJDE3CTNWQS6KQUMEF7Q/",
+  "startribune.com: https://www.startribune.com/alex-pretti-federal-agent-charged-murder/601945202",
+  "boredpanda.com: https://www.boredpanda.com/alex-pretti-final-words-federal-officer-charge/"
+ ],
+ "image_queries": [
+  "Minneapolis skyline",
+  "Nicollet Avenue Minneapolis"
+ ],
+ "footage_queries": [
+  "Minneapolis street protest",
+  "US Customs and Border Protection",
+  "Minneapolis police car",
+  "Hennepin County courthouse",
+  "Minneapolis federal building",
+  "Nicollet Avenue Minneapolis"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "Alex Pretti's apparent last words were \"We didn't do anything,\" according to The Guardian.",
+   "src": "theguardian.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "MINNEAPOLIS SHOOTING",
+    "big": "We Didn't Do | Anything",
+    "sub": "Alex Pretti's apparent last words",
+    "subAt": "words",
+    "photo": "img-0.jpg",
+    "see": "Minneapolis",
+    "credit": "File photo: Tony Webster, CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "01-photo",
+   "text": "CBS News reports that CBP agent Jesus Ochoa shot 37-year-old intensive care nurse Alex Pretti on January 24, 2026, on Nicollet Avenue in south Minneapolis.",
+   "src": "cbsnews.com, fox9.com",
+   "vis": {
+    "type": "photo",
+    "photo": "img-0.jpg",
+    "caption": "Nicollet Avenue Minneapolis",
+    "at": "Minneapolis",
+    "see": "Nicollet Avenue Minneapolis",
+    "credit": "File photo: Tony Webster, CC BY-SA 3.0"
+   },
+   "say": "CBS News reports that CBP agent Jesus Ochoa shot 37-year-old intensive care nurse Alex Pretti on January 24, 2026, on nicollay Avenue in south Minneapolis."
+  },
+  {
+   "id": "02-list",
+   "text": "The complaint says Pretti was pinned on his knees when another officer disarmed him of his legally permitted holstered gun.",
+   "src": "cbsnews.com, theguardian.com",
+   "vis": {
+    "type": "list",
+    "title": "Incident Details",
+    "items": [
+     {
+      "label": "Pinned on knees",
+      "at": "pinned"
+     },
+     {
+      "label": "Holstered gun",
+      "at": "gun"
+     }
+    ]
+   }
+  },
+  {
+   "id": "03-number",
+   "text": "Roughly five seconds later, Ochoa shot Pretti once in the back at near-contact range, firing eight of the ten total shots.",
+   "src": "cbsnews.com",
+   "vis": {
+    "type": "photo",
+    "photo": "img-0.jpg",
+    "caption": "Shots Fired",
+    "credit": "File photo: Tony Webster, CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "04-versus",
+   "text": "State prosecutors and family maintain Pretti was executed while subdued and unarmed, while the U.S. Department of Homeland Security stated that the charges against Ochoa were \"nothing more than politically motivated retaliation.\"",
+   "src": "cbsnews.com, startribune.com, apnews.com",
+   "vis": {
+    "type": "versus",
+    "left": {
+     "label": "State Prosecutors",
+     "value": "Executed while subdued",
+     "at": "subdued"
+    },
+    "right": {
+     "label": "Federal Officials",
+     "value": "Politically motivated retaliation",
+     "at": "retaliation"
+    }
+   }
+  },
+  {
+   "id": "05-number",
+   "text": "A nationwide arrest warrant with a $1 million bail is currently active for Ochoa, whose current whereabouts remain unknown to authorities.",
+   "src": "cbsnews.com",
+   "vis": {
+    "type": "number",
+    "title": "Arrest Warrant",
+    "items": [
+     {
+      "value": "$1 million",
+      "label": "bail set by judge",
+      "at": "million"
+     }
+    ]
+   }
+  },
+  {
+   "id": "06-outro",
+   "text": "Should federal officers face state charges? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "Should federal officers face state charges?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Tony Webster, CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Nicollet_Avenue_Minneapolis_at_Night_3087124812_o.jpg",
+   "title": "Nicollet Avenue Minneapolis at Night 3087124812 o.jpg",
+   "q": "Nicollet Avenue Minneapolis"
+  }
+ ],
+ "clips": [],
+ "pronunciation_hold": [
+  "currently"
+ ],
+ "speed": 1.03
+}
