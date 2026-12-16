@@ -1,0 +1,162 @@
+{
+ "id": "1107-short",
+ "flavor": "mystery",
+ "format": "short",
+ "style": "journalism",
+ "tone": "conflict",
+ "comp": "studio",
+ "voice": "af_heart",
+ "date": "Dec 16, 2026",
+ "region": "Florida",
+ "title": "Trump Calls CNN's Collins A Corrupt Person At G20 #shorts",
+ "story": "Trump fires back at CNN’s Collins: ‘You’re a corrupt person’",
+ "sources": [
+  "nv.ua: https://english.nv.ua/nation/trump-scolds-cnn-journalist-who-pressed-him-on-corruption-50668474.html",
+  "morninghoney.com: https://www.morninghoney.com/p/trump-calls-kaitlan-collins-corrupt-person-fake-news-after-she-asks-about-corruption-midterm-issue-he-made-billion-dollars/",
+  "soapcentral.com: https://www.soapcentral.com/entertainment/you-re-corrupt-person-trump-blasts-kaitlan-collins-fake-news-denies-corruption-g20-news-conference",
+  "khaama.com: https://www.khaama.com/watch-video-trump-calls-cnn-reporter-corrupt-after-questions-about-his-wealth-and-g20-resort/",
+  "bluewin.ch: https://www.bluewin.ch/en/news/international/reporter-asks-trump-about-corruption-he-flips-out-li.3713654",
+  "ibtimes.co.uk: https://www.ibtimes.co.uk/trump-kaitlan-collins-g20-doral-corruption-questions-1839032"
+ ],
+ "image_queries": [
+  "Donald Trump",
+  "Kaitlan Collins"
+ ],
+ "footage_queries": [
+  "Trump National Doral Miami",
+  "G20 Leaders Summit",
+  "US White House",
+  "Florida press conference",
+  "CNN broadcast studio",
+  "US Capitol building"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "President Donald Trump called CNN anchor Kaitlan Collins a corrupt person during a heated exchange in Florida.",
+   "src": "nv.ua",
+   "vis": {
+    "type": "headline",
+    "kicker": "VERBAL CLASH",
+    "big": "Trump Calls CNN Anchor | Corrupt Person",
+    "sub": "Live at G20 press conference",
+    "subAt": "Florida",
+    "see": "Donald Trump"
+   }
+  },
+  {
+   "id": "01-number",
+   "text": "News outlets report that Collins pressed him on voter concerns about government corruption and a billion dollar increase in his personal wealth.",
+   "src": "morninghoney.com",
+   "vis": {
+    "type": "number",
+    "title": "Voter Concerns & Wealth",
+    "items": [
+     {
+      "value": "90%",
+      "label": "cited corruption",
+      "at": "corruption"
+     },
+     {
+      "value": "$2B",
+      "label": "wealth increase",
+      "at": "wealth"
+     }
+    ]
+   }
+  },
+  {
+   "id": "02-quote",
+   "text": "Trump interrupted Collins, rejected the accusations, and targeted her character directly.",
+   "src": "soapcentral.com",
+   "vis": {
+    "type": "quote",
+    "quote": "You're a corrupt person 'cause you only do fake news.",
+    "who": "Donald Trump, U.S. President",
+    "at": "character"
+   }
+  },
+  {
+   "id": "03-headline",
+   "text": "Trump stated that he is the most honest president and does not even accept his salary.",
+   "src": "khaama.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "PRESIDENTIAL DEFENSE",
+    "big": "I Am The Most Honest | Salary Declined",
+    "sub": "Trump responds to press",
+    "subAt": "salary",
+    "see": "Donald Trump"
+   }
+  },
+  {
+   "id": "04-versus",
+   "text": "A CNN spokesperson stated that Kaitlan Collins is an exceptional, trusted journalist and confirmed the network stands by her.",
+   "src": "bluewin.ch",
+   "vis": {
+    "type": "versus",
+    "left": {
+     "label": "Trump",
+     "value": "You're a corrupt person"
+    },
+    "right": {
+     "label": "CNN",
+     "value": "Trusted exceptional journalist",
+     "at": "journalist"
+    }
+   }
+  },
+  {
+   "id": "05-photo",
+   "text": "Specific financial profits resulting from hosting foreign delegations remain not yet confirmed.",
+   "src": "ibtimes.co.uk",
+   "vis": {
+    "type": "photo",
+    "caption": "Resort profits unconfirmed",
+    "at": "confirmed",
+    "see": "Trump National Doral Miami"
+   }
+  },
+  {
+   "id": "06-outro",
+   "text": "Will congressional Democrats investigate these private properties? Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "Will Democrats investigate?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: Whitehouse.gov, 2009, Public domain",
+   "old": true,
+   "page": "https://commons.wikimedia.org/wiki/File:20090512_James_Earl_Jones_-_Othello_(I._iii)_at_the_White_House_(trimmed).ogv",
+   "title": "20090512 James Earl Jones - Othello (I. iii) at the White House (trimmed).ogv",
+   "q": "US White House",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: Whitehouse.gov, 2009, Public domain",
+   "old": true,
+   "page": "https://commons.wikimedia.org/wiki/File:20090512_James_Earl_Jones_-_Othello_(I._iii)_at_the_White_House_(trimmed).ogv",
+   "title": "20090512 James Earl Jones - Othello (I. iii) at the White House (trimmed).ogv",
+   "q": "US White House",
+   "seg": 1
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "FILE FOOTAGE: Whitehouse.gov, 2009, Public domain",
+   "old": true,
+   "page": "https://commons.wikimedia.org/wiki/File:20090512_James_Earl_Jones_-_Othello_(I._iii)_at_the_White_House_(trimmed).ogv",
+   "title": "20090512 James Earl Jones - Othello (I. iii) at the White House (trimmed).ogv",
+   "q": "US White House",
+   "seg": 2
+  }
+ ],
+ "speed": 1.03
+}
