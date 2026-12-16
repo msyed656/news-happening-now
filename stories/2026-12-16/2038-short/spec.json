@@ -1,0 +1,186 @@
+{
+ "id": "2038-short",
+ "flavor": "care",
+ "format": "short",
+ "style": "editorial",
+ "tone": "serious",
+ "comp": "studio",
+ "voice": "ms:en-US-BrianNeural",
+ "date": "Dec 16, 2026",
+ "region": "Miami",
+ "title": "China Says Trump Pledged Chips And Criticized Taiwan #shorts",
+ "story": "China says Trump pledged chips, slammed Taiwan during Xi dinner",
+ "sources": [
+  "scmp.com: https://www.scmp.com/news/china/diplomacy/article/3378238/ai-table-trump-and-xi-sit-down-private-dinner-g20-ends",
+  "businesstimes.com.sg: https://www.businesstimes.com.sg/international/china-says-trump-vowed-cooperate-chips-during-xi-dinner",
+  "theedgemalaysia.com: https://theedgemalaysia.com/node/829930",
+  "mlq.ai: https://mlq.ai/news/china-says-trump-told-xi-the-us-is-willing-to-export-more-chips/",
+  "newrepublic.com: https://newrepublic.com/post/219106/china-trump-chips-promise-g20-summit"
+ ],
+ "image_queries": [
+  "Donald Trump Xi Jinping",
+  "Doral Miami"
+ ],
+ "footage_queries": [
+  "Miami Doral resort",
+  "US Capitol building",
+  "White House exterior",
+  "semiconductor microchip manufacturing",
+  "Taipei skyline Taiwan",
+  "G20 summit leaders"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "China says President Trump pledged openness to expanding chip exports during a private dinner with President Xi Jinping.",
+   "src": "businesstimes.com.sg",
+   "vis": {
+    "type": "headline",
+    "kicker": "TRUMP XI DINNER",
+    "big": "Pledged Chips | To China",
+    "sub": "China reports dinner talks",
+    "subAt": "China",
+    "photo": "img-0.jpg",
+    "see": "Donald Trump Xi Jinping",
+    "credit": "File photo: Dan Scavino, Public domain"
+   }
+  },
+  {
+   "id": "01-number",
+   "text": "State media reports the meeting in Miami followed the G20 summit and lasted more than 2.5 hours.",
+   "src": "businesstimes.com.sg",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-0.mp4",
+    "caption": "Dinner duration",
+    "credit": "FILE FOOTAGE: The White House, 2026, Public domain"
+   }
+  },
+  {
+   "id": "02-quote",
+   "text": "According to China's Xinhua News Agency, Trump stated that the United States is willing to export more chips to China.",
+   "src": "newrepublic.com",
+   "vis": {
+    "type": "quote",
+    "quote": "The United States is willing to export more chips to China.",
+    "who": "Donald Trump, US President",
+    "at": "willing",
+    "bg": "clip-0.mp4",
+    "credit": "FILE FOOTAGE: The White House, 2026, Public domain"
+   }
+  },
+  {
+   "id": "03-photo",
+   "text": "Xinhua also reported that Trump made critical remarks regarding Taiwan's leadership, stating the US does not support their ideas or actions.",
+   "src": "businesstimes.com.sg",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-1.mp4",
+    "caption": "Taiwan leadership discussed",
+    "see": "Taipei Taiwan skyline",
+    "credit": "FILE FOOTAGE: The White House, 2026, Public domain"
+   }
+  },
+  {
+   "id": "04-photo",
+   "text": "The White House and US officials had not yet released a statement or transcript to confirm Beijing's account.",
+   "src": "businesstimes.com.sg",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-2.mp4",
+    "caption": "White House response pending",
+    "at": "White",
+    "see": "White House Washington DC",
+    "credit": "FILE FOOTAGE: The White House, 2026, Public domain"
+   }
+  },
+  {
+   "id": "05-list",
+   "text": "Meanwhile, a trade truce is set to expire on January 10, while US lawmakers weigh further technology restrictions.",
+   "src": "businesstimes.com.sg",
+   "vis": {
+    "type": "list",
+    "title": "Next steps",
+    "items": [
+     {
+      "label": "Trade truce expires",
+      "at": "truce"
+     },
+     {
+      "label": "Tech restrictions weighed",
+      "at": "restrictions"
+     }
+    ],
+    "bg": "clip-1.mp4",
+    "credit": "FILE FOOTAGE: The White House, 2026, Public domain"
+   }
+  },
+  {
+   "id": "06-outro",
+   "text": "Should the US expand chip exports to China? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "Should the US expand chip exports?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Dan Scavino, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Donald_Trump_and_Xi_Jinping_meets_at_2018_G20_Summit.jpg",
+   "title": "Donald Trump and Xi Jinping meets at 2018 G20 Summit.jpg",
+   "q": "Donald Trump Xi Jinping"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: Ad Meskens, CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:South_facade_of_the_White_House,_Washington_DC,_as_seen_from_the_Washington_Monument.jpg",
+   "title": "South facade of the White House, Washington DC, as seen from the Washington Monument.jpg",
+   "q": "White House Washington DC"
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: Office of U.S. President, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:President_Donald_Trump_and_First_Lady_Melania_Trump_welcome_Xi_Jinping_and_Peng_Liyuan_to_Mar-a-Lago.jpg",
+   "title": "President Donald Trump and First Lady Melania Trump welcome Xi Jinping and Peng Liyuan to Mar-a-Lago.jpg",
+   "q": "Donald Trump Xi Jinping"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: The White House, 2026, Public domain",
+   "old": true,
+   "page": "https://commons.wikimedia.org/wiki/File:President_Trump_Gaggles_with_Press_upon_Arrival_at_the_Capitol_Building,_Jun._24,_2026.webm",
+   "title": "President Trump Gaggles with Press upon Arrival at the Capitol Building, Jun. 24, 2026.webm",
+   "q": "US Capitol building",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: The White House, 2026, Public domain",
+   "old": true,
+   "page": "https://commons.wikimedia.org/wiki/File:President_Trump_Gaggles_with_Press_upon_Arrival_at_the_Capitol_Building,_Jun._24,_2026.webm",
+   "title": "President Trump Gaggles with Press upon Arrival at the Capitol Building, Jun. 24, 2026.webm",
+   "q": "US Capitol building",
+   "seg": 1
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "FILE FOOTAGE: The White House, 2026, Public domain",
+   "old": true,
+   "page": "https://commons.wikimedia.org/wiki/File:President_Trump_Gaggles_with_Press_upon_Arrival_at_the_Capitol_Building,_Jun._24,_2026.webm",
+   "title": "President Trump Gaggles with Press upon Arrival at the Capitol Building, Jun. 24, 2026.webm",
+   "q": "US Capitol building",
+   "seg": 2
+  }
+ ],
+ "ms_voice": "en-US-BrianNeural",
+ "ms_rate": "+12%",
+ "ms_pitch": "+5Hz",
+ "ms_volume": "+8%",
+ "ms_punch": "soft"
+}
