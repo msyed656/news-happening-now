@@ -605,11 +605,18 @@
    "kind": "long",
    "flavor": "mystery",
    "at": "2026-12-16T20:54:07.684Z"
+  },
+  {
+   "title": "Minnesota seeks arrest of immigration agent charged over Alex Pretti's death",
+   "topic": "alex pretti death investigation",
+   "kind": "short",
+   "flavor": "news",
+   "at": "2026-12-16T21:14:22.821Z"
   }
  ],
- "styleIdx": 0,
- "lastStyle": "journalism",
- "voice": "female",
+ "styleIdx": 2,
+ "lastStyle": "editorial",
+ "voice": "brian",
  "log": [
   {
    "at": "2026-12-11T06:27:48.576Z",
@@ -1786,6 +1793,16 @@
    "dir": "stories/2026-12-16/2002-long",
    "style": "journalism",
    "voice": "female",
+   "youtube": null,
+   "upload_error": "' + (tok.error || 'no token'));\n                             ^\n\nError: YouTube auth failed: invalid_grant\n    at file:///home/runner/work/news-happening-now/news-happening-now/tools/upload.mjs:14:30\n    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)\n\nNode.js v24.22.3\n"
+  },
+  {
+   "at": "2026-12-16T21:14:22.821Z",
+   "kind": "short",
+   "flavor": "news",
+   "dir": "stories/2026-12-16/2109-short",
+   "style": "editorial",
+   "voice": "brian",
    "youtube": null,
    "upload_error": "' + (tok.error || 'no token'));\n                             ^\n\nError: YouTube auth failed: invalid_grant\n    at file:///home/runner/work/news-happening-now/news-happening-now/tools/upload.mjs:14:30\n    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)\n\nNode.js v24.22.3\n"
   }

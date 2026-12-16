@@ -1,0 +1,202 @@
+{
+ "id": "2109-short",
+ "flavor": "news",
+ "format": "short",
+ "style": "editorial",
+ "tone": "tragedy",
+ "comp": "studio",
+ "voice": "ms:en-US-BrianNeural",
+ "date": "Dec 16, 2026",
+ "region": "Minneapolis",
+ "title": "Minnesota Seeks Arrest Of Border Patrol Agent Over Alex Pretti's Death #shorts",
+ "story": "Minnesota seeks arrest of immigration agent charged over Alex Pretti's death",
+ "sources": [
+  "pbs.org: https://www.pbs.org/newshour/nation/minnesota-waits-to-see-if-the-immigration-officer-charged-in-alex-prettis-death-turns-himself-in",
+  "washingtonpost.com: https://www.washingtonpost.com/immigration/2026/12/15/border-patrol-agent-charged-with-second-degree-murder-alex-pretti-shooting/",
+  "aljazeera.com: https://www.aljazeera.com/news/2026/12/15/us-immigration-agent-who-shot-alex-pretti-charged-with-second-degree-murder",
+  "texastribune.org: https://www.texastribune.org/2026/12/15/alex-pretti-border-patrol-ice-charges-shooting/",
+  "globalnews.ca: https://globalnews.ca/news/12194648/alex-pretti-shooting-immigration-officer-charged-murder-minneapolis/",
+  "mesabitribune.com: https://www.mesabitribune.com/ap/national/minnesota-waits-to-see-if-the-immigration-officer-charged-in-alex-prettis-death-turns-himself/article_10bface4-2d62-5bbc-b88e-aa23e7c2586c.html"
+ ],
+ "image_queries": [
+  "Minneapolis skyline",
+  "U.S. Border Patrol"
+ ],
+ "footage_queries": [
+  "Minneapolis police",
+  "Minneapolis street",
+  "US Border Patrol",
+  "Minnesota courthouse",
+  "Minneapolis protest",
+  "Minneapolis winter"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "A Minnesota judge issued a nationwide arrest warrant for a U.S. Border Patrol agent charged with second-degree murder in the fatal shooting of Alex Pretti.",
+   "src": "Associated Press",
+   "vis": {
+    "type": "headline",
+    "kicker": "WARRANT ISSUED",
+    "big": "Border Agent | Charged With Murder",
+    "sub": "Nationwide arrest warrant issued",
+    "subAt": "nationwide",
+    "photo": "img-0.jpg",
+    "see": "Minneapolis",
+    "credit": "File photo: shannonpatric17, CC BY 2.0"
+   }
+  },
+  {
+   "id": "01-number",
+   "text": "State charging documents accuse 44-year-old agent Jesus Ochoa of firing 8 of the 10 shots that killed Pretti in Minneapolis nearly 11 months ago.",
+   "src": "Associated Press, PBS",
+   "vis": {
+    "type": "number",
+    "title": "Shots Fired",
+    "items": [
+     {
+      "value": "8",
+      "label": "shots fired by Ochoa",
+      "at": "8"
+     },
+     {
+      "value": "10",
+      "label": "total shots fired at Pretti",
+      "at": "10"
+     }
+    ]
+   }
+  },
+  {
+   "id": "02-quote",
+   "text": "Ochoa stated in a voluntary interview that he fired after hearing another officer shout about a gun and seeing Pretti make a reaching motion.",
+   "src": "Associated Press, Al Jazeera",
+   "vis": {
+    "type": "quote",
+    "quote": "He's got a gun!",
+    "who": "Jesus Ochoa, Border Patrol Agent",
+    "at": "gun"
+   }
+  },
+  {
+   "id": "03-quote",
+   "text": "Hennepin County Attorney Mary Moriarty said authorities hope he turns himself in, warning he will otherwise be arrested and extradited to Minnesota.",
+   "src": "Associated Press",
+   "vis": {
+    "type": "quote",
+    "quote": "We hope that he will turn himself in.",
+    "who": "Mary Moriarty, Hennepin County Attorney"
+   }
+  },
+  {
+   "id": "04-headline",
+   "text": "Meanwhile, the Department of Homeland Security called the local prosecution politically motivated retaliation.",
+   "src": "Associated Press, PBS",
+   "vis": {
+    "type": "headline",
+    "kicker": "DHS RESPONSE",
+    "big": "Retaliation | Claims DHS",
+    "sub": "Local prosecution criticized",
+    "subAt": "prosecution",
+    "photo": "img-1.jpg",
+    "see": "United States Department of Homeland Security",
+    "credit": "File photo: DHSgov, Public domain"
+   }
+  },
+  {
+   "id": "05-quote",
+   "text": "Pretti's parents criticized the federal government for shielding one of the shooters by withholding evidence.",
+   "src": "Associated Press",
+   "vis": {
+    "type": "quote",
+    "quote": "The path to justice for Alex has been torturous and cruel for our family.",
+    "who": "Michael and Susan Pretti"
+   }
+  },
+  {
+   "id": "06-outro",
+   "text": "Should federal agents face local criminal charges? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "Should federal agents face local charges?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: shannonpatric17, CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Downtown_minneapolis_kansas_2009.jpg",
+   "title": "Downtown minneapolis kansas 2009.jpg",
+   "q": "Minneapolis"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: DHSgov, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:United_States_Department_of_Homeland_Security_on_2024-06-24_-_6.jpg",
+   "title": "United States Department of Homeland Security on 2024-06-24 - 6.jpg",
+   "q": "United States Department of Homeland Security"
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: CBP Photography, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:United_States_Border_Patrol_(USBP)_hosts_a_ceremony_in_El_Paso,_Texas_to_commemorate_100_years_of_securing_the_U.S._border_on_May_24,_2024_-_11.jpg",
+   "title": "United States Border Patrol (USBP) hosts a ceremony in El Paso, Texas to commemorate 100 years of securing the U.S. border on May 24, 2024 - 11.jpg",
+   "q": "U.S. Border Patrol"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: Brian Allen (VOA), 2018, Public domain",
+   "old": true,
+   "page": "https://commons.wikimedia.org/wiki/File:World%27s_Longest_Skyway_Gives_Minneapolis_Residents_a_Break_From_Harsh_Winter.webm",
+   "title": "World's Longest Skyway Gives Minneapolis Residents a Break From Harsh Winter.webm",
+   "q": "Minneapolis winter",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: Brian Allen (VOA), 2018, Public domain",
+   "old": true,
+   "page": "https://commons.wikimedia.org/wiki/File:World%27s_Longest_Skyway_Gives_Minneapolis_Residents_a_Break_From_Harsh_Winter.webm",
+   "title": "World's Longest Skyway Gives Minneapolis Residents a Break From Harsh Winter.webm",
+   "q": "Minneapolis winter",
+   "seg": 1
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "FILE FOOTAGE: Brian Allen (VOA), 2018, Public domain",
+   "old": true,
+   "page": "https://commons.wikimedia.org/wiki/File:World%27s_Longest_Skyway_Gives_Minneapolis_Residents_a_Break_From_Harsh_Winter.webm",
+   "title": "World's Longest Skyway Gives Minneapolis Residents a Break From Harsh Winter.webm",
+   "q": "Minneapolis winter",
+   "seg": 2
+  },
+  {
+   "file": "clip-3.mp4",
+   "credit": "FILE FOOTAGE: U.S. Customs and Border Protection, 2022, Public domain",
+   "old": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Go_Beyond_with_U.S._Border_Patrol.webm",
+   "title": "Go Beyond with U.S. Border Patrol.webm",
+   "q": "U.S. Border Patrol",
+   "seg": 0
+  },
+  {
+   "file": "clip-4.mp4",
+   "credit": "FILE FOOTAGE: U.S. Customs and Border Protection, 2022, Public domain",
+   "old": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Go_Beyond_with_U.S._Border_Patrol.webm",
+   "title": "Go Beyond with U.S. Border Patrol.webm",
+   "q": "U.S. Border Patrol",
+   "seg": 1
+  }
+ ],
+ "ms_voice": "en-US-BrianNeural",
+ "ms_rate": "+12%",
+ "ms_pitch": "+5Hz",
+ "ms_volume": "+8%",
+ "ms_punch": "soft"
+}
