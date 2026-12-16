@@ -1,0 +1,139 @@
+{
+ "id": "1207-short",
+ "flavor": "news",
+ "format": "short",
+ "style": "journalism",
+ "tone": "tragedy",
+ "comp": "studio",
+ "voice": "ms:en-US-BrianNeural",
+ "date": "Dec 16, 2026",
+ "region": "Minnesota",
+ "title": "Border Agent Charged With Murder In Minneapolis #shorts",
+ "story": "Pretti Case Will Be a Battle Over State vs. Federal Rights",
+ "sources": [
+  "axios.com: https://www.axios.com/local/twin-cities/2026/12/15/alex-pretti-federal-agent-shooting-charges-metro-surge",
+  "cbsnews.com: https://www.cbsnews.com/minnesota/news/alex-pretty-family-statement-murder-charges/",
+  "theguardian.com: https://www.theguardian.com/us-news/2026/dec/15/alex-pretti-jesus-ochoa-charge-murder",
+  "latimes.com: https://www.latimes.com/world-nation/story/2026-12-15/immigration-officer-charged-in-shooting-death-of-alex-pretti-in-minneapolis",
+  "cato.org: https://www.cato.org/blog/license-kill-legal-black-hole-federal-misconduct",
+  "startribune.com: https://www.startribune.com/pretti-killing-five-takeaways/601945228"
+ ],
+ "image_queries": [
+  "Minneapolis city skyline",
+  "Customs and Border Protection seal"
+ ],
+ "footage_queries": [
+  "Minneapolis street",
+  "US Customs and Border Protection",
+  "Minnesota courthouse",
+  "South Minneapolis",
+  "police tape crime scene",
+  "immigration protest"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "Minnesota prosecutors charged a federal border agent with second degree murder in the shooting death of Alex Pretti.",
+   "src": "cbsnews.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "AGENT CHARGED",
+    "big": "Border Agent | Charged With Murder",
+    "sub": "Pretti shooting case",
+    "subAt": "Pretti",
+    "photo": "img-0.jpg",
+    "see": "Minneapolis street",
+    "credit": "File photo: Ibboh, CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "01-photo",
+   "text": "Court charging documents state that agent Jesus Ochoa fired multiple rounds into Pretti's back while he was restrained.",
+   "src": "cbsnews.com",
+   "vis": {
+    "type": "photo",
+    "photo": "img-0.jpg",
+    "caption": "Court charging documents filed",
+    "at": "state",
+    "see": "Minneapolis courthouse",
+    "credit": "File photo: Ibboh, CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "02-versus",
+   "text": "Department of Homeland Security officials stated that any charges against federal officers belong in federal court and dismissed the state action as politically motivated.",
+   "src": "theguardian.com",
+   "vis": {
+    "type": "versus",
+    "left": {
+     "label": "State",
+     "value": "Second-degree murder charges",
+     "at": "charges"
+    },
+    "right": {
+     "label": "Federal",
+     "value": "Belongs in federal court",
+     "at": "court"
+    }
+   }
+  },
+  {
+   "id": "03-quote",
+   "text": "Hennepin County Attorney Mary Moriarty stated that the federal government continues to obstruct their investigation by withholding interviews.",
+   "src": "theguardian.com",
+   "vis": {
+    "type": "headline",
+    "big": "Mary Moriarty, Hennepin County Attorney",
+    "sub": "",
+    "photo": "img-1.jpg",
+    "see": "Mary Moriarty",
+    "credit": "File photo: Pilottap, CC0"
+   }
+  },
+  {
+   "id": "04-photo",
+   "text": "Legal analysts and news outlets note that the case will test whether state courts have authority over federal agents acting on duty.",
+   "src": "startribune.com, axiostwincities.com",
+   "vis": {
+    "type": "photo",
+    "photo": "img-1.jpg",
+    "caption": "State versus federal rights battle",
+    "at": "test",
+    "see": "South Minneapolis",
+    "credit": "File photo: Pilottap, CC0"
+   }
+  },
+  {
+   "id": "05-outro",
+   "text": "Should federal agents face state criminal charges? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "Should federal agents face state criminal charges?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Ibboh, CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Minneapolis_City_Hall-Hennepin_County_Courthouse,_2012.jpg",
+   "title": "Minneapolis City Hall-Hennepin County Courthouse, 2012.jpg",
+   "q": "Minneapolis courthouse"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: Pilottap, CC0",
+   "page": "https://commons.wikimedia.org/wiki/File:Hennepin_County_Attorney_Mary_Moriarty.jpg",
+   "title": "Hennepin County Attorney Mary Moriarty.jpg",
+   "q": "Mary Moriarty"
+  }
+ ],
+ "clips": [],
+ "ms_voice": "en-US-BrianNeural",
+ "ms_rate": "+12%",
+ "ms_pitch": "+5Hz",
+ "ms_volume": "+8%",
+ "ms_punch": "soft"
+}
