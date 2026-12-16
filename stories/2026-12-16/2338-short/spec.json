@@ -1,0 +1,157 @@
+{
+ "id": "2338-short",
+ "flavor": "care",
+ "format": "short",
+ "style": "journalism",
+ "tone": "tragedy",
+ "comp": "studio",
+ "voice": "af_heart",
+ "date": "Dec 16, 2026",
+ "region": "Florida",
+ "title": "Baby Killed In Florida Daycare Raccoon Attack #shorts",
+ "story": "Baby dies after raccoon attack at unlicensed Florida day care",
+ "sources": [
+  "theguardian.com: https://www.theguardian.com/us-news/2026/dec/15/unlicensed-daycare-baby-mauled-raccoon",
+  "cbsnews.com: https://www.cbsnews.com/news/raccoon-kills-baby-girl-home-daycare-florida-deputy-wife-charged/",
+  "wdbo.com: https://www.wdbo.com/news/local/baby-dies-after-pet-raccoon-attack-florida-day-care-couple-arrested/IOYSVCNAEFCXDCUXBUIVEJ2UYM/",
+  "washingtonpost.com: https://www.washingtonpost.com/nation/2026/12/16/baby-dies-after-raccoon-attack-unlicensed-florida-day-care/",
+  "globalnews.ca: https://globalnews.ca/news/12194707/pet-raccoon-kills-infant-florida-daycare/",
+  "wsoctv.com: https://www.wsoctv.com/news/trending/4-month-old-child-dies-after-being-attacked-by-pet-raccoon-daycare-owners-arrested/OV7WJIPECJE2BLGGDQKDPTYIFI/"
+ ],
+ "image_queries": [
+  "Avon Park Florida",
+  "Highlands County Sheriff Office"
+ ],
+ "footage_queries": [
+  "Florida sheriff press conference",
+  "Florida police cars",
+  "Florida courtroom",
+  "Florida emergency lights",
+  "Florida hospital exterior",
+  "Florida county courthouse"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "A 4-month-old girl has died after being fatally mauled by a pet raccoon inside an unlicensed Florida daycare.",
+   "src": "theguardian.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "TRAGIC ATTACK",
+    "big": "Raccoon Mauls | Baby In Daycare",
+    "sub": "Avon Park, Florida",
+    "subAt": "Florida",
+    "photo": "img-0.jpg",
+    "see": "Avon Park Florida",
+    "credit": "File photo: Tamanoeconomico, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "01-quote",
+   "text": "Officials say the adult raccoon weighed about 20 pounds and was allowed to roam freely without a cage throughout the house.",
+   "src": "washingtonpost.com",
+   "vis": {
+    "type": "quote",
+    "quote": "The raccoon was not kept in the cage and was allowed to roam free",
+    "who": "Sheriff Paul Blackman",
+    "at": "cage",
+    "photo": "img-0.jpg",
+    "see": "Highlands County Sheriff Office",
+    "credit": "File photo: Tamanoeconomico, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "02-number",
+   "text": "Investigators report that 13 other children under the age of four were found inside the home under the sole supervision of daycare owner Cynthia Roe.",
+   "src": "cbsnews.com",
+   "vis": {
+    "type": "number",
+    "title": "Children Found",
+    "items": [
+     {
+      "value": "13",
+      "label": "children under four",
+      "at": "13"
+     }
+    ]
+   }
+  },
+  {
+   "id": "03-photo",
+   "text": "The daycare operator stated she placed the toddler in a playroom, went to prepare breakfast, and discovered the attack after hearing the baby cry.",
+   "src": "fox13news.com",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-0.mp4",
+    "caption": "Daycare investigation underway",
+    "at": "playroom",
+    "see": "Florida police cars",
+    "credit": "FILE FOOTAGE: VSO, 2021, Public domain"
+   }
+  },
+  {
+   "id": "04-headline",
+   "text": "Police confirm that both Cynthia Roe and her husband, a local sheriff's deputy, have been arrested and charged with aggravated manslaughter and child neglect.",
+   "src": "wdbo.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "ARRESTS MADE",
+    "big": "Operators Charged | With Manslaughter",
+    "sub": "Avon Park residence",
+    "subAt": "operators",
+    "photo": "img-0.jpg",
+    "see": "Florida county courthouse",
+    "credit": "File photo: Tamanoeconomico, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "05-outro",
+   "text": "Should exotic pets be banned in homes with young children? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "Should exotic pets be banned?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Tamanoeconomico, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Dade_County_Courthouse_(Miami,_Florida).jpg",
+   "title": "Dade County Courthouse (Miami, Florida).jpg",
+   "q": "Florida county courthouse"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: VSO, 2021, Public domain",
+   "old": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Florida_Man_Steals_Two_Police_Cars_During_Chase.webm",
+   "title": "Florida Man Steals Two Police Cars During Chase.webm",
+   "q": "Florida police cars",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: VSO, 2021, Public domain",
+   "old": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Florida_Man_Steals_Two_Police_Cars_During_Chase.webm",
+   "title": "Florida Man Steals Two Police Cars During Chase.webm",
+   "q": "Florida police cars",
+   "seg": 1
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "FILE FOOTAGE: VSO, 2021, Public domain",
+   "old": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Florida_Man_Steals_Two_Police_Cars_During_Chase.webm",
+   "title": "Florida Man Steals Two Police Cars During Chase.webm",
+   "q": "Florida police cars",
+   "seg": 2
+  }
+ ],
+ "speed": 1.03
+}
