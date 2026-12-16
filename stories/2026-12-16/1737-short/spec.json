@@ -1,0 +1,116 @@
+{
+ "id": "1737-short",
+ "flavor": "care",
+ "format": "short",
+ "style": "editorial",
+ "tone": "tragedy",
+ "comp": "studio",
+ "voice": "ms:en-US-BrianNeural",
+ "date": "Dec 16, 2026",
+ "region": "Florida",
+ "title": "4-Month-Old Girl Killed In Florida Raccoon Attack At Unlicensed Daycare #shorts",
+ "story": "Baby dies after raccoon attack at unlicensed Florida day care",
+ "sources": [
+  "washingtonpost.com: https://www.washingtonpost.com/nation/2026/12/16/baby-dies-after-raccoon-attack-unlicensed-florida-day-care/",
+  "cnn.com: https://www.cnn.com/2026/12/16/us/raccoon-kills-baby-florida-daycare-hnk",
+  "cbsnews.com: https://www.cbsnews.com/news/raccoon-kills-baby-girl-home-daycare-florida-deputy-wife-charged/",
+  "theguardian.com: https://www.theguardian.com/us-news/2026/dec/15/unlicensed-daycare-baby-mauled-raccoon",
+  "tmz.com: https://www.tmz.com/2026/12/15/infant-raccoon-attack-details/",
+  "wbli.com: https://www.wbli.com/news/trending/4-month-old-child-dies-after-being-attacked-by-pet-raccoon-daycare-owners-arrested/OV7WJIPECJE2BLGGDQKDPTYIFI/"
+ ],
+ "image_queries": [
+  "Avon Park Florida",
+  "Highlands County Sheriff Office"
+ ],
+ "footage_queries": [
+  "Florida police cars",
+  "Florida courthouse",
+  "Florida neighborhood",
+  "Florida sheriff office",
+  "Florida ambulance",
+  "Florida news vehicle"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "CNN, Fox 13 Tampa Bay, and The Guardian report a 4-month-old girl was fatally mauled by an adult pet raccoon at a home daycare in Florida.",
+   "src": "cnn.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "DAYCARE TRAGEDY",
+    "big": "Baby Killed | By Pet Raccoon",
+    "sub": "Florida home daycare attack",
+    "subAt": "Florida",
+    "see": "Avon Park Florida"
+   }
+  },
+  {
+   "id": "01-photo",
+   "text": "CNN and Fox 13 report Cynthia Roe placed the infant in a playroom before preparing food for other children.",
+   "src": "cnn.com, wbli.com",
+   "vis": {
+    "type": "photo",
+    "see": "Florida neighborhood",
+    "caption": "Unlicensed home daycare facility",
+    "at": "children"
+   }
+  },
+  {
+   "id": "02-quote",
+   "text": "Highlands County Sheriff Paul Blackman states the 20-pound adult raccoon was allowed to roam free inside the house.",
+   "src": "theguardian.com",
+   "vis": {
+    "type": "quote",
+    "quote": "The raccoon was not kept in the cage and was allowed to roam free throughout the house",
+    "who": "Sheriff Paul Blackman",
+    "at": "house"
+   }
+  },
+  {
+   "id": "03-number",
+   "text": "Investigators report 13 other children under the age of 4 were found inside the home under sole supervision.",
+   "src": "theguardian.com, cnn.com",
+   "vis": {
+    "type": "number",
+    "title": "Children in home",
+    "items": [
+     {
+      "value": "13",
+      "label": "other children found",
+      "at": "13"
+     }
+    ]
+   }
+  },
+  {
+   "id": "04-headline",
+   "text": "Cynthia Roe and Robert Roe were arrested and charged with aggravated manslaughter of a child and child neglect.",
+   "src": "theguardian.com, cbsnews.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "ARRESTS MADE",
+    "big": "Owners Charged | With Manslaughter",
+    "sub": "Cynthia and Robert Roe",
+    "subAt": "Roe",
+    "see": "Florida courthouse"
+   }
+  },
+  {
+   "id": "05-outro",
+   "text": "Florida's Department of Children and Families will review the case to determine if additional charges are appropriate. What do you think? Tell us in the comments. Follow for news every hour.",
+   "src": "theguardian.com",
+   "vis": {
+    "type": "outro",
+    "q": "Should pet wild animals be banned?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [],
+ "clips": [],
+ "ms_voice": "en-US-BrianNeural",
+ "ms_rate": "+12%",
+ "ms_pitch": "+5Hz",
+ "ms_volume": "+8%",
+ "ms_punch": "soft"
+}

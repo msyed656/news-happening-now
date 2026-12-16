@@ -563,11 +563,18 @@
    "kind": "short",
    "flavor": "mystery",
    "at": "2026-12-16T17:14:59.692Z"
+  },
+  {
+   "title": "Baby dies after raccoon attack at unlicensed Florida day care",
+   "topic": "day care tragedy",
+   "kind": "short",
+   "flavor": "care",
+   "at": "2026-12-16T17:41:47.947Z"
   }
  ],
- "styleIdx": 0,
- "lastStyle": "journalism",
- "voice": "female",
+ "styleIdx": 2,
+ "lastStyle": "editorial",
+ "voice": "brian",
  "log": [
   {
    "at": "2026-12-11T06:27:48.576Z",
@@ -1684,6 +1691,16 @@
    "dir": "stories/2026-12-16/1708-short",
    "style": "journalism",
    "voice": "female",
+   "youtube": null,
+   "upload_error": "' + (tok.error || 'no token'));\n                             ^\n\nError: YouTube auth failed: invalid_grant\n    at file:///home/runner/work/news-happening-now/news-happening-now/tools/upload.mjs:14:30\n    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)\n\nNode.js v24.22.3\n"
+  },
+  {
+   "at": "2026-12-16T17:41:47.947Z",
+   "kind": "short",
+   "flavor": "care",
+   "dir": "stories/2026-12-16/1737-short",
+   "style": "editorial",
+   "voice": "brian",
    "youtube": null,
    "upload_error": "' + (tok.error || 'no token'));\n                             ^\n\nError: YouTube auth failed: invalid_grant\n    at file:///home/runner/work/news-happening-now/news-happening-now/tools/upload.mjs:14:30\n    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)\n\nNode.js v24.22.3\n"
   }
