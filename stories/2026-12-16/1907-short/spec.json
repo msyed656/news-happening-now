@@ -1,0 +1,159 @@
+{
+ "id": "1907-short",
+ "flavor": "care",
+ "format": "short",
+ "style": "journalism",
+ "tone": "conflict",
+ "comp": "studio",
+ "voice": "ms:en-US-BrianNeural",
+ "date": "Dec 16, 2026",
+ "region": "UK",
+ "title": "UK Replaces BBC Licence Fee With Universal Household Charge #shorts",
+ "story": "The UK plans to charge every household to fund the BBC",
+ "sources": [
+  "triblive.com: https://triblive.com/news/world/the-uk-plans-to-charge-every-household-to-fund-the-bbc/",
+  "washingtontimes.com: https://www.washingtontimes.com/news/2026/dec/16/bbc-funding-come-uk-charging-every-household-levy-replaces-licensing/",
+  "theguardian.com: https://www.theguardian.com/media/2026/dec/16/bbc-licence-fee-all-households-universal-levy-cut-150-burnham",
+  "www.gov.uk: https://www.gov.uk/government/news/first-cut-to-licence-fee-in-history-brings-price-down-for-millions-of-households",
+  "wbal.com: https://www.wbal.com/the-uk-plans-to-charge-every-household-to-fund-the-bbc",
+  "mymotherlode.com: https://mymotherlode.com/news/national/11393927/the-uk-plans-to-charge-every-household-to-fund-the-bbc.html"
+ ],
+ "image_queries": [
+  "BBC Broadcasting House London",
+  "House of Commons London"
+ ],
+ "footage_queries": [
+  "London Westminster streets",
+  "BBC Broadcasting House London",
+  "UK Parliament Westminster",
+  "House of Commons London",
+  "London Downing Street",
+  "UK television broadcast studio"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "Every UK household will soon pay a mandatory annual fee to fund the BBC, whether they watch live television or not.",
+   "src": "www.gov.uk, theguardian.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "BBC FUNDING SHAKE-UP",
+    "big": "EVERY UK HOME | PAYS FOR BBC",
+    "sub": "New universal National Media Licence announced",
+    "subAt": "universal",
+    "photo": "img-0.jpg",
+    "see": "BBC Broadcasting House London",
+    "credit": "File photo: Paul Gillett, CC BY-SA 2.0"
+   }
+  },
+  {
+   "id": "01-photo",
+   "text": "Announced on Wednesday, December 16, 2026, the decades-old television licence fee paid only by TV viewers is being replaced.",
+   "src": "washingtontimes.com, triblive.com",
+   "vis": {
+    "type": "photo",
+    "photo": "img-1.jpg",
+    "caption": "Decades-old fee replaced",
+    "at": "decades-old",
+    "see": "London Westminster streets",
+    "credit": "File photo: Thomas Rowlandson / Augustus Charles Pugin, CC0"
+   }
+  },
+  {
+   "id": "02-quote",
+   "text": "Prime Minister Andy Burnham stated it will be the first cut in the licence fee in its history.",
+   "src": "www.gov.uk, theguardian.com",
+   "vis": {
+    "type": "quote",
+    "quote": "It will be the first cut in the licence fee in its history, and it's a substantial cut.",
+    "who": "Andy Burnham, Prime Minister",
+    "at": "stated",
+    "photo": "img-0.jpg",
+    "see": "Andy Burnham",
+    "credit": "File photo: Paul Gillett, CC BY-SA 2.0"
+   }
+  },
+  {
+   "id": "03-number",
+   "text": "The standard fee drops from £180 down to £150 a year, with a basic tier introduced at £100 a year for those who need it most.",
+   "src": "www.gov.uk, washingtontimes.com",
+   "vis": {
+    "type": "number",
+    "title": "New BBC Fees",
+    "items": [
+     {
+      "value": "£150",
+      "label": "standard fee",
+      "at": "£150"
+     },
+     {
+      "value": "£100",
+      "label": "basic tier",
+      "at": "£100"
+     }
+    ]
+   }
+  },
+  {
+   "id": "04-photo",
+   "text": "Conservative leader Kemi Badenoch criticized the move, calling it a direct breach of the 2024 manifesto to raise taxes on working people.",
+   "src": "triblive.com, theguardian.com",
+   "vis": {
+    "type": "photo",
+    "photo": "img-1.jpg",
+    "caption": "Conservative criticism",
+    "at": "criticized",
+    "see": "Kemi Badenoch",
+    "credit": "File photo: Thomas Rowlandson / Augustus Charles Pugin, CC0"
+   },
+   "say": "Conservative leader Kemi bay dnahk criticized the move, calling it a direct breach of the 2024 manifesto to raise taxes on working people."
+  },
+  {
+   "id": "05-headline",
+   "text": "Culture Secretary Lisa Nandy will present the package to the House of Commons, with changes planned to take effect starting in 2028 if approved by Parliament.",
+   "src": "www.gov.uk, wbal.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "NEXT STEPS",
+    "big": "PARLIAMENT VOTE | SET FOR 2028",
+    "sub": "House of Commons review upcoming",
+    "subAt": "Parliament",
+    "photo": "img-0.jpg",
+    "see": "UK Parliament Westminster",
+    "credit": "File photo: Paul Gillett, CC BY-SA 2.0"
+   }
+  },
+  {
+   "id": "06-outro",
+   "text": "Should every UK household pay to fund the BBC? Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "Should every UK household pay to fund the BBC?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Paul Gillett, CC BY-SA 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:BBC_Broadcasting_House,_London_-_geograph.org.uk_-_4148694.jpg",
+   "title": "BBC Broadcasting House, London - geograph.org.uk - 4148694.jpg",
+   "q": "BBC Broadcasting House London"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: Thomas Rowlandson / Augustus Charles Pugin, CC0",
+   "page": "https://commons.wikimedia.org/wiki/File:The_House_of_Commons_-_Microcosm_of_London_(1808-1811),_21_-_BL.jpg",
+   "title": "The House of Commons - Microcosm of London (1808-1811), 21 - BL.jpg",
+   "q": "House of Commons London"
+  }
+ ],
+ "clips": [],
+ "ms_voice": "en-US-BrianNeural",
+ "ms_rate": "+12%",
+ "ms_pitch": "+5Hz",
+ "ms_volume": "+8%",
+ "ms_punch": "soft"
+}
