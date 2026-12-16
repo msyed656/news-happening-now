@@ -1681,6 +1681,25 @@
     }
    ],
    "actions": []
+  },
+  {
+   "at": "2026-12-16T12:23:23.936Z",
+   "ok": false,
+   "problems": [
+    {
+     "what": "Run 49782162947 failed",
+     "detail": "Azure voice failed: check AZURE_SPEECH_KEY / region, or the free monthly limit.",
+     "fix": "human",
+     "log": "make\tMake the video\t2026-12-16T11:42:40.7091060Z if (spec.pronunciation_hold?.length) throw new Error(`pronunciation still wrong for: ${spec.pronunciation_hold.join(', ')} (add a respelling to kit/qa/news-terms.tsv); not uploaded`);\nmake\tMake the video\t2026-12-16T11:42:40.7093176Z Error: pronunciation still wrong for: Gramercy (add a respelling to kit/qa/news-terms.tsv); not uploaded\nmake\tMake the video\t2026-12-16T11:42:40.7131384Z UPLOAD FAILED: \nmake\tMake the video\t2026-12-16T11:42:40.7532465Z ##[error]Process completed with exit code 1."
+    },
+    {
+     "what": "Run 49771250779 failed",
+     "detail": "Azure voice failed: check AZURE_SPEECH_KEY / region, or the free monthly limit.",
+     "fix": "human",
+     "log": "make\tUNKNOWN STEP\t2026-12-16T10:42:07.2264052Z Error: pronunciation still wrong for: Sergey (add a respelling to kit/qa/news-terms.tsv); not uploaded\nmake\tUNKNOWN STEP\t2026-12-16T10:42:07.2335178Z UPLOAD FAILED: \nmake\tUNKNOWN STEP\t2026-12-16T10:42:07.2753313Z ##[error]Process completed with exit code 1.\nmake\tUNKNOWN STEP\t2026-12-16T10:42:07.9572571Z (node:4767) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.\nmake\tUNKNOWN STEP\t2026-12-16T10:42:09.7505746Z ^[[36;1mgit commit -qm \"story: $(cat .last-story 2>/dev/null || echo failed run)\"^[[0m\nmake\tUNKNOWN STEP\t2026-12-16T10:42:09.7506134Z ^[[36;1m# several runs can finish together: retry, and on a clash keep this run's records (never fails the run)^[[0m"
+    }
+   ],
+   "actions": []
   }
  ],
  "status": "Run 49782162947 failed; Run 49771250779 failed"
