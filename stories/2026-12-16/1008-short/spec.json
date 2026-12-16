@@ -1,0 +1,161 @@
+{
+ "id": "1008-short",
+ "flavor": "care",
+ "format": "short",
+ "style": "journalism",
+ "tone": "conflict",
+ "comp": "studio",
+ "voice": "ms:en-US-BrianNeural",
+ "date": "Dec 16, 2026",
+ "region": "Washington",
+ "title": "US Unfazed By Brazil, Canada And Mexico Trade Pact #shorts",
+ "story": "Greer says Brazil-Canada-Mexico pact will not sway US",
+ "sources": [
+  "zaobao.com.sg: https://www.zaobao.com.sg/en/news/world/brazil-canada-and-mexico-strike-cooperation-deal-greer-says-us-trade-stance-unchanged",
+  "straitstimes.com: https://www.straitstimes.com/world/brazil-canada-mexico-agree-to-deepen-cooperation-after-g20-talks",
+  "gab.com: https://alto.gab.com/feed/google-news/item/517100",
+  "stalbertgazette.com: https://www.stalbertgazette.com/politics/greer-says-us-trade-talks-with-canada-lagging-behind-those-with-mexico-12023630"
+ ],
+ "image_queries": [
+  "Jamieson Greer",
+  "G20 summit"
+ ],
+ "footage_queries": [
+  "Washington US Capitol",
+  "G20 summit meeting",
+  "trade cargo ship",
+  "Ottawa Parliament Hill",
+  "Brasilia government building",
+  "Mexico City skyline"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "Brazil, Canada, and Mexico just reached a new strategic trade agreement following G20 talks.",
+   "src": "zaobao.com.sg",
+   "vis": {
+    "type": "headline",
+    "kicker": "NEW PACT",
+    "big": "Brazil Canada Mexico | Reach Agreement",
+    "sub": "Strategic trade and minerals pact",
+    "subAt": "agreement",
+    "photo": "img-0.jpg",
+    "see": "G20 summit",
+    "credit": "File photo: Radio Republik Indonesia/Nyoman Hendra Wibowo, Public domain"
+   }
+  },
+  {
+   "id": "01-photo",
+   "text": "The new deal focuses heavily on trade and critical minerals as nations build stronger ties apart from the US.",
+   "src": "straitstimes.com",
+   "vis": {
+    "type": "photo",
+    "photo": "img-3.jpg",
+    "caption": "Critical minerals and trade",
+    "at": "minerals",
+    "see": "trade cargo ship",
+    "credit": "File photo: Kasyap, CC0"
+   }
+  },
+  {
+   "id": "02-headline",
+   "text": "The background shows this cooperation presents a potential challenge to US goals of expanding domestic production and counterbalancing China, according to the background reports.",
+   "src": "stalbertgazette.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "TRADE TENSIONS",
+    "big": "Challenge To US | Domestic Goals",
+    "sub": "Critical minerals cooperation",
+    "subAt": "challenge",
+    "photo": "img-1.jpg",
+    "see": "Washington US Capitol",
+    "credit": "File photo: Alvesgaspar, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "03-photo",
+   "text": "United States Trade Representative Jamieson Greer quickly responded to the new trilateral pact.",
+   "src": "gab.com",
+   "vis": {
+    "type": "photo",
+    "photo": "img-0.jpg",
+    "caption": "Jamieson Greer USTR",
+    "at": "responded",
+    "see": "Jamieson Greer",
+    "credit": "File photo: Radio Republik Indonesia/Nyoman Hendra Wibowo, Public domain"
+   }
+  },
+  {
+   "id": "04-quote",
+   "text": "Greer stated that he was not concerned and that the agreement will not alter Washington's trade approach.",
+   "src": "zaobao.com.sg",
+   "vis": {
+    "type": "quote",
+    "quote": "not concerned",
+    "who": "Jamieson Greer, USTR",
+    "at": "concerned"
+   }
+  },
+  {
+   "id": "05-headline",
+   "text": "Jamieson Greer stated that Washington will continue putting American interests first despite shifting global trade policies.",
+   "src": "straitstimes.scom",
+   "vis": {
+    "type": "headline",
+    "kicker": "US STANCE",
+    "big": "American Interests | Come First",
+    "sub": "Trade approach remains unchanged",
+    "subAt": "interests",
+    "photo": "img-2.jpg",
+    "see": "Washington US Capitol",
+    "credit": "File photo: DXR, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "06-outro",
+   "text": "Will this trilateral pact affect future American trade? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "Will this pact affect US trade?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Radio Republik Indonesia/Nyoman Hendra Wibowo, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Koopssus_TNI_-_Security_exercise_for_G20_Summit_2022.jpg",
+   "title": "Koopssus TNI - Security exercise for G20 Summit 2022.jpg",
+   "q": "G20 summit"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: Alvesgaspar, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Capitol_Washington_October_2016-1.jpg",
+   "title": "Capitol Washington October 2016-1.jpg",
+   "q": "Washington US Capitol"
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: DXR, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:U.S._Capitol,_Washington,_D.C.,_West_View_20110826_1.jpg",
+   "title": "U.S. Capitol, Washington, D.C., West View 20110826 1.jpg",
+   "q": "Washington US Capitol"
+  },
+  {
+   "file": "img-3.jpg",
+   "credit": "File photo: Kasyap, CC0",
+   "page": "https://commons.wikimedia.org/wiki/File:G20_Summit_Monument_at_RK_Beach_Visakhapatnam_08.jpg",
+   "title": "G20 Summit Monument at RK Beach Visakhapatnam 08.jpg",
+   "q": "G20 summit"
+  }
+ ],
+ "clips": [],
+ "ms_voice": "en-US-BrianNeural",
+ "ms_rate": "+12%",
+ "ms_pitch": "+5Hz",
+ "ms_volume": "+8%",
+ "ms_punch": "soft"
+}
