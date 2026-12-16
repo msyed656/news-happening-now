@@ -18,7 +18,8 @@ for (const sc of spec.scenes) for (const w of (sc.say ?? sc.text).match(/[A-Za-z
   const c = w.replace(/'s$/, ''); if (c.length < 4 || /^[A-Z]{2,}$/.test(c)) continue; // acronyms: pronounce-qa.mjs
   if (/^[A-Z]/.test(c) || c.length >= 9) words.set(c, null);
 }
-if (!words.size) process.exit(0);
+delete spec.pronunciation_hold;
+if (!words.size) { fs.writeFileSync(P, JSON.stringify(spec, null, 1)); process.exit(0); }
 for (const w of words.keys()) words.set(w, await read(w));
 const list = [...words].map(([w, ipa]) => `${w}\t/${ipa}/`).join('\n');
 let fixes = [];
@@ -38,5 +39,5 @@ for (const f of fixes) {
   for (const sc of spec.scenes) { const s = sc.say ?? sc.text; if (new RegExp(`\\b${esc(w)}\\b`).test(s)) sc.say = s.replace(new RegExp(`\\b${esc(w)}\\b`, 'g'), f.respell); }
 }
 // operator 16 Dec: "has to have correct pronunciation before posting": a word that is still wrong holds the upload
-if (bad.length) spec.pronunciation_hold = bad;
+if (bad.length) spec.pronunciation_hold = bad; else delete spec.pronunciation_hold; // a re-check clears an earlier hold
 fs.writeFileSync(P, JSON.stringify(spec, null, 1)); console.log(`pronounce-ai: ${words.size} words checked, ${n} fixed${bad.length ? `, STILL WRONG (upload held): ${bad.join(', ')}` : ''}`);
