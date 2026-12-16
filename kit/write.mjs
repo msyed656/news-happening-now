@@ -122,6 +122,7 @@ SOURCES (cite by outlet name): ${story.sources.map((s) => s.outlet).join('; ')}
 RULES
 - Killings, attacks and accusations are ALWAYS attributed in the same sentence ("witnesses say", "officials say", "the army says"); if one side has responded, include its response.
 - Every factual sentence must come from the fact sheet. Keep its certainty: "police say", "reports say", "not confirmed". No guesses, no opinions, no invented numbers or quotes. Neutral on politics: give each side's position in its own words.
+- Private or sexual conduct: use the words the outlets' headlines use ("affair", "relationship", "misconduct", "assault" when charged or alleged), never explicit wording like "having sex".
 - Spoken like a person, for the ear: short sentences, contractions, plain words. No "not X, but Y" constructions, no dashes, no rhetorical triads, no hype words (shocking, game-changer), no "In a world". Write "AI" as AI. Write numbers the way they are said is NOT needed; use digits and $ normally.
 ${FLAVOR === 'mystery' ? `- This is a MYSTERY video: a strange, unexplained or astonishing real event. Open on the strangest confirmed detail. Say clearly what is confirmed, what is still unexplained, and which explanations NAMED experts or officials give. Never present a rumour, theory or speculation as fact: say who suggests it and that it is unproven.
 ` : FLAVOR === 'care' ? `- This story was picked because ordinary people care about it: put the human stakes first (who is affected and how, in plain words).
@@ -168,6 +169,7 @@ if (process.env.EDITOR !== 'off') try {
 4. Vague sources ("reports say", "officials note", "experts say", "analysts"): name the body or outlet from the fact sheet.
 5. Odds, chances or predictions not given by a named source in the fact sheet: remove them, or say no named source gave odds.
 6. Quotes: must be copied exactly from the fact sheet and be under 25 words; shorten by cutting, never by rewording.
+8. Explicit sexual wording ("had sex", "having sex"): use the outlets' word instead ("affair", "relationship").
 7. Loaded words (regime, terrorists unless quoted, massacre unless quoted, claimed used to doubt one side only): use neutral words.
 Keep each sentence's length and spoken style, keep every word that a visual cue may use where you can, never add new facts.
 FACT SHEET:
