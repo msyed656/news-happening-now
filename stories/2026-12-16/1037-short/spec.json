@@ -1,0 +1,162 @@
+{
+ "id": "1037-short",
+ "flavor": "news",
+ "format": "short",
+ "style": "editorial",
+ "tone": "conflict",
+ "comp": "studio",
+ "voice": "af_heart",
+ "date": "Dec 16, 2026",
+ "region": "South Florida",
+ "title": "G20 Summit Omits Ukraine War In Final Declaration #shorts",
+ "story": "Putin in, Zelenskyy out: Is Russia’s isolation ending at the G20?",
+ "sources": [
+  "rferl.org: https://www.rferl.org/a/trump-putin-ukraine-deal-zelenskyy-g20-summit/33920774.html",
+  "openthemagazine.com: https://openthemagazine.com/world/putin-got-to-address-the-g20-zelenskyy-didnt-who-decides-the-guest-list",
+  "kosova.today: https://kosova.today/en/trump-s-g20-diplomacy-putin-returns-zelensky-excluded-what-happened-in-the-closed-door-tal",
+  "prm.ua: https://prm.ua/en/putin-taken-out-of-political-isolation-zelenskyy-criticized-partners-approach/",
+  "unn.ua: https://unn.ua/en/news/at-the-g20-summit-trump-ultimately-acted-as-putins-de-facto-advocate-praising-him-again-and-defending-him"
+ ],
+ "image_queries": [
+  "Vladimir Putin",
+  "Donald Trump"
+ ],
+ "footage_queries": [
+  "White House Doral",
+  "G20 summit leaders",
+  "Vladimir Putin video",
+  "Sergey Lavrov G20",
+  "Donald Trump speech",
+  "US Florida summit"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "Russian President Vladimir Putin just addressed the G20 summit via video link, marking his return to the fold.",
+   "src": "Radio Free Europe",
+   "vis": {
+    "type": "headline",
+    "kicker": "G20 SUMMIT",
+    "big": "Putin Returns | To The G20",
+    "sub": "First address since invasion",
+    "subAt": "address",
+    "photo": "img-1.jpg",
+    "see": "Vladimir Putin",
+    "credit": "File photo: Presidential Press and Information Office, CC BY 4.0"
+   }
+  },
+  {
+   "id": "01-photo",
+   "text": "Ukrainian President Volodymyr Zelenskyy was not invited and did not attend, while Russian Foreign Minister Sergey Lavrov was physically present.",
+   "src": "Radio Free Europe",
+   "vis": {
+    "type": "photo",
+    "photo": "img-2.jpg",
+    "caption": "Lavrov attends in person",
+    "see": "Sergey Lavrov",
+    "at": "Lavrov",
+    "credit": "File photo: Basile Morin, CC BY-SA 4.0"
+   },
+   "say": "Ukrainian President Volodymyr Zelenskyy was not invited and did not attend, while Russian Foreign Minister Sergey lahv RAWV was physically present."
+  },
+  {
+   "id": "02-number",
+   "text": "The two-day summit concluded with a 3,000-word leaders declaration that made no mention of Russia's war in Ukraine.",
+   "src": "Radio Free Europe",
+   "vis": {
+    "type": "number",
+    "title": "Declaration length",
+    "items": [
+     {
+      "value": "3,000",
+      "label": "words in declaration",
+      "at": "3,000-word"
+     }
+    ]
+   },
+   "say": "The two-day summit concluded with a 3,000-respelling_us leaders declaration that made no mention of Russia's war in Ukraine."
+  },
+  {
+   "id": "03-headline",
+   "text": "U.S. President Donald Trump hosted the summit in South Florida and stated that he is a deal person.",
+   "src": "Radio Free Europe",
+   "vis": {
+    "type": "headline",
+    "kicker": "US HOSTS",
+    "big": "Trump Wants | To Make A Deal",
+    "sub": "Hosted in South Florida",
+    "subAt": "deal",
+    "photo": "img-0.jpg",
+    "see": "Donald Trump",
+    "credit": "File photo: Shealeah Craighead, Public domain"
+   }
+  },
+  {
+   "id": "04-quote",
+   "text": "German Chancellor Friedrich Merz stated, \"From what I observed, Lavrov was quite isolated, and Putin's appearance yesterday was rather weak and also uncertain.\"",
+   "src": "Radio Free Europe",
+   "vis": {
+    "type": "headline",
+    "big": "Friedrich Merz, German Chancellor",
+    "sub": "",
+    "photo": "img-0.jpg",
+    "see": "Friedrich Merz",
+    "credit": "File photo: Shealeah Craighead, Public domain"
+   },
+   "say": "German Chancellor FREE drik Merz stated, \"From what I observed, lahv RAWV was quite isolated, and Putin's appearance yesterday was rather weak and also uncertain.\""
+  },
+  {
+   "id": "05-headline",
+   "text": "Ukrainian President Volodymyr Zelenskyy warned that dialogue takes Putin out of political isolation.",
+   "src": "Pryamyi",
+   "vis": {
+    "type": "headline",
+    "kicker": "UKRAINE REACTION",
+    "big": "Isolation | Ends For Putin",
+    "sub": "Zelenskyy issues warning",
+    "subAt": "warning",
+    "photo": "img-1.jpg",
+    "see": "Volodymyr Zelenskyy",
+    "credit": "File photo: Presidential Press and Information Office, CC BY 4.0"
+   }
+  },
+  {
+   "id": "06-outro",
+   "text": "Should Western leaders have kept Putin isolated? Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "Should Western leaders have kept Putin isolated?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Shealeah Craighead, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Donald_Trump_official_portrait.jpg",
+   "title": "Donald Trump official portrait.jpg",
+   "q": "Donald Trump"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: Presidential Press and Information Office, CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Vladimir_Putin_taking_the_Presidential_Oath,_7_May_2000.jpg",
+   "title": "Vladimir Putin taking the Presidential Oath, 7 May 2000.jpg",
+   "q": "Vladimir Putin"
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: Basile Morin, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Kim_Jong-un_and_Donald_Trump_impersonators.jpg",
+   "title": "Kim Jong-un and Donald Trump impersonators.jpg",
+   "q": "Donald Trump"
+  }
+ ],
+ "clips": [],
+ "pronunciation_hold": [
+  "Sergey"
+ ],
+ "speed": 1.03
+}
