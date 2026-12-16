@@ -96,7 +96,7 @@ RULES
 - Scene 1 is the hook: the single most surprising confirmed fact, said in the first sentence.${long ? `
 - Long-form structure: hook (30 s) -> what happened -> who is involved -> the key numbers -> the timeline -> each side's case -> what is still unknown -> what happens next -> why it matters -> ask viewers 2 or 3 direct questions during the video ("What do you think...? Tell us in the comments") -> closing question. Give a full, balanced analysis using every useful fact.
 - Future / 'what are the chances' questions: present 2 to 4 scenarios that NAMED sources describe (who says it, what they say must happen for it). State a likelihood ONLY if a named source gave one, quoted with who said it. Never make up odds. Say clearly what nobody knows yet.` : ''}
-- Last scene is the outro: one question to the viewer, then "Follow for news every hour." (exact).
+- Last scene is the outro: one direct opinion question viewers can answer in the comments (e.g. "Should Europe have walked out?"), ending with "?", then "Tell us in the comments. Follow for news every hour." (exact).
 - Each scene: "text" = narration (1 to 3 sentences), "src" = outlet name(s) for that scene's facts (empty only for the outro), "vis" = the picture.
 - vis types (choose what explains the sentence; vary them; never 3 of the same type in a row):
   {"type":"headline","kicker":"2-3 WORDS","big":"2-5 punchy words, use | to break lines","sub":"short line","subAt":"word from text","photo":"auto"}
@@ -113,7 +113,7 @@ RULES
 - tone: "tragedy" if people died or were hurt, a disaster, war casualties or crime victims; "conflict" for war/politics without casualties; "history" if it is mainly about the past; "science" for science/space/health discoveries; "light" for odd/fun stories; else "serious".
 
 Return ONLY JSON:
-{"tone":"...","region":"short place name","title":"YouTube title, under 70 characters, accurate, no clickbait${long ? '' : ', ends with #shorts'}","description_first":"2-3 neutral sentences summarising the confirmed facts","tags":["8 to 12 audience search terms"],"image_queries":["${long ? '4' : '2'} Wikimedia Commons search terms for real photos of the place, people or objects (e.g. 'Seoul skyline', 'Port of Rotterdam')"],"footage_queries":["${long ? '12' : '6'} short Wikimedia Commons search terms (2-3 words, place first) for REAL news footage of the place and event, e.g. 'Gaza aid trucks', 'Gaza rubble', 'Khan Younis', 'Kyiv air raid'; real footage is shown before photos, so make these concrete"],"scenes":[{"id":"hook","text":"...","src":"...","vis":{...}}]}`;
+{"tone":"...","region":"short place name","title":"YouTube title, under 70 characters, accurate, no clickbait: name the main person or country AND the conflict, stakes or most surprising thing they said or did (e.g. 'Trump Tells G20 Leaders He Lacks Respect For A Few'); never a bare event label like 'Summit Concludes', 'X Hosts Y', 'Leaders Meet'${long ? '' : ', ends with #shorts'}","description_first":"2-3 neutral sentences summarising the confirmed facts","tags":["8 to 12 audience search terms"],"image_queries":["${long ? '4' : '2'} Wikimedia Commons search terms for real photos of the place, people or objects (e.g. 'Seoul skyline', 'Port of Rotterdam')"],"footage_queries":["${long ? '12' : '6'} short Wikimedia Commons search terms (2-3 words, place first) for REAL news footage of the place and event, e.g. 'Gaza aid trucks', 'Gaza rubble', 'Khan Younis', 'Kyiv air raid'; real footage is shown before photos, so make these concrete"],"scenes":[{"id":"hook","text":"...","src":"...","vis":{...}}]}`;
 const repair = (t) => JSON.parse(t.replace(/^```(json)?|```$/gm, '').replace(/([{,]\s*)([A-Za-z_][\w]*)\s*:/g, '$1"$2":').replace(/,\s*([}\]])/g, '$1'));
 let out = null; let fix = '';
 for (let k = 0; k < (long ? 4 : 3) && !out; k++) {
@@ -166,7 +166,8 @@ out.scenes.forEach((s, i) => {
   if (v.type === 'quote' && !story.facts.includes(String(v.quote).slice(0, 25))) s.vis = { type: 'headline', big: v.who || 'What they said', sub: '', photo: 'auto', see: v.see || String(v.who || '').split(',')[0] };
   if (i < n - 1 && !s.src) s.src = story.sources[0].outlet;
 });
-{ const o = out.scenes.at(-1); if (!/follow for news every hour/i.test(o.text)) o.text = o.text.trim() + ' Follow for news every hour.'; o.vis = { ...(o.vis || {}), type: 'outro', q: o.vis?.q || o.text.split('?')[0] + '?', cta: 'Follow for news every hour' }; }
+{ const o = out.scenes.at(-1); if (!/follow for news every hour/i.test(o.text)) o.text = o.text.trim() + ' Follow for news every hour.'; if (!o.text.includes('?')) o.text = o.text.replace(/\s*Follow for news every hour\.?\s*$/i, '') + ' What do you think? Tell us in the comments. Follow for news every hour.';
+  o.vis = { ...(o.vis || {}), type: 'outro', q: o.vis?.q || o.text.split('?')[0].split(/[.!]\s+/).pop() + '?', cta: 'Follow for news every hour' }; }
 // STYLE: the bang-motion style that best fits THIS story (operator: journalism = serious news, collage = weird/science/fun,
 // poster = big numbers, sketch = history, editorial = calm explainers), and never the same style as the previous video.
 // Tragedies and conflicts only ever get journalism or editorial.
