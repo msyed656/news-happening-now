@@ -2051,6 +2051,31 @@
     }
    ],
    "actions": []
+  },
+  {
+   "at": "2026-12-16T16:06:42.397Z",
+   "ok": false,
+   "problems": [
+    {
+     "what": "Run 49821800197 failed",
+     "detail": "Network or Gemini rate-limit hiccup.",
+     "fix": "retry",
+     "log": "make\tMake the video\t2026-12-16T15:08:28.2356099Z image search failed for \"Sabaki River\": fetch failed\nmake\tMake the video\t2026-12-16T15:10:38.5043791Z if (spec.pronunciation_hold?.length) throw new Error(`pronunciation still wrong for: ${spec.pronunciation_hold.join(', ')} (add a respelling to kit/qa/news-terms.tsv); not uploaded`);\nmake\tMake the video\t2026-12-16T15:10:38.5045482Z Error: pronunciation still wrong for: Mwarogo, Karembo (add a respelling to kit/qa/news-terms.tsv); not uploaded\nmake\tMake the video\t2026-12-16T15:10:38.5102496Z UPLOAD FAILED: \nmake\tMake the video\t2026-12-16T15:10:38.5406280Z ##[error]Process completed with exit code 1."
+    },
+    {
+     "what": "Run 49815453822 failed",
+     "detail": "Azure voice failed: check AZURE_SPEECH_KEY / region, or the free monthly limit.",
+     "fix": "human",
+     "log": "make\tUNKNOWN STEP\t2026-12-16T14:43:39.3296759Z Error: pronunciation still wrong for: Chinakuri (add a respelling to kit/qa/news-terms.tsv); not uploaded\nmake\tUNKNOWN STEP\t2026-12-16T14:43:39.3368250Z UPLOAD FAILED: \nmake\tUNKNOWN STEP\t2026-12-16T14:43:39.3780150Z ##[error]Process completed with exit code 1.\nmake\tUNKNOWN STEP\t2026-12-16T14:43:40.2893391Z (node:4969) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.\nmake\tUNKNOWN STEP\t2026-12-16T14:43:42.1452686Z ^[[36;1mgit commit -qm \"story: $(cat .last-story 2>/dev/null || echo failed run)\"^[[0m\nmake\tUNKNOWN STEP\t2026-12-16T14:43:42.1453341Z ^[[36;1m# several runs can finish together: retry, and on a clash keep this run's records (never fails the run)^[[0m"
+    },
+    {
+     "what": "Run 49809552453 failed",
+     "detail": "Azure voice failed: check AZURE_SPEECH_KEY / region, or the free monthly limit.",
+     "fix": "human",
+     "log": "make\tUNKNOWN STEP\t2026-12-16T14:11:53.1769362Z Error: pronunciation still wrong for: Novaya, Zelenskyy (add a respelling to kit/qa/news-terms.tsv); not uploaded\nmake\tUNKNOWN STEP\t2026-12-16T14:11:53.1834156Z UPLOAD FAILED: \nmake\tUNKNOWN STEP\t2026-12-16T14:11:53.2181671Z ##[error]Process completed with exit code 1.\nmake\tUNKNOWN STEP\t2026-12-16T14:11:53.9327819Z (node:4743) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.\nmake\tUNKNOWN STEP\t2026-12-16T14:11:54.7120263Z ^[[36;1mgit commit -qm \"story: $(cat .last-story 2>/dev/null || echo failed run)\"^[[0m\nmake\tUNKNOWN STEP\t2026-12-16T14:11:54.7121103Z ^[[36;1m# several runs can finish together: retry, and on a clash keep this run's records (never fails the run)^[[0m"
+    }
+   ],
+   "actions": []
   }
  ],
  "status": "Run 49821800197 failed; Run 49815453822 failed; Run 49809552453 failed"
