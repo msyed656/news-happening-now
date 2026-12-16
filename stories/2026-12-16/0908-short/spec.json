@@ -1,0 +1,143 @@
+{
+ "id": "0908-short",
+ "flavor": "news",
+ "format": "short",
+ "style": "journalism",
+ "tone": "tragedy",
+ "comp": "studio",
+ "voice": "af_heart",
+ "date": "Dec 16, 2026",
+ "region": "Saudi Arabia",
+ "title": "Saudi Coalition Intercepts Ballistic Missile Over Riyadh #shorts",
+ "story": "Boom heard in Riyadh as Saudi coalition says it intercepted Houthi ballistic missile",
+ "sources": [
+  "freepresskashmir.news: https://freepresskashmir.news/2026/12/15/boom-heard-in-riyadh-as-saudi-arabia-intercepts-houthi-ballistic-missile/",
+  "wsau.com: https://wsau.com/2026/12/14/boom-heard-in-riyadh-as-saudi-coalition-says-it-intercepted-houthi-ballistic-missile/",
+  "news.cn: https://english.news.cn/20261215/2b459328f56a4d5694adba18ce42641e/c.html",
+  "jpost.com: https://www.jpost.com/middle-east/article-918214",
+  "gulfnews.com: https://gulfnews.com/uae/middle-east-war-saudi-arabia-intercepts-houthi-missile-as-trump-pushes-israel-ties-1.500784004",
+  "energynewsbeat.co: https://energynewsbeat.co/crude-oil/saudi-output-fell-12-as-a-houthi-missile-targets-riyadh-and-pump-relief-is-at-risk/"
+ ],
+ "image_queries": [
+  "Riyadh skyline",
+  "King Fahd National Library"
+ ],
+ "footage_queries": [
+  "Riyadh cityscape",
+  "Saudi Arabia capital",
+  "Al Faisaliah Tower",
+  "Riyadh street",
+  "Saudi Arabia flag",
+  "Riyadh province"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "A loud boom echoed across Riyadh early Tuesday after a ballistic missile was launched toward the city.",
+   "src": "jpost.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "RIYADH EXPLOSION",
+    "big": "Boom Heard | In Riyadh",
+    "sub": "Early Tuesday",
+    "subAt": "Tuesday",
+    "photo": "img-1.jpg",
+    "see": "Riyadh skyline",
+    "credit": "File photo: Mrcosch, CC BY-SA 4.0"
+   },
+   "say": "A loud boom echoed across ree ahd early Tuesday after a ballistic missile was launched toward the city."
+  },
+  {
+   "id": "01-photo",
+   "text": "The Saudi-led military coalition says air defenses intercepted and destroyed the incoming missile.",
+   "src": "freepresskashmir.news",
+   "vis": {
+    "type": "photo",
+    "photo": "img-0.jpg",
+    "caption": "Coalition intercepts missile",
+    "at": "intercepted",
+    "see": "Al Faisaliah Tower",
+    "credit": "File photo: Yasser Bakhsh, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "02-headline",
+   "text": "Yemen's Houthi rebels launched the missile, according to the military coalition.",
+   "src": "news.cn",
+   "vis": {
+    "type": "headline",
+    "kicker": "HOUTHI LAUNCH",
+    "big": "Missile Fired | At Capital",
+    "sub": "Yemen rebels",
+    "subAt": "rebels",
+    "photo": "img-1.jpg",
+    "see": "Riyadh street",
+    "credit": "File photo: Mrcosch, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "03-quote",
+   "text": "Maj. Gen. Turki al-Maliki stated via the platform X and AFP that, \"Air defenses intercepted and destroyed a ballistic missile launched by the Houthi militia toward Riyadh.\", according to Maj. Gen. Turki al-Maliki.",
+   "src": "gulfnews.com",
+   "vis": {
+    "type": "quote",
+    "quote": "Air defenses intercepted and destroyed a ballistic missile launched by the Houthi militia toward Riyadh.",
+    "who": "Maj. Gen. Turki al-Maliki, Coalition Spokesman",
+    "at": "intercepted"
+   },
+   "say": "Maj. Gen. Turki al-Maliki stated via the platform X and AFP that, \"Air defenses intercepted and destroyed a ballistic missile launched by the Houthi militia toward ree ahd.\", according to Maj. Gen. Turki al-Maliki."
+  },
+  {
+   "id": "04-number",
+   "text": "The Jerusalem Post noted that at least eight ambulances were seen outside the King Fahd National Library following the blast.",
+   "src": "jpost.com",
+   "vis": {
+    "type": "photo",
+    "photo": "img-0.jpg",
+    "caption": "Emergency response",
+    "credit": "File photo: Yasser Bakhsh, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "05-photo",
+   "text": "Authorities have not yet provided further details regarding specific damage or casualties from the incident.",
+   "src": "wsau.com",
+   "vis": {
+    "type": "photo",
+    "photo": "img-0.jpg",
+    "caption": "No casualties confirmed yet",
+    "at": "casualties",
+    "see": "King Fahd National Library",
+    "credit": "File photo: Yasser Bakhsh, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "06-outro",
+   "text": "Will regional tensions escalate further? Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "Will regional tensions escalate further?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Yasser Bakhsh, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:King_Fahd_National_Library1.jpg",
+   "title": "King Fahd National Library1.jpg",
+   "q": "King Fahd National Library"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: Mrcosch, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:King_Fahd_National_Library.jpg",
+   "title": "King Fahd National Library.jpg",
+   "q": "King Fahd National Library"
+  }
+ ],
+ "clips": [],
+ "speed": 1.03
+}
