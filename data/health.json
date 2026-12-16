@@ -2520,6 +2520,40 @@
     }
    ],
    "actions": []
+  },
+  {
+   "at": "2026-12-16T19:50:09.711Z",
+   "ok": false,
+   "problems": [
+    {
+     "what": "Hourly Short is late",
+     "detail": "last one uploaded 4.1 h ago: https://youtube.com/shorts/fUf792rDPwc"
+    },
+    {
+     "what": "Run 49880289620 failed",
+     "detail": "YouTube login no longer works: the refresh token or client secret changed. Re-authorize and update the YT_* secrets.",
+     "fix": "human",
+     "log": "make\tMake the video\t2026-12-16T19:42:23.8012709Z if (!tok.access_token) throw new Error('YouTube auth failed: ' + (tok.error || 'no token'));\nmake\tMake the video\t2026-12-16T19:42:23.8014302Z Error: YouTube auth failed: invalid_grant\nmake\tMake the video\t2026-12-16T19:42:23.8410309Z UPLOAD FAILED: \nmake\tMake the video\t2026-12-16T19:42:23.8776480Z ##[error]Process completed with exit code 1."
+    },
+    {
+     "what": "Run 49874000813 failed",
+     "detail": "YouTube login no longer works: the refresh token or client secret changed. Re-authorize and update the YT_* secrets.",
+     "fix": "human",
+     "log": "make\tMake the video\t2026-12-16T19:12:16.9447818Z if (!tok.access_token) throw new Error('YouTube auth failed: ' + (tok.error || 'no token'));\nmake\tMake the video\t2026-12-16T19:12:16.9448727Z Error: YouTube auth failed: invalid_grant\nmake\tMake the video\t2026-12-16T19:12:16.9828988Z UPLOAD FAILED: \nmake\tMake the video\t2026-12-16T19:12:17.0217340Z ##[error]Process completed with exit code 1."
+    },
+    {
+     "what": "Run 49867632515 failed",
+     "detail": "YouTube login no longer works: the refresh token or client secret changed. Re-authorize and update the YT_* secrets.",
+     "fix": "human",
+     "log": "make\tUNKNOWN STEP\t2026-12-16T18:42:47.3422011Z Error: YouTube auth failed: invalid_grant\nmake\tUNKNOWN STEP\t2026-12-16T18:42:47.3846793Z UPLOAD FAILED: \nmake\tUNKNOWN STEP\t2026-12-16T18:42:47.4208020Z ##[error]Process completed with exit code 1.\nmake\tUNKNOWN STEP\t2026-12-16T18:42:48.3261511Z (node:5676) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.\nmake\tUNKNOWN STEP\t2026-12-16T18:42:51.1784053Z ^[[36;1mgit commit -qm \"story: $(cat .last-story 2>/dev/null || echo failed run)\"^[[0m\nmake\tUNKNOWN STEP\t2026-12-16T18:42:51.1784908Z ^[[36;1m# several runs can finish together: retry, and on a clash keep this run's records (never fails the run)^[[0m"
+    },
+    {
+     "what": "YouTube login check failed",
+     "detail": "invalid_grant: re-authorize the channel and update YT_REFRESH_TOKEN",
+     "fix": "human"
+    }
+   ],
+   "actions": []
   }
  ],
  "status": "Hourly Short is late; Run 49880289620 failed; Run 49874000813 failed; Run 49867632515 failed; YouTube login check failed"
