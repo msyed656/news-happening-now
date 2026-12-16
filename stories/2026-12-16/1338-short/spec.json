@@ -1,0 +1,161 @@
+{
+ "id": "1338-short",
+ "flavor": "news",
+ "format": "short",
+ "style": "journalism",
+ "tone": "tragedy",
+ "comp": "studio",
+ "voice": "ms:en-US-BrianNeural",
+ "date": "Dec 16, 2026",
+ "region": "Florida",
+ "title": "Putin Addresses G20 Remotely As Trump Faces Scrutiny #shorts",
+ "story": "Putin gets a platform, Trump comes under scrutiny over G20 at Doral",
+ "sources": [
+  "observer.co.uk: https://observer.co.uk/news/international/article/guest-of-dishonour-putin-dials-in-to-address-g20-at-trumps-behest",
+  "tucson.com: https://tucson.com/news/nation-world/government-politics/article_f37dcb5f-ee73-58aa-b523-680ade14826b.html",
+  "theguardian.com: https://www.theguardian.com/us-news/2026/dec/15/first-thing-european-leaders-rebuke-putin-at-g20-summit-criticised-for-enriching-trump",
+  "unn.ua: https://unn.ua/en/news/cnn-on-the-first-day-of-the-g20-the-platform-for-putin-sparked-outrage-while-trump-promoted-his-own-brand",
+  "thedailybeast.com: https://www.thedailybeast.com/vladimir-putins-humiliating-reason-for-snubbing-trump-g20-invite-leaks",
+  "rawstory.com: https://www.rawstory.com/trump-russia-2678742789/"
+ ],
+ "image_queries": [
+  "Trump National Doral Miami",
+  "Vladimir Putin"
+ ],
+ "footage_queries": [
+  "G20 summit Florida",
+  "Trump National Doral",
+  "Mar-a-Lago club",
+  "Russian President Vladimir Putin",
+  "US President Donald Trump",
+  "Miami Florida"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "Russian President Vladimir Putin addressed the G20 summit remotely from Russia and defended his country's military campaign.",
+   "src": "The Observer",
+   "vis": {
+    "type": "headline",
+    "kicker": "G20 SUMMIT",
+    "big": "Putin Addresses G20 | From Russia",
+    "sub": "Remote video link",
+    "subAt": "remotely",
+    "photo": "img-0.jpg",
+    "see": "Vladimir Putin",
+    "credit": "File photo: Presidential Press and Information Office, CC BY 4.0"
+   }
+  },
+  {
+   "id": "01-photo",
+   "text": "U.S. President Donald Trump faced widespread scrutiny from critics for hosting the two-day summit at his private properties.",
+   "src": "CNN",
+   "vis": {
+    "type": "photo",
+    "photo": "img-1.jpg",
+    "see": "Trump National Doral Miami",
+    "caption": "Summit hosted at private properties",
+    "at": "properties",
+    "credit": "File photo: Unknown authorUnknown author, CC BY 4.0"
+   }
+  },
+  {
+   "id": "02-headline",
+   "text": "The G20 events took place at the Trump National Doral golf club in Miami, with dinner events hosted at Mar-a-Lago.",
+   "src": "The Observer",
+   "vis": {
+    "type": "headline",
+    "kicker": "FLORIDA VENUE",
+    "big": "Doral And Mar-a-Lago | Host Summit",
+    "sub": "Private venues",
+    "subAt": "Doral",
+    "photo": "img-0.jpg",
+    "see": "Trump National Doral Miami",
+    "credit": "File photo: Presidential Press and Information Office, CC BY 4.0"
+   },
+   "say": "The G20 events took place at the Trump National Doral golf club in Miami, with dinner events hosted at Mar a lah goh."
+  },
+  {
+   "id": "03-quote",
+   "text": "Italian Prime Minister Giorgia Meloni countered Putin's statements, stating the hardest blow to global peace came from Russia's choice to invade Ukraine.",
+   "src": "The Guardian",
+   "vis": {
+    "type": "quote",
+    "quote": "hardest blow to global growth and peace in recent years came precisely from Russia's choice to unjustly invade Ukraine",
+    "who": "Giorgia Meloni, Italian Prime Minister",
+    "at": "Meloni"
+   }
+  },
+  {
+   "id": "04-quote",
+   "text": "UK Prime Minister Andy Burnham stated that there is one person who could end the killing now and bring about a permanent ceasefire.",
+   "src": "The Guardian",
+   "vis": {
+    "type": "quote",
+    "quote": "There is one person who could end the killing now and bring about a permanent ceasefire, and that is President Putin.",
+    "who": "Andy Burnham, UK Prime Minister",
+    "at": "Burnham"
+   }
+  },
+  {
+   "id": "05-outro",
+   "text": "Should Europe have walked out? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "Should Europe have walked out?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Presidential Press and Information Office, CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Vladimir_Putin_taking_the_Presidential_Oath,_7_May_2000.jpg",
+   "title": "Vladimir Putin taking the Presidential Oath, 7 May 2000.jpg",
+   "q": "Vladimir Putin"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: Unknown authorUnknown author, CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Vladimir_Putin_in_KGB_uniform.jpg",
+   "title": "Vladimir Putin in KGB uniform.jpg",
+   "q": "Vladimir Putin"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: Trump White House Archived, Take, Public domain",
+   "old": true,
+   "page": "https://commons.wikimedia.org/wiki/File:President_Donald_J._Trump_Departure_Ceremony.webm",
+   "title": "President Donald J. Trump Departure Ceremony.webm",
+   "q": "US President Donald Trump",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: Trump White House Archived, Take, Public domain",
+   "old": true,
+   "page": "https://commons.wikimedia.org/wiki/File:President_Donald_J._Trump_Departure_Ceremony.webm",
+   "title": "President Donald J. Trump Departure Ceremony.webm",
+   "q": "US President Donald Trump",
+   "seg": 1
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "FILE FOOTAGE: Trump White House Archived, Take, Public domain",
+   "old": true,
+   "page": "https://commons.wikimedia.org/wiki/File:President_Donald_J._Trump_Departure_Ceremony.webm",
+   "title": "President Donald J. Trump Departure Ceremony.webm",
+   "q": "US President Donald Trump",
+   "seg": 2
+  }
+ ],
+ "ms_voice": "en-US-BrianNeural",
+ "ms_rate": "+12%",
+ "ms_pitch": "+5Hz",
+ "ms_volume": "+8%",
+ "ms_punch": "soft"
+}
