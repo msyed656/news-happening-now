@@ -1,0 +1,39 @@
+// Pre-voice pronunciation check of EVERY name and long word (operator 16 Dec: "Pentagon" went out as pen-TAG-un;
+// "before publishing check pronunciation"). The fixed list (pronounce-qa.mjs) only knows listed words, so here each
+// capitalised or long word is phonemized the way the voice will read it, and Gemini (free) says which readings are
+// wrong for American English and gives the correct IPA + a respelling. A respelling is kept only if the voice then
+// reads it closer to the correct IPA. Screen captions keep `text`; the voice reads `say`.
+// usage: node kit/qa/pronounce-ai.mjs <storyDir>   env GEMINI_API_KEY (skips quietly without it)
+import fs from 'node:fs'; import path from 'node:path'; import { phonemize } from 'phonemizer';
+const D = process.argv[2]; const P = path.join(D, 'spec.json'); const spec = JSON.parse(fs.readFileSync(P, 'utf8'));
+const KEY = process.env.GEMINI_API_KEY; if (!KEY) { console.log('pronounce-ai: no GEMINI_API_KEY, skipped'); process.exit(0); }
+const read = async (w) => { const t = (await phonemize(`the ${w} said it`, 'en-us')).join(' ').trim().split(/\s+/); return t.slice(1, -2).join(' '); };
+const norm = (s) => s.replace(/[\/ˈˌːˑ.\s\-ʔ]/g, '').replace(/ɚ/g, 'ɜɹ').replace(/[əɐʌᵻɪ]/g, 'ə').replace(/oʊ/g, 'o').replace(/r/g, 'ɹ').replace(/ɾ/g, 't').replace(/ɑ/g, 'a').replace(/ɔ/g, 'a');
+const stress = (s) => (s.match(/[ˈˌ]?[^ˈˌ]*/g) || []).findIndex((x) => x.startsWith('ˈ')); // which syllable chunk carries main stress
+const dist = (a, b) => { const m = a.length, n = b.length; const d = Array.from({ length: m + 1 }, (_, i) => [i, ...Array(n).fill(0)]); for (let j = 1; j <= n; j++) d[0][j] = j;
+  for (let i = 1; i <= m; i++) for (let j = 1; j <= n; j++) d[i][j] = Math.min(d[i - 1][j] + 1, d[i][j - 1] + 1, d[i - 1][j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1)); return d[m][n]; };
+const score = (got, want) => dist(norm(got), norm(want)) + (stress(got) === stress(want) ? 0 : 2);
+const words = new Map();
+for (const sc of spec.scenes) for (const w of (sc.say ?? sc.text).match(/[A-Za-z][A-Za-z'\-]*[A-Za-z]/g) || []) {
+  const c = w.replace(/'s$/, ''); if (c.length < 4 || /^[A-Z]{2,}$/.test(c)) continue; // acronyms: pronounce-qa.mjs
+  if (/^[A-Z]/.test(c) || c.length >= 9) words.set(c, null);
+}
+if (!words.size) process.exit(0);
+for (const w of words.keys()) words.set(w, await read(w));
+const list = [...words].map(([w, ipa]) => `${w}\t/${ipa}/`).join('\n');
+let fixes = [];
+try {
+  const r = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${process.env.GEMINI_MODEL || 'gemini-3.5-flash-lite'}:generateContent`, { method: 'POST', headers: { 'Content-Type': 'application/json', 'x-goog-api-key': KEY }, body: JSON.stringify({ contents: [{ role: 'user', parts: [{ text: `A text-to-speech voice will read these words in an American English news report. Each line is the word and the IPA the voice will actually say. List ONLY the words where that reading is clearly wrong for how an American news anchor says it (wrong stressed syllable, wrong vowel, wrong consonant, wrong silent letter). Ignore tiny vowel-reduction differences. For each wrong word give "ipa" = the correct American IPA with stress marks, and "respell" = a plain respelling in ordinary English words or syllables, separated by spaces, that a TTS would read correctly (e.g. Pentagon -> "Penta gone").\n${list}\nReturn ONLY JSON: {"wrong":[{"word":"...","ipa":"...","respell":"..."}]}` }] }], generationConfig: { responseMimeType: 'application/json', temperature: 0.1 } }) });
+  const j = await r.json(); if (!r.ok) throw new Error(`Gemini ${r.status}`);
+  fixes = JSON.parse((j.candidates?.[0]?.content?.parts || []).map((p) => p.text || '').join('').replace(/^```(json)?|```$/gm, '')).wrong || [];
+} catch (e) { console.log(`pronounce-ai: check skipped (${e.message})`); process.exit(0); }
+const esc = (w) => w.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'); let n = 0;
+for (const f of fixes) {
+  const w = String(f.word || ''); if (!words.has(w) || !f.ipa || !f.respell) continue;
+  const before = words.get(w); const after = await read(f.respell);
+  const ok = score(after, f.ipa) < score(before, f.ipa);
+  console.log(`${ok ? 'FIXED' : 'KEPT '} ${w}: voice /${before}/  correct ${f.ipa}  respelling "${f.respell}" -> /${after}/`);
+  if (!ok) continue; n++;
+  for (const sc of spec.scenes) { const s = sc.say ?? sc.text; if (new RegExp(`\\b${esc(w)}\\b`).test(s)) sc.say = s.replace(new RegExp(`\\b${esc(w)}\\b`, 'g'), f.respell); }
+}
+fs.writeFileSync(P, JSON.stringify(spec, null, 1)); console.log(`pronounce-ai: ${words.size} words checked, ${n} fixed`);

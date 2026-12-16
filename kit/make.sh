@@ -14,6 +14,7 @@ mkdir -p "$D/public"
 cp "$K"/fonts/mono/*.ttf "$K"/fonts/unbounded/*.ttf "$K"/fonts/tinos/*.ttf "$K"/assets/*.png "$D/public/"
 find "$D" -maxdepth 1 \( -name '*.jpg' -o -name '*.png' -o -name '*.mp4' -o -name '*.webp' \) ! -name 'final*.mp4' ! -name 'preview*.mp4' -exec cp {} "$D/public/" \;
 node "$K/qa/pronounce-qa.mjs" "$D"                                  # QA gate: pronunciation
+node "$K/qa/pronounce-ai.mjs" "$D" || echo "pronounce-ai check failed to run"   # every name/long word, read as the voice will
 # VOICE: alternate female (Kokoro af_heart) / Brian (Azure). VOICE=female|brian, else spec, else by UTC hour parity.
 V=${VOICE:-$($PY -c "import json,sys;v=json.load(open(sys.argv[1]+'/spec.json',encoding='utf-8')).get('voice','');print('female' if v=='af_heart' else 'brian' if v.startswith('ms:') else '')" "$D")}
 [ -n "$V" ] || V=$( [ $(( 10#$(date -u +%H) % 2 )) -eq 0 ] && echo female || echo brian )
