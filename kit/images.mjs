@@ -42,6 +42,18 @@ const clips = []; const usedV = new Set(); const got = []; const used = new Set(
 const LONG = spec.format === 'long'; const MAXCLIPS = LONG ? 40 : 12;
 // a Short shows several different moments of one find (operator 15 Dec: "more videos related to the topic than images")
 const SEGS = 3;
+// WRONG COUNTRY / WRONG EVENT (16 Dec): "House of Representatives" found Australia's parliament and "United States Capitol"
+// found the 6 Jan 2021 storming for a defence-bill Short. A picture whose title names a country, parliament or leader
+// the story never mentions, or an event (riot, attack, comedy clip) the story is not about, is never used.
+const STORY = [spec.title, spec.story, spec.region, ...spec.scenes.map((s) => s.text)].join(' ').toLowerCase();
+const NATIONS = [...new Set([...fs.readFileSync(path.join(import.meta.dirname, 'geo', 'ne_50m_admin_0_countries.geojson'), 'utf8').matchAll(/"NAME":"([^"]+)"/g)].map((m) => m[1].toLowerCase()))]
+  .filter((n) => !/^(united states|united states of america)$/.test(n))
+  .concat(['australian', 'british', 'britain', 'england', 'scotland', 'scottish', 'wales', 'welsh', 'canadian', 'filipino', 'philippine', 'indian', 'pakistani', 'chinese', 'japanese', 'korean', 'german', 'french', 'italian', 'spanish', 'russian', 'ukrainian', 'israeli', 'palestinian', 'iranian', 'turkish', 'brazilian', 'mexican', 'nigerian', 'kenyan', 'irish', 'european', 'duterte', 'westminster', 'house of commons', 'house of lords', 'lok sabha', 'knesset', 'bundestag', 'new zealand', 'queensland', 'victoria', 'ontario']);
+const EVENT = /\b(storming|stormed|riots?|insurrection|january 6|jan\.? 6|attacks?|shooting|protests?|explosions?|bomb\w*|fires?|floods?|earthquakes?|crash\w*|mean tweets|parody|comedy|funny|sketch|prank|trailer|music video)\b/gi;
+const fits = (title) => { const t = String(title).toLowerCase().replace(/[_.-]/g, ' ');
+  if (NATIONS.some((n) => new RegExp(`\\b${n.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}\\b`).test(t) && !STORY.includes(n))) return false;
+  if (/parliament/.test(t) && !/parliament/.test(STORY)) return false;
+  return ![...t.matchAll(EVENT)].some((m) => !STORY.includes(m[1].toLowerCase().slice(0, 5))); };
 const keysOf = (q) => q.toLowerCase().split(/\s+/).filter((w) => w.length > 3 && !/^\d+$/.test(w));
 // YouTube, OFFICIAL publishers only (15 Dec: a "CC BY" upload by a small news channel turned out to be the G20 pool
 // feed re-posted with its own headline and burned captions; anyone can tick CC on footage they do not own). Allowed:
@@ -72,7 +84,7 @@ async function searchYouTube(q) {
 // the file title must contain every key word searched for, so a search for one person never returns another
 async function getClip(q) {
   if (clips.length >= MAXCLIPS) return null; const keys = keysOf(q); if (!keys.length) return null;
-  const match = (x) => !usedV.has(x.title) && keys.every((k) => x.title.toLowerCase().includes(k));
+  const match = (x) => !usedV.has(x.title) && keys.every((k) => x.title.toLowerCase().includes(k)) && fits(x.title);
   try { let r = (await searchVideo(q)).find(match); if (!r) r = (await searchYouTube(q)).find(match);
     if (!r) { console.log(`no free footage for "${q}"`); return null; }
     usedV.add(r.title); const n0 = clips.length, raw = `${D}/.raw-${n0}${r.yt ? '.mp4' : '.webm'}`;
@@ -95,7 +107,7 @@ async function getClip(q) {
 }
 async function getPhoto(q) {
   const keys = keysOf(q); if (!keys.length) return null;
-  try { const r = (await search(q)).find((x) => !used.has(x.title) && keys.every((k) => x.title.toLowerCase().includes(k))); if (!r) { console.log(`no free image for "${q}"`); return null; }
+  try { const r = (await search(q)).find((x) => !used.has(x.title) && keys.every((k) => x.title.toLowerCase().includes(k)) && fits(x.title)); if (!r) { console.log(`no free image for "${q}"`); return null; }
     used.add(r.title); const file = `img-${got.length}.jpg`; fs.writeFileSync(`${D}/${file}`, Buffer.from(await (await fetch(r.url, { headers: UA })).arrayBuffer()));
     const g = { file, credit: `File photo: ${r.artist || 'Wikimedia Commons'}, ${r.lic}`, page: r.page, title: r.title.replace(/^File:/, ''), q }; got.push(g); console.log(file, r.lic, r.title); return g;
   } catch (e) { console.log(`image search failed for "${q}": ${e.message}`); return null; }

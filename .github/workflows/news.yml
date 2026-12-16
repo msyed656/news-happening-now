@@ -35,6 +35,7 @@ jobs:
       YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
       YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
       REPLACES: ${{ inputs.replaces }}
+      START_AFTER: ${{ inputs.start_after }}
     steps:
       - name: wait for start time
         if: ${{ inputs.start_after != '' }}
@@ -55,9 +56,11 @@ jobs:
         env: { GH_TOKEN: '${{ github.token }}' }
         run: |
           base=$(date -u -d "${{ inputs.start_after || 'now' }}" +%s)
-          if [ "$KIND" = long ]; then next=$(( base + 4*3600 )); else next=$(( (base/3600 + 1)*3600 + 7*60 )); fi
+          # 16 Dec: Shorts every 30 min (:07/:37), long-forms every 80 min (02:42, 04:02, 05:22, 06:42...); run.sh picks the
+          # flavor (care / news / mystery) from the slot
+          if [ "$KIND" = long ]; then next=$(( ((base - 9720) / 4800 + 1) * 4800 + 9720 )); else next=$(( ((base - 420) / 1800 + 1) * 1800 + 420 )); fi
           # a run that started very late (queue backlog) must not schedule its successor in the past
-          step=3600; [ "$KIND" = long ] && step=14400
+          step=1800; [ "$KIND" = long ] && step=4800
           now=$(date -u +%s); while [ $next -le $now ]; do next=$(( next + step )); done
           at=$(date -u -d @$next +%Y-%m-%dT%H:%M:00Z)
           # retry: one network timeout here broke the hourly chain on 15 Dec

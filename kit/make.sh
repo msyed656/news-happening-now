@@ -21,7 +21,11 @@ $PY -c "import json,sys;p=sys.argv[1]+'/spec.json';j=json.load(open(p,encoding='
 j.update(voice='af_heart',speed=1.03) if sys.argv[2]=='female' else j.update(voice='ms:en-US-BrianNeural',ms_voice='en-US-BrianNeural',ms_rate='+12%',ms_pitch='+5Hz',ms_volume='+8%',ms_punch='soft')
 json.dump(j,open(p,'w',encoding='utf-8'),ensure_ascii=False,indent=1)" "$D" "$V"
 echo "voice: $V"
-if [ "$V" = female ]; then node "$K/tts_kokoro.mjs" "$D"; else $PY "$K/tts_ms.py" "$D"; fi
+if [ "$V" = female ]; then node "$K/tts_kokoro.mjs" "$D"
+# Azure refused (free monthly limit, key, outage): switch this video to the free Kokoro voice instead of failing it
+elif ! $PY "$K/tts_ms.py" "$D"; then echo "Azure voice failed: using the free female voice instead"
+  $PY -c "import json,sys;p=sys.argv[1]+'/spec.json';j=json.load(open(p,encoding='utf-8'));j.update(voice='af_heart',speed=1.03);json.dump(j,open(p,'w',encoding='utf-8'),ensure_ascii=False,indent=1)" "$D"
+  node "$K/tts_kokoro.mjs" "$D"; fi
 node "$K/timeline.cjs" "$D"
 node "$K/prep.mjs" "$D"
 BED=${BED:-0.22} $PY -I "$K/news_score.py" "$D"

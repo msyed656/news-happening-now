@@ -4,6 +4,10 @@
 import fs from 'node:fs'; import path from 'node:path';
 const [kind = 'short', OUT] = process.argv.slice(2);
 // optional TOPIC (regex), e.g. TOPIC='Gaza|West Bank|Palestin': only stories about it, from its own Google News search
+// FLAVOR (16 Dec, operator): every 30 min the Shorts cycle care -> news -> mystery (long-forms the same, every 80 min):
+// news = the most-covered world story; care = the story ordinary people care most about; mystery = something strange,
+// unexplained or astonishing that is trending or about to. Set by tools/run.sh from the slot time.
+const FLAVOR = ['care', 'mystery'].includes(process.env.FLAVOR) ? process.env.FLAVOR : 'news';
 const TOPIC = process.env.TOPIC ? new RegExp(process.env.TOPIC, 'i') : null;
 const KEY = process.env.GEMINI_API_KEY; if (!KEY) throw new Error('GEMINI_API_KEY not set');
 const MODEL = process.env.GEMINI_MODEL || 'gemini-3.5-flash-lite';
@@ -27,6 +31,8 @@ const similar = (a, b) => { const A = words(a), B = words(b); let n = 0; for (co
 const items = [
   ...(await feed('https://news.google.com/rss/headlines/section/topic/WORLD?hl=en-US&gl=US&ceid=US:en')).map((x, i) => ({ ...x, rank: i })),
   ...(await feed('https://news.google.com/rss?hl=en-US&gl=US&ceid=US:en')).map((x, i) => ({ ...x, rank: i + 0.5 })),
+  ...(FLAVOR === 'care' ? [...(await feed('https://news.google.com/rss/headlines/section/topic/NATION?hl=en-US&gl=US&ceid=US:en')), ...(await feed('https://news.google.com/rss/headlines/section/topic/HEALTH?hl=en-US&gl=US&ceid=US:en'))].map((x, i) => ({ ...x, rank: i + 0.7 })) : []),
+  ...(FLAVOR === 'mystery' ? [...(await feed(`https://news.google.com/rss/search?q=${encodeURIComponent('(mysterious OR mystery OR unexplained OR bizarre OR strange OR baffled OR baffling OR anomaly OR UFO OR UAP OR "never seen" OR "rare discovery" OR "first time ever") when:2d')}&hl=en-US&gl=US&ceid=US:en`)), ...(await feed('https://news.google.com/rss/headlines/section/topic/SCIENCE?hl=en-US&gl=US&ceid=US:en'))].map((x, i) => ({ ...x, rank: i * 0.5 })) : []),
   ...(TOPIC ? (await feed(`https://news.google.com/rss/search?q=${encodeURIComponent(process.env.SEARCH ? process.env.SEARCH + ' when:1d' : process.env.TOPIC.split('|').map((w) => `"${w.replace(/[^\w ]/g, '')}"`).join(' OR ') + ' when:1d')}&hl=en-US&gl=US&ceid=US:en`)).map((x, i) => ({ ...x, rank: i * 0.3 })) : []),
 ].filter((x) => Date.now() - Date.parse(x.date) < 36 * 3600e3 && (!TOPIC || TOPIC.test(x.title)) && !(process.env.EXCLUDE && new RegExp(process.env.EXCLUDE, 'i').test(x.title)));
 const recent = state.covered.slice(-60).map((c) => c.title);
@@ -36,6 +42,22 @@ cands.sort((a, b) => b.score - a.score);
 // BRIEF: research exactly this subject (operator-chosen story) instead of the trending pick
 // a BRIEF is the only candidate (tried 3 times): never swap the operator's subject for another story
 if (process.env.BRIEF) cands.splice(0, cands.length, ...[1, 2, 3].map(() => ({ title: process.env.BRIEF, outlets: [], score: 99, rank: 0, brief: true })));
+// ONE STORY PER TOPIC PER 12 H (operator 16 Dec: 12 G20 Shorts in two days competed with each other) + the flavor's pick:
+// one cheap call labels each candidate's topic and scores how much ordinary people care and how mysterious it is.
+if (!process.env.BRIEF && cands.length) try {
+  const list = cands.slice(0, 40);
+  const r = JSON.parse(((j) => (j.candidates?.[0]?.content?.parts || []).map((p) => p.text || '').join(''))(await gemini({ contents: [{ role: 'user', parts: [{ text: `For each news headline give: "topic" = the 1 to 4 word ongoing story it belongs to, lowercase, the same label for every headline about that story (e.g. "g20 summit", "russia ukraine war", "mike johnson defense bill"); "care" 0-10 = how much ordinary people would care and feel about it (their money, health, safety, kids, famous names, human drama, outrage); "mystery" 0-10 = how strange, unexplained, astonishing or never-seen-before it is (10 = a real mystery people will talk about; 0 = ordinary politics). Headlines:\n${list.map((c, i) => `${i}. ${c.title}`).join('\n')}\nReturn ONLY JSON: {"items":[{"i":0,"topic":"...","care":0,"mystery":0}]}` }] }], generationConfig: { responseMimeType: 'application/json', temperature: 0.2 } })).replace(/^```(json)?|```$/gm, '')).items || [];
+  for (const x of r) if (list[x.i]) Object.assign(list[x.i], { topic: String(x.topic || '').toLowerCase().trim(), care: +x.care || 0, mystery: +x.mystery || 0 });
+  const since = Date.now() - 12 * 3600e3; const kindOf = (c) => c.kind || 'short';
+  const hot = state.covered.filter((c) => c.topic && Date.parse(c.at) > since && kindOf(c) === kind).map((c) => c.topic);
+  const same = (a, b) => a && b && (a === b || similar(a, b) >= 0.67);
+  const fresh = cands.filter((c) => !hot.some((t) => same(t, c.topic)));
+  console.log(`topics covered in 12 h (${kind}): ${[...new Set(hot)].join(', ') || 'none'}; ${cands.length - fresh.length} candidate(s) skipped`);
+  if (fresh.length) cands.splice(0, cands.length, ...fresh);
+  if (FLAVOR === 'care') cands.sort((a, b) => (b.care ?? 0) * 4 + b.score / 3 - ((a.care ?? 0) * 4 + a.score / 3));
+  if (FLAVOR === 'mystery') { const m = cands.filter((c) => (c.mystery ?? 0) >= 6); if (m.length) cands.splice(0, cands.length, ...m); cands.sort((a, b) => (b.mystery ?? 0) * 4 + b.outlets.length - ((a.mystery ?? 0) * 4 + a.outlets.length)); }
+} catch (e) { console.log(`topic scoring skipped: ${e.message}`); }
+console.log(`flavor: ${FLAVOR}`);
 if (!cands.length && !process.env.BRIEF) throw new Error('no new trending world story found');
 console.log('top candidates:\n' + cands.slice(0, 6).map((c) => `  ${c.score.toFixed(1)}  ${c.title} (${c.outlets.slice(0, 4).join(', ')})`).join('\n'));
 
@@ -93,7 +115,9 @@ RULES
 - Killings, attacks and accusations are ALWAYS attributed in the same sentence ("witnesses say", "officials say", "the army says"); if one side has responded, include its response.
 - Every factual sentence must come from the fact sheet. Keep its certainty: "police say", "reports say", "not confirmed". No guesses, no opinions, no invented numbers or quotes. Neutral on politics: give each side's position in its own words.
 - Spoken like a person, for the ear: short sentences, contractions, plain words. No "not X, but Y" constructions, no dashes, no rhetorical triads, no hype words (shocking, game-changer), no "In a world". Write "AI" as AI. Write numbers the way they are said is NOT needed; use digits and $ normally.
-- Scene 1 is the hook: the single most surprising confirmed fact, said in the first sentence.${long ? `
+${FLAVOR === 'mystery' ? `- This is a MYSTERY video: a strange, unexplained or astonishing real event. Open on the strangest confirmed detail. Say clearly what is confirmed, what is still unexplained, and which explanations NAMED experts or officials give. Never present a rumour, theory or speculation as fact: say who suggests it and that it is unproven.
+` : FLAVOR === 'care' ? `- This story was picked because ordinary people care about it: put the human stakes first (who is affected and how, in plain words).
+` : ''}- Scene 1 is the hook: the single most surprising confirmed fact, said in the first sentence.${long ? `
 - Long-form structure: hook (30 s) -> what happened -> who is involved -> the key numbers -> the timeline -> each side's case -> what is still unknown -> what happens next -> why it matters -> ask viewers 2 or 3 direct questions during the video ("What do you think...? Tell us in the comments") -> closing question. Give a full, balanced analysis using every useful fact.
 - Future / 'what are the chances' questions: present 2 to 4 scenarios that NAMED sources describe (who says it, what they say must happen for it). State a likelihood ONLY if a named source gave one, quoted with who said it. Never make up odds. Say clearly what nobody knows yet.` : ''}
 - Last scene is the outro: one direct opinion question viewers can answer in the comments (e.g. "Should Europe have walked out?"), ending with "?", then "Tell us in the comments. Follow for news every hour." (exact).
@@ -113,7 +137,7 @@ RULES
 - tone: "tragedy" if people died or were hurt, a disaster, war casualties or crime victims; "conflict" for war/politics without casualties; "history" if it is mainly about the past; "science" for science/space/health discoveries; "light" for odd/fun stories; else "serious".
 
 Return ONLY JSON:
-{"tone":"...","region":"short place name","title":"YouTube title, under 70 characters, accurate, no clickbait: name the main person or country AND the conflict, stakes or most surprising thing they said or did (e.g. 'Trump Tells G20 Leaders He Lacks Respect For A Few'); never a bare event label like 'Summit Concludes', 'X Hosts Y', 'Leaders Meet'${long ? '' : ', ends with #shorts'}","description_first":"2-3 neutral sentences summarising the confirmed facts","tags":["8 to 12 audience search terms"],"image_queries":["${long ? '4' : '2'} Wikimedia Commons search terms for real photos of the place, people or objects (e.g. 'Seoul skyline', 'Port of Rotterdam')"],"footage_queries":["${long ? '12' : '6'} short Wikimedia Commons search terms (2-3 words, place first) for REAL news footage of the place and event, e.g. 'Gaza aid trucks', 'Gaza rubble', 'Khan Younis', 'Kyiv air raid'; real footage is shown before photos, so make these concrete"],"scenes":[{"id":"hook","text":"...","src":"...","vis":{...}}]}`;
+{"tone":"...","region":"short place name","title":"YouTube title, under 70 characters, accurate, no clickbait: name the main person or country AND the conflict, stakes or most surprising thing they said or did (e.g. 'Trump Tells G20 Leaders He Lacks Respect For A Few'); never a bare event label like 'Summit Concludes', 'X Hosts Y', 'Leaders Meet'${long ? '' : ', ends with #shorts'}","description_first":"2-3 neutral sentences summarising the confirmed facts","tags":["8 to 12 audience search terms"],"image_queries":["${long ? '4' : '2'} Wikimedia Commons search terms for real photos of the place, people or objects (e.g. 'Seoul skyline', 'Port of Rotterdam')"],"footage_queries":["${long ? '12' : '6'} short Wikimedia Commons search terms (2-3 words, place first) for REAL news footage of the place and event, always naming the country for an institution other countries share (e.g. 'US House of Representatives chamber', never 'House of Representatives' alone), e.g. 'Gaza aid trucks', 'Gaza rubble', 'Khan Younis', 'Kyiv air raid'; real footage is shown before photos, so make these concrete"],"scenes":[{"id":"hook","text":"...","src":"...","vis":{...}}]}`;
 const repair = (t) => JSON.parse(t.replace(/^```(json)?|```$/gm, '').replace(/([{,]\s*)([A-Za-z_][\w]*)\s*:/g, '$1"$2":').replace(/,\s*([}\]])/g, '$1'));
 let out = null; let fix = '';
 for (let k = 0; k < (long ? 4 : 3) && !out; k++) {
@@ -177,15 +201,17 @@ const fit = ['tragedy', 'conflict'].includes(out.tone) ? ['journalism', 'editori
   : ['science', 'light'].includes(out.tone) ? ['collage', 'poster', 'editorial']
   : nums >= 2 ? ['poster', 'editorial', 'journalism'] : ['journalism', 'editorial', 'poster'];
 const style = fit.find((x) => x !== state.lastStyle) || fit[0]; const si = STYLES.indexOf(style);
-const voice = state.voice === 'brian' ? 'female' : 'brian';
+// mystery videos always use the free Kokoro voice (no Azure characters) and leave the news/care alternation alone
+const voice = FLAVOR === 'mystery' ? 'female' : state.voice === 'brian' ? 'female' : 'brian';
+const voiceState = FLAVOR === 'mystery' ? (state.voice || 'brian') : voice;
 
 // ---------- 5. write the story folder ----------
 const date = new Date().toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric', timeZone: 'UTC' });
-const spec = { id: path.basename(OUT), format: long ? 'long' : 'short', style, tone: out.tone, comp: 'studio', voice: voice === 'female' ? 'af_heart' : 'ms:en-US-BrianNeural', date, region: out.region, title: out.title, story: story.title,
+const spec = { id: path.basename(OUT), flavor: FLAVOR, format: long ? 'long' : 'short', style, tone: out.tone, comp: 'studio', voice: voice === 'female' ? 'af_heart' : 'ms:en-US-BrianNeural', date, region: out.region, title: out.title, story: story.title,
   sources: story.sources.map((s) => `${s.outlet}: ${s.url}`), image_queries: out.image_queries, footage_queries: out.footage_queries || [], scenes: out.scenes };
 fs.mkdirSync(OUT, { recursive: true });
 fs.writeFileSync(`${OUT}/spec.json`, JSON.stringify(spec, null, 1));
 fs.writeFileSync(`${OUT}/research.md`, `# ${story.title}\n\n${story.facts}\n\n## Sources\n${story.sources.map((s) => `- ${s.outlet}: ${s.url}`).join('\n')}\n`);
 fs.writeFileSync(`${OUT}/package.json`, JSON.stringify({ title: out.title.slice(0, 100), description_first: out.description_first, tags: out.tags, category: '25' }, null, 1));
-fs.writeFileSync(`${OUT}/rotation.json`, JSON.stringify({ styleIdx: si, style, voice, story: story.title }));
+fs.writeFileSync(`${OUT}/rotation.json`, JSON.stringify({ styleIdx: si, style, voice, voiceState, story: story.title, topic: story.topic || '', flavor: FLAVOR }));
 console.log(`wrote ${OUT}: "${out.title}" style=${style} voice=${voice} tone=${out.tone} scenes=${n} words=${spoken}`);
