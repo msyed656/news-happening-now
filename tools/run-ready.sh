@@ -8,7 +8,7 @@ D="$1"; AT="${2:-}"
 if [ -n "${REPLACES:-}" ] && { [ -f "$D/upload.json" ] || [ -f "$D/upload-replaced.json" ]; }; then
   [ -f "$D/upload.json" ] && mv "$D/upload.json" "$D/upload-replaced.json"; rm -f "$D/upload.log"
   node -e "const fs=require('fs');const p='$D/spec.json';const s=JSON.parse(fs.readFileSync(p));
-for(const c of s.scenes){const v=c.vis||{};if(v.photo&&v.type!=='outro')v.photo='auto';delete v.bg;delete v.credit;}
+for(const c of s.scenes){delete c.say;const v=c.vis||{};if(v.photo&&v.type!=='outro')v.photo='auto';delete v.bg;delete v.credit;}
 delete s.photos;delete s.clips;s.sources=(s.sources||[]).filter(x=>!/^(Photo|Video)/.test(x));fs.writeFileSync(p,JSON.stringify(s,null,1));"
   node kit/images.mjs "$D"
 fi
