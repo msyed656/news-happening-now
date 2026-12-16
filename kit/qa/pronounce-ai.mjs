@@ -23,17 +23,20 @@ for (const w of words.keys()) words.set(w, await read(w));
 const list = [...words].map(([w, ipa]) => `${w}\t/${ipa}/`).join('\n');
 let fixes = [];
 try {
-  const r = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${process.env.GEMINI_MODEL || 'gemini-3.5-flash-lite'}:generateContent`, { method: 'POST', headers: { 'Content-Type': 'application/json', 'x-goog-api-key': KEY }, body: JSON.stringify({ contents: [{ role: 'user', parts: [{ text: `A text-to-speech voice will read these words in an American English news report. Each line is the word and the IPA the voice will actually say. List ONLY the words where that reading is clearly wrong for how an American news anchor says it (wrong stressed syllable, wrong vowel, wrong consonant, wrong silent letter). Ignore tiny vowel-reduction differences. For each wrong word give "ipa" = the correct American IPA with stress marks, and "respell" = a plain respelling in ordinary English words or syllables, separated by spaces, that a TTS would read correctly (e.g. Pentagon -> "Penta gone").\n${list}\nReturn ONLY JSON: {"wrong":[{"word":"...","ipa":"...","respell":"..."}]}` }] }], generationConfig: { responseMimeType: 'application/json', temperature: 0.1 } }) });
+  const r = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${process.env.GEMINI_MODEL || 'gemini-3.5-flash-lite'}:generateContent`, { method: 'POST', headers: { 'Content-Type': 'application/json', 'x-goog-api-key': KEY }, body: JSON.stringify({ contents: [{ role: 'user', parts: [{ text: `A text-to-speech voice will read these words in an American English news report. Each line is the word and the IPA the voice will actually say. List ONLY the words where that reading is clearly wrong for how an American news anchor says it (wrong stressed syllable, wrong vowel, wrong consonant, wrong silent letter). Ignore tiny vowel-reduction differences. For each wrong word give "ipa" = the correct American IPA with stress marks, and "respell" = a plain respelling in ordinary English words or syllables, separated by spaces, that a TTS would read correctly as ONE word when the original is one word (e.g. Pentagon -> "Pentagahn").\n${list}\nReturn ONLY JSON: {"wrong":[{"word":"...","ipa":"...","respell":"..."}]}` }] }], generationConfig: { responseMimeType: 'application/json', temperature: 0.1 } }) });
   const j = await r.json(); if (!r.ok) throw new Error(`Gemini ${r.status}`);
   fixes = JSON.parse((j.candidates?.[0]?.content?.parts || []).map((p) => p.text || '').join('').replace(/^```(json)?|```$/gm, '')).wrong || [];
 } catch (e) { console.log(`pronounce-ai: check skipped (${e.message})`); process.exit(0); }
-const esc = (w) => w.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'); let n = 0;
+const esc = (w) => w.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'); let n = 0; const bad = [];
 for (const f of fixes) {
   const w = String(f.word || ''); if (!words.has(w) || !f.ipa || !f.respell) continue;
-  const before = words.get(w); const after = await read(f.respell);
+  const before = words.get(w); if (score(before, f.ipa) <= 1) continue; // the voice's reading is already right: no false alarm
+  const after = await read(f.respell);
   const ok = score(after, f.ipa) < score(before, f.ipa);
   console.log(`${ok ? 'FIXED' : 'KEPT '} ${w}: voice /${before}/  correct ${f.ipa}  respelling "${f.respell}" -> /${after}/`);
-  if (!ok) continue; n++;
+  if (!ok) { bad.push(w); continue; } n++;
   for (const sc of spec.scenes) { const s = sc.say ?? sc.text; if (new RegExp(`\\b${esc(w)}\\b`).test(s)) sc.say = s.replace(new RegExp(`\\b${esc(w)}\\b`, 'g'), f.respell); }
 }
-fs.writeFileSync(P, JSON.stringify(spec, null, 1)); console.log(`pronounce-ai: ${words.size} words checked, ${n} fixed`);
+// operator 16 Dec: "has to have correct pronunciation before posting": a word that is still wrong holds the upload
+if (bad.length) spec.pronunciation_hold = bad;
+fs.writeFileSync(P, JSON.stringify(spec, null, 1)); console.log(`pronounce-ai: ${words.size} words checked, ${n} fixed${bad.length ? `, STILL WRONG (upload held): ${bad.join(', ')}` : ''}`);
