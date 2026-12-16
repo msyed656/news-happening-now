@@ -1,0 +1,155 @@
+{
+ "id": "1138-short",
+ "flavor": "care",
+ "format": "short",
+ "style": "editorial",
+ "tone": "tragedy",
+ "comp": "studio",
+ "voice": "af_heart",
+ "date": "Dec 16, 2026",
+ "region": "Torrance",
+ "title": "Stolen U-Haul Found With 28 Sets Of Human Remains Inside #shorts",
+ "story": "Stolen U-Haul with remains of 15 people inside found in Los Angeles area",
+ "sources": [
+  "sfgate.com: https://www.sfgate.com/la/article/torrance-stolen-uhaul-bodies-22582624.php",
+  "theguardian.com: https://www.theguardian.com/us-news/2026/dec/15/bodies-remains-truck-california",
+  "the-independent.com: https://www.the-independent.com/news/world/americas/decomposed-bodies-truck-los-angeles-b3103031.html",
+  "indiatimes.com: https://timesofindia.indiatimes.com/world/us/15-bodies-13-sets-of-cremated-remains-found-in-stolen-truck-left-idling-in-california-alley/articleshow/136777814.cms",
+  "latimes.com: https://www.latimes.com/california/story/2026-12-15/28-sets-of-human-remains-found-inside-u-haul-in-torrance"
+ ],
+ "image_queries": [
+  "Torrance California street",
+  "Los Angeles County Medical Examiner"
+ ],
+ "footage_queries": [
+  "Torrance street alley",
+  "police tape investigation",
+  "moving truck parked",
+  "medical examiner office",
+  "Los Angeles police car",
+  "residential neighborhood alley"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "A stolen U-Haul truck was found idling in a residential alley containing twenty-eight sets of human remains, according to SFGATE and The Guardian.",
+   "src": "SFGATE, The Guardian",
+   "vis": {
+    "type": "headline",
+    "kicker": "TORRANCE DISCOVERY",
+    "big": "U-HAUL TRUCK | FOUND IDLING",
+    "sub": "28 sets of remains discovered",
+    "subAt": "twenty-eight",
+    "photo": "img-0.jpg",
+    "see": "Torrance California",
+    "credit": "File photo: Unknown authorUnknown author, Public domain"
+   }
+  },
+  {
+   "id": "01-number",
+   "text": "The Torrance Police Department says officers found fifteen bodies inside decomposing mortuary boxes and thirteen urns with cremated remains.",
+   "src": "SFGATE, The Guardian",
+   "vis": {
+    "type": "number",
+    "title": "Recovered Remains",
+    "items": [
+     {
+      "value": "15",
+      "label": "Bodies in boxes",
+      "at": "fifteen"
+     },
+     {
+      "value": "13",
+      "label": "Cremated urns",
+      "at": "thirteen"
+     }
+    ]
+   }
+  },
+  {
+   "id": "02-photo",
+   "text": "Surveillance footage shows the vehicle driving down the alley on Gramercy Avenue followed by a white SUV.",
+   "src": "SFGATE, The Guardian, ABC7 Los Angeles",
+   "vis": {
+    "type": "photo",
+    "photo": "img-0.jpg",
+    "caption": "Gramercy Avenue alleyway",
+    "at": "alley",
+    "see": "Gramercy Avenue",
+    "credit": "File photo: Unknown authorUnknown author, Public domain"
+   }
+  },
+  {
+   "id": "03-headline",
+   "text": "The truck was towed to the Los Angeles County Department of Medical Examiner to verify death certificates and identify the deceased.",
+   "src": "SFGATE, The Guardian",
+   "vis": {
+    "type": "headline",
+    "kicker": "INVESTIGATION",
+    "big": "MEDICAL EXAMINER | IDENTIFYING REMAINS",
+    "sub": "Notifying legal next of kin",
+    "subAt": "identify",
+    "photo": "img-1.jpg",
+    "see": "Los Angeles County",
+    "credit": "File photo: Thurifer, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "04-quote",
+   "text": "Torrance Police state that at this stage of the investigation, there is no evidence to suggest the individuals died from foul play.",
+   "src": "Times of India, The Guardian",
+   "vis": {
+    "type": "headline",
+    "big": "Torrance Police Department",
+    "sub": "",
+    "photo": "img-0.jpg",
+    "see": "Torrance Police Department",
+    "credit": "File photo: Unknown authorUnknown author, Public domain"
+   }
+  },
+  {
+   "id": "05-photo",
+   "text": "Authorities continue to investigate how the remains ended up in the stolen moving truck.",
+   "src": "SFGATE, The Guardian",
+   "vis": {
+    "type": "photo",
+    "photo": "img-1.jpg",
+    "caption": "Torrance Police Department",
+    "at": "investigate",
+    "see": "Torrance California",
+    "credit": "File photo: Thurifer, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "06-outro",
+   "text": "How can transport services prevent such incidents? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How can transport services prevent such incidents?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Unknown authorUnknown author, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Wordmark_of_Torrance,_California.png",
+   "title": "Wordmark of Torrance, California.png",
+   "q": "Torrance California"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: Thurifer, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Torrance_California_Beach.jpg",
+   "title": "Torrance California Beach.jpg",
+   "q": "Torrance California"
+  }
+ ],
+ "clips": [],
+ "pronunciation_hold": [
+  "Gramercy"
+ ],
+ "speed": 1.03
+}
