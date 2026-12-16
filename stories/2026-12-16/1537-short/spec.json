@@ -1,0 +1,176 @@
+{
+ "id": "1537-short",
+ "flavor": "mystery",
+ "format": "short",
+ "style": "editorial",
+ "tone": "conflict",
+ "comp": "studio",
+ "voice": "af_heart",
+ "date": "Dec 16, 2026",
+ "region": "Washington, D.C.",
+ "title": "Supreme Court Agrees To Hear Trump $83 Million Appeal #shorts",
+ "story": "Supreme Court agrees to hear Trump’s bid to toss $83 million E. Jean Carroll verdict",
+ "sources": [
+  "washingtonpost.com: https://www.washingtonpost.com/politics/2026/12/16/supreme-court-hear-trumps-bid-toss-83m-judgment-e-jean-carroll-case/",
+  "cbs8.com: https://www.cbs8.com/article/news/nation-world/supreme-court-appeal-83-million-verdict-won-by-writer-e-jean-carroll-against-president-donald-trump/507-1cdafee9-2524-450c-864b-b721a5ca8878",
+  "kelo.com: https://kelo.com/2026/12/16/supreme-court-takes-up-justice-department-appeal-of-trump-loss-in-e-jean-carroll-defamation-case/",
+  "cbsnews.com: https://www.cbsnews.com/news/supreme-court-trump-e-jean-carroll/",
+  "ground.news: https://ground.news/article/supreme-court-to-hear-trumps-appeal-of-83-million-e-jean-carroll-verdict"
+ ],
+ "image_queries": [
+  "US Supreme Court building",
+  "Donald Trump"
+ ],
+ "footage_queries": [
+  "US Supreme Court building",
+  "Donald Trump Washington",
+  "New York courthouse",
+  "US Department of Justice",
+  "Supreme Court justices",
+  "Washington DC capitol"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "The Supreme Court just agreed to hear a historic bid to toss an 83 million dollar verdict against Donald Trump.",
+   "src": "ground.news",
+   "vis": {
+    "type": "headline",
+    "kicker": "COURT ACTION",
+    "big": "Supreme Court | Hears Trump Appeal",
+    "sub": "Historic case heads to high court",
+    "subAt": "historic",
+    "photo": "img-0.jpg",
+    "see": "US Supreme Court building",
+    "credit": "File photo: Unknown author, Public domain"
+   }
+  },
+  {
+   "id": "01-photo",
+   "text": "Reports say the high court issued an unsigned order on Wednesday without a detailed rationale for taking up the petition.",
+   "src": "washingtonpost.com",
+   "vis": {
+    "type": "photo",
+    "photo": "img-1.jpg",
+    "caption": "Unsigned order issued Wednesday",
+    "at": "Wednesday",
+    "see": "US Supreme Court interior",
+    "credit": "File photo: Shealeah Craighead, Public domain"
+   }
+  },
+  {
+   "id": "02-headline",
+   "text": "According to Reuters, the justices will specifically review whether the Justice Department should be substituted as the defendant under the Westfall Act.",
+   "src": "reuters.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "LEGAL FOCUS",
+    "big": "Westfall Act | Review Underway",
+    "sub": "Justice Department role examined",
+    "subAt": "Westfall",
+    "photo": "img-0.jpg",
+    "see": "US Department of Justice",
+    "credit": "File photo: Unknown author, Public domain"
+   }
+  },
+  {
+   "id": "03-quote",
+   "text": "Trump attorneys argue this is the first case in our nation history in which a court has imposed damages liability on a president for conduct in office.",
+   "src": "washingtonpost.com",
+   "vis": {
+    "type": "quote",
+    "quote": "This is the first case in our Nation's history in which a court has imposed damages liability on a President",
+    "who": "Trump's attorneys",
+    "at": "attorneys",
+    "photo": "img-1.jpg",
+    "see": "Donald Trump",
+    "credit": "File photo: Shealeah Craighead, Public domain"
+   }
+  },
+  {
+   "id": "04-versus",
+   "text": "Meanwhile, Carroll attorneys point out that every president who has wanted to raise presidential immunity has done so at the outset of litigation.",
+   "src": "washingtonpost.com",
+   "vis": {
+    "type": "versus",
+    "left": {
+     "label": "Trump",
+     "value": "Immunity and Westfall Act",
+     "at": "attorneys"
+    },
+    "right": {
+     "label": "Carroll",
+     "value": "Late immunity defense",
+     "at": "attorneys"
+    }
+   }
+  },
+  {
+   "id": "05-number",
+   "text": "Oral arguments are scheduled for next year, and a final decision is expected by the end of June.",
+   "src": "ground.news",
+   "vis": {
+    "type": "photo",
+    "photo": "img-0.jpg",
+    "caption": "Timeline",
+    "credit": "File photo: Unknown author, Public domain"
+   }
+  },
+  {
+   "id": "06-outro",
+   "text": "Should the Supreme Court toss out the 83 million dollar verdict? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "Should the Supreme Court toss this verdict?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Unknown author, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Interior_of_the_Supreme_Court_Building_during_a_session,_June_7,_1937.jpg",
+   "title": "Interior of the Supreme Court Building during a session, June 7, 1937.jpg",
+   "q": "US Supreme Court building"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: Shealeah Craighead, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Donald_Trump_official_portrait.jpg",
+   "title": "Donald Trump official portrait.jpg",
+   "q": "Donald Trump"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: VOA News, 2016, Public domain",
+   "old": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Explainer_Supreme_Court_Justices.webm",
+   "title": "Explainer Supreme Court Justices.webm",
+   "q": "Supreme Court justices",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: VOA News, 2016, Public domain",
+   "old": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Explainer_Supreme_Court_Justices.webm",
+   "title": "Explainer Supreme Court Justices.webm",
+   "q": "Supreme Court justices",
+   "seg": 1
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "FILE FOOTAGE: VOA News, 2016, Public domain",
+   "old": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Explainer_Supreme_Court_Justices.webm",
+   "title": "Explainer Supreme Court Justices.webm",
+   "q": "Supreme Court justices",
+   "seg": 2
+  }
+ ],
+ "speed": 1.03
+}
