@@ -1,0 +1,165 @@
+{
+ "id": "1608-short",
+ "flavor": "care",
+ "format": "short",
+ "style": "journalism",
+ "tone": "conflict",
+ "comp": "studio",
+ "voice": "ms:en-US-BrianNeural",
+ "date": "Dec 16, 2026",
+ "region": "Florida",
+ "title": "Trump Claims Putin Wants A Deal While Zelenskyy Does Not #shorts",
+ "story": "Trump says he thinks Putin wants to make a deal and Zelenskyy does not",
+ "sources": [
+  "cbsnews.com: https://www.cbsnews.com/live-updates/trump-g20-press-conference-miami/",
+  "commonspace.eu: https://www.commonspace.eu/news/trump-renews-pressure-zelenskyy-hold-wartime-elections-divisions-over-ukraine-deepen-g20",
+  "alarabiya.net: https://english.alarabiya.net/News/world/2026/12/16/trump-says-putin-wants-a-peace-deal-but-zelenskyy-does-not",
+  "kyivindependent.com: https://kyivindependent.com/trump-claims-putin-wants-a-peace-deal-zelensky-doesnt-as-g20-summit-concludes/",
+  "washingtonpost.com: https://www.washingtonpost.com/politics/2026/12/15/trump-says-zelensky-doesnt-want-end-ukraine-war/",
+  "galaxytvonline.com: https://www.galaxytvonline.com/news/foreign-news/putin-wants-to-make-a-deal-zelensky-doesnt-trump"
+ ],
+ "image_queries": [
+  "Donald Trump",
+  "Volodymyr Zelenskyy"
+ ],
+ "footage_queries": [
+  "Donald Trump G20",
+  "Trump Florida golf club",
+  "Volodymyr Zelenskyy Ukraine",
+  "Vladimir Putin Russia",
+  "White House press conference",
+  "G20 summit leaders"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "Trump stated that he believes Putin wants to make a deal to end the war, but Zelenskyy does not.",
+   "src": "cbsnews.com; washingtonpost.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "G20 SUMMIT",
+    "big": "TRUMP SAYS PUTIN WANTS A DEAL",
+    "sub": "Zelenskyy does not",
+    "subAt": "Zelenskyy",
+    "photo": "img-0.jpg",
+    "see": "Donald Trump",
+    "credit": "File photo: Shealeah Craighead, Public domain"
+   }
+  },
+  {
+   "id": "01-photo",
+   "text": "Speaking at the G20 summit in Florida, Trump said his gut feeling is that Putin wants a deal.",
+   "src": "alarabiya.net; washingtonpost.com",
+   "vis": {
+    "type": "photo",
+    "photo": "img-1.jpg",
+    "see": "Trump National Doral Miami",
+    "caption": "G20 Summit in Florida",
+    "at": "Florida",
+    "credit": "File photo: Basile Morin, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "02-quote",
+   "text": "Trump added that he thinks Zelenskyy less wants to make a deal because he has been given so much money by Europe.",
+   "src": "cbsnews.com; kyivindependent.com",
+   "vis": {
+    "type": "quote",
+    "quote": "I don't believe that Zelenskyy wants to make a deal.",
+    "who": "Donald Trump, U.S. President",
+    "at": "Zelenskyy"
+   }
+  },
+  {
+   "id": "03-headline",
+   "text": "Zelenskyy responded by stating that Ukraine is ready to tango and invited Russia to negotiate.",
+   "src": "commonspace.eu; kyivindependent.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "UKRAINE RESPONDS",
+    "big": "WE ARE READY TO TANGO",
+    "sub": "Zelenskyy says",
+    "subAt": "Zelenskyy",
+    "photo": "clip-0.mp4",
+    "see": "Volodymyr Zelenskyy",
+    "credit": "FILE FOOTAGE: Ukrinform TV, 2023, CC BY 3.0"
+   }
+  },
+  {
+   "id": "04-photo",
+   "text": "Regarding a report that Zelenskyy would step down to end the war, Zelenskyy stated, \"If the price is me, I'm ready yesterday.\"",
+   "src": "cbsnews.com; commonspace.eu",
+   "vis": {
+    "type": "photo",
+    "photo": "img-1.jpg",
+    "see": "Volodymyr Zelenskyy press conference",
+    "caption": "Zelenskyy on stepping down",
+    "at": "ready",
+    "credit": "File photo: Basile Morin, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "05-outro",
+   "text": "Will these talks lead to an actual ceasefire? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "Will these talks lead to an actual ceasefire?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Shealeah Craighead, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Donald_Trump_official_portrait.jpg",
+   "title": "Donald Trump official portrait.jpg",
+   "q": "Donald Trump"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: Basile Morin, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Kim_Jong-un_and_Donald_Trump_impersonators.jpg",
+   "title": "Kim Jong-un and Donald Trump impersonators.jpg",
+   "q": "Donald Trump"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: Ukrinform TV, 2023, CC BY 3.0",
+   "old": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Volodymyr_Zelenskyy_met_with_Justin_Trudeau_-_%D0%92%D0%BE%D0%BB%D0%BE%D0%B4%D0%B8%D0%BC%D0%B8%D1%80_%D0%97%D0%B5%D0%BB%D0%B5%D0%BD%D1%81%D1%8C%D0%BA%D0%B8%D0%B9_%D0%B7%D1%83%D1%81%D1%82%D1%80%D1%96%D0%B2%D1%81%D1%8F_%D0%B7_%D0%94%D0%B6%D0%B0%D1%81%D1%82%D1%96%D0%BD%D0%BE%D0%BC_%D0%A2%D1%80%D1%8E%D0%B4%D0%BE.webm",
+   "title": "Volodymyr Zelenskyy met with Justin Trudeau - Володимир Зеленський зустрівся з Джастіном Трюдо.webm",
+   "q": "Volodymyr Zelenskyy",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: Ukrinform TV, 2023, CC BY 3.0",
+   "old": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Volodymyr_Zelenskyy_met_with_Justin_Trudeau_-_%D0%92%D0%BE%D0%BB%D0%BE%D0%B4%D0%B8%D0%BC%D0%B8%D1%80_%D0%97%D0%B5%D0%BB%D0%B5%D0%BD%D1%81%D1%8C%D0%BA%D0%B8%D0%B9_%D0%B7%D1%83%D1%81%D1%82%D1%80%D1%96%D0%B2%D1%81%D1%8F_%D0%B7_%D0%94%D0%B6%D0%B0%D1%81%D1%82%D1%96%D0%BD%D0%BE%D0%BC_%D0%A2%D1%80%D1%8E%D0%B4%D0%BE.webm",
+   "title": "Volodymyr Zelenskyy met with Justin Trudeau - Володимир Зеленський зустрівся з Джастіном Трюдо.webm",
+   "q": "Volodymyr Zelenskyy",
+   "seg": 1
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "FILE FOOTAGE: Ukrinform TV, 2023, CC BY 3.0",
+   "old": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Volodymyr_Zelenskyy_met_with_Justin_Trudeau_-_%D0%92%D0%BE%D0%BB%D0%BE%D0%B4%D0%B8%D0%BC%D0%B8%D1%80_%D0%97%D0%B5%D0%BB%D0%B5%D0%BD%D1%81%D1%8C%D0%BA%D0%B8%D0%B9_%D0%B7%D1%83%D1%81%D1%82%D1%80%D1%96%D0%B2%D1%81%D1%8F_%D0%B7_%D0%94%D0%B6%D0%B0%D1%81%D1%82%D1%96%D0%BD%D0%BE%D0%BC_%D0%A2%D1%80%D1%8E%D0%B4%D0%BE.webm",
+   "title": "Volodymyr Zelenskyy met with Justin Trudeau - Володимир Зеленський зустрівся з Джастіном Трюдо.webm",
+   "q": "Volodymyr Zelenskyy",
+   "seg": 2
+  }
+ ],
+ "pronunciation_hold": [
+  "Zelenskyy"
+ ],
+ "ms_voice": "en-US-BrianNeural",
+ "ms_rate": "+12%",
+ "ms_pitch": "+5Hz",
+ "ms_volume": "+8%",
+ "ms_punch": "soft"
+}
