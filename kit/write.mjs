@@ -83,7 +83,7 @@ for (const c of cands.slice(0, 5)) {
 ${c.brief ? 'Report what news outlets and official bodies have published, newest first: the last 7 days first, then background from the last 12 months with dates.' : 'Report ONLY what news outlets have published in the last 48 hours.'} Write a plain fact sheet: what happened, who, where, when, key numbers, what officials said (short exact quotes with who said them), what is confirmed vs not yet confirmed, what happens next, and brief background. Name the outlet for every fact. If outlets disagree, say so. Do not add anything you did not find.${process.env.EXCLUDE ? ` Leave out anything about: ${process.env.EXCLUDE.replace(/\|/g, ', ')} (covered already).` : ''}` }] }], tools: [{ google_search: {} }] });
   const facts = text(j); const chunks = j.candidates?.[0]?.groundingMetadata?.groundingChunks || [];
   const srcs = []; for (const ch of chunks) { const w = ch.web; if (!w?.uri) continue; const url = await realUrl(w.uri); const h = host(url) || w.title; if (srcs.some((s) => s.host === h)) continue; srcs.push({ outlet: w.title || h, host: h, url }); }
-  const indep = srcs.filter((s) => !/wikipedia|youtube|reddit|x\.com|twitter|facebook|tiktok|instagram/.test(s.host));
+  const indep = srcs.filter((s) => !/wikipedia|youtube|reddit|x\.com|twitter|facebook|tiktok|instagram|happyscribe|podwise|glein|podscripts|listennotes|spotify|podcasts\.apple|podbean|scribd|medium\.com|substack|quora|blogspot/.test(s.host));
   console.log(`research "${c.title}": ${indep.length} independent sources`);
   if (indep.length >= 2 && facts.length > 600) { story = { ...c, facts, sources: indep.slice(0, 6) }; break; }
 }
@@ -96,7 +96,7 @@ for (const q of angles) {
 Use reporting and official documents from the last 12 months, newest first; give the date and the outlet or body for every fact. Short exact quotes with who said them. Mark anything disputed or unconfirmed. Do not add anything you did not find, and never invent a probability.` }] }], tools: [{ google_search: {} }] });
   const f = text(j); if (f.length < 300) continue;
   story.facts += `\n\n=== ${q.toUpperCase()} ===\n` + f;
-  for (const ch of j.candidates?.[0]?.groundingMetadata?.groundingChunks || []) { const w = ch.web; if (!w?.uri) continue; const url = await realUrl(w.uri); const h = host(url) || w.title; if (/wikipedia|youtube|reddit|x\.com|twitter|facebook|tiktok|instagram/.test(h) || story.sources.some((x) => x.host === h)) continue; story.sources.push({ outlet: w.title || h, host: h, url }); }
+  for (const ch of j.candidates?.[0]?.groundingMetadata?.groundingChunks || []) { const w = ch.web; if (!w?.uri) continue; const url = await realUrl(w.uri); const h = host(url) || w.title; if (/wikipedia|youtube|reddit|x\.com|twitter|facebook|tiktok|instagram|happyscribe|podwise|glein|podscripts|listennotes|spotify|podcasts\.apple|podbean|scribd|medium\.com|substack|quora|blogspot/.test(h) || story.sources.some((x) => x.host === h)) continue; story.sources.push({ outlet: w.title || h, host: h, url }); }
   console.log(`angle "${q.slice(0, 50)}": +${f.length} chars, ${story.sources.length} sources`);
 }
 story.sources = story.sources.slice(0, kind === 'long' ? 14 : 6);
