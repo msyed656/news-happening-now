@@ -1939,7 +1939,36 @@
    "actions": [
     "restarted the hourly Short chain"
    ]
+  },
+  {
+   "at": "2026-12-16T15:10:52.468Z",
+   "ok": false,
+   "problems": [
+    {
+     "what": "Hourly Short is late",
+     "detail": "last one uploaded 5.0 h ago: https://youtube.com/shorts/N2wKP-VbJEc"
+    },
+    {
+     "what": "Run 49821800197 failed",
+     "detail": "Network or Gemini rate-limit hiccup.",
+     "fix": "retry",
+     "log": "make\tMake the video\t2026-12-16T15:08:28.2356099Z image search failed for \"Sabaki River\": fetch failed\nmake\tMake the video\t2026-12-16T15:10:38.5043791Z if (spec.pronunciation_hold?.length) throw new Error(`pronunciation still wrong for: ${spec.pronunciation_hold.join(', ')} (add a respelling to kit/qa/news-terms.tsv); not uploaded`);\nmake\tMake the video\t2026-12-16T15:10:38.5045482Z Error: pronunciation still wrong for: Mwarogo, Karembo (add a respelling to kit/qa/news-terms.tsv); not uploaded\nmake\tMake the video\t2026-12-16T15:10:38.5102496Z UPLOAD FAILED: \nmake\tMake the video\t2026-12-16T15:10:38.5406280Z ##[error]Process completed with exit code 1."
+    },
+    {
+     "what": "Run 49815453822 failed",
+     "detail": "Azure voice failed: check AZURE_SPEECH_KEY / region, or the free monthly limit.",
+     "fix": "human",
+     "log": "make\tMake the video\t2026-12-16T14:38:35.9666195Z ERROR: [youtube] MEFXHDHgveQ: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies\nmake\tMake the video\t2026-12-16T14:38:36.9813364Z ERROR: [youtube] MdTS1i_zDsw: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies\nmake\tMake the video\t2026-12-16T14:43:39.3294243Z if (spec.pronunciation_hold?.length) throw new Error(`pronunciation still wrong for: ${spec.pronunciation_hold.join(', ')} (add a respelling to kit/qa/news-terms.tsv); not uploaded`);\nmake\tMake the video\t2026-12-16T14:43:39.3296753Z Error: pronunciation still wrong for: Chinakuri (add a respelling to kit/qa/news-terms.tsv); not uploaded\nmake\tMake the video\t2026-12-16T14:43:39.3368232Z UPLOAD FAILED: \nmake\tMake the video\t2026-12-16T14:43:39.3780124Z ##[error]Process completed with exit code 1."
+    },
+    {
+     "what": "Run 49809552453 failed",
+     "detail": "The script did not pass the format gate.",
+     "fix": "retry",
+     "log": "make\tMake the video\t2026-12-16T14:08:35.7963946Z ERROR: [youtube] 9JYvcEVlu3s: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies\nmake\tMake the video\t2026-12-16T14:08:36.6498784Z ERROR: [youtube] 8ytbAVpDBXs: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies\nmake\tMake the video\t2026-12-16T14:11:53.1767736Z if (spec.pronunciation_hold?.length) throw new Error(`pronunciation still wrong for: ${spec.pronunciation_hold.join(', ')} (add a respelling to kit/qa/news-terms.tsv); not uploaded`);\nmake\tMake the video\t2026-12-16T14:11:53.1769359Z Error: pronunciation still wrong for: Novaya, Zelenskyy (add a respelling to kit/qa/news-terms.tsv); not uploaded\nmake\tMake the video\t2026-12-16T14:11:53.1834126Z UPLOAD FAILED: \nmake\tMake the video\t2026-12-16T14:11:53.2181647Z ##[error]Process completed with exit code 1."
+    }
+   ],
+   "actions": []
   }
  ],
- "status": "Hourly Short is late; Run 49815453822 failed; Run 49809552453 failed; Run 49798221498 failed"
+ "status": "Hourly Short is late; Run 49821800197 failed; Run 49815453822 failed; Run 49809552453 failed"
 }
