@@ -1,0 +1,171 @@
+{
+ "id": "1807-short",
+ "flavor": "news",
+ "format": "short",
+ "style": "journalism",
+ "tone": "conflict",
+ "comp": "studio",
+ "voice": "af_heart",
+ "date": "Dec 16, 2026",
+ "region": "Washington D.C.",
+ "title": "Supreme Court Denies High School Wrestling Appeal #shorts",
+ "story": "US Supreme Court denies female high school wrestler's bid to avoid transgender opponents",
+ "sources": [
+  "scotusblog.com: https://www.scotusblog.com/2026/12/court-declines-request-from-female-wrestler-seeking-to-avoid-competing-against-transgender-girls/",
+  "hoodline.com: https://hoodline.com/2026/12/supreme-court-denies-puyallup-wrestler-s-bid-to-skip-transgender-opponents/",
+  "investing.com: https://www.investing.com/news/general-news/us-supreme-court-denies-female-high-school-wrestlers-bid-to-avoid-transgender-opponents-5088629",
+  "everettpost.com: https://www.everettpost.com/state-news/scotus-rejects-washington-high-school-wrestlers-appeal-over-girls-sports-rules/",
+  "cbsnews.com: https://www.cbsnews.com/news/supreme-court-declines-intervene-washington-transgender-athlete-policy/",
+  "washingtonpost.com: https://www.washingtonpost.com/politics/2026/12/15/supreme-court-declines-teenagers-request-upend-wash-rules-trans-athletes/"
+ ],
+ "image_queries": [
+  "Supreme Court of the United States",
+  "Puyallup Washington"
+ ],
+ "footage_queries": [
+  "Washington Supreme Court building",
+  "US Supreme Court building Washington DC",
+  "Wrestling match high school",
+  "Washington state Capitol building",
+  "High school gymnasium",
+  "Courtroom interior"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "The Supreme Court just denied an emergency appeal in a high school wrestling case.",
+   "src": "scotusblog.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "SUPREME COURT",
+    "big": "Appeal Denied | In Wrestling Case",
+    "sub": "Emergency request turned down",
+    "subAt": "appeal",
+    "photo": "img-0.jpg",
+    "see": "US Supreme Court building",
+    "credit": "File photo: Roc0ast3r, CC0"
+   }
+  },
+  {
+   "id": "01-photo",
+   "text": "Justice Alito and Justice Thomas dissented from the unsigned order.",
+   "src": "cbsnews.com",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-0.mp4",
+    "caption": "Justices Alito and Thomas",
+    "see": "Samuel Alito",
+    "at": "dissented",
+    "credit": "FILE FOOTAGE: Kizzume, 2018, CC BY 3.0"
+   }
+  },
+  {
+   "id": "02-number",
+   "text": "Justice Alito wrote a 6 pages opinion criticizing the court for offering no explanation.",
+   "src": "scotusblog.com",
+   "vis": {
+    "type": "number",
+    "title": "Dissent length",
+    "items": [
+     {
+      "value": "6",
+      "label": "pages written by Justice Alito",
+      "at": "pages"
+     }
+    ],
+    "bg": "clip-0.mp4",
+    "credit": "FILE FOOTAGE: Kizzume, 2018, CC BY 3.0"
+   }
+  },
+  {
+   "id": "03-photo",
+   "text": "Puyallup student Kallie Keeler and her mother filed the lawsuit back in June.",
+   "src": "washingtonpost.com",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-1.mp4",
+    "caption": "Puyallup High School",
+    "see": "Puyallup Washington",
+    "at": "lawsuit",
+    "credit": "FILE FOOTAGE: Kizzume, 2018, CC BY 3.0"
+   }
+  },
+  {
+   "id": "04-quote",
+   "text": "Alliance Defending Freedom lawyers say female athletes face unfair competition.",
+   "src": "investing.com",
+   "vis": {
+    "type": "quote",
+    "quote": "No girl should have to choose between playing the sport she loves and her safety.",
+    "who": "John Bursch, ADF",
+    "at": "say",
+    "bg": "clip-1.mp4",
+    "credit": "FILE FOOTAGE: Kizzume, 2018, CC BY 3.0"
+   }
+  },
+  {
+   "id": "05-headline",
+   "text": "Legal groups plan to keep pushing the underlying lawsuit through lower courts.",
+   "src": "everettpost.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "WHAT NEXT",
+    "big": "Lower Courts | To Hear Case",
+    "sub": "Lawsuit continues",
+    "subAt": "lawsuit",
+    "photo": "clip-2.mp4",
+    "see": "Washington state Capitol",
+    "credit": "FILE FOOTAGE: Kizzume, 2018, CC BY 3.0"
+   }
+  },
+  {
+   "id": "06-outro",
+   "text": "Should courts decide school sports rules? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "Should courts decide school sports rules?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Roc0ast3r, CC0",
+   "page": "https://commons.wikimedia.org/wiki/File:Washington_State_Capitol_Building_(2025)_-_0364.jpg",
+   "title": "Washington State Capitol Building (2025) - 0364.jpg",
+   "q": "Washington state Capitol"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: Kizzume, 2018, CC BY 3.0",
+   "old": true,
+   "page": "https://commons.wikimedia.org/wiki/File:2018-08-21,_Wildwood_Park,_Puyallup,_Washington.webm",
+   "title": "2018-08-21, Wildwood Park, Puyallup, Washington.webm",
+   "q": "Puyallup Washington",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: Kizzume, 2018, CC BY 3.0",
+   "old": true,
+   "page": "https://commons.wikimedia.org/wiki/File:2018-08-21,_Wildwood_Park,_Puyallup,_Washington.webm",
+   "title": "2018-08-21, Wildwood Park, Puyallup, Washington.webm",
+   "q": "Puyallup Washington",
+   "seg": 1
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "FILE FOOTAGE: Kizzume, 2018, CC BY 3.0",
+   "old": true,
+   "page": "https://commons.wikimedia.org/wiki/File:2018-08-21,_Wildwood_Park,_Puyallup,_Washington.webm",
+   "title": "2018-08-21, Wildwood Park, Puyallup, Washington.webm",
+   "q": "Puyallup Washington",
+   "seg": 2
+  }
+ ],
+ "speed": 1.03
+}
