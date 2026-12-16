@@ -42,6 +42,14 @@ cands.sort((a, b) => b.score - a.score);
 // BRIEF: research exactly this subject (operator-chosen story) instead of the trending pick
 // a BRIEF is the only candidate (tried 3 times): never swap the operator's subject for another story
 if (process.env.BRIEF) cands.splice(0, cands.length, ...[1, 2, 3].map(() => ({ title: process.env.BRIEF, outlets: [], score: 99, rank: 0, brief: true })));
+// NIGHT FALLBACK (16 Dec 03:07: the world feed held only stories already covered, so no video): widen to more sections
+if (!cands.length && !process.env.BRIEF) {
+  for (const t of ['NATION', 'BUSINESS', 'SCIENCE', 'TECHNOLOGY', 'HEALTH']) for (const x of await feed(`https://news.google.com/rss/headlines/section/topic/${t}?hl=en-US&gl=US&ceid=US:en`).catch(() => [])) {
+    if (Date.now() - Date.parse(x.date) > 48 * 3600e3 || recent.some((r) => similar(r, x.title) > 0.45) || cands.some((c) => similar(c.title, x.title) > 0.5)) continue;
+    cands.push({ ...x, rank: 5, score: x.outlets.length * 3 - 5 });
+  }
+  cands.sort((a, b) => b.score - a.score); console.log(`fallback sections: ${cands.length} candidates`);
+}
 // ONE STORY PER TOPIC PER 12 H (operator 16 Dec: 12 G20 Shorts in two days competed with each other) + the flavor's pick:
 // one cheap call labels each candidate's topic and scores how much ordinary people care and how mysterious it is.
 if (!process.env.BRIEF && cands.length) try {
