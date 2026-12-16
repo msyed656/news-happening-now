@@ -1,0 +1,232 @@
+{
+ "id": "0207-short",
+ "format": "short",
+ "style": "editorial",
+ "tone": "conflict",
+ "comp": "studio",
+ "voice": "ms:en-US-BrianNeural",
+ "date": "Dec 16, 2026",
+ "region": "Washington, D.C.",
+ "title": "House GOP Revolt Sinks Defense Policy Bill #shorts",
+ "story": "House GOP revolt tanks bid to advance defense policy bill",
+ "sources": [
+  "axios.com: https://www.axios.com/2026/12/15/mike-johnson-ndaa-failed-rule-vote-gop-revolt",
+  "newsbreak.com: https://www.newsbreak.com/abc-news-510079/5072541425612-house-again-fails-to-advance-crucial-defense-spending-bill",
+  "cnn.com: https://www.cnn.com/2026/12/15/politics/house-vote-ndaa-fisa",
+  "washingtonexaminer.com: https://www.washingtonexaminer.com/news/house/4835512/four-rebel-republicans-block-ndaa/",
+  "rawstory.com: https://www.rawstory.com/house-gop-2678742654/",
+  "localnews8.com: https://localnews8.com/politics/cnn-us-politics/2026/12/15/gop-infighting-derails-rare-bipartisan-tradition-a-defense-bill-thats-passed-for-65-years-straight/"
+ ],
+ "image_queries": [
+  "United States Capitol",
+  "Mike Johnson"
+ ],
+ "footage_queries": [
+  "US Capitol building",
+  "House of Representatives",
+  "Washington DC capitol",
+  "US Capitol exterior",
+  "Congress interior",
+  "Capitol dome"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "A House Republican revolt just sank the annual defense policy bill for the second time in as many weeks.",
+   "src": "axios.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "DEFENSE BILL",
+    "big": "GOP Revolt | Sinks NDAA",
+    "sub": "Second failure in weeks",
+    "subAt": "bill",
+    "see": "United States Capitol"
+   }
+  },
+  {
+   "id": "01-number",
+   "text": "The vote failed 212 to 216 after four hardline Republicans joined all voting Democrats in Washington.",
+   "src": "cnn.com",
+   "vis": {
+    "type": "number",
+    "title": "Vote Tally",
+    "items": [
+     {
+      "value": "4",
+      "label": "GOP defectors",
+      "at": "four"
+     }
+    ],
+    "bg": "clip-0.mp4",
+    "credit": "FILE FOOTAGE: Bill Cassidy, 2021, Public domain"
+   }
+  },
+  {
+   "id": "02-photo",
+   "text": "Speaker Mike Johnson blamed Democrats for the collapse of a measure that has successfully passed for 65 consecutive years.",
+   "src": "washingtonexaminer.com",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-2.mp4",
+    "caption": "Speaker Mike Johnson",
+    "at": "Johnson",
+    "see": "Mike Johnson",
+    "credit": "FILE FOOTAGE: Office of Congressman Mike Johnson, 2020, Public domain"
+   }
+  },
+  {
+   "id": "03-quote",
+   "text": "Republican Representative Tim Burchett explained he voted against it over spending and foreign aid concerns.",
+   "src": "rawstory.com",
+   "vis": {
+    "type": "quote",
+    "quote": "I don't work for anybody up here. I work for the people back home.",
+    "who": "Rep. Tim Burchett",
+    "at": "Burchett",
+    "bg": "clip-1.mp4",
+    "credit": "FILE FOOTAGE: Bill Cassidy, 2021, Public domain"
+   }
+  },
+  {
+   "id": "04-headline",
+   "text": "News reports state the multi-billion-dollar defense measure is now imperiled and likely heading toward collapse before the end of the year.",
+   "src": "newsbreak.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "CONGRESS",
+    "big": "Bill Imperiled | Before Year End",
+    "sub": "No clear path forward",
+    "subAt": "imperiled",
+    "photo": "clip-5.mp4",
+    "see": "House of Representatives",
+    "credit": "FILE FOOTAGE: PEO, 2018, CC BY 3.0"
+   }
+  },
+  {
+   "id": "05-outro",
+   "text": "Should House leaders strip foreign aid to pass the defense bill? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "Should House leaders strip foreign aid to pass the defense bill?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: Bill Cassidy, 2021, Public domain",
+   "old": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Bill_Cassidy_during_the_2021_storming_of_the_United_States_Capitol.ogv",
+   "title": "Bill Cassidy during the 2021 storming of the United States Capitol.ogv",
+   "q": "United States Capitol",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: Bill Cassidy, 2021, Public domain",
+   "old": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Bill_Cassidy_during_the_2021_storming_of_the_United_States_Capitol.ogv",
+   "title": "Bill Cassidy during the 2021 storming of the United States Capitol.ogv",
+   "q": "United States Capitol",
+   "seg": 1
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "FILE FOOTAGE: Office of Congressman Mike Johnson, 2020, Public domain",
+   "old": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Mean_Tweets_With_Congressman_Mike_Johnson.webm",
+   "title": "Mean Tweets With Congressman Mike Johnson.webm",
+   "q": "Mike Johnson",
+   "seg": 0
+  },
+  {
+   "file": "clip-3.mp4",
+   "credit": "FILE FOOTAGE: Office of Congressman Mike Johnson, 2020, Public domain",
+   "old": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Mean_Tweets_With_Congressman_Mike_Johnson.webm",
+   "title": "Mean Tweets With Congressman Mike Johnson.webm",
+   "q": "Mike Johnson",
+   "seg": 1
+  },
+  {
+   "file": "clip-4.mp4",
+   "credit": "FILE FOOTAGE: Office of Congressman Mike Johnson, 2020, Public domain",
+   "old": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Mean_Tweets_With_Congressman_Mike_Johnson.webm",
+   "title": "Mean Tweets With Congressman Mike Johnson.webm",
+   "q": "Mike Johnson",
+   "seg": 2
+  },
+  {
+   "file": "clip-5.mp4",
+   "credit": "FILE FOOTAGE: PEO, 2018, CC BY 3.0",
+   "old": true,
+   "page": "https://commons.wikimedia.org/wiki/File:About_Parliament-_The_House_of_Representatives_updated_January_2018.webm",
+   "title": "About Parliament- The House of Representatives updated January 2018.webm",
+   "q": "House of Representatives",
+   "seg": 0
+  },
+  {
+   "file": "clip-6.mp4",
+   "credit": "FILE FOOTAGE: PEO, 2018, CC BY 3.0",
+   "old": true,
+   "page": "https://commons.wikimedia.org/wiki/File:About_Parliament-_The_House_of_Representatives_updated_January_2018.webm",
+   "title": "About Parliament- The House of Representatives updated January 2018.webm",
+   "q": "House of Representatives",
+   "seg": 1
+  },
+  {
+   "file": "clip-7.mp4",
+   "credit": "FILE FOOTAGE: PEO, 2018, CC BY 3.0",
+   "old": true,
+   "page": "https://commons.wikimedia.org/wiki/File:About_Parliament-_The_House_of_Representatives_updated_January_2018.webm",
+   "title": "About Parliament- The House of Representatives updated January 2018.webm",
+   "q": "House of Representatives",
+   "seg": 2
+  },
+  {
+   "file": "clip-8.mp4",
+   "credit": "FILE FOOTAGE: House of Representatives of the Philippines, 2024, Public domain",
+   "old": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Former_Philippines_President_Duterte_threatens_to_slap,_hit_Former_Senator_Trillanes_with_the_microphone_at_drug_war_probe_in_the_House_of_Representatives_19th_Congress_-_13_November_2024.webm",
+   "title": "Former Philippines President Duterte threatens to slap, hit Former Senator Trillanes with the microphone at drug war probe in the House of Representatives 19th Congress - 13 November 2024.webm",
+   "q": "House of Representatives",
+   "seg": 0
+  },
+  {
+   "file": "clip-9.mp4",
+   "credit": "FILE FOOTAGE: House of Representatives of the Philippines, 2024, Public domain",
+   "old": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Former_Philippines_President_Duterte_threatens_to_slap,_hit_Former_Senator_Trillanes_with_the_microphone_at_drug_war_probe_in_the_House_of_Representatives_19th_Congress_-_13_November_2024.webm",
+   "title": "Former Philippines President Duterte threatens to slap, hit Former Senator Trillanes with the microphone at drug war probe in the House of Representatives 19th Congress - 13 November 2024.webm",
+   "q": "House of Representatives",
+   "seg": 1
+  },
+  {
+   "file": "clip-10.mp4",
+   "credit": "FILE FOOTAGE: House of Representatives of the Philippines, 2024, Public domain",
+   "old": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Former_Philippines_President_Duterte_threatens_to_slap,_hit_Former_Senator_Trillanes_with_the_microphone_at_drug_war_probe_in_the_House_of_Representatives_19th_Congress_-_13_November_2024.webm",
+   "title": "Former Philippines President Duterte threatens to slap, hit Former Senator Trillanes with the microphone at drug war probe in the House of Representatives 19th Congress - 13 November 2024.webm",
+   "q": "House of Representatives",
+   "seg": 2
+  },
+  {
+   "file": "clip-11.mp4",
+   "credit": "FILE FOOTAGE: U.S. Capitol, 2014, Public domain",
+   "old": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Capitol_Dome_Restoration_Scaffolding_Time_Lapse.webm",
+   "title": "Capitol Dome Restoration Scaffolding Time Lapse.webm",
+   "q": "Capitol dome",
+   "seg": 0
+  }
+ ],
+ "ms_voice": "en-US-BrianNeural",
+ "ms_rate": "+12%",
+ "ms_pitch": "+5Hz",
+ "ms_volume": "+8%",
+ "ms_punch": "soft"
+}
