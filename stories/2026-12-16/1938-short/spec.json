@@ -1,0 +1,149 @@
+{
+ "id": "1938-short",
+ "flavor": "news",
+ "format": "short",
+ "style": "editorial",
+ "tone": "conflict",
+ "comp": "studio",
+ "voice": "af_heart",
+ "date": "Dec 16, 2026",
+ "region": "Washington D.C.",
+ "title": "Commerce Secretary Lutnick Faces Scrutiny Over Rare Earth Deal #shorts",
+ "story": "'Screwed-up situation': Firm tied to Lutnick has secretive, Pentagon-funded customer",
+ "sources": [
+  "wwno.org: https://www.wwno.org/npr-news/2026-12-16/screwed-up-situation-firm-tied-to-lutnick-has-secretive-pentagon-funded-customer",
+  "stockanalysis.com: https://stockanalysis.com/news/usa-rare-earth-commerce-deal-default-risk/",
+  "kgou.org: https://www.kgou.org/politics-and-government/2026-12-16/what-can-a-democrat-controlled-congress-do-with-trump-in-the-white-house",
+  "zaobao.com.sg: https://www.zaobao.com.sg/en/news/world/us-democrats-investigate-commerce-secretary-over-suspected-help-family-firm-avoid-nvidia-related",
+  "washingtonsun.com: https://www.washingtonsun.com/whitehouse/confusion-howard-lutnick-lawyer-senate-banking-committee-huang-chips-congress-testimony"
+ ],
+ "image_queries": [
+  "Howard Lutnick",
+  "US Department of Commerce building"
+ ],
+ "footage_queries": [
+  "US Capitol building Washington",
+  "US Department of Commerce",
+  "Brazil mine aerial",
+  "Wall Street New York",
+  "Washington DC street view",
+  "US Capitol dome"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "Commerce Secretary Howard Lutnick faces growing scrutiny over a secretive government deal.",
+   "src": "NPR",
+   "vis": {
+    "type": "headline",
+    "kicker": "RARE EARTH DEAL",
+    "big": "Lutnick Faces | New Scrutiny",
+    "sub": "Commerce Secretary under investigation",
+    "subAt": "scrutiny",
+    "photo": "img-0.jpg",
+    "see": "Howard Lutnick",
+    "credit": "File photo: Daniel Torok, CC BY 3.0"
+   }
+  },
+  {
+   "id": "01-photo",
+   "text": "USA Rare Earth vaulted to the top using funding from the Department of Commerce and Wall Street.",
+   "src": "NPR",
+   "vis": {
+    "type": "photo",
+    "photo": "img-1.jpg",
+    "caption": "Department of Commerce funding",
+    "at": "top",
+    "see": "US Department of Commerce building",
+    "credit": "File photo: Daniel Torok, Public domain"
+   }
+  },
+  {
+   "id": "02-number",
+   "text": "NPR reports the firm faces potential default on a 1.6 billion dollar Commerce deal.",
+   "src": "NPR",
+   "vis": {
+    "type": "number",
+    "title": "Commerce Deal",
+    "items": [
+     {
+      "value": "1.6",
+      "label": "billion dollar deal",
+      "at": "billion"
+     }
+    ]
+   }
+  },
+  {
+   "id": "03-number",
+   "text": "USA Rare Earth stock fell 61 percent over the year.",
+   "src": "NPR",
+   "vis": {
+    "type": "number",
+    "title": "Stock Drop",
+    "items": [
+     {
+      "value": "61%",
+      "label": "stock drop over year",
+      "at": "61"
+     }
+    ]
+   }
+  },
+  {
+   "id": "04-quote",
+   "text": "USA Rare Earth called Serra Verde one of the industry's most strategic assets in a statement.",
+   "src": "NPR",
+   "vis": {
+    "type": "quote",
+    "quote": "one of the industry's most strategic assets",
+    "who": "USA Rare Earth",
+    "at": "strategic"
+   },
+   "say": "USA Rare Earth called Serra vair day one of the industry's most strategic assets in a statement."
+  },
+  {
+   "id": "05-headline",
+   "text": "Lutnick is slated to face congressional testimony regarding potential conflicts of interest.",
+   "src": "NPR",
+   "vis": {
+    "type": "headline",
+    "kicker": "CONGRESSIONAL TESTIMONY",
+    "big": "Conflicts of | Interest Inquiry",
+    "sub": "Lutnick faces lawmakers",
+    "subAt": "conflicts",
+    "photo": "img-0.jpg",
+    "see": "US Capitol building Washington",
+    "credit": "File photo: Daniel Torok, CC BY 3.0"
+   }
+  },
+  {
+   "id": "06-outro",
+   "text": "Will Howard Lutnick face political fallout over this deal? Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "Will Lutnick face fallout?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Daniel Torok, CC BY 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Howard_Lutnick_2025_(cropped).jpg",
+   "title": "Howard Lutnick 2025 (cropped).jpg",
+   "q": "Howard Lutnick"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: Daniel Torok, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Howard_Lutnick_2025.jpg",
+   "title": "Howard Lutnick 2025.jpg",
+   "q": "Howard Lutnick"
+  }
+ ],
+ "clips": [],
+ "speed": 1.03
+}

@@ -591,11 +591,18 @@
    "kind": "long",
    "flavor": "news",
    "at": "2026-12-16T19:17:57.311Z"
+  },
+  {
+   "title": "'Screwed-up situation': Firm tied to Lutnick has secretive, Pentagon-funded customer",
+   "topic": "howard lutnick pentagon firm",
+   "kind": "short",
+   "flavor": "news",
+   "at": "2026-12-16T19:42:23.861Z"
   }
  ],
- "styleIdx": 0,
- "lastStyle": "journalism",
- "voice": "brian",
+ "styleIdx": 2,
+ "lastStyle": "editorial",
+ "voice": "female",
  "log": [
   {
    "at": "2026-12-11T06:27:48.576Z",
@@ -1754,6 +1761,16 @@
    "voice": "brian",
    "youtube": null,
    "upload_error": "/home/runner/work/news-happening-now/news-happening-now/tools/upload.mjs:9:44\n    at ModuleJob.run (node:internal/modules/esm/module_job:561:25)\n    at async node:internal/modules/esm/loader:647:26\n    at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:101:5)\n\nNode.js v24.22.3\n"
+  },
+  {
+   "at": "2026-12-16T19:42:23.861Z",
+   "kind": "short",
+   "flavor": "news",
+   "dir": "stories/2026-12-16/1938-short",
+   "style": "editorial",
+   "voice": "female",
+   "youtube": null,
+   "upload_error": "' + (tok.error || 'no token'));\n                             ^\n\nError: YouTube auth failed: invalid_grant\n    at file:///home/runner/work/news-happening-now/news-happening-now/tools/upload.mjs:14:30\n    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)\n\nNode.js v24.22.3\n"
   }
  ]
 }
