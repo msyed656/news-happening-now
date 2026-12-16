@@ -1827,7 +1827,30 @@
     }
    ],
    "actions": []
+  },
+  {
+   "at": "2026-12-16T14:09:25.094Z",
+   "ok": false,
+   "problems": [
+    {
+     "what": "Hourly Short is late",
+     "detail": "last one uploaded 3.9 h ago: https://youtube.com/shorts/N2wKP-VbJEc"
+    },
+    {
+     "what": "Run 49798221498 failed",
+     "detail": "The script did not pass the format gate.",
+     "fix": "retry",
+     "log": "make\tUNKNOWN STEP\t2026-12-16T13:07:53.0209389Z (node:3787) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.\nmake\tUNKNOWN STEP\t2026-12-16T13:08:17.3748702Z if (long ? spoken < 1100 : spoken < 80 || spoken > 160) throw new Error(`bad length ${spoken} words`);\nmake\tUNKNOWN STEP\t2026-12-16T13:08:17.3749753Z Error: bad length 188 words\nmake\tUNKNOWN STEP\t2026-12-16T13:08:17.3845825Z ##[error]Process completed with exit code 1.\nmake\tUNKNOWN STEP\t2026-12-16T13:08:17.7735723Z ^[[36;1mgit commit -qm \"story: $(cat .last-story 2>/dev/null || echo failed run)\"^[[0m\nmake\tUNKNOWN STEP\t2026-12-16T13:08:17.7736355Z ^[[36;1m# several runs can finish together: retry, and on a clash keep this run's records (never fails the run)^[[0m"
+    },
+    {
+     "what": "Run 49791844160 failed",
+     "detail": "Azure voice failed: check AZURE_SPEECH_KEY / region, or the free monthly limit.",
+     "fix": "human",
+     "log": "make\tMake the video\t2026-12-16T14:08:33.0399305Z if (spec.pronunciation_hold?.length) throw new Error(`pronunciation still wrong for: ${spec.pronunciation_hold.join(', ')} (add a respelling to kit/qa/news-terms.tsv); not uploaded`);\nmake\tMake the video\t2026-12-16T14:08:33.0401151Z Error: pronunciation still wrong for: Mwarogo, anthracis (add a respelling to kit/qa/news-terms.tsv); not uploaded\nmake\tMake the video\t2026-12-16T14:08:33.0467675Z UPLOAD FAILED: \nmake\tMake the video\t2026-12-16T14:08:33.1420827Z ##[error]Process completed with exit code 1."
+    }
+   ],
+   "actions": []
   }
  ],
- "status": "Run 49798221498 failed; Run 49782162947 failed"
+ "status": "Hourly Short is late; Run 49798221498 failed; Run 49791844160 failed"
 }
