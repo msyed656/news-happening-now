@@ -1,0 +1,152 @@
+{
+ "id": "1808-short",
+ "flavor": "news",
+ "format": "short",
+ "style": "journalism",
+ "tone": "conflict",
+ "comp": "studio",
+ "voice": "ms:en-US-BrianNeural",
+ "date": "Dec 17, 2026",
+ "region": "London",
+ "title": "UK Prime Minister Andy Burnham Proposes Abolishing House of Lords #shorts",
+ "story": "U.K. leader Andy Burnham announces plan to abolish House of Lords",
+ "sources": [
+  "cbsnews.com: https://www.cbsnews.com/news/uk-house-of-lords-andy-burnham-plan-to-abolish-parliamentary-chamber/",
+  "washingtonpost.com: https://www.washingtonpost.com/world/2026/12/17/uks-burnham-seeks-replace-700-year-old-house-lords-with-elected-senate/",
+  "pbs.org: https://www.pbs.org/newshour/world/andy-burnham-says-uk-will-abolish-parliaments-unelected-house-of-lords-before-2030",
+  "northeastern.edu: https://news.northeastern.edu/2026/12/17/uk-house-of-lords-abolish/",
+  "cbc.ca: https://www.cbc.ca/news/world/uk-parliament-house-of-lords-burnham-9.7465237",
+  "spectator.com: https://spectator.com/article/why-does-burnham-want-to-abolish-the-lords/"
+ ],
+ "image_queries": [
+  "House of Lords London",
+  "Andy Burnham"
+ ],
+ "footage_queries": [
+  "London House of Commons",
+  "London Palace of Westminster",
+  "London Parliament building",
+  "London House of Lords interior",
+  "London Westminster exterior"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "Prime Minister Andy Burnham just announced a plan to abolish the 700-year-old House of Lords.",
+   "src": "cbsnews.com, ap",
+   "vis": {
+    "type": "headline",
+    "kicker": "UK NEWS",
+    "big": "Abolish House | of Lords",
+    "sub": "700 years of tradition to end",
+    "subAt": "700-year-old",
+    "see": "Palace of Westminster"
+   }
+  },
+  {
+   "id": "01-number",
+   "text": "The chamber currently has more than 800 lifelong members who are entirely unelected.",
+   "src": "cbsnews.com, washingtonpost.com",
+   "vis": {
+    "type": "number",
+    "title": "Unelected Members",
+    "items": [
+     {
+      "value": "800",
+      "label": "lifelong lawmakers",
+      "at": "800"
+     }
+    ]
+   }
+  },
+  {
+   "id": "02-quote",
+   "text": "Burnham said that he wants every single vote to count toward electing the whole of Parliament.",
+   "src": "The Washington Post, CBC, Associated Press",
+   "vis": {
+    "type": "quote",
+    "quote": "At the next election, I want every single vote cast to count toward electing the whole of Parliament, not just one half of it.",
+    "who": "Andy Burnham, Prime Minister",
+    "at": "Parliament"
+   }
+  },
+  {
+   "id": "03-headline",
+   "text": "The transition is planned to take effect following the next general election, with a target window of 2030 to complete it.",
+   "src": "cbsnews.com, northeastern.edu",
+   "vis": {
+    "type": "headline",
+    "kicker": "TIMELINE",
+    "big": "Target Window | By 2030",
+    "sub": "After the next general election",
+    "subAt": "2030",
+    "see": "Andy Burnham"
+   }
+  },
+  {
+   "id": "04-versus",
+   "text": "Top Conservative in the Lords Nicholas True accused Burnham of “constitutional vandalism.”",
+   "src": "The Washington Post",
+   "vis": {
+    "type": "versus",
+    "left": {
+     "label": "Nicholas True",
+     "value": "constitutional vandalism",
+     "at": "vandalism"
+    },
+    "right": {
+     "label": "Michael Forsyth",
+     "value": "U.S.-style gridlock"
+    }
+   }
+  },
+  {
+   "id": "05-outro",
+   "text": "Should the UK abolish the House of Lords? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "Abolish the House of Lords?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: Photograph by Mike Peel (www.mikepeel.net)., 2016, CC BY-SA 4.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Doors_at_Wilson_House,_London.webm",
+   "title": "Doors at Wilson House, London.webm",
+   "q": "London House of Commons",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: Photograph by Mike Peel (www.mikepeel.net)., 2016, CC BY-SA 4.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Doors_at_Wilson_House,_London.webm",
+   "title": "Doors at Wilson House, London.webm",
+   "q": "London House of Commons",
+   "seg": 1
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "FILE FOOTAGE: Photograph by Mike Peel (www.mikepeel.net)., 2016, CC BY-SA 4.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Doors_at_Wilson_House,_London.webm",
+   "title": "Doors at Wilson House, London.webm",
+   "q": "London House of Commons",
+   "seg": 2
+  }
+ ],
+ "ms_voice": "en-US-BrianNeural",
+ "ms_rate": "+12%",
+ "ms_pitch": "+5Hz",
+ "ms_volume": "+8%",
+ "ms_punch": "soft"
+}
