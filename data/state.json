@@ -668,11 +668,18 @@
    "kind": "short",
    "flavor": "care",
    "at": "2026-12-17T02:41:23.558Z"
+  },
+  {
+   "title": "5 dead after eating anthrax-infected hippo meat, dozens hospitalized",
+   "topic": "hippo meat anthrax outbreak",
+   "kind": "short",
+   "flavor": "news",
+   "at": "2026-12-17T03:10:49.996Z"
   }
  ],
- "styleIdx": 0,
- "lastStyle": "journalism",
- "voice": "brian",
+ "styleIdx": 2,
+ "lastStyle": "editorial",
+ "voice": "female",
  "log": [
   {
    "at": "2026-12-11T06:27:48.576Z",
@@ -1941,6 +1948,16 @@
    "voice": "brian",
    "youtube": null,
    "upload_error": "' + (tok.error || 'no token'));\n                             ^\n\nError: YouTube auth failed: invalid_grant\n    at file:///home/runner/work/news-happening-now/news-happening-now/tools/upload.mjs:14:30\n    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)\n\nNode.js v24.24.0\n"
+  },
+  {
+   "at": "2026-12-17T03:10:49.997Z",
+   "kind": "short",
+   "flavor": "news",
+   "dir": "stories/2026-12-17/0307-short",
+   "style": "editorial",
+   "voice": "female",
+   "youtube": null,
+   "upload_error": "' + (tok.error || 'no token'));\n                             ^\n\nError: YouTube auth failed: invalid_grant\n    at file:///home/runner/work/news-happening-now/news-happening-now/tools/upload.mjs:14:30\n    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)\n\nNode.js v24.22.3\n"
   }
  ]
 }

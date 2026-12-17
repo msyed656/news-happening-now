@@ -1,0 +1,143 @@
+{
+ "id": "0307-short",
+ "flavor": "news",
+ "format": "short",
+ "style": "editorial",
+ "tone": "tragedy",
+ "comp": "studio",
+ "voice": "af_heart",
+ "date": "Dec 17, 2026",
+ "region": "Kenya",
+ "title": "5 Dead After Eating Anthrax-Infected Hippo Meat In Kenya #shorts",
+ "story": "5 dead after eating anthrax-infected hippo meat, dozens hospitalized",
+ "sources": [
+  "1news.co.nz: https://www.1news.co.nz/2026/12/17/anthrax-infected-hippo-meat-kills-5-sends-23-others-to-hospital-in-kenya/",
+  "aa.com.tr: https://www.aa.com.tr/en/africa/5-dead-23-hospitalized-after-eating-anthrax-infected-hippo-meat-in-kenya/4161372",
+  "cbsnews.com: https://www.cbsnews.com/news/hippo-meat-anthrax-kenya-human-deaths/",
+  "butlereagle.com: https://www.butlereagle.com/20261216/anthrax-infected-hippo-meat-kills-5-people-and-sends-23-others-to-hospital-in-kenya/",
+  "newscord.org: https://newscord.org/article/anthrax-kills-five-after-residents-eat-infected-hippo-meat-in-kenya--Story_20261216_5dead23hospitalizeda0bbd2582",
+  "globalnews.ca: https://globalnews.ca/news/12194821/anthrax-contaminated-hippo-meat-kenya/"
+ ],
+ "image_queries": [
+  "Sabaki River Kenya",
+  "Kilifi County"
+ ],
+ "footage_queries": [
+  "Kilifi County Kenya",
+  "Sabaki River Kenya",
+  "African hippopotamus",
+  "medical hospital ward",
+  "Kenyan health officials"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "Five people died and 23 others were hospitalized after eating anthrax-infected hippo meat in Kenya.",
+   "src": "aa.com.tr",
+   "vis": {
+    "type": "headline",
+    "kicker": "KENYA OUTBREAK",
+    "big": "5 Dead After Eating | Anthrax Hippo Meat",
+    "sub": "5 deaths confirmed",
+    "subAt": "Five",
+    "see": "Sabaki River Kenya"
+   }
+  },
+  {
+   "id": "01-headline",
+   "text": "Villagers discovered the sick animal floating in the Sabaki River on December 1, cut into it, and shared the meat.",
+   "src": "cbsnews.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "RIVER DISCOVERY",
+    "big": "Sick Hippo Found | Near Sabaki River",
+    "sub": "Discovered December 1",
+    "subAt": "Villagers",
+    "see": "Sabaki River Kenya"
+   }
+  },
+  {
+   "id": "02-number",
+   "text": "Officials say 156 people developed symptoms, while health workers monitor more than a thousand residents who consumed the meat.",
+   "src": "newscord.org",
+   "vis": {
+    "type": "number",
+    "title": "People Affected",
+    "items": [
+     {
+      "value": "156",
+      "label": "developed symptoms",
+      "at": "156"
+     }
+    ]
+   }
+  },
+  {
+   "id": "03-quote",
+   "text": "Kilifi County Health Official Peter Mwarogo stated, \"Unfortunately, five people have lost their lives due to anthrax in the area.\"",
+   "src": "aa.com.tr",
+   "vis": {
+    "type": "quote",
+    "quote": "Unfortunately, five people have lost their lives due to anthrax in the area.",
+    "who": "Peter Mwarogo, Health Official",
+    "at": "stated"
+   },
+   "say": "Kilifi County Health Official Peter Mwah ro goh stated, \"Unfortunately, five people have lost their lives due to anthrax in the area.\""
+  },
+  {
+   "id": "04-photo",
+   "text": "The Kilifi County Government urges residents to avoid meat from animals found dead and seek medical attention immediately.",
+   "src": "globalnews.ca",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-0.mp4",
+    "caption": "Kilifi County Government statement",
+    "at": "urges",
+    "see": "Kilifi County",
+    "credit": "FILE FOOTAGE: Mogeni P, Williams T, Fegan G, Nyundo C, Bauni E, Mwai K, Om, 2016, CC BY 4.0"
+   }
+  },
+  {
+   "id": "05-list",
+   "text": "Health workers are conducting door-to-door searches and administering preventive antibiotics to exposed individuals.",
+   "src": "1news.co.nz",
+   "vis": {
+    "type": "list",
+    "title": "Emergency Response",
+    "items": [
+     {
+      "label": "Door-to-door searches",
+      "at": "conducting"
+     },
+     {
+      "label": "Preventive antibiotics",
+      "at": "administering"
+     }
+    ]
+   }
+  },
+  {
+   "id": "06-outro",
+   "text": "Should wild animal meat consumption be banned? Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "Should wild animal meat consumption be banned?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: Mogeni P, Williams T, Fegan G, Nyundo C, Bauni E, Mwai K, Om, 2016, CC BY 4.0",
+   "old": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Age-Spatial-and-Temporal-Variations-in-Hospital-Admissions-with-Malaria-in-Kilifi-County-Kenya-A-25-pmed.1002047.s013.ogv",
+   "title": "Age-Spatial-and-Temporal-Variations-in-Hospital-Admissions-with-Malaria-in-Kilifi-County-Kenya-A-25-pmed.1002047.s013.ogv",
+   "q": "Kilifi County",
+   "seg": 0
+  }
+ ],
+ "speed": 1.03
+}
