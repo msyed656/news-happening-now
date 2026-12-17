@@ -1,0 +1,186 @@
+{
+ "id": "1938-short",
+ "flavor": "news",
+ "format": "short",
+ "style": "editorial",
+ "tone": "conflict",
+ "comp": "studio",
+ "voice": "ms:en-US-BrianNeural",
+ "date": "Dec 17, 2026",
+ "region": "Brussels, Belgium",
+ "title": "EU Adopts 22nd Sanctions Package Targeting Russia #shorts",
+ "story": "EU adopts new Russia sanctions package targeting athletes and crypto",
+ "sources": [
+  "europa.eu: https://www.consilium.europa.eu/en/press/press-releases/2026/12/17/22nd-package-of-sanctions-eu-extends-sanctions-for-three-more-years-and-cuts-off-russia-s-financial-networks-revenue-streams-and-access-to-the-eu/",
+  "kharon.com: https://www.kharon.com/brief/eu-russia-sanctions-22nd-package-sports-crypto",
+  "internazionale.it: https://www.internazionale.it/ultime-notizie-reuters/2026/12/17/eu-adopts-new-russia-sanctions-package-targeting-athletes-and-crypto",
+  "theguardian.com: https://www.theguardian.com/world/live/2026/dec/17/ukraine-zelenskyy-brussels-europe-russia-eu-serbia-latest-news-updates",
+  "kyivindependent.com: https://kyivindependent.com/eu-passes-new-russia-sanctions-package-but-the-system-is-showing-signs-of-fatigue/",
+  "eversheds-sutherland.com: https://www.eversheds-sutherland.com/en/united-states/insights/eu-introduces-22nd-sanctions-package-against-russia"
+ ],
+ "image_queries": [
+  "European Union flag Brussels",
+  "Council of the European Union building"
+ ],
+ "footage_queries": [
+  "European Union flag Brussels",
+  "Council of the European Union building",
+  "Volodymyr Zelenskyy Brussels",
+  "Kaja Kallas European Union",
+  "Brussels European Commission",
+  "European Union headquarters",
+  "EU flags Brussels",
+  "European Council Brussels",
+  "Brussels street view",
+  "European Union press room"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "The European Union just adopted its 22nd sanctions package targeting Russian athletes and cryptocurrency platforms.",
+   "src": "europa.eu",
+   "vis": {
+    "type": "headline",
+    "kicker": "NEW SANCTIONS",
+    "big": "EU Targets | Russian Crypto",
+    "sub": "22nd package adopted",
+    "subAt": "package",
+    "see": "European Union flag Brussels"
+   }
+  },
+  {
+   "id": "01-number",
+   "text": "Officials say transaction bans now hit 63 additional Russian lenders alongside platforms in Kyrgyzstan, Canada, and Costa Rica.",
+   "src": "kharon.com; kyivindependent.com",
+   "vis": {
+    "type": "number",
+    "title": "Russian Lenders Targeted",
+    "items": [
+     {
+      "value": "63",
+      "label": "lenders added",
+      "at": "additional"
+     }
+    ],
+    "bg": "clip-1.mp4",
+    "credit": "FILE FOOTAGE: Council of the EU, 2024, CC BY 4.0"
+   }
+  },
+  {
+   "id": "02-photo",
+   "text": "Crypto exchange KuCoin publicly rejected the allegations brought against it by the sanctions, labeling them as \"unfounded and unfair\".",
+   "src": "eversheds-sutherland.com",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-0.mp4",
+    "caption": "KuCoin rejects allegations",
+    "at": "allegations",
+    "see": "Council of the European Union building",
+    "credit": "FILE FOOTAGE: Council of the EU, 2024, CC BY 4.0"
+   }
+  },
+  {
+   "id": "03-number",
+   "text": "The Council also added 115 entities and individuals linked to the military complex and 74 vessels to the oil shipping shadow fleet list.",
+   "src": "europa.eu",
+   "vis": {
+    "type": "number",
+    "title": "New Designations",
+    "items": [
+     {
+      "value": "115",
+      "label": "military entities",
+      "at": "entities"
+     },
+     {
+      "value": "74",
+      "label": "shadow fleet vessels",
+      "at": "vessels"
+     }
+    ],
+    "bg": "clip-2.mp4",
+    "credit": "FILE FOOTAGE: Council of the EU, 2024, CC BY 4.0"
+   }
+  },
+  {
+   "id": "04-quote",
+   "text": "EU High Representative Kaja Kallas says Europe's economic pressure will continue as long as needed to end the war.",
+   "src": "europa.eu",
+   "vis": {
+    "type": "quote",
+    "quote": "Europe's economic pressure will continue as long as needed.",
+    "who": "Kaja Kallas, EU High Representative",
+    "at": "says",
+    "bg": "clip-1.mp4",
+    "credit": "FILE FOOTAGE: Council of the EU, 2024, CC BY 4.0"
+   },
+   "say": "EU High Representative Kaa-yuh Kallas says Europe's economic pressure will continue as long as needed to end the war."
+  },
+  {
+   "id": "05-number",
+   "text": "Economic sanctions are extended for 36 months, prolonging validity until the end of December 2029.",
+   "src": "europa.eu",
+   "vis": {
+    "type": "number",
+    "title": "Sanctions Extension",
+    "items": [
+     {
+      "value": "36",
+      "label": "months extension",
+      "at": "36"
+     }
+    ],
+    "bg": "clip-0.mp4",
+    "credit": "FILE FOOTAGE: Council of the EU, 2024, CC BY 4.0"
+   }
+  },
+  {
+   "id": "06-outro",
+   "text": "Will these crypto and financial measures effectively curb sanctions evasion? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "Will crypto measures curb evasion?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: Council of the EU, 2024, CC BY 4.0",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Brussels_European_Council_-_doorstep_by_Josep_Borrell_Fontelles_(20240321).webm",
+   "title": "Brussels European Council - doorstep by Josep Borrell Fontelles (20240321).webm",
+   "q": "European Council Brussels",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: Council of the EU, 2024, CC BY 4.0",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Brussels_European_Council_-_doorstep_by_Josep_Borrell_Fontelles_(20240321).webm",
+   "title": "Brussels European Council - doorstep by Josep Borrell Fontelles (20240321).webm",
+   "q": "European Council Brussels",
+   "seg": 1
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "FILE FOOTAGE: Council of the EU, 2024, CC BY 4.0",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Brussels_European_Council_-_doorstep_by_Josep_Borrell_Fontelles_(20240321).webm",
+   "title": "Brussels European Council - doorstep by Josep Borrell Fontelles (20240321).webm",
+   "q": "European Council Brussels",
+   "seg": 2
+  }
+ ],
+ "ms_voice": "en-US-BrianNeural",
+ "ms_rate": "+12%",
+ "ms_pitch": "+5Hz",
+ "ms_volume": "+8%",
+ "ms_punch": "soft"
+}
