@@ -689,11 +689,18 @@
    "kind": "long",
    "flavor": "mystery",
    "at": "2026-12-17T05:15:09.919Z"
+  },
+  {
+   "title": "World Leaders Push Back on Trump Policies at G20 Summit",
+   "topic": "",
+   "kind": "short",
+   "flavor": "care",
+   "at": "2026-12-17T05:44:02.515Z"
   }
  ],
- "styleIdx": 3,
- "lastStyle": "collage",
- "voice": "female",
+ "styleIdx": 0,
+ "lastStyle": "journalism",
+ "voice": "brian",
  "log": [
   {
    "at": "2026-12-11T06:27:48.576Z",
@@ -1992,6 +1999,16 @@
    "voice": "female",
    "youtube": null,
    "upload_error": "' + (tok.error || 'no token'));\n                             ^\n\nError: YouTube auth failed: invalid_grant\n    at file:///home/runner/work/news-happening-now/news-happening-now/tools/upload.mjs:14:30\n    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)\n\nNode.js v24.22.3\n"
+  },
+  {
+   "at": "2026-12-17T05:44:02.515Z",
+   "kind": "short",
+   "flavor": "care",
+   "dir": "stories/2026-12-17/0537-short",
+   "style": "journalism",
+   "voice": "brian",
+   "youtube": "https://youtube.com/shorts/L3at9C7UqM4",
+   "upload_error": null
   }
  ]
 }

@@ -1,0 +1,153 @@
+{
+ "id": "0537-short",
+ "flavor": "care",
+ "format": "short",
+ "style": "journalism",
+ "tone": "conflict",
+ "comp": "studio",
+ "voice": "ms:en-US-BrianNeural",
+ "date": "Dec 17, 2026",
+ "region": "Florida",
+ "title": "Trump And World Leaders Clash Over Tariffs And AI At G20 #shorts",
+ "story": "World Leaders Push Back on Trump Policies at G20 Summit",
+ "sources": [
+  "dailymaverick.co.za: https://www.dailymaverick.co.za/article/2026-12-15-world-leaders-push-back-against-trump-over-sas-g20-summit-exclusion/",
+  "asianews.network: https://asianews.network/us-president-trumps-worldview-collides-with-g20-leaders-over-tariffs-ai-and-ukraine-at-miami-summit/",
+  "csis.org: https://www.csis.org/analysis/takeaways-g20-summit-miami",
+  "washingtonexaminer.com: https://www.washingtonexaminer.com/news/white-house/4833410/world-leaders-take-aim-trump-tariffs-g20/",
+  "theaiinnovator.com: https://theaiinnovator.com/g20-leaders-press-trump-to-back-international-ai-regulation/",
+  "thedailybeast.com: https://www.thedailybeast.com/world-leaders-team-up-against-trump-at-his-own-summit"
+ ],
+ "image_queries": [
+  "Donald Trump G20 Florida",
+  "Xi Jinping G20 summit"
+ ],
+ "footage_queries": [
+  "Trump National Doral Miami",
+  "Mar a Lago Palm Beach",
+  "G20 summit leaders 2026",
+  "Donald Trump G20 speech",
+  "Xi Jinping G20 summit",
+  "G20 Florida motorcade",
+  "White House Florida resort",
+  "G20 leaders meeting 2026",
+  "Florida golf resort summit",
+  "G20 plenary session"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "World leaders at the Florida G20 summit broke tradition with a three-hour televised plenary session that immediately sparked open clashes over trade and AI.",
+   "src": "Associated Press",
+   "vis": {
+    "type": "headline",
+    "kicker": "G20 CLASH",
+    "big": "Leaders Push Back | On Trump Policies",
+    "sub": "Three-hour televised opening plenary session",
+    "subAt": "three-hour",
+    "photo": "img-0.jpg",
+    "see": "Donald Trump G20 summit",
+    "credit": "File photo: Dan Scavino, Public domain"
+   }
+  },
+  {
+   "id": "01-quote",
+   "text": "U.S. President Donald Trump defended his economic agenda, stating his administration achieved a historic economic boom through tariffs.",
+   "src": "Washington Examiner",
+   "vis": {
+    "type": "quote",
+    "quote": "We've achieved this historic economic boom through the strongest pro-growth agenda ever enacted",
+    "who": "Donald Trump, U.S. President",
+    "at": "historic"
+   }
+  },
+  {
+   "id": "02-versus",
+   "text": "Chinese President Xi Jinping criticized protectionism, stating unfettered trade is critical to a healthy global economy.",
+   "src": "Washington Examiner",
+   "vis": {
+    "type": "versus",
+    "left": {
+     "label": "Trump",
+     "value": "Tariffs drive economic boom"
+    },
+    "right": {
+     "label": "Xi Jinping",
+     "value": "Protectionism hurts competition",
+     "at": "protectionism"
+    }
+   }
+  },
+  {
+   "id": "03-headline",
+   "text": "Donald Trump also rejected global AI governance, saying the United States totally rejects any attempt to construct a globalist regime to restrict or overregulate superintelligence.",
+   "src": "WUSF",
+   "vis": {
+    "type": "headline",
+    "kicker": "AI REGULATION",
+    "big": "Trump Rejects | Global AI Regime",
+    "sub": "No new rules agreed upon at summit",
+    "subAt": "regime",
+    "photo": "img-0.jpg",
+    "see": "Donald Trump Florida",
+    "credit": "File photo: Dan Scavino, Public domain"
+   }
+  },
+  {
+   "id": "04-photo",
+   "text": "Brazilian President Luiz Inácio Lula da Silva addressed the visible exclusion of South Africa from the summit, stating a balanced G20 cannot accept their absence.",
+   "src": "Daily Maverick",
+   "vis": {
+    "type": "photo",
+    "photo": "img-0.jpg",
+    "caption": "South Africa excluded from summit",
+    "at": "absence",
+    "see": "Luiz Inacio Lula da Silva",
+    "credit": "File photo: Dan Scavino, Public domain"
+   }
+  },
+  {
+   "id": "05-list",
+   "text": "British Prime Minister Andy Burnham called for urgent action on AI and urged Russian President Vladimir Putin to end the war in Ukraine.",
+   "src": "Washington Examiner",
+   "vis": {
+    "type": "list",
+    "title": "British PM Priorities",
+    "items": [
+     {
+      "label": "Address AI urgency now"
+     },
+     {
+      "label": "End the war in Ukraine",
+      "at": "Ukraine"
+     }
+    ]
+   }
+  },
+  {
+   "id": "06-outro",
+   "text": "Should other world leaders have walked out over South Africa's exclusion? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "Should leaders have walked out?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Dan Scavino, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Donald_Trump_and_Xi_Jinping_meets_at_2018_G20_Summit.jpg",
+   "title": "Donald Trump and Xi Jinping meets at 2018 G20 Summit.jpg",
+   "q": "Donald Trump G20 summit"
+  }
+ ],
+ "clips": [],
+ "ms_voice": "en-US-BrianNeural",
+ "ms_rate": "+12%",
+ "ms_pitch": "+5Hz",
+ "ms_volume": "+8%",
+ "ms_punch": "soft"
+}
