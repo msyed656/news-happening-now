@@ -1,0 +1,299 @@
+{
+ "id": "2238-short",
+ "flavor": "news",
+ "format": "short",
+ "style": "journalism",
+ "tone": "serious",
+ "comp": "studio",
+ "voice": "af_heart",
+ "date": "Dec 17, 2026",
+ "region": "New York City",
+ "title": "NYC City Council Passes Delivery Protection Act #shorts",
+ "story": "NYC becomes first American city to regulate Amazon delivery operations",
+ "sources": [
+  "theguardian.com: https://www.theguardian.com/us-news/2026/dec/17/nyc-amazon-delivery-bill-fees",
+  "seekingalpha.com: https://seekingalpha.com/news/4684139-new-york-city-approves-a-first-of-its-kind-bill-to-regulate-amazons-delivery-practices",
+  "vinnews.com: https://vinnews.com/2026/12/17/nyc-becomes-first-u-s-city-to-license-delivery-companies-taking-aim-at-amazon/",
+  "ground.news: https://ground.news/article/nyc-council-passes-delivery-bill-that-targets-amazons-package-network",
+  "cityandstateny.com: https://www.cityandstateny.com/policy/2026/12/nyc-council-voted-overhaul-amazon-deliveries-whats-next/417876/?oref=csny-homepage-top-story",
+  "newsbreak.com: https://www.newsbreak.com/marietta-daily-journal-561232/5076534076185-new-york-city-moves-to-regulate-amazon-deliveries-as-company-threatens-new-fees"
+ ],
+ "image_queries": [
+  "New York City Council chamber",
+  "Amazon delivery van New York City"
+ ],
+ "footage_queries": [
+  "New York City Council",
+  "New York City delivery truck",
+  "Amazon delivery warehouse",
+  "New York City street",
+  "New York City hall",
+  "Amazon delivery driver",
+  "New York City traffic",
+  "New York City borough",
+  "New York City sign",
+  "New York City skyline"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "New York City just became the first American city to regulate Amazon delivery operations.",
+   "src": "ground.news; cityandstateny.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "NEW YORK CITY",
+    "big": "NYC REGULATES | AMAZON DELIVERY",
+    "sub": "First US city to pass delivery rules",
+    "subAt": "city",
+    "photo": "img-0.jpg",
+    "see": "New York City Council",
+    "credit": "File photo: Blizzardwind, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "01-number",
+   "text": "The City Council passed the Delivery Protection Act in a 41 to 8 vote on Thursday.",
+   "src": "theguardian.com; vinnews.com",
+   "vis": {
+    "type": "photo",
+    "photo": "img-0.jpg",
+    "caption": "Council Vote",
+    "credit": "File photo: Blizzardwind, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "02-quote",
+   "text": "Council Member Tiffany Cabán said the industry has operated like the Wild West.",
+   "src": "cityandstateny.com",
+   "vis": {
+    "type": "quote",
+    "quote": "For too long, the last-mile industry has operated like the Wild West.",
+    "who": "Tiffany Cabán, Council Member",
+    "at": "Cabán"
+   }
+  },
+  {
+   "id": "03-list",
+   "text": "Supporters cited statistical rates where delivery workers experience injuries and a reported increase in crashes around facilities.",
+   "src": "seekingalpha.com; newsbreak.com",
+   "vis": {
+    "type": "list",
+    "title": "Reported Issues",
+    "items": [
+     {
+      "label": "Worker injuries",
+      "at": "injuries"
+     },
+     {
+      "label": "Traffic crashes",
+      "at": "crashes"
+     }
+    ]
+   }
+  },
+  {
+   "id": "04-headline",
+   "text": "Amazon warned it might need to add a 5 dollar surcharge per order to cover compliance costs.",
+   "src": "seekingalpha.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "AMAZON RESPONSE",
+    "big": "$5 SURCHARGE | PER ORDER",
+    "sub": "Company warns of compliance costs",
+    "subAt": "surcharge",
+    "photo": "img-1.jpg",
+    "see": "Amazon delivery vehicle",
+    "credit": "File photo: NotTheDefault, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "05-photo",
+   "text": "Mayor Zohran Mamdani supports the bill and has committed to signing it into law.",
+   "src": "ground.news; vinnews.com",
+   "vis": {
+    "type": "photo",
+    "photo": "img-2.jpg",
+    "caption": "Mayor Zohran Mamdani",
+    "at": "Mamdani",
+    "see": "Zohran Mamdani",
+    "credit": "File photo: Karamccurdy, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "06-outro",
+   "text": "Will other major cities follow New York City and regulate Amazon deliveries? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "Will other cities regulate Amazon?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Blizzardwind, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:New_York_City_Council_District_23_(2013).png",
+   "title": "New York City Council District 23 (2013).png",
+   "q": "New York City Council"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: NotTheDefault, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Amazon_electric_delivery_vehicle.jpg",
+   "title": "Amazon electric delivery vehicle.jpg",
+   "q": "Amazon delivery vehicle"
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: Karamccurdy, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:New_York_State_Assemblymember_Zohran_Mamdani.jpg",
+   "title": "New York State Assemblymember Zohran Mamdani.jpg",
+   "q": "Zohran Mamdani"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: Zohran Mamdani, 2026, CC BY 4.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Zohran_Mamdani_is_Sworn_in_as_Mayor_of_the_City_of_New_York.webm",
+   "title": "Zohran Mamdani is Sworn in as Mayor of the City of New York.webm",
+   "q": "Zohran Mamdani",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: Zohran Mamdani, 2026, CC BY 4.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Zohran_Mamdani_is_Sworn_in_as_Mayor_of_the_City_of_New_York.webm",
+   "title": "Zohran Mamdani is Sworn in as Mayor of the City of New York.webm",
+   "q": "Zohran Mamdani",
+   "seg": 1
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "FILE FOOTAGE: Zohran Mamdani, 2026, CC BY 4.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Zohran_Mamdani_is_Sworn_in_as_Mayor_of_the_City_of_New_York.webm",
+   "title": "Zohran Mamdani is Sworn in as Mayor of the City of New York.webm",
+   "q": "Zohran Mamdani",
+   "seg": 2
+  },
+  {
+   "file": "clip-3.mp4",
+   "credit": "FILE FOOTAGE: Subhashish Panigrahi, 2016, CC BY-SA 4.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:A_beatboxer_making_beats_at_West_Fourth_Street_%E2%80%93_Washington_Square_Subway_station,_New_York_City.webm",
+   "title": "A beatboxer making beats at West Fourth Street – Washington Square Subway station, New York City.webm",
+   "q": "New York City street",
+   "seg": 0
+  },
+  {
+   "file": "clip-4.mp4",
+   "credit": "FILE FOOTAGE: Subhashish Panigrahi, 2016, CC BY-SA 4.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:A_beatboxer_making_beats_at_West_Fourth_Street_%E2%80%93_Washington_Square_Subway_station,_New_York_City.webm",
+   "title": "A beatboxer making beats at West Fourth Street – Washington Square Subway station, New York City.webm",
+   "q": "New York City street",
+   "seg": 1
+  },
+  {
+   "file": "clip-5.mp4",
+   "credit": "FILE FOOTAGE: NYC Mayor's Office, 2026, CC BY 4.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Zohran_Mamdani_is_Sworn_in_as_Mayor_of_the_City_of_New_York_(no_audio).webm",
+   "title": "Zohran Mamdani is Sworn in as Mayor of the City of New York (no audio).webm",
+   "q": "New York City hall",
+   "seg": 0
+  },
+  {
+   "file": "clip-6.mp4",
+   "credit": "FILE FOOTAGE: NYC Mayor's Office, 2026, CC BY 4.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Zohran_Mamdani_is_Sworn_in_as_Mayor_of_the_City_of_New_York_(no_audio).webm",
+   "title": "Zohran Mamdani is Sworn in as Mayor of the City of New York (no audio).webm",
+   "q": "New York City hall",
+   "seg": 1
+  },
+  {
+   "file": "clip-7.mp4",
+   "credit": "FILE FOOTAGE: NYC Mayor's Office, 2026, CC BY 4.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Zohran_Mamdani_is_Sworn_in_as_Mayor_of_the_City_of_New_York_(no_audio).webm",
+   "title": "Zohran Mamdani is Sworn in as Mayor of the City of New York (no audio).webm",
+   "q": "New York City hall",
+   "seg": 2
+  },
+  {
+   "file": "clip-8.mp4",
+   "credit": "FILE FOOTAGE: Svenska Biografteatern, 2018, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Surreal_Old_Timey_Film_Of_New_York_City_In_1911.webm",
+   "title": "Surreal Old Timey Film Of New York City In 1911.webm",
+   "q": "New York City traffic",
+   "seg": 0
+  },
+  {
+   "file": "clip-9.mp4",
+   "credit": "FILE FOOTAGE: Svenska Biografteatern, 2018, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Surreal_Old_Timey_Film_Of_New_York_City_In_1911.webm",
+   "title": "Surreal Old Timey Film Of New York City In 1911.webm",
+   "q": "New York City traffic",
+   "seg": 1
+  },
+  {
+   "file": "clip-10.mp4",
+   "credit": "FILE FOOTAGE: Svenska Biografteatern, 2018, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Surreal_Old_Timey_Film_Of_New_York_City_In_1911.webm",
+   "title": "Surreal Old Timey Film Of New York City In 1911.webm",
+   "q": "New York City traffic",
+   "seg": 2
+  },
+  {
+   "file": "clip-11.mp4",
+   "credit": "FILE FOOTAGE: the Dronalist, 2022, CC BY 3.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_MTA_Subway_Trains_on_Williamsburg_Bridge,_The_East_River,_Downtown_Manhattan,_Williamsburg_Brooklyn,_420_Kent,_Brooklyn_Shipyard,_Williamsburg_Bank,_New_York_City,_USA.webm",
+   "title": "Aerial view of MTA Subway Trains on Williamsburg Bridge, The East River, Downtown Manhattan, Williamsburg Brooklyn, 420 Kent, Brooklyn Shipyard, Williamsburg Bank, New York City, USA.webm",
+   "q": "New York City borough",
+   "seg": 0
+  },
+  {
+   "file": "clip-12.mp4",
+   "credit": "FILE FOOTAGE: the Dronalist, 2022, CC BY 3.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_MTA_Subway_Trains_on_Williamsburg_Bridge,_The_East_River,_Downtown_Manhattan,_Williamsburg_Brooklyn,_420_Kent,_Brooklyn_Shipyard,_Williamsburg_Bank,_New_York_City,_USA.webm",
+   "title": "Aerial view of MTA Subway Trains on Williamsburg Bridge, The East River, Downtown Manhattan, Williamsburg Brooklyn, 420 Kent, Brooklyn Shipyard, Williamsburg Bank, New York City, USA.webm",
+   "q": "New York City borough",
+   "seg": 1
+  },
+  {
+   "file": "clip-13.mp4",
+   "credit": "FILE FOOTAGE: the Dronalist, 2022, CC BY 3.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_MTA_Subway_Trains_on_Williamsburg_Bridge,_The_East_River,_Downtown_Manhattan,_Williamsburg_Brooklyn,_420_Kent,_Brooklyn_Shipyard,_Williamsburg_Bank,_New_York_City,_USA.webm",
+   "title": "Aerial view of MTA Subway Trains on Williamsburg Bridge, The East River, Downtown Manhattan, Williamsburg Brooklyn, 420 Kent, Brooklyn Shipyard, Williamsburg Bank, New York City, USA.webm",
+   "q": "New York City borough",
+   "seg": 2
+  }
+ ],
+ "speed": 1.03
+}
