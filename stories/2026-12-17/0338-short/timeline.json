@@ -1,0 +1,950 @@
+{
+ "fps": 30,
+ "total": 42.542,
+ "width": 1080,
+ "height": 1920,
+ "style": "journalism",
+ "tone": "tragedy",
+ "backdrop": "img-0.jpg",
+ "scenes": [
+  {
+   "id": "00-headline",
+   "start": 0,
+   "voStart": 0.55,
+   "dur": 6.201,
+   "text": "A doomed Learjet plummeted over 50,000 feet per minute in a horrifying Florida crash.",
+   "src": "newscord.org",
+   "file": "/home/runner/work/news-happening-now/news-happening-now/stories/2026-12-17/0338-short/vo/scene-0.wav",
+   "sentences": [
+    {
+     "text": "A doomed Learjet plummeted over 50,000 feet per minute in a horrifying Florida crash.",
+     "start": 0.55,
+     "end": 5.981
+    }
+   ],
+   "words": [
+    {
+     "w": "A",
+     "k": "a",
+     "start": 0.55,
+     "end": 0.678
+    },
+    {
+     "w": "doomed",
+     "k": "doomed",
+     "start": 0.678,
+     "end": 1.125
+    },
+    {
+     "w": "Learjet",
+     "k": "learjet",
+     "start": 1.125,
+     "end": 1.636
+    },
+    {
+     "w": "plummeted",
+     "k": "plummeted",
+     "start": 1.636,
+     "end": 2.275
+    },
+    {
+     "w": "over",
+     "k": "over",
+     "start": 2.275,
+     "end": 2.595
+    },
+    {
+     "w": "50,000",
+     "k": "50000",
+     "start": 2.595,
+     "end": 3.042
+    },
+    {
+     "w": "feet",
+     "k": "feet",
+     "start": 3.042,
+     "end": 3.361
+    },
+    {
+     "w": "per",
+     "k": "per",
+     "start": 3.361,
+     "end": 3.617
+    },
+    {
+     "w": "minute",
+     "k": "minute",
+     "start": 3.617,
+     "end": 4.064
+    },
+    {
+     "w": "in",
+     "k": "in",
+     "start": 4.064,
+     "end": 4.256
+    },
+    {
+     "w": "a",
+     "k": "a",
+     "start": 4.256,
+     "end": 4.384
+    },
+    {
+     "w": "horrifying",
+     "k": "horrifying",
+     "start": 4.384,
+     "end": 5.086
+    },
+    {
+     "w": "Florida",
+     "k": "florida",
+     "start": 5.086,
+     "end": 5.598
+    },
+    {
+     "w": "crash.",
+     "k": "crash",
+     "start": 5.598,
+     "end": 5.981
+    }
+   ],
+   "vis": {
+    "type": "headline",
+    "kicker": "FATAL CRASH",
+    "big": "Learjet Plummets | 50,000 Feet",
+    "sub": "NTSB preliminary report",
+    "subAt": "NTSB",
+    "photo": "img-0.jpg",
+    "see": "Greenacres Florida",
+    "credit": "File photo: 12george1, CC0"
+   }
+  },
+  {
+   "id": "01-number",
+   "start": 6.201,
+   "voStart": 6.301,
+   "dur": 5.52,
+   "text": "Reports say the flight encountered severe weather and turbulence from 35,000 feet.",
+   "src": "ksl.com",
+   "file": "/home/runner/work/news-happening-now/news-happening-now/stories/2026-12-17/0338-short/vo/scene-1.wav",
+   "sentences": [
+    {
+     "text": "Reports say the flight encountered severe weather and turbulence from 35,000 feet.",
+     "start": 6.301,
+     "end": 11.501
+    }
+   ],
+   "words": [
+    {
+     "w": "Reports",
+     "k": "reports",
+     "start": 6.301,
+     "end": 6.808
+    },
+    {
+     "w": "say",
+     "k": "say",
+     "start": 6.808,
+     "end": 7.062
+    },
+    {
+     "w": "the",
+     "k": "the",
+     "start": 7.062,
+     "end": 7.316
+    },
+    {
+     "w": "flight",
+     "k": "flight",
+     "start": 7.316,
+     "end": 7.76
+    },
+    {
+     "w": "encountered",
+     "k": "encountered",
+     "start": 7.76,
+     "end": 8.521
+    },
+    {
+     "w": "severe",
+     "k": "severe",
+     "start": 8.521,
+     "end": 8.964
+    },
+    {
+     "w": "weather",
+     "k": "weather",
+     "start": 8.964,
+     "end": 9.472
+    },
+    {
+     "w": "and",
+     "k": "and",
+     "start": 9.472,
+     "end": 9.725
+    },
+    {
+     "w": "turbulence",
+     "k": "turbulence",
+     "start": 9.725,
+     "end": 10.423
+    },
+    {
+     "w": "from",
+     "k": "from",
+     "start": 10.423,
+     "end": 10.74
+    },
+    {
+     "w": "35,000",
+     "k": "35000",
+     "start": 10.74,
+     "end": 11.184
+    },
+    {
+     "w": "feet.",
+     "k": "feet",
+     "start": 11.184,
+     "end": 11.501
+    }
+   ],
+   "vis": {
+    "type": "number",
+    "title": "Altitude & Descent",
+    "items": [
+     {
+      "value": "35,000",
+      "label": "Starting altitude",
+      "at": "35,000"
+     }
+    ],
+    "bg": "clip-1.mp4",
+    "credit": "FILE FOOTAGE: Florida State Body Cam, 2023, Public domain"
+   }
+  },
+  {
+   "id": "02-quote",
+   "start": 11.721,
+   "voStart": 11.821,
+   "dur": 4.735,
+   "text": "Air traffic control warned the crew that the turn to Freeport looked pretty nasty.",
+   "src": "newscord.org",
+   "file": "/home/runner/work/news-happening-now/news-happening-now/stories/2026-12-17/0338-short/vo/scene-2.wav",
+   "sentences": [
+    {
+     "text": "Air traffic control warned the crew that the turn to Freeport looked pretty nasty.",
+     "start": 11.821,
+     "end": 16.236
+    }
+   ],
+   "words": [
+    {
+     "w": "Air",
+     "k": "air",
+     "start": 11.821,
+     "end": 12.036
+    },
+    {
+     "w": "traffic",
+     "k": "traffic",
+     "start": 12.036,
+     "end": 12.467
+    },
+    {
+     "w": "control",
+     "k": "control",
+     "start": 12.467,
+     "end": 12.898
+    },
+    {
+     "w": "warned",
+     "k": "warned",
+     "start": 12.898,
+     "end": 13.275
+    },
+    {
+     "w": "the",
+     "k": "the",
+     "start": 13.275,
+     "end": 13.49
+    },
+    {
+     "w": "crew",
+     "k": "crew",
+     "start": 13.49,
+     "end": 13.759
+    },
+    {
+     "w": "that",
+     "k": "that",
+     "start": 13.759,
+     "end": 14.029
+    },
+    {
+     "w": "the",
+     "k": "the",
+     "start": 14.029,
+     "end": 14.244
+    },
+    {
+     "w": "turn",
+     "k": "turn",
+     "start": 14.244,
+     "end": 14.513
+    },
+    {
+     "w": "to",
+     "k": "to",
+     "start": 14.513,
+     "end": 14.675
+    },
+    {
+     "w": "Freeport",
+     "k": "freeport",
+     "start": 14.675,
+     "end": 15.159
+    },
+    {
+     "w": "looked",
+     "k": "looked",
+     "start": 15.159,
+     "end": 15.536
+    },
+    {
+     "w": "pretty",
+     "k": "pretty",
+     "start": 15.536,
+     "end": 15.913
+    },
+    {
+     "w": "nasty.",
+     "k": "nasty",
+     "start": 15.913,
+     "end": 16.236
+    }
+   ],
+   "vis": {
+    "type": "quote",
+    "quote": "that turn to Freeport looks pretty nasty.",
+    "who": "Air Traffic Control",
+    "at": "Freeport",
+    "bg": "clip-2.mp4",
+    "credit": "FILE FOOTAGE: Florida State Body Cam, 2023, Public domain"
+   }
+  },
+  {
+   "id": "03-photo",
+   "start": 16.456,
+   "voStart": 16.556,
+   "dur": 5.024,
+   "text": "Co-pilot Nathalia Gadelha Filgueiras replied that they were going to look at it.",
+   "src": "pano.news",
+   "file": "/home/runner/work/news-happening-now/news-happening-now/stories/2026-12-17/0338-short/vo/scene-3.wav",
+   "sentences": [
+    {
+     "text": "Co-pilot Nathalia Gadelha Filgueiras replied that they were going to look at it.",
+     "start": 16.556,
+     "end": 21.26
+    }
+   ],
+   "words": [
+    {
+     "w": "Co-pilot",
+     "k": "copilot",
+     "start": 16.556,
+     "end": 17.085
+    },
+    {
+     "w": "Nathalia",
+     "k": "nathalia",
+     "start": 17.085,
+     "end": 17.614
+    },
+    {
+     "w": "Gadelha",
+     "k": "gadelha",
+     "start": 17.614,
+     "end": 18.085
+    },
+    {
+     "w": "Filgueiras",
+     "k": "filgueiras",
+     "start": 18.085,
+     "end": 18.732
+    },
+    {
+     "w": "replied",
+     "k": "replied",
+     "start": 18.732,
+     "end": 19.202
+    },
+    {
+     "w": "that",
+     "k": "that",
+     "start": 19.202,
+     "end": 19.496
+    },
+    {
+     "w": "they",
+     "k": "they",
+     "start": 19.496,
+     "end": 19.79
+    },
+    {
+     "w": "were",
+     "k": "were",
+     "start": 19.79,
+     "end": 20.084
+    },
+    {
+     "w": "going",
+     "k": "going",
+     "start": 20.084,
+     "end": 20.437
+    },
+    {
+     "w": "to",
+     "k": "to",
+     "start": 20.437,
+     "end": 20.613
+    },
+    {
+     "w": "look",
+     "k": "look",
+     "start": 20.613,
+     "end": 20.907
+    },
+    {
+     "w": "at",
+     "k": "at",
+     "start": 20.907,
+     "end": 21.084
+    },
+    {
+     "w": "it.",
+     "k": "it",
+     "start": 21.084,
+     "end": 21.26
+    }
+   ],
+   "vis": {
+    "type": "photo",
+    "photo": "clip-0.mp4",
+    "caption": "Flight crew communication",
+    "at": "replied",
+    "see": "Nathalia Gadelha Filgueiras",
+    "credit": "FILE FOOTAGE: Florida State Body Cam, 2023, Public domain"
+   }
+  },
+  {
+   "id": "04-map",
+   "start": 21.48,
+   "voStart": 21.58,
+   "dur": 5.282,
+   "text": "The aircraft broke apart midair and crashed in Greenacres, Palm Beach County, Florida.",
+   "src": "ground.news",
+   "file": "/home/runner/work/news-happening-now/news-happening-now/stories/2026-12-17/0338-short/vo/scene-4.wav",
+   "sentences": [
+    {
+     "text": "The aircraft broke apart midair and crashed in Greenacres, Palm Beach County, Florida.",
+     "start": 21.58,
+     "end": 26.542
+    }
+   ],
+   "words": [
+    {
+     "w": "The",
+     "k": "the",
+     "start": 21.58,
+     "end": 21.811
+    },
+    {
+     "w": "aircraft",
+     "k": "aircraft",
+     "start": 21.811,
+     "end": 22.33
+    },
+    {
+     "w": "broke",
+     "k": "broke",
+     "start": 22.33,
+     "end": 22.676
+    },
+    {
+     "w": "apart",
+     "k": "apart",
+     "start": 22.676,
+     "end": 23.022
+    },
+    {
+     "w": "midair",
+     "k": "midair",
+     "start": 23.022,
+     "end": 23.426
+    },
+    {
+     "w": "and",
+     "k": "and",
+     "start": 23.426,
+     "end": 23.657
+    },
+    {
+     "w": "crashed",
+     "k": "crashed",
+     "start": 23.657,
+     "end": 24.119
+    },
+    {
+     "w": "in",
+     "k": "in",
+     "start": 24.119,
+     "end": 24.292
+    },
+    {
+     "w": "Greenacres,",
+     "k": "greenacres",
+     "start": 24.292,
+     "end": 24.984
+    },
+    {
+     "w": "Palm",
+     "k": "palm",
+     "start": 24.984,
+     "end": 25.273
+    },
+    {
+     "w": "Beach",
+     "k": "beach",
+     "start": 25.273,
+     "end": 25.619
+    },
+    {
+     "w": "County,",
+     "k": "county",
+     "start": 25.619,
+     "end": 26.08
+    },
+    {
+     "w": "Florida.",
+     "k": "florida",
+     "start": 26.08,
+     "end": 26.542
+    }
+   ],
+   "vis": {
+    "type": "map",
+    "title": "Crash Location",
+    "places": [
+     {
+      "name": "United States",
+      "label": "Greenacres, Florida",
+      "at": "Greenacres"
+     }
+    ]
+   }
+  },
+  {
+   "id": "05-number",
+   "start": 26.762,
+   "voStart": 26.862,
+   "dur": 5.119,
+   "text": "Officials confirm nine people on board died, and two people on the ground were injured.",
+   "src": "newsbreak.com",
+   "file": "/home/runner/work/news-happening-now/news-happening-now/stories/2026-12-17/0338-short/vo/scene-5.wav",
+   "sentences": [
+    {
+     "text": "Officials confirm nine people on board died, and two people on the ground were injured.",
+     "start": 26.862,
+     "end": 31.661
+    }
+   ],
+   "words": [
+    {
+     "w": "Officials",
+     "k": "officials",
+     "start": 26.862,
+     "end": 27.414
+    },
+    {
+     "w": "confirm",
+     "k": "confirm",
+     "start": 27.414,
+     "end": 27.855
+    },
+    {
+     "w": "nine",
+     "k": "nine",
+     "start": 27.855,
+     "end": 28.131
+    },
+    {
+     "w": "people",
+     "k": "people",
+     "start": 28.131,
+     "end": 28.517
+    },
+    {
+     "w": "on",
+     "k": "on",
+     "start": 28.517,
+     "end": 28.682
+    },
+    {
+     "w": "board",
+     "k": "board",
+     "start": 28.682,
+     "end": 29.013
+    },
+    {
+     "w": "died,",
+     "k": "died",
+     "start": 29.013,
+     "end": 29.344
+    },
+    {
+     "w": "and",
+     "k": "and",
+     "start": 29.344,
+     "end": 29.565
+    },
+    {
+     "w": "two",
+     "k": "two",
+     "start": 29.565,
+     "end": 29.786
+    },
+    {
+     "w": "people",
+     "k": "people",
+     "start": 29.786,
+     "end": 30.172
+    },
+    {
+     "w": "on",
+     "k": "on",
+     "start": 30.172,
+     "end": 30.337
+    },
+    {
+     "w": "the",
+     "k": "the",
+     "start": 30.337,
+     "end": 30.558
+    },
+    {
+     "w": "ground",
+     "k": "ground",
+     "start": 30.558,
+     "end": 30.944
+    },
+    {
+     "w": "were",
+     "k": "were",
+     "start": 30.944,
+     "end": 31.22
+    },
+    {
+     "w": "injured.",
+     "k": "injured",
+     "start": 31.22,
+     "end": 31.661
+    }
+   ],
+   "vis": {
+    "type": "number",
+    "title": "Casualties",
+    "items": [
+     {
+      "value": "9",
+      "label": "Total fatalities",
+      "at": "nine"
+     },
+     {
+      "value": "2",
+      "label": "Injured on ground",
+      "at": "two"
+     }
+    ],
+    "bg": "clip-0.mp4",
+    "credit": "FILE FOOTAGE: Florida State Body Cam, 2023, Public domain"
+   }
+  },
+  {
+   "id": "06-outro",
+   "start": 31.881,
+   "voStart": 31.981,
+   "dur": 10.661,
+   "text": "The NTSB has not yet determined the definitive probable cause of the accident. What do you think? Tell us in the comments. Follow for news every hour.",
+   "src": "vt.co",
+   "file": "/home/runner/work/news-happening-now/news-happening-now/stories/2026-12-17/0338-short/vo/scene-6.wav",
+   "sentences": [
+    {
+     "text": "The NTSB has not yet determined the definitive probable cause of the accident.",
+     "start": 31.981,
+     "end": 37.077
+    },
+    {
+     "text": "What do you think?",
+     "start": 37.297,
+     "end": 38.167
+    },
+    {
+     "text": "Tell us in the comments.",
+     "start": 38.387,
+     "end": 39.58
+    },
+    {
+     "text": "Follow for news every hour.",
+     "start": 39.8,
+     "end": 41.442
+    }
+   ],
+   "words": [
+    {
+     "w": "The",
+     "k": "the",
+     "start": 31.981,
+     "end": 32.242
+    },
+    {
+     "w": "NTSB",
+     "k": "ntsb",
+     "start": 32.242,
+     "end": 32.569
+    },
+    {
+     "w": "has",
+     "k": "has",
+     "start": 32.569,
+     "end": 32.83
+    },
+    {
+     "w": "not",
+     "k": "not",
+     "start": 32.83,
+     "end": 33.092
+    },
+    {
+     "w": "yet",
+     "k": "yet",
+     "start": 33.092,
+     "end": 33.353
+    },
+    {
+     "w": "determined",
+     "k": "determined",
+     "start": 33.353,
+     "end": 34.072
+    },
+    {
+     "w": "the",
+     "k": "the",
+     "start": 34.072,
+     "end": 34.333
+    },
+    {
+     "w": "definitive",
+     "k": "definitive",
+     "start": 34.333,
+     "end": 35.052
+    },
+    {
+     "w": "probable",
+     "k": "probable",
+     "start": 35.052,
+     "end": 35.64
+    },
+    {
+     "w": "cause",
+     "k": "cause",
+     "start": 35.64,
+     "end": 36.032
+    },
+    {
+     "w": "of",
+     "k": "of",
+     "start": 36.032,
+     "end": 36.228
+    },
+    {
+     "w": "the",
+     "k": "the",
+     "start": 36.228,
+     "end": 36.489
+    },
+    {
+     "w": "accident.",
+     "k": "accident",
+     "start": 36.489,
+     "end": 37.077
+    },
+    {
+     "w": "What",
+     "k": "what",
+     "start": 37.297,
+     "end": 37.539
+    },
+    {
+     "w": "do",
+     "k": "do",
+     "start": 37.539,
+     "end": 37.684
+    },
+    {
+     "w": "you",
+     "k": "you",
+     "start": 37.684,
+     "end": 37.877
+    },
+    {
+     "w": "think?",
+     "k": "think",
+     "start": 37.877,
+     "end": 38.167
+    },
+    {
+     "w": "Tell",
+     "k": "tell",
+     "start": 38.387,
+     "end": 38.636
+    },
+    {
+     "w": "us",
+     "k": "us",
+     "start": 38.636,
+     "end": 38.785
+    },
+    {
+     "w": "in",
+     "k": "in",
+     "start": 38.785,
+     "end": 38.934
+    },
+    {
+     "w": "the",
+     "k": "the",
+     "start": 38.934,
+     "end": 39.133
+    },
+    {
+     "w": "comments.",
+     "k": "comments",
+     "start": 39.133,
+     "end": 39.58
+    },
+    {
+     "w": "Follow",
+     "k": "follow",
+     "start": 39.8,
+     "end": 40.226
+    },
+    {
+     "w": "for",
+     "k": "for",
+     "start": 40.226,
+     "end": 40.469
+    },
+    {
+     "w": "news",
+     "k": "news",
+     "start": 40.469,
+     "end": 40.773
+    },
+    {
+     "w": "every",
+     "k": "every",
+     "start": 40.773,
+     "end": 41.138
+    },
+    {
+     "w": "hour.",
+     "k": "hour",
+     "start": 41.138,
+     "end": 41.442
+    }
+   ],
+   "vis": {
+    "type": "outro",
+    "q": "Will the final NTSB report explain the rapid descent?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "cues": {
+  "boom": {
+   "t": 0,
+   "sfx": "boom"
+  },
+  "01-number.in": {
+   "t": 6.201,
+   "sfx": "whoosh"
+  },
+  "01-number.n0": {
+   "t": 10.74,
+   "sfx": "ticks12"
+  },
+  "01-number.n0end": {
+   "t": 11.74,
+   "sfx": "stamp"
+  },
+  "02-quote.in": {
+   "t": 11.721,
+   "sfx": "whoosh"
+  },
+  "02-quote.q": {
+   "t": 14.675,
+   "sfx": "stamp"
+  },
+  "03-photo.in": {
+   "t": 16.456,
+   "sfx": "whoosh"
+  },
+  "04-map.in": {
+   "t": 21.48,
+   "sfx": "whoosh"
+  },
+  "05-number.in": {
+   "t": 26.762,
+   "sfx": "whoosh"
+  },
+  "05-number.n0": {
+   "t": 27.855,
+   "sfx": "ticks12"
+  },
+  "05-number.n0end": {
+   "t": 28.855,
+   "sfx": "stamp"
+  },
+  "05-number.n1": {
+   "t": 29.565,
+   "sfx": "ticks12"
+  },
+  "05-number.n1end": {
+   "t": 30.565,
+   "sfx": "stamp"
+  },
+  "06-outro.in": {
+   "t": 31.881,
+   "sfx": "whoosh"
+  },
+  "06-outro.q": {
+   "t": 31.981,
+   "sfx": "stamp"
+  },
+  "06-outro.cta": {
+   "t": 39.8,
+   "sfx": "pop"
+  }
+ },
+ "sources": [
+  "ksl.com: https://www.ksl.com/article/51652603/learjet-that-plummeted-into-the-ground-in-florida-was-breaking-apart-in-midair-ntsb-reveals",
+  "newscord.org: https://newscord.org/article/learjet-pilots-flew-into-turbulence-after-storm-warnings-ntsb-report-says--Story_20261217_PrettynastyAirtraffi534da946",
+  "pano.news: https://www.pano.news/news/misc/2026/12/16/ntsb-says-florida-learjet-broke-apart-midair",
+  "vt.co: https://vt.co/news/us/ntsb-report-florida-learjet-crash-final-77-seconds-50000-feet-per-minute",
+  "ground.news: https://ground.news/article/learjet-turned-to-avoid-bad-weather-before-fatal-florida-crash-but-still-flew-into-turbulence-and-icy-conditions-report-wtop-news",
+  "newsbreak.com: https://www.newsbreak.com/abc-news-510079/5074448999545-ntsb-details-learjet-s-deadly-50-000-feet-per-minute-nosedive-in-florida"
+ ],
+ "date": "Dec 17, 2026",
+ "region": "Florida",
+ "tension": "03-photo"
+}
