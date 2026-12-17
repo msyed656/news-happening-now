@@ -1,0 +1,270 @@
+{
+ "id": "0638-short",
+ "flavor": "mystery",
+ "format": "short",
+ "style": "journalism",
+ "tone": "tragedy",
+ "comp": "studio",
+ "voice": "af_heart",
+ "date": "Dec 17, 2026",
+ "region": "Washington D.C.",
+ "title": "Trump Vetoes Epstein Files Transparency Act II #shorts",
+ "story": "Trump vetoes second Epstein transparency bill",
+ "sources": [
+  "whitehouse.gov: https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-185-vetoed/",
+  "cbsnews.com: https://www.cbsnews.com/news/trump-vetoes-epstein-bill-ahead-of-midnight-deadline/",
+  "wusa9.com: https://www.wusa9.com/article/news/nation-world/new-epstein-files-bill/507-15ec8444-e188-474c-9d1c-a89f5ff6bd18",
+  "19thnews.org: https://19thnews.org/2026/12/trump-vetoes-new-epstein-bill/",
+  "washingtonpost.com: https://www.washingtonpost.com/politics/2026/12/16/trump-vetoes-epstein-files-disclosure-bill/",
+  "house.gov: https://oversightdemocrats.house.gov/news/press-releases/ranking-member-robert-garcia-statement-after-president-trump-vetoes-epstein-files-transparency-act-ii"
+ ],
+ "image_queries": [
+  "White House Washington DC",
+  "US Capitol building"
+ ],
+ "footage_queries": [
+  "US Capitol building",
+  "White House Washington DC",
+  "US House of Representatives chamber",
+  "Donald Trump",
+  "Thomas Massie",
+  "Mike Johnson",
+  "Department of Justice Washington DC",
+  "US Senate chamber",
+  "Washington D.C. streets",
+  "US Capitol dome"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "President Donald Trump vetoed a second Epstein transparency bill just minutes before a midnight deadline.",
+   "src": "whitehouse.gov",
+   "vis": {
+    "type": "headline",
+    "kicker": "EPSTEIN BILL",
+    "big": "Trump Vetoes | Transparency Act",
+    "sub": "Vetoed late Wednesday night",
+    "subAt": "vetoed",
+    "photo": "img-0.jpg",
+    "see": "Donald Trump",
+    "credit": "File photo: Ad Meskens, CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "01-number",
+   "text": "The House passed the bill by four hundred nineteen to four, and the Senate approved it unanimously earlier in December.",
+   "src": "cbsnews.com",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-1.mp4",
+    "caption": "Vote Margins",
+    "credit": "FILE FOOTAGE: The White House, 2025, Public domain"
+   }
+  },
+  {
+   "id": "02-quote",
+   "text": "President Trump stated in his official message that the legislation would not increase true transparency and would harm victims.",
+   "src": "whitehouse.gov",
+   "vis": {
+    "type": "quote",
+    "quote": "H.R. 185 would not result in additional public transparency.",
+    "who": "Donald Trump, President",
+    "at": "stated",
+    "bg": "clip-1.mp4",
+    "credit": "FILE FOOTAGE: The White House, 2025, Public domain"
+   }
+  },
+  {
+   "id": "03-headline",
+   "text": "Representative Thomas Massie called the move the worst possible thing for the Republican Party.",
+   "src": "wusa9.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "GOP FALLOUT",
+    "big": "Worst Possible | Thing For Party",
+    "sub": "Massie responds to veto",
+    "subAt": "Massie",
+    "photo": "clip-2.mp4",
+    "see": "Thomas Massie",
+    "credit": "FILE FOOTAGE: The White House, 2025, Public domain"
+   }
+  },
+  {
+   "id": "04-headline",
+   "text": "Lawmakers in both parties have signaled intentions to schedule and pursue a veto override vote.",
+   "src": "19thnews.org",
+   "vis": {
+    "type": "headline",
+    "kicker": "NEXT STEPS",
+    "big": "Override Vote | Planned By Congress",
+    "sub": "Requires two-thirds majority",
+    "subAt": "parties",
+    "photo": "clip-3.mp4",
+    "see": "US Capitol building",
+    "credit": "FILE FOOTAGE: The White House, 2025, Public domain"
+   }
+  },
+  {
+   "id": "05-outro",
+   "text": "Will Congress successfully override this presidential veto? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "Will Congress override this veto?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Ad Meskens, CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:South_facade_of_the_White_House,_Washington_DC,_as_seen_from_the_Washington_Monument.jpg",
+   "title": "South facade of the White House, Washington DC, as seen from the Washington Monument.jpg",
+   "q": "White House Washington DC"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: G. Edward Johnson, 2025, CC BY 4.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:2025-12-17_White_House_ballroom_construction_Washington_DC_11-23-28_1.webm",
+   "title": "2025-12-17 White House ballroom construction Washington DC 11-23-28 1.webm",
+   "q": "White House Washington DC",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: The White House, 2025, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Donald_Trump_signs_executive_orders_on_January_30,_2025.webm",
+   "title": "Donald Trump signs executive orders on January 30, 2025.webm",
+   "q": "Donald Trump",
+   "seg": 0
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "FILE FOOTAGE: The White House, 2025, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Donald_Trump_signs_executive_orders_on_January_30,_2025.webm",
+   "title": "Donald Trump signs executive orders on January 30, 2025.webm",
+   "q": "Donald Trump",
+   "seg": 1
+  },
+  {
+   "file": "clip-3.mp4",
+   "credit": "FILE FOOTAGE: The White House, 2025, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Donald_Trump_signs_executive_orders_on_January_30,_2025.webm",
+   "title": "Donald Trump signs executive orders on January 30, 2025.webm",
+   "q": "Donald Trump",
+   "seg": 2
+  },
+  {
+   "file": "clip-4.mp4",
+   "credit": "FILE FOOTAGE: C-SPAN, Take, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Rep._Mike_Johnson_(R-LA)_Takes_Oath.webm",
+   "title": "Rep. Mike Johnson (R-LA) Takes Oath.webm",
+   "q": "Mike Johnson",
+   "seg": 0
+  },
+  {
+   "file": "clip-5.mp4",
+   "credit": "FILE FOOTAGE: C-SPAN, Take, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Rep._Mike_Johnson_(R-LA)_Takes_Oath.webm",
+   "title": "Rep. Mike Johnson (R-LA) Takes Oath.webm",
+   "q": "Mike Johnson",
+   "seg": 1
+  },
+  {
+   "file": "clip-6.mp4",
+   "credit": "FILE FOOTAGE: C-SPAN, Take, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Rep._Mike_Johnson_(R-LA)_Takes_Oath.webm",
+   "title": "Rep. Mike Johnson (R-LA) Takes Oath.webm",
+   "q": "Mike Johnson",
+   "seg": 2
+  },
+  {
+   "file": "clip-7.mp4",
+   "credit": "FILE FOOTAGE: Patrick Leahy, 2020, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Patrick_Leahy_-_William_Barr_And_The_Future_Of_The_Department_Of_Justice.ogv",
+   "title": "Patrick Leahy - William Barr And The Future Of The Department Of Justice.ogv",
+   "q": "Department of Justice Washington DC",
+   "seg": 0
+  },
+  {
+   "file": "clip-8.mp4",
+   "credit": "FILE FOOTAGE: Patrick Leahy, 2020, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Patrick_Leahy_-_William_Barr_And_The_Future_Of_The_Department_Of_Justice.ogv",
+   "title": "Patrick Leahy - William Barr And The Future Of The Department Of Justice.ogv",
+   "q": "Department of Justice Washington DC",
+   "seg": 1
+  },
+  {
+   "file": "clip-9.mp4",
+   "credit": "FILE FOOTAGE: Patrick Leahy, 2020, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Patrick_Leahy_-_William_Barr_And_The_Future_Of_The_Department_Of_Justice.ogv",
+   "title": "Patrick Leahy - William Barr And The Future Of The Department Of Justice.ogv",
+   "q": "Department of Justice Washington DC",
+   "seg": 2
+  },
+  {
+   "file": "clip-10.mp4",
+   "credit": "FILE FOOTAGE: U.S. Capitol, 2013, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:United_States_Capitol_Dome_Restoration.webm",
+   "title": "United States Capitol Dome Restoration.webm",
+   "q": "US Capitol dome",
+   "seg": 0
+  },
+  {
+   "file": "clip-11.mp4",
+   "credit": "FILE FOOTAGE: U.S. Capitol, 2013, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:United_States_Capitol_Dome_Restoration.webm",
+   "title": "United States Capitol Dome Restoration.webm",
+   "q": "US Capitol dome",
+   "seg": 1
+  },
+  {
+   "file": "clip-12.mp4",
+   "credit": "FILE FOOTAGE: U.S. Capitol, 2013, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:United_States_Capitol_Dome_Restoration.webm",
+   "title": "United States Capitol Dome Restoration.webm",
+   "q": "US Capitol dome",
+   "seg": 2
+  },
+  {
+   "file": "clip-13.mp4",
+   "credit": "FILE FOOTAGE: The Trump White House, 2025, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:2025_White_House_Easter_Egg_Roll.webm",
+   "title": "2025 White House Easter Egg Roll.webm",
+   "q": "White House Washington DC",
+   "seg": 0
+  }
+ ],
+ "speed": 1.03
+}
