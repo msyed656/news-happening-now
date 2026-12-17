@@ -3897,7 +3897,20 @@
     }
    ],
    "actions": []
+  },
+  {
+   "at": "2026-12-17T05:58:52.729Z",
+   "ok": false,
+   "problems": [
+    {
+     "what": "Hourly Short is late",
+     "detail": "last one uploaded 2.3 h ago: https://youtube.com/shorts/fpDIZuUCCvI"
+    }
+   ],
+   "actions": [
+    "restarted the hourly Short chain"
+   ]
   }
  ],
- "status": "4-hourly long-form is late"
+ "status": "Hourly Short is late"
 }
