@@ -1,0 +1,155 @@
+{
+ "id": "1738-short",
+ "flavor": "care",
+ "format": "short",
+ "style": "editorial",
+ "tone": "tragedy",
+ "comp": "studio",
+ "voice": "af_heart",
+ "date": "Dec 17, 2026",
+ "region": "Democratic Republic of Congo",
+ "title": "Ebola Outbreak Threatens Kinshasa in DRC #shorts",
+ "story": "Ebola Outbreak in Congo Threatens Major City as Nightmare Scenario Looms",
+ "sources": [
+  "google.com: https://news.google.com/?q=cnn",
+  "umn.edu: https://www.cidrap.umn.edu/ebola/ebola-dr-congo-6-months-rampant-spread-new-waves-violence",
+  "pbs.org: https://www.pbs.org/newshour/world/rare-ebola-outbreak-poses-low-risk-globally-but-worries-mount-about-its-spread-in-congo",
+  "europa.eu: https://www.ecdc.europa.eu/en/ebola-disease-multi-country-outbreak-2026",
+  "un.org: https://news.un.org/en/story/2026/12/1168991",
+  "cdc.gov: https://www.cdc.gov/ebola/situation-summary/index.html"
+ ],
+ "image_queries": [
+  "Congo River DRC",
+  "Kinshasa skyline"
+ ],
+ "footage_queries": [
+  "Democratic Republic of Congo landscape",
+  "Congo River water",
+  "Kinshasa city street",
+  "DRC medical workers",
+  "Ituri province DRC",
+  "North Kivu conflict zone",
+  "World Health Organization field worker",
+  "Congo River boat transport",
+  "Kinshasa port",
+  "DRC health clinic"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "An Ebola outbreak in the Democratic Republic of Congo is now threatening the major megacity of Kinshasa.",
+   "src": "The New York Times",
+   "vis": {
+    "type": "headline",
+    "kicker": "EBOLA THREAT",
+    "big": "Ebola Outbreak | Threatens Kinshasa",
+    "sub": "Health officials race to stop virus",
+    "subAt": "race",
+    "photo": "img-1.jpg",
+    "see": "Kinshasa skyline",
+    "credit": "File photo: EdwinAlden.1995, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "01-photo",
+   "text": "Reuters and Barron’s report that armed violence in eastern DRC is making the fight against Ebola nearly impossible.",
+   "src": "Reuters, Barron’s",
+   "vis": {
+    "type": "photo",
+    "photo": "img-0.jpg",
+    "see": "North Kivu conflict zone",
+    "caption": "Armed violence hinders response",
+    "at": "violence",
+    "credit": "File photo: EdwinAlden.1995, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "02-number",
+   "text": "The current fatality rate in the outbreak has reached 50 percent.",
+   "src": "Barron’s",
+   "vis": {
+    "type": "number",
+    "title": "Fatality Rate",
+    "items": [
+     {
+      "value": "50%",
+      "label": "fatal outbreak rate",
+      "at": "50"
+     }
+    ]
+   }
+  },
+  {
+   "id": "03-number",
+   "text": "The virus is traveling down the Congo River toward Kinshasa, a city of 17 million people.",
+   "src": "The New York Times",
+   "vis": {
+    "type": "number",
+    "title": "City Population",
+    "items": [
+     {
+      "value": "17 million",
+      "label": "people in Kinshasa",
+      "at": "17"
+     }
+    ]
+   }
+  },
+  {
+   "id": "04-photo",
+   "text": "USA Today reports that ongoing fighting and severe funding shortfalls continue to threaten the overall response.",
+   "src": "USA Today",
+   "vis": {
+    "type": "photo",
+    "photo": "img-1.jpg",
+    "see": "Democratic Republic of Congo landscape",
+    "caption": "Funding shortfalls hurt response",
+    "at": "funding",
+    "credit": "File photo: EdwinAlden.1995, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "05-headline",
+   "text": "Health officials are racing to halt transit down the Congo River to protect the capital.",
+   "src": "UN News",
+   "vis": {
+    "type": "headline",
+    "kicker": "CONTAINMENT EFFORTS",
+    "big": "Racing To Stop | River Transit",
+    "sub": "Protecting the capital",
+    "subAt": "Protecting",
+    "photo": "img-0.jpg",
+    "see": "Congo River DRC",
+    "credit": "File photo: EdwinAlden.1995, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "06-outro",
+   "text": "Can containment efforts stop the virus before it reaches Kinshasa? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "Can containment stop the virus?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: EdwinAlden.1995, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Congo_River_from_Kinshasa_in_Democratic_Republic_of_the_Congo_(DRC).jpg",
+   "title": "Congo River from Kinshasa in Democratic Republic of the Congo (DRC).jpg",
+   "q": "Congo River DRC"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: EdwinAlden.1995, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:A_view_of_Congo_River_from_Kinshasa,_Democratic_Republic_of_the_Congo_(DRC).jpg",
+   "title": "A view of Congo River from Kinshasa, Democratic Republic of the Congo (DRC).jpg",
+   "q": "Congo River DRC"
+  }
+ ],
+ "clips": [],
+ "speed": 1.03
+}
