@@ -6,7 +6,7 @@ const UA = { 'User-Agent': 'NewsHappeningNowBot/1.0 (https://github.com/msyed656
 const OK = /^(public domain|pd|cc0|cc by(-sa)? ?[1-4]\.0|cc by(-sa)?)/i;
 const strip = (s) => String(s || '').replace(/<[^>]+>/g, '').replace(/\s+/g, ' ').trim();
 async function search(q) {
-  const u = `https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=12&gsrsearch=${encodeURIComponent(q + ' filetype:bitmap')}&prop=imageinfo&iiprop=url|extmetadata|size|mime&iiurlwidth=1600`;
+  const u = `https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=30&gsrsearch=${encodeURIComponent(q + ' filetype:bitmap')}&prop=imageinfo&iiprop=url|extmetadata|size|mime&iiurlwidth=1600`;
   const j = await (await fetch(u, { headers: UA })).json();
   return Object.values(j.query?.pages || {}).sort((a, b) => a.index - b.index).map((p) => { const ii = p.imageinfo?.[0] || {}; const m = ii.extmetadata || {};
     return { title: p.title, url: ii.thumburl || ii.url, w: ii.width, h: ii.height, mime: ii.mime, lic: strip(m.LicenseShortName?.value), artist: strip(m.Artist?.value).slice(0, 60), page: ii.descriptionurl }; })
@@ -28,7 +28,7 @@ async function searchVideo(q) {
     // smallest derivative that is still >= 720 high (or the original), so a runner downloads megabytes, not gigabytes
     const der = (v.derivatives || []).filter((d) => /webm/.test(d.type) && d.height >= 480).sort((a, b) => a.height - b.height);
     return { title: p.title, url: (der.find((d) => d.height >= 720) || der[der.length - 1] || {}).src || v.url, w: v.width, h: v.height, dur: +v.duration || 0,
-      lic: strip(m.LicenseShortName?.value), artist: strip(m.Artist?.value).slice(0, 60), page: v.descriptionurl, date: strip(m.DateTimeOriginal?.value).slice(0, 10) }; })
+      lic: strip(m.LicenseShortName?.value), artist: strip(m.Artist?.value).slice(0, 60), page: v.descriptionurl, date: strip(m.DateTimeOriginal?.value).slice(0, 10), desc: strip(m.ImageDescription?.value).slice(0, 400) }; })
     .filter((x) => x.url && x.h >= 480 && x.dur >= CLIP + 2 && x.dur <= 900 && OK.test(x.lic) && !TALK.test(x.title) && !GORE.test(x.title));
 }
 // footage older than 60 days is labelled FILE FOOTAGE with its year, so a 2018 clip never reads as today's event;
@@ -37,7 +37,12 @@ const old = (d) => !d || Date.now() - Date.parse(d) > 60 * 86400e3;
 // old footage of a PLACE (skyline, aerial, street, harbour) shows no event, so it may stand in after the hook, labelled
 // FILE FOOTAGE with its year (15 Dec: a 2017 Minneapolis drone video sat unused while the Short showed stills)
 const PLACE = /\b(skyline|aerial|drone|downtown|city ?scape|cityscape|panorama|timelapse|time-lapse|street|streets|avenue|river|harbou?r|port|bridge|square|view of|walking tour|walk|driving|skyscrapers?|coast|beach|mountains?|landscape|building|exterior|memorial|monument|capitol|cemetery|campus|headquarters|palace|cathedral|tower|park|parliament|embassy|airport|station)\b/i;
-const usable = (x, first) => !x.old || (!first && PLACE.test(x.title));
+// operator 17 Dec: "if video is there use video, if not use an image". Old footage already checked as showing this
+// story (DVIDS, AI-verified: x.rel) may fill any scene after the hook, labelled FILE FOOTAGE, before a photo is used
+// or a clip repeats. Old clips from a general search still never fill (12 Dec police-chase rule).
+const usable = (x, first) => !x.old || (!first && x.rel);
+// unused current footage first, then unused older footage this scene may show
+const freshest = (list, ok) => list.find((x) => ok(x) && !x.old) || list.find(ok);
 const clips = []; const usedV = new Set(); const got = []; const used = new Set();
 const LONG = spec.format === 'long'; const MAXCLIPS = LONG ? 48 : 14;
 // a Short shows several different moments of one find (operator 15 Dec: "more videos related to the topic than images")
@@ -86,11 +91,13 @@ async function searchYouTube(q) {
 // and keywords like every other source.
 const DVK = (process.env.DVIDS_API_KEY || '').trim();
 const DVNO = /copyright|copyrighted|courtesy of|used with permission|all rights reserved|restricted|not for release|licensed/i;
-async function relevant(items) {
+async function relevant(items, subj) {
   const K = process.env.GEMINI_API_KEY; if (!items.length) return new Set(); if (!K) return new Set();
-  try { const r = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${process.env.GEMINI_MODEL || 'gemini-3.5-flash-lite'}:generateContent`, { method: 'POST', headers: { 'Content-Type': 'application/json', 'x-goog-api-key': K }, body: JSON.stringify({ contents: [{ role: 'user', parts: [{ text: `NEWS STORY: ${spec.title}\n${String(spec.story || '').slice(0, 600)}\n\nFOOTAGE CLIPS:\n${items.map((t, i) => `${i}. ${t}`).join('\n')}\n\nWhich clips directly show this story's own people, place, objects or event, so a viewer would see them as relevant? Not merely the same city, base or agency doing something unrelated. Return ONLY JSON: {"keep":[indices]}` }] }], generationConfig: { responseMimeType: 'application/json', temperature: 0 } }) });
-    const j = await r.json(); return new Set(JSON.parse((j.candidates?.[0]?.content?.parts || []).map((p) => p.text || '').join('').replace(/^```(json)?|```$/gm, '')).keep || []);
-  } catch { return new Set(); } // no answer -> no DVIDS clip (never guess relevance)
+  // gemini-3.5-flash judges this right where flash-lite passed a state-legislature clip for the US House (17 Dec)
+  for (const model of ['gemini-3.5-flash', process.env.GEMINI_MODEL || 'gemini-3.5-flash-lite']) try { const r = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent`, { method: 'POST', headers: { 'Content-Type': 'application/json', 'x-goog-api-key': K }, body: JSON.stringify({ contents: [{ role: 'user', parts: [{ text: `NEWS STORY: ${spec.title}\n${String(spec.story || '').slice(0, 600)}\n\nFOOTAGE CLIPS:\n${items.map((t, i) => `${i}. ${t}`).join('\n')}\n\nAct as a strict TV news editor. Which clips would you actually cut into a report on THIS story? YES for clips of its own people, its own event, or the very thing it is about; also YES for older file footage of the same place or the same kind of event (tankers or naval forces in the same strait, earlier strike damage in the same city, the same leader at another event), because it is labelled FILE FOOTAGE. NO for the same city, building, base or agency at an unrelated event (a ceremony, flyover, sports, morale visit, retirement, construction), for a different place or institution with a similar name, and when unsure. ${subj ? `Each clip is meant to show \"${subj}\" exactly as it appears in THIS story: YES only if it clearly shows that same person, place or institution (an earlier event of the same person is fine); NO for a different person, a state legislature, another country or any institution that only shares a similar name. ` : ''}Return ONLY JSON: {"keep":[indices]}` }] }], generationConfig: { responseMimeType: 'application/json', temperature: 0 } }) });
+    const j = await r.json(); if (!r.ok) { console.log(`relevance ${model}: HTTP ${r.status}`); continue; } return new Set(JSON.parse((j.candidates?.[0]?.content?.parts || []).map((p) => p.text || '').join('').replace(/^```(json)?|```$/gm, '')).keep || []);
+  } catch (e) { console.log(`relevance ${model}: ${e.message}`); }
+  return new Set(); // no answer -> the clip is not used (never guess relevance)
 }
 async function searchDVIDS(q) {
   if (!DVK) return [];
@@ -111,7 +118,7 @@ async function searchDVIDS(q) {
   } catch (e) { console.log(`dvids search failed for "${q}": ${e.message}`); return []; }
 }
 // the file title must contain every key word searched for, so a search for one person never returns another
-async function getClip(q) {
+async function getClip(q, subj = false) {
   if (clips.length >= MAXCLIPS) return null; const keys = keysOf(q); if (!keys.length) return null;
   const match = (x) => !usedV.has(x.title) && keys.every((k) => x.title.toLowerCase().includes(k)) && fits(x.title);
   // MORE ON-TOPIC FOOTAGE (operator 17 Dec: "more relevant videos ... if they are related to the topic"): when no title
@@ -122,6 +129,9 @@ async function getClip(q) {
   try { const found = await searchVideo(q); let r = found.find(match); if (!r) r = (await searchYouTube(q)).find(match);
     const dv = r ? [] : await searchDVIDS(q); if (!r) r = dv.find((x) => !usedV.has(x.title) && fits(x.title)) || found.find(near); // DVIDS clips are already AI-checked for relevance
     if (!r) { console.log(`no free footage for "${q}"`); return null; }
+    // older Commons/YouTube footage may fill scenes only once the same strict editor check says it shows this story
+    if (!r.dv && old(r.date)) r.relOK = (await relevant([`${r.title.replace(/^File:/, '').replace(/\.\w+$/, '')}${r.desc ? `: ${r.desc}` : ''}`], subj ? q : null)).has(0);
+    if (r.relOK !== undefined) console.log(`relevance ${r.relOK ? "YES" : "NO "} (old) ${r.title}`);
     usedV.add(r.title); const n0 = clips.length, raw = `${D}/.raw-${n0}${r.yt || r.dv ? '.mp4' : '.webm'}`;
     if (r.yt) execFileSync('yt-dlp', ['-q', '--no-warnings', '--js-runtimes', 'node', '-f', 'bv*[height<=720][ext=mp4]/bv*[height<=720]/b[height<=720]/b', '--download-sections', `*0-${Math.min(r.dur, 240)}`, '--force-keyframes-at-cuts', '-o', raw, r.page], { stdio: 'ignore', timeout: 300000 });
     else fs.writeFileSync(raw, Buffer.from(await (await fetch(r.url, { headers: UA })).arrayBuffer()));
@@ -134,7 +144,7 @@ async function getClip(q) {
       const file = `clip-${clips.length}.mp4`;
       try { execFileSync('ffmpeg', ['-y', '-loglevel', 'error', '-ss', ss, '-i', raw, '-t', String(CLIP), '-an', '-vf', 'crop=iw:trunc(ih*0.63/2)*2:0:0,scale=1080:-2,fps=30', '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '20', '-pix_fmt', 'yuv420p', `${D}/${file}`]); }
       catch { continue; }
-      const g = { file, credit: `${old(r.date) ? 'FILE FOOTAGE' : 'Footage'}: ${r.artist || 'Wikimedia Commons'}${r.date ? `, ${r.date.slice(0, 4)}` : ''}, ${r.lic}`, old: old(r.date), page: r.page, title: r.title.replace(/^File:/, ''), q, seg: s };
+      const g = { file, credit: `${old(r.date) ? 'FILE FOOTAGE' : 'Footage'}: ${r.artist || 'Wikimedia Commons'}${r.date ? `, ${r.date.slice(0, 4)}` : ''}, ${r.lic}`, old: old(r.date), rel: !!(r.dv || r.relOK), page: r.page, title: r.title.replace(/^File:/, ''), q, seg: s };
       clips.push(g); first ||= g; console.log(file, r.lic, r.title, `@${ss}s`);
     }
     fs.rmSync(raw, { force: true }); return first;
@@ -147,7 +157,10 @@ async function getPhoto(q) {
     const g = { file, credit: `File photo: ${r.artist || 'Wikimedia Commons'}, ${r.lic}`, page: r.page, title: r.title.replace(/^File:/, ''), q }; got.push(g); console.log(file, r.lic, r.title); return g;
   } catch (e) { console.log(`image search failed for "${q}": ${e.message}`); return null; }
 }
-const taken = new Set(); const set = (v, g) => { v.photo = g.file; v.credit = g.credit; taken.add(g.file); };
+const taken = new Set(); const set = (v, g) => { v.photo = g.file; v.credit = g.credit; taken.add(g.file); if (/\.mp4$/.test(g.file)) use(g.file); };
+// a clip plays at most twice in one video (17 Dec test: one strike clip filled four scenes)
+const uses = new Map(); const reuse = (list, j) => { const ok = list.filter((x) => (uses.get(x.file) || 0) < 2); return ok.length ? ok[j % ok.length] : null; };
+const use = (f) => uses.set(f, (uses.get(f) || 0) + 1);
 // 1) operator 11 Dec: "show images or video of the person or thing you are talking about". A scene that names its
 // subject ("see") gets that subject: footage of it first, else a photo of it. One subject keeps one picture across
 // scenes only after its other finds are used up, so a person named in five scenes is shown five ways where possible.
@@ -158,8 +171,9 @@ for (const sc of spec.scenes) { const v = sc.vis || {}; if (v.photo !== 'auto' |
   // photo again -> old footage, labelled FILE FOOTAGE and never on the hook. A person's 2018 state visit is a worse
   // picture of them than their portrait (Netanyahu-Duterte clip, 11 Dec).
   let g = have.find((x) => !taken.has(x.file) && usable(x, first));
-  if (!g && have.length < 4) { const c = await getClip(q); if (c) have.push(c); if (c && usable(c, first)) g = c; else { g = await getPhoto(q); if (g) have.push(g); } }
-  g ||= have.find((x) => !x.old) || (!first && have.find((x) => !taken.has(x.file))) || (!first && have[0]);
+  if (!g && have.length < 4) { const c = await getClip(q, true); if (c) have.push(c); if (c && usable(c, first)) g = c; else { g = await getPhoto(q); if (g) have.push(g); } }
+  const fine = (x) => !/\.mp4$/.test(x.file) || !x.old || x.rel; // an unchecked old clip is never shown
+  g ||= have.find((x) => !x.old) || (!first && have.find((x) => !taken.has(x.file) && fine(x))) || (!first && have.find(fine));
   if (g) set(v, g); }
 // 2) the story-wide pool fills the rest: footage first (a clip is shown once), then photos
 for (const q of [...(spec.footage_queries || []), ...(spec.image_queries || [])].slice(0, LONG ? 28 : 13)) { if (clips.length >= MAXCLIPS) break; await getClip(q); }
@@ -169,19 +183,19 @@ for (const sc of spec.scenes) { const v = sc.vis || {}; if (v.photo !== 'auto') 
   const first = sc === spec.scenes[0];
   // old footage from a GENERAL search is never filler: a "Wisconsin police car" search gave a 2025 police chase for a
   // 2026 mosque shooting (12 Dec). Old clips appear only as their named subject (step 1); the pool uses current footage.
-  const g = clips.find((x) => !taken.has(x.file) && usable(x, first)) || got.find((x) => !taken.has(x.file)) || got[k++ % Math.max(1, got.length)];
+  const g = freshest(clips, (x) => !taken.has(x.file) && usable(x, first)) || got.find((x) => !taken.has(x.file)) || got[k++ % Math.max(1, got.length)];
   if (g) set(v, g); else delete v.photo; }
 // VIDEO OVER PHOTOS (operator 15 Dec): a scene still on a photo takes an unused clip of the SAME subject, or current
 // footage of the story; old place footage only replaces a photo that is itself a place picture (not a person).
 for (const sc of spec.scenes) { const v = sc.vis || {}; if (!v.photo || /\.mp4$/.test(v.photo)) continue;
   const first = sc === spec.scenes[0]; const same = (x) => v.see && x.q === String(v.see).trim();
   const ph = got.find((x) => x.file === v.photo); const placePic = ph && PLACE.test(ph.title);
-  const g = clips.find((x) => !taken.has(x.file) && (!first || !x.old) && same(x)) || clips.find((x) => !taken.has(x.file) && !x.old) || (placePic && clips.find((x) => !taken.has(x.file) && usable(x, first)));
+  const g = clips.find((x) => !taken.has(x.file) && (!x.old || (!first && x.rel)) && same(x)) || clips.find((x) => !taken.has(x.file) && !x.old) || clips.find((x) => !taken.has(x.file) && !first && x.rel) || (placePic && clips.find((x) => !taken.has(x.file) && usable(x, first)));
   if (g) set(v, g); }
 // LONG: list / versus scenes have no picture of their own, so the story's footage plays behind them
 if (LONG) { const cur = clips.filter((x) => usable(x, false)); let j = 0;
   for (const sc of spec.scenes) { const v = sc.vis || {}; if (!['list', 'versus'].includes(v.type) || v.photo || sc === spec.scenes[0]) continue;
-    const g = cur.find((x) => !taken.has(x.file)) || cur[j++ % Math.max(1, cur.length)]; if (g) { v.bg = g.file; taken.add(g.file); v.credit = g.credit; } } }
+    const g = freshest(cur, (x) => !taken.has(x.file)) || reuse(cur, j++); if (g) { v.bg = g.file; taken.add(g.file); use(g.file); v.credit = g.credit; } } }
 // Shorts: number / quote / list / versus scenes hide their side picture in portrait, so they get the story's
 // footage playing BEHIND the graphic instead (vis.bg), unused clips first. Maps and the outro stay clean.
 if (!LONG) { const cur = clips.filter((x) => usable(x, false)); let j = 0;
@@ -189,6 +203,6 @@ if (!LONG) { const cur = clips.filter((x) => usable(x, false)); let j = 0;
     if (['headline', 'photo'].includes(v.type) && v.photo) continue;
     if (v.photo && /\.mp4$/.test(v.photo)) { v.bg = v.photo; continue; }
     const pool = sc === spec.scenes[0] ? cur.filter((x) => !x.old) : cur;
-    const g = pool.find((x) => !taken.has(x.file)) || pool[j++ % Math.max(1, pool.length)];
-    if (g) { v.bg = g.file; taken.add(g.file); v.credit = g.credit; } } }
+    const g = freshest(pool, (x) => !taken.has(x.file)) || reuse(pool, j++);
+    if (g) { v.bg = g.file; taken.add(g.file); use(g.file); v.credit = g.credit; } } }
 spec.photos = got; spec.clips = clips; fs.writeFileSync(`${D}/spec.json`, JSON.stringify(spec, null, 1));
