@@ -3148,7 +3148,47 @@
    "actions": [
     "restarted the hourly Short chain"
    ]
+  },
+  {
+   "at": "2026-12-17T00:12:03.424Z",
+   "ok": false,
+   "problems": [
+    {
+     "what": "Hourly Short is late",
+     "detail": "last one uploaded 8.5 h ago: https://youtube.com/shorts/fUf792rDPwc"
+    },
+    {
+     "what": "4-hourly long-form is late",
+     "detail": "last one uploaded 7.4 h ago: https://youtube.com/shorts/MmNRIDlVgpE"
+    },
+    {
+     "what": "Run 49933309603 failed",
+     "detail": "Azure voice failed: check AZURE_SPEECH_KEY / region, or the free monthly limit.",
+     "fix": "human",
+     "log": "make\tMake the video\t2026-12-17T00:11:26.1743963Z if (spec.pronunciation_hold?.length) throw new Error(`pronunciation still wrong for: ${spec.pronunciation_hold.join(', ')} (add a respelling to kit/qa/news-terms.tsv); not uploaded`);\nmake\tMake the video\t2026-12-17T00:11:26.1746000Z Error: pronunciation still wrong for: Guterres (add a respelling to kit/qa/news-terms.tsv); not uploaded\nmake\tMake the video\t2026-12-17T00:11:26.1796955Z UPLOAD FAILED: \nmake\tMake the video\t2026-12-17T00:11:26.2205780Z ##[error]Process completed with exit code 1."
+    },
+    {
+     "what": "Run 49928066701 failed",
+     "detail": "YouTube login no longer works: the refresh token or client secret changed. Re-authorize and update the YT_* secrets.",
+     "fix": "human",
+     "log": "make\tMake the video\t2026-12-16T23:42:59.3747971Z if (!tok.access_token) throw new Error('YouTube auth failed: ' + (tok.error || 'no token'));\nmake\tMake the video\t2026-12-16T23:42:59.3749729Z Error: YouTube auth failed: invalid_grant\nmake\tMake the video\t2026-12-16T23:42:59.4062475Z UPLOAD FAILED: \nmake\tMake the video\t2026-12-16T23:42:59.4325283Z ##[error]Process completed with exit code 1."
+    },
+    {
+     "what": "Run 49922642723 failed",
+     "detail": "The script did not pass the format gate.",
+     "fix": "retry",
+     "log": "make\tUNKNOWN STEP\t2026-12-16T23:07:55.9637142Z (node:3551) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.\nmake\tUNKNOWN STEP\t2026-12-16T23:08:20.7459593Z if (long ? spoken < 1100 : spoken < 80 || spoken > 160) throw new Error(`bad length ${spoken} words`);\nmake\tUNKNOWN STEP\t2026-12-16T23:08:20.7460658Z Error: bad length 168 words\nmake\tUNKNOWN STEP\t2026-12-16T23:08:20.7543202Z ##[error]Process completed with exit code 1.\nmake\tUNKNOWN STEP\t2026-12-16T23:08:21.0592013Z ^[[36;1mgit commit -qm \"story: $(cat .last-story 2>/dev/null || echo failed run)\"^[[0m\nmake\tUNKNOWN STEP\t2026-12-16T23:08:21.0593267Z ^[[36;1m# several runs can finish together: retry, and on a clash keep this run's records (never fails the run)^[[0m"
+    },
+    {
+     "what": "YouTube login check failed",
+     "detail": "invalid_grant: re-authorize the channel and update YT_REFRESH_TOKEN",
+     "fix": "human"
+    }
+   ],
+   "actions": [
+    "restarted the hourly Short chain"
+   ]
   }
  ],
- "status": "Hourly Short is late; 4-hourly long-form is late; Run 49928066701 failed; Run 49922642723 failed; Run 49916858340 failed; YouTube login check failed"
+ "status": "Hourly Short is late; 4-hourly long-form is late; Run 49933309603 failed; Run 49928066701 failed; Run 49922642723 failed; YouTube login check failed"
 }
