@@ -3264,6 +3264,44 @@
     }
    ],
    "actions": []
+  },
+  {
+   "at": "2026-12-17T00:45:57.097Z",
+   "ok": false,
+   "problems": [
+    {
+     "what": "Hourly Short is late",
+     "detail": "last one uploaded 9.1 h ago: https://youtube.com/shorts/fUf792rDPwc"
+    },
+    {
+     "what": "4-hourly long-form is late",
+     "detail": "last one uploaded 8.0 h ago: https://youtube.com/shorts/MmNRIDlVgpE"
+    },
+    {
+     "what": "Run 49938166821 failed",
+     "detail": "YouTube login no longer works: the refresh token or client secret changed. Re-authorize and update the YT_* secrets.",
+     "fix": "human",
+     "log": "make\tMake the video\t2026-12-17T00:38:32.2779307Z ERROR: [youtube] 4qV0XYl4k4g: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies\nmake\tMake the video\t2026-12-17T00:38:33.2145587Z ERROR: [youtube] xDX7FLe2e9o: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies\nmake\tMake the video\t2026-12-17T00:42:45.6142563Z if (!tok.access_token) throw new Error('YouTube auth failed: ' + (tok.error || 'no token'));\nmake\tMake the video\t2026-12-17T00:42:45.6143393Z Error: YouTube auth failed: invalid_grant\nmake\tMake the video\t2026-12-17T00:42:45.6585434Z UPLOAD FAILED: \nmake\tMake the video\t2026-12-17T00:42:45.6997444Z ##[error]Process completed with exit code 1."
+    },
+    {
+     "what": "Run 49933309603 failed",
+     "detail": "Azure voice failed: check AZURE_SPEECH_KEY / region, or the free monthly limit.",
+     "fix": "human",
+     "log": "make\tMake the video\t2026-12-17T00:11:26.1743963Z if (spec.pronunciation_hold?.length) throw new Error(`pronunciation still wrong for: ${spec.pronunciation_hold.join(', ')} (add a respelling to kit/qa/news-terms.tsv); not uploaded`);\nmake\tMake the video\t2026-12-17T00:11:26.1746000Z Error: pronunciation still wrong for: Guterres (add a respelling to kit/qa/news-terms.tsv); not uploaded\nmake\tMake the video\t2026-12-17T00:11:26.1796955Z UPLOAD FAILED: \nmake\tMake the video\t2026-12-17T00:11:26.2205780Z ##[error]Process completed with exit code 1."
+    },
+    {
+     "what": "Run 49928066701 failed",
+     "detail": "YouTube login no longer works: the refresh token or client secret changed. Re-authorize and update the YT_* secrets.",
+     "fix": "human",
+     "log": "make\tUNKNOWN STEP\t2026-12-16T23:42:59.3749737Z Error: YouTube auth failed: invalid_grant\nmake\tUNKNOWN STEP\t2026-12-16T23:42:59.4062495Z UPLOAD FAILED: \nmake\tUNKNOWN STEP\t2026-12-16T23:42:59.4325303Z ##[error]Process completed with exit code 1.\nmake\tUNKNOWN STEP\t2026-12-16T23:43:00.3187369Z (node:5823) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.\nmake\tUNKNOWN STEP\t2026-12-16T23:43:02.6560030Z ^[[36;1mgit commit -qm \"story: $(cat .last-story 2>/dev/null || echo failed run)\"^[[0m\nmake\tUNKNOWN STEP\t2026-12-16T23:43:02.6560755Z ^[[36;1m# several runs can finish together: retry, and on a clash keep this run's records (never fails the run)^[[0m"
+    },
+    {
+     "what": "YouTube login check failed",
+     "detail": "invalid_grant: re-authorize the channel and update YT_REFRESH_TOKEN",
+     "fix": "human"
+    }
+   ],
+   "actions": []
   }
  ],
  "status": "Hourly Short is late; 4-hourly long-form is late; Run 49938166821 failed; Run 49933309603 failed; Run 49928066701 failed; YouTube login check failed"
