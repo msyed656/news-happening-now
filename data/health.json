@@ -3859,7 +3859,34 @@
     }
    ],
    "actions": []
+  },
+  {
+   "at": "2026-12-17T05:16:20.250Z",
+   "ok": false,
+   "problems": [
+    {
+     "what": "Hourly Short is late",
+     "detail": "last one uploaded 1.6 h ago: https://youtube.com/shorts/fpDIZuUCCvI"
+    },
+    {
+     "what": "4-hourly long-form is late",
+     "detail": "last one uploaded 12.5 h ago: https://youtube.com/shorts/MmNRIDlVgpE"
+    },
+    {
+     "what": "Run 49961461439 failed",
+     "detail": "YouTube login no longer works: the refresh token or client secret changed. Re-authorize and update the YT_* secrets.",
+     "fix": "human",
+     "log": "make\tMake the video\t2026-12-17T05:15:09.8471752Z if (!tok.access_token) throw new Error('YouTube auth failed: ' + (tok.error || 'no token'));\nmake\tMake the video\t2026-12-17T05:15:09.8473566Z Error: YouTube auth failed: invalid_grant\nmake\tMake the video\t2026-12-17T05:15:09.8965039Z UPLOAD FAILED: \nmake\tMake the video\t2026-12-17T05:15:10.0366392Z ##[error]Process completed with exit code 1."
+    },
+    {
+     "what": "Run 49960784345 failed",
+     "detail": "YouTube login no longer works: the refresh token or client secret changed. Re-authorize and update the YT_* secrets.",
+     "fix": "human",
+     "log": "make\tUNKNOWN STEP\t2026-12-17T03:10:49.9501319Z Error: YouTube auth failed: invalid_grant\nmake\tUNKNOWN STEP\t2026-12-17T03:10:49.9798068Z UPLOAD FAILED: \nmake\tUNKNOWN STEP\t2026-12-17T03:10:50.0098547Z ##[error]Process completed with exit code 1.\nmake\tUNKNOWN STEP\t2026-12-17T03:10:50.7668782Z (node:5657) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.\nmake\tUNKNOWN STEP\t2026-12-17T03:10:52.2733659Z ^[[36;1mgit commit -qm \"story: $(cat .last-story 2>/dev/null || echo failed run)\"^[[0m\nmake\tUNKNOWN STEP\t2026-12-17T03:10:52.2734226Z ^[[36;1m# several runs can finish together: retry, and on a clash keep this run's records (never fails the run)^[[0m"
+    }
+   ],
+   "actions": []
   }
  ],
- "status": "4-hourly long-form is late; Run 49960784345 failed"
+ "status": "Hourly Short is late; 4-hourly long-form is late; Run 49961461439 failed; Run 49960784345 failed"
 }
