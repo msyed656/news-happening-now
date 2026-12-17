@@ -637,21 +637,14 @@
   {
    "title": "UN chief’s farewell presser puts him on defensive over official’s antisemitism controversy",
    "topic": "",
-   "kind": "short",
-   "flavor": "news",
-   "at": "2026-12-17T00:11:26.200Z"
-  },
-  {
-   "title": "New UFO Files Reveal White House Email About Alleged Alien Recovery",
-   "topic": "ufo and alien files",
-   "kind": "short",
+   "kind": "long",
    "flavor": "mystery",
-   "at": "2026-12-17T00:42:45.678Z"
+   "at": "2026-12-17T00:44:35.906Z"
   }
  ],
- "styleIdx": 4,
- "lastStyle": "sketch",
- "voice": "brian",
+ "styleIdx": 2,
+ "lastStyle": "editorial",
+ "voice": "female",
  "log": [
   {
    "at": "2026-12-11T06:27:48.576Z",
@@ -1872,24 +1865,14 @@
    "upload_error": "' + (tok.error || 'no token'));\n                             ^\n\nError: YouTube auth failed: invalid_grant\n    at file:///home/runner/work/news-happening-now/news-happening-now/tools/upload.mjs:14:30\n    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)\n\nNode.js v24.24.0\n"
   },
   {
-   "at": "2026-12-17T00:11:26.201Z",
-   "kind": "short",
-   "flavor": "news",
-   "dir": "stories/2026-12-17/0007-short",
-   "style": "editorial",
-   "voice": "brian",
-   "youtube": null,
-   "upload_error": "/home/runner/work/news-happening-now/news-happening-now/tools/upload.mjs:9:44\n    at ModuleJob.run (node:internal/modules/esm/module_job:561:25)\n    at async node:internal/modules/esm/loader:647:26\n    at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:101:5)\n\nNode.js v24.24.0\n"
-  },
-  {
-   "at": "2026-12-17T00:42:45.678Z",
-   "kind": "short",
+   "at": "2026-12-17T00:44:35.906Z",
+   "kind": "long",
    "flavor": "mystery",
-   "dir": "stories/2026-12-17/0037-short",
-   "style": "sketch",
+   "dir": "stories/2026-12-17/0002-long",
+   "style": "editorial",
    "voice": "female",
    "youtube": null,
-   "upload_error": "' + (tok.error || 'no token'));\n                             ^\n\nError: YouTube auth failed: invalid_grant\n    at file:///home/runner/work/news-happening-now/news-happening-now/tools/upload.mjs:14:30\n    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)\n\nNode.js v24.22.3\n"
+   "upload_error": "/home/runner/work/news-happening-now/news-happening-now/tools/upload.mjs:9:44\n    at ModuleJob.run (node:internal/modules/esm/module_job:561:25)\n    at async node:internal/modules/esm/loader:647:26\n    at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:101:5)\n\nNode.js v24.22.3\n"
   }
  ]
 }
