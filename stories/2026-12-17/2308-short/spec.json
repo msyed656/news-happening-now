@@ -1,0 +1,199 @@
+{
+ "id": "2308-short",
+ "flavor": "mystery",
+ "format": "short",
+ "style": "collage",
+ "tone": "science",
+ "comp": "studio",
+ "voice": "af_heart",
+ "date": "Dec 17, 2026",
+ "region": "Netherlands",
+ "title": "Astronomers Detect Strange Radio Signal From GJ 725A #shorts",
+ "story": "Strange, unknown radio signal detected from a star close to Earth with an enormous alien world in orbit",
+ "sources": [
+  "skyatnightmagazine.com: https://www.skyatnightmagazine.com/news/gj-725a-radio-signal-detection-lofar",
+  "arxiv.org: https://arxiv.org/abs/2611.08719",
+  "iflscience.com: https://www.iflscience.com/unexpected-radio-signal-from-star-just-115-light-years-away-might-come-from-a-planet-85468",
+  "tasnimnews.ir: https://www.tasnimnews.ir/en/news/2026/12/17/3775192/unexpected-radio-signal-from-star-just-11-5-light-years-away-might-come-from-a-planet",
+  "zombipocalypse.com: https://zombipocalypse.com/a-whisper-from-11-5-light-years-away/",
+  "github.io: https://henedler.github.io/"
+ ],
+ "image_queries": [
+  "LOFAR radio telescope",
+  "Red dwarf star"
+ ],
+ "footage_queries": [
+  "LOFAR radio telescope",
+  "astronomy observatory",
+  "red dwarf star",
+  "radio telescope antenna",
+  "space astronomy"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "An unknown radio signal vanished completely just three days after astronomers detected it from a nearby star system.",
+   "src": "arxiv.org",
+   "vis": {
+    "type": "headline",
+    "kicker": "STRANGE SIGNAL",
+    "big": "Radio Signal | Vanishes in Days",
+    "sub": "Disappearance puzzles astronomers",
+    "subAt": "vanished",
+    "photo": "img-0.jpg",
+    "see": "LOFAR radio telescope",
+    "credit": "File photo: Matt Boulton from Vancouver, Canada, CC BY-SA 2.0"
+   }
+  },
+  {
+   "id": "01-photo",
+   "text": "Researchers using the LOFAR telescope captured the signal originating 11.5 light-years away at GJ 725A.",
+   "src": "iflscience.com",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-0.mp4",
+    "caption": "LOFAR telescope array",
+    "at": "LOFAR",
+    "see": "LOFAR radio telescope",
+    "credit": "FILE FOOTAGE: ESA/Hubble (M. Kornmesser), 2012, CC BY 4.0"
+   }
+  },
+  {
+   "id": "02-quote",
+   "text": "Lead researcher Henrik Edler noted that only after accounting for the star's motion did the signal land right on top of it.",
+   "src": "arxiv.org",
+   "vis": {
+    "type": "quote",
+    "quote": "Only when I accounted for the star’s motion did the signal land right on top of this extremely nearby star.",
+    "who": "Henrik Edler, ASTRON",
+    "at": "motion",
+    "photo": "img-0.jpg",
+    "see": "Henrik Edler",
+    "credit": "FILE FOOTAGE: ESA/Hubble (M. Kornmesser), 2012, CC BY 4.0",
+    "bg": "clip-0.mp4"
+   }
+  },
+  {
+   "id": "03-number",
+   "text": "The signal was detected across 42 to 50 MHz and showed a circular polarization fraction of roughly 74 percent.",
+   "src": "skyatnightmagazine.com",
+   "vis": {
+    "type": "number",
+    "title": "Signal Metrics",
+    "items": [
+     {
+      "value": "45 MHz",
+      "label": "frequency range",
+      "at": "MHz"
+     },
+     {
+      "value": "74%",
+      "label": "polarization fraction",
+      "at": "polarization"
+     }
+    ]
+   }
+  },
+  {
+   "id": "04-list",
+   "text": "Scientists have put forward three plausible scenarios for the emission, including auroral activity or a planet interaction.",
+   "src": "arxiv.org",
+   "vis": {
+    "type": "list",
+    "title": "Possible Scenarios",
+    "items": [
+     {
+      "label": "Undiscovered giant planet aurora",
+      "at": "auroral"
+     },
+     {
+      "label": "Star planet magnetic interaction",
+      "at": "interaction"
+     },
+     {
+      "label": "Stellar magnetic activity burst",
+      "at": "activity"
+     }
+    ]
+   }
+  },
+  {
+   "id": "05-headline",
+   "text": "Researchers plan to conduct ultra-low-frequency monitoring and multi-wavelength observations to distinguish between the competing scenarios.",
+   "src": "iflscience.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "FUTURE STUDY",
+    "big": "Monitoring | Star System",
+    "sub": "Observations will continue",
+    "subAt": "monitoring",
+    "photo": "img-0.jpg",
+    "see": "Radio telescope",
+    "credit": "File photo: Matt Boulton from Vancouver, Canada, CC BY-SA 2.0"
+   },
+   "say": "Researchers plan to conduct ultra-low-frequency monitoring and multiwavelength observations to distinguish between the competing scenarios."
+  },
+  {
+   "id": "06-outro",
+   "text": "Could this signal be the first sign of an undiscovered giant planet? Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "First sign of a giant planet?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Matt Boulton from Vancouver, Canada, CC BY-SA 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Ballard_Edler_Henrik.jpg",
+   "title": "Ballard Edler Henrik.jpg",
+   "q": "Henrik Edler"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: ESA/Hubble (M. Kornmesser), 2012, CC BY 4.0",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Planet_orbiting_a_red_dwarf_star_(artist%27s_impression).webm",
+   "title": "Planet orbiting a red dwarf star (artist's impression).webm",
+   "q": "red dwarf star",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: NASAgovVideo, 2015, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:2015_President_Obama_Calls_the_International_Space_Station_before_White_House_Astronomy_Night.ogv",
+   "title": "2015 President Obama Calls the International Space Station before White House Astronomy Night.ogv",
+   "q": "space astronomy",
+   "seg": 0
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "FILE FOOTAGE: NASAgovVideo, 2015, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:2015_President_Obama_Calls_the_International_Space_Station_before_White_House_Astronomy_Night.ogv",
+   "title": "2015 President Obama Calls the International Space Station before White House Astronomy Night.ogv",
+   "q": "space astronomy",
+   "seg": 1
+  },
+  {
+   "file": "clip-3.mp4",
+   "credit": "FILE FOOTAGE: NASAgovVideo, 2015, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:2015_President_Obama_Calls_the_International_Space_Station_before_White_House_Astronomy_Night.ogv",
+   "title": "2015 President Obama Calls the International Space Station before White House Astronomy Night.ogv",
+   "q": "space astronomy",
+   "seg": 2
+  }
+ ],
+ "speed": 1.03
+}
