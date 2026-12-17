@@ -684,25 +684,11 @@
    "at": "2026-12-17T03:42:28.713Z"
   },
   {
-   "title": "San Francisco educator shot dead in confrontation with off-duty CBP officer involved in previous road rage incident",
-   "topic": "",
-   "kind": "short",
-   "flavor": "care",
-   "at": "2026-12-17T04:10:45.899Z"
-  },
-  {
-   "title": "World Leaders Push Back on Trump Policies at G20 Summit",
-   "topic": "",
-   "kind": "short",
-   "flavor": "news",
-   "at": "2026-12-17T04:43:07.410Z"
-  },
-  {
    "title": "The Stanford scientist fighting for access to the government’s UFO files",
    "topic": "government ufo files",
-   "kind": "short",
+   "kind": "long",
    "flavor": "mystery",
-   "at": "2026-12-17T05:14:09.599Z"
+   "at": "2026-12-17T05:15:09.919Z"
   }
  ],
  "styleIdx": 3,
@@ -1998,34 +1984,14 @@
    "upload_error": null
   },
   {
-   "at": "2026-12-17T04:10:45.899Z",
-   "kind": "short",
-   "flavor": "care",
-   "dir": "stories/2026-12-17/0407-short",
-   "style": "editorial",
-   "voice": "brian",
-   "youtube": "https://youtube.com/shorts/hxXautE6dMM",
-   "upload_error": null
-  },
-  {
-   "at": "2026-12-17T04:43:07.410Z",
-   "kind": "short",
-   "flavor": "news",
-   "dir": "stories/2026-12-17/0437-short",
-   "style": "journalism",
-   "voice": "female",
-   "youtube": "https://youtube.com/shorts/X_tgpUkbbgQ",
-   "upload_error": null
-  },
-  {
-   "at": "2026-12-17T05:14:09.599Z",
-   "kind": "short",
+   "at": "2026-12-17T05:15:09.919Z",
+   "kind": "long",
    "flavor": "mystery",
-   "dir": "stories/2026-12-17/0508-short",
+   "dir": "stories/2026-12-17/0403-long",
    "style": "collage",
    "voice": "female",
-   "youtube": "https://youtube.com/shorts/8gzlr4Kj-l4",
-   "upload_error": null
+   "youtube": null,
+   "upload_error": "' + (tok.error || 'no token'));\n                             ^\n\nError: YouTube auth failed: invalid_grant\n    at file:///home/runner/work/news-happening-now/news-happening-now/tools/upload.mjs:14:30\n    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)\n\nNode.js v24.22.3\n"
   }
  ]
 }
