@@ -12,6 +12,7 @@ git pull -q --rebase 2>/dev/null || git pull -q 2>/dev/null || echo "could not r
 # FLAVOR by slot (operator 16 Dec): Shorts every 30 min at :07/:37 cycle news -> mystery -> care (00:07 UTC = news);
 # long-forms every 80 min from 02:42 cycle news -> mystery -> care, so the care video comes before each news one and the
 # mystery video after it. The slot is the run's start time (START_AFTER), else now rounded down to the slot.
+[ -n "${BRIEF:-}" ] && FLAVOR=${FLAVOR:-news}  # a one-off topic report is news
 if [ -z "${FLAVOR:-}" ]; then
   T=$(date -u -d "${START_AFTER:-now}" +%s 2>/dev/null || date -u +%s)
   if [ "$KIND" = long ]; then k=$(( ((T - 9720 + 2400) / 4800) % 3 )); else k=$(( ((T - 420 + 900) / 1800) % 3 )); fi
