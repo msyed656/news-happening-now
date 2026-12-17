@@ -3608,7 +3608,40 @@
    "actions": [
     "restarted the hourly Short chain"
    ]
+  },
+  {
+   "at": "2026-12-17T03:11:32.152Z",
+   "ok": false,
+   "problems": [
+    {
+     "what": "Hourly Short is late",
+     "detail": "last one uploaded 11.5 h ago: https://youtube.com/shorts/fUf792rDPwc"
+    },
+    {
+     "what": "4-hourly long-form is late",
+     "detail": "last one uploaded 10.4 h ago: https://youtube.com/shorts/MmNRIDlVgpE"
+    },
+    {
+     "what": "Run 49960784345 failed",
+     "detail": "YouTube login no longer works: the refresh token or client secret changed. Re-authorize and update the YT_* secrets.",
+     "fix": "human",
+     "log": "make\tMake the video\t2026-12-17T03:10:49.9499496Z if (!tok.access_token) throw new Error('YouTube auth failed: ' + (tok.error || 'no token'));\nmake\tMake the video\t2026-12-17T03:10:49.9501315Z Error: YouTube auth failed: invalid_grant\nmake\tMake the video\t2026-12-17T03:10:49.9798053Z UPLOAD FAILED: \nmake\tMake the video\t2026-12-17T03:10:50.0098532Z ##[error]Process completed with exit code 1."
+    },
+    {
+     "what": "Run 49956500563 failed",
+     "detail": "YouTube login no longer works: the refresh token or client secret changed. Re-authorize and update the YT_* secrets.",
+     "fix": "human",
+     "log": "make\tMake the video\t2026-12-17T02:41:23.5055729Z if (!tok.access_token) throw new Error('YouTube auth failed: ' + (tok.error || 'no token'));\nmake\tMake the video\t2026-12-17T02:41:23.5056667Z Error: YouTube auth failed: invalid_grant\nmake\tMake the video\t2026-12-17T02:41:23.5393096Z UPLOAD FAILED: \nmake\tMake the video\t2026-12-17T02:41:23.5676027Z ##[error]Process completed with exit code 1."
+    },
+    {
+     "what": "Run 49952150789 failed",
+     "detail": "YouTube login no longer works: the refresh token or client secret changed. Re-authorize and update the YT_* secrets.",
+     "fix": "human",
+     "log": "make\tMake the video\t2026-12-17T02:15:07.5378215Z if (!tok.access_token) throw new Error('YouTube auth failed: ' + (tok.error || 'no token'));\nmake\tMake the video\t2026-12-17T02:15:07.5398756Z Error: YouTube auth failed: invalid_grant\nmake\tMake the video\t2026-12-17T02:15:07.5917391Z UPLOAD FAILED: \nmake\tMake the video\t2026-12-17T02:15:07.6300454Z ##[error]Process completed with exit code 1."
+    }
+   ],
+   "actions": []
   }
  ],
- "status": "Hourly Short is late; 4-hourly long-form is late; Run 49956500563 failed; Run 49952150789 failed; Run 49947671023 failed; YouTube login check failed"
+ "status": "Hourly Short is late; 4-hourly long-form is late; Run 49960784345 failed; Run 49956500563 failed; Run 49952150789 failed"
 }
