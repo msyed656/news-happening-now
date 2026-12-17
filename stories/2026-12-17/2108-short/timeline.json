@@ -1,0 +1,886 @@
+{
+ "fps": 30,
+ "total": 45.974,
+ "width": 1080,
+ "height": 1920,
+ "style": "journalism",
+ "tone": "conflict",
+ "backdrop": "img-0.jpg",
+ "scenes": [
+  {
+   "id": "00-headline",
+   "start": 0,
+   "voStart": 0.55,
+   "dur": 6.605,
+   "text": "Philippine Vice President Sara Duterte was convicted and permanently banned from public office.",
+   "src": "pbs.org",
+   "file": "/home/runner/work/news-happening-now/news-happening-now/stories/2026-12-17/2108-short/vo/scene-0.wav",
+   "sentences": [
+    {
+     "text": "Philippine Vice President Sara Duterte was convicted and permanently banned from public office.",
+     "start": 0.55,
+     "end": 6.385
+    }
+   ],
+   "words": [
+    {
+     "w": "Philippine",
+     "k": "philippine",
+     "start": 0.55,
+     "end": 1.226
+    },
+    {
+     "w": "Vice",
+     "k": "vice",
+     "start": 1.226,
+     "end": 1.533
+    },
+    {
+     "w": "President",
+     "k": "president",
+     "start": 1.533,
+     "end": 2.147
+    },
+    {
+     "w": "Sara",
+     "k": "sara",
+     "start": 2.147,
+     "end": 2.454
+    },
+    {
+     "w": "Duterte",
+     "k": "duterte",
+     "start": 2.454,
+     "end": 2.945
+    },
+    {
+     "w": "was",
+     "k": "was",
+     "start": 2.945,
+     "end": 3.191
+    },
+    {
+     "w": "convicted",
+     "k": "convicted",
+     "start": 3.191,
+     "end": 3.805
+    },
+    {
+     "w": "and",
+     "k": "and",
+     "start": 3.805,
+     "end": 4.051
+    },
+    {
+     "w": "permanently",
+     "k": "permanently",
+     "start": 4.051,
+     "end": 4.788
+    },
+    {
+     "w": "banned",
+     "k": "banned",
+     "start": 4.788,
+     "end": 5.218
+    },
+    {
+     "w": "from",
+     "k": "from",
+     "start": 5.218,
+     "end": 5.525
+    },
+    {
+     "w": "public",
+     "k": "public",
+     "start": 5.525,
+     "end": 5.955
+    },
+    {
+     "w": "office.",
+     "k": "office",
+     "start": 5.955,
+     "end": 6.385
+    }
+   ],
+   "vis": {
+    "type": "headline",
+    "kicker": "VERDICT REACHED",
+    "big": "Sara Duterte | Convicted",
+    "sub": "Banned from office",
+    "subAt": "office",
+    "photo": "img-0.jpg",
+    "see": "Sara Duterte",
+    "credit": "File photo: George Parrilla, CC BY 2.0"
+   }
+  },
+  {
+   "id": "01-number",
+   "start": 6.605,
+   "voStart": 6.705,
+   "dur": 6.577,
+   "text": "The Senate impeachment court found her guilty of amassing over $13 million in unexplained wealth.",
+   "src": "washingtonpost.com",
+   "file": "/home/runner/work/news-happening-now/news-happening-now/stories/2026-12-17/2108-short/vo/scene-1.wav",
+   "sentences": [
+    {
+     "text": "The Senate impeachment court found her guilty of amassing over $13 million in unexplained wealth.",
+     "start": 6.705,
+     "end": 12.962
+    }
+   ],
+   "words": [
+    {
+     "w": "The",
+     "k": "the",
+     "start": 6.705,
+     "end": 6.963
+    },
+    {
+     "w": "Senate",
+     "k": "senate",
+     "start": 6.963,
+     "end": 7.415
+    },
+    {
+     "w": "impeachment",
+     "k": "impeachment",
+     "start": 7.415,
+     "end": 8.189
+    },
+    {
+     "w": "court",
+     "k": "court",
+     "start": 8.189,
+     "end": 8.576
+    },
+    {
+     "w": "found",
+     "k": "found",
+     "start": 8.576,
+     "end": 8.963
+    },
+    {
+     "w": "her",
+     "k": "her",
+     "start": 8.963,
+     "end": 9.221
+    },
+    {
+     "w": "guilty",
+     "k": "guilty",
+     "start": 9.221,
+     "end": 9.672
+    },
+    {
+     "w": "of",
+     "k": "of",
+     "start": 9.672,
+     "end": 9.866
+    },
+    {
+     "w": "amassing",
+     "k": "amassing",
+     "start": 9.866,
+     "end": 10.446
+    },
+    {
+     "w": "over",
+     "k": "over",
+     "start": 10.446,
+     "end": 10.769
+    },
+    {
+     "w": "$13",
+     "k": "13",
+     "start": 10.769,
+     "end": 11.027
+    },
+    {
+     "w": "million",
+     "k": "million",
+     "start": 11.027,
+     "end": 11.543
+    },
+    {
+     "w": "in",
+     "k": "in",
+     "start": 11.543,
+     "end": 11.736
+    },
+    {
+     "w": "unexplained",
+     "k": "unexplained",
+     "start": 11.736,
+     "end": 12.51
+    },
+    {
+     "w": "wealth.",
+     "k": "wealth",
+     "start": 12.51,
+     "end": 12.962
+    }
+   ],
+   "vis": {
+    "type": "number",
+    "title": "Unexplained Wealth",
+    "items": [
+     {
+      "value": "$13 million",
+      "label": "alleged funds",
+      "at": "million"
+     }
+    ],
+    "bg": "clip-1.mp4",
+    "credit": "FILE FOOTAGE: Philippine Government - Radio Television Malacañang, 2018, Public domain"
+   }
+  },
+  {
+   "id": "02-number",
+   "start": 13.182,
+   "voStart": 13.282,
+   "dur": 6.873,
+   "text": "Fifteen senators voted guilty, meeting the crucial two-thirds majority threshold required for conviction.",
+   "src": "sabcnews.com",
+   "file": "/home/runner/work/news-happening-now/news-happening-now/stories/2026-12-17/2108-short/vo/scene-2.wav",
+   "sentences": [
+    {
+     "text": "Fifteen senators voted guilty, meeting the crucial two-thirds majority threshold required for conviction.",
+     "start": 13.282,
+     "end": 19.835
+    }
+   ],
+   "words": [
+    {
+     "w": "Fifteen",
+     "k": "fifteen",
+     "start": 13.282,
+     "end": 13.781
+    },
+    {
+     "w": "senators",
+     "k": "senators",
+     "start": 13.781,
+     "end": 14.343
+    },
+    {
+     "w": "voted",
+     "k": "voted",
+     "start": 14.343,
+     "end": 14.717
+    },
+    {
+     "w": "guilty,",
+     "k": "guilty",
+     "start": 14.717,
+     "end": 15.217
+    },
+    {
+     "w": "meeting",
+     "k": "meeting",
+     "start": 15.217,
+     "end": 15.716
+    },
+    {
+     "w": "the",
+     "k": "the",
+     "start": 15.716,
+     "end": 15.966
+    },
+    {
+     "w": "crucial",
+     "k": "crucial",
+     "start": 15.966,
+     "end": 16.465
+    },
+    {
+     "w": "two-thirds",
+     "k": "twothirds",
+     "start": 16.465,
+     "end": 17.151
+    },
+    {
+     "w": "majority",
+     "k": "majority",
+     "start": 17.151,
+     "end": 17.713
+    },
+    {
+     "w": "threshold",
+     "k": "threshold",
+     "start": 17.713,
+     "end": 18.337
+    },
+    {
+     "w": "required",
+     "k": "required",
+     "start": 18.337,
+     "end": 18.899
+    },
+    {
+     "w": "for",
+     "k": "for",
+     "start": 18.899,
+     "end": 19.148
+    },
+    {
+     "w": "conviction.",
+     "k": "conviction",
+     "start": 19.148,
+     "end": 19.835
+    }
+   ],
+   "vis": {
+    "type": "number",
+    "title": "Senate Voting",
+    "items": [
+     {
+      "value": "15",
+      "label": "Guilty votes",
+      "at": "Fifteen"
+     }
+    ],
+    "bg": "clip-2.mp4",
+    "credit": "FILE FOOTAGE: Philippine Government - Radio Television Malacañang, 2018, Public domain"
+   }
+  },
+  {
+   "id": "03-quote",
+   "start": 20.055,
+   "voStart": 20.155,
+   "dur": 8.462,
+   "text": "President Ferdinand Marcos Jr. says, \"Our democracy is alive. Our constitution has triumphed. Our institutions have prevailed.\"",
+   "src": "diplomacyandlaw.com",
+   "file": "/home/runner/work/news-happening-now/news-happening-now/stories/2026-12-17/2108-short/vo/scene-3.wav",
+   "sentences": [
+    {
+     "text": "President Ferdinand Marcos Jr. says, \"Our democracy is alive.",
+     "start": 20.155,
+     "end": 24.404
+    },
+    {
+     "text": "Our constitution has triumphed.",
+     "start": 24.624,
+     "end": 26.367
+    },
+    {
+     "text": "Our institutions have prevailed.\"",
+     "start": 26.587,
+     "end": 28.297
+    }
+   ],
+   "words": [
+    {
+     "w": "President",
+     "k": "president",
+     "start": 20.155,
+     "end": 20.852
+    },
+    {
+     "w": "Ferdinand",
+     "k": "ferdinand",
+     "start": 20.852,
+     "end": 21.548
+    },
+    {
+     "w": "Marcos",
+     "k": "marcos",
+     "start": 21.548,
+     "end": 22.036
+    },
+    {
+     "w": "Jr.",
+     "k": "jr",
+     "start": 22.036,
+     "end": 22.314
+    },
+    {
+     "w": "says,",
+     "k": "says",
+     "start": 22.314,
+     "end": 22.732
+    },
+    {
+     "w": "\"Our",
+     "k": "our",
+     "start": 22.732,
+     "end": 23.081
+    },
+    {
+     "w": "democracy",
+     "k": "democracy",
+     "start": 23.081,
+     "end": 23.777
+    },
+    {
+     "w": "is",
+     "k": "is",
+     "start": 23.777,
+     "end": 23.986
+    },
+    {
+     "w": "alive.",
+     "k": "alive",
+     "start": 23.986,
+     "end": 24.404
+    },
+    {
+     "w": "Our",
+     "k": "our",
+     "start": 24.624,
+     "end": 24.849
+    },
+    {
+     "w": "constitution",
+     "k": "constitution",
+     "start": 24.849,
+     "end": 25.58
+    },
+    {
+     "w": "has",
+     "k": "has",
+     "start": 25.58,
+     "end": 25.805
+    },
+    {
+     "w": "triumphed.",
+     "k": "triumphed",
+     "start": 25.805,
+     "end": 26.367
+    },
+    {
+     "w": "Our",
+     "k": "our",
+     "start": 26.587,
+     "end": 26.794
+    },
+    {
+     "w": "institutions",
+     "k": "institutions",
+     "start": 26.794,
+     "end": 27.468
+    },
+    {
+     "w": "have",
+     "k": "have",
+     "start": 27.468,
+     "end": 27.727
+    },
+    {
+     "w": "prevailed.\"",
+     "k": "prevailed",
+     "start": 27.727,
+     "end": 28.297
+    }
+   ],
+   "vis": {
+    "type": "quote",
+    "quote": "Our democracy is alive. Our constitution has triumphed. Our institutions have prevailed.",
+    "who": "Ferdinand Marcos Jr., President",
+    "at": "democracy",
+    "bg": "clip-0.mp4",
+    "credit": "FILE FOOTAGE: Philippine Government - Radio Television Malacañang, 2018, Public domain"
+   }
+  },
+  {
+   "id": "04-photo",
+   "start": 28.517,
+   "voStart": 28.617,
+   "dur": 4.864,
+   "text": "Her defense argued that Duterte-Carpio \"did not betray the public trust.\"",
+   "src": "pbs.org",
+   "file": "/home/runner/work/news-happening-now/news-happening-now/stories/2026-12-17/2108-short/vo/scene-4.wav",
+   "sentences": [
+    {
+     "text": "Her defense argued that Duterte-Carpio \"did not betray the public trust.\"",
+     "start": 28.617,
+     "end": 33.161
+    }
+   ],
+   "words": [
+    {
+     "w": "Her",
+     "k": "her",
+     "start": 28.617,
+     "end": 28.866
+    },
+    {
+     "w": "defense",
+     "k": "defense",
+     "start": 28.866,
+     "end": 29.364
+    },
+    {
+     "w": "argued",
+     "k": "argued",
+     "start": 29.364,
+     "end": 29.8
+    },
+    {
+     "w": "that",
+     "k": "that",
+     "start": 29.8,
+     "end": 30.111
+    },
+    {
+     "w": "Duterte-Carpio",
+     "k": "dutertecarpio",
+     "start": 30.111,
+     "end": 31.045
+    },
+    {
+     "w": "\"did",
+     "k": "did",
+     "start": 31.045,
+     "end": 31.356
+    },
+    {
+     "w": "not",
+     "k": "not",
+     "start": 31.356,
+     "end": 31.605
+    },
+    {
+     "w": "betray",
+     "k": "betray",
+     "start": 31.605,
+     "end": 32.041
+    },
+    {
+     "w": "the",
+     "k": "the",
+     "start": 32.041,
+     "end": 32.29
+    },
+    {
+     "w": "public",
+     "k": "public",
+     "start": 32.29,
+     "end": 32.725
+    },
+    {
+     "w": "trust.\"",
+     "k": "trust",
+     "start": 32.725,
+     "end": 33.161
+    }
+   ],
+   "vis": {
+    "type": "photo",
+    "photo": "clip-0.mp4",
+    "caption": "Defense team statement",
+    "at": "defense",
+    "see": "Senate of the Philippines",
+    "credit": "FILE FOOTAGE: Philippine Government - Radio Television Malacañang, 2018, Public domain"
+   }
+  },
+  {
+   "id": "05-map",
+   "start": 33.381,
+   "voStart": 33.481,
+   "dur": 5.848,
+   "text": "President Marcos will soon nominate a replacement for the vacant vice presidency in Manila.",
+   "src": "washingtonpost.com",
+   "file": "/home/runner/work/news-happening-now/news-happening-now/stories/2026-12-17/2108-short/vo/scene-5.wav",
+   "sentences": [
+    {
+     "text": "President Marcos will soon nominate a replacement for the vacant vice presidency in Manila.",
+     "start": 33.481,
+     "end": 39.009
+    }
+   ],
+   "words": [
+    {
+     "w": "President",
+     "k": "president",
+     "start": 33.481,
+     "end": 34.088
+    },
+    {
+     "w": "Marcos",
+     "k": "marcos",
+     "start": 34.088,
+     "end": 34.514
+    },
+    {
+     "w": "will",
+     "k": "will",
+     "start": 34.514,
+     "end": 34.817
+    },
+    {
+     "w": "soon",
+     "k": "soon",
+     "start": 34.817,
+     "end": 35.121
+    },
+    {
+     "w": "nominate",
+     "k": "nominate",
+     "start": 35.121,
+     "end": 35.668
+    },
+    {
+     "w": "a",
+     "k": "a",
+     "start": 35.668,
+     "end": 35.789
+    },
+    {
+     "w": "replacement",
+     "k": "replacement",
+     "start": 35.789,
+     "end": 36.518
+    },
+    {
+     "w": "for",
+     "k": "for",
+     "start": 36.518,
+     "end": 36.761
+    },
+    {
+     "w": "the",
+     "k": "the",
+     "start": 36.761,
+     "end": 37.004
+    },
+    {
+     "w": "vacant",
+     "k": "vacant",
+     "start": 37.004,
+     "end": 37.43
+    },
+    {
+     "w": "vice",
+     "k": "vice",
+     "start": 37.43,
+     "end": 37.733
+    },
+    {
+     "w": "presidency",
+     "k": "presidency",
+     "start": 37.733,
+     "end": 38.402
+    },
+    {
+     "w": "in",
+     "k": "in",
+     "start": 38.402,
+     "end": 38.584
+    },
+    {
+     "w": "Manila.",
+     "k": "manila",
+     "start": 38.584,
+     "end": 39.009
+    }
+   ],
+   "vis": {
+    "type": "map",
+    "title": "Manila, Philippines",
+    "places": [
+     {
+      "name": "Philippines",
+      "label": "Senate Court",
+      "at": "Manila"
+     }
+    ]
+   }
+  },
+  {
+   "id": "06-outro",
+   "start": 39.229,
+   "voStart": 39.329,
+   "dur": 6.745,
+   "text": "Will this verdict change Philippine politics? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "file": "/home/runner/work/news-happening-now/news-happening-now/stories/2026-12-17/2108-short/vo/scene-6.wav",
+   "sentences": [
+    {
+     "text": "Will this verdict change Philippine politics?",
+     "start": 39.329,
+     "end": 41.599
+    },
+    {
+     "text": "Tell us in the comments.",
+     "start": 41.819,
+     "end": 43.012
+    },
+    {
+     "text": "Follow for news every hour.",
+     "start": 43.232,
+     "end": 44.874
+    }
+   ],
+   "words": [
+    {
+     "w": "Will",
+     "k": "will",
+     "start": 39.329,
+     "end": 39.581
+    },
+    {
+     "w": "this",
+     "k": "this",
+     "start": 39.581,
+     "end": 39.833
+    },
+    {
+     "w": "verdict",
+     "k": "verdict",
+     "start": 39.833,
+     "end": 40.237
+    },
+    {
+     "w": "change",
+     "k": "change",
+     "start": 40.237,
+     "end": 40.59
+    },
+    {
+     "w": "Philippine",
+     "k": "philippine",
+     "start": 40.59,
+     "end": 41.145
+    },
+    {
+     "w": "politics?",
+     "k": "politics",
+     "start": 41.145,
+     "end": 41.599
+    },
+    {
+     "w": "Tell",
+     "k": "tell",
+     "start": 41.819,
+     "end": 42.068
+    },
+    {
+     "w": "us",
+     "k": "us",
+     "start": 42.068,
+     "end": 42.217
+    },
+    {
+     "w": "in",
+     "k": "in",
+     "start": 42.217,
+     "end": 42.366
+    },
+    {
+     "w": "the",
+     "k": "the",
+     "start": 42.366,
+     "end": 42.565
+    },
+    {
+     "w": "comments.",
+     "k": "comments",
+     "start": 42.565,
+     "end": 43.012
+    },
+    {
+     "w": "Follow",
+     "k": "follow",
+     "start": 43.232,
+     "end": 43.658
+    },
+    {
+     "w": "for",
+     "k": "for",
+     "start": 43.658,
+     "end": 43.901
+    },
+    {
+     "w": "news",
+     "k": "news",
+     "start": 43.901,
+     "end": 44.205
+    },
+    {
+     "w": "every",
+     "k": "every",
+     "start": 44.205,
+     "end": 44.57
+    },
+    {
+     "w": "hour.",
+     "k": "hour",
+     "start": 44.57,
+     "end": 44.874
+    }
+   ],
+   "vis": {
+    "type": "outro",
+    "q": "Will this verdict change Philippine politics?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "cues": {
+  "boom": {
+   "t": 0,
+   "sfx": "boom"
+  },
+  "01-number.in": {
+   "t": 6.605,
+   "sfx": "whoosh"
+  },
+  "01-number.n0": {
+   "t": 11.027,
+   "sfx": "ticks12"
+  },
+  "01-number.n0end": {
+   "t": 12.027,
+   "sfx": "stamp"
+  },
+  "02-number.in": {
+   "t": 13.182,
+   "sfx": "whoosh"
+  },
+  "02-number.n0": {
+   "t": 13.282,
+   "sfx": "ticks12"
+  },
+  "02-number.n0end": {
+   "t": 14.282,
+   "sfx": "stamp"
+  },
+  "03-quote.in": {
+   "t": 20.055,
+   "sfx": "whoosh"
+  },
+  "03-quote.q": {
+   "t": 23.081,
+   "sfx": "stamp"
+  },
+  "04-photo.in": {
+   "t": 28.517,
+   "sfx": "whoosh"
+  },
+  "05-map.in": {
+   "t": 33.381,
+   "sfx": "whoosh"
+  },
+  "06-outro.in": {
+   "t": 39.229,
+   "sfx": "whoosh"
+  },
+  "06-outro.q": {
+   "t": 39.329,
+   "sfx": "stamp"
+  },
+  "06-outro.cta": {
+   "t": 43.232,
+   "sfx": "pop"
+  }
+ },
+ "sources": [
+  "pbs.org: https://www.pbs.org/newshour/world/philippine-senators-remove-vice-president-sara-duterte-from-office-over-unexplained-wealth",
+  "washingtonpost.com: https://www.washingtonpost.com/world/2026/12/17/sara-duterte-convicted-philippines-impeachment-trial/",
+  "diplomacyandlaw.com: https://www.diplomacyandlaw.com/post/sara-duterte",
+  "sabcnews.com: https://www.sabcnews.com/sabcnews/philippines-vice-president-duterte-convicted-in-impeachment-trial/"
+ ],
+ "date": "Dec 17, 2026",
+ "region": "Philippines",
+ "tension": "03-quote"
+}
