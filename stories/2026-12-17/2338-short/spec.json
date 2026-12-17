@@ -1,0 +1,220 @@
+{
+ "id": "2338-short",
+ "flavor": "care",
+ "format": "short",
+ "style": "journalism",
+ "tone": "conflict",
+ "comp": "studio",
+ "voice": "ms:en-US-BrianNeural",
+ "date": "Dec 17, 2026",
+ "region": "Washington, D.C.",
+ "title": "Lutnick Rejects Blame For Nvidia Chip Smuggling In Fiery Senate Hearing #shorts",
+ "story": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
+ "sources": [
+  "ctvnews.ca: https://www.ctvnews.ca/world/article/howard-lutnick-shifts-blame-over-nvidia-ai-chip-sales-in-combative-senate-hearing/",
+  "newscord.org: https://newscord.org/article/lutnick-blames-other-officials-for-delayed-response-to-chip-smuggling--Story_20261217_Lutnickfacescallstoq5af790c8",
+  "mediaite.com: https://www.mediaite.com/media/tv/5-most-explosive-moments-from-howard-lutnick-senate-hearing/",
+  "wsls.com: https://www.wsls.com/news/politics/2026/12/17/the-latest-commerce-secretary-lutnick-will-testify-to-a-hostile-senate-seeking-answers-on-nvidia/",
+  "trtworld.com: https://www.trtworld.com/article/36b9c6caa1b8",
+  "washingtonexaminer.com: https://www.washingtonexaminer.com/news/senate/4838486/senators-grill-lutnick-stop-short-demanding-removal/"
+ ],
+ "image_queries": [
+  "Howard Lutnick",
+  "U.S. Capitol Washington D.C."
+ ],
+ "footage_queries": [
+  "US Senate Banking Committee",
+  "Howard Lutnick",
+  "U.S. Capitol Washington D.C.",
+  "Nvidia AI chips",
+  "US Senate hearing",
+  "U.S. Commerce Department",
+  "U.S. Capitol building",
+  "Senate hearing room",
+  "Washington D.C. capitol",
+  "US Capitol dome"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "U.S. Commerce Secretary Howard Lutnick faced calls to resign during a fiery Senate hearing over smuggled Nvidia AI chips.",
+   "src": "newscord.org",
+   "vis": {
+    "type": "headline",
+    "kicker": "CHIP SMUGGLING",
+    "big": "Lutnick Faces Calls | To Quit",
+    "sub": "Senate Banking Committee hearing",
+    "subAt": "hearing",
+    "photo": "img-0.jpg",
+    "see": "Howard Lutnick",
+    "credit": "File photo: Daniel Torok, CC BY 3.0"
+   }
+  },
+  {
+   "id": "01-photo",
+   "text": "Lutnick rejected blame and pushed back against allegations that his department was lax on national security.",
+   "src": "ctvnews.ca",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-3.mp4",
+    "caption": "Lutnick testifies in Washington",
+    "at": "department",
+    "see": "U.S. Capitol Washington D.C.",
+    "credit": "Footage: Joint Task Force DC, 2026, Public domain (US government, DVIDS)"
+   }
+  },
+  {
+   "id": "02-headline",
+   "text": "Probes concern the industrial-scale diversion and smuggling of advanced Nvidia artificial intelligence chips to China via Singapore-based data center company Megaspeed.",
+   "src": "mediaite.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "CHINA DIVERSION",
+    "big": "Advanced Chips | Sent To China",
+    "sub": "Megaspeed data center probes",
+    "subAt": "Megaspeed",
+    "photo": "img-1.jpg",
+    "see": "Nvidia headquarters",
+    "credit": "File photo: Coolcaesar, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "03-quote",
+   "text": "Senator Andy Kim told Lutnick that he has zero confidence in his actions and called on him to resign.",
+   "src": "wsls.com",
+   "vis": {
+    "type": "quote",
+    "quote": "This is a disaster, an absolute failure",
+    "who": "Sen. Andy Kim",
+    "at": "actions",
+    "photo": "img-3.jpg",
+    "see": "Andy Kim politician",
+    "credit": "Footage: Joint Task Force DC, 2026, Public domain (US government, DVIDS)",
+    "bg": "clip-3.mp4"
+   }
+  },
+  {
+   "id": "04-photo",
+   "text": "Treasury Secretary Scott Bessent previously stated that the Treasury wanted to blacklist Megaspeed earlier.",
+   "src": "trtworld.com",
+   "vis": {
+    "type": "photo",
+    "photo": "img-2.jpg",
+    "caption": "Treasury and Commerce friction",
+    "at": "earlier",
+    "see": "Scott Bessent",
+    "credit": "File photo: Senator Tim Scott, Public domain"
+   }
+  },
+  {
+   "id": "05-number",
+   "text": "The Globe and Mail and Reuters report that Nvidia shares rose 11% on Thursday following the hearing.",
+   "src": "The Globe and Mail, Reuters",
+   "vis": {
+    "type": "number",
+    "title": "Nvidia Shares",
+    "items": [
+     {
+      "value": "11%",
+      "label": "Share price rise",
+      "at": "11%"
+     }
+    ]
+   }
+  },
+  {
+   "id": "06-outro",
+   "text": "Should Lutnick resign over the chip smuggling controversy? Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "Should Lutnick resign?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Daniel Torok, CC BY 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Howard_Lutnick_2025_(cropped).jpg",
+   "title": "Howard Lutnick 2025 (cropped).jpg",
+   "q": "Howard Lutnick"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: Coolcaesar, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:NVIDIA_Headquarters.jpg",
+   "title": "NVIDIA Headquarters.jpg",
+   "q": "Nvidia headquarters"
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: Senator Tim Scott, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Tim_Scott_and_Scott_Bessent.jpg",
+   "title": "Tim Scott and Scott Bessent.jpg",
+   "q": "Scott Bessent"
+  },
+  {
+   "file": "img-3.jpg",
+   "credit": "File photo: Daniel Torok, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Howard_Lutnick_2025.jpg",
+   "title": "Howard Lutnick 2025.jpg",
+   "q": "Howard Lutnick"
+  },
+  {
+   "file": "img-4.jpg",
+   "credit": "File photo: DXR, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:U.S._Capitol,_Washington,_D.C.,_West_View_20110826_1.jpg",
+   "title": "U.S. Capitol, Washington, D.C., West View 20110826 1.jpg",
+   "q": "U.S. Capitol Washington D.C."
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: Chief National Guard Bureau, 2021, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:210112-Z-DZ751-0001_B-roll_of_Army_Gen._Daniel_Hokanson_visiting_National_Guard_members_preparing_to_support_the_upcoming_inauguration,_U.S._Capitol,_Washington,_D.C.,_Jan._12,_2021.webm",
+   "title": "210112-Z-DZ751-0001 B-roll of Army Gen. Daniel Hokanson visiting National Guard members preparing to support the upcoming inauguration, U.S. Capitol, Washington, D.C., Jan. 12, 2021.webm",
+   "q": "U.S. Capitol Washington D.C.",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: Chief National Guard Bureau, 2021, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:210112-Z-DZ751-0001_B-roll_of_Army_Gen._Daniel_Hokanson_visiting_National_Guard_members_preparing_to_support_the_upcoming_inauguration,_U.S._Capitol,_Washington,_D.C.,_Jan._12,_2021.webm",
+   "title": "210112-Z-DZ751-0001 B-roll of Army Gen. Daniel Hokanson visiting National Guard members preparing to support the upcoming inauguration, U.S. Capitol, Washington, D.C., Jan. 12, 2021.webm",
+   "q": "U.S. Capitol Washington D.C.",
+   "seg": 1
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "FILE FOOTAGE: Chief National Guard Bureau, 2021, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:210112-Z-DZ751-0001_B-roll_of_Army_Gen._Daniel_Hokanson_visiting_National_Guard_members_preparing_to_support_the_upcoming_inauguration,_U.S._Capitol,_Washington,_D.C.,_Jan._12,_2021.webm",
+   "title": "210112-Z-DZ751-0001 B-roll of Army Gen. Daniel Hokanson visiting National Guard members preparing to support the upcoming inauguration, U.S. Capitol, Washington, D.C., Jan. 12, 2021.webm",
+   "q": "U.S. Capitol Washington D.C.",
+   "seg": 2
+  },
+  {
+   "file": "clip-3.mp4",
+   "credit": "Footage: Joint Task Force DC, 2026, Public domain (US government, DVIDS)",
+   "old": false,
+   "rel": true,
+   "page": "https://www.dvidshub.net/video/1031894/aerial-b-roll-us-capitol",
+   "title": "Aerial B-Roll of the U.S. Capitol",
+   "q": "Washington D.C. capitol",
+   "seg": 0
+  }
+ ],
+ "ms_voice": "en-US-BrianNeural",
+ "ms_rate": "+12%",
+ "ms_pitch": "+5Hz",
+ "ms_volume": "+8%",
+ "ms_punch": "soft"
+}
