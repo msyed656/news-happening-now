@@ -10,7 +10,7 @@ for (const f of ['pronounce-data/pronunciations.tsv', 'news-terms.tsv'])
     if (!l || l.startsWith('#')) continue; const c = l.split('\t'); if (c.length < 3) continue;
     dict.set(c[0].toLowerCase(), { word: c[0], ipa: c[1], alt: (c[3] || '').split('|').filter(Boolean), say: c[2], conf: c[8] || 'news' });
   }
-const norm = (s) => s.replace(/[\/ˈˌːˑ.\s\-ʔ]/g, '').replace(/ɚ/g, 'ɜɹ').replace(/[əɐʌᵻɪ]/g, 'ə').replace(/oʊ/g, 'o').replace(/r/g, 'ɹ').replace(/ɾ/g, 't').replace(/ɑ/g, 'a').replace(/ɔ/g, 'a');
+const norm = (s) => s.replace(/[\/ˈˌːˑ.\s\-ʔ]/g, '').replace(/r/g, 'ɹ').replace(/ɚ/g, 'ɜɹ').replace(/ɪɹ/g, 'iiɹ').replace(/[əɐʌᵻɪ]/g, 'ə').replace(/oʊ/g, 'o').replace(/r/g, 'ɹ').replace(/ɾ/g, 't').replace(/ɑ/g, 'a').replace(/ɔ/g, 'a');
 const dir = process.argv[2]; const spec = JSON.parse(fs.readFileSync(path.join(dir, 'spec.json'), 'utf8'));
 // read the word inside a carrier sentence, as the voice reads it (an isolated "AP" is read "ap")
 const say = async (w) => { const t = (await phonemize(`the ${w} said it`, 'en-us')).join(' ').trim().split(/\s+/); return t.slice(1, -2).join(' '); };

@@ -81,6 +81,35 @@ async function searchYouTube(q) {
   }
   return out.filter((x) => x.dur >= CLIP + 2 && x.dur <= 3600 && !TALK.test(x.title) && !GORE.test(x.title));
 }
+// DVIDS (17 Dec): US military / government newsroom footage, public domain as US government work. Free key
+// (DVIDS_API_KEY). Skipped when the description notes copyright, courtesy or permission material. Matched on its title
+// and keywords like every other source.
+const DVK = (process.env.DVIDS_API_KEY || '').trim();
+const DVNO = /copyright|copyrighted|courtesy of|used with permission|all rights reserved|restricted|not for release|licensed/i;
+async function relevant(items) {
+  const K = process.env.GEMINI_API_KEY; if (!items.length) return new Set(); if (!K) return new Set();
+  try { const r = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${process.env.GEMINI_MODEL || 'gemini-3.5-flash-lite'}:generateContent`, { method: 'POST', headers: { 'Content-Type': 'application/json', 'x-goog-api-key': K }, body: JSON.stringify({ contents: [{ role: 'user', parts: [{ text: `NEWS STORY: ${spec.title}\n${String(spec.story || '').slice(0, 600)}\n\nFOOTAGE CLIPS:\n${items.map((t, i) => `${i}. ${t}`).join('\n')}\n\nWhich clips directly show this story's own people, place, objects or event, so a viewer would see them as relevant? Not merely the same city, base or agency doing something unrelated. Return ONLY JSON: {"keep":[indices]}` }] }], generationConfig: { responseMimeType: 'application/json', temperature: 0 } }) });
+    const j = await r.json(); return new Set(JSON.parse((j.candidates?.[0]?.content?.parts || []).map((p) => p.text || '').join('').replace(/^```(json)?|```$/gm, '')).keep || []);
+  } catch { return new Set(); } // no answer -> no DVIDS clip (never guess relevance)
+}
+async function searchDVIDS(q) {
+  if (!DVK) return [];
+  try {
+    const j = await (await fetch(`https://api.dvidshub.net/search?api_key=${encodeURIComponent(DVK)}&q=${encodeURIComponent(q)}&type[]=video&max_results=15&sort=date`, { headers: UA })).json();
+    const out = [];
+    // raw B-roll only (features and packages carry their own story and narration), then Gemini keeps only clips that
+    // show the story's own people, place, objects or event (17 Dec test: a Marine band retirement and a base boxing
+    // feature matched "Minot Air Force Base" for a UFO-email Short)
+    const hits = (j.results || []).filter((x) => x.category === 'B-Roll' && x.duration >= CLIP + 2 && x.duration <= 1800 && !TALK.test(x.title) && !GORE.test(x.title)).slice(0, 8);
+    const keep = await relevant(hits.map((x) => `${x.title}: ${String(x.short_description || '').slice(0, 300)}`));
+    for (const h of hits.filter((_, i) => keep.has(i))) {
+      const a = (await (await fetch(`https://api.dvidshub.net/asset?api_key=${encodeURIComponent(DVK)}&id=${encodeURIComponent(h.id)}`, { headers: UA })).json()).results; if (!a || DVNO.test(a.description || '')) continue;
+      const f = (a.files || []).filter((x) => /mp4/.test(x.type) && x.height >= 480).sort((x, y) => Math.abs(x.height - 720) - Math.abs(y.height - 720))[0]; if (!f) continue;
+      out.push({ dv: true, title: a.title, url: f.src, h: f.height, dur: +a.duration || 0, lic: 'Public domain (US government, DVIDS)', artist: (a.unit_name || 'DVIDS').slice(0, 60), page: a.url, date: String(a.date || '').slice(0, 10) });
+    }
+    return out;
+  } catch (e) { console.log(`dvids search failed for "${q}": ${e.message}`); return []; }
+}
 // the file title must contain every key word searched for, so a search for one person never returns another
 async function getClip(q) {
   if (clips.length >= MAXCLIPS) return null; const keys = keysOf(q); if (!keys.length) return null;
@@ -90,14 +119,15 @@ async function getClip(q) {
   // it first), and the clip must still pass fits(). "Gaza aid trucks" can return "Gaza aid convoy", never "aid trucks Sudan".
   const near = (x) => keys.length >= 3 && !usedV.has(x.title) && fits(x.title) && x.title.toLowerCase().includes(keys[0])
     && keys.filter((k) => x.title.toLowerCase().includes(k)).length >= keys.length - 1;
-  try { const found = await searchVideo(q); let r = found.find(match); if (!r) r = (await searchYouTube(q)).find(match); if (!r) r = found.find(near);
+  try { const found = await searchVideo(q); let r = found.find(match); if (!r) r = (await searchYouTube(q)).find(match);
+    const dv = r ? [] : await searchDVIDS(q); if (!r) r = dv.find((x) => !usedV.has(x.title) && fits(x.title)) || found.find(near); // DVIDS clips are already AI-checked for relevance
     if (!r) { console.log(`no free footage for "${q}"`); return null; }
-    usedV.add(r.title); const n0 = clips.length, raw = `${D}/.raw-${n0}${r.yt ? '.mp4' : '.webm'}`;
+    usedV.add(r.title); const n0 = clips.length, raw = `${D}/.raw-${n0}${r.yt || r.dv ? '.mp4' : '.webm'}`;
     if (r.yt) execFileSync('yt-dlp', ['-q', '--no-warnings', '--js-runtimes', 'node', '-f', 'bv*[height<=720][ext=mp4]/bv*[height<=720]/b[height<=720]/b', '--download-sections', `*0-${Math.min(r.dur, 240)}`, '--force-keyframes-at-cuts', '-o', raw, r.page], { stdio: 'ignore', timeout: 300000 });
     else fs.writeFileSync(raw, Buffer.from(await (await fetch(r.url, { headers: UA })).arrayBuffer()));
     const len = r.yt ? Math.min(r.dur, 240) : r.dur;
     // SEGS different moments spread through the clip (past its opening title cards), each its own scene clip
-    const segs = Math.max(1, Math.min(SEGS, Math.floor((len - 3) / (CLIP + 2))));
+    const segs = r.dv ? 1 : Math.max(1, Math.min(SEGS, Math.floor((len - 3) / (CLIP + 2))));
     let first = null;
     for (let s = 0; s < segs && clips.length < MAXCLIPS; s++) {
       const ss = Math.min(Math.max(2, len * (0.15 + 0.7 * s / Math.max(1, segs))), len - CLIP - 1).toFixed(1);

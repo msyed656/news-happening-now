@@ -187,7 +187,15 @@ Return ONLY JSON: {"changes":[{"i":scene index,"text":"new full narration","src"
 
 // ---------- 4. gates ----------
 const norm = (w) => w.toLowerCase().replace(/[^\p{L}\p{N}]/gu, '');
-const n = out.scenes?.length || 0; const spoken = out.scenes.map((s) => s.text).join(' ').split(/\s+/).length;
+const spokenWords = () => out.scenes.map((s) => s.text).join(' ').split(/\s+/).length;
+// TRIM, don't drop (17 Dec): a Short the editor pass left at 161-260 words was thrown away ("bad length 188"), losing
+// its slot. Ask once to tighten every scene but the outro, keeping each fact and source; the gate below still binds.
+if (!long && spokenWords() > 160 && spokenWords() <= 260) try {
+  const tj = await gemini({ contents: [{ role: 'user', parts: [{ text: `Tighten this news Short's narration to 120-150 words in total (now ${spokenWords()}). Shorten sentences, cut repetition and filler; keep every fact, number, name and attribution exactly as written; do not add anything. Do not change the last scene.\n${JSON.stringify(out.scenes.map((sc, i) => ({ i, text: sc.text })))}\nReturn ONLY JSON: {"scenes":[{"i":0,"text":"..."}]}` }] }], generationConfig: { responseMimeType: 'application/json', temperature: 0.2 } });
+  for (const c of repair(text(tj)).scenes || []) if (out.scenes[c.i] && c.i !== out.scenes.length - 1 && typeof c.text === 'string' && c.text.trim()) out.scenes[c.i].text = c.text.trim();
+  console.log(`trimmed to ${spokenWords()} words`);
+} catch (e) { console.log(`trim skipped: ${e.message}`); }
+const n = out.scenes?.length || 0; const spoken = spokenWords();
 if (long ? n < 25 : n < 5 || n > 8) throw new Error(`bad scene count ${n}`);
 if (long ? spoken < 1100 : spoken < 80 || spoken > 160) throw new Error(`bad length ${spoken} words`);
 const factsN = story.facts.replace(/,/g, '');
