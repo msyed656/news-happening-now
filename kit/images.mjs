@@ -22,7 +22,7 @@ const CLIP = spec.format === 'long' ? 16 : 10;
 const TALK = /\b(speaks?|speech|remarks|address(es)?|statement|live|livestream|session|interview|lecture|talks?|conference|summit|podcast|debate|panel|press briefing|press conference|q&a|discusses|explains|on the war|genocide is)\b|\bcornel|finkelstein|pappe|maté\b/i;
 const GORE = /\b(bodies|body of|corpse|killing|killed|martyrs?|dead|massacre|beheading|execution|graphic)\b/i;
 async function searchVideo(q) {
-  const u = `https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=20&gsrsearch=${encodeURIComponent(q + ' filetype:video')}&prop=videoinfo&viprop=url|extmetadata|size|mime|derivatives`;
+  const u = `https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=40&gsrsearch=${encodeURIComponent(q + ' filetype:video')}&prop=videoinfo&viprop=url|extmetadata|size|mime|derivatives`;
   const j = await (await fetch(u, { headers: UA })).json();
   return Object.values(j.query?.pages || {}).sort((a, b) => a.index - b.index).map((p) => { const v = p.videoinfo?.[0] || {}; const m = v.extmetadata || {};
     // smallest derivative that is still >= 720 high (or the original), so a runner downloads megabytes, not gigabytes
@@ -39,7 +39,7 @@ const old = (d) => !d || Date.now() - Date.parse(d) > 60 * 86400e3;
 const PLACE = /\b(skyline|aerial|drone|downtown|city ?scape|cityscape|panorama|timelapse|time-lapse|street|streets|avenue|river|harbou?r|port|bridge|square|view of|walking tour|walk|driving|skyscrapers?|coast|beach|mountains?|landscape|building|exterior|memorial|monument|capitol|cemetery|campus|headquarters|palace|cathedral|tower|park|parliament|embassy|airport|station)\b/i;
 const usable = (x, first) => !x.old || (!first && PLACE.test(x.title));
 const clips = []; const usedV = new Set(); const got = []; const used = new Set();
-const LONG = spec.format === 'long'; const MAXCLIPS = LONG ? 40 : 12;
+const LONG = spec.format === 'long'; const MAXCLIPS = LONG ? 48 : 14;
 // a Short shows several different moments of one find (operator 15 Dec: "more videos related to the topic than images")
 const SEGS = 3;
 // WRONG COUNTRY / WRONG EVENT (16 Dec): "House of Representatives" found Australia's parliament and "United States Capitol"
@@ -85,7 +85,12 @@ async function searchYouTube(q) {
 async function getClip(q) {
   if (clips.length >= MAXCLIPS) return null; const keys = keysOf(q); if (!keys.length) return null;
   const match = (x) => !usedV.has(x.title) && keys.every((k) => x.title.toLowerCase().includes(k)) && fits(x.title);
-  try { let r = (await searchVideo(q)).find(match); if (!r) r = (await searchYouTube(q)).find(match);
+  // MORE ON-TOPIC FOOTAGE (operator 17 Dec: "more relevant videos ... if they are related to the topic"): when no title
+  // names every key word, a 3+ word query may drop ONE word, but never its first (the place or subject, write.mjs puts
+  // it first), and the clip must still pass fits(). "Gaza aid trucks" can return "Gaza aid convoy", never "aid trucks Sudan".
+  const near = (x) => keys.length >= 3 && !usedV.has(x.title) && fits(x.title) && x.title.toLowerCase().includes(keys[0])
+    && keys.filter((k) => x.title.toLowerCase().includes(k)).length >= keys.length - 1;
+  try { const found = await searchVideo(q); let r = found.find(match); if (!r) r = (await searchYouTube(q)).find(match); if (!r) r = found.find(near);
     if (!r) { console.log(`no free footage for "${q}"`); return null; }
     usedV.add(r.title); const n0 = clips.length, raw = `${D}/.raw-${n0}${r.yt ? '.mp4' : '.webm'}`;
     if (r.yt) execFileSync('yt-dlp', ['-q', '--no-warnings', '--js-runtimes', 'node', '-f', 'bv*[height<=720][ext=mp4]/bv*[height<=720]/b[height<=720]/b', '--download-sections', `*0-${Math.min(r.dur, 240)}`, '--force-keyframes-at-cuts', '-o', raw, r.page], { stdio: 'ignore', timeout: 300000 });
@@ -127,7 +132,7 @@ for (const sc of spec.scenes) { const v = sc.vis || {}; if (v.photo !== 'auto' |
   g ||= have.find((x) => !x.old) || (!first && have.find((x) => !taken.has(x.file))) || (!first && have[0]);
   if (g) set(v, g); }
 // 2) the story-wide pool fills the rest: footage first (a clip is shown once), then photos
-for (const q of [...(spec.footage_queries || []), ...(spec.image_queries || [])].slice(0, LONG ? 20 : 8)) { if (clips.length >= MAXCLIPS) break; await getClip(q); }
+for (const q of [...(spec.footage_queries || []), ...(spec.image_queries || [])].slice(0, LONG ? 28 : 13)) { if (clips.length >= MAXCLIPS) break; await getClip(q); }
 for (const q of (spec.image_queries || []).slice(0, LONG ? 10 : 4)) await getPhoto(q);
 let k = 0;
 for (const sc of spec.scenes) { const v = sc.vis || {}; if (v.photo !== 'auto') continue;
