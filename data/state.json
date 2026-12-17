@@ -647,11 +647,18 @@
    "kind": "short",
    "flavor": "care",
    "at": "2026-12-17T01:13:20.677Z"
+  },
+  {
+   "title": "No Trump Official Has Faced the Grilling Lutnick Is About to Get",
+   "topic": "",
+   "kind": "short",
+   "flavor": "news",
+   "at": "2026-12-17T01:44:39.378Z"
   }
  ],
- "styleIdx": 0,
- "lastStyle": "journalism",
- "voice": "brian",
+ "styleIdx": 2,
+ "lastStyle": "editorial",
+ "voice": "female",
  "log": [
   {
    "at": "2026-12-11T06:27:48.576Z",
@@ -1888,6 +1895,16 @@
    "dir": "stories/2026-12-17/0107-short",
    "style": "journalism",
    "voice": "brian",
+   "youtube": null,
+   "upload_error": "' + (tok.error || 'no token'));\n                             ^\n\nError: YouTube auth failed: invalid_grant\n    at file:///home/runner/work/news-happening-now/news-happening-now/tools/upload.mjs:14:30\n    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)\n\nNode.js v24.22.3\n"
+  },
+  {
+   "at": "2026-12-17T01:44:39.378Z",
+   "kind": "short",
+   "flavor": "news",
+   "dir": "stories/2026-12-17/0137-short",
+   "style": "editorial",
+   "voice": "female",
    "youtube": null,
    "upload_error": "' + (tok.error || 'no token'));\n                             ^\n\nError: YouTube auth failed: invalid_grant\n    at file:///home/runner/work/news-happening-now/news-happening-now/tools/upload.mjs:14:30\n    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)\n\nNode.js v24.22.3\n"
   }
