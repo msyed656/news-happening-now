@@ -1,0 +1,179 @@
+{
+ "id": "0407-short",
+ "flavor": "care",
+ "format": "short",
+ "style": "editorial",
+ "tone": "tragedy",
+ "comp": "studio",
+ "voice": "ms:en-US-BrianNeural",
+ "date": "Dec 17, 2026",
+ "region": "San Francisco",
+ "title": "SF Educator Fatally Shot By Off-Duty CBP Officer #shorts",
+ "story": "San Francisco educator shot dead in confrontation with off-duty CBP officer involved in previous road rage incident",
+ "sources": [
+  "cbsnews.com: https://www.cbsnews.com/sanfrancisco/news/san-francisco-road-rage-incident-federal-officer-shooting/",
+  "ktvu.com: https://www.ktvu.com/news/olivia-quinn-cbp-shooting-san-francisco-video",
+  "missionlocal.org: https://missionlocal.org/2026/12/christopher-woo-cbp-officer-olivia-kim-quinn/",
+  "latimes.com: https://www.latimes.com/california/story/2026-12-15/video-shows-san-francisco-road-rage-incident-before-off-duty-cbp-officer-shoots-olivia-kim-quinn",
+  "kqed.org: https://www.kqed.org/news/12114267/san-francisco-educators-demand-independent-investigation-into-olivia-kim-quinn-shooting"
+ ],
+ "image_queries": [
+  "San Francisco City Hall",
+  "Lowell High School"
+ ],
+ "footage_queries": [
+  "San Francisco Sunset District",
+  "San Francisco Police Department",
+  "San Francisco City Hall",
+  "Lowell High School",
+  "San Francisco street",
+  "San Francisco traffic",
+  "US Customs and Border Protection",
+  "San Francisco courthouse",
+  "San Francisco avenue",
+  "San Francisco police car"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "An off-duty border officer fatally shot a San Francisco educator after a road rage dispute.",
+   "src": "cbsnews.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "FATAL SHOOTING",
+    "big": "Educator Shot | By Border Officer",
+    "sub": "Road rage dispute turns deadly",
+    "subAt": "road",
+    "photo": "img-2.jpg",
+    "see": "San Francisco Sunset District",
+    "credit": "File photo: King of Hearts, CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "01-photo",
+   "text": "Police say fifty-year-old Olivia Kim Quinn struck the officer's car with an umbrella before being shot.",
+   "src": "ktvu.com",
+   "vis": {
+    "type": "photo",
+    "photo": "img-0.jpg",
+    "caption": "Police detail confrontation",
+    "at": "police",
+    "see": "San Francisco Police Department",
+    "credit": "File photo: Daniel Lu (User:dllu), CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "02-quote",
+   "text": "Officials state the officer's young child was strapped in the back seat during the incident.",
+   "src": "latimes.com",
+   "vis": {
+    "type": "quote",
+    "quote": "Preliminary information on the ground indicates an individual began striking the officers personal vehicle—which had his child inside—with an object.",
+    "who": "CBP Statement",
+    "at": "state",
+    "photo": "clip-0.mp4",
+    "see": "US Customs and Border Protection",
+    "credit": "FILE FOOTAGE: JanGerber, 2012, CC BY-SA 3.0",
+    "bg": "clip-0.mp4"
+   }
+  },
+  {
+   "id": "03-number",
+   "text": "Investigators report Quinn had a previous road rage incident from twenty twenty-three.",
+   "src": "kqed.org",
+   "vis": {
+    "type": "number",
+    "title": "Prior Incident",
+    "items": [
+     {
+      "value": "2023",
+      "label": "Year of prior incident",
+      "at": "twenty"
+     }
+    ],
+    "bg": "clip-1.mp4",
+    "credit": "FILE FOOTAGE: JanGerber, 2012, CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "04-quote",
+   "text": "The teachers union demands the California Attorney General take over the investigation.",
+   "src": "missionlocal.org",
+   "vis": {
+    "type": "headline",
+    "big": "Leslie Hu, United Educators",
+    "sub": "",
+    "photo": "img-1.jpg",
+    "see": "San Francisco City Hall",
+    "credit": "File photo: Dllu, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "05-outro",
+   "text": "Should an independent agency investigate this shooting? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "Should an independent agency investigate?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Daniel Lu (User:dllu), CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:San_Francisco_Police_Department_motorcycle_officers_line_scan_2026_dllu.jpg",
+   "title": "San Francisco Police Department motorcycle officers line scan 2026 dllu.jpg",
+   "q": "San Francisco Police Department"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: Dllu, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:San_Francisco_City_Hall_as_seen_from_100_Van_Ness_at_dusk_(wide).jpg",
+   "title": "San Francisco City Hall as seen from 100 Van Ness at dusk (wide).jpg",
+   "q": "San Francisco City Hall"
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: King of Hearts, CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:San_Francisco_City_Hall_September_2013_panorama_3.jpg",
+   "title": "San Francisco City Hall September 2013 panorama 3.jpg",
+   "q": "San Francisco City Hall"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: JanGerber, 2012, CC BY-SA 3.0",
+   "old": true,
+   "page": "https://commons.wikimedia.org/wiki/File:2012-07-18_Market_Street_-_San_Francisco.webm",
+   "title": "2012-07-18 Market Street - San Francisco.webm",
+   "q": "San Francisco street",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: JanGerber, 2012, CC BY-SA 3.0",
+   "old": true,
+   "page": "https://commons.wikimedia.org/wiki/File:2012-07-18_Market_Street_-_San_Francisco.webm",
+   "title": "2012-07-18 Market Street - San Francisco.webm",
+   "q": "San Francisco street",
+   "seg": 1
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "FILE FOOTAGE: JanGerber, 2012, CC BY-SA 3.0",
+   "old": true,
+   "page": "https://commons.wikimedia.org/wiki/File:2012-07-18_Market_Street_-_San_Francisco.webm",
+   "title": "2012-07-18 Market Street - San Francisco.webm",
+   "q": "San Francisco street",
+   "seg": 2
+  }
+ ],
+ "ms_voice": "en-US-BrianNeural",
+ "ms_rate": "+12%",
+ "ms_pitch": "+5Hz",
+ "ms_volume": "+8%",
+ "ms_punch": "soft"
+}
