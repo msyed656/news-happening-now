@@ -1,0 +1,297 @@
+{
+ "id": "0607-short",
+ "flavor": "news",
+ "format": "short",
+ "style": "editorial",
+ "tone": "conflict",
+ "comp": "studio",
+ "voice": "af_heart",
+ "date": "Dec 17, 2026",
+ "region": "Washington, D.C.",
+ "title": "Speaker Johnson Strikes Surprise Spy Powers Deal With Democrats #shorts",
+ "story": "Speaker Johnson strikes last-minute deal with Democrats on US spy powers — as conservatives revolt",
+ "sources": [
+  "cnn.com: https://www.cnn.com/2026/12/16/politics/house-fisa-ndaa",
+  "timesnownews.com: https://www.timesnownews.com/world/us/us-news/house-defense-bill-vote-fails-national-defense-authorization-act-democrats-republicans-article-156680432",
+  "pbs.org: https://www.pbs.org/newshour/politics/reauthorization-of-u-s-spy-tool-blocked-by-house-conservative-revolt",
+  "washingtonsun.com: https://www.washingtonsun.com/congress/speaker-mike-johnson-house-freedom-caucus-chaos",
+  "newscord.org: https://newscord.org/article/house-extends-section-702-surveillance-powers-until-june-17-2027--Story_20261216_SpeakerJohnsonstrike4c794474"
+ ],
+ "image_queries": [
+  "US Capitol building",
+  "Mike Johnson"
+ ],
+ "footage_queries": [
+  "US House of Representatives chamber",
+  "US Capitol Washington",
+  "Mike Johnson speech",
+  "Hakeem Jeffries",
+  "US Senate chamber",
+  "Washington D.C. Capitol",
+  "Congress building",
+  "House floor vote",
+  "Capitol dome",
+  "US Capitol exterior"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "House Speaker Mike Johnson struck a surprise deal with Democrats to renew controversial spy powers.",
+   "src": "cnn.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "SURPRISE DEAL",
+    "big": "Johnson Reaches | Spy Powers Pact",
+    "sub": "Section 702 renewed",
+    "subAt": "spy",
+    "photo": "clip-6.mp4",
+    "see": "Mike Johnson",
+    "credit": "Footage: Joint Task Force DC, 2026, Public domain (US government, DVIDS)"
+   }
+  },
+  {
+   "id": "01-photo",
+   "text": "Johnson and House Minority Leader Hakeem Jeffries partnered on the late-night agreement.",
+   "src": "pbs.org",
+   "vis": {
+    "type": "photo",
+    "photo": "img-1.jpg",
+    "see": "Hakeem Jeffries",
+    "caption": "Bipartisan leadership agreement",
+    "at": "agreement",
+    "credit": "File photo: Diliff, Public domain"
+   }
+  },
+  {
+   "id": "02-headline",
+   "text": "Conservative privacy hawks revolted, arguing agencies should be forced to obtain a warrant.",
+   "src": "washingtonsun.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "GOP REVOLT",
+    "big": "Privacy Hawks | Push Back",
+    "sub": "Demanding warrants",
+    "subAt": "warrant",
+    "photo": "img-0.jpg",
+    "see": "US Capitol building",
+    "credit": "File photo: Noclip, Public domain"
+   }
+  },
+  {
+   "id": "03-photo",
+   "text": "Senator Mike Lee crossed the Capitol to lobby against the surveillance bill, according to the fact sheet.",
+   "src": "timesnownews.com",
+   "vis": {
+    "type": "photo",
+    "photo": "img-2.jpg",
+    "see": "Mike Lee US Senator",
+    "caption": "Senate lobbying efforts",
+    "at": "bill",
+    "credit": "File photo: United States Congress, Public domain"
+   }
+  },
+  {
+   "id": "04-number",
+   "text": "While spy powers advanced, Speaker Johnson suffered a major defeat on the defense policy bill.",
+   "src": "newscord.org",
+   "vis": {
+    "type": "number",
+    "title": "NDAA Vote Defeat",
+    "items": [
+     {
+      "value": "212",
+      "label": "Yes votes"
+     },
+     {
+      "value": "216",
+      "label": "No votes"
+     }
+    ],
+    "bg": "clip-6.mp4",
+    "credit": "Footage: Joint Task Force DC, 2026, Public domain (US government, DVIDS)"
+   }
+  },
+  {
+   "id": "05-number",
+   "text": "The failed procedural vote puts a historic 65-year streak of passing the NDAA at risk.",
+   "src": "cnn.com",
+   "vis": {
+    "type": "number",
+    "title": "Streak at Risk",
+    "items": [
+     {
+      "value": "65 years",
+      "label": "Consecutive passage streak",
+      "at": "65-year"
+     }
+    ]
+   }
+  },
+  {
+   "id": "06-outro",
+   "text": "Will the Senate pass the spy powers package before the holiday recess? Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "Will the Senate pass the spy package?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Noclip, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Capitol_Building_Full_View.jpg",
+   "title": "Capitol Building Full View.jpg",
+   "q": "US Capitol building"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: Diliff, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:US_Capitol_Building_at_night_Jan_2006.jpg",
+   "title": "US Capitol Building at night Jan 2006.jpg",
+   "q": "US Capitol building"
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: United States Congress, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Us_rep_mike_johnson_official_photo.jpg",
+   "title": "Us rep mike johnson official photo.jpg",
+   "q": "Mike Johnson"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: Chief National Guard Bureau, 2021, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:210112-Z-DZ751-0001_B-roll_of_Army_Gen._Daniel_Hokanson_visiting_National_Guard_members_preparing_to_support_the_upcoming_inauguration,_U.S._Capitol,_Washington,_D.C.,_Jan._12,_2021.webm",
+   "title": "210112-Z-DZ751-0001 B-roll of Army Gen. Daniel Hokanson visiting National Guard members preparing to support the upcoming inauguration, U.S. Capitol, Washington, D.C., Jan. 12, 2021.webm",
+   "q": "US Capitol Washington",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: Chief National Guard Bureau, 2021, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:210112-Z-DZ751-0001_B-roll_of_Army_Gen._Daniel_Hokanson_visiting_National_Guard_members_preparing_to_support_the_upcoming_inauguration,_U.S._Capitol,_Washington,_D.C.,_Jan._12,_2021.webm",
+   "title": "210112-Z-DZ751-0001 B-roll of Army Gen. Daniel Hokanson visiting National Guard members preparing to support the upcoming inauguration, U.S. Capitol, Washington, D.C., Jan. 12, 2021.webm",
+   "q": "US Capitol Washington",
+   "seg": 1
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "FILE FOOTAGE: Chief National Guard Bureau, 2021, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:210112-Z-DZ751-0001_B-roll_of_Army_Gen._Daniel_Hokanson_visiting_National_Guard_members_preparing_to_support_the_upcoming_inauguration,_U.S._Capitol,_Washington,_D.C.,_Jan._12,_2021.webm",
+   "title": "210112-Z-DZ751-0001 B-roll of Army Gen. Daniel Hokanson visiting National Guard members preparing to support the upcoming inauguration, U.S. Capitol, Washington, D.C., Jan. 12, 2021.webm",
+   "q": "US Capitol Washington",
+   "seg": 2
+  },
+  {
+   "file": "clip-3.mp4",
+   "credit": "FILE FOOTAGE: C-Span, Take, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Rep._Pete_Aguilar_(D-CA)_Nominates_Minority_Leader_Hakeem_Jeffries_(D-NY)_for_Speaker_of_the_House_October_2023_1st_Ballot.webm",
+   "title": "Rep. Pete Aguilar (D-CA) Nominates Minority Leader Hakeem Jeffries (D-NY) for Speaker of the House October 2023 1st Ballot.webm",
+   "q": "Hakeem Jeffries",
+   "seg": 0
+  },
+  {
+   "file": "clip-4.mp4",
+   "credit": "FILE FOOTAGE: C-Span, Take, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Rep._Pete_Aguilar_(D-CA)_Nominates_Minority_Leader_Hakeem_Jeffries_(D-NY)_for_Speaker_of_the_House_October_2023_1st_Ballot.webm",
+   "title": "Rep. Pete Aguilar (D-CA) Nominates Minority Leader Hakeem Jeffries (D-NY) for Speaker of the House October 2023 1st Ballot.webm",
+   "q": "Hakeem Jeffries",
+   "seg": 1
+  },
+  {
+   "file": "clip-5.mp4",
+   "credit": "FILE FOOTAGE: C-Span, Take, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Rep._Pete_Aguilar_(D-CA)_Nominates_Minority_Leader_Hakeem_Jeffries_(D-NY)_for_Speaker_of_the_House_October_2023_1st_Ballot.webm",
+   "title": "Rep. Pete Aguilar (D-CA) Nominates Minority Leader Hakeem Jeffries (D-NY) for Speaker of the House October 2023 1st Ballot.webm",
+   "q": "Hakeem Jeffries",
+   "seg": 2
+  },
+  {
+   "file": "clip-6.mp4",
+   "credit": "Footage: Joint Task Force DC, 2026, Public domain (US government, DVIDS)",
+   "old": false,
+   "rel": true,
+   "page": "https://www.dvidshub.net/video/1031894/aerial-b-roll-us-capitol",
+   "title": "Aerial B-Roll of the U.S. Capitol",
+   "q": "Washington D.C. Capitol",
+   "seg": 0
+  },
+  {
+   "file": "clip-7.mp4",
+   "credit": "FILE FOOTAGE: U.S. Capitol, 2014, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Capitol_Dome_Restoration_Scaffolding_Time_Lapse.webm",
+   "title": "Capitol Dome Restoration Scaffolding Time Lapse.webm",
+   "q": "Capitol dome",
+   "seg": 0
+  },
+  {
+   "file": "clip-8.mp4",
+   "credit": "FILE FOOTAGE: U.S. Capitol, 2014, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Capitol_Dome_Restoration_Scaffolding_Time_Lapse.webm",
+   "title": "Capitol Dome Restoration Scaffolding Time Lapse.webm",
+   "q": "Capitol dome",
+   "seg": 1
+  },
+  {
+   "file": "clip-9.mp4",
+   "credit": "FILE FOOTAGE: U.S. Capitol, 2014, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Capitol_Dome_Restoration_Scaffolding_Time_Lapse.webm",
+   "title": "Capitol Dome Restoration Scaffolding Time Lapse.webm",
+   "q": "Capitol dome",
+   "seg": 2
+  },
+  {
+   "file": "clip-10.mp4",
+   "credit": "FILE FOOTAGE: The White House, 2026, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:President_Trump_Gaggles_with_Press_upon_Arrival_at_the_Capitol_Building,_Jun._24,_2026.webm",
+   "title": "President Trump Gaggles with Press upon Arrival at the Capitol Building, Jun. 24, 2026.webm",
+   "q": "US Capitol building",
+   "seg": 0
+  },
+  {
+   "file": "clip-11.mp4",
+   "credit": "FILE FOOTAGE: The White House, 2026, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:President_Trump_Gaggles_with_Press_upon_Arrival_at_the_Capitol_Building,_Jun._24,_2026.webm",
+   "title": "President Trump Gaggles with Press upon Arrival at the Capitol Building, Jun. 24, 2026.webm",
+   "q": "US Capitol building",
+   "seg": 1
+  },
+  {
+   "file": "clip-12.mp4",
+   "credit": "FILE FOOTAGE: The White House, 2026, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:President_Trump_Gaggles_with_Press_upon_Arrival_at_the_Capitol_Building,_Jun._24,_2026.webm",
+   "title": "President Trump Gaggles with Press upon Arrival at the Capitol Building, Jun. 24, 2026.webm",
+   "q": "US Capitol building",
+   "seg": 2
+  }
+ ],
+ "speed": 1.03
+}
