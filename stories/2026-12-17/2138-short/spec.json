@@ -1,0 +1,240 @@
+{
+ "id": "2138-short",
+ "flavor": "mystery",
+ "format": "short",
+ "style": "editorial",
+ "tone": "conflict",
+ "comp": "studio",
+ "voice": "af_heart",
+ "date": "Dec 17, 2026",
+ "region": "Washington D.C.",
+ "title": "Howard Lutnick Defends Chip Sales to Megaspeed #shorts",
+ "story": "Lutnick defends Commerce's pace on restricting chip sales to Megaspeed: Live updates",
+ "sources": [
+  "dailyadvance.com: https://www.dailyadvance.com/news/national/commerce-secretary-lutnick-shifts-blame-over-nvidia-ai-chip-sales-in-combative-senate-hearing/article_f1c74aa2-56c9-5da3-937e-77189e68ec5e.html",
+  "wgcu.org: https://www.wgcu.org/2026-12-17/in-combative-senate-banking-committee-hearing-lutnick-defends-his-approach-to-nvidia",
+  "forbes.com: https://www.forbes.com/sites/saradorn/2026/12/17/lutnick-testifies-deflects-blame-for-slow-walking-megaspeed-blacklisting-leaving-senators-unsatisfied/",
+  "newsbreak.com: https://www.newsbreak.com/marietta-daily-journal-561232/5076421213106-ap-news-summary-at-1-49-p-m-est",
+  "cbsnews.com: https://www.cbsnews.com/news/lutnick-commerce-nvidia-chip-smuggling-cases-fbi/",
+  "seekingalpha.com: https://seekingalpha.com/news/4683428-lutnick-insists-commerce-department-shut-down-limitless-nvidia-chip-sales-in-2025"
+ ],
+ "image_queries": [
+  "Howard Lutnick",
+  "US Capitol building Washington DC"
+ ],
+ "footage_queries": [
+  "US Senate Banking Committee",
+  "Capitol Hill Washington DC",
+  "US Department of Commerce",
+  "Nvidia AI chips",
+  "US Capitol dome",
+  "Washington DC streets",
+  "Senate hearing room",
+  "US Capitol building",
+  "Washington DC government",
+  "US Senate committee"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "The biggest corporation in the world had an affair tied to billions in illegal chip trafficking, according to a Senate hearing.",
+   "src": "cbsnews.com; forbes.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "CHIP SCANDAL",
+    "big": "Billions in Chips | Trafficked to China",
+    "sub": "Senate hearing reveals deep ties",
+    "subAt": "hearing",
+    "photo": "img-0.jpg",
+    "see": "US Senate Banking Committee",
+    "credit": "File photo: Harris &amp; Ewing, photographer, Public domain"
+   }
+  },
+  {
+   "id": "01-number",
+   "text": "U.S. Commerce Secretary Howard Lutnick faced a combative over three hour hearing on Capitol Hill regarding export controls.",
+   "src": "apnews.com; wgcu.org",
+   "vis": {
+    "type": "number",
+    "title": "Hearing Duration",
+    "items": [
+     {
+      "value": "3+",
+      "label": "hours of questioning",
+      "at": "three"
+     }
+    ]
+   }
+  },
+  {
+   "id": "02-number",
+   "text": "Reports show Megaspeed bought $13 billion in Nvidia servers before being placed on the official entity list in November 2026.",
+   "src": "bloomberg.com; forbes.com",
+   "vis": {
+    "type": "number",
+    "title": "Server Purchases",
+    "items": [
+     {
+      "value": "$13 billion",
+      "label": "Nvidia servers bought",
+      "at": "billion"
+     }
+    ]
+   }
+  },
+  {
+   "id": "03-quote",
+   "text": "Lutnick rejected accusations that he slow-walked export curbs, stating he was never briefed about the smuggling.",
+   "src": "cbsnews.com; dailyadvance.com",
+   "vis": {
+    "type": "quote",
+    "quote": "I'm sorry. They never briefed me.",
+    "who": "Howard Lutnick, U.S. Commerce Secretary",
+    "at": "briefed"
+   }
+  },
+  {
+   "id": "04-versus",
+   "text": "Treasury Secretary Scott Bessent claimed Lutnick stalled the ban, but Lutnick dismissed those claims as false news.",
+   "src": "seekingalpha.com; newsbreak.com",
+   "vis": {
+    "type": "versus",
+    "left": {
+     "label": "Bessent",
+     "value": "Lutnick stalled the ban",
+     "at": "stalled"
+    },
+    "right": {
+     "label": "Lutnick",
+     "value": "Fake news, false claims",
+     "at": "false"
+    }
+   }
+  },
+  {
+   "id": "05-photo",
+   "text": "Lutnick agreed to provide supporting records to the Senate committee while the Justice Department anticipates potential indictments.",
+   "src": "apnews.com; pbsnews.org",
+   "vis": {
+    "type": "photo",
+    "photo": "img-0.jpg",
+    "caption": "Investigation and records ongoing",
+    "at": "records",
+    "see": "Howard Lutnick",
+    "credit": "File photo: Harris &amp; Ewing, photographer, Public domain"
+   }
+  },
+  {
+   "id": "06-outro",
+   "text": "Should officials face penalties for export delays? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "Should officials face penalties for export delays?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Harris &amp; Ewing, photographer, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Agriculture_secretary_gives_views_on_housing_to_senate_committee._Washington,_D.C.,_Dec._3._Members_of_the_Senate_Banking_and_Currency_Committee_hear_Secretary_of_Agriculture_detail_the_LCCN2016872706.jpg",
+   "title": "Agriculture secretary gives views on housing to senate committee. Washington, D.C., Dec. 3. Members of the Senate Banking and Currency Committee hear Secretary of Agriculture detail the LCCN2016872706.jpg",
+   "q": "US Senate Banking Committee"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: U.S Senate, 2023, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Senator_Vance_Questions_Efficacy_of_%27Housing_First%27_Policy_at_Senate_Banking_Hearing.webm",
+   "title": "Senator Vance Questions Efficacy of 'Housing First' Policy at Senate Banking Hearing.webm",
+   "q": "US Senate Banking Committee",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: U.S Senate, 2023, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Senator_Vance_Questions_Efficacy_of_%27Housing_First%27_Policy_at_Senate_Banking_Hearing.webm",
+   "title": "Senator Vance Questions Efficacy of 'Housing First' Policy at Senate Banking Hearing.webm",
+   "q": "US Senate Banking Committee",
+   "seg": 1
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "FILE FOOTAGE: U.S Senate, 2023, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Senator_Vance_Questions_Efficacy_of_%27Housing_First%27_Policy_at_Senate_Banking_Hearing.webm",
+   "title": "Senator Vance Questions Efficacy of 'Housing First' Policy at Senate Banking Hearing.webm",
+   "q": "US Senate Banking Committee",
+   "seg": 2
+  },
+  {
+   "file": "clip-3.mp4",
+   "credit": "FILE FOOTAGE: U.S. Capitol, 2015, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:New_U.S._Capitol_Dome_Cupola_Windows.webm",
+   "title": "New U.S. Capitol Dome Cupola Windows.webm",
+   "q": "US Capitol dome",
+   "seg": 0
+  },
+  {
+   "file": "clip-4.mp4",
+   "credit": "FILE FOOTAGE: U.S. Capitol, 2015, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:New_U.S._Capitol_Dome_Cupola_Windows.webm",
+   "title": "New U.S. Capitol Dome Cupola Windows.webm",
+   "q": "US Capitol dome",
+   "seg": 1
+  },
+  {
+   "file": "clip-5.mp4",
+   "credit": "FILE FOOTAGE: U.S. Capitol, 2015, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:New_U.S._Capitol_Dome_Cupola_Windows.webm",
+   "title": "New U.S. Capitol Dome Cupola Windows.webm",
+   "q": "US Capitol dome",
+   "seg": 2
+  },
+  {
+   "file": "clip-6.mp4",
+   "credit": "FILE FOOTAGE: The White House, 2026, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:President_Trump_Gaggles_with_Press_upon_Arrival_at_the_Capitol_Building,_Jun._24,_2026.webm",
+   "title": "President Trump Gaggles with Press upon Arrival at the Capitol Building, Jun. 24, 2026.webm",
+   "q": "US Capitol building",
+   "seg": 0
+  },
+  {
+   "file": "clip-7.mp4",
+   "credit": "FILE FOOTAGE: The White House, 2026, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:President_Trump_Gaggles_with_Press_upon_Arrival_at_the_Capitol_Building,_Jun._24,_2026.webm",
+   "title": "President Trump Gaggles with Press upon Arrival at the Capitol Building, Jun. 24, 2026.webm",
+   "q": "US Capitol building",
+   "seg": 1
+  },
+  {
+   "file": "clip-8.mp4",
+   "credit": "FILE FOOTAGE: The White House, 2026, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:President_Trump_Gaggles_with_Press_upon_Arrival_at_the_Capitol_Building,_Jun._24,_2026.webm",
+   "title": "President Trump Gaggles with Press upon Arrival at the Capitol Building, Jun. 24, 2026.webm",
+   "q": "US Capitol building",
+   "seg": 2
+  }
+ ],
+ "speed": 1.03
+}
