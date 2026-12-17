@@ -1,0 +1,171 @@
+{
+ "id": "0107-short",
+ "flavor": "care",
+ "format": "short",
+ "style": "journalism",
+ "tone": "tragedy",
+ "comp": "studio",
+ "voice": "ms:en-US-BrianNeural",
+ "date": "Dec 17, 2026",
+ "region": "San Francisco",
+ "title": "San Francisco Road Rage Shooting Video Sparks Debate #shorts",
+ "story": "'I'm going to kill you!' Video showing Olivia Kim Quinn shooting spark debate: Was it justified?",
+ "sources": [
+  "latimes.com: https://www.latimes.com/california/story/2026-12-13/olivia-kim-quinn-mourned-san-francisco",
+  "theguardian.com: https://www.theguardian.com/us-news/2026/dec/16/olivia-kim-quinn-killed-by-officer-psychological-issues",
+  "washingtonpost.com: https://www.washingtonpost.com/nation/2026/12/15/new-video-shows-shooting-olivia-kim-quinn-san-francisco-i-will-kill-you/",
+  "kqed.org: https://ww2.kqed.org/news/2026/12/16/rob-bonta-says-independent-investigation-into-olivia-kim-quinn-killing-would-be-premature/"
+ ],
+ "image_queries": [
+  "San Francisco Sunset District",
+  "San Francisco Police Department"
+ ],
+ "footage_queries": [
+  "San Francisco street",
+  "San Francisco police car",
+  "San Francisco intersection",
+  "San Francisco traffic",
+  "San Francisco City Hall",
+  "San Francisco sunset"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "Dashcam footage shows a 50-year-old woman yelling threats and striking a car before an off-duty officer shot her.",
+   "src": "theguardian.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "FATAL ROAD RAGE",
+    "big": "Dashcam Video | Shows Shooting",
+    "sub": "San Francisco incident sparks debate",
+    "subAt": "shooting",
+    "photo": "img-0.jpg",
+    "see": "San Francisco Sunset District",
+    "credit": "File photo: Thomas Bros, Public domain"
+   }
+  },
+  {
+   "id": "01-photo",
+   "text": "Police say Olivia Kim Quinn followed the officer's vehicle in San Francisco and struck it with an umbrella while his child was inside.",
+   "src": "latimes.com",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-0.mp4",
+    "caption": "Incident in San Francisco's Sunset District",
+    "at": "umbrella",
+    "see": "San Francisco Police Department",
+    "credit": "FILE FOOTAGE: JanGerber, 2012, CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "02-number",
+   "text": "Officials state the off-duty Customs and Border Protection officer fired a single shot, fatally striking Quinn.",
+   "src": "latimes.com",
+   "vis": {
+    "type": "number",
+    "title": "Shots Fired",
+    "items": [
+     {
+      "value": "1",
+      "label": "shot fired by officer",
+      "at": "single"
+     }
+    ],
+    "bg": "clip-2.mp4",
+    "credit": "FILE FOOTAGE: JanGerber, 2012, CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "03-quote",
+   "text": "District Attorney Brooke Jenkins says self-defense is going to be key in the evaluation of this case.",
+   "src": "latimes.com",
+   "vis": {
+    "type": "quote",
+    "quote": "Self-defense is going to be key in our evaluation of this case and of what occurred.",
+    "who": "Brooke Jenkins, District Attorney",
+    "at": "key",
+    "bg": "clip-0.mp4",
+    "credit": "FILE FOOTAGE: JanGerber, 2012, CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "04-quote",
+   "text": "Quinn's mother, Alice Kim, told reporters her family is devastated and believes he could just drive off.",
+   "src": "latimes.com",
+   "vis": {
+    "type": "quote",
+    "quote": "He didn't have to shoot her, you know. He could just drive off.",
+    "who": "Alice Kim, Mother",
+    "at": "devastated",
+    "bg": "clip-1.mp4",
+    "credit": "FILE FOOTAGE: JanGerber, 2012, CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "05-photo",
+   "text": "Local authorities are continuing their investigation to decide whether to criminally charge the officer.",
+   "src": "kqed.org",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-1.mp4",
+    "caption": "Investigation ongoing in San Francisco",
+    "at": "investigation",
+    "see": "San Francisco City Hall",
+    "credit": "FILE FOOTAGE: JanGerber, 2012, CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "06-outro",
+   "text": "Was the shooting justified? Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "Was the shooting justified?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Thomas Bros, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Sunset_District,_San_Francisco_1938.jpg",
+   "title": "Sunset District, San Francisco 1938.jpg",
+   "q": "San Francisco Sunset District"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: JanGerber, 2012, CC BY-SA 3.0",
+   "old": true,
+   "page": "https://commons.wikimedia.org/wiki/File:2012-07-18_Market_Street_-_San_Francisco.webm",
+   "title": "2012-07-18 Market Street - San Francisco.webm",
+   "q": "San Francisco street",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: JanGerber, 2012, CC BY-SA 3.0",
+   "old": true,
+   "page": "https://commons.wikimedia.org/wiki/File:2012-07-18_Market_Street_-_San_Francisco.webm",
+   "title": "2012-07-18 Market Street - San Francisco.webm",
+   "q": "San Francisco street",
+   "seg": 1
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "FILE FOOTAGE: JanGerber, 2012, CC BY-SA 3.0",
+   "old": true,
+   "page": "https://commons.wikimedia.org/wiki/File:2012-07-18_Market_Street_-_San_Francisco.webm",
+   "title": "2012-07-18 Market Street - San Francisco.webm",
+   "q": "San Francisco street",
+   "seg": 2
+  }
+ ],
+ "ms_voice": "en-US-BrianNeural",
+ "ms_rate": "+12%",
+ "ms_pitch": "+5Hz",
+ "ms_volume": "+8%",
+ "ms_punch": "soft"
+}
