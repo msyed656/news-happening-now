@@ -1,0 +1,245 @@
+{
+ "id": "0037-short",
+ "flavor": "mystery",
+ "format": "short",
+ "style": "sketch",
+ "tone": "history",
+ "comp": "studio",
+ "voice": "af_heart",
+ "date": "Dec 17, 2026",
+ "region": "United States",
+ "title": "White House Email Reveals 1960s UFO and Alien Recovery File #shorts",
+ "story": "New UFO Files Reveal White House Email About Alleged Alien Recovery",
+ "sources": [
+  "newsbreak.com: https://local.newsbreak.com/daily-mail-560402/5063021583145-new-ufo-files-reveal-face-to-face-encounter-with-alien-bodies-at-us-military-base",
+  "vice.com: https://www.vice.com/en/article/is-the-us-government-hiding-alien-bodies-heres-what-the-latest-ufo-files-actually-reveal/",
+  "ijr.com: https://ijr.com/journals/andrew-powell/2006-white-house-email-reveals-strange-account-of-alleged-ufo-recovery-in-north--e900c4c4",
+  "wrganews.com: https://www.wrganews.com/2026/12/15/ufo-file-includes-2006-email-to-white-house-official-claiming-us-recovered-alien-body-near-canadian-border/",
+  "brobible.com: https://brobible.com/culture/article/pentagon-ufo-files-alien-body-email/"
+ ],
+ "image_queries": [
+  "White House",
+  "Minot Air Force Base"
+ ],
+ "footage_queries": [
+  "Pentagon building Washington",
+  "US National Archives",
+  "North Dakota landscape",
+  "White House exterior",
+  "US Capitol building",
+  "UFO research files"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "Declassified government files reveal an archived White House email describing a flying saucer crash and an alien body recovery.",
+   "src": "iwrnews.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "UFO FILES",
+    "big": "White House Email | Alien Recovery",
+    "sub": "Declassified records released",
+    "subAt": "records",
+    "photo": "img-0.jpg",
+    "see": "White House",
+    "credit": "File photo: Benjamin Henry Latrobe, Public domain"
+   }
+  },
+  {
+   "id": "01-photo",
+   "text": "The email was sent in 2006 by retired police investigator Robert Biby to White House official Kurt Schmid.",
+   "src": "wrganews.com",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-3.mp4",
+    "caption": "2006 White House email",
+    "at": "Schmid",
+    "see": "White House Office of National Drug Control Policy",
+    "credit": "FILE FOOTAGE: The White House, 2026, Public domain"
+   }
+  },
+  {
+   "id": "02-headline",
+   "text": "Biby wrote that a retired federal agent friend saw a downed flying saucer near Minot Air Force Base.",
+   "src": "wrganews.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "NORTH DAKOTA",
+    "big": "Downed Saucer Near | Air Force Base",
+    "sub": "Canadian border sighting",
+    "subAt": "Base",
+    "photo": "clip-4.mp4",
+    "see": "Minot Air Force Base",
+    "credit": "FILE FOOTAGE: The White House, 2026, Public domain"
+   }
+  },
+  {
+   "id": "03-quote",
+   "text": "The email subject line was simply By the way, discussing the mid-1960s event.",
+   "src": "foxnews.com",
+   "vis": {
+    "type": "quote",
+    "quote": "By the way...",
+    "who": "Robert Biby, investigator",
+    "at": "way",
+    "photo": "img-1.jpg",
+    "see": "George W. Bush Presidential Center",
+    "credit": "FILE FOOTAGE: The White House, 2026, Public domain",
+    "bg": "clip-5.mp4"
+   }
+  },
+  {
+   "id": "04-versus",
+   "text": "Outlets report there is no independent evidence or military documentation confirming the crash actually took place.",
+   "src": "ijr.com",
+   "vis": {
+    "type": "versus",
+    "left": {
+     "label": "Document",
+     "value": "Archived in library"
+    },
+    "right": {
+     "label": "Evidence",
+     "value": "Not yet confirmed"
+    },
+    "bg": "clip-3.mp4",
+    "credit": "FILE FOOTAGE: The White House, 2026, Public domain"
+   }
+  },
+  {
+   "id": "05-number",
+   "text": "The Pentagon published the document.",
+   "src": "vice.com",
+   "vis": {
+    "type": "number",
+    "title": "Document Release",
+    "items": [
+     {
+      "value": "9th",
+      "label": "Wave of records"
+     }
+    ],
+    "bg": "clip-4.mp4",
+    "credit": "FILE FOOTAGE: The White House, 2026, Public domain"
+   },
+   "say": "The Pentagahn published the document."
+  },
+  {
+   "id": "06-outro",
+   "text": "Do you think the government is hiding proof of alien recoveries? Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "Hiding proof of alien recoveries?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Benjamin Henry Latrobe, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Latrobe_White_House_cropa2.jpg",
+   "title": "Latrobe White House cropa2.jpg",
+   "q": "White House"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: J. P. Fagerback, CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:George_W._Bush_Presidential_Center_078_-_jpfagerback_-_2013-04-28.JPG",
+   "title": "George W. Bush Presidential Center 078 - jpfagerback - 2013-04-28.JPG",
+   "q": "George W. Bush Presidential Center"
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: White House, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:White_House_rainbow_for_SCOTUS_ruling_on_same-sex_marriage.jpg",
+   "title": "White House rainbow for SCOTUS ruling on same-sex marriage.jpg",
+   "q": "White House"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: US National Archives, 2012, Public domain",
+   "old": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Emancipation_Proclamation_150th_Anniversary_at_the_National_Archives.webm",
+   "title": "Emancipation Proclamation 150th Anniversary at the National Archives.webm",
+   "q": "US National Archives",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: US National Archives, 2012, Public domain",
+   "old": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Emancipation_Proclamation_150th_Anniversary_at_the_National_Archives.webm",
+   "title": "Emancipation Proclamation 150th Anniversary at the National Archives.webm",
+   "q": "US National Archives",
+   "seg": 1
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "FILE FOOTAGE: US National Archives, 2012, Public domain",
+   "old": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Emancipation_Proclamation_150th_Anniversary_at_the_National_Archives.webm",
+   "title": "Emancipation Proclamation 150th Anniversary at the National Archives.webm",
+   "q": "US National Archives",
+   "seg": 2
+  },
+  {
+   "file": "clip-3.mp4",
+   "credit": "FILE FOOTAGE: The White House, 2026, Public domain",
+   "old": true,
+   "page": "https://commons.wikimedia.org/wiki/File:President_Trump_Gaggles_with_Press_upon_Arrival_at_the_Capitol_Building,_Jun._24,_2026.webm",
+   "title": "President Trump Gaggles with Press upon Arrival at the Capitol Building, Jun. 24, 2026.webm",
+   "q": "US Capitol building",
+   "seg": 0
+  },
+  {
+   "file": "clip-4.mp4",
+   "credit": "FILE FOOTAGE: The White House, 2026, Public domain",
+   "old": true,
+   "page": "https://commons.wikimedia.org/wiki/File:President_Trump_Gaggles_with_Press_upon_Arrival_at_the_Capitol_Building,_Jun._24,_2026.webm",
+   "title": "President Trump Gaggles with Press upon Arrival at the Capitol Building, Jun. 24, 2026.webm",
+   "q": "US Capitol building",
+   "seg": 1
+  },
+  {
+   "file": "clip-5.mp4",
+   "credit": "FILE FOOTAGE: The White House, 2026, Public domain",
+   "old": true,
+   "page": "https://commons.wikimedia.org/wiki/File:President_Trump_Gaggles_with_Press_upon_Arrival_at_the_Capitol_Building,_Jun._24,_2026.webm",
+   "title": "President Trump Gaggles with Press upon Arrival at the Capitol Building, Jun. 24, 2026.webm",
+   "q": "US Capitol building",
+   "seg": 2
+  },
+  {
+   "file": "clip-6.mp4",
+   "credit": "FILE FOOTAGE: Whitehouse.gov, 2009, Public domain",
+   "old": true,
+   "page": "https://commons.wikimedia.org/wiki/File:20090512_James_Earl_Jones_-_Othello_(I._iii)_at_the_White_House_(trimmed).ogv",
+   "title": "20090512 James Earl Jones - Othello (I. iii) at the White House (trimmed).ogv",
+   "q": "White House",
+   "seg": 0
+  },
+  {
+   "file": "clip-7.mp4",
+   "credit": "FILE FOOTAGE: Whitehouse.gov, 2009, Public domain",
+   "old": true,
+   "page": "https://commons.wikimedia.org/wiki/File:20090512_James_Earl_Jones_-_Othello_(I._iii)_at_the_White_House_(trimmed).ogv",
+   "title": "20090512 James Earl Jones - Othello (I. iii) at the White House (trimmed).ogv",
+   "q": "White House",
+   "seg": 1
+  },
+  {
+   "file": "clip-8.mp4",
+   "credit": "FILE FOOTAGE: Whitehouse.gov, 2009, Public domain",
+   "old": true,
+   "page": "https://commons.wikimedia.org/wiki/File:20090512_James_Earl_Jones_-_Othello_(I._iii)_at_the_White_House_(trimmed).ogv",
+   "title": "20090512 James Earl Jones - Othello (I. iii) at the White House (trimmed).ogv",
+   "q": "White House",
+   "seg": 2
+  }
+ ],
+ "speed": 1.03
+}
