@@ -1,0 +1,9 @@
+file:///home/runner/work/news-happening-now/news-happening-now/tools/upload.mjs:14
+if (!tok.access_token) throw new Error('YouTube auth failed: ' + (tok.error || 'no token'));
+                             ^
+
+Error: YouTube auth failed: invalid_grant
+    at file:///home/runner/work/news-happening-now/news-happening-now/tools/upload.mjs:14:30
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+
+Node.js v24.24.0

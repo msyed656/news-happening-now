@@ -661,11 +661,18 @@
    "kind": "short",
    "flavor": "mystery",
    "at": "2026-12-17T02:15:07.612Z"
+  },
+  {
+   "title": "Ukraine war briefing: US envoys Witkoff and Kushner travel to Belarus to witness prisoner exchange",
+   "topic": "",
+   "kind": "short",
+   "flavor": "care",
+   "at": "2026-12-17T02:41:23.558Z"
   }
  ],
- "styleIdx": 4,
- "lastStyle": "sketch",
- "voice": "female",
+ "styleIdx": 0,
+ "lastStyle": "journalism",
+ "voice": "brian",
  "log": [
   {
    "at": "2026-12-11T06:27:48.576Z",
@@ -1924,6 +1931,16 @@
    "voice": "female",
    "youtube": null,
    "upload_error": "' + (tok.error || 'no token'));\n                             ^\n\nError: YouTube auth failed: invalid_grant\n    at file:///home/runner/work/news-happening-now/news-happening-now/tools/upload.mjs:14:30\n    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)\n\nNode.js v24.22.3\n"
+  },
+  {
+   "at": "2026-12-17T02:41:23.559Z",
+   "kind": "short",
+   "flavor": "care",
+   "dir": "stories/2026-12-17/0238-short",
+   "style": "journalism",
+   "voice": "brian",
+   "youtube": null,
+   "upload_error": "' + (tok.error || 'no token'));\n                             ^\n\nError: YouTube auth failed: invalid_grant\n    at file:///home/runner/work/news-happening-now/news-happening-now/tools/upload.mjs:14:30\n    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)\n\nNode.js v24.24.0\n"
   }
  ]
 }
