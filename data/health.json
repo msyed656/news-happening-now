@@ -5534,6 +5534,25 @@
     }
    ],
    "actions": []
+  },
+  {
+   "at": "2026-12-17T22:46:10.903Z",
+   "ok": false,
+   "problems": [
+    {
+     "what": "Run 50163550284 failed",
+     "detail": "Azure voice failed: check AZURE_SPEECH_KEY / region, or the free monthly limit.",
+     "fix": "human",
+     "log": "make\tMake the video\t2026-12-17T22:08:24.4035584Z if (!out) throw new Error('script failed the format gate');\nmake\tMake the video\t2026-12-17T22:08:24.4039278Z Error: script failed the format gate\nmake\tMake the video\t2026-12-17T22:08:24.4141297Z ##[error]Process completed with exit code 1."
+    },
+    {
+     "what": "Run 50160680712 failed",
+     "detail": "The script did not pass the format gate.",
+     "fix": "retry",
+     "log": "make\tMake the video\t2026-12-17T22:45:28.3232694Z if (long ? spoken < 1100 : spoken < 80 || spoken > 160) throw new Error(`bad length ${spoken} words`);\nmake\tMake the video\t2026-12-17T22:45:28.3235111Z Error: bad length 1097 words\nmake\tMake the video\t2026-12-17T22:45:28.3301248Z ##[error]Process completed with exit code 1."
+    }
+   ],
+   "actions": []
   }
  ],
  "status": "Run 50163550284 failed; Run 50160680712 failed"
