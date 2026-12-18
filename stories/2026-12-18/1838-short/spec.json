@@ -1,0 +1,162 @@
+{
+ "id": "1838-short",
+ "flavor": "mystery",
+ "format": "short",
+ "style": "editorial",
+ "tone": "tragedy",
+ "comp": "studio",
+ "voice": "af_heart",
+ "date": "Dec 18, 2026",
+ "region": "Japan",
+ "title": "Magnitude 7.2 Earthquake Strikes Off Northern Japan #shorts",
+ "story": "Magnitude 7.2 earthquake strikes off northern Japan",
+ "sources": [
+  "apnews.com: https://apnews.com/article/japan-earthquake-72-hokkaido-57d880a85382001640df3bd35cbeea68",
+  "ctvnews.ca: https://www.ctvnews.ca/climate-and-environment/article/japan-warns-of-possible-major-earthquake-after-magnitude-72-quake-off-hokkaido/",
+  "newagebd.net: https://www.newagebd.net/post/asia/327424/magnitude-72-earthquake-strikes-off-north-japan",
+  "jpost.com: https://www.jpost.com/international/article-918657"
+ ],
+ "image_queries": [
+  "Hokkaido coastline",
+  "Japan Meteorological Agency"
+ ],
+ "footage_queries": [
+  "Hokkaido coast",
+  "Nemuro city",
+  "Japan earthquake damage",
+  "Japan seismograph",
+  "Japan coastline",
+  "Japan meteorological agency",
+  "Pacific Ring of Fire",
+  "Japan tectonic plates",
+  "Hokkaido Nemuro",
+  "Japan emergency response"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "A powerful magnitude 7.2 earthquake struck off the eastern coast of Hokkaido on Friday night.",
+   "src": "apnews.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "MAJOR QUAKE",
+    "big": "7.2 MAGNITUDE | HITS HOKKAIDO",
+    "sub": "Friday night offshore strike",
+    "subAt": "Friday",
+    "photo": "img-0.jpg",
+    "see": "Hokkaido coastline",
+    "credit": "File photo: Syced, CC0"
+   }
+  },
+  {
+   "id": "01-number",
+   "text": "Central Nemuro recorded the strongest shaking, logging an upper 5 on Japan's intensity scale.",
+   "src": "newagebd.net",
+   "vis": {
+    "type": "number",
+    "title": "Seismic Scale",
+    "items": [
+     {
+      "value": "7.2",
+      "label": "Magnitude"
+     }
+    ],
+    "bg": "clip-0.mp4",
+    "credit": "FILE FOOTAGE: Defense Imagery Management Operations Center, 2011, Public domain (US government, DVIDS)"
+   }
+  },
+  {
+   "id": "02-photo",
+   "text": "The quake hit at a depth of about 40 kilometers, according to the Japan Meteorological Agency.",
+   "src": "apnews.com",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-0.mp4",
+    "caption": "Depth of 40 kilometers",
+    "at": "depth",
+    "see": "Japan Meteorological Agency building",
+    "credit": "FILE FOOTAGE: Defense Imagery Management Operations Center, 2011, Public domain (US government, DVIDS)"
+   }
+  },
+  {
+   "id": "03-quote",
+   "text": "Officials state that there was no danger of a tsunami and no tsunami alert was issued.",
+   "src": "ctvnews.ca",
+   "vis": {
+    "type": "quote",
+    "quote": "there was no danger of a tsunami",
+    "who": "Japan Meteorological Agency",
+    "at": "tsunami",
+    "bg": "clip-1.mp4",
+    "credit": "FILE FOOTAGE: Defense Imagery Management Operations Center, 2011, Public domain (US government, DVIDS)"
+   }
+  },
+  {
+   "id": "04-headline",
+   "text": "Agence France-Presse reports there are no immediate reports of casualties or property damage.",
+   "src": "apnews.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "STATUS UPDATE",
+    "big": "NO CASUALTIES | REPORTED YET",
+    "sub": "Authorities assessing situation",
+    "subAt": "casualties",
+    "photo": "clip-1.mp4",
+    "see": "Nemuro city",
+    "credit": "FILE FOOTAGE: Defense Imagery Management Operations Center, 2011, Public domain (US government, DVIDS)"
+   }
+  },
+  {
+   "id": "05-outro",
+   "text": "How do residents stay safe when major earthquakes strike along active tectonic plates? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How do residents stay safe from earthquakes?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Syced, CC0",
+   "page": "https://commons.wikimedia.org/wiki/File:Japan_Meteorological_Agency_in_2022.jpg",
+   "title": "Japan Meteorological Agency in 2022.jpg",
+   "q": "Japan Meteorological Agency"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: Defense Imagery Management Operations Center, 2011, Public domain (US government, DVIDS)",
+   "old": true,
+   "rel": true,
+   "page": "https://www.dvidshub.net/video/387387/operation-tomodachi-uss-essex-flight-deck",
+   "title": "Operation Tomodachi: USS Essex Flight Deck",
+   "q": "Japan earthquake damage",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: Defense Imagery Management Operations Center, 2011, Public domain (US government, DVIDS)",
+   "old": true,
+   "rel": true,
+   "page": "https://www.dvidshub.net/video/388300/uss-ronald-reagan-cvn-76-japan-relief-efforts",
+   "title": "USS Ronald Reagan (CVN 76) Japan Relief Efforts",
+   "q": "Japan coastline",
+   "seg": 0
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "FILE FOOTAGE: U.S. Marine Corps video by Cpl. Samantha Rodriguez, Take, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:U_S_,_Japan_practice_emergency_response_near_Southern_Japan_coast_(951228).webm",
+   "title": "U S , Japan practice emergency response near Southern Japan coast (951228).webm",
+   "q": "Japan emergency response",
+   "seg": 0
+  }
+ ],
+ "speed": 1.03
+}
