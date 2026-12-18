@@ -1,0 +1,192 @@
+{
+ "id": "0908-short",
+ "flavor": "news",
+ "format": "short",
+ "style": "editorial",
+ "tone": "conflict",
+ "comp": "studio",
+ "voice": "af_heart",
+ "date": "Dec 18, 2026",
+ "region": "London",
+ "title": "Burnham Plans To Replace 700-Year-Old House Of Lords With Elected Senate #shorts",
+ "story": "Burnham Plans to Replace House of Lords With Elected Senate",
+ "sources": [
+  "chinadailyasia.com: https://www.chinadailyasia.com/article/644430",
+  "washingtonpost.com: https://www.washingtonpost.com/world/2026/12/17/uks-burnham-seeks-replace-700-year-old-house-lords-with-elected-senate/",
+  "theguardian.com: https://www.theguardian.com/politics/2026/dec/18/burnham-proposes-400-member-uk-senate-consult-king-charles-lords"
+ ],
+ "image_queries": [
+  "Palace of Westminster",
+  "Andy Burnham"
+ ],
+ "footage_queries": [
+  "Palace of Westminster exterior",
+  "UK House of Lords",
+  "UK House of Commons",
+  "Buckingham Palace London",
+  "Westminster Parliament London"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "Prime Minister Andy Burnham has announced a plan to replace the 700-year-old House of Lords with an elected senate.",
+   "src": "theguardian.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "UK REFORM",
+    "big": "Abolishing | House of Lords",
+    "sub": "Prime Minister Andy Burnham's new plan",
+    "subAt": "plan",
+    "photo": "img-0.jpg",
+    "see": "Andy Burnham",
+    "credit": "File photo: Rwendland, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "01-number",
+   "text": "The proposal is part of a plan intended to reduce the chamber from about 800 members down to 400.",
+   "src": "theguardian.com",
+   "vis": {
+    "type": "number",
+    "title": "Chamber Size",
+    "items": [
+     {
+      "value": "800",
+      "label": "current members",
+      "at": "800"
+     },
+     {
+      "value": "400",
+      "label": "proposed senate",
+      "at": "400"
+     }
+    ]
+   }
+  },
+  {
+   "id": "02-photo",
+   "text": "Buckingham Palace made an unusual intervention to discuss practicalities and concerns regarding the reform.",
+   "src": "washingtonpost.com",
+   "vis": {
+    "type": "photo",
+    "photo": "img-1.jpg",
+    "caption": "Buckingham Palace engagement",
+    "see": "Buckingham Palace",
+    "at": "intervention",
+    "credit": "File photo: Diliff, CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "03-quote",
+   "text": "Prime Minister Andy Burnham stated, \"I will not rest until all people and all places are equally represented in our national Parliament.\"",
+   "src": "theguardian.com",
+   "vis": {
+    "type": "quote",
+    "quote": "I will not rest until all people and all places are equally represented in our national Parliament.",
+    "who": "Andy Burnham, Prime Minister",
+    "at": "stated"
+   }
+  },
+  {
+   "id": "04-versus",
+   "text": "Conservative leader Kemi Badenoch dismissed the plan as a \"Christmas wish list\" that fails to tackle the welfare bill or boost defense spending and would lead to higher taxes, while Conservative Lord Nicholas True accused Andy Burnham of \"constitutional vandalism.\"",
+   "src": "chinadailyasia.com",
+   "vis": {
+    "type": "versus",
+    "left": {
+     "label": "Kemi Badenoch",
+     "value": "Christmas wish list",
+     "at": "Badenoch"
+    },
+    "right": {
+     "label": "Lord Nicholas True",
+     "value": "Constitutional vandalism",
+     "at": "True"
+    }
+   },
+   "say": "Conservative leader Kemi Baydnuk dismissed the plan as a \"Christmas wish list\" that fails to tackle the welfare bill or boost defense spending and would lead to higher taxes, while Conservative Lord Nicholas True accused Andy Burnham of \"constitutional vandalism.\""
+  },
+  {
+   "id": "05-headline",
+   "text": "The government plans to introduce formal legislation during the current parliamentary term.",
+   "src": "theguardian.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "NEXT STEPS",
+    "big": "Legislation | Coming Soon",
+    "sub": "Targeting the next general election",
+    "subAt": "legislation",
+    "photo": "img-2.jpg",
+    "see": "Palace of Westminster",
+    "credit": "File photo: Rwendland, CC BY-SA 4.0"
+   },
+   "say": "The government plans to introduce formal legislation during the current par-luh-men-ter-ee term."
+  },
+  {
+   "id": "06-outro",
+   "text": "How will this constitutional battle shape the future of British politics? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How will this shape British politics?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Rwendland, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Andy_Burnham,_2016_Labour_Party_Conference_2.jpg",
+   "title": "Andy Burnham, 2016 Labour Party Conference 2.jpg",
+   "q": "Andy Burnham"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: Diliff, CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Buckingham_Palace,_London_-_April_2009.jpg",
+   "title": "Buckingham Palace, London - April 2009.jpg",
+   "q": "Buckingham Palace"
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: Rwendland, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Andy_Burnham,_2016_Labour_Party_Conference_1.jpg",
+   "title": "Andy Burnham, 2016 Labour Party Conference 1.jpg",
+   "q": "Andy Burnham"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: Kauko Helavuo, 2015, CC BY 3.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:THE_WASHING_(Buckingham_Palace,_London,_UK)_4K.webm",
+   "title": "THE WASHING (Buckingham Palace, London, UK) 4K.webm",
+   "q": "Buckingham Palace London",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: Kauko Helavuo, 2015, CC BY 3.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:THE_WASHING_(Buckingham_Palace,_London,_UK)_4K.webm",
+   "title": "THE WASHING (Buckingham Palace, London, UK) 4K.webm",
+   "q": "Buckingham Palace London",
+   "seg": 1
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "FILE FOOTAGE: Kauko Helavuo, 2015, CC BY 3.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:THE_WASHING_(Buckingham_Palace,_London,_UK)_4K.webm",
+   "title": "THE WASHING (Buckingham Palace, London, UK) 4K.webm",
+   "q": "Buckingham Palace London",
+   "seg": 2
+  }
+ ],
+ "speed": 1.03
+}
