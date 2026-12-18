@@ -1,0 +1,170 @@
+{
+ "id": "0808-short",
+ "flavor": "mystery",
+ "format": "short",
+ "style": "journalism",
+ "tone": "conflict",
+ "comp": "studio",
+ "voice": "af_heart",
+ "date": "Dec 18, 2026",
+ "region": "Belarus",
+ "title": "Lukashenko Threatens Oreshnik Missile Use After US Envoys Leave #shorts",
+ "story": "Lukashenko threatens to fire Russian Oreshnik missile within hours of US envoys' Belarus exit",
+ "sources": [
+  "nv.ua: https://english.nv.ua/nation/lukashenko-threatens-oreshnik-strike-after-italian-journalist-s-question-50668995.html",
+  "ground.news: https://ground.news/article/lukashenko-threatens-to-fire-russian-oreshnik-missile-after-witkoff-kushner-left-belarus-prisoner-swap",
+  "fnnews.com: https://en.fnnews.com/news/202612170030386711",
+  "erienewsnow.com: https://www.erienewsnow.com/news/international/russia-and-ukraine-conduct-their-biggest-prisoner-swap-as-us-envoys-watch/article_9dfe7291-34ab-519d-999d-b28411a47de4.html",
+  "thetruestory.news: https://thetruestory.news/en/world/story/295f4a47-fa61-11f1-aa46-a8a1590471b5",
+  "gab.com: https://alto.gab.com/feed/fox/item/520266"
+ ],
+ "image_queries": [
+  "Alexander Lukashenko",
+  "Novaya Guta border crossing"
+ ],
+ "footage_queries": [
+  "Minsk Belarus",
+  "Belarusian parliament",
+  "Homiel airport",
+  "Novaya Guta border crossing",
+  "Russian missile system",
+  "US special envoys",
+  "Minsk street",
+  "Belarusian flag",
+  "Minsk government building",
+  "Belarusian border"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "Alexander Lukashenko warned he'd personally press the button to fire Russia's Oreshnik missile if Belarus or Russia face aggression.",
+   "src": "Reuters, BelTA",
+   "vis": {
+    "type": "headline",
+    "kicker": "MISSILE THREAT",
+    "big": "LUKASHENKO WARNS | ORESHNIK LAUNCH",
+    "sub": "Direct threat issued",
+    "subAt": "warned",
+    "see": "Alexander Lukashenko"
+   },
+   "say": "Alexander Lukashenko warned he'd personally press the button to fire Russia's Aw-RESH-nik missile if Bellaroos or Russia face aggression."
+  },
+  {
+   "id": "01-photo",
+   "text": "The statements were made in Minsk just after U.S. special envoys Steve Witkoff and Jared Kushner finished a visit.",
+   "src": "Fox News, Ukrainska Pravda",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-1.mp4",
+    "caption": "US envoys visit Minsk",
+    "at": "Minsk",
+    "see": "Minsk Belarus",
+    "credit": "FILE FOOTAGE: Информационное агентство БелТА, 2020, CC BY 3.0"
+   }
+  },
+  {
+   "id": "02-number",
+   "text": "Before departing, the envoys observed a massive prisoner swap involving 2,004 prisoners over two days.",
+   "src": "Reuters, Xinhua News Agency",
+   "vis": {
+    "type": "number",
+    "title": "POW Exchange",
+    "items": [
+     {
+      "value": "2,004",
+      "label": "prisoners swapped",
+      "at": "2,004"
+     }
+    ],
+    "bg": "clip-1.mp4",
+    "credit": "FILE FOOTAGE: Информационное агентство БелТА, 2020, CC BY 3.0"
+   }
+  },
+  {
+   "id": "03-quote",
+   "text": "Jared Kushner called the exchange a \"significant breakthrough,\" while Steve Witkoff hoped it would change perceptions.",
+   "src": "United24 Media",
+   "vis": {
+    "type": "headline",
+    "big": "Jared Kushner, U.S. Envoy",
+    "sub": "",
+    "photo": "clip-2.mp4",
+    "see": "Jared Kushner",
+    "credit": "FILE FOOTAGE: Информационное агентство БелТА, 2020, CC BY 3.0"
+   }
+  },
+  {
+   "id": "04-headline",
+   "text": "It is confirmed that Lukashenko made the threats and the envoys visited, but it is not yet confirmed if the missiles are fully combat ready.",
+   "src": "BelTA, Reuters",
+   "vis": {
+    "type": "headline",
+    "kicker": "STATUS UNCONFIRMED",
+    "big": "MISSILES READY? | STILL UNCLEAR",
+    "sub": "Verification pending",
+    "subAt": "unconfirmed",
+    "see": "Novaya Guta border crossing",
+    "bg": "clip-0.mp4",
+    "credit": "FILE FOOTAGE: Информационное агентство БелТА, 2020, CC BY 3.0"
+   }
+  },
+  {
+   "id": "05-photo",
+   "text": "Regional reports and analysis note that observers are tracking NATO's formal response to the stationing and threats involving the Oreshnik system.",
+   "src": "Ukrainska Pravda, Xinhua News Agency",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-0.mp4",
+    "caption": "Tracking NATO response",
+    "at": "NATO's",
+    "see": "Alexander Lukashenko",
+    "credit": "FILE FOOTAGE: Информационное агентство БелТА, 2020, CC BY 3.0"
+   },
+   "say": "Regional reports and analysis note that observers are tracking NATO's formal response to the stationing and threats involving the Aw-RESH-nik system."
+  },
+  {
+   "id": "06-outro",
+   "text": "How should NATO respond to these missile threats? Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How should NATO respond to these missile threats?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: Информационное агентство БелТА, 2020, CC BY 3.0",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Trip_of_Alexander_Lukashenko_on_the_Zielienalu%C5%BEskaja_Line_by_Stadler_M110_train.webm",
+   "title": "Trip of Alexander Lukashenko on the Zielienalužskaja Line by Stadler M110 train.webm",
+   "q": "Alexander Lukashenko",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: Информационное агентство БелТА, 2020, CC BY 3.0",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Trip_of_Alexander_Lukashenko_on_the_Zielienalu%C5%BEskaja_Line_by_Stadler_M110_train.webm",
+   "title": "Trip of Alexander Lukashenko on the Zielienalužskaja Line by Stadler M110 train.webm",
+   "q": "Alexander Lukashenko",
+   "seg": 1
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "FILE FOOTAGE: Информационное агентство БелТА, 2020, CC BY 3.0",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Trip_of_Alexander_Lukashenko_on_the_Zielienalu%C5%BEskaja_Line_by_Stadler_M110_train.webm",
+   "title": "Trip of Alexander Lukashenko on the Zielienalužskaja Line by Stadler M110 train.webm",
+   "q": "Alexander Lukashenko",
+   "seg": 2
+  }
+ ],
+ "speed": 1.03
+}
