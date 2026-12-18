@@ -6420,6 +6420,19 @@
     }
    ],
    "actions": []
+  },
+  {
+   "at": "2026-12-18T23:00:50.141Z",
+   "ok": false,
+   "problems": [
+    {
+     "what": "Run 50378369448 failed",
+     "detail": "The script did not pass the format gate.",
+     "fix": "retry",
+     "log": "make\tUNKNOWN STEP\t2026-12-18T20:38:22.1013324Z (node:3888) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.\nmake\tUNKNOWN STEP\t2026-12-18T20:38:48.5238887Z if (long ? spoken < 1100 : spoken < 80 || spoken > 160) throw new Error(`bad length ${spoken} words`);\nmake\tUNKNOWN STEP\t2026-12-18T20:38:48.5240077Z Error: bad length 179 words\nmake\tUNKNOWN STEP\t2026-12-18T20:38:48.5315283Z ##[error]Process completed with exit code 1.\nmake\tUNKNOWN STEP\t2026-12-18T20:38:48.9802056Z ^[[36;1mgit commit -qm \"story: $(cat .last-story 2>/dev/null || echo failed run)\"^[[0m\nmake\tUNKNOWN STEP\t2026-12-18T20:38:48.9802899Z ^[[36;1m# several runs can finish together: retry, and on a clash keep this run's records (never fails the run)^[[0m"
+    }
+   ],
+   "actions": []
   }
  ],
  "status": "Run 50378369448 failed"
