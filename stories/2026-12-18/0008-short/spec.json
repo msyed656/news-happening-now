@@ -1,0 +1,199 @@
+{
+ "id": "0008-short",
+ "flavor": "news",
+ "format": "short",
+ "style": "editorial",
+ "tone": "serious",
+ "comp": "studio",
+ "voice": "af_heart",
+ "date": "Dec 18, 2026",
+ "region": "European Union",
+ "title": "EU Fines TikTok Record €1.9 Billion Over Addictive Design #shorts",
+ "story": "TikTok hit with record €1.9bn EU fine over impact of ‘slot machine-like’ app",
+ "sources": [
+  "theguardian.com: https://www.theguardian.com/technology/2026/dec/17/tiktok-record-eu-fine-impact-app-social-media-european-commission",
+  "pbs.org: https://www.pbs.org/newshour/world/eu-fines-tiktok-2-billion-as-regulators-target-features-that-keep-users-scrolling",
+  "siliconrepublic.com: https://www.siliconrepublic.com/business/tiktok-hit-with-record-e1-9bn-eu-fine-for-jeopardising-user-safety",
+  "kbytechnologies.com: https://www.kbytechnologies.com/news-consumer/tiktok-fined-1-91-billion-euros-eu-addictive-design-infinite-scroll",
+  "ground.news: https://ground.news/article/breaking-news-eu-commission-imposes-billions-on-tiktok-for-drug-addiction",
+  "newscord.org: https://newscord.org/article/eu-fines-tiktok-191-billion-orders-design-overhaul--Story_20261217_TikTokfined19bnandto8024b2fe"
+ ],
+ "image_queries": [
+  "European Commission headquarters Brussels",
+  "TikTok app logo"
+ ],
+ "footage_queries": [
+  "European Commission building",
+  "European Union flag Brussels",
+  "TikTok smartphone app",
+  "EU headquarters Brussels",
+  "European Commission press room",
+  "European Union flags",
+  "TikTok logo screen",
+  "European Commission building exterior",
+  "Brussels EU buildings",
+  "TikTok mobile interface"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "The European Union just hit TikTok with a record €1.91 billion fine over addictive design features.",
+   "src": "The Guardian",
+   "vis": {
+    "type": "headline",
+    "kicker": "RECORD EU FINE",
+    "big": "TikTok Hit With €1.91B Penalty",
+    "sub": "Addictive design targeted",
+    "subAt": "addictive",
+    "photo": "img-0.jpg",
+    "see": "European Commission headquarters Brussels",
+    "credit": "File photo: U.S. Department of State from United States, Public domain"
+   }
+  },
+  {
+   "id": "01-quote",
+   "text": "Regulators say the app functions like a slot machine that children can access twenty four seven.",
+   "src": "Silicon Republic",
+   "vis": {
+    "type": "quote",
+    "quote": "The app functions like a slot machine, that even minors can access 24/7.",
+    "who": "Henna Virkkunen, EU Executive Vice-President",
+    "at": "functions",
+    "photo": "img-1.jpg",
+    "see": "Henna Virkkunen",
+    "credit": "File photo: U.S. Department of State from United States, Public domain"
+   }
+  },
+  {
+   "id": "02-number",
+   "text": "Data shows fifteen percent of child users spend over four hours a day on the platform.",
+   "src": "The Guardian",
+   "vis": {
+    "type": "number",
+    "title": "Child Usage Data",
+    "items": [
+     {
+      "value": "15%",
+      "label": "Spend over 4 hours a day",
+      "at": "fifteen"
+     }
+    ]
+   }
+  },
+  {
+   "id": "03-list",
+   "text": "TikTok is now ordered to disable infinite scrolling, autoplay, and night access for minors.",
+   "src": "Associated Press",
+   "vis": {
+    "type": "list",
+    "title": "Required Changes",
+    "items": [
+     {
+      "label": "Disable infinite scroll",
+      "at": "scrolling"
+     },
+     {
+      "label": "Remove autoplay",
+      "at": "autoplay"
+     },
+     {
+      "label": "Night curfews for minors",
+      "at": "minors"
+     }
+    ]
+   }
+  },
+  {
+   "id": "04-versus",
+   "text": "TikTok said it strongly disagreed with the ruling, stating regulators chose to disregard their proposals.",
+   "src": "The Guardian",
+   "vis": {
+    "type": "versus",
+    "left": {
+     "label": "EU",
+     "value": "Put wellbeing over profits",
+     "at": "ruling"
+    },
+    "right": {
+     "label": "TikTok",
+     "value": "Strongly disagreed",
+     "at": "disagreed"
+    }
+   }
+  },
+  {
+   "id": "05-headline",
+   "text": "TikTok must pay within three months and will officially file an appeal in EU courts.",
+   "src": "Associated Press",
+   "vis": {
+    "type": "headline",
+    "kicker": "NEXT STEPS",
+    "big": "TikTok Files Appeal",
+    "sub": "Fine due in three months",
+    "subAt": "appeal",
+    "photo": "img-0.jpg",
+    "see": "TikTok app logo",
+    "credit": "File photo: U.S. Department of State from United States, Public domain"
+   }
+  },
+  {
+   "id": "06-outro",
+   "text": "Should the EU ban infinite scrolling? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "Should the EU ban infinite scrolling?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: U.S. Department of State from United States, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Secretary_Kerry_Delivers_a_Statement_to_Reporters_at_the_European_Commission_Headquarters_in_Brussels_(27659184740).jpg",
+   "title": "Secretary Kerry Delivers a Statement to Reporters at the European Commission Headquarters in Brussels (27659184740).jpg",
+   "q": "European Commission headquarters Brussels"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: U.S. Department of State from United States, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Secretary_Kerry_and_EU_High_Representative_Moghereini_Deliver_Statements_to_Reporters_at_the_European_Commission_Headquarters_in_Brussels_(27324615713).jpg",
+   "title": "Secretary Kerry and EU High Representative Moghereini Deliver Statements to Reporters at the European Commission Headquarters in Brussels (27324615713).jpg",
+   "q": "European Commission headquarters Brussels"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: Kingman100, 2021, CC BY-SA 4.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Europeanunionstuff.ogg",
+   "title": "Europeanunionstuff.ogg",
+   "q": "European Union flags",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: Kingman100, 2021, CC BY-SA 4.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Europeanunionstuff.ogg",
+   "title": "Europeanunionstuff.ogg",
+   "q": "European Union flags",
+   "seg": 1
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "FILE FOOTAGE: Kingman100, 2021, CC BY-SA 4.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Europeanunionstuff.ogg",
+   "title": "Europeanunionstuff.ogg",
+   "q": "European Union flags",
+   "seg": 2
+  }
+ ],
+ "speed": 1.03
+}
