@@ -1,0 +1,305 @@
+{
+ "id": "2307-short",
+ "flavor": "mystery",
+ "format": "short",
+ "style": "journalism",
+ "tone": "conflict",
+ "comp": "studio",
+ "voice": "af_heart",
+ "date": "Dec 18, 2026",
+ "region": "Estonia",
+ "title": "Estonian Defense Minister Warns Russia Preparing For War #shorts",
+ "story": "A NATO Country's Defense Minister Says Moscow Has 'Begun Preparations For a Possible Attack Against NATO'",
+ "sources": [
+  "timesnownews.com: https://www.timesnownews.com/world/europe/russia-ukraine-war-estonia-defence-minister-martin-herem-warning-putin-attack-article-156696009",
+  "clashreport.com: https://clashreport.com/defense/articles/belousov-says-nato-is-preparing-for-large-scale-war-with-russia-around-2030-maa9ho39hjf",
+  "ukranews.com: https://ukranews.com/en/news/1194910-putin-ordered-the-expansion-of-military-infrastructure-near-natos-borders-where-russia-is-setting",
+  "ibtimes.com: https://www.ibtimes.com/estonia-defense-minister-russia-potential-nato-attack-3811087",
+  "brookings.edu: https://www.brookings.edu/articles/how-can-the-united-states-and-europe-manage-russias-shadow-war/",
+  "militarywatchmagazine.com: https://militarywatchmagazine.com/article/russia-warns-nato-war-2030-nuclear-modernisation"
+ ],
+ "image_queries": [
+  "Estonia border",
+  "NATO flag"
+ ],
+ "footage_queries": [
+  "Estonia border",
+  "Russian military",
+  "NATO headquarters",
+  "Vladimir Putin",
+  "Andrei Belousov",
+  "British soldiers",
+  "military fortification",
+  "drone defense",
+  "Moscow Kremlin",
+  "Brussels NATO"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "Estonia's defense chief says Moscow has begun preparations for a possible military attack against NATO by 2028.",
+   "src": "ibtimes.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "BORDER WARNING",
+    "big": "ATTACK PREPARATIONS | BY 2028",
+    "sub": "Estonia warns of potential conflict",
+    "subAt": "conflict",
+    "photo": "clip-7.mp4",
+    "see": "Estonia border",
+    "credit": "Footage: U.S. Army V Corps, 2026, Public domain (US government, DVIDS)"
+   }
+  },
+  {
+   "id": "01-number",
+   "text": "Estonia planned to build 200 bunkers along its border by the end of the year, according to the fact sheet.",
+   "src": "timesnownews.com",
+   "vis": {
+    "type": "number",
+    "title": "Border Bunkers",
+    "items": [
+     {
+      "value": "200",
+      "label": "bunkers built",
+      "at": "200"
+     }
+    ],
+    "bg": "clip-4.mp4",
+    "credit": "FILE FOOTAGE: Canal Youtube de Télam, 2014, CC BY 3.0"
+   }
+  },
+  {
+   "id": "02-photo",
+   "text": "British soldiers are currently helping dig trenches and build fortifications in the area.",
+   "src": "clashreport.com",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-12.mp4",
+    "caption": "British troops assist in Estonia",
+    "subAt": "Estonia",
+    "see": "British Army",
+    "credit": "Footage: Natochannel, 2026, Public domain (US government, DVIDS)"
+   }
+  },
+  {
+   "id": "03-headline",
+   "text": "Russian President Vladimir Putin dismissed Western and European warnings of a Russian invasion of NATO as delusions.",
+   "src": "timesnownews.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "MOSCOW RESPONSE",
+    "big": "PUTIN DISMISSES | WESTERN WARNINGS",
+    "sub": "Decree expands active military",
+    "subAt": "military",
+    "photo": "clip-3.mp4",
+    "see": "Vladimir Putin",
+    "credit": "FILE FOOTAGE: Canal Youtube de Télam, 2014, CC BY 3.0"
+   }
+  },
+  {
+   "id": "04-quote",
+   "text": "Russian Defense Minister Andrei Belousov stated that NATO countries are preparing for a large scale war.",
+   "src": "clashreport.com",
+   "vis": {
+    "type": "quote",
+    "quote": "NATO countries are rapidly preparing for a large-scale war",
+    "who": "Andrei Belousov, Russian Defense Minister",
+    "at": "war",
+    "bg": "clip-5.mp4",
+    "credit": "FILE FOOTAGE: Canal Youtube de Télam, 2014, CC BY 3.0"
+   },
+   "say": "Russian Defense Minister Ahn-dray Bell-oo-sawf stated that NATO countries are preparing for a large scale war."
+  },
+  {
+   "id": "05-versus",
+   "text": "While Estonia hardens its borders, whether Russia intends to launch a direct military offensive remains a matter of strategic projection and dispute according to the fact sheet.",
+   "src": "brookings.edu",
+   "vis": {
+    "type": "versus",
+    "left": {
+     "label": "Estonia",
+     "value": "Preparing for possible attack by 2028"
+    },
+    "right": {
+     "label": "Russia",
+     "value": "Denies plans and blames NATO"
+    },
+    "bg": "clip-6.mp4",
+    "credit": "FILE FOOTAGE: Natochannel, 2026, Public domain (US government, DVIDS)"
+   }
+  },
+  {
+   "id": "06-outro",
+   "text": "What should Europe do now that talks failed? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "What should Europe do now that talks failed?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Crannofonix, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Republic_of_Estonia_border_sign_when_entering_the_country.jpg",
+   "title": "Republic of Estonia border sign when entering the country.jpg",
+   "q": "Estonia border"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: Julian Herzog (Website), CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:British_Army_Westland_WG-13_Lynx_AH7_ZX616_Royal_International_Air_Tattoo_2024_01.jpg",
+   "title": "British Army Westland WG-13 Lynx AH7 ZX616 Royal International Air Tattoo 2024 01.jpg",
+   "q": "British Army"
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: Kulmalukko, CC BY 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Signboard_in_border_of_Estonia_and_Russia.jpg",
+   "title": "Signboard in border of Estonia and Russia.jpg",
+   "q": "Estonia border"
+  },
+  {
+   "file": "img-3.jpg",
+   "credit": "File photo: Silar, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:020230728_NATO_flag_on_private_property.jpg",
+   "title": "020230728 NATO flag on private property.jpg",
+   "q": "NATO flag"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: U.S. Army 314PAOC by Sgt. Joseph Mcdonald, Take, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:British_Army_Air_Corps_Reacts_to_IDF_B-Roll_(1004036).webm",
+   "title": "British Army Air Corps Reacts to IDF B-Roll (1004036).webm",
+   "q": "British Army",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: U.S. Army 314PAOC by Sgt. Joseph Mcdonald, Take, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:British_Army_Air_Corps_Reacts_to_IDF_B-Roll_(1004036).webm",
+   "title": "British Army Air Corps Reacts to IDF B-Roll (1004036).webm",
+   "q": "British Army",
+   "seg": 1
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "FILE FOOTAGE: U.S. Army 314PAOC by Sgt. Joseph Mcdonald, Take, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:British_Army_Air_Corps_Reacts_to_IDF_B-Roll_(1004036).webm",
+   "title": "British Army Air Corps Reacts to IDF B-Roll (1004036).webm",
+   "q": "British Army",
+   "seg": 2
+  },
+  {
+   "file": "clip-3.mp4",
+   "credit": "FILE FOOTAGE: Canal Youtube de Télam, 2014, CC BY 3.0",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Vladimir_Putin_y_Cristina_Kirchner_en_el_Museo_del_Bicentenario.ogv",
+   "title": "Vladimir Putin y Cristina Kirchner en el Museo del Bicentenario.ogv",
+   "q": "Vladimir Putin",
+   "seg": 0
+  },
+  {
+   "file": "clip-4.mp4",
+   "credit": "FILE FOOTAGE: Canal Youtube de Télam, 2014, CC BY 3.0",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Vladimir_Putin_y_Cristina_Kirchner_en_el_Museo_del_Bicentenario.ogv",
+   "title": "Vladimir Putin y Cristina Kirchner en el Museo del Bicentenario.ogv",
+   "q": "Vladimir Putin",
+   "seg": 1
+  },
+  {
+   "file": "clip-5.mp4",
+   "credit": "FILE FOOTAGE: Canal Youtube de Télam, 2014, CC BY 3.0",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Vladimir_Putin_y_Cristina_Kirchner_en_el_Museo_del_Bicentenario.ogv",
+   "title": "Vladimir Putin y Cristina Kirchner en el Museo del Bicentenario.ogv",
+   "q": "Vladimir Putin",
+   "seg": 2
+  },
+  {
+   "file": "clip-6.mp4",
+   "credit": "FILE FOOTAGE: Natochannel, 2026, Public domain (US government, DVIDS)",
+   "old": true,
+   "rel": true,
+   "page": "https://www.dvidshub.net/video/1002895/norwegian-conscripts-guard-natos-northernmost-border-with-russia",
+   "title": "Norwegian conscripts guard NATO’s northernmost border with Russia",
+   "q": "Russian military",
+   "seg": 0
+  },
+  {
+   "file": "clip-7.mp4",
+   "credit": "Footage: U.S. Army V Corps, 2026, Public domain (US government, DVIDS)",
+   "old": false,
+   "rel": true,
+   "page": "https://www.dvidshub.net/video/1033420/b-roll-us-army-soldiers-conduct-m320-and-m500-qualification-ranges-estonia",
+   "title": "B-ROLL: U.S. Army Soldiers conduct M320 and M500 qualification ranges in Estonia",
+   "q": "NATO headquarters",
+   "seg": 0
+  },
+  {
+   "file": "clip-8.mp4",
+   "credit": "FILE FOOTAGE: White House, 2025, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Donald_Trump_Greets_Vladimir_Putin_2025_in_Alaska.webm",
+   "title": "Donald Trump Greets Vladimir Putin 2025 in Alaska.webm",
+   "q": "Vladimir Putin",
+   "seg": 0
+  },
+  {
+   "file": "clip-9.mp4",
+   "credit": "FILE FOOTAGE: White House, 2025, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Donald_Trump_Greets_Vladimir_Putin_2025_in_Alaska.webm",
+   "title": "Donald Trump Greets Vladimir Putin 2025 in Alaska.webm",
+   "q": "Vladimir Putin",
+   "seg": 1
+  },
+  {
+   "file": "clip-10.mp4",
+   "credit": "FILE FOOTAGE: White House, 2025, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Donald_Trump_Greets_Vladimir_Putin_2025_in_Alaska.webm",
+   "title": "Donald Trump Greets Vladimir Putin 2025 in Alaska.webm",
+   "q": "Vladimir Putin",
+   "seg": 2
+  },
+  {
+   "file": "clip-11.mp4",
+   "credit": "FILE FOOTAGE: Natochannel, 2019, Public domain (US government, DVIDS)",
+   "old": true,
+   "rel": true,
+   "page": "https://www.dvidshub.net/video/709188/exercise-engineer-thunder-2019",
+   "title": "Exercise Engineer Thunder 2019 ",
+   "q": "military fortification",
+   "seg": 0
+  },
+  {
+   "file": "clip-12.mp4",
+   "credit": "Footage: Natochannel, 2026, Public domain (US government, DVIDS)",
+   "old": false,
+   "rel": true,
+   "page": "https://www.dvidshub.net/video/1028881/nato-tests-future-technologies-connect-battlefield",
+   "title": "NATO tests future technologies to connect the battlefield",
+   "q": "drone defense",
+   "seg": 0
+  }
+ ],
+ "speed": 1.03
+}
