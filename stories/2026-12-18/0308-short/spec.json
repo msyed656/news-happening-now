@@ -1,0 +1,150 @@
+{
+ "id": "0308-short",
+ "flavor": "news",
+ "format": "short",
+ "style": "editorial",
+ "tone": "tragedy",
+ "comp": "studio",
+ "voice": "af_heart",
+ "date": "Dec 18, 2026",
+ "region": "Oklahoma",
+ "title": "Richard Glossip Sentenced to Time Served #shorts",
+ "story": "Oklahoma’s Richard Glossip won’t return to prison over killing that put him close to execution",
+ "sources": [
+  "beloitdailynews.com: http://www.beloitdailynews.com/news/national-news/oklahoma-s-richard-glossip-won-t-return-to-prison-over-the-killing-that-put-him/article_c4c9762f-3c09-5e70-9fd3-d6a24642166a.html",
+  "pbs.org: https://www.pbs.org/newshour/nation/richard-glossip-sentenced-in-oklahoma-to-time-served-and-probation-in-1997-motel-killing",
+  "omny.fm: https://omny.fm/shows/amy-and-t-j-podcast/after-3-decades-on-death-row-prosecutors-dropped-his-murder-charge-so-why-do-they-want-richard-glossip-back-in-prison",
+  "courthousenews.com: https://www.courthousenews.com/judge-sentences-richard-glossip-to-time-served-and-probation-in-1997-motel-killing",
+  "wtol.com: https://www.wtol.com/article/news/nation-world/oklahoma-death-row-glossip/507-77d98604-6396-42c9-a88e-d6319913cbb3",
+  "newswest9.com: https://www.newswest9.com/article/news/nation-world/oklahoma-death-row-glossip/507-77d98604-6396-42c9-a88e-d6319913cbb3"
+ ],
+ "image_queries": [
+  "Oklahoma County Courthouse",
+  "Richard Glossip"
+ ],
+ "footage_queries": [
+  "Oklahoma courtroom",
+  "Oklahoma County Courthouse",
+  "Supreme Court of the United States",
+  "Oklahoma City"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "Sixty-three-year-old Richard Glossip won't return to prison after decades on death row.",
+   "src": "beloitdailynews.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "DEATH ROW CASE",
+    "big": "Glossip Avoids | Prison Return",
+    "sub": "Sixty-three-year-old sentenced",
+    "subAt": "Sixty-three-year-old",
+    "photo": "img-0.jpg",
+    "see": "Richard Glossip",
+    "credit": "File photo: Joe Ravi, CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "01-number",
+   "text": "The Associated Press says an Oklahoma judge sentenced him to 35 years, credited fully with time served.",
+   "src": "Associated Press",
+   "vis": {
+    "type": "number",
+    "title": "Prison Sentence",
+    "items": [
+     {
+      "value": "35",
+      "label": "years sentenced",
+      "at": "35"
+     },
+     {
+      "value": "63",
+      "label": "years old"
+     }
+    ]
+   }
+  },
+  {
+   "id": "02-photo",
+   "text": "Weeks prior, Glossip pleaded guilty to a lesser accessory charge in a 1997 murder case.",
+   "src": "courthousenews.com",
+   "vis": {
+    "type": "photo",
+    "photo": "img-0.jpg",
+    "caption": "1997 motel killing case",
+    "at": "1997",
+    "see": "Oklahoma County Courthouse",
+    "credit": "File photo: Joe Ravi, CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "03-number",
+   "text": "Prosecutors had argued he was the mastermind and asked the judge for a 45-year sentence.",
+   "src": "wtol.com",
+   "vis": {
+    "type": "number",
+    "title": "Prosecutor Request",
+    "items": [
+     {
+      "value": "45",
+      "label": "years requested",
+      "at": "45-year"
+     }
+    ]
+   }
+  },
+  {
+   "id": "04-list",
+   "text": "Glossip spent nearly 30 years behind bars and maintained his innocence through nine execution dates.",
+   "src": "omny.fm",
+   "vis": {
+    "type": "list",
+    "title": "Case Milestones",
+    "items": [
+     {
+      "label": "nearly 30 years",
+      "at": "30"
+     },
+     {
+      "label": "nine execution dates",
+      "at": "nine"
+     }
+    ]
+   }
+  },
+  {
+   "id": "05-photo",
+   "text": "The U.S. Supreme Court threw out his conviction last year due to prosecutorial misconduct.",
+   "src": "newswest9.com",
+   "vis": {
+    "type": "photo",
+    "photo": "img-0.jpg",
+    "caption": "Supreme Court ruling",
+    "at": "Supreme",
+    "see": "Supreme Court of the United States",
+    "credit": "File photo: Joe Ravi, CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "06-outro",
+   "text": "Will prosecutors attempt further legal challenges? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "Will prosecutors challenge this?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Joe Ravi, CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg",
+   "title": "Panorama of United States Supreme Court Building at Dusk.jpg",
+   "q": "Supreme Court of the United States"
+  }
+ ],
+ "clips": [],
+ "speed": 1.03
+}
