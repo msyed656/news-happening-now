@@ -1,0 +1,298 @@
+{
+ "id": "0708-short",
+ "flavor": "care",
+ "format": "short",
+ "style": "journalism",
+ "tone": "conflict",
+ "comp": "studio",
+ "voice": "af_heart",
+ "date": "Dec 18, 2026",
+ "region": "Washington D.C.",
+ "title": "Congress Overrides Trump Veto In Rare Bipartisan Rebuke #shorts",
+ "story": "A day of Republican defiance exposes the limits of Trump's power",
+ "sources": [
+  "internazionale.it: https://www.internazionale.it/ultime-notizie-reuters/2026/12/18/a-day-of-republican-defiance-exposes-the-limits-of-trump-s-power",
+  "eualive.net: https://eualive.net/u-s-house-votes-to-overturn-trump-epstein-veto-in-extraordinary-act-of-defiance/"
+ ],
+ "image_queries": [
+  "US Capitol building Washington DC",
+  "Donald Trump official portrait"
+ ],
+ "footage_queries": [
+  "US Capitol building",
+  "US House of Representatives chamber",
+  "US Senate chamber",
+  "White House Washington DC",
+  "Donald Trump",
+  "Howard Lutnick",
+  "Thomas Massie",
+  "Jamie Raskin",
+  "US Capitol dome",
+  "Washington DC street"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "Congress just overrode President Trump's veto in a rare bipartisan vote on Capitol Hill.",
+   "src": "internazionale.it",
+   "vis": {
+    "type": "headline",
+    "kicker": "RARE REBUKE",
+    "big": "Congress Overrides|Trump Veto",
+    "sub": "Historic vote on Capitol Hill",
+    "subAt": "Hill",
+    "photo": "img-0.jpg",
+    "see": "US Capitol building",
+    "credit": "File photo: Noclip, Public domain"
+   }
+  },
+  {
+   "id": "01-number",
+   "text": "Lawmakers in the House voted 415 to 5, while the Senate voted 98 to 1 to override the veto concerning Jeffrey Epstein.",
+   "src": "eualive.net",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-0.mp4",
+    "caption": "Veto Override Votes",
+    "credit": "FILE FOOTAGE: The White House, 2026, Public domain"
+   }
+  },
+  {
+   "id": "02-quote",
+   "text": "Republican Representative Thomas Massie said his iron grip on the GOP is over.",
+   "src": "internazionale.it",
+   "vis": {
+    "type": "quote",
+    "quote": "His iron grip on the GOP is over... It is. Today. It's done.",
+    "who": "Thomas Massie, Republican Representative",
+    "at": "over",
+    "bg": "clip-3.mp4",
+    "credit": "FILE FOOTAGE: The White House, 2026, Public domain"
+   }
+  },
+  {
+   "id": "03-photo",
+   "text": "On the same day, Commerce Secretary Howard Lutnick faced a relentless grilling over the Nvidia chip scandal.",
+   "src": "eualive.net",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-1.mp4",
+    "caption": "Commerce Secretary grilled by lawmakers",
+    "at": "grilling",
+    "see": "Howard Lutnick",
+    "credit": "FILE FOOTAGE: The White House, 2026, Public domain"
+   }
+  },
+  {
+   "id": "04-quote",
+   "text": "Democratic Representative Jamie Raskin stated that a cover-up is going on here.",
+   "src": "internazionale.it",
+   "vis": {
+    "type": "quote",
+    "quote": "There's a cover-up. That's what's going on here.",
+    "who": "Jamie Raskin, Democratic Representative",
+    "at": "here",
+    "bg": "clip-4.mp4",
+    "credit": "FILE FOOTAGE: The White House, 2026, Public domain"
+   }
+  },
+  {
+   "id": "05-headline",
+   "text": "Reports say Trump is considering a constitutional challenge to block the legislation and may bring a case to the Supreme Court.",
+   "src": "internazionale.it",
+   "vis": {
+    "type": "headline",
+    "kicker": "LEGAL BATTLE",
+    "big": "Supreme Court Challenge|Considered",
+    "sub": "White House weighs options",
+    "subAt": "Court",
+    "photo": "clip-2.mp4",
+    "see": "US Supreme Court building",
+    "credit": "FILE FOOTAGE: The White House, 2026, Public domain"
+   }
+  },
+  {
+   "id": "06-outro",
+   "text": "How will this bipartisan pushback change Washington power dynamics? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How will this pushback change power dynamics?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Noclip, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Capitol_Building_Full_View.jpg",
+   "title": "Capitol Building Full View.jpg",
+   "q": "US Capitol building"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: Daniel Torok, CC BY 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Howard_Lutnick_2025_(cropped).jpg",
+   "title": "Howard Lutnick 2025 (cropped).jpg",
+   "q": "Howard Lutnick"
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: Unknown author, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Interior_of_the_Supreme_Court_Building_during_a_session,_June_7,_1937.jpg",
+   "title": "Interior of the Supreme Court Building during a session, June 7, 1937.jpg",
+   "q": "US Supreme Court building"
+  },
+  {
+   "file": "img-3.jpg",
+   "credit": "File photo: Antny08, CC0",
+   "page": "https://commons.wikimedia.org/wiki/File:Shot_of_Washington_DC_with_the_Capitol_Building.jpg",
+   "title": "Shot of Washington DC with the Capitol Building.jpg",
+   "q": "US Capitol building Washington DC"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: The White House, 2026, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:President_Trump_Gaggles_with_Press_upon_Arrival_at_the_Capitol_Building,_Jun._24,_2026.webm",
+   "title": "President Trump Gaggles with Press upon Arrival at the Capitol Building, Jun. 24, 2026.webm",
+   "q": "US Capitol building",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: The White House, 2026, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:President_Trump_Gaggles_with_Press_upon_Arrival_at_the_Capitol_Building,_Jun._24,_2026.webm",
+   "title": "President Trump Gaggles with Press upon Arrival at the Capitol Building, Jun. 24, 2026.webm",
+   "q": "US Capitol building",
+   "seg": 1
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "FILE FOOTAGE: The White House, 2026, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:President_Trump_Gaggles_with_Press_upon_Arrival_at_the_Capitol_Building,_Jun._24,_2026.webm",
+   "title": "President Trump Gaggles with Press upon Arrival at the Capitol Building, Jun. 24, 2026.webm",
+   "q": "US Capitol building",
+   "seg": 2
+  },
+  {
+   "file": "clip-3.mp4",
+   "credit": "FILE FOOTAGE: The White House, 2026, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:President_Trump_Gaggles_with_Press_upon_Departure_at_the_Capitol_Building,_Jun._24,_2026.webm",
+   "title": "President Trump Gaggles with Press upon Departure at the Capitol Building, Jun. 24, 2026.webm",
+   "q": "US Capitol building",
+   "seg": 0
+  },
+  {
+   "file": "clip-4.mp4",
+   "credit": "FILE FOOTAGE: The White House, 2026, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:President_Trump_Gaggles_with_Press_upon_Departure_at_the_Capitol_Building,_Jun._24,_2026.webm",
+   "title": "President Trump Gaggles with Press upon Departure at the Capitol Building, Jun. 24, 2026.webm",
+   "q": "US Capitol building",
+   "seg": 1
+  },
+  {
+   "file": "clip-5.mp4",
+   "credit": "FILE FOOTAGE: The White House, 2026, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:President_Trump_Gaggles_with_Press_upon_Departure_at_the_Capitol_Building,_Jun._24,_2026.webm",
+   "title": "President Trump Gaggles with Press upon Departure at the Capitol Building, Jun. 24, 2026.webm",
+   "q": "US Capitol building",
+   "seg": 2
+  },
+  {
+   "file": "clip-6.mp4",
+   "credit": "FILE FOOTAGE: G. Edward Johnson, 2025, CC BY 4.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:2025-12-17_White_House_ballroom_construction_Washington_DC_11-23-28_1.webm",
+   "title": "2025-12-17 White House ballroom construction Washington DC 11-23-28 1.webm",
+   "q": "White House Washington DC",
+   "seg": 0
+  },
+  {
+   "file": "clip-7.mp4",
+   "credit": "FILE FOOTAGE: The White House, 2025, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Donald_Trump_signs_executive_orders_on_January_30,_2025.webm",
+   "title": "Donald Trump signs executive orders on January 30, 2025.webm",
+   "q": "Donald Trump",
+   "seg": 0
+  },
+  {
+   "file": "clip-8.mp4",
+   "credit": "FILE FOOTAGE: The White House, 2025, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Donald_Trump_signs_executive_orders_on_January_30,_2025.webm",
+   "title": "Donald Trump signs executive orders on January 30, 2025.webm",
+   "q": "Donald Trump",
+   "seg": 1
+  },
+  {
+   "file": "clip-9.mp4",
+   "credit": "FILE FOOTAGE: The White House, 2025, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Donald_Trump_signs_executive_orders_on_January_30,_2025.webm",
+   "title": "Donald Trump signs executive orders on January 30, 2025.webm",
+   "q": "Donald Trump",
+   "seg": 2
+  },
+  {
+   "file": "clip-10.mp4",
+   "credit": "FILE FOOTAGE: Thomas Massie, 2025, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Congressman_Thomas_Massie_on_Epstein_Files_Transparency_Act_Release_Deadline_-_12-18-2025.webm",
+   "title": "Congressman Thomas Massie on Epstein Files Transparency Act Release Deadline - 12-18-2025.webm",
+   "q": "Thomas Massie",
+   "seg": 0
+  },
+  {
+   "file": "clip-11.mp4",
+   "credit": "FILE FOOTAGE: Thomas Massie, 2025, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Congressman_Thomas_Massie_on_Epstein_Files_Transparency_Act_Release_Deadline_-_12-18-2025.webm",
+   "title": "Congressman Thomas Massie on Epstein Files Transparency Act Release Deadline - 12-18-2025.webm",
+   "q": "Thomas Massie",
+   "seg": 1
+  },
+  {
+   "file": "clip-12.mp4",
+   "credit": "FILE FOOTAGE: Thomas Massie, 2025, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Congressman_Thomas_Massie_on_Epstein_Files_Transparency_Act_Release_Deadline_-_12-18-2025.webm",
+   "title": "Congressman Thomas Massie on Epstein Files Transparency Act Release Deadline - 12-18-2025.webm",
+   "q": "Thomas Massie",
+   "seg": 2
+  },
+  {
+   "file": "clip-13.mp4",
+   "credit": "FILE FOOTAGE: C-SPAN, 2026, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Heated_Exchange_Between_Rep._Jamie_Raskin_and_Attorney_General_Pam_Bondi.webm",
+   "title": "Heated Exchange Between Rep. Jamie Raskin and Attorney General Pam Bondi.webm",
+   "q": "Jamie Raskin",
+   "seg": 0
+  }
+ ],
+ "speed": 1.03
+}
