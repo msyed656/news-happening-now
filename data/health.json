@@ -6289,6 +6289,25 @@
     }
    ],
    "actions": []
+  },
+  {
+   "at": "2026-12-18T21:01:55.975Z",
+   "ok": false,
+   "problems": [
+    {
+     "what": "Run 50378369448 failed",
+     "detail": "The script did not pass the format gate.",
+     "fix": "retry",
+     "log": "make\tMake the video\t2026-12-18T20:38:48.5238883Z if (long ? spoken < 1100 : spoken < 80 || spoken > 160) throw new Error(`bad length ${spoken} words`);\nmake\tMake the video\t2026-12-18T20:38:48.5240073Z Error: bad length 179 words\nmake\tMake the video\t2026-12-18T20:38:48.5315254Z ##[error]Process completed with exit code 1."
+    },
+    {
+     "what": "Run 50373225532 failed",
+     "detail": "Azure voice failed: check AZURE_SPEECH_KEY / region, or the free monthly limit.",
+     "fix": "human",
+     "log": "make\tRun actions/checkout@v4\t2026-12-18T20:07:14.1370836Z The process '/usr/bin/git' failed with exit code 128\nmake\tRun actions/checkout@v4\t2026-12-18T20:07:29.4827303Z ##[error]error: RPC failed; curl 56 GnuTLS recv error (-110): The TLS connection was non-properly terminated.\nmake\tRun actions/checkout@v4\t2026-12-18T20:07:29.4829250Z ##[error]fatal: protocol error: bad pack header\nmake\tRun actions/checkout@v4\t2026-12-18T20:07:29.4853013Z The process '/usr/bin/git' failed with exit code 128\nmake\tRun actions/checkout@v4\t2026-12-18T20:07:41.5219343Z ##[error]fatal: unable to access 'https://github.com/msyed656/news-happening-now/': Failed to connect to github.com port 443 after 26 ms: Could not connect to server\nmake\tRun actions/checkout@v4\t2026-12-18T20:07:41.5252570Z ##[error]The process '/usr/bin/git' failed with exit code 128"
+    }
+   ],
+   "actions": []
   }
  ],
  "status": "Run 50378369448 failed; Run 50373225532 failed"
