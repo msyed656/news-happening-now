@@ -1,0 +1,328 @@
+{
+ "id": "1908-short",
+ "flavor": "care",
+ "format": "short",
+ "style": "journalism",
+ "tone": "serious",
+ "comp": "studio",
+ "voice": "ms:en-US-BrianNeural",
+ "date": "Dec 18, 2026",
+ "region": "Washington D.C.",
+ "title": "Commerce Secretary Lutnick Defends AI Chip Export Controls #shorts",
+ "story": "Commentary: Howard Lutnick just made the chips scandal look even worse",
+ "sources": [
+  "cbsnews.com: https://www.cbsnews.com/live-updates/howard-lutnick-senate-hearing-nvidia-chips-jensen-huang/",
+  "latimes.com: https://www.latimes.com/business/story/2026-12-18/howard-lutnick-just-made-chips-scandal-look-even-worse"
+ ],
+ "image_queries": [
+  "Howard Lutnick",
+  "United States Capitol"
+ ],
+ "footage_queries": [
+  "Washington US Senate",
+  "US Capitol building",
+  "Howard Lutnick",
+  "Senate Banking Committee",
+  "US Commerce Department",
+  "Nvidia AI chips",
+  "Washington D.C. hearing room",
+  "US Capitol hearing",
+  "Washington D.C. Capitol",
+  "US Senate hearing"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "Commerce Secretary Howard Lutnick called accusations against his agency bunk during a combative Senate hearing.",
+   "src": "cbsnews.com; latimes.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "CHIP SCANDAL",
+    "big": "Lutnick Denies | Corruption",
+    "sub": "Called accusations bunk",
+    "subAt": "bunk",
+    "photo": "clip-6.mp4",
+    "see": "Howard Lutnick",
+    "credit": "Footage: C-SPAN, 2026, Public domain"
+   }
+  },
+  {
+   "id": "01-number",
+   "text": "Lutnick faced three hours of questioning about unauthorized advanced Nvidia AI chips diverted to China.",
+   "src": "cbsnews.com",
+   "vis": {
+    "type": "number",
+    "title": "Hearing Duration",
+    "items": [
+     {
+      "value": "3",
+      "label": "hours of testimony",
+      "at": "three"
+     }
+    ],
+    "bg": "clip-6.mp4",
+    "credit": "Footage: C-SPAN, 2026, Public domain"
+   }
+  },
+  {
+   "id": "02-photo",
+   "text": "Reports say officials kept Singapore-based Megaspeed off the restricted Entity List until last month.",
+   "src": "cbsnews.com; globalnews.ca",
+   "vis": {
+    "type": "photo",
+    "photo": "img-1.jpg",
+    "caption": "Export controls questioned",
+    "see": "United States Capitol",
+    "at": "month",
+    "credit": "File photo: United_States_Capitol_-_west_front.jpg: Architect of the Cap, Public domain"
+   }
+  },
+  {
+   "id": "03-headline",
+   "text": "Lutnick stated he first suspected Megaspeed back in October 2025.",
+   "src": "cbsnews.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "TIMELINE",
+    "big": "Suspected Firm | In 2025",
+    "sub": "First suspected Megaspeed",
+    "subAt": "2025",
+    "photo": "img-2.jpg",
+    "see": "Howard Lutnick",
+    "credit": "File photo: Daniel Torok, Public domain"
+   }
+  },
+  {
+   "id": "04-quote",
+   "text": "Senator Katie Britt pointed out that there is a stark difference between a private no-sell list and a public Entity List.",
+   "src": "cbsnews.com",
+   "vis": {
+    "type": "headline",
+    "big": "Katie Britt, Senator",
+    "sub": "",
+    "photo": "img-3.jpg",
+    "see": "Katie Britt",
+    "credit": "File photo: Office of Senator Katie Britt, Public domain"
+   }
+  },
+  {
+   "id": "05-versus",
+   "text": "Lutnick stated he expects a former Megaspeed executive to be indicted very soon, though the Attorney General clarified the Justice Department does not currently share that specific timeline knowledge.",
+   "src": "cbsnews.com",
+   "vis": {
+    "type": "versus",
+    "left": {
+     "label": "Lutnick",
+     "value": "Expects indictment soon",
+     "at": "soon"
+    },
+    "right": {
+     "label": "Justice Dept",
+     "value": "Timeline unknown",
+     "at": "timeline"
+    }
+   }
+  },
+  {
+   "id": "06-outro",
+   "text": "How can officials prevent export control loopholes? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How can officials prevent export control loopholes?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Daniel Torok, CC BY 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Howard_Lutnick_2025_(cropped).jpg",
+   "title": "Howard Lutnick 2025 (cropped).jpg",
+   "q": "Howard Lutnick"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: United_States_Capitol_-_west_front.jpg: Architect of the Cap, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:United_States_Capitol_west_front_edit2.jpg",
+   "title": "United States Capitol west front edit2.jpg",
+   "q": "United States Capitol"
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: Daniel Torok, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Howard_Lutnick_2025.jpg",
+   "title": "Howard Lutnick 2025.jpg",
+   "q": "Howard Lutnick"
+  },
+  {
+   "file": "img-3.jpg",
+   "credit": "File photo: Office of Senator Katie Britt, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Katie_Britt_(cropped).jpg",
+   "title": "Katie Britt (cropped).jpg",
+   "q": "Katie Britt"
+  },
+  {
+   "file": "img-4.jpg",
+   "credit": "File photo: Tim Green - Nothing Left Unsaid, CC BY 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Howard_Lutnick_interviewed_in_Nothing_Left_Unsaid_Podcast_(2024)_02.png",
+   "title": "Howard Lutnick interviewed in Nothing Left Unsaid Podcast (2024) 02.png",
+   "q": "Howard Lutnick"
+  },
+  {
+   "file": "img-5.jpg",
+   "credit": "File photo: Kurt Kaiser, CC0",
+   "page": "https://commons.wikimedia.org/wiki/File:United_States_Capitol_11.jpg",
+   "title": "United States Capitol 11.jpg",
+   "q": "United States Capitol"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: U.S. Capitol, 2013, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:United_States_Capitol_Dome_Restoration.webm",
+   "title": "United States Capitol Dome Restoration.webm",
+   "q": "United States Capitol",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: U.S. Capitol, 2013, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:United_States_Capitol_Dome_Restoration.webm",
+   "title": "United States Capitol Dome Restoration.webm",
+   "q": "United States Capitol",
+   "seg": 1
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "FILE FOOTAGE: U.S. Capitol, 2013, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:United_States_Capitol_Dome_Restoration.webm",
+   "title": "United States Capitol Dome Restoration.webm",
+   "q": "United States Capitol",
+   "seg": 2
+  },
+  {
+   "file": "clip-3.mp4",
+   "credit": "FILE FOOTAGE: The White House, 2026, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:President_Trump_Gaggles_with_Press_upon_Arrival_at_the_Capitol_Building,_Jun._24,_2026.webm",
+   "title": "President Trump Gaggles with Press upon Arrival at the Capitol Building, Jun. 24, 2026.webm",
+   "q": "US Capitol building",
+   "seg": 0
+  },
+  {
+   "file": "clip-4.mp4",
+   "credit": "FILE FOOTAGE: The White House, 2026, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:President_Trump_Gaggles_with_Press_upon_Arrival_at_the_Capitol_Building,_Jun._24,_2026.webm",
+   "title": "President Trump Gaggles with Press upon Arrival at the Capitol Building, Jun. 24, 2026.webm",
+   "q": "US Capitol building",
+   "seg": 1
+  },
+  {
+   "file": "clip-5.mp4",
+   "credit": "FILE FOOTAGE: The White House, 2026, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:President_Trump_Gaggles_with_Press_upon_Arrival_at_the_Capitol_Building,_Jun._24,_2026.webm",
+   "title": "President Trump Gaggles with Press upon Arrival at the Capitol Building, Jun. 24, 2026.webm",
+   "q": "US Capitol building",
+   "seg": 2
+  },
+  {
+   "file": "clip-6.mp4",
+   "credit": "Footage: C-SPAN, 2026, Public domain",
+   "old": false,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Commerce_Secretary_Howard_Lutnick_-_%22I_expect_Alice_Huang_to_be_indicted%22.webm",
+   "title": "Commerce Secretary Howard Lutnick - \"I expect Alice Huang to be indicted\".webm",
+   "q": "Howard Lutnick",
+   "seg": 0
+  },
+  {
+   "file": "clip-7.mp4",
+   "credit": "FILE FOOTAGE: U.S Senate, 2023, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Senator_Vance_Questions_Efficacy_of_%27Housing_First%27_Policy_at_Senate_Banking_Hearing.webm",
+   "title": "Senator Vance Questions Efficacy of 'Housing First' Policy at Senate Banking Hearing.webm",
+   "q": "Senate Banking Committee",
+   "seg": 0
+  },
+  {
+   "file": "clip-8.mp4",
+   "credit": "FILE FOOTAGE: U.S Senate, 2023, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Senator_Vance_Questions_Efficacy_of_%27Housing_First%27_Policy_at_Senate_Banking_Hearing.webm",
+   "title": "Senator Vance Questions Efficacy of 'Housing First' Policy at Senate Banking Hearing.webm",
+   "q": "Senate Banking Committee",
+   "seg": 1
+  },
+  {
+   "file": "clip-9.mp4",
+   "credit": "FILE FOOTAGE: U.S Senate, 2023, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Senator_Vance_Questions_Efficacy_of_%27Housing_First%27_Policy_at_Senate_Banking_Hearing.webm",
+   "title": "Senator Vance Questions Efficacy of 'Housing First' Policy at Senate Banking Hearing.webm",
+   "q": "Senate Banking Committee",
+   "seg": 2
+  },
+  {
+   "file": "clip-10.mp4",
+   "credit": "FILE FOOTAGE: Chief National Guard Bureau, 2021, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:210112-Z-DZ751-0001_B-roll_of_Army_Gen._Daniel_Hokanson_visiting_National_Guard_members_preparing_to_support_the_upcoming_inauguration,_U.S._Capitol,_Washington,_D.C.,_Jan._12,_2021.webm",
+   "title": "210112-Z-DZ751-0001 B-roll of Army Gen. Daniel Hokanson visiting National Guard members preparing to support the upcoming inauguration, U.S. Capitol, Washington, D.C., Jan. 12, 2021.webm",
+   "q": "Washington D.C. Capitol",
+   "seg": 0
+  },
+  {
+   "file": "clip-11.mp4",
+   "credit": "FILE FOOTAGE: Chief National Guard Bureau, 2021, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:210112-Z-DZ751-0001_B-roll_of_Army_Gen._Daniel_Hokanson_visiting_National_Guard_members_preparing_to_support_the_upcoming_inauguration,_U.S._Capitol,_Washington,_D.C.,_Jan._12,_2021.webm",
+   "title": "210112-Z-DZ751-0001 B-roll of Army Gen. Daniel Hokanson visiting National Guard members preparing to support the upcoming inauguration, U.S. Capitol, Washington, D.C., Jan. 12, 2021.webm",
+   "q": "Washington D.C. Capitol",
+   "seg": 1
+  },
+  {
+   "file": "clip-12.mp4",
+   "credit": "FILE FOOTAGE: Chief National Guard Bureau, 2021, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:210112-Z-DZ751-0001_B-roll_of_Army_Gen._Daniel_Hokanson_visiting_National_Guard_members_preparing_to_support_the_upcoming_inauguration,_U.S._Capitol,_Washington,_D.C.,_Jan._12,_2021.webm",
+   "title": "210112-Z-DZ751-0001 B-roll of Army Gen. Daniel Hokanson visiting National Guard members preparing to support the upcoming inauguration, U.S. Capitol, Washington, D.C., Jan. 12, 2021.webm",
+   "q": "Washington D.C. Capitol",
+   "seg": 2
+  },
+  {
+   "file": "clip-13.mp4",
+   "credit": "FILE FOOTAGE: Sen. Al Franken, 2011, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Senate_Judiciary_Committee_hearing_on_Protecting_Taxpayers_from_Fraud.webm",
+   "title": "Senate Judiciary Committee hearing on Protecting Taxpayers from Fraud.webm",
+   "q": "US Senate hearing",
+   "seg": 0
+  }
+ ],
+ "ms_voice": "en-US-BrianNeural",
+ "ms_rate": "+12%",
+ "ms_pitch": "+5Hz",
+ "ms_volume": "+8%",
+ "ms_punch": "soft"
+}
