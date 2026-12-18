@@ -1,0 +1,212 @@
+{
+ "id": "1008-short",
+ "flavor": "care",
+ "format": "short",
+ "style": "editorial",
+ "tone": "conflict",
+ "comp": "studio",
+ "voice": "af_heart",
+ "date": "Dec 18, 2026",
+ "region": "United Kingdom",
+ "title": "UK PM Burnham Wants House Of Lords Abolished For New Senate #shorts",
+ "story": "UK PM Burnham wants consensus on new Senate after rare intervention by King",
+ "sources": [
+  "independent.co.uk: https://www.independent.co.uk/news/uk/home-news/andy-burnham-senate-britain-house-of-lords-itv-b3105005.html",
+  "tbsnews.net: https://www.tbsnews.net/worldbiz/europe/uk-pm-burnham-wants-consensus-new-senate-after-rare-intervention-king-1636556",
+  "theguardian.com: https://www.theguardian.com/politics/2026/dec/18/burnham-proposes-400-member-uk-senate-consult-king-charles-lords",
+  "yahoo.com: https://nz.news.yahoo.com/burnham-responds-palace-dramatic-intervention-073727511.html",
+  "ft.com: https://www.ft.com/content/82152eaf-9cab-48fd-8941-088f99742fec?syn-25a6b1a6=1",
+  "dailymaverick.co.za: https://www.dailymaverick.co.za/article/2026-12-18-uk-pm-burnham-wants-consensual-path-to-new-400-member-senate/"
+ ],
+ "image_queries": [
+  "Palace of Westminster",
+  "Buckingham Palace"
+ ],
+ "footage_queries": [
+  "Palace of Westminster exterior",
+  "House of Lords chamber",
+  "Buckingham Palace gates",
+  "UK Parliament Westminster",
+  "Andy Burnham speaking",
+  "King Charles III public appearance",
+  "House of Commons UK",
+  "Westminster London",
+  "UK government officials",
+  "British Parliament building"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "UK Prime Minister Andy Burnham announced a 10-year plan to scrap the House of Lords and replace it with an elected Senate.",
+   "src": "theguardian.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "RARE PALACE MOVE",
+    "big": "UK PM Burnham | Scraps Lords",
+    "sub": "Plan triggers Palace response",
+    "subAt": "Palace",
+    "photo": "img-1.jpg",
+    "see": "Buckingham Palace",
+    "credit": "File photo: Diliff, CC BY-SA 3.0"
+   },
+   "say": "UK Prime Minister Andy Buhnum announced a 10-year plan to scrap the House of Lords and replace it with an elected Senate."
+  },
+  {
+   "id": "01-number",
+   "text": "The current House of Lords has just under 800 members, making it far bigger than the House of Commons.",
+   "src": "theguardian.com",
+   "vis": {
+    "type": "number",
+    "title": "House Size",
+    "items": [
+     {
+      "value": "800",
+      "label": "current members",
+      "at": "800"
+     }
+    ]
+   }
+  },
+  {
+   "id": "02-number",
+   "text": "Burnham's 10-year plan proposes to replace the unelected upper chamber with a new Senate of about 400 members.",
+   "src": "theguardian.com, ft.com",
+   "vis": {
+    "type": "number",
+    "title": "Proposed Senate",
+    "items": [
+     {
+      "value": "400",
+      "label": "new senate members",
+      "at": "400"
+     }
+    ]
+   },
+   "say": "Buhnum's 10-year plan proposes to replace the unelected upper chamber with a new Senate of about 400 members."
+  },
+  {
+   "id": "03-quote",
+   "text": "Buckingham Palace issued a response emphasizing the need to discuss practicalities and safeguard legislative scrutiny.",
+   "src": "independent.co.uk",
+   "vis": {
+    "type": "headline",
+    "big": "Buckingham Palace spokesperson",
+    "sub": "",
+    "photo": "img-0.jpg",
+    "see": "Buckingham Palace spokesperson",
+    "credit": "File photo: Rwendland, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "04-versus",
+   "text": "Opposition Conservative figures accused Burnham of constitutional vandalism, calling the proposals half-baked.",
+   "src": "theguardian.com",
+   "vis": {
+    "type": "versus",
+    "left": {
+     "label": "Government",
+     "value": "10-year reform plan"
+    },
+    "right": {
+     "label": "Conservatives",
+     "value": "Constitutional vandalism",
+     "at": "vandalism"
+    }
+   },
+   "say": "Opposition Conservative figures accused Buhnum of constitutional vandalism, calling the proposals half-baked."
+  },
+  {
+   "id": "05-photo",
+   "text": "Burnham stated he wants to build consensus and take the Palace's concerns on board before the next election.",
+   "src": "theguardian.com, yahoo.com",
+   "vis": {
+    "type": "photo",
+    "photo": "img-0.jpg",
+    "caption": "Talks planned with Palace",
+    "at": "consensus",
+    "see": "Andy Burnham",
+    "credit": "File photo: Rwendland, CC BY-SA 4.0"
+   },
+   "say": "Buhnum stated he wants to build consensus and take the Palace's concerns on board before the next election."
+  },
+  {
+   "id": "06-outro",
+   "text": "How can reform balance tradition with public election? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How can reform balance tradition with public election?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Rwendland, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Andy_Burnham,_2016_Labour_Party_Conference_2.jpg",
+   "title": "Andy Burnham, 2016 Labour Party Conference 2.jpg",
+   "q": "Andy Burnham"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: Diliff, CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Buckingham_Palace,_London_-_April_2009.jpg",
+   "title": "Buckingham Palace, London - April 2009.jpg",
+   "q": "Buckingham Palace"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: UK Parliament, 2012, CC BY 3.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:House_of_Commons_Justice_Committee-_The_role_of_the_Committee.webm",
+   "title": "House of Commons Justice Committee- The role of the Committee.webm",
+   "q": "House of Commons UK",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: UK Parliament, 2012, CC BY 3.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:House_of_Commons_Justice_Committee-_The_role_of_the_Committee.webm",
+   "title": "House of Commons Justice Committee- The role of the Committee.webm",
+   "q": "House of Commons UK",
+   "seg": 1
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "FILE FOOTAGE: UK Parliament, 2012, CC BY 3.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:House_of_Commons_Justice_Committee-_The_role_of_the_Committee.webm",
+   "title": "House of Commons Justice Committee- The role of the Committee.webm",
+   "q": "House of Commons UK",
+   "seg": 2
+  },
+  {
+   "file": "clip-3.mp4",
+   "credit": "FILE FOOTAGE: Gzen92, 2011, CC BY-SA 4.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Buckingham_Palace_-_D%C3%A9fil%C3%A9_(Londres,_Angleterre)_(1).ogv",
+   "title": "Buckingham Palace - Défilé (Londres, Angleterre) (1).ogv",
+   "q": "Buckingham Palace",
+   "seg": 0
+  },
+  {
+   "file": "clip-4.mp4",
+   "credit": "FILE FOOTAGE: Gzen92, 2011, CC BY-SA 4.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Buckingham_Palace_-_D%C3%A9fil%C3%A9_(Londres,_Angleterre)_(1).ogv",
+   "title": "Buckingham Palace - Défilé (Londres, Angleterre) (1).ogv",
+   "q": "Buckingham Palace",
+   "seg": 1
+  }
+ ],
+ "speed": 1.03
+}
