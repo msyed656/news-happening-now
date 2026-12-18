@@ -1,0 +1,273 @@
+{
+ "id": "1808-short",
+ "flavor": "news",
+ "format": "short",
+ "style": "journalism",
+ "tone": "conflict",
+ "comp": "studio",
+ "voice": "af_heart",
+ "date": "Dec 18, 2026",
+ "region": "Washington",
+ "title": "Congress Passes Farm Bill With Two Year Delay On SNAP Cuts #shorts",
+ "story": "Congress passes long-awaited farm bill, with 2-year delay to federal SNAP cuts",
+ "sources": [
+  "legis1.com: https://legis1.com/news/farm-bill-senate-passes-delays-snap-cuts-two",
+  "illinois.edu: https://farmdocdaily.illinois.edu/2026/12/the-119th-congress-will-finally-finish-the-farm-bill.html",
+  "cnn.com: https://www.cnn.com/2026/12/18/politics/farm-bill-snap-vote",
+  "kvue.com: https://www.kvue.com/article/news/nation-world/senate-farm-bill-congress-meat-agriculture-food-president-donald-trump/507-3b888420-cc92-4bac-9b91-c09166382542",
+  "washingtonpost.com: https://www.washingtonpost.com/business/2026/12/18/farmers-get-relief-farm-bill-passes/",
+  "cbsnews.com: https://www.cbsnews.com/news/senate-farm-bill-vote-trump/"
+ ],
+ "image_queries": [
+  "US Capitol building",
+  "White House Washington DC"
+ ],
+ "footage_queries": [
+  "US Capitol building",
+  "US House of Representatives chamber",
+  "US Senate chamber",
+  "President Donald Trump",
+  "food pantry line",
+  "grocery store aisle",
+  "agricultural farm tractor",
+  "gasoline fuel pump",
+  "White House exterior",
+  "US Capitol dome"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "Congress just passed a farm bill that delays controversial SNAP cuts for 2 years.",
+   "src": "legis1.com; cnn.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "FARM BILL PASSED",
+    "big": "2-Year Delay | On SNAP Cuts",
+    "sub": "Congress acts",
+    "subAt": "Congress",
+    "photo": "img-0.jpg",
+    "see": "US Capitol building",
+    "credit": "File photo: David Falconer, Public domain"
+   }
+  },
+  {
+   "id": "01-number",
+   "text": "The Senate approved the measure in an 88 to 9 vote on Friday.",
+   "src": "kvue.com; cbsnews.com",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-0.mp4",
+    "caption": "Senate Vote",
+    "credit": "FILE FOOTAGE: The White House, 2026, Public domain"
+   }
+  },
+  {
+   "id": "02-quote",
+   "text": "House Democratic Leader Hakeem Jeffries called saving the benefits a big deal.",
+   "src": "legis1.com",
+   "vis": {
+    "type": "quote",
+    "quote": "Saving SNAP benefits by delaying these cuts for two years... is a big deal.",
+    "who": "Hakeem Jeffries, House Democratic Leader",
+    "at": "deal",
+    "bg": "clip-0.mp4",
+    "credit": "FILE FOOTAGE: The White House, 2026, Public domain"
+   }
+  },
+  {
+   "id": "03-headline",
+   "text": "Meanwhile, Republican Senator Mike Lee criticized the bill on social media.",
+   "src": "kvue.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "SENATE CRITICISM",
+    "big": "Lee Slams | Farm Bill",
+    "sub": "SNAP reform",
+    "subAt": "criticized",
+    "photo": "clip-1.mp4",
+    "see": "Mike Lee US Senator",
+    "credit": "FILE FOOTAGE: The White House, 2026, Public domain"
+   }
+  },
+  {
+   "id": "04-headline",
+   "text": "The legislation also authorizes year round sales of E15 gasoline.",
+   "src": "illinois.edu; cnn.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "ENERGY POLICY",
+    "big": "Year-Round | E15 Sales",
+    "sub": "Fuel authorization",
+    "subAt": "sales",
+    "photo": "clip-12.mp4",
+    "see": "gasoline fuel pump",
+    "credit": "FILE FOOTAGE: Farm Service Agency, 2026, Public domain (US government, DVIDS)"
+   }
+  },
+  {
+   "id": "05-photo",
+   "text": "The bill now goes to President Donald Trump for his signature.",
+   "src": "cnn.com; washingtonpost.com",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-2.mp4",
+    "caption": "Heading to the White House",
+    "at": "President",
+    "see": "President Donald Trump",
+    "credit": "FILE FOOTAGE: The White House, 2026, Public domain"
+   }
+  },
+  {
+   "id": "06-outro",
+   "vis": {
+    "type": "outro",
+    "q": "How should Congress handle SNAP funding?",
+    "cta": "Follow for news every hour"
+   },
+   "text": "How should Congress handle SNAP funding? Tell us in the comments. Follow for news every hour.",
+   "src": ""
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: David Falconer, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:SIGN_OF_THE_PAST_IS_THIS_ABANDONED_GASOLINE_PUMP_WITH_A_PRICE_OF_29.9_CENTS_PER_GALLON._THE_COST_OF_FUEL_HAS_MADE..._-_NARA_-_555508.jpg",
+   "title": "SIGN OF THE PAST IS THIS ABANDONED GASOLINE PUMP WITH A PRICE OF 29.9 CENTS PER GALLON. THE COST OF FUEL HAS MADE... - NARA - 555508.jpg",
+   "q": "gasoline fuel pump"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: The White House, 2026, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:President_Trump_Gaggles_with_Press_upon_Arrival_at_the_Capitol_Building,_Jun._24,_2026.webm",
+   "title": "President Trump Gaggles with Press upon Arrival at the Capitol Building, Jun. 24, 2026.webm",
+   "q": "US Capitol building",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: The White House, 2026, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:President_Trump_Gaggles_with_Press_upon_Arrival_at_the_Capitol_Building,_Jun._24,_2026.webm",
+   "title": "President Trump Gaggles with Press upon Arrival at the Capitol Building, Jun. 24, 2026.webm",
+   "q": "US Capitol building",
+   "seg": 1
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "FILE FOOTAGE: The White House, 2026, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:President_Trump_Gaggles_with_Press_upon_Arrival_at_the_Capitol_Building,_Jun._24,_2026.webm",
+   "title": "President Trump Gaggles with Press upon Arrival at the Capitol Building, Jun. 24, 2026.webm",
+   "q": "US Capitol building",
+   "seg": 2
+  },
+  {
+   "file": "clip-3.mp4",
+   "credit": "FILE FOOTAGE: Trump White House Archived, Take, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:President_Donald_J._Trump_Departure_Ceremony.webm",
+   "title": "President Donald J. Trump Departure Ceremony.webm",
+   "q": "President Donald Trump",
+   "seg": 0
+  },
+  {
+   "file": "clip-4.mp4",
+   "credit": "FILE FOOTAGE: Trump White House Archived, Take, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:President_Donald_J._Trump_Departure_Ceremony.webm",
+   "title": "President Donald J. Trump Departure Ceremony.webm",
+   "q": "President Donald Trump",
+   "seg": 1
+  },
+  {
+   "file": "clip-5.mp4",
+   "credit": "FILE FOOTAGE: Trump White House Archived, Take, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:President_Donald_J._Trump_Departure_Ceremony.webm",
+   "title": "President Donald J. Trump Departure Ceremony.webm",
+   "q": "President Donald Trump",
+   "seg": 2
+  },
+  {
+   "file": "clip-6.mp4",
+   "credit": "FILE FOOTAGE: The White House, 2026, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:President_Trump_Gaggles_with_Press_upon_Departure_at_the_Capitol_Building,_Jun._24,_2026.webm",
+   "title": "President Trump Gaggles with Press upon Departure at the Capitol Building, Jun. 24, 2026.webm",
+   "q": "US Capitol building",
+   "seg": 0
+  },
+  {
+   "file": "clip-7.mp4",
+   "credit": "FILE FOOTAGE: The White House, 2026, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:President_Trump_Gaggles_with_Press_upon_Departure_at_the_Capitol_Building,_Jun._24,_2026.webm",
+   "title": "President Trump Gaggles with Press upon Departure at the Capitol Building, Jun. 24, 2026.webm",
+   "q": "US Capitol building",
+   "seg": 1
+  },
+  {
+   "file": "clip-8.mp4",
+   "credit": "FILE FOOTAGE: The White House, 2026, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:President_Trump_Gaggles_with_Press_upon_Departure_at_the_Capitol_Building,_Jun._24,_2026.webm",
+   "title": "President Trump Gaggles with Press upon Departure at the Capitol Building, Jun. 24, 2026.webm",
+   "q": "US Capitol building",
+   "seg": 2
+  },
+  {
+   "file": "clip-9.mp4",
+   "credit": "FILE FOOTAGE: Trump White House Archived, 2021, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:A_Message_from_President_Donald_J._Trump_(2021-01-07).webm",
+   "title": "A Message from President Donald J. Trump (2021-01-07).webm",
+   "q": "President Donald Trump",
+   "seg": 0
+  },
+  {
+   "file": "clip-10.mp4",
+   "credit": "FILE FOOTAGE: Trump White House Archived, 2021, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:A_Message_from_President_Donald_J._Trump_(2021-01-07).webm",
+   "title": "A Message from President Donald J. Trump (2021-01-07).webm",
+   "q": "President Donald Trump",
+   "seg": 1
+  },
+  {
+   "file": "clip-11.mp4",
+   "credit": "FILE FOOTAGE: Trump White House Archived, 2021, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:A_Message_from_President_Donald_J._Trump_(2021-01-07).webm",
+   "title": "A Message from President Donald J. Trump (2021-01-07).webm",
+   "q": "President Donald Trump",
+   "seg": 2
+  },
+  {
+   "file": "clip-12.mp4",
+   "credit": "FILE FOOTAGE: Farm Service Agency, 2026, Public domain (US government, DVIDS)",
+   "old": true,
+   "rel": true,
+   "page": "https://www.dvidshub.net/video/1012209/package-tractor-idaho-corn-field",
+   "title": "Package: Tractor in Idaho Corn Field",
+   "q": "agricultural farm tractor",
+   "seg": 0
+  }
+ ],
+ "speed": 1.03
+}

@@ -1,0 +1,787 @@
+{
+ "fps": 30,
+ "total": 34.76,
+ "width": 1080,
+ "height": 1920,
+ "style": "journalism",
+ "tone": "conflict",
+ "backdrop": "img-0.jpg",
+ "scenes": [
+  {
+   "id": "00-headline",
+   "start": 0,
+   "voStart": 0.55,
+   "dur": 5.708,
+   "text": "Congress just passed a farm bill that delays controversial SNAP cuts for 2 years.",
+   "src": "legis1.com; cnn.com",
+   "file": "/home/runner/work/news-happening-now/news-happening-now/stories/2026-12-18/1808-short/vo/scene-0.wav",
+   "sentences": [
+    {
+     "text": "Congress just passed a farm bill that delays controversial SNAP cuts for 2 years.",
+     "start": 0.55,
+     "end": 5.488
+    }
+   ],
+   "words": [
+    {
+     "w": "Congress",
+     "k": "congress",
+     "start": 0.55,
+     "end": 1.099
+    },
+    {
+     "w": "just",
+     "k": "just",
+     "start": 1.099,
+     "end": 1.403
+    },
+    {
+     "w": "passed",
+     "k": "passed",
+     "start": 1.403,
+     "end": 1.83
+    },
+    {
+     "w": "a",
+     "k": "a",
+     "start": 1.83,
+     "end": 1.952
+    },
+    {
+     "w": "farm",
+     "k": "farm",
+     "start": 1.952,
+     "end": 2.257
+    },
+    {
+     "w": "bill",
+     "k": "bill",
+     "start": 2.257,
+     "end": 2.562
+    },
+    {
+     "w": "that",
+     "k": "that",
+     "start": 2.562,
+     "end": 2.867
+    },
+    {
+     "w": "delays",
+     "k": "delays",
+     "start": 2.867,
+     "end": 3.293
+    },
+    {
+     "w": "controversial",
+     "k": "controversial",
+     "start": 3.293,
+     "end": 4.147
+    },
+    {
+     "w": "SNAP",
+     "k": "snap",
+     "start": 4.147,
+     "end": 4.452
+    },
+    {
+     "w": "cuts",
+     "k": "cuts",
+     "start": 4.452,
+     "end": 4.756
+    },
+    {
+     "w": "for",
+     "k": "for",
+     "start": 4.756,
+     "end": 5
+    },
+    {
+     "w": "2",
+     "k": "2",
+     "start": 5,
+     "end": 5.122
+    },
+    {
+     "w": "years.",
+     "k": "years",
+     "start": 5.122,
+     "end": 5.488
+    }
+   ],
+   "vis": {
+    "type": "headline",
+    "kicker": "FARM BILL PASSED",
+    "big": "2-Year Delay | On SNAP Cuts",
+    "sub": "Congress acts",
+    "subAt": "Congress",
+    "photo": "img-0.jpg",
+    "see": "US Capitol building",
+    "credit": "File photo: David Falconer, Public domain"
+   }
+  },
+  {
+   "id": "01-number",
+   "start": 5.708,
+   "voStart": 5.808,
+   "dur": 3.948,
+   "text": "The Senate approved the measure in an 88 to 9 vote on Friday.",
+   "src": "kvue.com; cbsnews.com",
+   "file": "/home/runner/work/news-happening-now/news-happening-now/stories/2026-12-18/1808-short/vo/scene-1.wav",
+   "sentences": [
+    {
+     "text": "The Senate approved the measure in an 88 to 9 vote on Friday.",
+     "start": 5.808,
+     "end": 9.436
+    }
+   ],
+   "words": [
+    {
+     "w": "The",
+     "k": "the",
+     "start": 5.808,
+     "end": 6.046
+    },
+    {
+     "w": "Senate",
+     "k": "senate",
+     "start": 6.046,
+     "end": 6.462
+    },
+    {
+     "w": "approved",
+     "k": "approved",
+     "start": 6.462,
+     "end": 6.998
+    },
+    {
+     "w": "the",
+     "k": "the",
+     "start": 6.998,
+     "end": 7.235
+    },
+    {
+     "w": "measure",
+     "k": "measure",
+     "start": 7.235,
+     "end": 7.711
+    },
+    {
+     "w": "in",
+     "k": "in",
+     "start": 7.711,
+     "end": 7.89
+    },
+    {
+     "w": "an",
+     "k": "an",
+     "start": 7.89,
+     "end": 8.068
+    },
+    {
+     "w": "88",
+     "k": "88",
+     "start": 8.068,
+     "end": 8.246
+    },
+    {
+     "w": "to",
+     "k": "to",
+     "start": 8.246,
+     "end": 8.425
+    },
+    {
+     "w": "9",
+     "k": "9",
+     "start": 8.425,
+     "end": 8.544
+    },
+    {
+     "w": "vote",
+     "k": "vote",
+     "start": 8.544,
+     "end": 8.841
+    },
+    {
+     "w": "on",
+     "k": "on",
+     "start": 8.841,
+     "end": 9.02
+    },
+    {
+     "w": "Friday.",
+     "k": "friday",
+     "start": 9.02,
+     "end": 9.436
+    }
+   ],
+   "vis": {
+    "type": "photo",
+    "photo": "clip-0.mp4",
+    "caption": "Senate Vote",
+    "credit": "FILE FOOTAGE: The White House, 2026, Public domain"
+   }
+  },
+  {
+   "id": "02-quote",
+   "start": 9.656,
+   "voStart": 9.756,
+   "dur": 4.903,
+   "text": "House Democratic Leader Hakeem Jeffries called saving the benefits a big deal.",
+   "src": "legis1.com",
+   "file": "/home/runner/work/news-happening-now/news-happening-now/stories/2026-12-18/1808-short/vo/scene-2.wav",
+   "sentences": [
+    {
+     "text": "House Democratic Leader Hakeem Jeffries called saving the benefits a big deal.",
+     "start": 9.756,
+     "end": 14.339
+    }
+   ],
+   "words": [
+    {
+     "w": "House",
+     "k": "house",
+     "start": 9.756,
+     "end": 10.109
+    },
+    {
+     "w": "Democratic",
+     "k": "democratic",
+     "start": 10.109,
+     "end": 10.755
+    },
+    {
+     "w": "Leader",
+     "k": "leader",
+     "start": 10.755,
+     "end": 11.166
+    },
+    {
+     "w": "Hakeem",
+     "k": "hakeem",
+     "start": 11.166,
+     "end": 11.577
+    },
+    {
+     "w": "Jeffries",
+     "k": "jeffries",
+     "start": 11.577,
+     "end": 12.106
+    },
+    {
+     "w": "called",
+     "k": "called",
+     "start": 12.106,
+     "end": 12.518
+    },
+    {
+     "w": "saving",
+     "k": "saving",
+     "start": 12.518,
+     "end": 12.929
+    },
+    {
+     "w": "the",
+     "k": "the",
+     "start": 12.929,
+     "end": 13.164
+    },
+    {
+     "w": "benefits",
+     "k": "benefits",
+     "start": 13.164,
+     "end": 13.693
+    },
+    {
+     "w": "a",
+     "k": "a",
+     "start": 13.693,
+     "end": 13.81
+    },
+    {
+     "w": "big",
+     "k": "big",
+     "start": 13.81,
+     "end": 14.045
+    },
+    {
+     "w": "deal.",
+     "k": "deal",
+     "start": 14.045,
+     "end": 14.339
+    }
+   ],
+   "vis": {
+    "type": "quote",
+    "quote": "Saving SNAP benefits by delaying these cuts for two years... is a big deal.",
+    "who": "Hakeem Jeffries, House Democratic Leader",
+    "at": "deal",
+    "bg": "clip-0.mp4",
+    "credit": "FILE FOOTAGE: The White House, 2026, Public domain"
+   }
+  },
+  {
+   "id": "03-headline",
+   "start": 14.559,
+   "voStart": 14.659,
+   "dur": 4.952,
+   "text": "Meanwhile, Republican Senator Mike Lee criticized the bill on social media.",
+   "src": "kvue.com",
+   "file": "/home/runner/work/news-happening-now/news-happening-now/stories/2026-12-18/1808-short/vo/scene-3.wav",
+   "sentences": [
+    {
+     "text": "Meanwhile, Republican Senator Mike Lee criticized the bill on social media.",
+     "start": 14.659,
+     "end": 19.291
+    }
+   ],
+   "words": [
+    {
+     "w": "Meanwhile,",
+     "k": "meanwhile",
+     "start": 14.659,
+     "end": 15.338
+    },
+    {
+     "w": "Republican",
+     "k": "republican",
+     "start": 15.338,
+     "end": 16.018
+    },
+    {
+     "w": "Senator",
+     "k": "senator",
+     "start": 16.018,
+     "end": 16.512
+    },
+    {
+     "w": "Mike",
+     "k": "mike",
+     "start": 16.512,
+     "end": 16.821
+    },
+    {
+     "w": "Lee",
+     "k": "lee",
+     "start": 16.821,
+     "end": 17.068
+    },
+    {
+     "w": "criticized",
+     "k": "criticized",
+     "start": 17.068,
+     "end": 17.747
+    },
+    {
+     "w": "the",
+     "k": "the",
+     "start": 17.747,
+     "end": 17.994
+    },
+    {
+     "w": "bill",
+     "k": "bill",
+     "start": 17.994,
+     "end": 18.303
+    },
+    {
+     "w": "on",
+     "k": "on",
+     "start": 18.303,
+     "end": 18.488
+    },
+    {
+     "w": "social",
+     "k": "social",
+     "start": 18.488,
+     "end": 18.92
+    },
+    {
+     "w": "media.",
+     "k": "media",
+     "start": 18.92,
+     "end": 19.291
+    }
+   ],
+   "vis": {
+    "type": "headline",
+    "kicker": "SENATE CRITICISM",
+    "big": "Lee Slams | Farm Bill",
+    "sub": "SNAP reform",
+    "subAt": "criticized",
+    "photo": "clip-1.mp4",
+    "see": "Mike Lee US Senator",
+    "credit": "FILE FOOTAGE: The White House, 2026, Public domain"
+   }
+  },
+  {
+   "id": "04-headline",
+   "start": 19.511,
+   "voStart": 19.611,
+   "dur": 5.289,
+   "text": "The legislation also authorizes year round sales of E15 gasoline.",
+   "src": "illinois.edu; cnn.com",
+   "file": "/home/runner/work/news-happening-now/news-happening-now/stories/2026-12-18/1808-short/vo/scene-4.wav",
+   "sentences": [
+    {
+     "text": "The legislation also authorizes year round sales of E15 gasoline.",
+     "start": 19.611,
+     "end": 24.58
+    }
+   ],
+   "words": [
+    {
+     "w": "The",
+     "k": "the",
+     "start": 19.611,
+     "end": 19.917
+    },
+    {
+     "w": "legislation",
+     "k": "legislation",
+     "start": 19.917,
+     "end": 20.834
+    },
+    {
+     "w": "also",
+     "k": "also",
+     "start": 20.834,
+     "end": 21.216
+    },
+    {
+     "w": "authorizes",
+     "k": "authorizes",
+     "start": 21.216,
+     "end": 22.057
+    },
+    {
+     "w": "year",
+     "k": "year",
+     "start": 22.057,
+     "end": 22.44
+    },
+    {
+     "w": "round",
+     "k": "round",
+     "start": 22.44,
+     "end": 22.898
+    },
+    {
+     "w": "sales",
+     "k": "sales",
+     "start": 22.898,
+     "end": 23.357
+    },
+    {
+     "w": "of",
+     "k": "of",
+     "start": 23.357,
+     "end": 23.586
+    },
+    {
+     "w": "E15",
+     "k": "e15",
+     "start": 23.586,
+     "end": 23.892
+    },
+    {
+     "w": "gasoline.",
+     "k": "gasoline",
+     "start": 23.892,
+     "end": 24.58
+    }
+   ],
+   "vis": {
+    "type": "headline",
+    "kicker": "ENERGY POLICY",
+    "big": "Year-Round | E15 Sales",
+    "sub": "Fuel authorization",
+    "subAt": "sales",
+    "photo": "clip-12.mp4",
+    "see": "gasoline fuel pump",
+    "credit": "FILE FOOTAGE: Farm Service Agency, 2026, Public domain (US government, DVIDS)"
+   }
+  },
+  {
+   "id": "05-photo",
+   "start": 24.8,
+   "voStart": 24.9,
+   "dur": 3.498,
+   "text": "The bill now goes to President Donald Trump for his signature.",
+   "src": "cnn.com; washingtonpost.com",
+   "file": "/home/runner/work/news-happening-now/news-happening-now/stories/2026-12-18/1808-short/vo/scene-5.wav",
+   "sentences": [
+    {
+     "text": "The bill now goes to President Donald Trump for his signature.",
+     "start": 24.9,
+     "end": 28.078
+    }
+   ],
+   "words": [
+    {
+     "w": "The",
+     "k": "the",
+     "start": 24.9,
+     "end": 25.105
+    },
+    {
+     "w": "bill",
+     "k": "bill",
+     "start": 25.105,
+     "end": 25.361
+    },
+    {
+     "w": "now",
+     "k": "now",
+     "start": 25.361,
+     "end": 25.566
+    },
+    {
+     "w": "goes",
+     "k": "goes",
+     "start": 25.566,
+     "end": 25.823
+    },
+    {
+     "w": "to",
+     "k": "to",
+     "start": 25.823,
+     "end": 25.976
+    },
+    {
+     "w": "President",
+     "k": "president",
+     "start": 25.976,
+     "end": 26.489
+    },
+    {
+     "w": "Donald",
+     "k": "donald",
+     "start": 26.489,
+     "end": 26.848
+    },
+    {
+     "w": "Trump",
+     "k": "trump",
+     "start": 26.848,
+     "end": 27.155
+    },
+    {
+     "w": "for",
+     "k": "for",
+     "start": 27.155,
+     "end": 27.36
+    },
+    {
+     "w": "his",
+     "k": "his",
+     "start": 27.36,
+     "end": 27.565
+    },
+    {
+     "w": "signature.",
+     "k": "signature",
+     "start": 27.565,
+     "end": 28.078
+    }
+   ],
+   "vis": {
+    "type": "photo",
+    "photo": "clip-2.mp4",
+    "caption": "Heading to the White House",
+    "at": "President",
+    "see": "President Donald Trump",
+    "credit": "FILE FOOTAGE: The White House, 2026, Public domain"
+   }
+  },
+  {
+   "id": "06-outro",
+   "start": 28.298,
+   "voStart": 28.398,
+   "dur": 6.462,
+   "text": "How should Congress handle SNAP funding? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "file": "/home/runner/work/news-happening-now/news-happening-now/stories/2026-12-18/1808-short/vo/scene-6.wav",
+   "sentences": [
+    {
+     "text": "How should Congress handle SNAP funding?",
+     "start": 28.398,
+     "end": 30.385
+    },
+    {
+     "text": "Tell us in the comments.",
+     "start": 30.605,
+     "end": 31.798
+    },
+    {
+     "text": "Follow for news every hour.",
+     "start": 32.018,
+     "end": 33.66
+    }
+   ],
+   "words": [
+    {
+     "w": "How",
+     "k": "how",
+     "start": 28.398,
+     "end": 28.597
+    },
+    {
+     "w": "should",
+     "k": "should",
+     "start": 28.597,
+     "end": 28.944
+    },
+    {
+     "w": "Congress",
+     "k": "congress",
+     "start": 28.944,
+     "end": 29.392
+    },
+    {
+     "w": "handle",
+     "k": "handle",
+     "start": 29.392,
+     "end": 29.739
+    },
+    {
+     "w": "SNAP",
+     "k": "snap",
+     "start": 29.739,
+     "end": 29.988
+    },
+    {
+     "w": "funding?",
+     "k": "funding",
+     "start": 29.988,
+     "end": 30.385
+    },
+    {
+     "w": "Tell",
+     "k": "tell",
+     "start": 30.605,
+     "end": 30.854
+    },
+    {
+     "w": "us",
+     "k": "us",
+     "start": 30.854,
+     "end": 31.003
+    },
+    {
+     "w": "in",
+     "k": "in",
+     "start": 31.003,
+     "end": 31.152
+    },
+    {
+     "w": "the",
+     "k": "the",
+     "start": 31.152,
+     "end": 31.351
+    },
+    {
+     "w": "comments.",
+     "k": "comments",
+     "start": 31.351,
+     "end": 31.798
+    },
+    {
+     "w": "Follow",
+     "k": "follow",
+     "start": 32.018,
+     "end": 32.444
+    },
+    {
+     "w": "for",
+     "k": "for",
+     "start": 32.444,
+     "end": 32.687
+    },
+    {
+     "w": "news",
+     "k": "news",
+     "start": 32.687,
+     "end": 32.991
+    },
+    {
+     "w": "every",
+     "k": "every",
+     "start": 32.991,
+     "end": 33.356
+    },
+    {
+     "w": "hour.",
+     "k": "hour",
+     "start": 33.356,
+     "end": 33.66
+    }
+   ],
+   "vis": {
+    "type": "outro",
+    "q": "How should Congress handle SNAP funding?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "cues": {
+  "boom": {
+   "t": 0,
+   "sfx": "boom"
+  },
+  "01-number.in": {
+   "t": 5.708,
+   "sfx": "whoosh"
+  },
+  "02-quote.in": {
+   "t": 9.656,
+   "sfx": "whoosh"
+  },
+  "02-quote.q": {
+   "t": 14.045,
+   "sfx": "stamp"
+  },
+  "03-headline.in": {
+   "t": 14.559,
+   "sfx": "whoosh"
+  },
+  "03-headline.big": {
+   "t": 14.609,
+   "sfx": "thud"
+  },
+  "04-headline.in": {
+   "t": 19.511,
+   "sfx": "whoosh"
+  },
+  "04-headline.big": {
+   "t": 19.561,
+   "sfx": "thud"
+  },
+  "05-photo.in": {
+   "t": 24.8,
+   "sfx": "whoosh"
+  },
+  "06-outro.in": {
+   "t": 28.298,
+   "sfx": "whoosh"
+  },
+  "06-outro.q": {
+   "t": 28.398,
+   "sfx": "stamp"
+  },
+  "06-outro.cta": {
+   "t": 32.018,
+   "sfx": "pop"
+  }
+ },
+ "sources": [
+  "legis1.com: https://legis1.com/news/farm-bill-senate-passes-delays-snap-cuts-two",
+  "illinois.edu: https://farmdocdaily.illinois.edu/2026/12/the-119th-congress-will-finally-finish-the-farm-bill.html",
+  "cnn.com: https://www.cnn.com/2026/12/18/politics/farm-bill-snap-vote",
+  "kvue.com: https://www.kvue.com/article/news/nation-world/senate-farm-bill-congress-meat-agriculture-food-president-donald-trump/507-3b888420-cc92-4bac-9b91-c09166382542",
+  "washingtonpost.com: https://www.washingtonpost.com/business/2026/12/18/farmers-get-relief-farm-bill-passes/",
+  "cbsnews.com: https://www.cbsnews.com/news/senate-farm-bill-vote-trump/"
+ ],
+ "date": "Dec 18, 2026",
+ "region": "Washington",
+ "tension": "03-headline"
+}
