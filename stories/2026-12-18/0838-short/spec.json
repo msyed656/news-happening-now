@@ -1,0 +1,225 @@
+{
+ "id": "0838-short",
+ "flavor": "care",
+ "format": "short",
+ "style": "editorial",
+ "tone": "conflict",
+ "comp": "studio",
+ "voice": "af_heart",
+ "date": "Dec 18, 2026",
+ "region": "Crimea",
+ "title": "Ukraine Targets Crimean Bridge in Overnight Drone and Missile Assault #shorts",
+ "story": "Ukraine attacks Crimean Bridge, Moscow-installed official says",
+ "sources": [
+  "informat.ro: https://informat.ro/en/international/kerch-bridge-attacked-again-russia-confirms-traffic-suspension-152803",
+  "kyivindependent.com: https://kyivindependent.com/explosions-heard-near-crimean-bridge-as-ukraine-reportedly-targets-key-crossing-again/",
+  "eualive.net: https://eualive.net/ukraine-strikes-crimean-bridge-again-in-overnight-attack-traffic-halted/",
+  "kyfreepress.com.au: https://www.kyfreepress.com.au/world/ukraine-again-strikes-crimean-bridge-official-confirms/",
+  "tbsnews.net: https://www.tbsnews.net/world/ukraine-attacks-crimean-bridge-moscow-installed-official-says-1636536",
+  "turkiyetoday.com: https://www.turkiyetoday.com/world/crimean-bridge-hit-again-weeks-after-road-span-destroyed-3234770"
+ ],
+ "image_queries": [
+  "Crimean Bridge",
+  "Kerch Strait"
+ ],
+ "footage_queries": [
+  "Crimean Bridge",
+  "Kerch Strait",
+  "Crimea bridge traffic",
+  "Kerch bridge railway",
+  "Crimean bridge aerial",
+  "Crimea railway arch",
+  "Kerch bridge inspection",
+  "Crimea emergency services",
+  "Kerch strait bridge",
+  "Crimean peninsula bridge"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "Ukraine launched a combined drone and missile assault targeting the Crimean Bridge overnight, local accounts and monitoring channels state.",
+   "src": "informat.ro, kyivindependent.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "CRIMEAN BRIDGE",
+    "big": "Ukraine Attacks | Crimean Bridge",
+    "sub": "Overnight assault reported",
+    "subAt": "assault",
+    "photo": "img-1.jpg",
+    "see": "Crimean Bridge",
+    "credit": "File photo: Alexxx1979, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "01-number",
+   "text": "Explosions and air defense activity were reported near the Kerch Strait, with local monitoring channels and residents stating the railway arch was hit 5 or 6 times.",
+   "src": "kyivindependent.com, eualive.net",
+   "vis": {
+    "type": "number",
+    "title": "Railway Arch Hits",
+    "items": [
+     {
+      "value": "5",
+      "label": "reported strikes",
+      "at": "times"
+     }
+    ],
+    "bg": "clip-4.mp4",
+    "credit": "FILE FOOTAGE: Flykit production, 2021, CC BY 3.0"
+   }
+  },
+  {
+   "id": "02-headline",
+   "text": "Traffic over the bridge and commuter train services between Kerch and Russia's Krasnodar region were temporarily halted.",
+   "src": "turkiyetoday.com, tbsnews.net",
+   "vis": {
+    "type": "headline",
+    "kicker": "SERVICES HALTED",
+    "big": "Bridge Traffic | Suspended Now",
+    "sub": "Commuter trains halted",
+    "subAt": "halted",
+    "photo": "clip-3.mp4",
+    "see": "Kerch Strait",
+    "credit": "FILE FOOTAGE: Flykit production, 2021, CC BY 3.0"
+   }
+  },
+  {
+   "id": "03-quote",
+   "text": "Sergey Aksyonov, the Moscow installed head of Crimea, confirmed the attack on Telegram and said all necessary services are working on site.",
+   "src": "informat.ro, kyfreepress.com.au",
+   "vis": {
+    "type": "quote",
+    "quote": "The enemy has again attacked the Crimean Bridge.",
+    "who": "Sergey Aksyonov, Head of Crimea",
+    "at": "attack",
+    "bg": "clip-5.mp4",
+    "credit": "FILE FOOTAGE: Flykit production, 2021, CC BY 3.0"
+   }
+  },
+  {
+   "id": "04-versus",
+   "text": "While Russia's Defense Ministry reported intercepting drones over Crimea and the Black Sea, The Kyiv Independent noted that reports could not be immediately verified independently.",
+   "src": "kyivindependent.com, eualive.net",
+   "vis": {
+    "type": "versus",
+    "left": {
+     "label": "Defense Ministry",
+     "value": "Drones intercepted",
+     "at": "intercepting"
+    },
+    "right": {
+     "label": "Outlets",
+     "value": "Damage not confirmed"
+    },
+    "bg": "clip-6.mp4",
+    "credit": "FILE FOOTAGE: Security Service of Ukraine, 2025, CC BY 4.0"
+   }
+  },
+  {
+   "id": "05-outro",
+   "text": "What does this attack mean for upcoming ceasefires? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "What does this attack change?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: NASA, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Kerch_Strait,_Ukraine,_Russia,_near_natural_colors_satellite_image,_LandSat-5,_2011-08-30.jpg",
+   "title": "Kerch Strait, Ukraine, Russia, near natural colors satellite image, LandSat-5, 2011-08-30.jpg",
+   "q": "Kerch Strait"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: Alexxx1979, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Kerch._Crimean_Bridge_P5030811_2350.jpg",
+   "title": "Kerch. Crimean Bridge P5030811 2350.jpg",
+   "q": "Crimean Bridge"
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: Nilsol2, CC0",
+   "page": "https://commons.wikimedia.org/wiki/File:Kerch_strait_detention_times_2018.png",
+   "title": "Kerch strait detention times 2018.png",
+   "q": "Kerch Strait"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: Administration of the President of Russia, 2019, CC BY 4.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Train_Crimean_Bridge_2019.webm",
+   "title": "Train Crimean Bridge 2019.webm",
+   "q": "Crimean Bridge",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: Administration of the President of Russia, 2019, CC BY 4.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Train_Crimean_Bridge_2019.webm",
+   "title": "Train Crimean Bridge 2019.webm",
+   "q": "Crimean Bridge",
+   "seg": 1
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "FILE FOOTAGE: Administration of the President of Russia, 2019, CC BY 4.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Train_Crimean_Bridge_2019.webm",
+   "title": "Train Crimean Bridge 2019.webm",
+   "q": "Crimean Bridge",
+   "seg": 2
+  },
+  {
+   "file": "clip-3.mp4",
+   "credit": "FILE FOOTAGE: Flykit production, 2021, CC BY 3.0",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Crimean_Bridge_in_2021_as_viewed_by_a_FPV_drone.webm",
+   "title": "Crimean Bridge in 2021 as viewed by a FPV drone.webm",
+   "q": "Crimean Bridge",
+   "seg": 0
+  },
+  {
+   "file": "clip-4.mp4",
+   "credit": "FILE FOOTAGE: Flykit production, 2021, CC BY 3.0",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Crimean_Bridge_in_2021_as_viewed_by_a_FPV_drone.webm",
+   "title": "Crimean Bridge in 2021 as viewed by a FPV drone.webm",
+   "q": "Crimean Bridge",
+   "seg": 1
+  },
+  {
+   "file": "clip-5.mp4",
+   "credit": "FILE FOOTAGE: Flykit production, 2021, CC BY 3.0",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Crimean_Bridge_in_2021_as_viewed_by_a_FPV_drone.webm",
+   "title": "Crimean Bridge in 2021 as viewed by a FPV drone.webm",
+   "q": "Crimean Bridge",
+   "seg": 2
+  },
+  {
+   "file": "clip-6.mp4",
+   "credit": "FILE FOOTAGE: Security Service of Ukraine, 2025, CC BY 4.0",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:2025-06-03_Crimean_Bridge_explosion.ogg",
+   "title": "2025-06-03 Crimean Bridge explosion.ogg",
+   "q": "Crimean Bridge",
+   "seg": 0
+  }
+ ],
+ "speed": 1.03
+}
