@@ -1,0 +1,253 @@
+{
+ "id": "0208-short",
+ "flavor": "mystery",
+ "format": "short",
+ "style": "editorial",
+ "tone": "conflict",
+ "comp": "studio",
+ "voice": "af_heart",
+ "date": "Dec 18, 2026",
+ "region": "Washington, D.C.",
+ "title": "Judge Orders Release of Sealed Records in Ilhan Omar Investigation #shorts",
+ "story": "Ilhan Omar’s puzzling deflection turns tables on Trump admin when pressed on sealed docs case",
+ "sources": [
+  "startribune.com: https://www.startribune.com/judge-orders-more-disclosure-of-ilhan-omar-search-warrant-key-evidence-sealed/601943432",
+  "washingtonsun.com: https://www.washingtonsun.com/legal/ilhan-omar-doj-investigation",
+  "mprnews.org: https://www.mprnews.org/story/2026/11/17/judge-to-unseal-some-court-records-behind-federal-search-of-ilhan-omars-home",
+  "clarin.com: https://www.clarin.com/us-news/us-judge-unseals-ilhan-omar-search-warrant-records-what-the-heavily-redacted-documents-say_0_kvmM9vEdWq.html"
+ ],
+ "image_queries": [
+  "Ilhan Omar",
+  "US District Court for the District of Columbia"
+ ],
+ "footage_queries": [
+  "Washington D.C. courthouse",
+  "US Department of Justice building",
+  "US Capitol Washington DC",
+  "Federal courthouse exterior",
+  "Washington D.C. street"
+ ],
+ "scenes": [
+  {
+   "id": "00-number",
+   "text": "Out of 169 pages in a federal search record, 103 were completely blacked out.",
+   "src": "startribune.com",
+   "vis": {
+    "type": "number",
+    "title": "Sealed Record Pages",
+    "items": [
+     {
+      "value": "169",
+      "label": "Total pages",
+      "at": "169"
+     },
+     {
+      "value": "103",
+      "label": "Blacked out",
+      "at": "103"
+     }
+    ]
+   }
+  },
+  {
+   "id": "01-headline",
+   "text": "A federal judge ordered new disclosures in Washington, D.C., tied to the search of Representative Ilhan Omar's home.",
+   "src": "washingtonsun.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "COURT ORDER",
+    "big": "Judge Orders | New Disclosures",
+    "sub": "Washington, D.C. proceedings",
+    "subAt": "Washington",
+    "photo": "clip-0.mp4",
+    "see": "Ilhan Omar",
+    "credit": "FILE FOOTAGE: C-SPAN, 2019, Public domain"
+   }
+  },
+  {
+   "id": "02-quote",
+   "text": "News organizations argued access is necessary because the government made misstatements in court filings.",
+   "src": "mprnews.com",
+   "vis": {
+    "type": "quote",
+    "quote": "Because the public knows that the government made the same misstatement in other filings",
+    "who": "Dana Green, Attorney",
+    "at": "government",
+    "bg": "clip-2.mp4",
+    "credit": "FILE FOOTAGE: C-SPAN, 2019, Public domain"
+   }
+  },
+  {
+   "id": "03-list",
+   "text": "It is confirmed that instructions to protect legislative materials will be released, but the main case stays sealed.",
+   "src": "clarin.com",
+   "vis": {
+    "type": "list",
+    "title": "Document Status",
+    "items": [
+     {
+      "label": "Agent instructions released",
+      "at": "released"
+     },
+     {
+      "label": "67-page affidavit sealed",
+      "at": "sealed"
+     }
+    ],
+    "bg": "clip-1.mp4",
+    "credit": "FILE FOOTAGE: C-SPAN, 2019, Public domain"
+   }
+  },
+  {
+   "id": "04-photo",
+   "text": "Homeland Security agents searched Omar's home on October 12, 2026, amid an investigation into decades-old paperwork.",
+   "src": "startribune.com",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-1.mp4",
+    "caption": "Federal search in Washington",
+    "at": "searched",
+    "see": "US Capitol Washington DC",
+    "credit": "FILE FOOTAGE: C-SPAN, 2019, Public domain"
+   }
+  },
+  {
+   "id": "05-versus",
+   "text": "Omar has not been charged with any crime and has strongly denied wrongdoing, characterizing the investigation as a politically motivated abuse of power and intimidation tactic by the Trump administration.",
+   "src": "washingtonsun.com",
+   "vis": {
+    "type": "versus",
+    "left": {
+     "label": "DOJ Probe",
+     "value": "Ongoing investigation"
+    },
+    "right": {
+     "label": "Omar",
+     "value": "Strongly denies wrongdoing",
+     "at": "wrongdoing"
+    },
+    "bg": "clip-0.mp4",
+    "credit": "FILE FOOTAGE: C-SPAN, 2019, Public domain"
+   }
+  },
+  {
+   "id": "06-outro",
+   "text": "Should these sealed investigative documents be made fully public? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "Should these sealed documents be public?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Kristie Boyd; U.S. House Office of Photoraphy, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Ilhan_Omar,_official_portrait,_116th_Congress.jpg",
+   "title": "Ilhan Omar, official portrait, 116th Congress.jpg",
+   "q": "Ilhan Omar"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: United States District Court for the District of Columbia, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:United_States_District_Court_Judge_for_the_District_of_Columbia_Amir_Ali.jpg",
+   "title": "United States District Court Judge for the District of Columbia Amir Ali.jpg",
+   "q": "US District Court for the District of Columbia"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: C-SPAN, 2019, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Exchange_between_Rep._Ilhan_Omar_and_Elliott_Abrams.webm",
+   "title": "Exchange between Rep. Ilhan Omar and Elliott Abrams.webm",
+   "q": "Ilhan Omar",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: C-SPAN, 2019, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Exchange_between_Rep._Ilhan_Omar_and_Elliott_Abrams.webm",
+   "title": "Exchange between Rep. Ilhan Omar and Elliott Abrams.webm",
+   "q": "Ilhan Omar",
+   "seg": 1
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "FILE FOOTAGE: C-SPAN, 2019, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Exchange_between_Rep._Ilhan_Omar_and_Elliott_Abrams.webm",
+   "title": "Exchange between Rep. Ilhan Omar and Elliott Abrams.webm",
+   "q": "Ilhan Omar",
+   "seg": 2
+  },
+  {
+   "file": "clip-3.mp4",
+   "credit": "FILE FOOTAGE: USDAgov, Take, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:World_War_II_aircraft_fly_above_the_skies_of_Washington,_D_C_on_Friday,_May_8,_2015_on_the_70th_anniversary_of_Victory_in_Europe_(VE)_Day,_as_part_of_the_Arsenal_of_Democracy_World_War_II_Victory_Capitol_Flyove_(20150508-OC-LSC-0105).webm",
+   "title": "World War II aircraft fly above the skies of Washington, D C on Friday, May 8, 2015 on the 70th anniversary of Victory in Europe (VE) Day, as part of the Arsenal of Democracy World War II Victory Capitol Flyove (20150508-OC-LSC-0105).webm",
+   "q": "US Capitol Washington DC",
+   "seg": 0
+  },
+  {
+   "file": "clip-4.mp4",
+   "credit": "FILE FOOTAGE: USDAgov, Take, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:World_War_II_aircraft_fly_above_the_skies_of_Washington,_D_C_on_Friday,_May_8,_2015_on_the_70th_anniversary_of_Victory_in_Europe_(VE)_Day,_as_part_of_the_Arsenal_of_Democracy_World_War_II_Victory_Capitol_Flyove_(20150508-OC-LSC-0105).webm",
+   "title": "World War II aircraft fly above the skies of Washington, D C on Friday, May 8, 2015 on the 70th anniversary of Victory in Europe (VE) Day, as part of the Arsenal of Democracy World War II Victory Capitol Flyove (20150508-OC-LSC-0105).webm",
+   "q": "US Capitol Washington DC",
+   "seg": 1
+  },
+  {
+   "file": "clip-5.mp4",
+   "credit": "FILE FOOTAGE: USDAgov, Take, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:World_War_II_aircraft_fly_above_the_skies_of_Washington,_D_C_on_Friday,_May_8,_2015_on_the_70th_anniversary_of_Victory_in_Europe_(VE)_Day,_as_part_of_the_Arsenal_of_Democracy_World_War_II_Victory_Capitol_Flyove_(20150508-OC-LSC-0105).webm",
+   "title": "World War II aircraft fly above the skies of Washington, D C on Friday, May 8, 2015 on the 70th anniversary of Victory in Europe (VE) Day, as part of the Arsenal of Democracy World War II Victory Capitol Flyove (20150508-OC-LSC-0105).webm",
+   "q": "US Capitol Washington DC",
+   "seg": 2
+  },
+  {
+   "file": "clip-6.mp4",
+   "credit": "FILE FOOTAGE: Chief National Guard Bureau, 2021, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:210112-Z-DZ751-0001_B-roll_of_Army_Gen._Daniel_Hokanson_visiting_National_Guard_members_preparing_to_support_the_upcoming_inauguration,_U.S._Capitol,_Washington,_D.C.,_Jan._12,_2021.webm",
+   "title": "210112-Z-DZ751-0001 B-roll of Army Gen. Daniel Hokanson visiting National Guard members preparing to support the upcoming inauguration, U.S. Capitol, Washington, D.C., Jan. 12, 2021.webm",
+   "q": "US Capitol Washington DC",
+   "seg": 0
+  },
+  {
+   "file": "clip-7.mp4",
+   "credit": "FILE FOOTAGE: Chief National Guard Bureau, 2021, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:210112-Z-DZ751-0001_B-roll_of_Army_Gen._Daniel_Hokanson_visiting_National_Guard_members_preparing_to_support_the_upcoming_inauguration,_U.S._Capitol,_Washington,_D.C.,_Jan._12,_2021.webm",
+   "title": "210112-Z-DZ751-0001 B-roll of Army Gen. Daniel Hokanson visiting National Guard members preparing to support the upcoming inauguration, U.S. Capitol, Washington, D.C., Jan. 12, 2021.webm",
+   "q": "US Capitol Washington DC",
+   "seg": 1
+  },
+  {
+   "file": "clip-8.mp4",
+   "credit": "FILE FOOTAGE: Chief National Guard Bureau, 2021, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:210112-Z-DZ751-0001_B-roll_of_Army_Gen._Daniel_Hokanson_visiting_National_Guard_members_preparing_to_support_the_upcoming_inauguration,_U.S._Capitol,_Washington,_D.C.,_Jan._12,_2021.webm",
+   "title": "210112-Z-DZ751-0001 B-roll of Army Gen. Daniel Hokanson visiting National Guard members preparing to support the upcoming inauguration, U.S. Capitol, Washington, D.C., Jan. 12, 2021.webm",
+   "q": "US Capitol Washington DC",
+   "seg": 2
+  }
+ ],
+ "speed": 1.03
+}
