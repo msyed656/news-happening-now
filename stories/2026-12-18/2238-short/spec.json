@@ -1,0 +1,206 @@
+{
+ "id": "2238-short",
+ "flavor": "news",
+ "format": "short",
+ "style": "editorial",
+ "tone": "tragedy",
+ "comp": "studio",
+ "voice": "af_heart",
+ "date": "Dec 18, 2026",
+ "region": "New York",
+ "title": "Luigi Mangione Sentenced to Over 35 Years for Brian Thompson Murder #shorts",
+ "story": "Live updates: Luigi Mangione sentenced to just over 35 years in prison",
+ "sources": [
+  "cbsnews.com: https://www.cbsnews.com/newyork/live-updates/luigi-mangione-awaiting-federal-sentencing-inside-nyc-courtroom/",
+  "opb.org: https://www.opb.org/article/2026/12/18/luigi-mangione-gets-more-than-35-years-in-prison-in-the-killing-of-unitedhealthcare-s-brian-thompson/",
+  "cnn.com: https://www.cnn.com/2026/12/18/us/live-news/luigi-mangione-federal-sentencing"
+ ],
+ "image_queries": [
+  "Luigi Mangione",
+  "UnitedHealthcare"
+ ],
+ "footage_queries": [
+  "New York federal court",
+  "Manhattan street New York",
+  "UnitedHealthcare building New York",
+  "New York courthouse",
+  "Lower Manhattan street",
+  "New York police department",
+  "Manhattan hotel New York",
+  "New York federal building",
+  "New York news conference",
+  "Manhattan sidewalk"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "Luigi Mangione was sentenced in federal court to just over 35 years in prison for the killing of UnitedHealthcare CEO Brian Thompson.",
+   "src": "cnn.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "FEDERAL SENTENCE",
+    "big": "Luigi Mangione | Gets 35 Years",
+    "sub": "For CEO killing",
+    "subAt": "killing",
+    "photo": "img-0.jpg",
+    "see": "Luigi Mangione",
+    "credit": "File photo: Quintin Soloviev, CC BY 4.0"
+   },
+   "say": "Luigi manjeeohni was sentenced in federal court to just over 35 years in prison for the killing of UnitedHealthcare CEO Brian Thompson."
+  },
+  {
+   "id": "01-number",
+   "text": "Prosecutors had sought the maximum sentence of life in prison for the 28 year old defendant.",
+   "src": "opb.org",
+   "vis": {
+    "type": "number",
+    "title": "Sentence Details",
+    "items": [
+     {
+      "value": "28",
+      "label": "defendant age",
+      "at": "old"
+     },
+     {
+      "value": "425",
+      "label": "months in prison",
+      "at": "prison"
+     }
+    ]
+   }
+  },
+  {
+   "id": "02-quote",
+   "text": "U.S. Attorney Jamie McDonald said Mangione thought he would get away with it, but the Department of Justice will hold killers accountable.",
+   "src": "cnn.com",
+   "vis": {
+    "type": "quote",
+    "quote": "Mangione thought he would get away with it. He was wrong.",
+    "who": "Jamie McDonald, U.S. Attorney"
+   },
+   "say": "U.S. Attorney Jamie McDonald said manjeeohni thought he would get away with it, but the Department of Justice will hold killers accountable."
+  },
+  {
+   "id": "03-quote",
+   "text": "Paulette Thompson, the widow of the 50 year old victim, told the court that the killer did not murder a symbol, he murdered Brian.",
+   "src": "cbsnews.com",
+   "vis": {
+    "type": "quote",
+    "quote": "The killer did not murder a symbol. He murdered Brian.",
+    "who": "Paulette Thompson, Widow",
+    "at": "Brian"
+   }
+  },
+  {
+   "id": "04-photo",
+   "text": "Mangione pleaded guilty in August to federal stalking charges, admitting to trailing and shooting Thompson outside a Manhattan hotel in December 2024.",
+   "src": "opb.org",
+   "vis": {
+    "type": "photo",
+    "photo": "img-1.jpg",
+    "caption": "Manhattan crime scene",
+    "at": "hotel",
+    "see": "Manhattan skyline",
+    "credit": "File photo: Christian David, CC BY-SA 4.0"
+   },
+   "say": "manjeeohni pleaded guilty in August to federal stalking charges, admitting to trailing and shooting Thompson outside a Manhattan hotel in December 2024."
+  },
+  {
+   "id": "05-list",
+   "text": "Mangione still faces a separate state trial on murder and weapons possession charges.",
+   "src": "cbsnews.com",
+   "vis": {
+    "type": "list",
+    "title": "Next Legal Steps",
+    "items": [
+     {
+      "label": "State trial pending",
+      "at": "trial"
+     },
+     {
+      "label": "Murder charges",
+      "at": "murder"
+     },
+     {
+      "label": "Weapons possession",
+      "at": "charges"
+     }
+    ]
+   },
+   "say": "manjeeohni still faces a separate state trial on murder and weapons possession charges."
+  },
+  {
+   "id": "06-outro",
+   "text": "How does corporate security prevent these targeted attacks on executives? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How does corporate security prevent these targeted attacks?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Quintin Soloviev, CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Luigi_Mangione_arrest_table_in_Altoona.jpg",
+   "title": "Luigi Mangione arrest table in Altoona.jpg",
+   "q": "Luigi Mangione"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: Christian David, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Brooklyn_Bridge_and_the_Lower_Manhattan_skyline_from_Pebble_Beach,_New_York.jpg",
+   "title": "Brooklyn Bridge and the Lower Manhattan skyline from Pebble Beach, New York.jpg",
+   "q": "Manhattan skyline"
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: Gabriele85, CC0",
+   "page": "https://commons.wikimedia.org/wiki/File:Luigi_Mangione_inspired_graffiti_in_Lucca.jpg",
+   "title": "Luigi Mangione inspired graffiti in Lucca.jpg",
+   "q": "Luigi Mangione"
+  },
+  {
+   "file": "img-3.jpg",
+   "credit": "File photo: Chad Davis, CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Police_watch_the_UnitedHealthcare_Headquarters_(54190504937).jpg",
+   "title": "Police watch the UnitedHealthcare Headquarters (54190504937).jpg",
+   "q": "UnitedHealthcare"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: the Dronalist, 2021, CC BY 3.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Aerial_views_of_Lower_Manhattan_and_Tribeca_in_autumn_at_sunrise_including_56_Leonard,_AT%26T_building,_32_6th_Avenue_and_60_Hudson_Street,_New_York_City,_USA.webm",
+   "title": "Aerial views of Lower Manhattan and Tribeca in autumn at sunrise including 56 Leonard, AT&T building, 32 6th Avenue and 60 Hudson Street, New York City, USA.webm",
+   "q": "Manhattan street New York",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: the Dronalist, 2021, CC BY 3.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Aerial_views_of_Lower_Manhattan_and_Tribeca_in_autumn_at_sunrise_including_56_Leonard,_AT%26T_building,_32_6th_Avenue_and_60_Hudson_Street,_New_York_City,_USA.webm",
+   "title": "Aerial views of Lower Manhattan and Tribeca in autumn at sunrise including 56 Leonard, AT&T building, 32 6th Avenue and 60 Hudson Street, New York City, USA.webm",
+   "q": "Manhattan street New York",
+   "seg": 1
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "FILE FOOTAGE: the Dronalist, 2021, CC BY 3.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Aerial_views_of_Lower_Manhattan_and_Tribeca_in_autumn_at_sunrise_including_56_Leonard,_AT%26T_building,_32_6th_Avenue_and_60_Hudson_Street,_New_York_City,_USA.webm",
+   "title": "Aerial views of Lower Manhattan and Tribeca in autumn at sunrise including 56 Leonard, AT&T building, 32 6th Avenue and 60 Hudson Street, New York City, USA.webm",
+   "q": "Manhattan street New York",
+   "seg": 2
+  }
+ ],
+ "speed": 1.03
+}
