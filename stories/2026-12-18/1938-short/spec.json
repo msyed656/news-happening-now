@@ -1,0 +1,141 @@
+{
+ "id": "1938-short",
+ "flavor": "news",
+ "format": "short",
+ "style": "editorial",
+ "tone": "tragedy",
+ "comp": "studio",
+ "voice": "af_heart",
+ "date": "Dec 18, 2026",
+ "region": "Italy",
+ "title": "Migrant Boat Sinks Off Lampedusa Leaving 16 Dead #shorts",
+ "story": "16 migrants dead after boat sinks off Italian island: \"Small children lying lifeless on the beach\"",
+ "sources": [
+  "cbsnews.com: https://www.cbsnews.com/news/migrants-dead-shipwreck-italy-lampedusa-island/",
+  "triblive.com: https://triblive.com/news/world/at-least-14-migrants-including-6-children-die-in-shipwreck-off-italian-island-of-lampedusa/",
+  "reflector.com: https://www.reflector.com/news/national/at-least-14-migrants-including-6-children-die-in-shipwreck-off-italian-island-of-lampedusa/article_22afd544-2b2e-53ef-b7ee-4dcd253fec50.html",
+  "newscord.org: https://newscord.org/article/boat-carrying-49-migrants-hits-rocks-off-lampedusa-at-least-14-dead--Story_20261218_Atleast14migrantsdeaa3fbe601",
+  "express.co.uk: https://www.express.co.uk/news/world/2275248/horror-migrant-boat-sinks-killing",
+  "operativmm.az: https://operativmm.az/en/post/14-migrants-killed-in-boat-sinking-off-italy/92998"
+ ],
+ "image_queries": [
+  "Lampedusa coast",
+  "Italian Coast Guard boat"
+ ],
+ "footage_queries": [
+  "Lampedusa island coast",
+  "Italian Coast Guard rescue",
+  "Mediterranean Sea water",
+  "Lampedusa harbor",
+  "Italian police boat",
+  "Red Cross Italy",
+  "Cala Maluk Lampedusa",
+  "Zuwara Libya coast",
+  "Lampione island",
+  "Pelagie islands"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "Sixteen migrants died after a rubber dinghy struck rocks in the dark just meters from safety off Lampedusa.",
+   "src": "cbsnews.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "TRAGIC SHIPWRECK",
+    "big": "16 Migrants Die | Off Lampedusa",
+    "sub": "Boat strikes rocks in the dark",
+    "subAt": "rocks",
+    "photo": "img-0.jpg",
+    "see": "Lampedusa coast",
+    "credit": "File photo: oscepa, CC BY-SA 2.0"
+   },
+   "say": "Sixteen migrants died after a rubber dinghy struck rocks in the dark just meters from safety off Lahmpaduzuh."
+  },
+  {
+   "id": "01-number",
+   "text": "The eight-meter dinghy carried 49 people who departed from Libya, according to survivors.",
+   "src": "Associated Press",
+   "vis": {
+    "type": "number",
+    "title": "People on Board",
+    "items": [
+     {
+      "value": "49",
+      "label": "Migrants on dinghy",
+      "at": "49"
+     }
+    ]
+   }
+  },
+  {
+   "id": "02-quote",
+   "text": "Lampedusa Mayor Filippo Mannino says he saw the lifeless bodies of three small children on the beach.",
+   "src": "CBS News",
+   "vis": {
+    "type": "quote",
+    "quote": "I saw the bodies of three small children lying lifeless on the beach",
+    "who": "Filippo Mannino, Mayor of Lampedusa",
+    "at": "bodies"
+   },
+   "say": "Lahmpaduzuh Mayor Filippo Mannino says he saw the lifeless bodies of three small children on the beach."
+  },
+  {
+   "id": "03-number",
+   "text": "Thirty-two people survived the disaster, while search and rescue operations remain underway.",
+   "src": "BBC",
+   "vis": {
+    "type": "number",
+    "title": "Survivors",
+    "items": [
+     {
+      "value": "32",
+      "label": "People survived",
+      "at": "Thirty-two"
+     }
+    ]
+   }
+  },
+  {
+   "id": "04-photo",
+   "text": "Italian Premier Giorgia Meloni expressed condolences and stated the tragedy underscores the need to combat human smuggling.",
+   "src": "Associated Press",
+   "vis": {
+    "type": "photo",
+    "photo": "img-1.jpg",
+    "caption": "Rescuers respond off Lampedusa",
+    "at": "Meloni",
+    "see": "Italian Coast Guard boat",
+    "credit": "File photo: oscepa, CC BY-SA 2.0"
+   },
+   "say": "Italian Premier Jorjuh Meloni expressed condolences and stated the tragedy underscores the need to combat human smuggling."
+  },
+  {
+   "id": "05-outro",
+   "text": "How can governments prevent these tragedies while securing maritime borders? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How can governments prevent these maritime tragedies?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: oscepa, CC BY-SA 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Meeting_with_Guardia_di_Finanza_and_Coast_Guard_at_Favaloro_Pier,_Lampedusa,_7_March_2024_-_11.jpg",
+   "title": "Meeting with Guardia di Finanza and Coast Guard at Favaloro Pier, Lampedusa, 7 March 2024 - 11.jpg",
+   "q": "Lampedusa coast"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: oscepa, CC BY-SA 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Meeting_with_Guardia_di_Finanza_and_Coast_Guard_at_Favaloro_Pier,_Lampedusa,_7_March_2024_-_16.jpg",
+   "title": "Meeting with Guardia di Finanza and Coast Guard at Favaloro Pier, Lampedusa, 7 March 2024 - 16.jpg",
+   "q": "Lampedusa coast"
+  }
+ ],
+ "clips": [],
+ "speed": 1.03
+}
