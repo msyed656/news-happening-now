@@ -6051,6 +6051,19 @@
     }
    ],
    "actions": []
+  },
+  {
+   "at": "2026-12-18T14:15:33.868Z",
+   "ok": false,
+   "problems": [
+    {
+     "what": "Run 50306566261 failed",
+     "detail": "No story passed the fact check this hour (fewer than 2 independent outlets). Nothing was published, on purpose.",
+     "fix": "retry",
+     "log": "make\tMake the video\t2026-12-18T14:09:58.1954727Z if (!cands.length && !process.env.BRIEF) throw new Error('no new trending world story found');\nmake\tMake the video\t2026-12-18T14:09:58.1955451Z Error: no new trending world story found\nmake\tMake the video\t2026-12-18T14:09:58.2005916Z ##[error]Process completed with exit code 1."
+    }
+   ],
+   "actions": []
   }
  ],
  "status": "Run 50306566261 failed"
