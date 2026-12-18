@@ -1,0 +1,273 @@
+{
+ "id": "0408-short",
+ "flavor": "care",
+ "format": "short",
+ "style": "poster",
+ "tone": "serious",
+ "comp": "studio",
+ "voice": "af_heart",
+ "date": "Dec 18, 2026",
+ "region": "United States",
+ "title": "US Population Growth Hits Historic Low As Immigration Drops #shorts",
+ "story": "Trump’s immigration crackdown is already reshaping America’s demography",
+ "sources": [
+  "newscord.org: https://newscord.org/article/us-net-immigration-turns-negative-for-first-time-since-1930s--Story_20261217_ImmigrationinOutrigh90746532",
+  "wclk.com: https://www.wclk.com/2026-12-17/u-s-population-growth-slows-sharply-as-17-states-and-washington-d-c-see-declines",
+  "wbal.com: https://www.wbal.com/more-people-left-the-us-than-moved-into-it-amid-trumps-immigration-crackdown-census-data-show",
+  "channelnewsasia.com: https://www.channelnewsasia.com/world/us-records-first-net-migration-loss-in-more-70-years-census-bureau-says-6724046",
+  "9news.com: https://www.9news.com/article/syndication/associatedpress/trump-administrations-immigration-crackdown-contributed-to-a-drop-in-the-us-growth-rate-last-year/616-8d1ba2fe-f5cf-4379-9f80-73225e88a389",
+  "straitstimes.com: https://www.straitstimes.com/world/united-states/us-population-poised-for-historic-decline-under-trumps-immigration-crackdown"
+ ],
+ "image_queries": [
+  "US Census Bureau building",
+  "Donald Trump immigration policy"
+ ],
+ "footage_queries": [
+  "US Census Bureau",
+  "White House Washington DC",
+  "ICE detention facility",
+  "US immigration officers",
+  "Capitol Hill Washington",
+  "US Citizenship and Immigration Services",
+  "New York city street",
+  "Los Angeles immigration",
+  "US border security",
+  "Washington DC skyline"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "U.S. population growth has hit its slowest rate in history, marking the first net migration loss in decades.",
+   "src": "newscord.org",
+   "vis": {
+    "type": "headline",
+    "kicker": "CENSUS DATA",
+    "big": "Slowest Growth | In History",
+    "sub": "Net migration turns negative",
+    "subAt": "loss",
+    "photo": "clip-4.mp4",
+    "see": "US Census Bureau building",
+    "credit": "Footage: C-SPAN, 2026, Public domain"
+   }
+  },
+  {
+   "id": "01-photo",
+   "text": "President Trump's administration and ICE crackdown policies are cited as a primary driver of this shift.",
+   "src": "wclk.com",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-6.mp4",
+    "caption": "Crackdown policies drive shift",
+    "at": "driver",
+    "see": "Donald Trump",
+    "credit": "Footage: C-SPAN, 2026, Public domain"
+   }
+  },
+  {
+   "id": "02-number",
+   "text": "Net international migration hit negative territory with a net loss of more than 28000 migrants for the year.",
+   "src": "wbal.com",
+   "vis": {
+    "type": "number",
+    "title": "Migration Loss",
+    "items": [
+     {
+      "value": "28,000",
+      "label": "net migrant loss",
+      "at": "28000"
+     }
+    ],
+    "bg": "clip-7.mp4",
+    "credit": "FILE FOOTAGE: U.S. Immigration and Customs Enforcement, 2019, Public domain (US government, DVIDS)"
+   }
+  },
+  {
+   "id": "03-number",
+   "text": "Seventeen states and Washington D.C. saw population declines, up sharply from only five states the prior year.",
+   "src": "channelnewsasia.com",
+   "vis": {
+    "type": "number",
+    "title": "State Declines",
+    "items": [
+     {
+      "value": "17",
+      "label": "states losing population",
+      "at": "Seventeen"
+     }
+    ],
+    "bg": "clip-8.mp4",
+    "credit": "FILE FOOTAGE: U.S. Immigration and Customs Enforcement, 2018, Public domain (US government, DVIDS)"
+   }
+  },
+  {
+   "id": "04-quote",
+   "text": "Lauren Bowers of the Census Bureau stated that U.S. growth is now entirely dependent on having more births than deaths.",
+   "src": "9news.com",
+   "vis": {
+    "type": "quote",
+    "quote": "dependent on having more births than deaths",
+    "who": "Lauren Bowers, Census Bureau",
+    "at": "dependent",
+    "bg": "clip-9.mp4",
+    "credit": "FILE FOOTAGE: Sgt. Gabriel Tavarez, 2025, Public domain"
+   }
+  },
+  {
+   "id": "05-headline",
+   "text": "Researchers are watching whether falling birth rates and ongoing restrictions will push the country into absolute annual population decline.",
+   "src": "straitstimes.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "FUTURE OUTLOOK",
+    "big": "Absolute Decline | Possible",
+    "sub": "Birth rates and restrictions",
+    "subAt": "decline",
+    "photo": "clip-5.mp4",
+    "see": "United States Capitol",
+    "credit": "Footage: C-SPAN, 2026, Public domain"
+   }
+  },
+  {
+   "id": "06-outro",
+   "text": "How will lower migration reshape the American economy? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How will lower migration reshape the American economy?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Shealeah Craighead, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Donald_Trump_official_portrait.jpg",
+   "title": "Donald Trump official portrait.jpg",
+   "q": "Donald Trump"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: U.S. Capitol, 2013, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:United_States_Capitol_Dome_Restoration.webm",
+   "title": "United States Capitol Dome Restoration.webm",
+   "q": "United States Capitol",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: U.S. Capitol, 2013, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:United_States_Capitol_Dome_Restoration.webm",
+   "title": "United States Capitol Dome Restoration.webm",
+   "q": "United States Capitol",
+   "seg": 1
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "FILE FOOTAGE: U.S. Capitol, 2013, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:United_States_Capitol_Dome_Restoration.webm",
+   "title": "United States Capitol Dome Restoration.webm",
+   "q": "United States Capitol",
+   "seg": 2
+  },
+  {
+   "file": "clip-3.mp4",
+   "credit": "FILE FOOTAGE: G. Edward Johnson, 2025, CC BY 4.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:2025-12-17_White_House_ballroom_construction_Washington_DC_11-23-28_1.webm",
+   "title": "2025-12-17 White House ballroom construction Washington DC 11-23-28 1.webm",
+   "q": "White House Washington DC",
+   "seg": 0
+  },
+  {
+   "file": "clip-4.mp4",
+   "credit": "Footage: C-SPAN, 2026, Public domain",
+   "old": false,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Rep._Tim_Kennedy_(D-NY)_slams_Secretary_Markwayne_Mullin_on_Batavia_ICE_Detention_Facility_Expansion.webm",
+   "title": "Rep. Tim Kennedy (D-NY) slams Secretary Markwayne Mullin on Batavia ICE Detention Facility Expansion.webm",
+   "q": "ICE detention facility",
+   "seg": 0
+  },
+  {
+   "file": "clip-5.mp4",
+   "credit": "Footage: C-SPAN, 2026, Public domain",
+   "old": false,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Rep._Tim_Kennedy_(D-NY)_slams_Secretary_Markwayne_Mullin_on_Batavia_ICE_Detention_Facility_Expansion.webm",
+   "title": "Rep. Tim Kennedy (D-NY) slams Secretary Markwayne Mullin on Batavia ICE Detention Facility Expansion.webm",
+   "q": "ICE detention facility",
+   "seg": 1
+  },
+  {
+   "file": "clip-6.mp4",
+   "credit": "Footage: C-SPAN, 2026, Public domain",
+   "old": false,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Rep._Tim_Kennedy_(D-NY)_slams_Secretary_Markwayne_Mullin_on_Batavia_ICE_Detention_Facility_Expansion.webm",
+   "title": "Rep. Tim Kennedy (D-NY) slams Secretary Markwayne Mullin on Batavia ICE Detention Facility Expansion.webm",
+   "q": "ICE detention facility",
+   "seg": 2
+  },
+  {
+   "file": "clip-7.mp4",
+   "credit": "FILE FOOTAGE: U.S. Immigration and Customs Enforcement, 2019, Public domain (US government, DVIDS)",
+   "old": true,
+   "rel": true,
+   "page": "https://www.dvidshub.net/video/706889/ice-arrests-39-suspected-human-rights-violators-across-us-during-operation-no-safe-haven-v",
+   "title": "ICE arrests 39 suspected human rights violators across the US during Operation No Safe Haven V",
+   "q": "US immigration officers",
+   "seg": 0
+  },
+  {
+   "file": "clip-8.mp4",
+   "credit": "FILE FOOTAGE: U.S. Immigration and Customs Enforcement, 2018, Public domain (US government, DVIDS)",
+   "old": true,
+   "rel": true,
+   "page": "https://www.dvidshub.net/video/585171/ice-operation-la-results-hundreds-arrests-notices-inspection",
+   "title": "ICE operation in LA results in hundreds of arrests, notices of inspection",
+   "q": "Los Angeles immigration",
+   "seg": 0
+  },
+  {
+   "file": "clip-9.mp4",
+   "credit": "FILE FOOTAGE: Sgt. Gabriel Tavarez, 2025, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:950464-Broll_U.S._Marines_assist_DHS_border_security_mission.webm",
+   "title": "950464-Broll U.S. Marines assist DHS border security mission.webm",
+   "q": "US border security",
+   "seg": 0
+  },
+  {
+   "file": "clip-10.mp4",
+   "credit": "FILE FOOTAGE: Sgt. Gabriel Tavarez, 2025, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:950464-Broll_U.S._Marines_assist_DHS_border_security_mission.webm",
+   "title": "950464-Broll U.S. Marines assist DHS border security mission.webm",
+   "q": "US border security",
+   "seg": 1
+  },
+  {
+   "file": "clip-11.mp4",
+   "credit": "FILE FOOTAGE: Sgt. Gabriel Tavarez, 2025, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:950464-Broll_U.S._Marines_assist_DHS_border_security_mission.webm",
+   "title": "950464-Broll U.S. Marines assist DHS border security mission.webm",
+   "q": "US border security",
+   "seg": 2
+  }
+ ],
+ "speed": 1.03
+}
