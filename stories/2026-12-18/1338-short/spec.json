@@ -1,0 +1,258 @@
+{
+ "id": "1338-short",
+ "flavor": "news",
+ "format": "short",
+ "style": "journalism",
+ "tone": "tragedy",
+ "comp": "studio",
+ "voice": "af_heart",
+ "date": "Dec 18, 2026",
+ "region": "Oklahoma City",
+ "title": "Richard Glossip Walks Free After Decades On Death Row #shorts",
+ "story": "Former US death row inmate avoids return to prison after plea deal",
+ "sources": [
+  "cnn.com: https://www.cnn.com/us/richard-glossip-sentencing",
+  "bssnews.net: https://www.bssnews.net/international/457904",
+  "wmbdradio.com: https://wmbdradio.com/2026/12/17/former-oklahoma-death-row-inmate-glossip-avoids-return-to-prison/",
+  "wsls.com: https://www.wsls.com/news/2026/12/17/oklahoma-man-who-had-three-last-meals-on-death-row-is-back-in-court-and-hopes-to-stay-free/",
+  "cbsnews.com: https://www.cbsnews.com/news/oklahoma-richard-glossip-brink-execution-3-times-hearing/",
+  "krmg.com: https://krmg.com/2026/12/18/richard-glossip-sentenced-after-guilty-plea-in-1997-van-treese-murder-cover-up-case/"
+ ],
+ "image_queries": [
+  "Oklahoma County Courthouse",
+  "Richard Glossip"
+ ],
+ "footage_queries": [
+  "Oklahoma County Courthouse",
+  "Oklahoma City courtroom",
+  "Oklahoma state flag",
+  "court gavel",
+  "prison bars",
+  "legal documents",
+  "judge bench",
+  "defense attorney",
+  "courthouse steps",
+  "police tape"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "After nearly 30 years on death row, Richard Glossip walked out of an Oklahoma courtroom without handcuffs.",
+   "src": "CNN, AP",
+   "vis": {
+    "type": "headline",
+    "kicker": "DEATH ROW RELEASE",
+    "big": "Richard Glossip | Walks Free",
+    "sub": "Decades behind bars end",
+    "subAt": "free",
+    "photo": "img-2.jpg",
+    "see": "Richard Glossip",
+    "credit": "File photo: w_lemay, CC BY-SA 2.0"
+   }
+  },
+  {
+   "id": "01-photo",
+   "text": "Glossip pleaded guilty last month to accessory to murder after the fact, avoiding another murder trial.",
+   "src": "CNN, Reuters",
+   "vis": {
+    "type": "photo",
+    "photo": "img-0.jpg",
+    "caption": "Guilty plea to lesser charge",
+    "at": "guilty",
+    "see": "Oklahoma County Courthouse",
+    "credit": "File photo: Patrick W. Moore, CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "02-number",
+   "text": "Judge Natalie Mai sentenced the 63-year-old to time served and probation on Thursday.",
+   "src": "CNN, AP",
+   "vis": {
+    "type": "number",
+    "title": "Sentence Details",
+    "items": [
+     {
+      "value": "63",
+      "label": "years old",
+      "at": "63-year-old"
+     },
+     {
+      "value": "9",
+      "label": "execution dates",
+      "at": "Thursday"
+     }
+    ]
+   }
+  },
+  {
+   "id": "03-quote",
+   "text": "Defense attorney Don Knight says his client is finally free after facing nine execution dates and three last meals.",
+   "src": "Reuters",
+   "vis": {
+    "type": "headline",
+    "big": "Don Knight, Defense Attorney",
+    "sub": "",
+    "photo": "img-0.jpg",
+    "see": "Don Knight",
+    "credit": "File photo: Patrick W. Moore, CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "04-versus",
+   "text": "Oklahoma Attorney General Gentner Drummond noted prosecutors asked for a 45-year prison sentence, calling the 1997 case agonizing for the victim's family.",
+   "src": "Reuters, Fox 10 Phoenix",
+   "vis": {
+    "type": "versus",
+    "left": {
+     "label": "AG Drummond",
+     "value": "45-year maximum prison sentence",
+     "at": "prosecutors"
+    },
+    "right": {
+     "label": "Judge Mai",
+     "value": "Time served and probation",
+     "at": "sentence"
+    }
+   }
+  },
+  {
+   "id": "05-photo",
+   "text": "Glossip stated he can now start dealing with all the hell he had to go through.",
+   "src": "CNN",
+   "vis": {
+    "type": "photo",
+    "photo": "img-1.jpg",
+    "caption": "Case finally closed",
+    "at": "hell",
+    "see": "Oklahoma City",
+    "credit": "File photo: Russell Lee / Adam Cuerden, Public domain"
+   }
+  },
+  {
+   "id": "06-outro",
+   "text": "How can the justice system prevent such prolonged wrongful imprisonment? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How can the justice system prevent prolonged imprisonment?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Patrick W. Moore, CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Oklahoma_City_OK_Oklahoma_County_Courthouse_(Taken_20120926).jpg",
+   "title": "Oklahoma City OK Oklahoma County Courthouse (Taken 20120926).jpg",
+   "q": "Oklahoma County Courthouse"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: Russell Lee / Adam Cuerden, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Negro_drinking_at_%22Colored%22_water_cooler_in_streetcar_terminal,_Oklahoma_City,_Oklahoma_by_Russell_Lee.jpg",
+   "title": "Negro drinking at \"Colored\" water cooler in streetcar terminal, Oklahoma City, Oklahoma by Russell Lee.jpg",
+   "q": "Oklahoma City"
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: w_lemay, CC BY-SA 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Cornerstone,_Oklahoma_County_Courthouse,_Park_Avenue_and_Hudson_Avenue,_Oklahoma_City,_OK_-_54013717429.jpg",
+   "title": "Cornerstone, Oklahoma County Courthouse, Park Avenue and Hudson Avenue, Oklahoma City, OK - 54013717429.jpg",
+   "q": "Oklahoma County Courthouse"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: News21, 2018, CC BY 3.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Soundscape-_Stockyards_in_Oklahoma_City,_Oklahoma.webm",
+   "title": "Soundscape- Stockyards in Oklahoma City, Oklahoma.webm",
+   "q": "Oklahoma City",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: News21, 2018, CC BY 3.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Soundscape-_Stockyards_in_Oklahoma_City,_Oklahoma.webm",
+   "title": "Soundscape- Stockyards in Oklahoma City, Oklahoma.webm",
+   "q": "Oklahoma City",
+   "seg": 1
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "FILE FOOTAGE: News21, 2018, CC BY 3.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Soundscape-_Stockyards_in_Oklahoma_City,_Oklahoma.webm",
+   "title": "Soundscape- Stockyards in Oklahoma City, Oklahoma.webm",
+   "q": "Oklahoma City",
+   "seg": 2
+  },
+  {
+   "file": "clip-3.mp4",
+   "credit": "FILE FOOTAGE: Anarchistisches Netzwerk Dresden, 2020, CC BY 3.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Prison_letters_-_support_people_behind_the_bars!.webm",
+   "title": "Prison letters - support people behind the bars!.webm",
+   "q": "prison bars",
+   "seg": 0
+  },
+  {
+   "file": "clip-4.mp4",
+   "credit": "FILE FOOTAGE: Anarchistisches Netzwerk Dresden, 2020, CC BY 3.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Prison_letters_-_support_people_behind_the_bars!.webm",
+   "title": "Prison letters - support people behind the bars!.webm",
+   "q": "prison bars",
+   "seg": 1
+  },
+  {
+   "file": "clip-5.mp4",
+   "credit": "FILE FOOTAGE: Anarchistisches Netzwerk Dresden, 2020, CC BY 3.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Prison_letters_-_support_people_behind_the_bars!.webm",
+   "title": "Prison letters - support people behind the bars!.webm",
+   "q": "prison bars",
+   "seg": 2
+  },
+  {
+   "file": "clip-6.mp4",
+   "credit": "FILE FOOTAGE: VOA Chinese, 2024, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Chen_Liren%27s_defense_attorney_Wesley_J._Schroeder_speaking.webm",
+   "title": "Chen Liren's defense attorney Wesley J. Schroeder speaking.webm",
+   "q": "defense attorney",
+   "seg": 0
+  },
+  {
+   "file": "clip-7.mp4",
+   "credit": "FILE FOOTAGE: VOA Chinese, 2024, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Chen_Liren%27s_defense_attorney_Wesley_J._Schroeder_speaking.webm",
+   "title": "Chen Liren's defense attorney Wesley J. Schroeder speaking.webm",
+   "q": "defense attorney",
+   "seg": 1
+  },
+  {
+   "file": "clip-8.mp4",
+   "credit": "FILE FOOTAGE: VOA Chinese, 2024, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Chen_Liren%27s_defense_attorney_Wesley_J._Schroeder_speaking.webm",
+   "title": "Chen Liren's defense attorney Wesley J. Schroeder speaking.webm",
+   "q": "defense attorney",
+   "seg": 2
+  }
+ ],
+ "speed": 1.03
+}
