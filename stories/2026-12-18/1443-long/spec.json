@@ -1,0 +1,1109 @@
+{
+ "id": "1443-long",
+ "flavor": "news",
+ "format": "long",
+ "style": "journalism",
+ "tone": "conflict",
+ "comp": "studio",
+ "voice": "af_heart",
+ "date": "Dec 18, 2026",
+ "region": "United Kingdom",
+ "title": "UK PM Andy Burnham Proposes Scrapping Unelected House Of Lords",
+ "story": "Britain's prime minister proposes abolishing the unelected House of Lords",
+ "sources": [
+  "ft.com: https://www.ft.com/content/be1c01b7-f3ee-4900-a9ae-eda9f933087c?syn-25a6b1a6=1",
+  "pbs.org: https://www.pbs.org/newshour/world/andy-burnham-says-uk-will-abolish-parliaments-unelected-house-of-lords-before-2030",
+  "the-independent.com: https://www.the-independent.com/news/uk/politics/what-is-house-of-lords-andy-burnham-b3105036.html",
+  "washingtonpost.com: https://www.washingtonpost.com/world/2026/12/17/uks-burnham-seeks-replace-700-year-old-house-lords-with-elected-senate/",
+  "wglt.org: https://www.wglt.org/2026-12-18/british-prime-minister-proposes-abolishing-the-unelected-house-of-lords",
+  "theguardian.com: https://www.theguardian.com/politics/live/2026/dec/18/andy-burnham-house-of-lords-reform-king-charles-buckingham-palace-10-year-plan-latest-news-updates",
+  "beinsure.com: https://beinsure.com/news/house-of-lords-andy-burnhams-10-year-plan/",
+  "kpbs.org: https://www.kpbs.org/news/international/2026/12/18/britains-prime-minister-proposes-abolishing-the-unelected-house-of-lords"
+ ],
+ "image_queries": [
+  "Andy Burnham Prime Minister",
+  "House of Lords chamber Westminster",
+  "Palace of Westminster London",
+  "Kemi Badenoch Conservative Party"
+ ],
+ "footage_queries": [
+  "Andy Burnham speech",
+  "House of Lords chamber",
+  "Palace of Westminster exterior",
+  "House of Commons chamber",
+  "UK Parliament debate",
+  "Buckingham Palace exterior",
+  "Kemi Badenoch press",
+  "Michael Forsyth Lords",
+  "Westminster Abbey skyline",
+  "London parliament square",
+  "UK prime minister podium",
+  "UK supreme court exterior",
+  "Big Ben clock tower",
+  "River Thames Westminster",
+  "10 Downing Street door",
+  "UK parliament hallway",
+  "House of Lords robes",
+  "UK election voting booth",
+  "UK constitution rally",
+  "British flag Westminster"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "British Prime Minister Andy Burnham announced a surprise plan on Thursday, December 17, 2026, to abolish the 700-year-old unelected House of Lords. He proposes replacing it with an elected upper chamber called the Senate of the Nations and Regions.",
+   "src": "ft.com, pbs.org, theguardian.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "CONSTITUTIONAL OVERHAUL",
+    "big": "UK PM Proposes | Abolishing Lords",
+    "sub": "700-year tradition faces replacement",
+    "subAt": "Lords",
+    "photo": "img-14.jpg",
+    "see": "Andy Burnham",
+    "credit": "File photo: UK Prime Minister, CC BY 4.0"
+   }
+  },
+  {
+   "id": "01-photo",
+   "text": "The government unveiled this proposal inside a 202-page, 10-year strategy document titled Hope for Britain. The plan outlines major political reforms running through 2036.",
+   "src": "theguardian.com, beinsure.com",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-1.mp4",
+    "caption": "Hope for Britain reform plan",
+    "at": "Britain",
+    "see": "Palace of Westminster",
+    "credit": "FILE FOOTAGE: UK Parliament, 2012, CC BY 3.0"
+   }
+  },
+  {
+   "id": "02-versus",
+   "text": "Under the proposal, the new Senate of the Nations and Regions would be half the size of the current House of Lords.",
+   "src": "ft.com, beinsure.com",
+   "vis": {
+    "type": "versus",
+    "left": {
+     "label": "Current Lords",
+     "value": "Over 800 unelected peers",
+     "at": "Lords"
+    },
+    "right": {
+     "label": "Proposed Senate",
+     "value": "Half size and elected",
+     "at": "Senate"
+    },
+    "photo": "clip-0.mp4",
+    "see": "House of Lords chamber",
+    "credit": "FILE FOOTAGE: UK Parliament, 2012, CC BY 3.0"
+   }
+  },
+  {
+   "id": "03-quote",
+   "text": "Prime Minister Andy Burnham formally released the strategy document in London. He argues that Britain can't be a museum state that prioritized pageantry over modern reform.",
+   "src": "ft.com, Washingtonpost.com",
+   "vis": {
+    "type": "quote",
+    "quote": "can't be a museum state",
+    "who": "Andy Burnham, British Prime Minister",
+    "at": "Burnham",
+    "photo": "img-0.jpg",
+    "see": "Andy Burnham",
+    "credit": "File photo: Rwendland, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "04-headline",
+   "text": "7NEWS Australia reported that Buckingham Palace issued a rare statement following the announcement. The Palace questioned the practicalities and safeguards of the proposal, raising concerns about a potential constitutional crisis.",
+   "src": "7news.com.au, Washingtonpost.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "ROYAL RESPONSE",
+    "big": "Palace Raises | Constitutional Concerns",
+    "sub": "Questions over safeguards and practicalities",
+    "subAt": "Palace",
+    "photo": "img-1.jpg",
+    "see": "Buckingham Palace",
+    "credit": "File photo: Diliff, CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "05-quote",
+   "text": "Opposition lawmakers quickly reacted to the government plan. Conservative Leader Kemi Badenoch dismissed the 10-year plan as a Christmas wish list that fails to tackle pressing national issues.",
+   "src": "theguardian.com, Washingtonpost.com",
+   "vis": {
+    "type": "quote",
+    "quote": "Christmas wish list",
+    "who": "Kemi Badenoch, Conservative Leader",
+    "at": "Badenoch",
+    "photo": "img-2.jpg",
+    "see": "Kemi Badenoch",
+    "credit": "File photo: ©House of Commons / Roger Harris, CC BY 3.0"
+   }
+  },
+  {
+   "id": "06-photo",
+   "text": "Inside the upper house, top Conservative peer Nicholas True launched a sharp criticism against the Prime Minister. He accused Andy Burnham of committing constitutional vandalism.",
+   "src": "Washingtonpost.com, the-independent.com",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-2.mp4",
+    "caption": "Nicholas True criticizes reform plan",
+    "at": "True",
+    "see": "Nicholas True",
+    "credit": "FILE FOOTAGE: UK Parliament, 2012, CC BY 3.0"
+   }
+  },
+  {
+   "id": "07-quote",
+   "text": "Lord Speaker Michael Forsyth also warned about the potential consequences of creating a second elected assembly. He cautioned against U.S.-style gridlock between two elected chambers competing against one another.",
+   "src": "Washingtonpost.com",
+   "vis": {
+    "type": "quote",
+    "quote": "U.S.-style gridlock between two elected chambers competing against one another",
+    "who": "Michael Forsyth, Lord Speaker",
+    "at": "Forsyth",
+    "photo": "clip-6.mp4",
+    "see": "Michael Forsyth",
+    "credit": "FILE FOOTAGE: UK Parliament, 2012, CC BY 3.0"
+   }
+  },
+  {
+   "id": "08-number",
+   "text": "To understand this massive political battle, we have to examine the key numbers behind the current House of Lords. The chamber represents roughly 700 years of continuous parliamentary history in the United Kingdom.",
+   "src": "ft.com, beinsure.com",
+   "vis": {
+    "type": "number",
+    "title": "Parliamentary History",
+    "items": [
+     {
+      "value": "700",
+      "label": "years of tradition",
+      "at": "700"
+     }
+    ],
+    "photo": "clip-7.mp4",
+    "see": "Palace of Westminster",
+    "credit": "FILE FOOTAGE: UK Parliament, 2012, CC BY 3.0"
+   }
+  },
+  {
+   "id": "09-number",
+   "text": "The House of Lords is currently one of the largest legislative bodies in the world. Official data shows it has over 800 sitting members who are appointed for life rather than elected by the public.",
+   "src": "ft.com, beinsure.com",
+   "vis": {
+    "type": "number",
+    "title": "Upper House Membership",
+    "items": [
+     {
+      "value": "800",
+      "label": "sitting life peers",
+      "at": "800"
+     }
+    ],
+    "photo": "clip-5.mp4",
+    "see": "House of Lords chamber",
+    "credit": "FILE FOOTAGE: UK Parliament, 2012, CC BY 3.0"
+   }
+  },
+  {
+   "id": "10-headline",
+   "text": "By comparison, the democratically elected House of Commons has 650 representatives. That means the unelected upper house is significantly larger than the primary lawmaking body chosen by British voters.",
+   "src": "beinsure.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "CHAMBER COMPARISON",
+    "big": "800 Life Peers | vs 650 MPs",
+    "sub": "Unelected house exceeds elected Commons",
+    "subAt": "Commons",
+    "photo": "img-3.jpg",
+    "see": "House of Commons chamber",
+    "credit": "File photo: UK Parliament, CC BY 3.0"
+   }
+  },
+  {
+   "id": "11-number",
+   "text": "Recent parliamentary figures from December 2026 reveal the political breakdown inside the House of Lords. Conservative peers form the largest single bloc with 245 members.",
+   "src": "beinsure.com",
+   "vis": {
+    "type": "number",
+    "title": "Conservative Peers",
+    "items": [
+     {
+      "value": "245",
+      "label": "Conservative seats",
+      "at": "245"
+     }
+    ],
+    "photo": "clip-9.mp4",
+    "see": "Palace of Westminster",
+    "credit": "FILE FOOTAGE: UK Parliament, 2012, CC BY 3.0"
+   }
+  },
+  {
+   "id": "12-number",
+   "text": "Labour peers hold 232 seats inside the upper house. Meanwhile, non-party crossbench members hold 154 seats, acting as independent lawmakers.",
+   "src": "beinsure.com",
+   "vis": {
+    "type": "number",
+    "title": "Labour and Crossbench",
+    "items": [
+     {
+      "value": "232",
+      "label": "Labour seats",
+      "at": "Labour"
+     },
+     {
+      "value": "154",
+      "label": "Crossbench seats",
+      "at": "crossbench"
+     }
+    ],
+    "photo": "clip-8.mp4",
+    "see": "House of Lords chamber",
+    "credit": "FILE FOOTAGE: UK Parliament, 2012, CC BY 3.0"
+   }
+  },
+  {
+   "id": "13-list",
+   "text": "The Liberal Democrats hold 79 seats in the Lords. The membership also includes senior Church of England bishops who sit in the upper chamber by tradition.",
+   "src": "beinsure.com",
+   "vis": {
+    "type": "list",
+    "title": "Other Lords Seats",
+    "items": [
+     {
+      "label": "79 Liberal Democrats",
+      "at": "Democrats"
+     },
+     {
+      "label": "Senior Church of England bishops",
+      "at": "bishops"
+     }
+    ],
+    "photo": "clip-11.mp4",
+    "see": "House of Lords chamber",
+    "credit": "FILE FOOTAGE: UK Parliament, 2013, CC BY 3.0"
+   }
+  },
+  {
+   "id": "14-number",
+   "text": "Official parliamentary demographics from June 2026 show that the average age of House of Lords members was 70.",
+   "src": "beinsure.com",
+   "vis": {
+    "type": "number",
+    "title": "Average Peer Age",
+    "items": [
+     {
+      "value": "70",
+      "label": "years average age in June 2026",
+      "at": "70"
+     }
+    ],
+    "photo": "clip-10.mp4",
+    "see": "Palace of Westminster",
+    "credit": "FILE FOOTAGE: UK Parliament, 2012, CC BY 3.0"
+   }
+  },
+  {
+   "id": "15-headline",
+   "text": "Prime Minister Andy Burnham wants the proposed Senate of the Nations and Regions to be half the size of the existing upper house. This would drastically reduce total legislative seats.",
+   "src": "ft.com, beinsure.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "PROPOSED REDUCTION",
+    "big": "Senate Would Be | Half The Size",
+    "sub": "Major reduction in legislative seats",
+    "subAt": "Senate",
+    "photo": "img-4.jpg",
+    "see": "Andy Burnham",
+    "credit": "File photo: Rwendland, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "16-photo",
+   "text": "The timeline for this constitutional reform spans several key legislative milestones. The government presented the plan as part of its 202-page Hope for Britain strategy, which runs through 2036.",
+   "src": "theguardian.com, beinsure.com",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-12.mp4",
+    "caption": "10-year strategy through 2036",
+    "at": "Britain",
+    "see": "Palace of Westminster",
+    "credit": "FILE FOOTAGE: UK Parliament, 2013, CC BY 3.0"
+   }
+  },
+  {
+   "id": "17-headline",
+   "text": "Officials intend to introduce formal legislation during the current parliamentary term. The government wants the new Senate established so voters can select representatives during the next general election, due by 2029.",
+   "src": "ft.com, theguardian.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "LEGISLATIVE TIMELINE",
+    "big": "Targeting 2029 | General Election",
+    "sub": "Legislation planned in current term",
+    "subAt": "election",
+    "photo": "img-5.jpg",
+    "see": "Andy Burnham",
+    "credit": "File photo: photographic-leigh from ENGLAND, CC BY 2.0"
+   }
+  },
+  {
+   "id": "18-number",
+   "text": "Full implementation and transition target dates reference 2030 for the complete operational rollout. That gives ministers a tight timeframe to navigate complex constitutional procedures.",
+   "src": "beinsure.com, theguardian.com",
+   "vis": {
+    "type": "number",
+    "title": "Target Rollout Year",
+    "items": [
+     {
+      "value": "2030",
+      "label": "full implementation target",
+      "at": "2030"
+     }
+    ],
+    "photo": "clip-13.mp4",
+    "see": "Palace of Westminster",
+    "credit": "FILE FOOTAGE: UK Parliament, 2013, CC BY 3.0"
+   }
+  },
+  {
+   "id": "19-headline",
+   "text": "Reform of the upper chamber has been a long-standing goal for parts of the Labour Party for over a century. Earlier in the year, the administration under Keir Starmer took a major step by removing hereditary peers from the Lords.",
+   "src": "ft.com, pbs.org",
+   "vis": {
+    "type": "headline",
+    "kicker": "HISTORIC CONTEXT",
+    "big": "Building On | Hereditary Peer Removal",
+    "sub": "Labour goal stretching back a century",
+    "subAt": "Labour",
+    "photo": "img-6.jpg",
+    "see": "Keir Starmer",
+    "credit": "File photo: Chris McAndrew, CC BY 3.0"
+   }
+  },
+  {
+   "id": "20-quote",
+   "text": "Despite those prior steps, this sudden proposal for total abolition caught many lawmakers completely off guard. An unnamed member of the Lords reacted to the sudden announcement while commuting with a single word: Crikey.",
+   "src": "beinsure.com, ft.com",
+   "vis": {
+    "type": "quote",
+    "quote": "Crikey.",
+    "who": "Unnamed House of Lords Member",
+    "at": "Crikey",
+    "photo": "img-0.jpg",
+    "see": "Palace of Westminster",
+    "credit": "File photo: Rwendland, CC BY-SA 4.0"
+   },
+   "say": "Despite those prior steps, this sudden proposal for total abolition caught many lawmakers completely off guard. An unnamed member of the Lords reacted to the sudden announcement while commuting with a single respelling_us: Crikey."
+  },
+  {
+   "id": "21-headline",
+   "text": "How do you feel about replacing a 700-year-old legislative body with an elected senate? Tell us in the comments if you think unelected peers still serve a useful purpose today.",
+   "src": "the-independent.com, ft.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "AUDIENCE QUESTION",
+    "big": "Tradition vs Reform | What Do You Think?",
+    "sub": "Share your thoughts in the comments",
+    "subAt": "reform",
+    "photo": "img-1.jpg",
+    "see": "Palace of Westminster",
+    "credit": "File photo: Diliff, CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "22-photo",
+   "text": "Let's look closely at the government's official case. Prime Minister Andy Burnham argues that an unelected upper chamber cannot properly represent modern Britain.",
+   "src": "ft.com, Washingtonpost.com",
+   "vis": {
+    "type": "photo",
+    "photo": "img-7.jpg",
+    "caption": "PM Andy Burnham presenting plan",
+    "at": "Burnham",
+    "see": "Andy Burnham",
+    "credit": "File photo: Human Appeal staff member, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "23-quote",
+   "text": "In his own words, Prime Minister Andy Burnham declared: \"At the next election, I want every single vote cast to count toward electing the whole of Parliament, not just one half of it.\"",
+   "src": "ft.com, pbs.org",
+   "vis": {
+    "type": "quote",
+    "quote": "At the next election, I want every single vote cast to count toward electing the whole of Parliament, not just one half of it.",
+    "who": "Andy Burnham, British Prime Minister",
+    "at": "Burnham",
+    "photo": "img-0.jpg",
+    "see": "Andy Burnham",
+    "credit": "File photo: Rwendland, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "24-photo",
+   "text": "Burnham further emphasized his commitment during the unveiling, stating: \"I will not rest until all people and all places are equally represented in our national Parliament.\"",
+   "src": "ft.com, the-independent.com",
+   "vis": {
+    "type": "photo",
+    "photo": "img-0.jpg",
+    "caption": "Andy Burnham on equal representation",
+    "at": "Burnham",
+    "see": "Andy Burnham",
+    "credit": "File photo: Rwendland, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "25-quote",
+   "text": "The Prime Minister acknowledged that the initial transition model could act as a stopgap. He described the initial phase as a halfway house before a fully elected Lords is realized.",
+   "src": "ft.com, beinsure.com",
+   "vis": {
+    "type": "quote",
+    "quote": "This is a halfway house before a fully elected Lords.",
+    "who": "Andy Burnham, British Prime Minister",
+    "photo": "img-0.jpg",
+    "see": "Andy Burnham",
+    "credit": "File photo: Rwendland, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "26-headline",
+   "text": "Under the proposed mechanism, voters would not select senators on a separate ballot. Instead, seats in the new Senate of the Nations and Regions would be allocated proportionally based on how citizens vote for the House of Commons during general elections.",
+   "src": "ft.com, beinsure.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "VOTING MECHANICS",
+    "big": "Proportional Allocation | Based On Commons Votes",
+    "sub": "No separate ballot for senators",
+    "subAt": "Senate",
+    "photo": "img-2.jpg",
+    "see": "Palace of Westminster",
+    "credit": "File photo: ©House of Commons / Roger Harris, CC BY 3.0"
+   }
+  },
+  {
+   "id": "27-map",
+   "text": "The new upper chamber would represent England, Scotland, Wales, Northern Ireland, and English regions. However, the government confirms that the Senate would remain constitutionally weaker than the House of Commons.",
+   "src": "ft.com, beinsure.com",
+   "vis": {
+    "type": "map",
+    "title": "Represented Nations and Regions",
+    "places": [
+     {
+      "name": "United Kingdom",
+      "label": "Senate of Nations and Regions"
+     }
+    ],
+    "map": {
+     "w": 1600,
+     "h": 820,
+     "base": [
+      "M350.0,-334.6L348.9,-333.7L347.8,-331.9L346.5,-327.6L342.1,-321.7L341.2,-318.3L336.4,-314.8L333.1,-310.8L330.9,-310.9L328.9,-309.3L317.5,-304.1L313.4,-305.1L310.4,-305.0L307.6,-307.3L301.2,-308.1L297.1,-307.2L291.7,-304.7L290.1,-304.8L288.9,-304.9L286.0,-305.9L284.4,-308.1L276.1,-310.7L269.4,-316.5L261.5,-316.6L255.5,-315.8L254.5,-316.6L253.9,-318.1L252.7,-320.2L247.5,-325.3L243.4,-330.3L242.6,-335.2L243.1,-340.6L244.4,-346.9L244.1,-348.9L245.7,-350.0L247.2,-350.2L248.6,-351.8L249.9,-354.3L250.1,-356.2L249.1,-359.6L248.4,-364.4L247.6,-366.8L249.2,-370.6L249.3,-372.4L248.4,-374.0L248.1,-375.6L248.5,-377.3L248.5,-379.0L247.8,-380.5L248.3,-381.8L249.8,-382.8L251.0,-384.4L251.7,-386.5L252.1,-388.1L252.1,-389.2L251.6,-390.2L250.7,-391.2L251.1,-393.2L252.9,-396.1L254.1,-398.6L254.6,-400.9L254.6,-402.7L254.0,-404.1L254.3,-405.0L255.4,-405.5L255.9,-407.0L255.7,-410.6L254.6,-413.6L255.4,-415.9L257.9,-418.6L259.2,-420.8L259.4,-422.5L260.1,-423.5L261.3,-421.7L264.9,-421.2L268.5,-421.1L269.1,-421.6L270.5,-424.5L272.4,-425.4L274.4,-425.6L276.6,-425.4L278.9,-423.5L285.6,-417.1L290.5,-412.6L292.0,-410.5L293.3,-409.0L294.3,-407.5L293.9,-403.7L293.9,-402.0L294.1,-401.5L295.3,-401.5L296.9,-401.8L298.3,-402.6L299.4,-403.8L300.5,-404.8L301.3,-405.3L301.6,-406.1L302.1,-407.0L302.7,-407.2L303.6,-406.5L305.9,-404.4L307.7,-402.3L308.1,-401.2L308.8,-400.0L309.5,-398.9L310.0,-397.9L311.8,-396.6L313.5,-395.7L314.7,-396.6L317.6,-393.8L324.2,-391.4L325.4,-390.0L326.5,-388.0L328.8,-385.0L332.0,-382.2L334.5,-381.1L336.9,-380.4L338.3,-379.8L339.3,-378.8L340.7,-377.6L341.7,-377.2L342.0,-376.2L343.0,-374.0L344.0,-371.1L345.1,-368.5L347.5,-366.0L350.1,-364.0L352.9,-362.9L354.5,-361.6L355.2,-360.1L353.3,-358.0L351.3,-355.3L349.5,-353.2L347.6,-351.8L347.0,-350.7L346.6,-349.2L346.6,-340.8L346.4,-337.7L346.6,-336.9L346.8,-336.3L348.0,-335.5L349.4,-334.8Z",
+      "M924.5,439.4L924.6,441.7L921.3,439.5L920.6,438.6L921.6,437.3L923.7,437.2L924.2,438.0ZM694.8,272.4L696.8,274.2L698.5,273.0L700.2,273.1L701.1,273.7L702.0,274.0L703.2,274.0L705.3,276.9L704.4,279.6L706.7,279.0L708.6,281.2L709.5,281.0L710.0,280.2L711.2,279.1L712.1,280.5L713.2,283.1L714.5,283.9L715.7,286.7L716.6,290.2L717.5,290.7L718.9,290.7L720.4,290.2L719.8,293.2L720.0,295.9L722.4,297.9L721.0,298.9L719.5,300.5L716.3,301.7L715.5,301.1L712.8,298.5L711.6,295.3L708.7,290.8L708.1,289.5L707.4,288.6L704.8,288.1L702.6,287.0L700.7,284.7L700.1,283.3L699.4,282.4L696.8,282.4L695.2,281.3L693.6,279.9L686.4,275.7L683.6,276.1L682.3,274.9L682.4,272.8L683.8,271.6L677.6,271.1L675.4,270.4L676.9,269.9L685.6,269.8L688.9,269.5L689.1,270.4L692.0,272.2Z",
+      "M63.7,-1121.1L69.2,-1116.2L73.2,-1112.6L74.9,-1111.4L75.9,-1111.1L78.2,-1111.3L81.0,-1111.8L82.4,-1112.3L83.9,-1113.5L86.3,-1115.0L88.3,-1115.9L89.0,-1116.0L89.8,-1115.7L91.5,-1114.8L92.4,-1113.0L91.6,-1111.0L91.7,-1109.7L93.4,-1109.8L94.8,-1111.9L95.8,-1113.6L97.9,-1114.9L99.9,-1116.8L101.3,-1118.7L102.9,-1119.7L105.4,-1121.0L107.3,-1121.8L109.2,-1121.7L110.5,-1122.6L112.3,-1124.2L113.5,-1125.5L114.4,-1126.0L116.1,-1125.8L118.2,-1126.0L120.3,-1127.6L122.2,-1129.5L123.3,-1132.7L123.9,-1135.5L124.5,-1136.1L125.2,-1136.6L126.0,-1136.9L128.0,-1137.1L131.4,-1138.6L133.8,-1140.1L136.0,-1140.5L136.7,-1140.9L137.5,-1142.3L137.9,-1144.8L137.6,-1146.3L133.5,-1146.8L130.8,-1146.8L126.3,-1147.2L124.1,-1147.8L123.7,-1148.2L123.6,-1148.7L124.1,-1149.8L124.5,-1151.8L123.9,-1154.6L121.6,-1158.9L120.0,-1163.1L119.8,-1166.1L119.9,-1169.2L120.0,-1171.3L118.8,-1172.9L112.6,-1177.9L110.5,-1180.3L109.8,-1181.9L107.3,-1185.0L108.0,-1185.9L109.4,-1185.9L110.6,-1185.1L111.7,-1183.4L112.5,-1183.0L113.5,-1183.0L119.3,-1183.0L120.6,-1182.7L121.4,-1182.1L122.1,-1181.4L123.1,-1179.5L124.2,-1178.5L126.5,-1178.5L130.0,-1178.6L132.0,-1178.8L133.2,-1178.2L134.7,-1177.8L137.8,-1178.8L138.7,-1178.8L139.6,-1178.4L143.0,-1174.8L144.9,-1173.4L146.5,-1171.4L148.9,-1171.4L150.9,-1173.1L151.4,-1178.8L152.0,-1180.4L153.0,-1180.9L154.1,-1180.9L155.5,-1181.8L157.1,-1183.0L158.4,-1183.3L163.8,-1182.1L165.3,-1182.7L170.9,-1184.2L176.5,-1186.1L178.1,-1188.6L180.5,-1189.2L182.3,-1191.0L183.8,-1190.8L186.1,-1190.7L187.5,-1191.1L188.2,-1191.4L189.0,-1192.2L190.2,-1194.6L191.8,-1195.5L193.7,-1196.5L195.1,-1197.6L196.2,-1199.0L196.7,-1200.2L196.6,-1201.2L196.0,-1203.0L195.2,-1204.8L194.4,-1205.4L193.7,-1205.6L195.7,-1206.0L197.2,-1205.4L199.7,-1205.3L200.8,-1205.8L202.4,-1205.5L204.3,-1206.8L205.6,-1206.4L206.4,-1206.4L207.2,-1205.4L207.8,-1204.3L209.7,-1203.0L209.5,-1201.1L209.1,-1199.3L208.9,-1197.3L208.8,-1195.8L208.0,-1194.2L206.8,-1192.7L206.5,-1192.1L206.3,-1191.4L207.1,-1190.9L208.5,-1190.7L210.3,-1190.7L211.4,-1190.2L213.0,-1190.1L214.8,-1188.9L215.7,-1188.1L215.8,-1187.5L215.2,-1186.1L215.0,-1184.8L215.5,-1184.0L216.0,-1183.4L217.5,-1180.5L218.2,-1179.5L218.8,-1179.2L219.0,-1178.6L218.5,-1177.5L217.8,-1176.2L216.4,-1174.8L216.3,-1173.6L215.1,-1172.9L212.5,-1171.3L213.0,-1168.6L213.1,-1167.2L213.0,-1166.2L212.1,-1164.8L210.6,-1160.6L210.0,-1158.6L209.5,-1153.8L209.6,-1152.2L210.3,-1150.0L211.8,-1145.3L212.7,-1144.5L214.6,-1143.4L214.9,-1140.1L214.7,-1136.8L214.6,-1135.5L215.0,-1134.9L215.8,-1134.6L216.5,-1134.2L216.6,-1133.2L216.5,-1132.2L218.0,-1131.6L219.3,-1131.2L220.5,-1129.8L222.6,-1127.5L223.5,-1127.1L223.9,-1126.2L225.8,-1124.3L228.5,-1123.6L231.3,-1122.8L232.4,-1121.6L233.6,-1120.7L234.4,-1120.6L235.2,-1120.8L236.4,-1121.6L237.3,-1122.3L239.0,-1122.3L241.0,-1122.4L241.3,-1123.0L241.5,-1123.7L241.1,-1125.7L241.8,-1126.2L243.5,-1126.6L243.8,-1127.6L244.2,-1128.2L244.6,-1128.8L245.2,-1128.9L245.9,-1128.5L247.0,-1128.3L248.2,-1128.0L248.8,-1127.3L249.9,-1127.3L251.1,-1127.4L251.6,-1127.8L252.0,-1128.5L252.2,-1130.1L253.0,-1130.2L254.5,-1130.5L256.2,-1131.2L258.4,-1131.3L260.4,-1131.3L261.5,-1131.8L262.4,-1132.8L264.3,-1135.6L265.3,-1136.3L266.3,-1136.8L267.2,-1136.7L269.0,-1137.2L270.5,-1137.9L271.1,-1137.7L272.2,-1136.2L272.8,-1135.9L273.7,-1135.8L276.5,-1135.0L278.0,-1135.3L279.6,-1135.7L281.2,-1135.9L282.3,-1135.6L283.1,-1136.0L284.0,-1136.3L284.6,-1136.1L286.1,-1136.0L289.4,-1135.1L293.8,-1134.2L295.0,-1134.5L295.7,-1135.2L295.9,-1137.1L296.0,-1138.4L295.0,-1139.6L293.8,-1140.9L292.7,-1142.6L291.3,-1143.1L291.5,-1143.9L292.4,-1144.8L293.3,-1145.3L293.8,-1145.9L294.4,-1148.1L294.8,-1148.5L295.1,-1148.6L295.6,-1148.5L296.5,-1148.0L300.0,-1146.2L301.5,-1146.4L307.3,-1146.9L308.1,-1147.9L309.4,-1148.2L311.5,-1149.2L312.3,-1149.3L313.0,-1149.0L313.9,-1149.2L315.3,-1150.1L315.9,-1150.2L316.1,-1149.2L317.0,-1148.1L318.1,-1147.1L318.6,-1146.9L320.4,-1147.2L321.3,-1146.9L321.7,-1146.0L321.9,-1145.2L322.6,-1144.5L323.6,-1144.5L324.1,-1144.2L325.0,-1143.8L325.7,-1142.8L327.5,-1142.0L330.4,-1140.8L331.8,-1140.8L333.1,-1140.5L333.9,-1140.1L334.7,-1140.8L337.8,-1142.5L339.2,-1143.5L340.2,-1144.2L341.0,-1144.9L341.6,-1145.1L341.9,-1144.7L342.3,-1144.1L343.3,-1143.8L345.9,-1143.1L347.0,-1142.9L348.7,-1143.5L350.1,-1144.4L350.7,-1144.8L351.8,-1143.8L352.5,-1142.5L353.0,-1141.9L354.0,-1142.0L356.1,-1141.8L357.6,-1141.4L358.6,-1141.5L359.9,-1142.1L360.6,-1143.2L362.4,-1144.3L364.2,-1145.3L365.2,-1146.6L366.7,-1148.8L367.2,-1149.7L367.3,-1151.3L369.4,-1155.9L370.2,-1156.7L370.6,-1158.2L371.5,-1159.9L371.5,-1161.3L372.1,-1162.6L373.3,-1163.8L374.2,-1164.6L375.6,-1166.5L376.6,-1168.4L379.0,-1172.5L379.2,-1173.7L380.2,-1174.4L380.5,-1175.3L381.6,-1176.4L382.7,-1177.2L383.2,-1178.5L384.0,-1179.9L385.7,-1180.9L386.4,-1181.3L388.4,-1185.0L388.6,-1186.6L390.4,-1186.7L393.3,-1184.8L395.6,-1182.0L398.6,-1173.0L399.1,-1164.8L400.3,-1160.4L403.9,-1151.4L404.1,-1149.7L404.7,-1147.7L405.8,-1145.6L407.0,-1142.0L407.1,-1141.4L406.3,-1140.4L407.4,-1140.3L408.5,-1139.8L409.2,-1137.5L410.1,-1136.0L411.7,-1134.0L415.0,-1133.3L417.4,-1133.0L420.3,-1131.9L422.3,-1130.4L423.9,-1125.3L423.4,-1122.1L423.6,-1119.8L422.7,-1118.9L420.4,-1117.5L419.9,-1116.7L415.2,-1112.9L414.1,-1111.1L411.6,-1108.7L409.1,-1104.1L405.4,-1099.9L404.1,-1098.8L402.1,-1098.6L400.9,-1097.9L398.1,-1094.5L394.2,-1093.4L393.9,-1091.4L391.7,-1086.8L389.7,-1084.4L388.5,-1083.5L385.3,-1079.0L384.9,-1077.0L384.9,-1073.6L382.9,-1071.5L380.7,-1070.1L380.4,-1067.2L379.4,-1066.2L378.6,-1065.5L374.2,-1066.3L367.3,-1063.1L364.9,-1062.3L372.4,-1062.1L374.9,-1060.4L380.1,-1061.5L386.5,-1065.6L389.0,-1066.5L393.9,-1069.2L395.9,-1071.1L399.6,-1073.3L400.4,-1074.3L402.4,-1075.3L403.6,-1074.0L403.6,-1073.1L402.0,-1071.5L402.4,-1070.5L403.5,-1069.2L403.9,-1067.4L404.1,-1066.0L404.8,-1063.6L407.0,-1060.3L407.1,-1059.2L406.8,-1057.8L407.9,-1056.6L409.0,-1055.9L412.9,-1052.4L415.9,-1054.4L417.8,-1055.0L418.9,-1055.8L421.4,-1056.3L423.5,-1055.5L427.4,-1054.3L430.2,-1055.6L436.0,-1058.5L434.2,-1053.4L432.9,-1048.7L431.9,-1046.8L430.9,-1041.7L429.9,-1040.4L429.1,-1038.8L430.4,-1039.4L431.5,-1040.1L432.9,-1042.1L434.0,-1045.5L438.1,-1054.5L439.3,-1055.3L442.8,-1056.4L448.8,-1063.6L451.1,-1063.6L452.6,-1061.9L454.0,-1061.0L454.4,-1062.9L456.4,-1063.7L454.2,-1064.7L453.9,-1065.6L453.7,-1067.1L455.1,-1069.1L454.3,-1070.9L457.3,-1073.1L457.1,-1074.8L458.2,-1076.2L459.5,-1077.6L461.1,-1078.3L461.4,-1079.5L462.3,-1080.0L463.1,-1080.2L464.6,-1078.9L466.3,-1080.5L467.9,-1081.1L468.6,-1080.8L469.5,-1080.1L470.4,-1079.8L471.2,-1079.9L473.2,-1081.0L475.0,-1079.3L476.1,-1078.9L475.8,-1079.9L475.2,-1080.7L475.7,-1081.4L476.6,-1081.9L479.3,-1081.5L480.8,-1080.7L482.3,-1079.4L484.5,-1079.3L486.2,-1079.4L487.3,-1078.6L489.0,-1078.6L489.9,-1077.4L492.5,-1075.7L493.1,-1074.6L495.3,-1074.0L497.3,-1073.3L499.4,-1073.1L501.6,-1073.3L501.6,-1071.9L503.2,-1071.5L505.3,-1071.8L506.8,-1070.0L510.9,-1068.7L513.7,-1066.6L515.6,-1067.0L517.7,-1066.4L519.9,-1061.9L520.4,-1058.8L521.4,-1059.2L522.3,-1060.6L523.5,-1063.2L525.8,-1064.1L526.8,-1063.1L529.1,-1061.5L531.0,-1059.7L531.8,-1058.6L533.3,-1058.4L532.1,-1057.0L533.3,-1057.2L534.8,-1058.2L536.0,-1056.1L537.0,-1053.9L537.2,-1051.6L536.3,-1050.4L535.5,-1049.5L534.6,-1047.9L533.6,-1047.7L532.6,-1047.1L533.7,-1046.0L534.5,-1044.8L536.3,-1047.9L537.6,-1048.7L539.4,-1049.2L540.3,-1047.0L540.5,-1045.0L537.6,-1044.2L537.6,-1042.6L536.7,-1041.6L536.1,-1040.6L535.6,-1038.4L535.0,-1036.6L533.3,-1028.5L533.3,-1027.2L535.4,-1028.6L539.3,-1032.7L540.5,-1037.1L542.1,-1041.4L543.7,-1042.8L544.8,-1042.8L546.4,-1042.3L546.4,-1040.9L546.2,-1040.1L544.5,-1037.9L543.8,-1036.8L544.5,-1035.6L548.3,-1039.1L550.0,-1040.4L551.5,-1040.1L554.3,-1041.8L560.1,-1042.1L560.6,-1044.0L561.7,-1044.8L564.9,-1044.6L571.1,-1042.9L573.3,-1041.5L576.7,-1040.3L578.4,-1038.7L585.7,-1036.0L591.0,-1035.7L593.6,-1036.9L596.9,-1035.6L598.6,-1034.1L602.0,-1033.3L605.4,-1032.9L608.1,-1034.0L614.8,-1034.3L623.3,-1035.9L628.4,-1035.5L634.1,-1034.5L638.2,-1031.9L641.7,-1030.4L643.7,-1028.9L647.1,-1027.4L654.3,-1023.3L656.8,-1020.9L661.2,-1017.7L665.7,-1016.3L668.1,-1012.9L670.0,-1011.4L674.7,-1005.7L680.1,-1001.7L683.7,-997.7L690.6,-995.2L693.3,-990.9L697.9,-990.4L699.9,-989.8L702.3,-988.0L705.6,-987.0L710.0,-987.3L714.7,-987.1L718.6,-987.9L727.7,-986.3L729.1,-985.5L731.0,-983.7L734.4,-977.0L736.3,-969.5L737.3,-963.8L739.6,-959.4L740.8,-951.0L741.9,-948.4L742.0,-946.4L742.9,-945.9L743.5,-940.3L743.2,-938.0L742.4,-935.0L742.3,-933.7L742.4,-932.9L742.0,-931.6L741.9,-930.5L742.8,-927.8L742.9,-925.7L741.7,-923.1L740.1,-916.3L736.0,-905.1L732.1,-898.7L726.7,-892.0L723.2,-888.5L721.8,-888.2L720.5,-888.9L721.4,-887.0L720.6,-885.4L717.0,-880.5L713.4,-877.3L709.7,-871.7L709.4,-871.6L704.7,-869.4L701.9,-867.7L698.3,-864.4L695.0,-859.4L694.3,-858.7L693.1,-859.1L693.1,-856.5L690.3,-852.4L689.4,-851.8L689.4,-853.0L689.9,-853.9L690.2,-854.8L690.1,-855.9L689.3,-855.1L687.7,-852.1L688.2,-849.8L687.0,-846.4L682.4,-836.8L676.7,-828.6L675.4,-826.1L670.7,-820.6L667.2,-818.0L666.3,-817.9L665.2,-818.2L664.6,-822.4L661.9,-825.0L661.1,-825.4L660.0,-822.7L659.1,-822.0L657.7,-821.8L659.2,-820.6L659.6,-819.2L658.1,-816.5L658.1,-814.0L655.4,-811.3L653.9,-809.3L653.1,-806.8L652.7,-804.4L653.8,-805.1L654.4,-804.6L654.8,-803.8L654.5,-802.8L653.7,-800.7L653.8,-795.6L653.5,-794.5L654.4,-793.2L655.3,-795.4L655.8,-794.8L653.3,-781.1L654.3,-774.9L654.6,-768.0L655.8,-761.1L657.0,-755.0L657.1,-754.5L655.4,-747.4L653.2,-740.4L651.9,-734.7L651.1,-728.5L650.3,-725.5L650.0,-722.4L651.0,-715.2L651.3,-713.8L648.7,-710.6L645.8,-709.0L644.3,-707.4L640.8,-701.6L638.9,-692.9L638.8,-688.3L639.7,-678.6L639.1,-674.7L638.0,-672.0L636.7,-670.3L633.3,-668.2L630.4,-663.1L629.1,-657.7L627.0,-655.8L626.6,-652.8L625.0,-649.5L620.7,-644.6L618.0,-643.2L616.6,-641.9L615.8,-639.0L613.1,-634.3L611.2,-628.2L611.7,-626.2L611.7,-625.8L612.4,-618.8L612.2,-617.0L609.6,-615.0L599.8,-611.4L597.2,-609.9L591.4,-603.7L591.0,-602.2L591.3,-600.1L592.2,-598.9L591.2,-597.6L590.1,-595.2L588.4,-595.4L578.7,-595.4L573.4,-594.6L570.7,-594.8L569.4,-595.3L568.1,-596.3L567.7,-597.5L568.4,-599.3L568.0,-600.4L566.5,-600.3L564.9,-599.8L564.7,-598.7L564.8,-598.0L565.4,-596.8L565.7,-595.4L565.0,-594.2L562.0,-594.1L558.5,-593.0L554.2,-592.5L550.7,-591.7L549.1,-592.7L550.7,-593.2L553.0,-593.0L555.5,-593.8L554.9,-594.8L551.4,-596.1L547.6,-595.3L545.5,-593.8L540.8,-593.9L535.1,-592.7L534.2,-591.6L534.3,-589.3L535.4,-588.8L536.5,-587.7L535.5,-586.7L534.4,-586.3L528.4,-585.2L522.8,-580.7L520.5,-580.2L518.4,-578.2L518.2,-576.5L517.6,-575.5L516.2,-575.4L513.3,-576.4L509.5,-576.4L506.8,-575.6L492.8,-568.3L487.8,-565.4L482.1,-559.4L472.5,-552.7L467.4,-548.7L466.4,-547.7L465.6,-547.6L464.0,-546.8L464.7,-546.1L465.7,-546.0L465.3,-543.7L463.3,-542.1L459.5,-537.9L458.7,-538.2L459.9,-540.4L458.0,-540.4L455.3,-541.2L454.1,-540.3L454.7,-538.2L453.7,-537.2L451.8,-537.1L450.2,-537.4L448.3,-539.0L449.1,-536.1L453.1,-535.4L454.7,-534.7L455.3,-533.6L452.3,-528.5L449.7,-527.8L449.4,-527.1L450.8,-527.1L451.6,-525.7L450.7,-519.9L449.4,-518.8L448.7,-518.8L447.9,-517.8L449.0,-515.9L450.0,-514.5L449.9,-511.9L449.5,-509.6L449.4,-507.5L450.8,-503.3L451.2,-499.1L451.8,-497.5L452.1,-495.8L451.2,-494.2L451.7,-491.6L450.2,-487.1L451.0,-480.7L450.6,-474.7L450.1,-471.6L449.1,-469.1L446.9,-465.9L446.9,-462.7L442.1,-459.7L436.9,-455.5L432.0,-450.6L426.8,-443.6L420.7,-432.9L415.1,-417.6L408.3,-406.0L405.6,-401.8L401.9,-397.1L397.0,-391.6L390.5,-386.0L383.3,-381.1L380.7,-378.9L378.2,-375.7L377.6,-377.0L378.1,-379.2L377.8,-380.8L377.7,-382.9L379.1,-383.2L381.3,-381.9L382.4,-382.8L383.2,-383.7L385.8,-384.2L390.8,-389.7L394.5,-391.7L396.5,-395.1L396.9,-396.9L396.8,-400.5L398.0,-401.5L400.6,-401.1L401.2,-402.2L401.0,-403.3L401.5,-405.9L405.1,-408.1L406.8,-410.8L406.2,-417.6L406.9,-417.9L408.4,-416.9L409.1,-417.3L409.8,-420.3L409.5,-421.9L407.7,-422.3L401.7,-418.9L399.7,-419.0L399.4,-421.7L396.4,-422.9L395.3,-425.1L394.9,-426.6L393.9,-427.2L394.0,-424.6L394.2,-422.1L396.9,-419.1L396.2,-418.0L395.0,-416.6L394.1,-413.6L394.2,-409.6L393.5,-410.8L392.6,-411.5L392.2,-407.3L390.5,-405.6L389.9,-404.0L390.4,-402.2L389.5,-400.9L385.0,-397.4L380.6,-395.1L379.6,-394.0L379.1,-391.3L378.5,-388.6L376.5,-386.2L374.9,-381.5L375.0,-379.4L375.5,-376.4L376.3,-374.4L375.0,-373.1L373.2,-370.5L371.8,-367.6L368.2,-356.6L365.2,-350.0L362.9,-346.7L359.5,-343.3L350.0,-334.6L349.4,-334.8L348.0,-335.5L346.8,-336.3L346.6,-336.9L346.4,-337.7L346.6,-340.8L346.6,-349.2L347.0,-350.7L347.6,-351.8L349.5,-353.2L351.3,-355.3L353.3,-358.0L355.2,-360.1L354.5,-361.6L352.9,-362.9L350.1,-364.0L347.5,-366.0L345.1,-368.5L344.0,-371.1L343.0,-374.0L342.0,-376.2L341.7,-377.2L340.7,-377.6L339.3,-378.8L338.3,-379.8L336.9,-380.4L334.5,-381.1L332.0,-382.2L328.8,-385.0L326.5,-388.0L325.4,-390.0L324.2,-391.4L317.6,-393.8L314.7,-396.6L313.5,-395.7L311.8,-396.6L310.0,-397.9L309.5,-398.9L308.8,-400.0L308.1,-401.2L307.7,-402.3L305.9,-404.4L303.6,-406.5L302.7,-407.2L302.1,-407.0L301.6,-406.1L301.3,-405.3L300.5,-404.8L299.4,-403.8L298.3,-402.6L296.9,-401.8L295.3,-401.5L294.1,-401.5L293.9,-402.0L293.9,-403.7L294.3,-407.5L293.3,-409.0L292.0,-410.5L290.5,-412.6L285.6,-417.1L278.9,-423.5L276.6,-425.4L274.4,-425.6L272.4,-425.4L270.5,-424.5L269.1,-421.6L268.5,-421.1L264.9,-421.2L261.3,-421.7L260.1,-423.5L261.1,-424.6L264.5,-427.2L266.3,-429.6L266.7,-431.6L268.3,-433.4L271.2,-435.0L274.3,-438.0L277.9,-442.3L280.0,-445.5L280.8,-447.5L282.1,-449.1L284.2,-450.2L285.9,-452.5L287.4,-456.0L289.5,-458.8L292.1,-460.9L293.5,-462.6L293.8,-463.9L294.6,-464.8L295.7,-465.2L296.3,-465.9L296.2,-466.9L296.6,-467.6L297.2,-468.0L298.4,-467.9L299.9,-467.3L300.9,-467.4L301.2,-468.3L300.8,-469.3L299.6,-470.4L300.1,-471.6L303.1,-473.6L305.3,-474.4L306.8,-475.6L308.1,-477.6L310.3,-479.0L313.3,-479.7L314.1,-480.5L314.0,-481.4L314.6,-482.1L316.4,-482.6L317.3,-483.5L317.5,-484.9L318.1,-486.2L319.1,-487.3L320.2,-487.7L321.4,-487.4L322.5,-487.9L323.6,-489.1L324.9,-489.6L326.4,-489.5L327.1,-489.8L329.7,-490.3L331.1,-491.3L332.3,-493.5L333.3,-494.4L334.2,-493.9L335.8,-494.6L338.0,-496.6L338.4,-496.6L340.1,-497.6L341.8,-501.0L342.6,-503.2L342.4,-505.1L341.9,-506.4L342.0,-508.4L342.6,-513.7L342.8,-515.8L343.7,-517.3L343.6,-518.8L342.0,-522.2L340.4,-525.1L339.5,-530.0L338.9,-531.9L337.6,-532.4L336.4,-534.1L334.8,-534.2L334.1,-534.8L333.4,-535.4L332.3,-535.2L331.3,-534.2L329.6,-534.2L328.5,-533.8L327.2,-533.0L326.0,-533.4L325.2,-534.1L323.6,-534.1L323.7,-537.5L326.6,-542.5L327.4,-544.8L327.0,-546.1L327.9,-550.7L330.0,-558.6L330.7,-563.8L329.9,-566.2L329.9,-567.9L331.0,-569.4L331.5,-569.8L328.8,-571.6L327.3,-573.2L325.4,-574.3L323.4,-575.3L322.4,-574.9L321.3,-574.3L319.3,-573.5L317.0,-572.0L315.8,-571.5L313.7,-571.0L311.3,-570.5L309.4,-570.8L307.7,-571.1L306.6,-572.0L306.1,-574.0L306.1,-575.7L305.7,-578.2L304.4,-579.5L304.0,-580.6L304.0,-581.9L304.1,-583.4L304.4,-584.4L304.2,-585.7L303.7,-586.7L303.8,-588.3L303.5,-590.5L302.7,-591.8L302.3,-593.4L302.3,-595.0L301.6,-596.6L301.6,-598.4L302.1,-600.0L302.3,-601.6L301.7,-602.7L300.5,-603.4L299.6,-605.2L299.5,-607.6L298.5,-608.9L297.4,-609.9L296.2,-609.9L294.4,-610.5L292.8,-610.5L290.2,-610.5L289.0,-610.9L288.4,-611.7L286.8,-612.9L285.9,-614.8L284.7,-615.2L283.1,-614.6L282.6,-613.9L281.9,-612.8L280.8,-611.6L279.4,-611.7L277.8,-611.0L276.3,-610.9L274.4,-610.8L272.4,-611.4L270.0,-612.0L268.0,-612.5L266.0,-612.0L264.7,-612.4L262.9,-612.6L261.0,-612.8L259.4,-614.0L257.8,-614.7L256.9,-614.5L255.7,-613.7L254.4,-613.9L252.8,-614.5L252.2,-615.9L252.3,-616.8L252.6,-617.7L253.3,-619.0L252.9,-620.4L253.1,-621.6L253.3,-622.6L253.6,-623.8L253.4,-625.0L253.3,-626.2L253.2,-627.3L253.0,-628.5L253.8,-630.2L254.5,-631.7L254.1,-632.9L254.3,-633.7L254.8,-635.1L255.5,-636.7L255.4,-639.8L254.8,-641.6L254.1,-642.1L254.0,-642.6L254.3,-643.3L253.9,-644.1L253.8,-644.8L254.2,-645.5L253.6,-646.8L252.6,-647.1L252.3,-647.5L251.9,-648.9L251.7,-650.6L251.8,-651.9L251.3,-653.0L250.6,-653.7L249.9,-654.8L249.2,-655.7L248.9,-657.0L248.5,-658.7L249.9,-659.0L250.4,-659.9L251.4,-661.1L252.7,-661.5L254.2,-661.9L254.8,-662.8L251.2,-666.1L249.1,-668.1L250.3,-670.8L252.5,-675.3L254.5,-679.7L256.1,-683.0L256.5,-683.7L257.9,-683.9L257.6,-685.6L257.6,-686.7L256.4,-686.8L257.7,-690.8L259.5,-696.6L260.9,-701.0L261.3,-701.7L262.3,-701.9L262.5,-702.4L261.3,-703.1L260.6,-704.5L259.0,-708.4L256.5,-714.5L256.3,-716.7L255.4,-718.1L253.9,-717.6L252.0,-718.0L247.5,-721.4L244.5,-723.2L243.5,-724.2L243.0,-727.6L242.1,-731.4L241.7,-736.1L241.9,-737.2L244.4,-740.7L244.4,-742.5L244.6,-744.0L244.5,-745.3L243.9,-745.3L242.9,-744.7L241.3,-744.3L240.4,-744.3L231.6,-744.6L221.4,-745.0L213.0,-745.3L205.7,-745.6L205.5,-748.6L205.1,-753.7L204.8,-757.3L204.3,-763.0L201.4,-766.5L198.2,-770.4L197.1,-771.4L200.9,-771.5L203.7,-771.6L203.1,-781.9L202.3,-783.0L201.6,-786.3L201.1,-788.2L199.7,-789.7L199.4,-791.4L199.6,-792.5L200.4,-793.2L200.9,-795.0L200.5,-796.8L199.7,-798.4L198.7,-800.0L196.8,-801.0L194.1,-802.8L190.1,-805.0L186.6,-806.6L185.5,-806.4L179.4,-805.8L177.4,-805.4L176.1,-805.8L171.5,-805.8L169.7,-807.0L168.2,-808.4L165.1,-812.0L164.6,-813.8L163.3,-814.3L161.5,-814.1L159.6,-814.3L155.9,-815.8L152.5,-817.4L150.8,-817.3L149.4,-818.2L146.8,-820.6L145.5,-821.5L145.0,-822.7L144.4,-824.4L143.4,-824.8L142.0,-824.5L140.6,-823.6L138.5,-824.2L136.0,-825.8L134.4,-827.1L133.5,-827.7L131.3,-828.6L129.2,-828.8L126.0,-827.4L123.4,-828.0L119.3,-828.5L115.8,-829.4L114.5,-831.9L113.8,-833.5L111.7,-834.5L110.0,-835.8L108.1,-837.7L107.1,-838.3L105.3,-838.8L103.6,-839.5L103.5,-840.7L102.8,-842.2L102.7,-842.6L101.6,-844.5L101.0,-844.7L100.5,-844.3L100.0,-844.0L99.5,-844.4L99.5,-845.2L99.8,-846.6L99.1,-848.0L97.5,-849.5L96.7,-851.1L96.6,-852.7L96.2,-853.8L95.6,-854.3L95.2,-855.2L95.1,-856.6L95.6,-858.2L96.6,-860.0L96.4,-862.9L95.0,-866.7L94.2,-869.5L94.0,-871.2L94.2,-872.5L95.1,-873.7L96.8,-876.7L97.2,-879.0L96.6,-881.5L96.5,-883.5L96.9,-884.9L96.3,-886.6L95.1,-888.3L94.2,-888.4L93.1,-887.9L91.6,-886.5L90.0,-886.2L88.5,-887.1L83.9,-886.7L76.7,-885.9L73.8,-885.0L72.1,-884.6L70.1,-884.3L66.8,-882.7L58.7,-876.3L57.1,-875.4L55.1,-875.3L54.0,-874.4L52.3,-873.7L48.7,-871.2L47.0,-869.2L45.8,-867.4L44.4,-867.3L43.4,-867.8L40.1,-867.6L38.4,-867.0L36.5,-865.2L34.2,-862.0L33.3,-861.1L31.5,-860.2L29.3,-859.4L26.7,-858.2L25.5,-858.1L24.5,-857.9L23.6,-858.5L23.3,-859.6L21.9,-860.3L18.7,-860.7L13.9,-861.5L8.9,-861.7L6.4,-861.6L4.4,-861.6L0.9,-862.0L-1.7,-862.1L-3.9,-860.9L-7.2,-859.5L-8.7,-859.2L-9.7,-859.1L-10.8,-859.3L-12.1,-860.0L-13.8,-861.7L-15.1,-861.1L-16.1,-860.3L-16.1,-864.0L-16.1,-869.5L-16.1,-874.3L-16.0,-878.2L-16.0,-882.7L-16.0,-885.9L-15.1,-887.1L-14.5,-888.5L-15.2,-890.3L-15.1,-891.9L-14.6,-893.1L-14.0,-894.2L-15.4,-893.7L-16.0,-893.3L-16.8,-892.5L-18.6,-891.3L-19.8,-890.2L-21.2,-889.2L-23.1,-887.2L-24.6,-886.0L-26.1,-885.3L-28.7,-882.9L-30.9,-882.4L-36.6,-882.0L-42.5,-882.0L-47.9,-882.0L-48.7,-882.0L-48.7,-884.1L-48.6,-885.5L-50.4,-887.0L-50.5,-888.8L-51.0,-890.1L-51.6,-891.7L-52.9,-892.7L-54.7,-893.0L-57.7,-893.9L-62.1,-894.8L-66.4,-894.9L-70.5,-894.8L-68.0,-897.9L-65.5,-901.0L-65.5,-903.8L-67.6,-906.1L-68.7,-907.6L-70.4,-909.6L-72.5,-911.0L-73.6,-912.9L-73.5,-914.0L-73.7,-914.8L-74.5,-915.2L-75.3,-915.9L-76.4,-916.6L-77.7,-917.6L-77.7,-918.6L-78.2,-919.7L-79.0,-920.9L-79.0,-921.9L-79.8,-923.5L-80.6,-924.6L-81.4,-925.4L-82.5,-926.4L-82.5,-927.3L-81.6,-927.7L-81.2,-928.7L-81.4,-929.7L-82.3,-930.3L-83.5,-930.6L-85.0,-932.4L-86.2,-933.4L-86.9,-933.9L-87.3,-934.5L-86.9,-935.0L-86.4,-935.6L-86.3,-936.6L-86.5,-937.5L-86.5,-938.3L-85.8,-938.6L-85.0,-938.5L-84.2,-939.0L-83.1,-939.1L-82.0,-939.3L-81.4,-939.8L-81.4,-940.8L-82.2,-942.7L-82.9,-943.5L-83.1,-944.7L-82.5,-947.0L-82.2,-948.4L-80.8,-950.0L-76.7,-953.3L-73.0,-955.5L-71.2,-955.7L-69.8,-956.6L-69.0,-957.8L-68.8,-959.2L-69.0,-960.4L-69.6,-962.2L-70.5,-964.4L-71.1,-965.7L-70.5,-967.1L-69.5,-969.2L-67.5,-972.2L-65.7,-975.5L-65.5,-976.5L-65.2,-978.5L-64.4,-982.6L-63.9,-984.8L-64.1,-985.7L-63.7,-986.4L-62.5,-987.1L-59.7,-987.6L-57.8,-988.8L-54.8,-991.2L-52.4,-993.6L-50.3,-994.4L-46.6,-996.7L-44.5,-998.1L-43.7,-998.6L-41.6,-999.6L-37.9,-1000.0L-34.7,-1000.3L-33.0,-1001.0L-30.4,-1001.3L-28.7,-1002.1L-26.8,-1002.1L-23.1,-1002.9L-21.9,-1004.0L-20.9,-1005.4L-19.4,-1006.6L-17.8,-1006.9L-15.9,-1006.7L-13.7,-1006.8L-11.1,-1007.1L-9.8,-1006.2L-9.2,-1005.1L-7.6,-1003.9L-6.4,-1004.0L-5.2,-1004.2L-3.6,-1003.2L-2.6,-1003.4L-1.9,-1003.9L-1.8,-1005.3L-1.4,-1006.1L-0.6,-1010.4L0.7,-1017.5L1.9,-1024.0L3.2,-1031.2L4.5,-1038.6L5.9,-1046.1L7.0,-1052.3L8.0,-1057.5L8.6,-1060.8L9.5,-1065.0L9.8,-1068.8L10.2,-1069.8L10.0,-1070.7L9.2,-1072.0L9.2,-1072.6L9.3,-1073.3L9.2,-1074.0L8.3,-1074.7L7.7,-1075.1L7.2,-1075.7L6.9,-1076.6L6.5,-1077.4L6.3,-1078.3L5.7,-1079.0L5.5,-1079.9L6.0,-1080.7L6.1,-1081.6L6.0,-1082.5L5.7,-1083.4L5.3,-1084.4L4.5,-1084.9L2.9,-1085.6L1.1,-1087.1L-0.9,-1088.4L-3.4,-1091.0L-4.0,-1092.2L-4.0,-1095.6L-3.9,-1099.2L-3.7,-1104.6L-3.6,-1107.4L-2.2,-1107.6L-0.9,-1107.7L0.4,-1107.9L1.6,-1108.0L2.7,-1108.4L3.5,-1108.9L4.4,-1109.3L5.2,-1109.1L5.9,-1109.6L6.7,-1110.0L7.5,-1110.4L8.7,-1110.6L9.8,-1110.0L10.4,-1109.3L11.1,-1109.0L11.8,-1109.1L12.2,-1109.0L12.7,-1108.5L13.3,-1108.4L14.2,-1108.5L15.0,-1108.6L15.4,-1108.8L15.4,-1109.1L15.2,-1109.7L15.0,-1110.3L15.2,-1111.1L15.2,-1112.2L15.2,-1113.5L14.6,-1114.2L13.9,-1115.6L13.2,-1116.7L12.1,-1117.4L11.0,-1117.7L10.2,-1117.3L9.3,-1117.2L8.7,-1117.6L7.7,-1117.6L6.7,-1117.8L5.5,-1117.9L3.5,-1117.6L2.8,-1118.0L1.8,-1118.0L0.6,-1117.6L0.7,-1122.9L0.7,-1127.9L0.7,-1131.4L1.7,-1131.3L3.0,-1131.9L4.9,-1132.0L6.4,-1132.7L7.2,-1132.8L8.7,-1132.4L10.3,-1131.8L11.9,-1131.7L16.1,-1131.7L20.5,-1131.7L25.5,-1131.7L30.5,-1131.7L34.8,-1131.7L36.2,-1131.6L35.4,-1132.8L34.5,-1134.3L34.8,-1135.5L35.3,-1136.7L35.8,-1137.3L37.1,-1136.6L38.3,-1134.6L39.2,-1133.1L40.1,-1132.3L41.2,-1132.2L42.5,-1132.5L43.8,-1133.1L46.0,-1135.9L48.2,-1138.3L49.3,-1139.1L50.5,-1139.9L51.4,-1140.1L52.6,-1140.0L53.6,-1139.4L54.3,-1138.2L56.7,-1134.3L58.6,-1131.3L59.2,-1129.4L59.2,-1124.9L59.1,-1120.8L59.3,-1120.3L59.7,-1120.1ZM429.3,-1090.3L431.3,-1090.2L434.1,-1090.6L436.0,-1091.6L438.1,-1091.8L440.1,-1091.7L447.1,-1090.6L451.3,-1090.3L452.9,-1089.9L454.4,-1089.4L455.5,-1088.9L455.8,-1087.7L454.7,-1085.8L454.0,-1083.8L453.3,-1081.1L452.7,-1080.5L451.8,-1080.7L452.4,-1078.2L452.2,-1077.2L451.7,-1076.2L450.6,-1074.2L448.9,-1071.7L448.4,-1071.2L447.1,-1070.3L446.0,-1069.2L446.2,-1068.1L446.8,-1067.0L446.1,-1065.7L444.1,-1063.7L442.9,-1063.3L441.8,-1063.1L440.8,-1063.3L439.0,-1065.2L438.8,-1063.7L438.3,-1062.1L437.7,-1061.3L435.3,-1061.4L434.0,-1062.2L431.9,-1063.1L431.5,-1060.6L430.2,-1058.9L428.8,-1058.3L426.7,-1058.0L425.5,-1057.2L423.3,-1057.8L421.2,-1058.9L420.0,-1059.0L419.1,-1058.1L414.2,-1057.9L412.0,-1057.0L410.7,-1057.3L408.7,-1059.2L408.3,-1060.4L407.1,-1063.0L406.1,-1066.1L405.3,-1068.9L406.0,-1071.3L407.3,-1071.2L408.8,-1070.8L409.1,-1071.0L409.2,-1071.8L408.8,-1072.4L406.4,-1072.3L404.8,-1073.8L404.5,-1076.0L404.9,-1080.5L405.1,-1081.5L406.2,-1082.8L406.5,-1084.0L406.2,-1085.2L406.7,-1087.4L407.7,-1089.4L411.6,-1091.8L416.2,-1092.7ZM545.8,-590.7L546.5,-590.1L545.3,-590.2L543.9,-589.6L541.8,-589.1L541.0,-590.1L542.8,-591.3L543.4,-592.3L543.9,-592.1L544.5,-591.4ZM451.4,-514.6L451.0,-514.4L449.7,-517.3L452.4,-520.1L453.3,-519.0L452.6,-516.7L451.8,-515.2ZM521.9,-573.5L521.9,-572.3L521.0,-572.9L518.6,-572.4L517.8,-573.3L521.0,-577.2L521.6,-576.7L522.1,-575.9L522.5,-575.0L522.1,-574.3ZM538.0,-1032.8L535.9,-1030.8L536.6,-1033.2L536.3,-1034.8L536.5,-1036.1L538.0,-1037.4L538.4,-1037.5L538.3,-1036.0L538.4,-1035.5ZM660.0,-815.1L659.2,-814.6L659.1,-816.0L661.2,-817.8L661.6,-819.8L662.7,-818.9L663.0,-817.8L663.0,-817.4ZM656.6,-806.9L655.9,-805.6L655.0,-805.8L654.7,-806.7L654.1,-807.5L654.4,-808.2L655.0,-808.6L656.5,-808.5ZM529.9,-1067.2L528.5,-1066.2L528.1,-1065.7L527.0,-1066.1L527.2,-1066.7L527.5,-1066.6L527.8,-1068.3L529.8,-1068.1ZM427.0,-1100.9L427.8,-1099.7L424.8,-1095.3L423.2,-1094.7L421.4,-1094.5L419.0,-1095.9L415.4,-1095.8L414.2,-1096.1L414.1,-1098.0L415.6,-1100.1L418.7,-1100.0L424.0,-1101.6ZM415.1,-1136.3L413.0,-1135.3L411.7,-1135.7L410.6,-1138.2L411.0,-1140.3L412.5,-1141.0L413.7,-1140.8L414.2,-1140.6L415.2,-1137.1ZM407.6,-1092.4L401.8,-1088.2L399.8,-1089.6L399.4,-1090.4L399.7,-1091.2L399.7,-1091.5L400.3,-1092.9L403.6,-1094.1L405.2,-1094.3L407.3,-1093.9L407.6,-1092.9ZM433.2,-1092.8L427.6,-1092.1L425.0,-1093.2L425.6,-1094.1L427.5,-1095.5L429.8,-1096.5L431.9,-1096.9L434.1,-1096.4L434.7,-1095.2L434.5,-1094.0ZM412.4,-1098.1L412.0,-1095.0L408.2,-1096.3L408.5,-1099.5L410.3,-1100.4L411.8,-1102.1L412.4,-1104.2L412.4,-1107.0L413.0,-1107.5L413.5,-1107.7L414.0,-1107.5L414.2,-1103.3L414.4,-1100.7ZM418.2,-1103.5L415.9,-1102.8L415.4,-1103.5L415.4,-1106.1L416.1,-1107.6L419.0,-1108.0L419.3,-1108.4L420.2,-1108.7L420.6,-1107.8L420.6,-1106.2ZM382.6,-1064.8L380.3,-1064.4L383.2,-1069.7L385.8,-1072.1L385.8,-1077.0L388.6,-1081.4L391.2,-1083.2L394.8,-1083.7L396.8,-1081.0L394.4,-1073.5L393.6,-1073.5L390.4,-1069.5L386.7,-1066.7ZM453.5,-482.1L452.1,-481.1L452.3,-486.7L453.1,-488.6L454.0,-490.0L455.0,-490.9L455.8,-489.7L455.1,-486.9L453.3,-483.6Z",
+      "M260.1,-423.5L259.4,-422.5L259.2,-420.8L257.9,-418.6L255.4,-415.9L254.6,-413.6L255.7,-410.6L255.9,-407.0L255.4,-405.5L254.3,-405.0L254.0,-404.1L254.6,-402.7L254.6,-400.9L254.1,-398.6L252.9,-396.1L251.1,-393.2L250.7,-391.2L251.6,-390.2L252.1,-389.2L252.1,-388.1L251.7,-386.5L251.0,-384.4L249.8,-382.8L248.3,-381.8L247.8,-380.5L248.5,-379.0L248.5,-377.3L248.1,-375.6L248.4,-374.0L249.3,-372.4L249.2,-370.6L247.6,-366.8L247.2,-364.5L248.2,-354.5L247.6,-353.1L246.5,-351.5L245.3,-351.4L243.9,-351.7L242.9,-350.7L242.2,-346.2L240.3,-336.7L240.6,-334.4L242.2,-330.7L242.7,-328.3L243.2,-326.5L243.5,-323.1L242.6,-321.6L241.8,-321.3L240.7,-320.5L242.0,-316.3L243.0,-314.4L245.8,-310.5L256.9,-305.1L261.4,-301.9L266.6,-297.5L269.4,-292.9L269.7,-289.2L265.5,-283.6L265.1,-278.9L265.9,-275.6L267.4,-272.5L271.4,-268.5L274.4,-267.1L278.4,-267.2L279.0,-266.1L279.4,-265.1L280.1,-257.0L280.0,-253.9L278.8,-251.1L271.2,-238.1L264.7,-230.1L262.3,-225.7L261.5,-220.9L259.4,-218.7L248.1,-211.5L230.5,-205.0L216.3,-201.7L213.1,-200.5L190.3,-196.9L185.9,-196.3L180.1,-196.7L175.5,-196.2L170.3,-197.2L165.6,-198.3L163.1,-201.2L160.0,-201.6L159.1,-200.1L160.6,-196.5L159.9,-192.0L160.8,-189.5L162.6,-189.0L164.4,-187.7L165.9,-185.9L163.3,-185.7L164.3,-184.3L165.4,-183.5L165.3,-180.6L164.3,-173.5L161.7,-172.0L161.0,-171.6L160.2,-170.0L158.5,-163.2L158.0,-158.8L158.7,-155.9L161.8,-149.9L160.7,-146.0L158.7,-143.9L150.2,-139.5L146.7,-137.7L141.4,-136.5L132.7,-136.3L129.5,-136.6L122.1,-140.6L116.5,-143.0L111.5,-144.9L106.6,-146.0L107.3,-146.6L107.6,-147.6L106.2,-148.2L105.2,-148.3L102.0,-146.3L100.7,-144.1L100.3,-142.3L100.2,-137.8L100.8,-134.1L103.1,-124.8L103.3,-119.7L102.2,-113.4L103.8,-109.6L105.6,-107.9L109.8,-106.2L111.5,-105.0L113.3,-105.2L113.8,-104.8L113.6,-103.9L112.5,-102.3L112.6,-100.6L115.8,-100.1L119.1,-100.4L122.5,-101.2L123.4,-102.4L123.4,-104.9L119.3,-105.3L119.8,-106.3L122.9,-107.3L126.9,-108.9L129.0,-109.2L130.4,-108.1L131.4,-107.1L132.5,-104.4L133.2,-100.9L133.3,-96.6L132.8,-92.5L132.2,-91.1L131.2,-89.4L123.9,-87.2L121.9,-87.8L120.0,-90.8L119.4,-94.0L117.8,-96.1L114.3,-97.8L110.9,-97.3L107.5,-94.3L104.1,-93.4L102.9,-90.7L111.3,-86.4L115.3,-85.2L116.6,-85.2L117.9,-84.6L116.7,-83.0L115.5,-82.0L109.5,-79.8L106.9,-78.3L103.8,-75.2L99.5,-68.5L98.1,-67.1L97.5,-65.4L97.0,-60.8L98.4,-53.1L96.9,-49.9L97.9,-46.3L97.3,-43.9L95.8,-40.4L89.8,-34.9L88.7,-30.9L90.8,-28.5L90.6,-26.5L89.9,-24.6L87.4,-24.6L78.3,-25.9L74.9,-23.8L71.8,-21.3L71.0,-20.1L69.9,-19.3L63.6,-18.0L62.3,-17.1L55.6,-7.4L52.8,-1.4L49.3,4.5L48.4,7.0L48.2,10.5L48.7,13.7L49.1,16.0L50.4,19.0L52.9,22.4L65.8,36.4L68.5,37.6L82.3,39.1L85.4,41.1L87.2,44.2L87.8,47.0L87.0,54.0L86.2,56.2L84.7,58.2L81.4,60.8L77.5,62.1L78.6,63.1L80.2,63.0L83.7,62.1L85.2,63.0L86.3,65.7L84.1,66.9L83.5,68.2L81.9,70.3L73.9,78.5L69.6,80.9L65.7,84.3L60.4,87.6L58.3,89.5L55.5,93.6L51.2,98.0L46.6,107.6L46.4,109.4L47.1,110.7L44.5,127.6L43.6,129.6L41.7,131.7L36.8,135.2L34.4,135.7L31.3,133.6L29.6,131.5L27.8,127.9L25.7,124.1L25.6,125.4L26.4,127.7L25.9,130.1L20.5,131.2L19.1,132.3L23.9,131.8L27.2,132.5L28.6,133.4L29.9,135.2L31.0,137.4L30.0,138.7L27.4,139.7L24.0,141.5L20.0,144.9L17.7,148.8L16.8,151.6L15.7,157.2L15.4,161.0L13.7,163.9L11.1,166.5L11.2,167.1L13.0,165.8L14.4,165.3L15.7,168.8L17.3,175.8L18.1,180.7L17.9,182.1L17.5,184.1L14.1,184.6L11.1,184.5L8.8,185.4L10.0,186.2L12.1,185.9L14.9,188.0L18.0,187.1L19.4,188.5L20.5,189.8L25.3,200.1L29.4,206.4L31.5,210.2L30.5,211.9L30.1,209.6L27.4,209.0L24.7,208.4L20.3,206.8L14.3,204.3L8.3,204.3L3.6,202.2L-1.7,199.9L-12.7,199.7L-22.5,199.5L-32.5,199.4L-38.9,199.3L-43.2,199.2L-44.3,198.4L-43.9,195.5L-45.5,193.4L-47.8,190.8L-50.6,189.0L-52.0,186.6L-53.5,183.9L-52.7,181.5L-51.3,175.7L-51.3,173.1L-52.5,171.3L-52.9,168.8L-52.5,167.6L-51.4,166.7L-50.7,162.5L-51.3,158.5L-52.1,154.9L-53.2,153.3L-54.6,152.5L-55.7,152.4L-58.0,153.7L-61.9,153.4L-63.2,153.9L-65.1,155.4L-67.8,157.5L-69.3,156.8L-69.8,154.5L-70.8,152.5L-71.4,150.8L-71.9,147.9L-72.7,144.2L-74.3,139.9L-76.7,136.4L-76.8,133.2L-77.3,129.3L-76.1,125.5L-76.8,122.3L-78.3,118.5L-77.8,114.7L-76.3,112.5L-75.9,109.8L-69.0,109.3L-69.2,105.7L-68.1,102.7L-66.8,100.1L-65.7,98.8L-63.2,97.8L-60.3,96.2L-58.7,94.5L-57.9,92.9L-57.4,90.9L-57.3,88.7L-57.8,84.1L-57.2,82.7L-55.4,80.9L-52.4,79.2L-51.1,74.9L-51.8,71.1L-53.5,68.1L-55.7,66.8L-55.9,63.7L-54.9,60.8L-53.6,57.7L-52.1,54.1L-52.2,51.6L-50.9,50.2L-47.1,46.9L-45.8,43.7L-44.4,42.9L-42.9,42.5L-42.8,40.7L-43.9,39.0L-44.1,36.7L-44.0,34.3L-43.6,31.0L-41.8,29.8L-39.2,27.1L-38.5,25.4L-38.4,23.2L-39.2,18.5L-39.8,15.2L-40.2,14.0L-41.4,11.8L-42.3,10.3L-40.8,8.6L-38.2,6.7L-37.1,4.0L-38.1,1.7L-39.6,0.5L-40.1,-3.0L-39.5,-7.4L-38.4,-8.7L-34.5,-9.4L-34.1,-11.6L-31.1,-14.8L-31.2,-17.9L-33.1,-19.8L-35.0,-22.8L-36.3,-25.4L-40.9,-26.9L-45.8,-27.7L-46.4,-30.2L-46.2,-31.6L-44.0,-31.0L-40.3,-31.6L-37.5,-31.7L-35.6,-31.9L-33.3,-32.3L-31.3,-31.2L-29.2,-31.9L-28.4,-35.8L-27.1,-37.9L-26.9,-39.9L-28.2,-41.5L-30.6,-42.0L-41.1,-43.2L-41.4,-44.8L-41.3,-47.4L-40.9,-50.1L-40.9,-51.4L-40.0,-52.6L-38.9,-55.0L-38.1,-56.6L-38.9,-58.7L-40.5,-61.8L-39.3,-63.2L-39.2,-64.9L-39.6,-66.6L-41.3,-68.4L-42.9,-70.9L-42.9,-73.6L-41.1,-74.4L-39.9,-75.2L-39.6,-76.9L-40.3,-78.9L-42.7,-79.5L-46.0,-80.8L-47.1,-81.8L-48.0,-84.0L-47.3,-90.2L-47.6,-93.9L-47.9,-96.0L-47.1,-97.5L-46.0,-98.9L-46.5,-102.2L-47.5,-104.0L-47.2,-105.3L-46.3,-106.6L-45.4,-108.3L-44.7,-108.7L-43.7,-107.7L-41.9,-108.3L-39.8,-109.6L-39.6,-111.2L-40.0,-113.4L-41.6,-119.0L-43.0,-122.4L-42.7,-123.7L-42.2,-125.0L-42.6,-129.7L-42.5,-132.6L-42.4,-140.9L-42.2,-143.8L-43.6,-146.7L-43.5,-149.4L-42.4,-151.4L-41.5,-154.1L-40.7,-156.5L-40.0,-157.5L-38.7,-158.1L-38.4,-159.4L-39.0,-160.4L-40.7,-161.9L-41.0,-163.8L-40.7,-165.2L-39.9,-166.0L-38.6,-166.0L-37.7,-168.1L-37.4,-170.6L-37.2,-171.8L-37.9,-173.3L-38.5,-176.8L-39.0,-178.7L-38.4,-179.6L-37.6,-179.9L-36.1,-179.4L-35.1,-179.6L-35.0,-180.7L-34.8,-181.8L-34.5,-182.6L-33.6,-185.1L-32.6,-188.3L-32.4,-190.5L-32.7,-196.5L-32.2,-197.9L-31.2,-199.2L-29.8,-200.4L-27.9,-201.3L-25.5,-202.7L-22.7,-203.3L-21.5,-204.8L-20.7,-206.9L-20.5,-208.6L-21.6,-209.8L-23.0,-211.2L-23.7,-214.7L-24.1,-218.0L-24.3,-222.1L-25.7,-225.6L-27.2,-229.6L-27.7,-233.1L-27.1,-235.0L-26.6,-238.1L-27.2,-239.5L-27.9,-242.0L-27.2,-243.9L-26.2,-246.9L-26.3,-248.4L-27.1,-252.1L-27.8,-254.1L-27.1,-256.3L-26.0,-258.3L-25.1,-259.4L-25.2,-261.1L-24.9,-262.5L-23.2,-263.5L-21.7,-265.3L-20.6,-265.5L-19.2,-265.5L-18.4,-266.0L-18.0,-267.4L-17.8,-268.9L-15.7,-270.8L-14.4,-272.5L-12.2,-272.8L-11.1,-274.7L-11.1,-277.1L-11.3,-279.5L-10.6,-282.3L-11.4,-286.5L-11.3,-288.8L-12.2,-290.6L-12.0,-292.6L-12.5,-293.9L-13.8,-294.4L-14.3,-295.9L-13.6,-296.7L-12.4,-297.3L-10.8,-298.5L-9.7,-304.4L-9.1,-306.1L-8.6,-308.2L-8.6,-309.2L-7.9,-310.8L-7.0,-313.2L-5.5,-315.4L-4.6,-317.0L-3.8,-319.1L-3.6,-320.4L-2.6,-321.0L-1.4,-321.2L0.0,-321.6L0.6,-322.3L0.5,-323.4L0.4,-325.9L0.0,-329.9L-0.3,-334.9L-0.0,-338.2L0.9,-341.6L1.8,-343.4L1.6,-344.8L1.3,-346.3L-0.3,-347.1L-1.8,-346.4L-2.9,-346.6L-4.3,-348.4L-4.7,-350.2L-4.5,-352.8L-3.4,-354.4L-3.0,-356.4L-3.6,-357.0L-5.0,-358.3L-6.2,-362.9L-6.1,-366.8L-7.4,-367.8L-8.0,-370.9L-9.3,-371.9L-9.8,-374.2L-10.2,-376.5L-10.0,-377.6L-8.7,-377.8L-7.9,-379.7L-8.5,-380.7L-9.5,-381.6L-10.8,-381.5L-12.0,-382.6L-13.6,-386.9L-14.9,-389.4L-14.5,-392.9L-14.3,-395.6L-13.7,-398.0L-13.5,-399.8L-12.5,-400.7L-11.6,-400.3L-10.7,-400.5L-9.9,-402.0L-9.0,-402.9L-9.1,-403.7L-9.6,-404.5L-9.9,-405.9L-9.3,-407.6L-8.2,-411.4L-6.6,-415.7L-5.9,-417.3L-6.1,-418.6L-5.7,-419.2L-4.7,-418.6L-1.6,-419.3L-0.5,-421.2L-0.1,-422.8L0.8,-423.8L0.4,-425.1L-0.9,-425.5L-1.7,-426.2L-1.3,-427.7L-0.9,-431.2L-1.0,-433.7L-2.1,-439.2L-3.1,-444.6L-2.4,-446.4L-0.4,-448.8L1.1,-449.9L1.4,-451.3L2.9,-457.7L3.1,-461.1L4.1,-463.0L4.8,-466.6L7.5,-469.7L8.3,-471.7L9.4,-471.9L10.0,-472.6L11.5,-474.8L13.4,-477.2L15.0,-478.4L15.4,-480.2L16.2,-482.7L17.8,-486.8L18.7,-489.7L19.9,-490.8L21.3,-494.6L22.0,-496.8L23.6,-497.7L24.9,-498.0L26.1,-496.9L27.3,-497.1L28.5,-498.4L31.3,-499.3L32.6,-499.8L33.1,-501.1L33.1,-503.4L32.0,-505.0L29.6,-508.3L27.6,-511.9L27.4,-513.0L27.3,-514.3L27.7,-515.8L28.7,-517.6L31.1,-520.5L30.8,-522.6L29.1,-530.2L28.4,-532.3L27.2,-536.2L27.3,-537.8L28.4,-542.1L29.4,-543.8L30.8,-544.1L31.5,-544.7L31.7,-545.5L30.8,-546.4L30.4,-547.6L30.0,-549.4L28.7,-550.0L28.0,-551.4L28.0,-553.5L29.1,-556.3L30.4,-557.0L30.9,-558.2L32.3,-559.3L33.5,-560.2L34.6,-561.8L38.9,-563.7L42.3,-565.3L49.0,-568.1L53.5,-570.1L54.0,-571.5L54.3,-572.4L56.4,-579.4L59.2,-588.4L60.9,-594.0L57.0,-598.1L57.7,-599.2L59.9,-602.0L60.4,-604.3L61.3,-605.3L65.3,-607.6L66.0,-609.1L66.4,-610.8L67.2,-612.0L68.7,-612.3L71.5,-613.3L74.5,-614.4L75.4,-615.7L76.3,-618.2L77.0,-620.8L77.6,-621.5L78.6,-621.4L80.2,-620.7L81.0,-619.7L85.2,-616.5L87.1,-614.7L88.9,-614.4L92.5,-614.8L93.2,-614.7L102.3,-614.6L103.6,-614.5L106.8,-613.7L108.6,-613.0L109.8,-612.7L111.8,-611.7L113.6,-608.5L114.5,-605.8L115.2,-603.6L116.7,-599.5L117.8,-598.0L118.1,-598.7L119.0,-603.1L120.2,-605.7L121.9,-608.6L125.2,-615.3L126.3,-616.3L127.6,-616.8L128.5,-616.8L129.4,-616.3L130.7,-616.3L131.6,-616.9L140.2,-616.9L149.2,-617.0L149.4,-617.0L149.8,-615.8L151.3,-613.3L153.0,-612.0L153.3,-611.6L153.8,-611.0L153.8,-610.3L155.6,-609.0L159.2,-606.9L162.5,-602.9L165.7,-597.0L168.6,-592.7L171.3,-589.8L173.9,-587.8L176.2,-586.7L177.4,-585.7L177.5,-585.0L179.7,-583.5L183.8,-581.2L186.5,-578.9L187.6,-576.6L191.7,-574.2L198.7,-571.8L203.9,-570.6L207.1,-570.7L211.7,-568.7L217.8,-564.7L221.4,-561.9L222.7,-560.4L226.7,-557.8L236.5,-552.6L240.8,-551.3L242.9,-550.1L244.1,-548.6L245.3,-548.1L246.5,-548.7L249.0,-548.1L252.7,-546.5L255.6,-544.4L259.4,-539.9L260.6,-538.1L261.1,-536.5L260.9,-535.1L259.8,-533.6L257.7,-532.0L257.0,-531.3L257.0,-530.6L256.5,-529.2L254.7,-526.3L254.3,-525.0L254.2,-524.0L253.1,-522.9L250.1,-520.9L249.5,-519.9L249.3,-518.8L249.0,-518.2L248.6,-517.9L248.0,-516.9L247.5,-515.1L247.5,-512.9L247.9,-510.1L247.8,-509.2L247.1,-508.8L246.8,-508.1L246.6,-506.8L246.1,-505.9L245.1,-505.3L244.8,-504.6L245.0,-503.8L244.3,-503.1L242.6,-502.3L241.6,-501.2L241.2,-499.7L240.2,-498.4L238.7,-497.3L238.2,-495.8L239.0,-493.0L248.3,-493.9L255.8,-492.9L264.8,-490.2L270.7,-489.2L273.6,-490.1L275.8,-489.9L277.2,-488.9L279.1,-488.7L281.5,-489.3L283.4,-488.8L285.0,-487.2L286.4,-487.6L287.7,-490.0L289.1,-491.7L290.8,-492.8L292.8,-493.1L295.3,-492.7L297.2,-491.8L298.7,-490.5L300.3,-490.6L302.0,-491.9L302.9,-493.6L302.8,-495.5L303.5,-496.9L304.9,-497.7L305.9,-498.8L306.4,-500.2L308.1,-501.1L311.0,-501.4L312.6,-502.1L312.7,-503.2L313.6,-504.1L315.1,-505.0L316.2,-506.2L316.8,-507.5L317.8,-508.4L319.1,-508.7L320.6,-511.5L322.3,-516.8L323.2,-524.0L323.6,-534.1L325.2,-534.1L326.0,-533.4L327.2,-533.0L328.5,-533.8L329.6,-534.2L331.3,-534.2L332.3,-535.2L333.4,-535.4L334.1,-534.8L334.8,-534.2L336.4,-534.1L337.6,-532.4L338.9,-531.9L339.5,-530.0L340.4,-525.1L342.0,-522.2L343.6,-518.8L343.7,-517.3L342.8,-515.8L342.6,-513.7L342.0,-508.4L341.9,-506.4L342.4,-505.1L342.6,-503.2L341.8,-501.0L340.1,-497.6L338.4,-496.6L338.0,-496.6L335.8,-494.6L334.2,-493.9L333.3,-494.4L332.3,-493.5L331.1,-491.3L329.7,-490.3L327.1,-489.8L326.4,-489.5L324.9,-489.6L323.6,-489.1L322.5,-487.9L321.4,-487.4L320.2,-487.7L319.1,-487.3L318.1,-486.2L317.5,-484.9L317.3,-483.5L316.4,-482.6L314.6,-482.1L314.0,-481.4L314.1,-480.5L313.3,-479.7L310.3,-479.0L308.1,-477.6L306.8,-475.6L305.3,-474.4L303.1,-473.6L300.1,-471.6L299.6,-470.4L300.8,-469.3L301.2,-468.3L300.9,-467.4L299.9,-467.3L298.4,-467.9L297.2,-468.0L296.6,-467.6L296.2,-466.9L296.3,-465.9L295.7,-465.2L294.6,-464.8L293.8,-463.9L293.5,-462.6L292.1,-460.9L289.5,-458.8L287.4,-456.0L285.9,-452.5L284.2,-450.2L282.1,-449.1L280.8,-447.5L280.0,-445.5L277.9,-442.3L274.3,-438.0L271.2,-435.0L268.3,-433.4L266.7,-431.6L266.3,-429.6L264.5,-427.2L261.1,-424.6ZM26.0,301.2L26.2,292.9L26.3,281.8L26.4,272.0L26.4,262.5L26.4,252.7L26.5,243.0L26.5,232.6L26.5,222.2L27.8,223.7L32.7,230.9L34.0,233.9L34.8,237.3L32.8,235.1L30.8,236.4L29.7,238.4L28.9,240.7L28.9,242.3L29.5,243.6L31.6,244.8L36.5,245.3L36.8,245.7L39.7,254.4L41.2,256.4L42.8,257.9L46.7,262.4L50.4,267.3L54.9,271.9L59.6,275.4L63.9,278.1L68.1,281.4L72.5,286.1L77.3,289.4L82.4,291.8L87.6,293.8L95.7,293.0L98.1,293.3L99.7,294.7L98.1,298.8L96.1,302.1L93.5,303.4L90.7,303.9L88.2,303.8L85.6,303.2L83.3,303.6L81.0,305.0L78.6,305.7L76.2,305.7L73.8,306.9L71.5,307.8L69.0,307.1L62.6,303.8L58.4,303.0L44.3,301.7L39.7,301.0L35.2,299.8L32.9,299.8L29.5,300.5L26.8,300.4ZM113.0,296.1L115.4,297.0L120.0,296.3L122.4,296.3L123.5,296.6L124.0,297.1L127.2,296.4L128.6,296.4L128.2,298.0L125.3,299.6L124.1,298.9L117.8,299.1L115.1,300.7L113.9,300.7L111.2,303.0L109.2,301.5L108.6,300.2L110.1,298.3L111.4,298.2L112.4,297.5ZM169.7,-191.4L169.9,-189.7L168.8,-189.9L166.2,-191.6L165.3,-193.1L165.1,-193.8L167.8,-193.1L169.0,-192.4Z",
+      "M512.2,526.4L516.8,527.5L519.2,529.1L519.8,530.9L522.6,531.6L522.9,531.9L523.4,533.0L523.7,534.1L523.7,535.6L519.0,532.0L512.4,531.8L510.9,529.2L507.5,530.7L507.2,529.7L507.1,528.5L507.6,526.7L509.7,527.4ZM-437.8,939.9L-438.0,940.0L-438.4,939.9L-438.7,940.0L-439.0,940.1L-439.3,940.2L-439.5,940.2L-439.6,940.2L-439.6,940.1L-439.7,939.9L-439.9,939.4L-440.1,938.9L-440.2,938.4L-440.1,937.7L-439.9,937.4L-439.9,937.0L-439.9,936.4L-439.8,935.9L-439.7,935.5L-439.7,935.2L-439.7,935.0L-439.5,934.9L-439.1,934.9L-438.9,935.0L-438.5,935.0L-438.3,935.1L-438.0,935.3L-437.8,935.9L-437.5,936.5L-437.5,936.7L-437.5,937.1L-437.5,937.5L-437.4,938.0L-437.3,938.4L-437.4,939.1L-437.6,939.8L-437.7,939.9ZM-2334.0,2720.1L-2334.0,2559.3L-2299.9,2556.2L-2293.1,2559.4L-2285.9,2568.7L-2270.1,2569.6L-2255.4,2573.7L-2251.5,2586.2L-2246.6,2593.9L-2236.1,2587.2L-2227.8,2584.0L-2220.9,2583.4L-2158.2,2601.1L-2093.8,2632.9L-2080.7,2643.3L-2068.9,2667.8L-2056.6,2664.4L-1983.5,2683.7L-1972.3,2683.8L-1927.5,2704.3L-1903.4,2720.1L-2334.0,2720.1ZM-1841.1,2720.1L-1846.3,2703.3L-1856.1,2686.4L-1849.7,2681.4L-1835.7,2680.9L-1838.5,2669.2L-1846.2,2662.5L-1874.2,2654.7L-1931.3,2627.3L-1985.8,2598.0L-1988.2,2594.6L-1989.8,2590.1L-1992.7,2585.1L-1997.3,2579.6L-2014.3,2576.6L-2019.0,2571.9L-2021.2,2565.7L-2020.0,2563.1L-2018.7,2564.2L-1992.8,2559.5L-1989.9,2553.4L-1989.8,2549.4L-1991.1,2546.2L-1995.6,2542.7L-2006.1,2525.2L-2009.4,2517.6L-2007.7,2505.6L-2005.5,2500.4L-1997.5,2496.7L-1995.1,2489.0L-1996.7,2474.9L-2015.1,2447.1L-2027.5,2437.4L-2035.6,2444.0L-2051.1,2444.3L-2070.2,2448.0L-2075.5,2444.1L-2080.8,2433.3L-2087.0,2414.3L-2090.2,2409.4L-2096.3,2393.9L-2104.4,2379.0L-2147.2,2343.6L-2154.7,2334.2L-2208.3,2281.0L-2210.5,2272.0L-2211.9,2262.8L-2187.2,2283.7L-2182.5,2283.8L-2177.0,2278.2L-2172.8,2279.7L-2167.1,2274.5L-2160.7,2272.0L-2143.9,2288.3L-2110.2,2315.0L-2101.2,2324.6L-2096.4,2331.3L-2092.5,2333.8L-2088.5,2338.7L-2083.7,2335.9L-2080.8,2338.3L-2073.8,2336.6L-2041.9,2333.6L-2029.2,2336.3L-2014.3,2349.7L-2008.6,2372.1L-2004.3,2382.4L-1996.1,2374.4L-1989.2,2364.9L-1976.1,2356.8L-1971.8,2360.1L-1964.7,2371.8L-1956.7,2392.0L-1922.7,2386.5L-1908.5,2387.4L-1898.3,2396.5L-1861.3,2366.4L-1855.6,2360.0L-1847.1,2339.7L-1854.1,2333.2L-1859.0,2331.2L-1860.9,2320.9L-1857.6,2316.9L-1846.9,2311.4L-1826.1,2302.9L-1813.9,2294.9L-1807.3,2273.8L-1779.2,2242.0L-1770.2,2228.3L-1762.0,2206.0L-1780.5,2162.8L-1798.1,2126.6L-1792.5,2115.6L-1786.9,2107.1L-1784.2,2100.4L-1782.0,2090.7L-1787.9,2079.5L-1793.2,2071.2L-1802.2,2063.2L-1835.8,2044.2L-1847.2,2036.0L-1842.6,2023.7L-1836.5,2014.2L-1823.7,2010.2L-1741.3,1995.9L-1699.5,1988.0L-1658.4,1978.6L-1656.3,1970.0L-1667.3,1959.9L-1676.6,1957.5L-1680.1,1954.5L-1681.4,1948.1L-1681.5,1939.5L-1682.6,1938.1L-1686.0,1937.2L-1701.0,1927.4L-1704.1,1923.6L-1709.1,1914.5L-1710.4,1907.4L-1707.4,1889.5L-1702.8,1881.9L-1694.9,1877.9L-1689.2,1876.5L-1672.0,1876.7L-1665.3,1874.6L-1662.5,1872.2L-1663.0,1863.8L-1664.9,1860.0L-1665.0,1854.9L-1662.0,1852.1L-1658.5,1852.3L-1657.5,1846.1L-1659.5,1836.4L-1664.6,1831.1L-1678.1,1822.3L-1708.6,1809.2L-1720.4,1799.2L-1727.2,1791.6L-1732.8,1782.9L-1738.5,1778.6L-1742.5,1774.2L-1741.7,1768.7L-1743.5,1760.0L-1745.7,1758.5L-1755.4,1762.1L-1772.7,1760.2L-1793.9,1752.3L-1808.6,1743.2L-1827.8,1719.0L-1835.3,1707.2L-1829.7,1699.0L-1823.6,1693.8L-1798.1,1682.0L-1794.3,1677.8L-1789.2,1667.4L-1797.7,1663.0L-1804.9,1663.4L-1811.4,1660.4L-1837.4,1659.8L-1852.2,1661.2L-1864.5,1648.3L-1873.8,1635.7L-1876.3,1629.3L-1878.3,1618.3L-1875.2,1602.0L-1872.6,1590.5L-1872.9,1576.6L-1872.2,1557.6L-1867.8,1551.3L-1864.4,1550.2L-1856.4,1564.7L-1849.5,1565.7L-1839.5,1562.9L-1833.1,1555.5L-1829.8,1552.7L-1823.6,1552.0L-1811.7,1555.3L-1806.3,1554.0L-1800.2,1554.7L-1781.0,1564.3L-1776.8,1568.8L-1774.6,1572.3L-1773.9,1577.4L-1771.5,1582.5L-1763.4,1585.1L-1740.5,1582.2L-1734.6,1583.5L-1718.4,1598.0L-1704.6,1613.6L-1699.9,1617.6L-1692.2,1620.2L-1689.4,1617.9L-1687.0,1612.0L-1679.6,1604.8L-1663.0,1595.8L-1659.1,1587.1L-1661.3,1582.2L-1667.6,1577.2L-1671.5,1575.5L-1673.6,1569.7L-1673.5,1561.9L-1672.2,1554.5L-1667.9,1552.7L-1659.9,1562.8L-1650.0,1572.2L-1646.6,1573.7L-1643.9,1573.3L-1639.0,1569.9L-1633.0,1567.4L-1621.7,1588.0L-1614.9,1589.4L-1606.5,1589.6L-1604.9,1586.4L-1605.9,1580.8L-1607.3,1575.0L-1609.0,1574.2L-1609.3,1568.7L-1605.6,1563.7L-1603.1,1561.6L-1604.1,1558.0L-1608.1,1552.5L-1610.5,1551.6L-1612.7,1549.2L-1612.0,1545.4L-1609.3,1543.9L-1605.5,1538.4L-1606.7,1531.9L-1606.5,1523.7L-1608.1,1519.3L-1616.9,1510.9L-1629.8,1497.1L-1641.8,1490.9L-1668.5,1495.9L-1677.9,1492.7L-1684.2,1489.1L-1690.8,1484.3L-1683.0,1479.4L-1674.7,1475.9L-1672.3,1472.9L-1669.2,1466.7L-1665.5,1462.3L-1662.6,1461.1L-1652.8,1463.4L-1630.7,1480.1L-1626.0,1481.8L-1611.0,1489.6L-1606.7,1490.0L-1601.5,1488.3L-1605.8,1480.7L-1610.4,1475.5L-1621.5,1460.6L-1620.2,1453.7L-1613.1,1442.2L-1594.4,1441.3L-1586.3,1437.3L-1575.7,1428.6L-1562.0,1414.2L-1550.3,1412.5L-1535.6,1408.0L-1530.6,1411.3L-1518.1,1425.0L-1510.2,1429.8L-1507.6,1430.2L-1504.7,1429.8L-1512.1,1412.7L-1507.4,1410.5L-1501.2,1408.6L-1496.2,1404.4L-1492.4,1400.9L-1479.7,1384.7L-1468.2,1380.4L-1435.7,1373.4L-1424.5,1379.8L-1415.2,1380.5L-1413.1,1378.7L-1411.2,1370.1L-1406.2,1353.8L-1402.1,1348.1L-1387.9,1342.1L-1376.8,1342.4L-1368.9,1349.0L-1361.5,1353.3L-1354.7,1355.3L-1347.9,1355.1L-1337.7,1351.4L-1324.1,1350.1L-1317.7,1348.1L-1310.4,1351.8L-1292.4,1353.0L-1278.4,1358.3L-1269.8,1358.3L-1258.1,1353.3L-1251.8,1352.6L-1229.0,1344.4L-1211.1,1342.7L-1197.6,1346.3L-1175.8,1344.0L-1153.7,1345.7L-1144.7,1348.7L-1095.0,1346.9L-1055.4,1339.2L-1050.0,1336.6L-1041.6,1328.3L-1036.9,1320.7L-1033.8,1318.4L-1027.1,1317.5L-1015.8,1319.2L-1000.1,1324.8L-986.7,1322.7L-961.0,1325.9L-958.5,1323.3L-956.1,1309.2L-951.9,1287.0L-948.3,1280.4L-942.4,1282.1L-924.7,1294.7L-924.3,1300.1L-926.1,1303.9L-929.0,1305.5L-929.9,1316.4L-927.5,1319.5L-923.5,1318.5L-921.0,1323.3L-926.6,1331.6L-930.5,1336.3L-933.1,1338.4L-934.8,1354.4L-937.2,1359.8L-937.5,1365.7L-933.7,1365.7L-929.9,1363.3L-926.5,1362.6L-915.9,1358.4L-896.3,1353.5L-889.9,1351.0L-886.3,1350.3L-883.9,1347.0L-887.2,1339.1L-888.2,1332.6L-886.3,1327.2L-886.8,1317.9L-888.6,1308.8L-884.9,1301.9L-881.4,1303.4L-875.3,1302.4L-871.9,1305.7L-866.7,1308.7L-861.6,1310.3L-856.8,1316.4L-855.2,1329.8L-856.7,1343.7L-861.6,1353.9L-870.8,1363.2L-881.3,1378.2L-879.1,1385.3L-873.7,1382.9L-850.1,1383.6L-834.9,1382.4L-825.4,1384.2L-813.3,1388.0L-803.8,1393.8L-792.4,1394.9L-785.3,1392.8L-778.7,1395.7L-752.8,1383.5L-742.3,1376.7L-736.2,1380.1L-726.5,1377.1L-721.1,1379.7L-711.0,1375.5L-704.5,1375.0L-697.1,1376.8L-674.6,1377.7L-672.9,1385.5L-666.0,1397.5L-660.4,1402.2L-653.3,1400.2L-648.2,1396.5L-640.1,1397.9L-628.4,1392.8L-616.8,1394.3L-611.9,1393.4L-609.7,1390.1L-607.8,1382.8L-611.4,1378.8L-621.6,1373.6L-631.0,1363.0L-635.2,1360.8L-641.8,1362.1L-645.0,1360.2L-648.4,1356.8L-644.0,1352.8L-638.6,1339.8L-640.9,1328.1L-643.4,1325.6L-649.6,1326.0L-657.1,1330.2L-660.1,1327.3L-664.9,1325.8L-666.8,1315.1L-672.0,1295.3L-674.7,1289.7L-683.0,1284.6L-690.1,1282.2L-697.0,1278.9L-699.0,1271.3L-697.7,1260.9L-689.5,1258.7L-681.5,1259.8L-677.1,1261.6L-672.0,1262.5L-666.2,1264.6L-662.3,1267.6L-659.3,1269.3L-653.6,1269.4L-633.7,1266.5L-631.1,1264.5L-628.6,1260.8L-624.5,1260.0L-620.6,1260.5L-615.0,1258.3L-621.4,1255.3L-628.4,1249.6L-638.8,1242.7L-647.6,1239.1L-663.6,1236.5L-671.7,1237.3L-676.9,1236.0L-695.1,1236.7L-700.0,1234.0L-703.6,1226.6L-708.5,1209.2L-709.9,1200.1L-706.5,1196.8L-704.3,1193.1L-698.9,1192.8L-691.0,1194.2L-688.5,1195.9L-686.5,1201.3L-688.5,1206.8L-691.0,1209.7L-689.4,1212.3L-681.4,1213.1L-677.4,1214.7L-674.0,1215.4L-666.6,1212.9L-655.8,1211.8L-650.3,1214.3L-643.9,1216.2L-634.4,1213.2L-600.4,1214.8L-596.2,1215.6L-592.1,1220.6L-588.6,1223.7L-584.9,1222.4L-573.8,1228.3L-567.9,1232.8L-561.9,1235.2L-556.8,1235.8L-551.1,1234.7L-543.6,1230.8L-537.4,1229.3L-533.0,1230.6L-523.6,1231.4L-516.4,1236.1L-510.9,1234.2L-505.0,1228.9L-486.4,1225.2L-473.9,1226.2L-451.2,1235.7L-445.9,1236.5L-435.5,1231.0L-432.2,1221.8L-432.7,1211.6L-429.6,1209.2L-427.2,1210.3L-422.5,1203.3L-416.3,1203.9L-412.5,1205.2L-410.1,1200.6L-407.9,1191.1L-400.6,1190.4L-395.2,1191.8L-388.1,1197.9L-388.1,1203.0L-391.1,1208.4L-395.9,1222.0L-392.9,1229.9L-388.4,1229.2L-382.7,1230.8L-375.7,1227.4L-371.3,1227.2L-363.6,1239.1L-358.4,1239.8L-354.4,1239.1L-341.2,1228.4L-337.4,1227.2L-332.8,1232.1L-326.0,1243.5L-320.0,1250.1L-311.3,1254.2L-303.8,1255.4L-294.9,1260.8L-290.0,1265.4L-278.9,1265.5L-274.1,1267.4L-260.7,1276.9L-248.5,1272.2L-242.2,1267.9L-239.1,1259.9L-240.7,1248.0L-241.2,1236.2L-239.4,1231.4L-236.2,1230.4L-221.6,1243.6L-222.5,1235.7L-223.8,1229.6L-227.5,1219.3L-226.9,1211.6L-223.8,1209.2L-217.7,1213.2L-210.4,1215.2L-204.3,1219.7L-192.5,1236.0L-188.7,1250.5L-180.7,1254.1L-175.1,1253.5L-168.8,1251.1L-160.3,1249.1L-153.7,1249.7L-147.7,1247.0L-145.9,1254.9L-151.6,1266.4L-153.7,1273.9L-151.9,1275.9L-148.5,1274.1L-145.7,1271.8L-135.8,1273.0L-127.9,1267.7L-121.1,1265.8L-114.7,1260.4L-109.4,1260.8L-105.4,1261.8L-99.9,1266.1L-94.6,1263.8L-91.5,1264.6L-87.2,1265.0L-64.6,1246.1L-59.5,1246.4L-53.0,1245.4L-44.8,1241.0L-38.5,1239.1L-33.3,1239.2L-24.1,1232.4L-9.3,1233.2L-1.8,1229.7L12.7,1225.6L22.5,1220.9L39.9,1208.5L46.9,1201.3L54.6,1185.3L59.4,1169.6L64.7,1148.9L62.1,1135.7L59.3,1129.9L56.9,1123.6L51.3,1110.6L49.9,1094.5L50.4,1079.6L48.4,1065.8L46.4,1055.6L42.3,1038.8L37.2,1027.9L31.3,1013.6L31.3,1000.6L29.9,990.5L26.4,983.3L24.9,977.6L27.6,976.5L30.1,974.7L36.9,972.6L53.2,976.4L54.6,970.8L58.7,966.6L61.6,961.4L60.6,953.5L57.1,950.3L52.8,943.6L54.8,938.3L58.3,938.3L59.9,932.5L58.6,926.9L60.2,919.9L63.3,910.9L65.5,907.7L61.6,902.3L57.9,895.4L58.8,890.0L60.6,884.5L62.9,876.7L66.0,871.2L67.9,869.3L67.3,867.5L62.7,865.5L58.5,865.2L50.8,868.6L49.5,867.9L49.1,866.2L48.7,862.4L49.4,853.3L50.6,844.7L51.8,843.5L54.8,842.4L57.7,836.0L60.4,835.6L62.0,837.8L62.6,846.4L63.5,848.4L63.2,852.5L64.6,854.0L66.2,851.3L69.4,850.0L70.6,852.9L71.7,854.4L72.3,851.8L71.9,844.8L71.4,842.0L71.0,837.5L71.6,835.3L72.4,831.8L71.1,824.6L71.6,821.9L74.4,817.5L75.8,816.6L78.4,816.7L83.3,819.5L85.5,819.7L87.2,818.4L88.3,815.6L89.1,806.6L87.0,803.4L87.1,800.5L88.3,798.8L90.4,792.5L93.6,792.2L96.8,792.7L99.8,791.5L98.8,789.0L97.8,785.1L101.3,783.2L103.5,782.6L109.4,785.1L111.7,786.4L113.8,783.3L113.1,780.2L110.8,778.5L110.4,775.8L111.0,772.4L114.6,774.1L115.4,773.4L116.4,770.3L115.8,768.9L115.4,766.8L120.2,766.4L120.9,765.6L121.9,763.2L123.3,762.4L127.6,762.5L128.5,761.2L129.0,758.6L126.6,758.0L123.6,755.4L123.2,748.3L123.9,743.3L126.5,739.0L129.8,736.0L135.7,738.6L140.3,738.0L142.1,740.6L144.6,741.3L145.2,738.3L144.1,735.7L143.3,731.4L150.6,726.4L153.0,727.2L155.9,726.0L154.9,722.1L156.4,717.2L158.5,716.5L159.9,720.8L161.9,721.7L164.1,720.7L169.6,715.7L172.2,714.9L174.9,714.6L177.7,711.7L178.3,708.3L179.9,705.9L184.6,702.7L186.5,700.4L190.7,692.3L189.9,690.3L191.1,688.6L203.6,681.4L209.7,680.7L219.8,676.4L226.0,671.3L229.9,669.2L233.4,663.6L237.6,662.7L247.3,658.8L254.6,652.5L264.8,648.2L269.5,648.6L271.4,649.9L272.6,655.1L272.6,655.1L274.6,661.4L277.7,664.5L276.5,667.4L273.6,667.0L270.5,667.7L269.8,664.5L271.0,662.2L269.8,660.1L267.0,660.7L263.3,661.8L260.7,663.3L257.4,666.7L254.9,668.6L246.3,673.7L240.6,681.0L236.5,688.8L234.1,694.1L230.5,694.5L229.7,696.5L231.1,698.0L232.3,698.6L234.9,699.3L234.5,701.6L232.7,702.2L232.9,704.0L234.8,706.8L235.2,710.7L232.9,711.3L229.6,707.1L225.8,706.7L222.8,704.7L220.9,701.9L219.1,702.5L217.7,706.5L218.5,711.0L217.0,713.6L215.1,712.4L214.4,707.1L212.6,706.2L210.2,706.1L204.3,711.8L202.2,712.0L201.1,714.9L197.7,718.2L195.5,720.8L190.1,729.6L187.0,733.4L181.2,735.5L178.9,735.2L177.6,734.3L175.5,733.7L173.4,733.7L172.7,736.0L176.0,743.7L174.2,746.3L170.1,746.2L168.2,744.0L166.5,746.0L165.3,748.1L164.0,751.1L165.9,757.4L169.1,760.3L171.4,760.8L172.2,763.2L167.2,764.2L163.9,769.8L162.4,773.8L160.6,777.1L160.9,781.1L163.5,787.1L167.0,791.3L170.5,791.7L175.0,790.4L176.1,789.2L180.7,788.5L182.6,784.4L184.1,784.1L185.3,784.8L187.4,785.0L188.5,782.3L190.1,781.3L192.2,782.0L196.4,781.9L197.5,784.4L196.2,787.1L193.7,790.9L191.3,788.8L189.2,789.2L188.1,791.2L190.3,795.4L189.5,799.2L187.7,803.1L185.4,800.6L185.1,796.5L182.1,794.0L179.1,793.0L177.1,797.2L173.9,798.5L173.5,803.4L172.2,808.0L170.4,806.6L169.7,800.9L164.6,796.4L162.0,795.7L156.6,796.9L154.7,796.8L152.6,797.9L151.1,801.7L153.3,804.5L154.0,808.3L154.0,811.2L153.6,812.3L153.2,814.7L155.6,818.2L155.7,822.8L153.7,822.7L152.1,821.4L145.9,809.2L142.1,803.9L140.4,799.2L136.4,798.2L133.4,798.1L129.9,800.0L131.3,802.2L132.0,805.5L129.9,806.9L127.2,812.1L125.4,816.5L124.4,817.4L123.0,820.0L128.7,825.7L129.6,828.0L129.9,831.7L128.1,833.8L123.8,834.7L116.2,830.7L112.9,830.6L111.8,827.8L110.1,828.1L109.1,832.9L107.9,837.1L106.1,839.9L106.6,844.3L108.0,845.3L106.9,847.1L104.5,848.6L102.9,850.3L106.5,851.8L107.2,853.3L107.3,855.4L101.8,856.9L98.2,857.3L96.1,855.6L94.1,856.4L92.8,859.2L92.4,862.9L92.8,867.6L93.5,870.9L94.0,872.1L94.6,874.9L91.3,882.1L91.0,883.6L90.8,887.0L92.3,890.0L93.5,894.5L91.8,896.7L89.9,901.4L91.9,902.3L95.3,902.5L98.9,901.9L104.4,897.8L105.9,897.2L106.6,898.7L107.1,901.2L105.7,903.5L95.7,910.4L93.9,913.2L96.5,914.8L101.6,915.1L103.6,917.3L102.3,919.7L100.5,922.0L98.4,927.4L100.1,929.4L105.6,932.7L115.6,936.9L123.0,938.4L121.4,933.4L121.1,927.4L126.3,922.5L129.0,920.8L141.3,917.9L144.7,918.0L147.3,919.3L146.3,921.8L143.4,920.9L138.5,922.6L130.9,927.9L129.5,930.2L130.0,934.5L136.5,938.0L138.6,940.7L135.7,948.9L136.2,954.3L139.5,960.2L143.9,966.9L146.0,971.4L149.3,974.0L154.6,980.4L157.5,986.9L158.4,1001.7L162.8,1014.1L167.9,1019.8L168.5,1024.8L166.8,1029.8L162.4,1026.9L160.0,1029.8L159.1,1035.2L162.1,1038.9L167.1,1043.5L177.6,1043.1L177.8,1048.2L175.4,1051.2L173.5,1054.9L171.1,1057.1L167.2,1058.3L166.2,1063.0L167.9,1069.4L173.4,1066.6L177.4,1066.2L181.6,1067.3L182.9,1076.0L187.9,1086.8L189.1,1091.9L188.2,1096.8L185.1,1098.3L183.2,1102.2L180.4,1105.7L177.3,1107.5L171.5,1116.6L169.0,1117.6L167.9,1119.4L172.9,1120.4L176.3,1120.6L183.7,1113.1L186.5,1114.8L188.4,1119.7L189.3,1125.5L187.5,1130.4L174.6,1133.3L168.4,1136.1L161.6,1143.9L169.3,1147.6L175.0,1146.3L177.8,1147.7L181.7,1150.4L186.0,1149.0L189.3,1146.1L191.8,1146.2L194.2,1147.7L194.5,1152.6L194.8,1161.3L195.4,1167.8L194.0,1172.2L187.3,1175.4L182.3,1175.2L182.2,1184.6L189.6,1191.6L194.1,1187.9L198.2,1189.7L198.2,1201.1L201.3,1213.7L204.1,1214.5L206.3,1208.7L209.3,1208.7L210.4,1215.4L209.1,1227.0L206.9,1233.3L200.9,1230.7L197.6,1228.6L194.9,1233.0L190.5,1236.6L186.5,1237.2L183.1,1231.5L179.2,1227.1L172.9,1224.9L166.9,1223.9L168.9,1228.9L171.6,1231.8L172.6,1240.7L174.8,1250.0L179.7,1247.5L186.6,1252.9L190.8,1258.4L192.7,1265.9L190.3,1277.9L186.4,1282.4L184.0,1284.5L179.7,1279.9L176.7,1279.9L173.6,1282.0L172.5,1287.6L170.5,1290.3L181.5,1290.6L184.9,1292.1L187.4,1297.3L183.5,1303.9L176.2,1302.9L173.0,1305.5L170.4,1310.3L181.2,1313.4L185.7,1311.7L192.8,1306.5L194.5,1311.7L191.7,1316.9L188.0,1325.2L180.4,1327.8L174.7,1328.0L167.2,1325.0L165.2,1323.2L162.1,1322.2L162.3,1327.3L164.3,1330.9L169.3,1343.9L170.1,1349.0L168.6,1356.0L164.1,1361.2L159.2,1363.3L155.1,1358.7L152.0,1345.8L148.3,1342.1L144.3,1341.1L142.1,1341.6L142.3,1348.1L143.2,1354.9L141.7,1359.8L138.3,1357.3L134.0,1359.5L130.0,1363.3L126.3,1367.6L133.8,1369.7L138.7,1370.0L142.2,1376.6L141.0,1379.8L134.2,1381.3L127.7,1384.2L118.8,1391.4L125.3,1394.5L131.5,1394.3L135.8,1395.0L139.4,1396.4L140.4,1400.3L138.2,1404.7L123.6,1415.6L108.2,1429.1L102.5,1433.4L96.7,1435.8L83.0,1447.6L74.4,1453.0L50.1,1461.5L12.2,1483.0L-0.7,1498.5L-4.5,1510.6L-7.0,1512.4L-14.2,1516.4L-21.5,1518.4L-40.6,1519.6L-60.2,1513.8L-76.1,1512.5L-84.7,1514.5L-114.2,1503.9L-117.9,1504.4L-122.5,1506.3L-126.1,1506.3L-128.9,1504.9L-134.8,1504.2L-154.9,1508.3L-157.0,1514.9L-154.4,1527.2L-147.1,1542.1L-134.9,1568.9L-128.3,1574.6L-124.3,1580.8L-116.7,1588.2L-99.6,1588.6L-76.2,1594.2L-62.9,1599.6L-63.4,1609.9L-71.4,1630.0L-76.4,1637.7L-88.2,1651.9L-104.5,1659.0L-116.9,1656.9L-139.0,1645.2L-166.6,1634.6L-207.7,1624.7L-216.7,1620.1L-227.2,1615.7L-233.3,1620.2L-237.8,1624.7L-248.0,1625.1L-245.0,1629.1L-204.1,1656.5L-169.1,1677.0L-165.0,1682.3L-160.0,1685.8L-160.5,1699.2L-162.4,1709.8L-169.3,1719.1L-187.1,1719.8L-209.5,1727.3L-220.7,1727.5L-231.8,1720.1L-255.3,1699.0L-269.7,1683.5L-279.8,1666.1L-286.8,1652.4L-294.6,1639.0L-294.0,1647.5L-292.6,1655.9L-288.8,1666.2L-283.3,1677.6L-282.9,1682.3L-285.6,1683.0L-289.6,1677.5L-293.0,1682.6L-294.2,1688.6L-292.8,1696.7L-290.7,1704.6L-283.6,1722.2L-277.4,1726.9L-269.3,1737.8L-249.7,1758.2L-246.3,1765.3L-240.4,1780.6L-239.1,1792.4L-233.4,1804.1L-229.4,1805.9L-225.8,1805.4L-224.6,1795.3L-224.8,1783.3L-223.3,1780.2L-217.7,1777.2L-202.9,1781.4L-140.3,1783.8L-134.3,1790.9L-131.9,1799.9L-130.3,1818.8L-137.0,1841.8L-141.5,1851.8L-148.8,1858.0L-155.6,1862.8L-165.7,1864.6L-186.7,1862.9L-207.3,1863.1L-191.3,1874.5L-175.8,1884.0L-154.3,1882.3L-145.7,1879.6L-138.3,1875.1L-135.2,1883.2L-129.4,1900.0L-125.9,1905.5L-123.5,1911.1L-120.2,1930.0L-119.0,1941.2L-115.8,1954.5L-113.5,1965.6L-110.1,1973.2L-104.4,1976.7L-98.1,1970.3L-86.0,1967.3L-74.2,1977.7L-66.7,1980.9L-56.6,1972.3L-48.6,1960.4L-31.7,1949.7L-28.6,1945.1L-24.1,1941.4L-17.1,1942.4L-14.4,1945.0L-10.8,1956.7L-7.6,1972.7L-2.8,1980.9L2.3,1986.8L5.3,1987.4L14.8,1992.7L27.4,1987.7L33.0,1992.6L33.9,2002.1L36.8,2009.8L40.6,2012.3L91.3,2056.1L108.8,2064.8L135.7,2069.4L156.7,2069.9L159.6,2072.7L163.6,2081.4L155.6,2087.5L147.0,2088.4L134.1,2085.9L129.6,2087.2L119.7,2084.8L114.6,2086.6L109.9,2083.7L103.0,2090.2L90.3,2095.0L93.2,2101.8L97.9,2103.4L107.5,2105.9L120.6,2104.7L121.8,2115.8L109.7,2118.6L84.1,2120.8L81.4,2122.5L79.4,2128.5L83.3,2131.2L85.6,2134.6L86.8,2142.5L84.1,2163.8L88.3,2178.9L91.4,2181.2L94.5,2179.0L99.9,2185.0L105.2,2193.3L116.3,2194.0L129.5,2182.8L136.0,2183.2L153.4,2176.3L169.2,2177.6L191.2,2164.3L194.9,2164.6L198.3,2166.4L192.1,2178.3L165.1,2208.8L155.3,2214.7L151.5,2218.6L153.7,2234.0L157.2,2250.1L164.3,2267.7L168.8,2294.2L173.2,2299.9L181.6,2287.7L183.6,2296.8L184.0,2315.4L181.8,2330.7L179.0,2339.3L177.0,2347.8L175.8,2359.0L179.2,2369.0L188.6,2374.9L201.0,2377.4L212.6,2377.7L219.7,2380.6L245.7,2319.4L256.1,2291.0L261.2,2279.3L265.6,2270.7L287.5,2236.0L292.7,2225.6L298.5,2210.7L309.2,2208.5L323.9,2184.7L336.9,2166.5L342.2,2163.1L346.0,2161.7L350.6,2157.8L362.1,2159.2L370.2,2156.3L384.7,2145.0L395.8,2137.9L407.6,2131.8L420.8,2130.7L456.2,2119.3L466.2,2124.2L477.4,2136.2L484.6,2136.1L494.2,2132.4L500.7,2127.5L503.7,2141.6L505.2,2160.0L502.0,2177.6L496.7,2188.5L495.2,2206.8L502.5,2216.1L510.7,2213.4L526.5,2204.2L538.9,2192.6L542.4,2185.0L547.2,2187.1L555.6,2177.4L566.0,2138.2L579.0,2099.8L590.0,2075.8L597.1,2048.5L603.0,2033.0L609.5,2021.5L614.0,2015.6L624.0,2014.6L638.4,1996.4L659.4,1976.2L675.5,1985.8L692.5,2000.7L700.9,1988.6L707.6,1986.5L713.2,1981.3L718.9,1977.3L722.9,1966.9L728.3,1958.0L732.4,1945.6L753.1,1939.4L774.8,1931.3L777.7,1928.5L780.5,1930.1L788.0,1927.8L797.5,1921.0L810.7,1919.0L817.5,1919.7L823.8,1901.7L836.3,1898.1L849.6,1891.0L855.3,1885.9L859.6,1884.7L913.8,1879.0L967.4,1871.1L972.1,1864.6L981.5,1859.2L985.1,1846.4L970.6,1841.1L966.1,1835.8L961.2,1834.3L958.3,1836.3L945.8,1834.8L895.7,1826.1L846.4,1815.5L844.3,1813.9L840.9,1802.2L841.6,1781.3L838.6,1765.3L831.7,1760.9L824.4,1761.4L815.4,1763.3L791.5,1772.0L781.9,1772.8L756.4,1759.4L739.5,1744.6L728.4,1739.7L720.5,1729.8L713.1,1722.2L712.5,1705.1L714.3,1689.4L728.6,1644.9L737.5,1624.2L743.4,1622.5L748.9,1613.3L754.4,1592.9L758.9,1583.5L769.2,1572.4L773.8,1569.5L789.9,1556.1L794.3,1555.6L801.6,1557.9L809.8,1545.8L835.0,1520.5L840.6,1511.1L847.6,1505.4L867.9,1484.7L886.0,1474.7L895.1,1471.9L906.1,1465.7L918.2,1456.7L928.9,1448.1L966.8,1431.6L989.5,1427.4L1005.0,1422.5L1016.0,1425.4L1026.9,1424.4L1036.3,1420.2L1040.7,1416.8L1047.0,1408.1L1068.0,1412.2L1081.6,1406.3L1087.3,1405.7L1093.2,1403.0L1090.9,1400.1L1088.7,1399.5L1086.6,1395.5L1083.8,1387.2L1086.6,1376.7L1088.7,1371.5L1095.0,1365.1L1098.2,1356.0L1101.3,1342.8L1111.6,1317.3L1114.5,1313.8L1121.1,1312.7L1126.7,1313.3L1133.0,1313.0L1149.0,1319.6L1152.0,1317.1L1157.1,1309.6L1161.4,1300.5L1170.5,1287.0L1172.3,1283.1L1171.5,1276.5L1157.8,1279.3L1147.4,1283.7L1137.4,1281.4L1136.1,1277.7L1138.2,1274.9L1142.0,1273.8L1143.4,1269.3L1140.0,1265.7L1133.9,1263.6L1131.1,1260.8L1131.3,1254.2L1132.8,1244.4L1136.2,1241.7L1138.9,1237.7L1146.2,1224.3L1150.6,1220.2L1163.1,1216.6L1177.7,1222.1L1181.0,1220.6L1184.5,1213.2L1180.9,1201.9L1178.1,1197.7L1178.2,1194.0L1185.8,1195.6L1192.9,1198.2L1201.2,1197.7L1211.0,1186.6L1224.8,1177.3L1231.6,1173.5L1237.5,1171.3L1240.7,1162.2L1245.5,1144.9L1248.9,1136.0L1248.9,1130.6L1247.9,1126.2L1244.2,1127.5L1241.0,1128.1L1233.3,1123.6L1223.7,1116.5L1220.8,1108.5L1219.4,1101.5L1222.4,1097.7L1225.3,1095.4L1228.4,1094.8L1234.0,1097.6L1241.1,1104.8L1244.7,1107.6L1248.7,1112.9L1251.7,1112.4L1255.3,1105.0L1258.2,1095.3L1260.6,1092.3L1264.4,1089.0L1268.5,1084.4L1266.7,1079.8L1262.2,1077.4L1261.6,1074.7L1263.5,1071.7L1267.2,1071.1L1271.6,1077.7L1277.7,1082.1L1281.9,1083.6L1285.6,1087.3L1291.2,1099.6L1297.9,1120.4L1301.1,1120.6L1307.0,1118.7L1313.4,1117.9L1317.7,1112.0L1318.7,1097.2L1320.3,1090.5L1319.7,1083.8L1316.8,1077.0L1314.3,1072.0L1314.7,1068.4L1316.9,1065.7L1319.7,1064.8L1324.6,1062.1L1332.2,1065.2L1336.3,1065.8L1342.4,1064.0L1348.8,1060.1L1355.4,1057.3L1360.5,1059.4L1362.8,1066.6L1360.2,1073.8L1356.1,1079.3L1352.3,1085.9L1351.3,1093.3L1351.5,1097.3L1355.1,1098.3L1386.9,1097.4L1391.1,1098.1L1396.5,1098.1L1402.5,1100.5L1412.5,1099.6L1421.6,1096.9L1425.9,1096.9L1433.3,1099.3L1438.5,1104.4L1449.4,1103.0L1452.5,1101.3L1455.4,1094.5L1458.6,1093.3L1462.2,1098.8L1463.4,1111.5L1465.1,1117.6L1469.7,1123.1L1474.3,1118.4L1477.3,1112.8L1484.5,1102.0L1492.6,1093.9L1498.9,1089.1L1514.1,1081.1L1521.7,1076.1L1536.5,1069.4L1555.5,1065.8L1589.6,1053.7L1600.8,1052.4L1619.1,1049.2L1628.5,1046.0L1638.1,1043.4L1643.9,1034.6L1657.3,1041.3L1661.9,1042.1L1668.1,1036.8L1675.0,1023.8L1685.0,1029.1L1690.7,1037.6L1697.8,1044.2L1713.7,1055.7L1718.7,1058.3L1729.2,1060.8L1732.0,1058.8L1737.0,1051.1L1742.1,1040.1L1745.3,1035.5L1750.0,1031.6L1755.2,1025.7L1753.9,1022.5L1750.9,1021.3L1748.2,1019.7L1748.8,1016.4L1758.1,1015.7L1763.1,1026.7L1768.0,1030.3L1774.2,1033.8L1788.4,1031.1L1800.5,1030.8L1811.1,1033.0L1816.2,1032.6L1820.9,1024.4L1828.4,1021.4L1832.7,1025.1L1835.4,1037.2L1845.1,1040.6L1865.4,1046.3L1867.6,1044.9L1870.2,1038.4L1871.9,1030.5L1876.0,1029.2L1881.3,1024.9L1884.1,1025.6L1888.1,1030.7L1886.7,1043.2L1884.5,1054.8L1887.2,1064.3L1889.5,1069.5L1892.6,1070.5L1897.7,1070.7L1903.9,1070.0L1907.8,1070.5L1927.8,1065.7L1930.3,1055.2L1933.5,1043.4L1941.3,1028.5L1944.3,1029.6L1946.7,1031.1L1952.1,1038.5L1955.3,1042.1L1955.9,1047.6L1952.5,1052.8L1953.4,1056.2L1956.9,1059.0L1968.3,1063.6L1971.9,1062.7L1977.3,1058.0L1982.8,1048.5L1985.7,1037.7L1990.4,1038.2L1994.9,1040.5L1998.1,1046.1L1998.1,1056.8L2002.4,1064.2L2005.9,1068.9L2015.1,1074.0L2024.9,1075.3L2031.7,1078.3L2042.9,1077.1L2048.3,1073.7L2051.7,1072.9L2057.9,1070.1L2064.3,1063.8L2068.3,1061.1L2082.9,1055.3L2094.0,1049.0L2105.7,1037.8L2117.1,1031.1L2134.8,1027.7L2139.6,1026.4L2146.3,1026.4L2162.8,1018.6L2169.1,1014.0L2172.6,1012.4L2176.6,1006.8L2178.8,996.0L2180.4,989.3L2180.2,982.8L2178.6,974.4L2175.1,967.0L2171.5,956.2L2173.1,944.1L2175.9,939.1L2183.2,933.6L2190.5,932.5L2198.8,933.2L2205.9,934.3L2206.5,939.5L2203.4,945.1L2199.4,950.6L2197.0,953.0L2197.9,957.7L2203.1,958.4L2214.5,957.4L2217.7,961.8L2225.8,981.0L2227.8,990.1L2230.6,992.8L2235.1,991.5L2244.6,991.6L2251.3,990.2L2256.7,990.1L2259.5,991.0L2262.4,995.5L2267.9,1000.7L2273.4,996.8L2277.3,995.0L2282.1,995.5L2289.7,1001.5L2297.2,1015.9L2305.4,1023.1L2306.0,1018.4L2304.9,1012.7L2308.2,1007.7L2312.3,999.2L2318.2,988.3L2322.8,977.2L2324.0,962.1L2326.1,949.9L2329.9,944.0L2333.6,940.3L2339.3,936.5L2346.3,935.6L2353.0,926.9L2357.8,923.5L2367.7,918.7L2380.1,914.0L2388.8,901.0L2391.8,899.4L2396.2,897.4L2404.4,896.6L2417.6,892.4L2421.7,891.8L2428.6,888.6L2434.8,881.0L2439.2,878.9L2447.1,879.2L2453.8,874.9L2459.5,874.7L2464.7,872.5L2465.5,867.8L2463.0,864.7L2462.9,860.6L2465.8,855.2L2468.1,853.2L2474.9,853.6L2480.7,858.1L2484.9,858.4L2485.9,861.0L2482.3,864.2L2479.9,870.0L2484.1,875.2L2487.8,878.7L2492.3,878.0L2497.7,874.9L2503.0,877.1L2505.4,881.9L2505.4,889.3L2506.5,893.3L2510.3,889.8L2512.3,882.4L2511.7,873.0L2512.0,867.1L2520.9,857.9L2524.4,851.0L2518.2,849.5L2513.7,850.4L2511.3,847.9L2508.5,841.0L2516.2,835.2L2525.0,835.4L2530.2,840.3L2541.1,848.1L2547.2,848.0L2552.7,849.2L2553.8,846.8L2551.8,835.3L2552.0,828.9L2547.5,825.3L2546.2,817.3L2548.0,808.8L2553.5,804.1L2560.8,802.0L2576.8,789.2L2580.9,786.5L2591.4,783.8L2603.6,782.6L2618.8,778.1L2645.9,781.1L2653.1,783.0L2657.7,785.6L2662.0,789.6L2667.6,796.4L2675.8,805.0L2686.4,807.7L2689.4,810.4L2693.3,817.8L2689.1,822.7L2685.6,823.1L2679.0,820.2L2674.4,817.3L2671.3,818.5L2674.3,823.5L2677.8,826.7L2678.3,831.0L2676.5,837.2L2664.0,849.4L2671.4,853.0L2675.9,850.2L2680.1,844.9L2684.3,842.6L2687.1,841.6L2697.0,841.5L2702.7,839.4L2706.9,840.8L2711.1,844.2L2717.3,847.5L2726.2,851.1L2737.1,865.2L2745.5,863.7L2750.1,860.6L2763.2,859.7L2774.4,866.0L2780.7,868.2L2799.0,870.2L2809.9,874.2L2816.9,869.4L2821.6,867.5L2831.3,866.5L2836.3,867.4L2849.9,872.7L2873.9,878.0L2890.5,880.8L2905.0,880.9L2912.0,883.3L2924.6,885.8L2929.5,887.8L2941.6,886.2L2947.3,884.1L2952.5,879.5L2955.6,880.7L2957.6,886.3L2956.5,896.3L2958.6,903.1L2960.4,909.9L2962.9,915.6L2964.5,920.5L2963.4,924.6L2959.9,928.3L2955.0,936.4L2955.3,943.4L2957.4,947.8L2955.0,953.3L2956.7,961.0L2957.0,965.6L2955.4,969.3L2951.6,971.6L2945.1,971.9L2941.7,974.1L2941.2,979.9L2942.8,984.2L2946.6,986.5L2947.7,991.2L2947.1,998.2L2945.5,1004.1L2942.0,1006.9L2938.3,1007.5L2931.3,1006.3L2926.3,1002.3L2923.1,1005.8L2920.8,1009.4L2913.5,1017.8L2910.1,1023.4L2907.0,1029.4L2915.3,1032.7L2921.3,1038.8L2934.4,1038.2L2938.6,1035.5L2944.1,1032.7L2947.1,1033.2L2949.0,1039.4L2947.9,1049.2L2947.7,1056.8L2941.0,1078.2L2938.8,1081.8L2935.7,1087.7L2932.0,1092.4L2929.1,1094.7L2923.3,1101.6L2919.8,1114.2L2916.0,1124.8L2910.5,1142.9L2907.3,1162.8L2905.9,1174.7L2903.7,1187.4L2899.0,1209.5L2895.9,1213.2L2890.7,1222.3L2892.2,1228.5L2896.3,1229.0L2901.4,1230.5L2908.1,1235.2L2917.2,1225.4L2921.9,1219.4L2922.8,1207.3L2921.9,1195.2L2924.8,1188.1L2931.4,1178.5L2947.0,1171.7L2950.3,1171.0L2955.5,1168.6L2960.0,1160.2L2964.1,1151.8L2971.1,1146.5L2977.0,1138.0L2978.0,1131.9L2980.4,1130.6L2987.8,1124.8L2989.7,1120.4L2992.0,1117.2L2993.5,1109.8L2994.1,1096.2L2996.0,1086.0L2999.5,1072.6L3002.4,1063.0L3005.3,1056.9L3012.9,1053.7L3016.2,1050.0L3020.5,1042.0L3023.4,1037.1L3023.1,1027.3L3024.7,1018.3L3029.4,1013.0L3035.4,1003.0L3042.8,1001.6L3048.5,996.5L3054.5,1000.1L3061.8,1004.9L3074.0,1003.4L3079.9,1005.8L3084.4,1003.0L3088.3,995.5L3089.8,986.3L3094.4,981.0L3099.7,981.2L3108.4,972.1L3117.3,964.1L3124.7,962.2L3130.6,955.9L3134.8,945.5L3139.3,937.5L3144.8,929.9L3146.4,916.5L3149.9,909.8L3156.4,903.9L3161.8,900.8L3184.6,891.0L3202.0,884.5L3219.6,876.6L3225.0,876.7L3232.1,872.3L3243.8,872.1L3246.9,871.7L3250.9,862.7L3259.6,854.5L3265.0,851.9L3271.9,844.8L3277.5,844.1L3285.3,845.4L3291.9,847.4L3297.9,847.4L3306.5,841.6L3319.9,840.6L3324.1,837.8L3327.0,835.3L3346.0,827.2L3353.1,828.7L3363.2,827.4L3369.2,827.8L3375.1,828.8L3382.4,829.0L3395.0,826.2L3400.4,824.3L3410.5,817.2L3421.6,815.6L3426.5,813.7L3432.8,812.2L3437.8,814.9L3441.5,817.3L3443.8,817.8L3446.7,818.4L3454.0,815.5L3460.0,816.3L3467.7,819.4L3472.8,821.9L3475.5,821.8L3480.2,819.6L3486.0,814.1L3491.4,811.8L3496.6,813.2L3500.1,815.5L3506.3,818.7L3515.8,818.2L3525.0,817.0L3532.7,814.4L3539.3,811.7L3545.4,815.9L3552.4,817.5L3563.8,810.0L3568.2,811.7L3571.2,813.6L3573.6,814.6L3576.6,820.9L3587.4,819.6L3597.1,814.3L3605.3,810.4L3613.3,807.8L3619.6,804.2L3628.9,790.7L3628.8,786.5L3630.1,784.0L3632.0,782.9L3646.9,783.0L3651.5,781.9L3657.5,778.4L3667.9,781.1L3677.9,785.4L3680.5,784.9L3684.5,784.8L3691.7,787.5L3699.7,792.6L3706.8,794.0L3736.1,807.0L3752.8,810.2L3761.1,814.5L3763.3,816.0L3765.8,820.5L3770.2,820.9L3773.7,819.2L3778.3,825.9L3789.6,831.1L3801.3,833.6L3809.0,829.6L3822.0,818.2L3825.9,813.0L3825.2,801.8L3832.0,789.4L3843.5,783.4L3857.9,780.2L3866.7,777.5L3878.4,775.0L3884.1,777.6L3887.0,779.5L3891.4,781.8L3896.5,788.6L3904.7,804.3L3910.6,810.0L3915.9,810.5L3920.5,811.4L3925.3,815.0L3932.2,826.2L3928.1,836.3L3924.5,840.1L3909.6,844.5L3903.0,848.0L3897.3,850.1L3895.7,858.7L3898.1,862.7L3904.3,860.8L3911.5,859.8L3917.1,858.1L3922.4,855.4L3926.9,851.6L3937.5,849.6L3944.5,846.4L3950.7,844.5L3955.0,841.2L3959.5,841.6L3963.9,844.8L3967.4,844.5L3976.9,845.6L3981.3,843.2L3985.2,843.1L3989.2,844.8L3993.3,847.4L3997.4,847.9L4002.7,846.5L4010.2,842.4L4019.8,838.1L4028.7,836.8L4030.8,836.8L4032.6,837.7L4023.7,842.7L4009.4,849.4L4001.8,856.1L4006.3,858.9L4033.2,851.5L4045.4,846.0L4056.2,843.5L4058.9,841.7L4067.8,833.3L4071.0,831.0L4080.5,828.0L4093.0,824.8L4102.4,821.2L4108.8,817.5L4113.6,817.1L4117.3,819.9L4122.1,822.9L4126.9,822.1L4132.7,819.3L4136.7,812.6L4139.1,807.7L4143.4,806.1L4149.0,804.6L4153.5,806.2L4160.8,809.7L4166.0,811.6L4170.4,825.6L4180.8,838.0L4184.5,841.4L4193.6,840.1L4203.4,845.1L4207.6,844.4L4211.6,843.0L4215.1,843.9L4220.5,840.9L4226.0,825.3L4231.2,810.1L4236.1,803.5L4239.2,800.7L4243.0,799.5L4248.9,796.3L4256.8,795.4L4262.8,796.7L4275.5,797.8L4285.8,794.1L4297.6,794.7L4303.4,790.4L4309.7,789.7L4318.1,793.5L4320.5,796.1L4325.2,799.9L4326.3,803.7L4327.6,810.5L4329.9,810.7L4337.7,804.0L4342.0,802.7L4350.1,792.1L4354.4,794.8L4364.0,799.4L4367.9,800.7L4375.5,808.5L4379.5,806.8L4382.7,803.2L4392.1,803.6L4401.0,806.8L4404.6,809.5L4409.2,814.1L4412.0,815.2L4414.2,813.9L4432.5,815.7L4440.4,819.1L4446.5,823.2L4467.7,825.2L4475.9,829.5L4480.8,827.5L4490.4,828.1L4494.4,831.8L4497.9,835.8L4505.6,839.3L4509.8,838.6L4515.8,835.8L4521.7,831.9L4527.7,831.9L4530.5,835.3L4531.5,843.5L4535.9,843.4L4540.8,839.6L4545.1,840.5L4546.6,846.3L4544.3,854.0L4538.9,864.8L4536.6,874.0L4532.2,882.4L4532.9,886.3L4537.4,888.3L4542.0,882.4L4552.0,878.3L4557.3,873.0L4566.4,871.0L4575.3,872.9L4581.6,880.0L4593.3,892.0L4593.8,896.3L4594.8,900.8L4594.4,904.9L4592.7,909.6L4599.0,915.0L4604.5,915.9L4609.0,915.4L4627.8,920.7L4636.8,918.6L4644.9,918.6L4654.6,917.8L4661.9,918.0L4667.8,918.9L4674.8,917.0L4680.4,914.4L4683.2,916.0L4684.3,929.7L4684.7,938.0L4687.9,941.1L4691.2,938.0L4693.7,933.8L4708.6,935.7L4714.5,935.9L4720.2,938.2L4725.9,943.4L4731.4,941.1L4734.7,938.0L4739.1,935.9L4740.4,930.7L4740.9,922.2L4740.8,913.9L4743.4,912.4L4746.0,913.9L4749.6,917.8L4757.6,930.4L4763.7,938.6L4766.3,942.5L4770.0,945.6L4777.6,953.3L4788.0,956.4L4798.1,962.7L4809.9,962.3L4819.1,970.2L4825.4,964.0L4828.7,962.6L4833.5,964.2L4839.3,969.7L4843.8,970.9L4859.5,979.8L4867.9,983.1L4871.1,989.7L4875.2,996.0L4875.2,1002.5L4877.0,1010.8L4886.3,1017.4L4890.0,1023.7L4894.5,1032.2L4902.7,1064.6L4907.0,1070.4L4913.1,1069.9L4918.9,1078.5L4920.8,1077.3L4921.0,1073.9L4915.7,1051.7L4915.4,1039.9L4919.5,1033.2L4929.2,1031.4L4936.7,1043.8L4943.5,1051.4L4948.1,1052.8L4957.3,1052.4L4965.8,1044.4L4972.5,1047.3L4982.9,1048.2L4996.6,1053.0L5002.5,1052.2L5013.0,1054.2L5025.7,1061.1L5033.0,1063.6L5034.5,1066.4L5037.8,1071.0L5039.5,1076.7L5041.4,1081.9L5045.7,1087.9L5050.2,1088.8L5059.0,1093.9L5077.3,1109.6L5084.0,1114.2L5087.9,1117.6L5089.8,1113.4L5090.3,1105.1L5093.7,1103.4L5097.3,1115.8L5101.0,1125.3L5102.7,1133.7L5098.8,1140.5L5093.1,1139.1L5089.2,1139.1L5085.1,1150.6L5083.5,1170.6L5087.2,1170.3L5090.0,1168.4L5090.5,1175.8L5088.9,1182.1L5085.5,1184.6L5079.7,1179.8L5072.6,1176.5L5064.8,1175.3L5057.3,1169.3L5054.3,1169.0L5051.2,1169.3L5055.3,1175.5L5059.5,1181.2L5069.0,1186.0L5080.8,1193.7L5081.2,1198.4L5078.4,1204.3L5074.8,1216.9L5064.0,1227.8L5057.7,1219.8L5050.2,1218.0L5046.4,1222.6L5039.0,1222.1L5024.2,1223.9L5018.4,1214.0L5009.3,1208.6L5009.6,1213.0L5017.4,1229.6L5025.7,1233.3L5033.9,1237.9L5035.9,1242.1L5032.2,1246.0L5027.2,1245.5L5020.8,1253.3L5008.8,1252.0L5003.1,1252.5L4999.7,1255.7L4996.7,1256.9L4999.1,1259.8L5001.9,1267.6L4997.9,1274.3L4994.0,1277.6L4990.1,1276.1L4985.9,1278.6L4983.8,1271.2L4983.7,1255.3L4981.2,1241.2L4978.6,1240.6L4974.5,1242.3L4973.2,1254.4L4976.1,1275.4L4978.1,1282.2L4976.5,1288.1L4973.7,1290.0L4979.3,1308.3L4984.1,1321.1L4987.0,1325.2L4987.2,1331.6L4984.9,1334.4L4978.5,1331.9L4975.4,1333.1L4971.9,1332.3L4966.0,1329.5L4961.0,1328.7L4955.9,1332.3L4951.7,1332.0L4947.9,1320.4L4944.5,1317.6L4941.7,1321.1L4939.7,1335.0L4935.3,1339.3L4930.8,1345.8L4927.7,1352.8L4926.2,1380.9L4923.6,1386.8L4919.7,1386.5L4916.8,1388.8L4913.0,1386.5L4908.1,1385.2L4891.8,1394.9L4894.4,1400.0L4898.5,1399.2L4912.9,1400.7L4918.9,1406.0L4920.0,1419.2L4922.4,1424.7L4927.2,1430.9L4930.9,1433.9L4932.2,1438.5L4930.7,1447.7L4928.6,1456.2L4924.2,1465.5L4925.5,1470.2L4930.3,1471.8L4932.4,1493.2L4929.2,1502.8L4930.7,1510.9L4931.1,1519.0L4927.8,1526.7L4925.3,1530.5L4924.5,1538.5L4929.3,1543.3L4932.9,1544.9L4937.9,1545.8L4941.4,1554.7L4945.8,1568.4L4949.0,1579.8L4949.2,1598.8L4952.3,1610.5L4958.3,1617.9L4958.1,1625.8L4962.2,1628.2L4966.2,1628.9L4967.7,1636.0L4966.4,1645.0L4959.6,1655.7L4956.8,1663.7L4963.6,1665.0L4970.6,1673.3L4979.6,1664.0L4984.3,1653.9L4987.3,1645.0L4989.6,1647.2L4989.8,1656.5L4992.5,1672.3L5004.1,1687.6L5010.5,1692.5L5016.7,1695.0L5022.1,1694.7L5023.6,1704.1L5021.9,1712.7L5017.7,1712.0L5010.8,1713.6L5005.8,1706.4L5002.2,1700.3L4970.8,1703.8L4963.7,1706.7L4955.2,1716.0L4946.8,1720.5L4933.9,1730.0L4928.5,1735.8L4914.4,1713.6L4909.8,1697.5L4907.9,1696.6L4904.5,1700.4L4904.3,1711.7L4911.0,1736.8L4913.9,1743.6L4913.9,1750.4L4912.0,1753.9L4909.3,1753.8L4905.3,1748.7L4897.8,1744.7L4891.0,1752.6L4882.7,1769.7L4884.5,1781.1L4886.7,1787.6L4886.2,1795.4L4877.0,1810.2L4874.0,1811.0L4872.0,1813.9L4874.3,1819.4L4879.4,1819.8L4879.9,1826.4L4878.1,1831.7L4869.8,1838.1L4870.3,1846.4L4874.9,1850.4L4880.7,1848.9L4884.3,1854.9L4884.4,1864.8L4880.6,1870.1L4876.3,1874.3L4846.4,1899.8L4842.0,1906.8L4842.3,1916.3L4852.7,1918.7L4884.0,1916.5L4886.0,1919.6L4885.3,1927.0L4883.6,1936.8L4885.3,1943.7L4890.0,1948.6L4890.1,1955.9L4887.8,1959.0L4883.2,1962.5L4878.0,1963.4L4878.4,1971.4L4885.4,1978.7L4887.7,1979.5L4887.9,2007.4L4887.7,2019.4L4884.0,2025.2L4882.7,2029.2L4882.5,2039.1L4891.8,2046.1L4906.1,2077.5L4909.2,2077.6L4914.8,2083.8L4923.9,2100.3L4927.1,2110.3L4932.3,2115.4L4933.0,2123.6L4936.2,2130.9L4948.9,2154.1L4950.5,2164.4L4924.0,2184.4L4897.2,2199.3L4899.7,2212.6L4928.6,2211.2L4936.4,2219.9L4939.8,2217.3L4941.8,2208.2L4957.3,2197.5L4973.1,2190.8L4978.1,2195.7L4999.3,2235.4L5009.1,2250.8L5015.4,2256.7L5020.0,2257.9L5023.4,2264.1L5026.6,2277.4L5025.8,2289.9L5027.2,2295.7L5029.5,2298.0L5033.6,2306.5L5038.4,2303.6L5044.0,2293.8L5047.9,2296.0L5055.0,2309.6L5052.3,2320.5L5050.7,2325.5L5048.9,2335.4L5047.2,2338.9L5041.5,2341.2L5038.4,2341.2L5035.2,2339.1L5034.8,2346.5L5038.8,2354.5L5044.4,2362.8L5081.0,2369.6L5091.5,2384.4L5101.8,2376.4L5106.4,2378.8L5110.3,2383.7L5111.8,2398.8L5117.1,2403.7L5125.1,2415.7L5136.4,2421.7L5145.4,2421.3L5156.5,2437.9L5162.1,2438.3L5165.5,2447.9L5190.7,2453.6L5194.4,2461.2L5197.3,2473.7L5203.3,2479.3L5209.8,2480.4L5245.2,2501.1L5258.5,2512.4L5261.5,2511.8L5264.6,2513.6L5274.1,2523.2L5283.8,2528.3L5288.4,2541.5L5296.4,2559.3L5296.4,2720.1L5296.4,2720.1ZM522.7,1726.2L525.5,1726.6L536.6,1725.5L547.7,1725.8L554.5,1727.1L556.5,1730.1L558.2,1736.2L560.2,1745.9L562.1,1756.5L564.1,1765.3L565.3,1780.9L567.3,1786.6L570.5,1801.2L571.0,1813.1L570.0,1839.5L568.4,1850.3L564.1,1860.9L559.3,1859.7L557.1,1860.3L554.9,1862.3L554.1,1863.8L553.7,1866.0L559.4,1875.2L560.1,1878.6L560.2,1882.5L559.4,1885.4L558.6,1887.1L500.0,1916.9L438.6,1944.5L433.9,1947.7L429.3,1953.6L427.7,1959.0L426.2,1963.1L379.9,1969.7L333.2,1974.5L332.3,1973.7L331.5,1971.5L329.2,1960.0L328.8,1942.0L329.3,1935.0L333.9,1928.2L335.7,1924.5L343.5,1898.6L347.6,1886.8L349.5,1876.8L350.5,1877.5L354.1,1883.3L356.7,1885.0L361.9,1882.7L367.0,1875.6L369.3,1871.6L371.5,1873.0L371.9,1879.0L372.7,1880.8L385.1,1862.2L396.3,1841.7L407.3,1818.7L412.9,1805.3L414.2,1801.5L415.2,1795.8L414.4,1790.2L413.4,1785.2L412.5,1783.3L411.6,1782.4L405.9,1778.9L407.7,1773.2L409.3,1766.4L410.4,1758.7L410.8,1749.5L410.5,1744.8L410.8,1741.5L413.4,1738.5L415.1,1734.1L416.3,1728.7L414.3,1727.1L413.4,1722.9L415.2,1713.8L416.8,1704.0L418.4,1698.8L422.7,1688.7L435.1,1663.6L439.6,1650.3L440.9,1645.5L470.3,1624.5L475.2,1622.4L484.4,1619.5L488.7,1619.0L500.7,1621.0L506.3,1623.2L516.2,1628.7L530.5,1639.5L536.0,1644.3L541.4,1650.2L546.6,1657.9L551.7,1667.3L552.6,1670.3L553.2,1675.5L553.3,1680.6L553.1,1685.6L551.7,1695.9L549.7,1703.2L526.0,1710.0L522.9,1712.8L521.1,1718.5L519.9,1724.1ZM215.1,1906.2L214.3,1933.6L214.3,1946.3L213.2,1956.4L211.0,1961.8L206.8,1970.6L203.8,1976.0L197.1,1985.0L166.6,1977.1L152.9,1969.8L147.1,1960.7L146.2,1956.6L144.4,1942.5L142.8,1938.3L130.7,1941.2L123.3,1945.5L122.0,1947.8L120.0,1956.5L119.0,1958.4L99.2,1939.9L78.4,1918.6L69.7,1907.9L66.7,1903.0L65.9,1899.9L67.8,1895.7L69.8,1892.9L72.1,1891.2L74.3,1890.9L76.0,1892.5L77.7,1895.4L78.7,1906.5L79.8,1908.4L82.7,1911.3L156.1,1909.9L162.2,1909.3L174.8,1906.2L181.6,1901.5L184.2,1895.2L178.0,1893.6L175.6,1888.9L173.5,1880.0L173.1,1872.0L173.8,1865.9L181.9,1863.0L183.0,1860.8L180.9,1857.5L181.0,1849.7L185.8,1846.8L187.7,1840.4L197.2,1832.3L212.1,1836.5L215.7,1848.3L214.7,1855.9L214.0,1863.6L214.0,1875.9L220.1,1877.6L222.0,1882.0L223.8,1887.7L221.6,1887.8L219.4,1889.1L217.7,1895.1L216.2,1902.6ZM-3.6,963.1L-4.2,970.4L-0.7,967.7L0.6,968.3L3.7,970.9L9.9,986.8L11.2,991.8L13.7,1006.7L16.8,1018.0L24.4,1037.9L28.2,1048.9L30.2,1055.4L30.3,1064.1L32.8,1066.5L33.2,1070.1L34.0,1082.2L34.5,1096.4L35.1,1124.0L34.8,1130.6L31.5,1141.0L30.1,1148.6L28.4,1153.5L26.3,1157.2L15.5,1172.3L14.3,1179.9L-3.8,1186.4L-14.0,1189.1L-18.0,1186.2L-22.1,1185.5L-27.1,1186.4L-41.6,1187.3L-52.7,1189.5L-54.1,1188.7L-55.1,1185.8L-56.1,1183.8L-59.1,1184.2L-61.4,1183.1L-63.7,1180.8L-66.2,1176.3L-67.3,1173.8L-67.9,1171.0L-63.0,1163.7L-60.5,1162.1L-58.0,1161.7L-52.9,1163.2L-47.8,1165.6L-36.5,1167.6L-21.0,1168.1L-16.7,1167.4L-11.6,1165.0L-6.9,1158.4L-9.2,1155.9L-11.5,1154.3L-13.8,1153.9L-16.1,1154.4L-22.5,1158.5L-27.5,1160.9L-32.4,1162.4L-37.7,1159.9L-42.6,1153.2L-42.7,1151.0L-26.0,1145.9L-24.4,1145.1L-21.4,1141.8L-20.4,1139.0L-19.9,1136.3L-31.2,1131.5L-33.5,1131.6L-35.9,1132.5L-41.0,1130.5L-45.9,1125.0L-50.4,1118.3L-52.0,1117.7L-53.6,1119.7L-64.6,1137.3L-65.5,1137.5L-69.6,1136.2L-74.8,1132.7L-79.5,1131.4L-82.5,1132.4L-83.7,1133.8L-80.7,1137.9L-78.2,1141.4L-77.5,1144.2L-85.1,1153.2L-87.2,1154.4L-90.5,1153.6L-91.7,1152.5L-94.1,1147.7L-96.4,1146.5L-101.3,1147.5L-103.9,1147.1L-106.5,1145.0L-109.0,1141.9L-111.2,1140.2L-114.0,1136.8L-116.0,1134.4L-116.6,1130.9L-116.4,1127.7L-115.5,1125.8L-115.4,1124.0L-116.0,1120.9L-115.6,1118.6L-114.7,1116.5L-110.6,1112.6L-105.6,1111.7L-100.8,1116.7L-97.6,1118.3L-96.2,1118.5L-95.6,1118.1L-95.2,1116.8L-95.3,1114.2L-96.2,1109.3L-96.3,1106.0L-95.2,1103.2L-93.8,1102.2L-92.3,1101.4L-91.2,1101.1L-88.1,1102.9L-85.9,1104.7L-81.4,1110.0L-77.6,1113.7L-76.2,1114.1L-75.1,1112.8L-74.1,1110.7L-78.6,1105.4L-79.2,1102.0L-78.9,1098.9L-76.1,1097.2L-74.5,1097.0L-66.5,1100.1L-62.3,1101.1L-58.1,1101.4L-49.4,1097.9L-54.0,1093.9L-64.1,1090.5L-66.0,1088.1L-67.4,1084.2L-59.9,1080.6L-52.4,1080.8L-38.9,1085.4L-34.4,1083.2L-30.2,1076.6L-27.8,1074.9L-18.2,1075.4L-10.6,1072.4L-9.3,1072.7L-8.2,1073.6L-0.7,1084.6L0.3,1084.1L1.0,1081.9L1.3,1078.1L1.3,1074.1L1.1,1070.3L0.1,1067.8L-1.1,1068.1L-2.4,1069.2L-4.5,1068.3L-6.7,1066.2L-8.8,1065.3L-16.5,1064.1L-21.9,1062.0L-24.7,1060.5L-27.4,1057.3L-27.7,1053.9L-25.0,1046.1L-14.4,1037.7L-9.5,1034.9L-4.4,1034.3L-2.0,1034.9L3.8,1038.3L4.7,1038.2L5.6,1037.3L-0.0,1031.4L-5.0,1027.0L-7.5,1023.6L-9.4,1022.3L-17.7,1021.0L-22.1,1024.3L-24.2,1024.9L-26.2,1024.6L-38.4,1016.6L-39.1,1015.7L-40.9,1012.7L-41.8,1010.5L-42.3,1006.7L-42.1,1002.9L-41.8,1000.5L-39.9,990.8L-38.9,983.2L-39.4,977.1L-41.4,973.7L-44.1,971.4L-46.6,967.7L-47.3,965.2L-47.8,962.3L-47.8,958.6L-47.2,955.4L-46.1,951.9L-44.7,950.1L-42.1,948.3L-32.0,944.4L-11.3,939.4L-9.1,941.9L-5.8,947.3L-4.7,949.4L-3.6,960.1ZM-597.9,1136.7L-599.7,1144.0L-599.5,1151.2L-594.3,1150.7L-592.1,1137.1L-587.2,1134.7L-584.8,1142.7L-587.1,1149.2L-585.9,1153.0L-584.5,1155.7L-582.1,1155.7L-579.9,1151.8L-578.9,1148.9L-578.1,1145.8L-576.7,1138.9L-572.0,1132.5L-561.7,1131.5L-556.2,1135.5L-559.9,1145.8L-568.7,1151.8L-574.3,1158.0L-572.5,1159.7L-570.5,1160.6L-568.8,1160.3L-563.8,1157.0L-551.6,1151.1L-546.9,1146.6L-545.3,1147.4L-545.3,1154.8L-543.6,1159.9L-544.6,1171.1L-549.9,1173.2L-555.2,1174.2L-553.9,1179.2L-554.2,1181.3L-554.7,1182.9L-568.3,1180.8L-570.6,1181.6L-573.0,1183.0L-575.4,1182.7L-580.1,1178.9L-582.5,1179.0L-587.4,1180.8L-592.3,1181.5L-599.4,1181.4L-604.6,1180.8L-609.6,1176.7L-614.7,1175.6L-620.3,1175.5L-626.4,1170.9L-631.4,1169.0L-638.7,1164.3L-640.6,1162.5L-642.5,1161.5L-645.9,1161.9L-672.3,1154.8L-676.2,1154.9L-678.7,1155.8L-681.2,1155.4L-686.4,1152.0L-687.4,1148.3L-686.9,1144.9L-685.8,1143.3L-683.5,1141.7L-646.9,1133.5L-643.0,1131.3L-640.2,1131.6L-638.1,1138.5L-634.8,1145.9L-633.8,1145.7L-632.8,1145.0L-629.1,1138.9L-622.6,1140.8L-618.9,1138.1L-616.4,1132.7L-609.0,1126.6L-604.3,1127.8L-600.0,1130.4ZM-1074.1,1269.2L-1070.3,1276.8L-1068.9,1281.9L-1068.1,1287.0L-1083.3,1300.0L-1083.9,1301.3L-1084.6,1308.0L-1084.3,1309.5L-1083.6,1310.6L-1083.5,1313.2L-1084.8,1314.1L-1110.8,1319.2L-1122.9,1314.5L-1124.6,1311.3L-1124.9,1306.5L-1123.6,1305.4L-1120.9,1304.8L-1121.5,1302.6L-1123.2,1298.8L-1123.3,1295.5L-1119.7,1287.4L-1117.9,1285.2L-1124.8,1277.6L-1125.7,1275.9L-1126.6,1275.4L-1129.9,1276.3L-1133.2,1275.8L-1132.1,1272.8L-1131.2,1267.9L-1128.2,1263.6L-1126.1,1262.9L-1124.0,1263.5L-1113.9,1263.6L-1104.0,1265.9L-1094.0,1267.5L-1077.6,1268.9ZM-1196.5,1234.1L-1190.8,1236.2L-1188.9,1239.3L-1186.4,1241.7L-1183.9,1243.0L-1181.5,1246.5L-1180.2,1252.7L-1178.9,1254.6L-1175.2,1258.8L-1173.9,1262.5L-1174.1,1264.3L-1181.2,1265.8L-1183.6,1265.2L-1185.8,1266.4L-1186.5,1268.7L-1186.4,1271.1L-1185.2,1272.7L-1182.6,1274.2L-1180.0,1274.1L-1175.2,1272.2L-1173.0,1272.6L-1170.6,1274.5L-1168.1,1274.8L-1161.8,1268.7L-1160.2,1267.7L-1158.5,1268.0L-1149.8,1275.1L-1148.0,1278.7L-1149.2,1280.7L-1150.3,1283.6L-1149.8,1285.6L-1145.6,1288.5L-1143.9,1292.2L-1142.8,1293.7L-1143.1,1296.9L-1143.7,1300.9L-1143.6,1305.3L-1145.7,1307.7L-1146.7,1307.7L-1151.3,1305.3L-1165.6,1304.0L-1170.2,1302.0L-1177.2,1293.2L-1179.9,1292.7L-1182.7,1290.6L-1187.1,1284.4L-1194.6,1279.5L-1199.5,1273.5L-1199.3,1268.5L-1200.0,1265.0L-1200.9,1263.5L-1201.8,1262.7L-1204.5,1261.5L-1207.2,1261.8L-1208.6,1263.2L-1210.8,1266.9L-1213.2,1267.6L-1215.1,1266.8L-1215.6,1266.0L-1215.6,1256.4L-1217.7,1255.0L-1219.4,1251.2L-1219.7,1246.0L-1219.0,1241.2L-1216.3,1235.4L-1213.3,1234.7L-1210.2,1235.7L-1207.1,1234.5L-1202.1,1233.6ZM-1890.0,1840.2L-1916.5,1844.6L-1927.2,1840.7L-1949.7,1827.8L-1980.4,1804.5L-1988.8,1797.2L-1994.3,1791.0L-1999.7,1783.2L-2000.9,1774.7L-2000.1,1762.5L-1999.1,1752.7L-1997.6,1746.6L-1991.0,1739.2L-1987.7,1731.2L-1981.0,1722.9L-1979.1,1716.6L-1976.3,1716.3L-1971.0,1716.9L-1965.7,1718.7L-1960.8,1720.7L-1955.9,1724.3L-1944.9,1736.1L-1937.3,1747.9L-1926.3,1761.8L-1915.4,1777.6L-1909.3,1783.6L-1903.4,1792.6L-1897.8,1804.8L-1896.7,1809.2L-1894.3,1814.5L-1892.9,1820.0L-1891.4,1824.4L-1890.0,1826.7L-1888.8,1831.6L-1889.1,1837.0ZM5022.7,1573.4L5030.7,1580.4L5051.6,1579.6L5069.1,1586.3L5070.8,1593.2L5065.8,1596.7L5058.1,1605.8L5053.1,1608.6L5048.9,1608.7L5040.3,1604.9L5029.2,1605.4L5026.8,1610.7L5021.4,1616.1L5015.1,1625.6L5013.5,1617.9L5011.0,1610.5L5004.7,1595.4L5004.3,1593.2L5007.7,1590.2L5009.4,1585.2L5013.0,1578.7L5012.6,1574.7L5009.6,1570.2L5008.4,1566.7L5010.4,1560.7L5014.9,1558.0L5020.6,1560.4L5023.2,1568.5L5022.7,1572.0ZM821.6,1839.1L824.5,1841.5L827.5,1835.9L827.1,1830.5L828.8,1821.2L831.3,1831.3L848.1,1842.1L853.5,1852.5L851.2,1854.9L849.6,1854.5L844.7,1855.7L836.4,1864.8L827.4,1856.0L811.5,1849.8L806.7,1845.2L802.9,1831.2L809.7,1819.6L811.3,1820.9ZM761.9,1783.2L759.5,1787.4L708.0,1780.2L705.4,1778.9L706.2,1770.5L713.1,1769.0L717.1,1767.4L722.6,1763.7L726.7,1757.3L728.0,1757.1L752.2,1772.1L760.7,1778.4L761.7,1781.5ZM-9.6,1825.0L-14.2,1825.4L-23.3,1824.4L-32.5,1820.3L-34.8,1818.4L-38.2,1811.8L-39.3,1808.4L-40.2,1804.0L-40.3,1797.4L-37.8,1774.7L-33.3,1761.5L-29.1,1753.7L-15.8,1736.2L-14.0,1734.2L-1.9,1726.1L2.8,1721.7L10.3,1712.7L50.9,1678.2L60.3,1673.3L64.5,1676.9L66.9,1680.4L65.6,1684.4L60.1,1694.2L57.6,1700.2L50.9,1712.3L36.6,1732.8L26.4,1748.5L13.4,1770.7L10.3,1778.6L4.1,1797.3L5.2,1805.9L3.2,1817.7L-5.0,1823.4ZM255.1,687.7L255.9,688.3L256.6,688.0L257.3,687.4L258.0,685.8L260.5,683.5L262.9,683.2L262.1,685.6L267.8,689.8L267.3,693.1L268.3,695.8L266.1,696.6L264.3,699.5L265.9,700.5L266.8,702.9L264.8,703.5L260.7,702.1L258.6,702.5L258.8,700.2L258.1,699.3L255.6,699.8L254.6,704.6L253.8,705.0L252.9,704.3L253.5,701.2L252.5,700.7L251.4,700.7L248.3,703.0L247.3,703.1L245.4,700.4L251.4,696.8L248.9,695.1L248.4,692.9L248.7,689.8L246.5,690.2L244.4,691.4L243.4,691.6L242.6,690.6L242.8,688.4L244.6,684.8L246.0,681.0L248.8,679.2L250.4,677.7L252.5,677.1L253.4,675.7L255.4,675.6L256.5,678.7L256.5,680.6L255.5,682.6ZM304.2,645.7L305.6,646.9L310.9,646.9L312.1,647.2L313.2,649.3L313.8,652.8L312.1,654.1L302.9,653.3L299.5,651.5L297.8,651.6L294.0,653.6L292.5,655.5L286.2,658.1L284.4,657.2L283.7,654.4L283.5,653.3L284.2,652.5L284.5,651.7L284.4,650.9L286.1,648.5L293.3,644.9L302.9,643.6L304.2,644.9ZM252.3,587.7L255.0,588.9L257.4,588.1L258.7,589.0L259.6,591.6L259.5,592.6L255.9,592.2L252.6,595.2L248.7,594.5L248.2,597.0L249.0,598.3L248.0,599.4L244.6,597.1L242.0,597.9L241.1,601.9L239.9,602.7L239.3,602.9L238.2,601.9L236.0,601.5L235.8,601.0L234.5,599.4L230.6,601.2L231.6,599.1L236.8,593.7L237.4,592.0L243.4,588.9L246.2,589.5ZM142.0,708.0L140.0,713.1L143.1,713.0L145.2,711.2L147.4,710.4L149.3,713.0L145.3,714.9L141.6,718.4L140.0,720.2L138.3,721.0L136.2,720.7L134.0,721.0L132.2,724.5L130.2,726.0L129.6,724.7L128.8,723.9L124.5,722.8L122.6,721.0L120.8,719.8L118.9,719.2L119.9,716.1L121.0,713.5L127.5,709.9L126.9,708.8L126.5,707.4L131.6,705.6L131.7,703.8L131.4,701.7L133.0,700.3L134.5,698.3L135.6,697.7L138.8,698.0L141.0,700.8L140.1,703.6ZM160.2,705.7L158.7,707.7L157.4,708.1L156.3,707.2L154.8,710.2L151.7,709.3L150.5,708.4L151.2,708.1L151.8,706.7L153.4,704.1L156.4,697.4L156.9,695.3L154.6,691.8L154.1,690.7L154.7,688.7L155.5,687.3L157.5,685.7L160.1,685.7L161.4,687.0L161.4,689.4L165.8,691.8L165.1,696.5L163.4,699.5L163.1,703.0L160.6,704.6ZM40.1,864.6L37.9,868.1L36.2,869.2L34.6,868.2L33.0,867.8L31.8,869.1L30.6,874.7L29.2,877.5L27.6,879.0L26.7,878.4L25.8,878.4L24.3,879.7L22.5,880.1L20.8,879.6L19.1,876.0L16.6,871.7L16.1,870.3L15.8,866.8L15.9,863.4L17.0,860.6L22.5,851.3L24.3,847.1L26.0,842.4L27.7,838.2L31.1,830.7L32.8,827.9L41.2,820.1L43.5,818.4L46.0,818.8L46.7,822.9L45.4,824.9L41.3,830.2L40.5,837.6L40.6,840.3L41.0,841.0L42.5,842.0L43.5,843.0L45.0,845.3L46.5,846.6L43.1,850.5L40.8,852.5L39.3,855.0L36.2,857.4L34.9,858.9L36.8,859.5L39.7,861.5L40.5,863.2ZM-81.1,1052.3L-77.8,1058.0L-80.8,1062.6L-91.6,1070.9L-98.0,1074.1L-104.4,1076.7L-133.4,1084.5L-135.4,1084.6L-137.4,1083.5L-138.6,1081.8L-140.5,1075.3L-140.3,1072.1L-137.7,1069.0L-134.9,1067.0L-130.4,1065.2L-112.9,1061.2L-111.2,1059.8L-109.7,1056.8L-109.3,1053.3L-108.6,1050.7L-107.5,1049.5L-106.3,1049.5L-104.0,1052.1L-99.8,1062.4L-98.5,1061.0L-97.2,1058.2L-97.0,1049.2L-95.8,1048.6L-92.1,1051.0L-89.7,1053.6L-89.7,1048.6L-88.1,1047.1L-86.4,1047.6L-84.7,1048.7ZM-108.2,995.6L-104.5,997.1L-98.9,1003.8L-97.1,1007.2L-96.6,1009.2L-97.0,1010.6L-99.5,1012.2L-101.5,1020.6L-105.3,1023.5L-114.2,1021.7L-123.9,1018.3L-124.7,1017.6L-125.5,1014.7L-125.7,1011.4L-124.6,1007.2L-122.9,1005.1L-115.7,1002.5L-115.1,1001.1L-114.1,996.9L-112.3,996.1L-111.4,996.4ZM-94.8,1220.4L-97.9,1229.9L-98.4,1231.0L-101.4,1233.3L-100.3,1236.0L-99.5,1237.2L-99.0,1240.2L-97.2,1244.5L-95.0,1247.3L-96.9,1254.9L-99.5,1258.3L-127.6,1237.5L-129.7,1234.2L-130.8,1231.8L-131.6,1228.0L-131.7,1224.2L-131.0,1221.1L-130.0,1219.4L-127.5,1217.3L-124.9,1217.1L-119.2,1221.1L-118.4,1220.5L-117.3,1216.9L-114.3,1216.9L-113.6,1213.9L-117.8,1212.8L-121.2,1209.8L-123.4,1206.8L-124.0,1204.5L-116.5,1200.2L-97.3,1205.5L-94.4,1207.3L-93.1,1209.7L-92.0,1213.0ZM-451.0,1226.5L-454.9,1228.3L-458.4,1227.5L-457.2,1210.9L-455.2,1206.7L-455.7,1203.7L-459.3,1195.5L-461.8,1186.2L-460.6,1184.1L-454.0,1180.8L-446.5,1181.4L-443.5,1185.3L-442.6,1190.3L-442.9,1193.9L-445.4,1200.5L-442.9,1202.7L-442.3,1207.2L-442.9,1212.7L-445.3,1219.3L-447.6,1223.1ZM5034.5,1655.2L5031.9,1662.9L5028.9,1666.3L5019.5,1663.6L5013.0,1670.0L5005.7,1672.3L5002.3,1669.0L5000.8,1662.6L5000.0,1654.1L5000.0,1651.1L5002.0,1649.9L5011.7,1655.9L5015.8,1661.0L5018.0,1660.9L5023.8,1654.0L5028.6,1645.4L5029.8,1641.4L5031.4,1639.9L5033.5,1643.0L5034.4,1652.1ZM3621.6,768.7L3612.4,770.0L3611.6,768.6L3608.2,768.5L3607.0,767.4L3606.5,764.9L3607.6,760.7L3609.5,757.9L3612.3,755.0L3613.6,754.3L3619.5,753.4L3623.6,754.7L3626.6,758.2L3627.5,761.0L3627.0,762.9ZM2050.5,1036.2L2049.1,1038.6L2045.2,1038.2L2042.3,1040.4L2039.9,1039.6L2032.4,1035.7L2031.5,1030.7L2031.3,1028.7L2031.9,1024.8L2038.7,1016.9L2041.3,1016.1L2045.1,1017.2L2046.8,1019.5L2047.9,1023.9L2050.8,1033.0ZM1356.3,1047.1L1350.7,1050.8L1350.2,1049.2L1348.4,1046.9L1344.7,1040.7L1348.9,1040.3L1352.6,1037.7L1354.6,1038.8L1355.1,1039.4ZM1411.7,1045.9L1408.2,1046.0L1407.2,1044.2L1407.1,1043.0L1411.5,1033.9L1413.9,1031.6L1418.7,1029.8L1421.7,1030.4L1423.7,1032.4L1424.3,1035.9L1424.3,1041.3L1423.2,1044.2ZM78.6,1873.0L76.6,1873.5L75.5,1872.7L74.5,1870.1L73.6,1860.2L63.1,1852.4L61.9,1848.0L61.2,1838.5L59.5,1834.7L45.8,1818.0L44.8,1814.4L43.9,1809.3L46.5,1807.2L51.8,1810.9L61.5,1811.9L63.6,1813.5L65.6,1816.5L76.5,1817.0L82.0,1818.5L85.0,1831.9L91.2,1835.8L92.0,1843.7L92.8,1857.9L84.4,1868.4L82.5,1870.1ZM55.5,1798.4L51.9,1804.0L36.5,1801.4L31.2,1799.7L28.3,1796.6L30.9,1784.7L33.0,1780.7L35.0,1779.1L39.2,1772.6L46.0,1771.1L51.0,1772.1L59.6,1777.3L57.4,1782.2L56.0,1784.0L54.6,1791.6ZM311.9,556.9L309.1,558.1L308.1,556.5L307.6,553.6L306.1,551.9L307.2,550.4L322.4,552.4L321.6,553.4L314.2,554.6ZM296.9,662.8L295.2,664.9L290.5,661.7L289.3,659.6L289.8,658.1L297.3,656.7L299.3,657.4L300.2,660.7ZM267.9,712.8L266.1,712.9L263.9,711.4L263.6,708.9L263.6,707.5L265.3,706.5L266.4,706.3L272.6,702.2L275.3,701.3L274.1,703.7L274.2,705.9L273.2,707.9ZM293.0,641.2L288.8,645.7L286.7,645.5L282.7,642.2L281.5,640.4L281.2,639.7L283.9,636.7L291.3,637.8L292.9,638.2L293.0,638.4L293.2,640.1ZM265.1,675.8L265.4,676.6L269.6,676.2L270.8,677.4L268.4,679.1L267.8,678.7L265.8,679.2L260.0,678.0L258.6,676.0L263.7,675.0ZM167.1,995.2L165.3,995.7L163.4,990.0L162.5,981.4L156.5,969.0L155.0,962.5L156.1,961.0L157.7,960.5L162.0,962.3L164.6,964.6L167.5,969.7L171.0,974.3L171.7,978.2L171.2,982.6L168.9,983.8L169.0,987.1L167.7,993.4ZM196.2,617.2L197.2,617.8L206.5,616.7L209.4,619.9L212.6,619.7L204.8,625.7L202.6,624.0L202.0,622.7L201.4,619.8L196.3,620.6L194.7,620.0L192.6,621.9L188.4,622.7L186.9,622.7L185.1,620.6L185.0,618.5L188.8,618.6L191.7,616.0L192.5,613.3L193.9,614.0ZM-44.6,993.8L-49.2,996.4L-52.2,994.3L-61.4,990.6L-65.2,983.5L-64.7,979.9L-63.1,977.7L-60.3,976.5L-54.7,978.8L-51.9,981.2ZM-533.0,1189.1L-537.0,1189.5L-538.2,1187.9L-537.0,1184.5L-527.2,1178.7L-523.2,1175.2L-522.6,1175.8L-522.1,1176.9L-520.4,1183.8L-520.2,1185.4ZM-734.6,1225.3L-737.1,1228.7L-741.8,1227.8L-745.5,1222.4L-747.0,1215.1L-747.1,1212.6L-746.1,1210.7L-743.8,1208.9ZM-1052.7,1296.4L-1057.2,1297.3L-1058.5,1297.1L-1059.9,1295.3L-1060.3,1294.1L-1058.0,1290.1L-1055.8,1288.3L-1055.1,1287.0L-1058.1,1273.7L-1055.3,1273.3L-1052.0,1270.7L-1045.7,1270.9L-1040.2,1273.3L-1039.2,1275.2L-1038.5,1278.5L-1040.9,1285.3L-1042.3,1287.7L-1050.6,1293.7ZM-1218.4,1336.7L-1221.6,1338.1L-1228.0,1332.8L-1230.1,1330.3L-1231.9,1326.1L-1233.3,1325.2L-1233.9,1324.2L-1234.7,1313.3L-1232.8,1312.1L-1228.7,1313.6L-1221.0,1319.4L-1215.5,1321.0L-1213.7,1325.3L-1215.6,1333.1ZM-1952.4,2319.0L-1959.0,2323.1L-1974.7,2315.2L-1978.8,2308.6L-1981.1,2302.0L-1985.4,2296.1L-1986.5,2292.7L-1986.5,2285.6L-1987.1,2281.3L-1988.6,2277.4L-1989.3,2273.6L-1990.6,2271.1L-1969.4,2274.9L-1961.2,2280.8L-1959.7,2284.8L-1944.8,2302.9L-1948.9,2305.6ZM-1920.0,2074.6L-1922.2,2075.8L-1979.1,2059.2L-1989.9,2053.8L-1992.6,2050.8L-1993.6,2048.0L-1993.9,2046.2L-1993.4,2040.7L-1992.1,2036.7L-1978.0,2030.8L-1962.2,2035.2L-1943.1,2047.0L-1930.0,2056.5L-1923.2,2064.9L-1920.4,2071.3ZM4956.8,1353.6L4954.0,1353.6L4952.3,1351.1L4951.7,1345.6L4951.8,1343.8L4957.4,1337.2L4961.7,1335.5L4959.4,1345.4L4958.6,1347.1ZM4935.4,1414.5L4931.6,1425.5L4928.9,1425.2L4927.4,1423.2L4930.2,1417.0L4932.8,1414.4L4934.3,1413.7ZM5081.2,1257.8L5078.3,1259.4L5074.4,1254.6L5073.4,1252.9L5077.3,1243.9L5077.0,1241.0L5077.5,1238.5L5079.0,1236.6L5079.9,1236.9L5082.1,1246.9L5083.6,1251.0L5081.5,1255.1ZM4975.0,868.2L4973.1,869.8L4972.0,869.3L4970.8,866.0L4972.1,860.9L4971.6,854.4L4971.8,852.7L4974.8,856.4L4975.3,858.5L4976.5,861.5L4976.8,863.1L4975.5,866.2ZM4942.5,828.9L4942.1,832.2L4941.1,831.4L4939.6,828.8L4938.0,822.4L4939.4,821.8L4941.1,822.9L4941.9,826.0L4942.4,827.7ZM4927.9,810.5L4926.7,813.1L4925.7,812.8L4921.3,806.4L4921.8,803.7L4921.2,801.4L4921.3,799.3L4921.5,798.6L4926.8,808.2ZM3529.0,787.3L3531.4,788.6L3535.7,788.5L3537.3,790.5L3537.6,792.7L3537.5,794.0L3535.8,795.9L3524.4,797.2L3522.5,795.1L3524.4,789.6L3526.6,787.8ZM3606.4,796.8L3603.6,797.4L3602.5,796.0L3602.4,795.3L3604.5,792.3L3606.9,791.3L3606.7,794.8ZM3576.3,810.1L3574.3,810.8L3572.3,809.3L3571.2,806.4L3571.0,805.5L3574.3,804.8L3578.5,807.5ZM3672.8,756.8L3671.5,758.0L3668.1,757.3L3667.3,756.3L3667.0,751.4L3666.8,750.1L3665.5,748.7L3659.9,746.2L3659.3,742.8L3660.0,741.2L3662.1,740.8L3667.3,743.9L3668.4,746.3L3668.2,749.8L3668.3,751.0L3669.9,753.4L3672.4,755.9ZM3444.0,775.5L3441.2,776.2L3438.3,775.4L3436.8,773.0L3436.5,771.9L3437.6,770.2L3441.7,770.0L3444.6,771.5L3445.3,773.0L3445.4,773.7ZM3300.3,836.1L3296.6,837.5L3296.0,836.7L3295.9,835.9L3290.4,830.7L3289.5,826.5L3290.1,823.7L3294.6,823.9L3299.9,826.4L3302.7,832.9ZM3315.5,826.0L3313.1,827.4L3311.2,827.1L3309.0,824.2L3309.9,822.2L3312.2,821.1L3315.1,821.7L3315.8,822.7L3317.9,823.4ZM3289.8,817.7L3287.6,819.4L3285.7,819.1L3284.5,817.3L3284.3,816.2L3285.4,812.7L3286.3,812.9L3286.9,814.7ZM2963.2,1137.1L2960.5,1145.9L2959.5,1145.7L2958.4,1140.5L2959.3,1137.4L2960.6,1135.4L2962.7,1136.4ZM2932.3,1163.4L2931.2,1163.4L2931.8,1160.7L2934.5,1155.8L2936.7,1149.8L2938.0,1148.8L2940.3,1154.1L2939.8,1158.5L2936.7,1161.8ZM3007.3,1052.2L3005.8,1052.2L3003.9,1051.5L3001.5,1046.9L3000.1,1043.6L2999.6,1040.2L2999.8,1033.4L3001.0,1030.1L3003.0,1028.8L3003.9,1031.9L3004.1,1035.4L3004.7,1037.7L3007.3,1041.0L3008.5,1043.8L3008.9,1045.3L3009.4,1048.5L3008.9,1050.7ZM2510.2,826.9L2506.6,828.2L2505.1,827.7L2504.9,826.4L2504.8,825.1L2505.0,823.7L2506.2,822.6L2512.1,822.5L2514.5,823.5L2515.2,824.1L2515.2,826.0L2515.0,826.6ZM1825.1,1012.8L1823.7,1016.8L1817.0,1011.3L1813.2,1009.6L1812.1,1008.6L1811.2,1005.2L1811.1,1003.9L1811.8,1001.8L1814.0,998.4L1818.4,995.6L1825.6,994.2L1832.5,995.3L1833.6,997.0L1827.0,1002.8ZM1545.6,1049.9L1538.4,1051.6L1536.8,1049.7L1536.0,1045.9L1537.0,1043.8L1546.3,1036.2L1548.9,1036.9L1549.7,1037.6L1550.3,1040.5L1549.5,1044.9L1548.4,1047.2ZM1418.6,1089.9L1416.3,1091.4L1413.3,1091.0L1411.1,1089.0L1409.4,1085.2L1409.1,1083.7L1409.3,1081.2L1409.2,1079.9L1412.0,1079.3L1413.1,1080.8L1413.6,1082.1ZM1508.7,1028.3L1506.9,1036.2L1505.7,1036.0L1504.6,1031.4L1502.2,1026.3L1501.4,1022.9L1501.3,1018.2L1503.0,1015.5L1509.1,1013.8L1511.1,1014.9L1512.2,1020.8ZM1427.5,1060.8L1429.8,1062.9L1433.4,1062.7L1436.9,1064.3L1436.3,1066.5L1434.3,1069.5L1432.6,1075.7L1431.0,1078.8L1426.0,1085.1L1422.2,1086.8L1421.3,1083.2L1421.4,1079.6L1421.7,1076.8L1421.8,1074.7L1418.4,1072.0L1418.1,1068.3L1417.5,1066.2L1407.3,1058.8L1405.4,1056.7L1406.2,1055.4L1416.8,1054.9L1422.9,1056.1ZM1577.1,1042.4L1573.7,1043.9L1569.8,1040.6L1568.7,1038.5L1567.6,1032.7L1567.5,1030.5L1568.4,1029.0L1571.4,1027.4L1576.5,1028.0L1578.4,1030.7L1579.1,1035.4L1578.5,1039.5ZM1044.4,1279.2L1043.4,1295.9L1043.7,1299.5L1044.6,1303.1L1048.3,1312.5L1048.6,1319.7L1048.5,1322.4L1046.9,1326.3L1041.7,1325.4L1040.0,1323.3L1039.4,1322.0L1036.6,1305.3L1035.0,1301.5L1032.6,1298.1L1023.2,1294.9L1014.1,1296.1L1016.4,1292.2L1030.0,1287.0L1033.4,1283.2L1035.6,1278.7L1036.5,1271.8L1038.9,1263.2L1042.7,1259.4L1045.0,1258.9L1046.3,1265.9L1046.3,1272.4ZM1139.9,1190.1L1138.4,1191.8L1135.3,1191.8L1132.5,1188.2L1131.3,1183.3L1131.1,1179.6L1132.4,1175.6L1134.5,1174.5L1135.7,1175.9L1138.4,1184.5ZM1216.1,1154.6L1214.4,1156.2L1211.6,1155.6L1208.0,1152.1L1206.9,1149.5L1206.4,1147.1L1207.5,1143.7L1208.3,1142.7L1210.1,1143.1L1213.4,1147.6L1215.5,1152.3ZM795.7,1824.3L792.0,1825.4L790.6,1822.5L792.3,1814.7L795.0,1807.9L799.8,1807.4L804.3,1811.8L803.9,1816.0L802.9,1816.4ZM335.1,560.4L334.2,560.8L332.7,559.1L332.6,558.1L334.0,556.1L335.6,553.5L336.1,553.2L335.8,558.4ZM234.1,605.4L229.4,607.4L227.0,605.3L226.4,604.5L229.3,602.5L230.9,603.0L231.5,603.6L233.2,603.8ZM184.9,1010.9L181.7,1011.0L180.2,1009.3L179.7,1008.2L180.1,1005.8L181.3,1003.5L185.0,1005.1L186.0,1009.6ZM195.6,938.2L194.8,939.8L192.1,938.8L190.5,937.6L187.9,934.8L189.4,933.1L192.2,933.5L194.5,935.5ZM193.8,1057.2L191.9,1057.2L190.5,1055.8L189.2,1051.9L188.8,1050.0L189.5,1045.8L190.7,1044.8L197.7,1044.3L199.9,1046.5L199.9,1050.3L199.1,1053.1ZM197.8,1079.3L195.6,1079.7L192.7,1078.6L190.2,1076.4L189.4,1073.8L190.6,1071.6L192.9,1070.3L196.5,1070.7L198.2,1073.4L198.5,1075.8L198.1,1078.5ZM222.4,611.9L219.5,612.2L217.5,609.6L216.7,607.7L220.5,607.6L222.3,608.3L223.2,610.4ZM198.8,636.0L197.7,636.5L196.3,636.1L196.4,636.9L197.5,638.0L196.3,638.4L194.8,637.4L193.8,635.2L194.5,633.2L195.9,632.7ZM195.6,678.6L193.0,680.3L191.4,679.8L188.9,677.8L192.3,677.2L192.6,671.4L194.3,669.2L197.5,670.4L195.6,673.5L194.9,675.8L195.6,677.8ZM168.1,688.8L166.1,689.0L166.6,686.4L168.4,684.6L171.3,683.5L169.5,686.4L169.0,687.7ZM139.2,727.4L135.8,729.6L134.0,729.6L136.1,724.1L138.1,723.9L141.2,720.8L142.1,721.3L140.4,723.9ZM154.0,640.8L153.2,641.0L153.5,639.1L155.9,634.0L160.3,631.7L159.8,633.7L158.3,636.2ZM85.6,777.2L80.9,779.2L78.6,778.5L78.4,776.4L79.0,773.7L81.2,772.2L80.9,768.1L82.3,766.4L83.0,763.3L85.8,761.0L90.0,762.1L89.3,766.1L89.3,767.5L86.9,768.6L86.2,769.2L85.7,771.9L85.8,775.8ZM69.7,795.9L64.9,801.8L64.3,801.4L63.9,800.8L63.9,799.8L65.5,797.7L65.8,791.2L68.9,788.9L70.1,789.7L69.1,792.4L69.7,794.8ZM53.4,832.9L52.4,833.3L50.0,833.0L48.5,831.9L50.5,828.0L50.3,825.4L52.1,824.4L54.1,825.3L55.4,828.6L55.6,830.0ZM53.7,880.8L49.5,881.9L46.4,880.7L46.5,876.4L45.6,876.0L45.3,875.0L49.3,871.8L52.2,871.0L55.9,871.5L57.4,872.9L57.9,874.3L55.2,877.8L54.7,879.2ZM-38.4,1028.9L-37.4,1030.8L-32.8,1029.0L-31.2,1031.0L-30.9,1032.2L-33.0,1036.9L-35.4,1039.9L-38.2,1040.1L-40.3,1032.3L-40.6,1030.4ZM-84.7,1239.3L-86.7,1240.8L-88.1,1240.0L-90.4,1236.3L-90.1,1233.4L-89.1,1231.4L-88.3,1229.3L-83.7,1221.4L-80.4,1220.5L-77.6,1222.2L-80.5,1229.6L-81.4,1234.9ZM-506.9,1207.4L-510.5,1207.4L-512.9,1204.8L-513.6,1203.1L-512.2,1200.4L-511.3,1200.2L-506.9,1204.7L-506.0,1206.5ZM-993.2,1300.6L-1003.6,1302.8L-1006.4,1300.3L-1007.1,1297.3L-1006.7,1294.2L-985.6,1277.5L-981.8,1279.8L-980.8,1281.0L-987.1,1289.2L-989.9,1292.1L-990.4,1293.1L-988.8,1294.3L-988.4,1295.2L-989.6,1297.6ZM-1324.9,1322.3L-1328.2,1326.8L-1334.8,1323.9L-1334.3,1320.7L-1328.3,1317.9L-1324.3,1319.8ZM-1296.9,1333.6L-1299.2,1335.2L-1308.1,1331.2L-1313.3,1330.3L-1315.6,1328.0L-1317.2,1326.0L-1317.7,1324.0L-1320.1,1321.0L-1315.3,1315.0L-1311.6,1313.0L-1308.0,1313.5L-1307.3,1316.4L-1300.4,1320.1L-1295.0,1320.1L-1294.5,1323.4L-1294.7,1328.1ZM-1647.0,1510.1L-1646.8,1511.3L-1650.0,1510.5L-1654.8,1505.3L-1655.8,1503.5L-1653.6,1501.7L-1650.9,1503.5L-1648.3,1506.6ZM-1597.2,1426.8L-1599.6,1427.2L-1603.6,1425.2L-1614.3,1418.3L-1616.6,1415.1L-1615.0,1411.6L-1611.2,1409.2L-1608.3,1410.0L-1601.0,1416.3L-1598.9,1420.8L-1597.5,1424.4ZM-1626.2,1539.1L-1634.2,1543.2L-1636.2,1542.0L-1635.5,1536.1L-1636.7,1532.1L-1637.0,1530.2L-1636.4,1527.5L-1631.7,1527.5L-1618.6,1531.7L-1616.8,1537.9ZM-1668.4,1543.4L-1677.3,1544.5L-1682.2,1542.1L-1683.4,1534.8L-1682.0,1533.3L-1670.7,1536.7L-1666.6,1538.4L-1665.1,1540.6L-1665.8,1542.5ZM-1684.0,1516.4L-1675.4,1517.5L-1669.8,1516.7L-1663.9,1518.9L-1662.6,1521.4L-1663.6,1523.5L-1670.0,1524.2L-1673.0,1527.8L-1676.6,1528.2L-1682.0,1525.7L-1686.9,1520.0ZM-1681.6,1574.8L-1675.5,1579.7L-1686.3,1578.1L-1691.0,1571.4L-1688.0,1568.9L-1684.9,1569.4L-1682.2,1572.8ZM-1703.1,1521.8L-1712.0,1523.0L-1715.8,1520.4L-1716.7,1518.1L-1715.9,1516.1L-1701.9,1514.0L-1700.4,1516.5L-1700.0,1518.0ZM-1628.0,1473.7L-1632.3,1475.0L-1637.8,1469.3L-1641.9,1464.8L-1643.2,1461.1L-1643.5,1459.8L-1643.4,1458.3L-1642.2,1457.4L-1633.5,1460.5ZM-1630.1,1508.6L-1632.6,1516.1L-1639.3,1512.1L-1642.1,1507.3L-1640.5,1501.2L-1637.4,1499.3L-1633.5,1501.5L-1632.0,1502.2ZM-1706.6,1578.0L-1708.2,1578.4L-1726.7,1570.9L-1730.2,1568.7L-1724.0,1564.2L-1719.8,1563.6L-1708.7,1574.7L-1705.7,1576.0ZM-1781.5,1867.5L-1785.4,1867.9L-1790.3,1866.7L-1794.2,1863.5L-1802.9,1859.4L-1805.1,1851.3L-1815.3,1844.9L-1820.1,1842.8L-1818.4,1835.2L-1807.6,1845.4L-1794.3,1855.6L-1783.5,1862.0ZM-1681.8,1554.1L-1683.2,1555.7L-1692.4,1554.9L-1694.3,1553.5L-1695.1,1552.1L-1707.9,1549.9L-1713.8,1543.1L-1714.9,1541.0L-1712.6,1537.9L-1708.2,1535.8L-1706.5,1533.2L-1695.4,1531.0L-1693.7,1532.3L-1692.7,1535.9L-1687.7,1542.9L-1686.3,1547.4L-1685.8,1550.2L-1683.1,1551.5ZM-1867.5,2151.7L-1869.3,2152.8L-1871.0,2144.5L-1879.3,2127.8L-1884.1,2116.8L-1887.4,2108.3L-1888.7,2102.4L-1887.1,2102.5L-1875.1,2120.5L-1873.3,2127.6L-1864.2,2140.3Z"
+     ],
+     "hi": [
+      {
+       "d": "M924.5,439.4L924.6,441.7L921.3,439.5L920.6,438.6L921.6,437.3L923.7,437.2L924.2,438.0ZM694.8,272.4L696.8,274.2L698.5,273.0L700.2,273.1L701.1,273.7L702.0,274.0L703.2,274.0L705.3,276.9L704.4,279.6L706.7,279.0L708.6,281.2L709.5,281.0L710.0,280.2L711.2,279.1L712.1,280.5L713.2,283.1L714.5,283.9L715.7,286.7L716.6,290.2L717.5,290.7L718.9,290.7L720.4,290.2L719.8,293.2L720.0,295.9L722.4,297.9L721.0,298.9L719.5,300.5L716.3,301.7L715.5,301.1L712.8,298.5L711.6,295.3L708.7,290.8L708.1,289.5L707.4,288.6L704.8,288.1L702.6,287.0L700.7,284.7L700.1,283.3L699.4,282.4L696.8,282.4L695.2,281.3L693.6,279.9L686.4,275.7L683.6,276.1L682.3,274.9L682.4,272.8L683.8,271.6L677.6,271.1L675.4,270.4L676.9,269.9L685.6,269.8L688.9,269.5L689.1,270.4L692.0,272.2Z",
+       "c": [
+        708,
+        287
+       ],
+       "label": "Senate of Nations and Regions"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "28-quote",
+   "text": "When journalists asked if his proposal had strained relations with Buckingham Palace, Burnham gave a direct response. He answered simply: \"No, I don't think so.\"",
+   "src": "ft.com, Washingtonpost.com",
+   "vis": {
+    "type": "quote",
+    "quote": "No, I don't think so.",
+    "who": "Andy Burnham, British Prime Minister",
+    "at": "Burnham",
+    "photo": "img-0.jpg",
+    "see": "Andy Burnham",
+    "credit": "File photo: Rwendland, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "29-headline",
+   "text": "Now let me ask you: Is allocating upper house seats based on general election votes a fair way to represent regions, or should senators be chosen on separate ballots? Tell us what you think below.",
+   "src": "the-independent.com, ft.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "VIEWER POLL",
+    "big": "General Election Votes | Or Direct Ballots?",
+    "sub": "Tell us your perspective in comments",
+    "subAt": "ballots",
+    "photo": "img-8.jpg",
+    "see": "House of Commons chamber",
+    "credit": "File photo: Aoleus67, CC BY 4.0"
+   }
+  },
+  {
+   "id": "30-photo",
+   "text": "Now let me turn to the opposition's argument. The Conservative Party and institutional leaders have launched a fierce defense of the House of Lords and its traditional constitutional role.",
+   "src": "theguardian.com, Washingtonpost.com",
+   "vis": {
+    "type": "photo",
+    "photo": "img-9.jpg",
+    "caption": "Conservative opposition mounting challenge",
+    "at": "Conservative",
+    "see": "Kemi Badenoch",
+    "credit": "File photo: Chris McAndrew, CC BY 3.0"
+   }
+  },
+  {
+   "id": "31-quote",
+   "text": "Conservative Leader Kemi Badenoch strongly attacked the broader 10-year strategy document. In her own words, she dismissed the plan as a Christmas wish list that does nothing to tackle the welfare bill or boost defence spending.",
+   "src": "theguardian.com, Washingtonpost.com",
+   "vis": {
+    "type": "quote",
+    "quote": "Christmas wish list",
+    "who": "Kemi Badenoch, Conservative Leader",
+    "at": "Badenoch",
+    "photo": "img-10.jpg",
+    "see": "Kemi Badenoch",
+    "credit": "File photo: ©House of Commons / Roger Harris, CC BY 3.0"
+   }
+  },
+  {
+   "id": "32-headline",
+   "text": "Badenoch also warned that the government's 10-year package would ultimately lead to higher taxes for British citizens while ignoring urgent economic priorities.",
+   "src": "theguardian.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "OPPOSITION CRITIQUE",
+    "big": "Higher Taxes Warning | Economic Priorities",
+    "sub": "Conservatives challenge reform package",
+    "subAt": "Badenoch",
+    "photo": "img-2.jpg",
+    "see": "Kemi Badenoch",
+    "credit": "File photo: ©House of Commons / Roger Harris, CC BY 3.0"
+   }
+  },
+  {
+   "id": "33-quote",
+   "text": "Top Conservative peer Nicholas True focused his attack directly on the decision to scrap the 700-year-old chamber. He publicly accused Prime Minister Andy Burnham of constitutional vandalism.",
+   "src": "Washingtonpost.com, the-independent.com",
+   "vis": {
+    "type": "quote",
+    "quote": "constitutional vandalism",
+    "who": "Nicholas True, Conservative Lord",
+    "at": "True",
+    "photo": "img-3.jpg",
+    "see": "Nicholas True",
+    "credit": "File photo: UK Parliament, CC BY 3.0"
+   }
+  },
+  {
+   "id": "34-photo",
+   "text": "Lord Speaker Michael Forsyth expressed deep concern over the functional impact on lawmaking. He warned of U.S.-style gridlock between two elected chambers competing against one another for authority.",
+   "src": "Washingtonpost.com",
+   "vis": {
+    "type": "photo",
+    "photo": "img-11.jpg",
+    "caption": "Lord Speaker Michael Forsyth warns of gridlock",
+    "at": "Forsyth",
+    "see": "Michael Forsyth",
+    "credit": "File photo: European Communities, CC BY 4.0"
+   }
+  },
+  {
+   "id": "35-headline",
+   "text": "Peers and observers highlight a major procedural hurdle facing the bill. Members of the House of Lords would have to vote for their own chamber's demise, bringing up the political idiom that turkeys don't vote for Christmas.",
+   "src": "beinsure.com, ft.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "PROCEDURAL HURDLE",
+    "big": "Turkeys Don't Vote | For Christmas",
+    "sub": "Peers must vote for their own demise",
+    "subAt": "peers",
+    "photo": "clip-0.mp4",
+    "see": "House of Lords chamber",
+    "credit": "FILE FOOTAGE: UK Parliament, 2012, CC BY 3.0"
+   }
+  },
+  {
+   "id": "36-list",
+   "text": "Beyond political opposition, several critical aspects of this plan remain unconfirmed or disputed. Policy reports note that the government has yet to determine the exact number of senators or precise regional seat allocations.",
+   "src": "beinsure.com",
+   "vis": {
+    "type": "list",
+    "title": "Unconfirmed Details",
+    "items": [
+     {
+      "label": "Exact number of senators",
+      "at": "senators"
+     },
+     {
+      "label": "Regional seat allocations",
+      "at": "allocations"
+     },
+     {
+      "label": "Fixed parliamentary terms"
+     }
+    ],
+    "photo": "img-4.jpg",
+    "see": "Palace of Westminster",
+    "credit": "File photo: Rwendland, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "37-headline",
+   "text": "Officials have also not yet specified fixed parliamentary terms, the exact legislative powers of the Senate, or statutory procedures for resolving disagreements between the two houses.",
+   "src": "beinsure.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "POLICY GAPS",
+    "big": "Unresolved Mechanics | And Statutory Powers",
+    "sub": "Dispute procedures not yet finalized",
+    "subAt": "powers",
+    "photo": "img-5.jpg",
+    "see": "Palace of Westminster",
+    "credit": "File photo: photographic-leigh from ENGLAND, CC BY 2.0"
+   }
+  },
+  {
+   "id": "38-photo",
+   "text": "Broadcast reports from outlets such as 7NEWS Australia indicate that Buckingham Palace issued a rare statement questioning the proposal's practicalities and safeguards. The report noted that the Palace raised concerns about a potential constitutional crisis.",
+   "src": "the-independent.com, Washingtonpost.com",
+   "vis": {
+    "type": "photo",
+    "photo": "img-12.jpg",
+    "caption": "Buckingham Palace raises constitutional concerns",
+    "at": "Palace",
+    "see": "Buckingham Palace",
+    "credit": "File photo: Carlos Delgado, CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "39-headline",
+   "text": "Another key uncertainty is whether the legislation can actually pass through Parliament. Scrapping the upper chamber was not part of Labour's original election manifesto, meaning peers are under no traditional mandate to approve it.",
+   "src": "beinsure.com, ft.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "MANIFESTO DISPUTE",
+    "big": "Not In Original | Election Manifesto",
+    "sub": "Peers under no mandate to pass bill",
+    "subAt": "manifesto",
+    "photo": "clip-0.mp4",
+    "see": "House of Lords chamber",
+    "credit": "FILE FOOTAGE: UK Parliament, 2012, CC BY 3.0"
+   }
+  },
+  {
+   "id": "40-photo",
+   "text": "What happens next as this proposal moves into the legislative arena? The government intends to introduce formal bills during the current parliamentary term to establish the new upper body.",
+   "src": "ft.com, theguardian.com",
+   "vis": {
+    "type": "photo",
+    "photo": "img-6.jpg",
+    "caption": "Parliament prepares for legislative battle",
+    "see": "Palace of Westminster",
+    "credit": "File photo: Chris McAndrew, CC BY 3.0"
+   }
+  },
+  {
+   "id": "41-headline",
+   "text": "Government ministers will have to navigate intense parliamentary friction, potential gridlock, and delicate negotiations with Buckingham Palace over necessary constitutional safeguards.",
+   "src": "the-independent.com, Washingtonpost.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "NEXT STEPS",
+    "big": "Navigating Gridlock | And Palace Discussions",
+    "sub": "Ministers face tough constitutional talks",
+    "subAt": "Palace",
+    "photo": "img-13.jpg",
+    "see": "Buckingham Palace",
+    "credit": "File photo: Julian Herzog (Website), CC BY 4.0"
+   }
+  },
+  {
+   "id": "42-photo",
+   "text": "If enacted, the transition will dramatically alter how laws are reviewed in the United Kingdom, ending a 700-year tradition of life appointments in favor of proportional regional representation.",
+   "src": "ft.com, beinsure.com",
+   "vis": {
+    "type": "photo",
+    "photo": "img-7.jpg",
+    "caption": "700 years of tradition at stake",
+    "at": "tradition",
+    "see": "Palace of Westminster",
+    "credit": "File photo: Human Appeal staff member, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "43-photo",
+   "text": "This reform plan forces Britain to confront a fundamental question about its governance: can a centuries-old parliamentary system modernize without sacrificing stability and non-partisan scrutiny?",
+   "src": "ft.com, pbs.org",
+   "vis": {
+    "type": "photo",
+    "photo": "img-8.jpg",
+    "caption": "Debating constitutional reform",
+    "at": "Britain",
+    "see": "Palace of Westminster",
+    "credit": "File photo: Aoleus67, CC BY 4.0"
+   }
+  },
+  {
+   "id": "44-headline",
+   "text": "What do you think is the best way forward for Britain's upper house? Do you favor an elected Senate of Nations and Regions, or does an appointed body better protect legislative independence?",
+   "src": "the-independent.com, ft.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "FINAL DEBATE",
+    "big": "Elected Senate | Or Appointed Peers?",
+    "sub": "Weighing democratic reform against tradition",
+    "subAt": "Senate",
+    "photo": "clip-0.mp4",
+    "see": "House of Lords chamber",
+    "credit": "FILE FOOTAGE: UK Parliament, 2012, CC BY 3.0"
+   }
+  },
+  {
+   "id": "45-outro",
+   "text": "How should a modern democracy balance centuries of constitutional tradition against elected representation? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How should a democracy balance tradition against elected representation?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Rwendland, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Andy_Burnham,_2016_Labour_Party_Conference_2.jpg",
+   "title": "Andy Burnham, 2016 Labour Party Conference 2.jpg",
+   "q": "Andy Burnham"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: Diliff, CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Buckingham_Palace,_London_-_April_2009.jpg",
+   "title": "Buckingham Palace, London - April 2009.jpg",
+   "q": "Buckingham Palace"
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: ©House of Commons / Roger Harris, CC BY 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Official_portrait_of_Kemi_Badenoch_MP_crop_2,_2024.jpg",
+   "title": "Official portrait of Kemi Badenoch MP crop 2, 2024.jpg",
+   "q": "Kemi Badenoch"
+  },
+  {
+   "file": "img-3.jpg",
+   "credit": "File photo: UK Parliament, CC BY 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:House_of_Commons_Chamber_1.png",
+   "title": "House of Commons Chamber 1.png",
+   "q": "House of Commons chamber"
+  },
+  {
+   "file": "img-4.jpg",
+   "credit": "File photo: Rwendland, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Andy_Burnham,_2016_Labour_Party_Conference_1.jpg",
+   "title": "Andy Burnham, 2016 Labour Party Conference 1.jpg",
+   "q": "Andy Burnham"
+  },
+  {
+   "file": "img-5.jpg",
+   "credit": "File photo: photographic-leigh from ENGLAND, CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Andy_Burnham.jpg",
+   "title": "Andy Burnham.jpg",
+   "q": "Andy Burnham"
+  },
+  {
+   "file": "img-6.jpg",
+   "credit": "File photo: Chris McAndrew, CC BY 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Keir_Starmer_election_infobox.jpg",
+   "title": "Keir Starmer election infobox.jpg",
+   "q": "Keir Starmer"
+  },
+  {
+   "file": "img-7.jpg",
+   "credit": "File photo: Human Appeal staff member, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Mohamed_Ashmawey_%2B_Andy_Burnham_-_Human_Appeal_UK_winter_coat_collection.jpg",
+   "title": "Mohamed Ashmawey + Andy Burnham - Human Appeal UK winter coat collection.jpg",
+   "q": "Andy Burnham"
+  },
+  {
+   "file": "img-8.jpg",
+   "credit": "File photo: Aoleus67, CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Simon_Fell_in_House_of_Commons_chamber.jpg",
+   "title": "Simon Fell in House of Commons chamber.jpg",
+   "q": "House of Commons chamber"
+  },
+  {
+   "file": "img-9.jpg",
+   "credit": "File photo: Chris McAndrew, CC BY 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Official_portrait_of_Mrs_Kemi_Badenoch_crop_2.jpg",
+   "title": "Official portrait of Mrs Kemi Badenoch crop 2.jpg",
+   "q": "Kemi Badenoch"
+  },
+  {
+   "file": "img-10.jpg",
+   "credit": "File photo: ©House of Commons / Roger Harris, CC BY 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Official_portrait_of_Kemi_Badenoch_MP,_2024.jpg",
+   "title": "Official portrait of Kemi Badenoch MP, 2024.jpg",
+   "q": "Kemi Badenoch"
+  },
+  {
+   "file": "img-11.jpg",
+   "credit": "File photo: European Communities, CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Lord_Michael_Forsyth,_Baron_Forsyth_of_Drumlean.jpg",
+   "title": "Lord Michael Forsyth, Baron Forsyth of Drumlean.jpg",
+   "q": "Michael Forsyth"
+  },
+  {
+   "file": "img-12.jpg",
+   "credit": "File photo: Carlos Delgado, CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Guard_of_Buckingham_Palace_-_01.jpg",
+   "title": "Guard of Buckingham Palace - 01.jpg",
+   "q": "Buckingham Palace"
+  },
+  {
+   "file": "img-13.jpg",
+   "credit": "File photo: Julian Herzog (Website), CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Buckingham_Palace_London_Morning_2020_04.jpg",
+   "title": "Buckingham Palace London Morning 2020 04.jpg",
+   "q": "Buckingham Palace"
+  },
+  {
+   "file": "img-14.jpg",
+   "credit": "File photo: UK Prime Minister, CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Prime_Minister_Andy_Burnham_arrives_at_10_Downing_Street_(55406667976).jpg",
+   "title": "Prime Minister Andy Burnham arrives at 10 Downing Street (55406667976).jpg",
+   "q": "Andy Burnham Prime Minister"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: UK Parliament, 2012, CC BY 3.0",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:How_does_the_House_of_Lords_work-_Jump_Start.webm",
+   "title": "How does the House of Lords work- Jump Start.webm",
+   "q": "House of Lords chamber",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: UK Parliament, 2012, CC BY 3.0",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:How_does_the_House_of_Lords_work-_Jump_Start.webm",
+   "title": "How does the House of Lords work- Jump Start.webm",
+   "q": "House of Lords chamber",
+   "seg": 1
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "FILE FOOTAGE: UK Parliament, 2012, CC BY 3.0",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:How_does_the_House_of_Lords_work-_Jump_Start.webm",
+   "title": "How does the House of Lords work- Jump Start.webm",
+   "q": "House of Lords chamber",
+   "seg": 2
+  },
+  {
+   "file": "clip-3.mp4",
+   "credit": "FILE FOOTAGE: Conservatives, 2024, CC BY 3.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Kemi_Badenoch_arrives_at_Party_HQ_as_Party_Leader.webm",
+   "title": "Kemi Badenoch arrives at Party HQ as Party Leader.webm",
+   "q": "Kemi Badenoch",
+   "seg": 0
+  },
+  {
+   "file": "clip-4.mp4",
+   "credit": "FILE FOOTAGE: Conservatives, 2024, CC BY 3.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Kemi_Badenoch_arrives_at_Party_HQ_as_Party_Leader.webm",
+   "title": "Kemi Badenoch arrives at Party HQ as Party Leader.webm",
+   "q": "Kemi Badenoch",
+   "seg": 1
+  },
+  {
+   "file": "clip-5.mp4",
+   "credit": "FILE FOOTAGE: UK Parliament, 2012, CC BY 3.0",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:What_is_the_House_of_Lords-_Jump_Start.webm",
+   "title": "What is the House of Lords- Jump Start.webm",
+   "q": "House of Lords chamber",
+   "seg": 0
+  },
+  {
+   "file": "clip-6.mp4",
+   "credit": "FILE FOOTAGE: UK Parliament, 2012, CC BY 3.0",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:What_is_the_House_of_Lords-_Jump_Start.webm",
+   "title": "What is the House of Lords- Jump Start.webm",
+   "q": "House of Lords chamber",
+   "seg": 1
+  },
+  {
+   "file": "clip-7.mp4",
+   "credit": "FILE FOOTAGE: UK Parliament, 2012, CC BY 3.0",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:What_is_the_House_of_Lords-_Jump_Start.webm",
+   "title": "What is the House of Lords- Jump Start.webm",
+   "q": "House of Lords chamber",
+   "seg": 2
+  },
+  {
+   "file": "clip-8.mp4",
+   "credit": "FILE FOOTAGE: UK Parliament, 2012, CC BY 3.0",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:What_do_people_think_happens_in_the_House_of_Lords-.webm",
+   "title": "What do people think happens in the House of Lords-.webm",
+   "q": "House of Lords chamber",
+   "seg": 0
+  },
+  {
+   "file": "clip-9.mp4",
+   "credit": "FILE FOOTAGE: UK Parliament, 2012, CC BY 3.0",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:What_do_people_think_happens_in_the_House_of_Lords-.webm",
+   "title": "What do people think happens in the House of Lords-.webm",
+   "q": "House of Lords chamber",
+   "seg": 1
+  },
+  {
+   "file": "clip-10.mp4",
+   "credit": "FILE FOOTAGE: UK Parliament, 2012, CC BY 3.0",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:What_do_people_think_happens_in_the_House_of_Lords-.webm",
+   "title": "What do people think happens in the House of Lords-.webm",
+   "q": "House of Lords chamber",
+   "seg": 2
+  },
+  {
+   "file": "clip-11.mp4",
+   "credit": "FILE FOOTAGE: UK Parliament, 2013, CC BY 3.0",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Take_a_tour_of_the_House_of_Lords.webm",
+   "title": "Take a tour of the House of Lords.webm",
+   "q": "House of Lords chamber",
+   "seg": 0
+  },
+  {
+   "file": "clip-12.mp4",
+   "credit": "FILE FOOTAGE: UK Parliament, 2013, CC BY 3.0",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Take_a_tour_of_the_House_of_Lords.webm",
+   "title": "Take a tour of the House of Lords.webm",
+   "q": "House of Lords chamber",
+   "seg": 1
+  },
+  {
+   "file": "clip-13.mp4",
+   "credit": "FILE FOOTAGE: UK Parliament, 2013, CC BY 3.0",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Take_a_tour_of_the_House_of_Lords.webm",
+   "title": "Take a tour of the House of Lords.webm",
+   "q": "House of Lords chamber",
+   "seg": 2
+  },
+  {
+   "file": "clip-14.mp4",
+   "credit": "FILE FOOTAGE: Conservatives, 2024, CC BY 3.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:TAX_TAX_TAX_I_Keir_Starmer_Boiler_Room.webm",
+   "title": "TAX TAX TAX I Keir Starmer Boiler Room.webm",
+   "q": "Keir Starmer",
+   "seg": 0
+  },
+  {
+   "file": "clip-15.mp4",
+   "credit": "FILE FOOTAGE: Conservatives, 2024, CC BY 3.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:TAX_TAX_TAX_I_Keir_Starmer_Boiler_Room.webm",
+   "title": "TAX TAX TAX I Keir Starmer Boiler Room.webm",
+   "q": "Keir Starmer",
+   "seg": 1
+  },
+  {
+   "file": "clip-16.mp4",
+   "credit": "FILE FOOTAGE: Gzen92, 2011, CC BY-SA 4.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Buckingham_Palace_-_D%C3%A9fil%C3%A9_(Londres,_Angleterre)_(1).ogv",
+   "title": "Buckingham Palace - Défilé (Londres, Angleterre) (1).ogv",
+   "q": "Buckingham Palace",
+   "seg": 0
+  },
+  {
+   "file": "clip-17.mp4",
+   "credit": "FILE FOOTAGE: FASTILY, 2013, CC BY-SA 3.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Buckingham_Palace_1_2013-07-02.ogv",
+   "title": "Buckingham Palace 1 2013-07-02.ogv",
+   "q": "Buckingham Palace",
+   "seg": 0
+  },
+  {
+   "file": "clip-18.mp4",
+   "credit": "FILE FOOTAGE: UK Parliament, 2012, CC BY 3.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:What_do_people_know_about_members_of_the_House_of_Lords-.webm",
+   "title": "What do people know about members of the House of Lords-.webm",
+   "q": "House of Lords chamber",
+   "seg": 0
+  },
+  {
+   "file": "clip-19.mp4",
+   "credit": "FILE FOOTAGE: UK Parliament, 2012, CC BY 3.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:What_do_people_know_about_members_of_the_House_of_Lords-.webm",
+   "title": "What do people know about members of the House of Lords-.webm",
+   "q": "House of Lords chamber",
+   "seg": 1
+  },
+  {
+   "file": "clip-20.mp4",
+   "credit": "FILE FOOTAGE: UK Parliament, 2012, CC BY 3.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:What_do_people_know_about_members_of_the_House_of_Lords-.webm",
+   "title": "What do people know about members of the House of Lords-.webm",
+   "q": "House of Lords chamber",
+   "seg": 2
+  },
+  {
+   "file": "clip-21.mp4",
+   "credit": "FILE FOOTAGE: This video is a work by Wikipedia and Wikimedia Commons user, 2017, CC BY-SA 4.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Clock_Tower,_London,_21st_august_2017_10.00.webm",
+   "title": "Clock Tower, London, 21st august 2017 10.00.webm",
+   "q": "Big Ben clock tower",
+   "seg": 0
+  }
+ ],
+ "speed": 1.03
+}
