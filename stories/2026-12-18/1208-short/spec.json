@@ -1,0 +1,151 @@
+{
+ "id": "1208-short",
+ "flavor": "news",
+ "format": "short",
+ "style": "journalism",
+ "tone": "tragedy",
+ "comp": "studio",
+ "voice": "ms:en-US-BrianNeural",
+ "date": "Dec 18, 2026",
+ "region": "New Delhi",
+ "title": "Air India Crash Final Report Kept Sealed by Supreme Court #shorts",
+ "story": "What to Know About the Air India Plane Crash Investigation",
+ "sources": [
+  "gulfnews.com: https://gulfnews.com/world/asia/india/india-top-court-orders-report-on-air-india-crash-to-be-sealed-1.500784626",
+  "pressinsider.com: https://pressinsider.com/news/supreme-court-air-india-crash-report-sealed-cover/",
+  "channelnewsasia.com: https://www.channelnewsasia.com/asia/indias-top-court-asks-air-india-crash-report-submitted-privately-6719381"
+ ],
+ "image_queries": [
+  "Supreme Court of India New Delhi",
+  "Boeing 787-8 Dreamliner"
+ ],
+ "footage_queries": [
+  "Supreme Court of India New Delhi",
+  "Ahmedabad Gujarat crash site",
+  "Air India Boeing 787",
+  "New Delhi court hearing",
+  "Aircraft Accident Investigation Bureau India"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "India's Supreme Court ordered officials to submit the final report on the Air India Flight 171 crash in a sealed cover, Gulf News and Reuters report.",
+   "src": "Gulf News, Reuters",
+   "vis": {
+    "type": "headline",
+    "kicker": "AIR INDIA CRASH",
+    "big": "Sealed Report | Ordered by Court",
+    "sub": "Supreme Court intervenes in investigation",
+    "subAt": "Supreme",
+    "photo": "img-1.jpg",
+    "see": "Supreme Court of India New Delhi",
+    "credit": "File photo: Julian Herzog (Website), CC BY 4.0"
+   }
+  },
+  {
+   "id": "01-number",
+   "text": "The 2025 disaster killed 260 people, making it one of modern aviation's deadliest tragedies.",
+   "src": "Gulf News",
+   "vis": {
+    "type": "number",
+    "title": "Total fatalities",
+    "items": [
+     {
+      "value": "260",
+      "label": "people killed in disaster",
+      "at": "260"
+     }
+    ]
+   }
+  },
+  {
+   "id": "02-photo",
+   "text": "The court intervened after petitions from families and the captain's father, who raised concerns over premature leaks and unverified narratives.",
+   "src": "Reuters",
+   "vis": {
+    "type": "photo",
+    "photo": "img-0.jpg",
+    "caption": "Families seek answers",
+    "at": "petitions",
+    "see": "Boeing 787-8 Dreamliner",
+    "credit": "File photo: Julian Herzog (Website), CC BY 4.0"
+   }
+  },
+  {
+   "id": "03-quote",
+   "text": "Solicitor General Tushar Mehta told the court that investigators are close to finishing their work and assured that contents will not be leaked.",
+   "src": "Channel NewsAsia",
+   "vis": {
+    "type": "headline",
+    "big": "Solicitor General Tushar Mehta",
+    "sub": "",
+    "photo": "img-0.jpg",
+    "see": "Solicitor General Tushar Mehta",
+    "credit": "File photo: Julian Herzog (Website), CC BY 4.0"
+   },
+   "say": "Solicitor General Tu-shahr Mehta told the court that investigators are close to finishing their work and assured that contents will not be leaked."
+  },
+  {
+   "id": "04-headline",
+   "text": "A preliminary report showed fuel supply to both engines was cut off moments before impact, but the underlying cause remains unconfirmed.",
+   "src": "Gulf News",
+   "vis": {
+    "type": "headline",
+    "kicker": "INVESTIGATION",
+    "big": "Fuel Cutoff | Cause Unconfirmed",
+    "sub": "Preliminary report released previously",
+    "subAt": "preliminary",
+    "photo": "img-1.jpg",
+    "see": "Ahmedabad Gujarat India",
+    "credit": "File photo: Julian Herzog (Website), CC BY 4.0"
+   }
+  },
+  {
+   "id": "05-headline",
+   "text": "The Supreme Court scheduled the case for the second week of January 2027 to review the sealed findings.",
+   "src": "Reuters",
+   "vis": {
+    "type": "headline",
+    "kicker": "NEXT STEPS",
+    "big": "Court Review | January 2027",
+    "sub": "Hearing scheduled for next month",
+    "subAt": "January",
+    "photo": "img-0.jpg",
+    "see": "Supreme Court of India New Delhi",
+    "credit": "File photo: Julian Herzog (Website), CC BY 4.0"
+   }
+  },
+  {
+   "id": "06-outro",
+   "text": "How do we stop simple cockpit mistakes from costing hundreds of lives? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How do we stop simple cockpit mistakes from costing hundreds of lives?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Julian Herzog (Website), CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:ANA_Boeing_787-8_Dreamliner_JA814A_MUC_2015_02.jpg",
+   "title": "ANA Boeing 787-8 Dreamliner JA814A MUC 2015 02.jpg",
+   "q": "Boeing 787-8 Dreamliner"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: Julian Herzog (Website), CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:ANA_Boeing_787-8_Dreamliner_JA814A_MUC_2015_01.jpg",
+   "title": "ANA Boeing 787-8 Dreamliner JA814A MUC 2015 01.jpg",
+   "q": "Boeing 787-8 Dreamliner"
+  }
+ ],
+ "clips": [],
+ "ms_voice": "en-US-BrianNeural",
+ "ms_rate": "+12%",
+ "ms_pitch": "+5Hz",
+ "ms_volume": "+8%",
+ "ms_punch": "soft"
+}
