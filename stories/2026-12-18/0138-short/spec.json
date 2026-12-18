@@ -1,0 +1,154 @@
+{
+ "id": "0138-short",
+ "flavor": "news",
+ "format": "short",
+ "style": "journalism",
+ "tone": "serious",
+ "comp": "studio",
+ "voice": "af_heart",
+ "date": "Dec 18, 2026",
+ "region": "Brussels",
+ "title": "EU Fines TikTok Record $2 Billion Over Addictive Designs #shorts",
+ "story": "TikTok fined record $2 billion by EU over harmful addictive designs",
+ "sources": [
+  "theguardian.com: https://www.theguardian.com/technology/2026/dec/17/tiktok-record-eu-fine-impact-app-social-media-european-commission",
+  "thebusinessjournal.com: https://thebusinessjournal.com/tiktok-eu-fine-addictive-design/",
+  "euronext.com: https://live.euronext.com/en/financial-news/tiktok-fined-record-2-billion-eu-over-harmful-addictive-designs",
+  "cnn.com: https://www.cnn.com/2026/12/17/business/european-commission-fines-tiktok-intl",
+  "bworldonline.com: https://bworldonline.com/technology/2026/12/18/802169/tiktok-fined-record-2-billion-by-eu-over-harmful-addictive-designs/"
+ ],
+ "image_queries": [
+  "European Commission building Brussels",
+  "TikTok logo app"
+ ],
+ "footage_queries": [
+  "European Commission building",
+  "European Union flag Brussels",
+  "TikTok office building",
+  "TikTok app interface smartphone",
+  "European Parliament building",
+  "Brussels EU headquarters"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "The European Commission has fined TikTok a record one point nine one billion euros over addictive design features, with outlets citing about two billion dollars.",
+   "src": "Reuters, Associated Press",
+   "vis": {
+    "type": "headline",
+    "kicker": "RECORD FINE",
+    "big": "EU Fines TikTok | $2 Billion",
+    "sub": "Digital Services Act breach",
+    "subAt": "Digital",
+    "photo": "img-0.jpg",
+    "see": "European Commission building Brussels",
+    "credit": "File photo: Guilhem Vellut from Annecy, France, CC BY 2.0"
+   }
+  },
+  {
+   "id": "01-list",
+   "text": "Regulators say features like infinite scrolling and autoplay lead to compulsive use, harming minors and vulnerable adults.",
+   "src": "The Guardian, CNN",
+   "vis": {
+    "type": "list",
+    "title": "Banned Features",
+    "items": [
+     {
+      "label": "Infinite scrolling",
+      "at": "infinite"
+     },
+     {
+      "label": "Autoplay videos",
+      "at": "autoplay"
+     },
+     {
+      "label": "Nighttime use for minors",
+      "at": "minors"
+     }
+    ]
+   }
+  },
+  {
+   "id": "02-number",
+   "text": "Commission data shows fifteen percent of minor users spend more than four hours a day on the platform.",
+   "src": "The Guardian, Associated Press",
+   "vis": {
+    "type": "number",
+    "title": "Minor Usage Data",
+    "items": [
+     {
+      "value": "15%",
+      "label": "Spend over 4 hours daily",
+      "at": "fifteen"
+     }
+    ]
+   }
+  },
+  {
+   "id": "03-quote",
+   "text": "EU tech chief Henna Virkkunen stated that the app functions like a slot machine that even minors can access.",
+   "src": "The Guardian, BusinessWorld Online",
+   "vis": {
+    "type": "quote",
+    "quote": "The app functions like a slot machine, that even minors can access...",
+    "who": "Henna Virkkunen, EU Commissioner",
+    "at": "Virkkunen"
+   },
+   "say": "EU tech chief Henna Vurkuh-nen stated that the app functions like a slot machine that even minors can access."
+  },
+  {
+   "id": "04-versus",
+   "text": "TikTok stated they put forward meaningful proposals, but regulators chose to issue a decision based on political reasons.",
+   "src": "Associated Press",
+   "vis": {
+    "type": "versus",
+    "left": {
+     "label": "EU",
+     "value": "Addictive design harms users",
+     "at": "regulators"
+    },
+    "right": {
+     "label": "TikTok",
+     "value": "Political decision",
+     "at": "decision"
+    }
+   }
+  },
+  {
+   "id": "05-headline",
+   "text": "TikTok must submit a compliance plan by May or face daily penalty fines, and plans to file a formal appeal.",
+   "src": "Reuters, Associated Press",
+   "vis": {
+    "type": "headline",
+    "kicker": "NEXT STEPS",
+    "big": "TikTok Plans Appeal | Compliance by May",
+    "sub": "Facing daily turnover fines",
+    "subAt": "compliance",
+    "photo": "img-0.jpg",
+    "see": "TikTok logo app",
+    "credit": "File photo: Guilhem Vellut from Annecy, France, CC BY 2.0"
+   }
+  },
+  {
+   "id": "06-outro",
+   "text": "Should social media apps ban infinite scrolling for everyone? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "Should apps ban infinite scrolling?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Guilhem Vellut from Annecy, France, CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:European_Commission_building_@_Brussels_(8177616130).jpg",
+   "title": "European Commission building @ Brussels (8177616130).jpg",
+   "q": "European Commission building Brussels"
+  }
+ ],
+ "clips": [],
+ "speed": 1.03
+}
