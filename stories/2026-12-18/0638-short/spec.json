@@ -1,0 +1,187 @@
+{
+ "id": "0638-short",
+ "flavor": "mystery",
+ "format": "short",
+ "style": "collage",
+ "tone": "science",
+ "comp": "studio",
+ "voice": "af_heart",
+ "date": "Dec 18, 2026",
+ "region": "global",
+ "title": "Astronomers Discover Most Pristine Galaxy UMP-DLA-1 #shorts",
+ "story": "We’ve Never Seen a Galaxy as Chemically “Pristine” as This One Before",
+ "sources": [
+  "noirlab.edu: https://noirlab.edu/public/news/noirlab2632/",
+  "popsci.com: https://www.popsci.com/science/new-pristine-galaxy-big-bang/",
+  "sci.news: https://www.sci.news/astronomy/most-chemically-pristine-galaxy-15269.html",
+  "sciencealert.com: https://www.sciencealert.com/jwst-discovers-a-strange-time-capsule-galaxy-almost-untouched-by-the-evolution-of-the-universe",
+  "nautil.us: https://nautil.us/weve-never-seen-a-galaxy-as-chemically-pristine-as-this-one-before-1287703",
+  "natureasia.com: https://www.natureasia.com/en/info/press-releases/detail/9503"
+ ],
+ "image_queries": [
+  "Gemini South telescope",
+  "Deep space galaxy"
+ ],
+ "footage_queries": [
+  "Gemini Observatory Chile",
+  "Chile telescope dome",
+  "night sky stars",
+  "universe evolution",
+  "galaxy formation simulation",
+  "space telescope view",
+  "astronomy research lab",
+  "cosmic background",
+  "distant quasar",
+  "telescope control room"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "Astronomers found a galaxy made almost entirely of the universe's original hydrogen and helium.",
+   "src": "Popular Science",
+   "vis": {
+    "type": "headline",
+    "kicker": "PRISTINE GALAXY",
+    "big": "Oldest Elements | Found in Space",
+    "sub": "Discovered by astronomers",
+    "subAt": "astronomers",
+    "see": "Gemini South telescope"
+   }
+  },
+  {
+   "id": "01-number",
+   "text": "Named UMP-DLA-1, it is more than 12 billion light-years away and dates back 1.1 billion years after the Big Bang.",
+   "src": "Nature",
+   "vis": {
+    "type": "number",
+    "title": "Cosmic Distance",
+    "items": [
+     {
+      "value": "1.1 billion years",
+      "label": "Universe age",
+      "at": "billion"
+     }
+    ],
+    "bg": "clip-1.mp4",
+    "credit": "FILE FOOTAGE: APOD Videos, 2023, CC BY 3.0"
+   }
+  },
+  {
+   "id": "02-number",
+   "text": "Popular Science says carbon atoms here are 11,000 times rarer than in our Solar System.",
+   "src": "Popular Science",
+   "vis": {
+    "type": "number",
+    "title": "Carbon Rarity",
+    "items": [
+     {
+      "value": "11,000 times",
+      "label": "Rarer carbon",
+      "at": "11,000"
+     }
+    ],
+    "bg": "clip-2.mp4",
+    "credit": "FILE FOOTAGE: APOD Videos, 2023, CC BY 3.0"
+   }
+  },
+  {
+   "id": "03-quote",
+   "text": "Dr. Martin Still says this offers a clear view of the universe before elements for planets and life formed.",
+   "src": "NOIRLab",
+   "vis": {
+    "type": "quote",
+    "quote": "one of the clearest views yet of the Universe",
+    "who": "Dr. Martin Still, NSF Program Director",
+    "bg": "clip-1.mp4",
+    "credit": "FILE FOOTAGE: APOD Videos, 2023, CC BY 3.0"
+   }
+  },
+  {
+   "id": "04-photo",
+   "text": "Researchers confirmed the galaxy holds fewer than 10,000 stars and was detected using the Gemini South telescope in Chile.",
+   "src": "sci.news",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-0.mp4",
+    "caption": "Gemini South Telescope",
+    "at": "Chile",
+    "see": "Gemini South telescope",
+    "credit": "FILE FOOTAGE: APOD Videos, 2023, CC BY 3.0"
+   }
+  },
+  {
+   "id": "05-outro",
+   "text": "What does finding this ancient galaxy change about how we understand early star formation? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "What does finding this ancient galaxy change?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: APOD Videos, 2023, CC BY 3.0",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Simulation_%E2%80%93_A_Disk_Galaxy_Forms.webm",
+   "title": "Simulation – A Disk Galaxy Forms.webm",
+   "q": "galaxy formation simulation",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: APOD Videos, 2023, CC BY 3.0",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Simulation_%E2%80%93_A_Disk_Galaxy_Forms.webm",
+   "title": "Simulation – A Disk Galaxy Forms.webm",
+   "q": "galaxy formation simulation",
+   "seg": 1
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "FILE FOOTAGE: APOD Videos, 2023, CC BY 3.0",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Simulation_%E2%80%93_A_Disk_Galaxy_Forms.webm",
+   "title": "Simulation – A Disk Galaxy Forms.webm",
+   "q": "galaxy formation simulation",
+   "seg": 2
+  },
+  {
+   "file": "clip-3.mp4",
+   "credit": "FILE FOOTAGE: NASA's Scientific Visualization Studio - “Fire,” by Frederic, 5 Ma, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Introducing_NASA%27s_Roman_Space_Telescope_(SVS14969_Roman_Short_Overview_Good).webm",
+   "title": "Introducing NASA's Roman Space Telescope (SVS14969 Roman Short Overview Good).webm",
+   "q": "space telescope view",
+   "seg": 0
+  },
+  {
+   "file": "clip-4.mp4",
+   "credit": "FILE FOOTAGE: NASA's Scientific Visualization Studio - “Fire,” by Frederic, 5 Ma, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Introducing_NASA%27s_Roman_Space_Telescope_(SVS14969_Roman_Short_Overview_Good).webm",
+   "title": "Introducing NASA's Roman Space Telescope (SVS14969 Roman Short Overview Good).webm",
+   "q": "space telescope view",
+   "seg": 1
+  },
+  {
+   "file": "clip-5.mp4",
+   "credit": "FILE FOOTAGE: NASA's Scientific Visualization Studio - “Fire,” by Frederic, 5 Ma, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Introducing_NASA%27s_Roman_Space_Telescope_(SVS14969_Roman_Short_Overview_Good).webm",
+   "title": "Introducing NASA's Roman Space Telescope (SVS14969 Roman Short Overview Good).webm",
+   "q": "space telescope view",
+   "seg": 2
+  }
+ ],
+ "speed": 1.03
+}
