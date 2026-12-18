@@ -1,0 +1,142 @@
+{
+ "id": "1508-short",
+ "flavor": "news",
+ "format": "short",
+ "style": "journalism",
+ "tone": "conflict",
+ "comp": "studio",
+ "voice": "af_heart",
+ "date": "Dec 18, 2026",
+ "region": "London",
+ "title": "UK Prime Minister Proposes Abolishing House of Lords #shorts",
+ "story": "Britain's prime minister proposes abolishing the unelected House of Lords",
+ "sources": [
+  "thehill.com: https://thehill.com/video-clips/british-prime-minister-andy-burnham-to-abolish-700-year-old-house-of-lords-agcvq8rnwdq/mlite/",
+  "wuwm.com: https://www.wuwm.com/world/2026-12-18/britains-prime-minister-proposes-abolishing-the-unelected-house-of-lords",
+  "pbs.org: https://www.pbs.org/newshour/world/andy-burnham-says-uk-will-abolish-parliaments-unelected-house-of-lords-before-2030",
+  "ft.com: https://www.ft.com/content/be1c01b7-f3ee-4900-a9ae-eda9f933087c?syn-25a6b1a6=1",
+  "aljazeera.com: https://www.aljazeera.com/news/2026/12/18/uk-plans-to-abolish-700-year-old-house-of-lords-what-happens-next",
+  "theguardian.com: https://www.theguardian.com/politics/live/2026/dec/18/andy-burnham-house-of-lords-reform-king-charles-buckingham-palace-10-year-plan-latest-news-updates"
+ ],
+ "image_queries": [
+  "UK Parliament London",
+  "Andy Burnham"
+ ],
+ "footage_queries": [
+  "UK Parliament London",
+  "House of Lords London",
+  "House of Commons London",
+  "Palace of Westminster",
+  "Andy Burnham"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "Britain's prime minister has proposed abolishing the unelected House of Lords after 700 years.",
+   "src": "ft.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "BRITISH PARLIAMENT",
+    "big": "Abolishing The | House Of Lords",
+    "sub": "700-year-old tradition",
+    "subAt": "tradition",
+    "photo": "img-0.jpg",
+    "see": "Palace of Westminster",
+    "credit": "File photo: Kwh1050, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "01-photo",
+   "text": "Prime Minister Andy Burnham unveiled the 10-year plan titled Hope for Britain in Parliament on Thursday.",
+   "src": "aljazeera.com",
+   "vis": {
+    "type": "photo",
+    "photo": "img-0.jpg",
+    "caption": "Prime Minister Andy Burnham",
+    "at": "Burnham",
+    "see": "Andy Burnham",
+    "credit": "File photo: Kwh1050, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "02-number",
+   "text": "The plan replaces the nearly 800 member upper chamber with an elected body called the Senate of Nations and Regions.",
+   "src": "ft.com",
+   "vis": {
+    "type": "number",
+    "title": "Current Size",
+    "items": [
+     {
+      "value": "800",
+      "label": "sitting members",
+      "at": "800"
+     }
+    ]
+   }
+  },
+  {
+   "id": "03-quote",
+   "text": "Burnham stated that Britain cannot be a museum state and wants every single vote cast to count toward Parliament.",
+   "src": "theguardian.com, pbs.org",
+   "vis": {
+    "type": "headline",
+    "big": "Andy Burnham, Prime Minister",
+    "sub": "",
+    "photo": "img-0.jpg",
+    "see": "Andy Burnham",
+    "credit": "File photo: Kwh1050, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "04-headline",
+   "text": "Critics and institutions like Buckingham Palace have raised questions regarding practicalities and potential constitutional friction.",
+   "src": "7NEWS",
+   "vis": {
+    "type": "headline",
+    "kicker": "CONSTITUTIONAL FRICTION",
+    "big": "Questions Raised | By Critics",
+    "sub": "Exact mechanics unconfirmed",
+    "subAt": "unconfirmed",
+    "photo": "img-0.jpg",
+    "see": "Buckingham Palace",
+    "credit": "File photo: Kwh1050, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "05-headline",
+   "text": "Legislation must be approved by both chambers of Parliament, with the transition aligned to the next general election cycle by 2030.",
+   "src": "ft.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "NEXT STEPS",
+    "big": "Transition Mapped | By 2030",
+    "sub": "Requires parliamentary approval",
+    "subAt": "approval",
+    "photo": "img-0.jpg",
+    "see": "UK Parliament London",
+    "credit": "File photo: Kwh1050, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "06-outro",
+   "text": "How will replacing an unelected chamber change British politics? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How will replacing an unelected chamber change British politics?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Kwh1050, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Churchill_Statue,_Parliament_Sq._London_UK_with_BLM_poster.jpg",
+   "title": "Churchill Statue, Parliament Sq. London UK with BLM poster.jpg",
+   "q": "UK Parliament London"
+  }
+ ],
+ "clips": [],
+ "speed": 1.03
+}
