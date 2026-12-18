@@ -1,0 +1,146 @@
+{
+ "id": "0608-short",
+ "flavor": "news",
+ "format": "short",
+ "style": "editorial",
+ "tone": "tragedy",
+ "comp": "studio",
+ "voice": "ms:en-US-BrianNeural",
+ "date": "Dec 18, 2026",
+ "region": "Australia",
+ "title": "Australia Inquiry Clears Intelligence Over Bondi Attack #shorts",
+ "story": "Inquiry Doesn't Blame Attack at Bondi on Intelligence Failures",
+ "sources": [
+  "hjnews.com: https://www.hjnews.com/news/national/australian-inquiry-on-antisemitism-finds-no-intelligence-failures-before-bondi-hanukkah-shooting/article_82e98363-4282-5e03-9cd3-1ed0d139abc8.html",
+  "royalcommission.gov.au: https://asc.royalcommission.gov.au/publications/interim-report",
+  "pbs.org: https://www.pbs.org/newshour/world/australian-antisemitism-inquiry-finds-no-intelligence-failures-before-bondi-beach-shooting",
+  "al-monitor.com: https://www.al-monitor.com/originals/2026/12/australias-bondi-inquiry-says-attack-may-not-have-been-preventable",
+  "japantimes.co.jp: https://www.japantimes.co.jp/news/2026/12/18/world/crime-legal/bondi-attacks-inquiry/",
+  "theguardian.com: https://www.theguardian.com/australia-news/2026/dec/18/royal-commission-report-bondi-antisemitism-ntwnfb"
+ ],
+ "image_queries": [
+  "Bondi Beach Sydney",
+  "Virginia Bell"
+ ],
+ "footage_queries": [
+  "Bondi Beach Sydney",
+  "Sydney police",
+  "Australian Federal Police",
+  "Canberra parliament",
+  "ASIO headquarters",
+  "New South Wales Police",
+  "Bondi beach memorial",
+  "Sydney street",
+  "Australia flag",
+  "Australian courthouse"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "Australia's Royal Commission on Antisemitism and Social Cohesion inquiry concluded that there was no intelligence failure by national security or law enforcement agencies that could have prevented the attack, according to the Royal Commission report.",
+   "src": "royal_commission",
+   "vis": {
+    "type": "headline",
+    "kicker": "BONDI INQUIRY",
+    "big": "No Intelligence Failure | To Stop Attack",
+    "sub": "Report published in Canberra",
+    "subAt": "report",
+    "photo": "img-0.jpg",
+    "see": "Bondi Beach Sydney",
+    "credit": "File photo: Dietmar Rabich, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "01-quote",
+   "text": "Former Justice Virginia Bell stated there is no reasonable basis to claim extra resources would have prevented it.",
+   "src": "al-monitor.com",
+   "vis": {
+    "type": "quote",
+    "quote": "I am satisfied that there is no reasonable basis for finding that the Bondi attack might have been prevented",
+    "who": "Virginia Bell, Commissioner",
+    "at": "Bell"
+   }
+  },
+  {
+   "id": "02-number",
+   "text": "Associated Press, Reuters, and The Guardian report the final royal commission report spans over 1,000 pages and issues 74 recommendations.",
+   "src": "Associated Press, Reuters, The Guardian",
+   "vis": {
+    "type": "number",
+    "title": "Report Metrics",
+    "items": [
+     {
+      "value": "1,000+",
+      "label": "pages in report",
+      "at": "1,000"
+     },
+     {
+      "value": "74",
+      "label": "recommendations",
+      "at": "74"
+     }
+    ]
+   }
+  },
+  {
+   "id": "03-headline",
+   "text": "However, the inquiry criticized the process that allowed one of the gunmen to acquire a firearm license.",
+   "src": "theguardian.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "FIREARM LICENSE",
+    "big": "Process Called | Flawed By Report",
+    "sub": "Acquisition investigated",
+    "subAt": "gunmen",
+    "photo": "img-1.jpg",
+    "see": "Sydney police",
+    "credit": "File photo: Dietmar Rabich, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "04-photo",
+   "text": "Prime Minister Anthony Albanese stated his government supports all recommendations in principle. What do you think? Tell us in the comments. Follow for news every hour.",
+   "src": "theguardian.com",
+   "vis": {
+    "type": "outro",
+    "photo": "img-2.jpg",
+    "caption": "Prime Minister Anthony Albanese",
+    "at": "Albanese",
+    "see": "Anthony Albanese",
+    "q": "What do you think?",
+    "cta": "Follow for news every hour",
+    "credit": "File photo: Edwin Bower Hesser, Public domain"
+   },
+   "say": "Prime Minister Anthony Al-buh-neezy stated his government supports all recommendations in principle. What do you think? Tell us in the comments. Follow for news every hour."
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Dietmar Rabich, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Sydney_(AU),_Bondi_Beach_--_2019_--_2354.jpg",
+   "title": "Sydney (AU), Bondi Beach -- 2019 -- 2354.jpg",
+   "q": "Bondi Beach Sydney"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: Dietmar Rabich, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Sydney_(AU),_Bondi_Beach_--_2019_--_2349.jpg",
+   "title": "Sydney (AU), Bondi Beach -- 2019 -- 2349.jpg",
+   "q": "Bondi Beach Sydney"
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: Edwin Bower Hesser, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Virginia_Bell,_ca._1920.jpg",
+   "title": "Virginia Bell, ca. 1920.jpg",
+   "q": "Virginia Bell"
+  }
+ ],
+ "clips": [],
+ "ms_voice": "en-US-BrianNeural",
+ "ms_rate": "+12%",
+ "ms_pitch": "+5Hz",
+ "ms_volume": "+8%",
+ "ms_punch": "soft"
+}
