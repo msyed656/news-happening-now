@@ -1,0 +1,209 @@
+{
+ "id": "1308-short",
+ "flavor": "care",
+ "format": "short",
+ "style": "editorial",
+ "tone": "conflict",
+ "comp": "studio",
+ "voice": "ms:en-US-BrianNeural",
+ "date": "Dec 18, 2026",
+ "region": "Strait of Hormuz",
+ "title": "Four Tankers Hit Near Hormuz As IRGC Tightens Control #shorts",
+ "story": "At least six tankers hit near Hormuz as IRGC announces tighter control",
+ "sources": [
+  "azernews.az: https://www.azernews.az/region/269465.html",
+  "rt-english.com: https://rt-english.com/news/650258-iran-tankers-fire-hormuz/",
+  "bignewsnetwork.com: https://www.bignewsnetwork.com/news/279508161/4-violating-oil-tankers-explode-in-hormuz-strait-says-iran-irgc",
+  "iranintl.com: https://www.iranintl.com/en/202612144952",
+  "timesnownews.com: https://www.timesnownews.com/world/middle-east/iran-tankers-hit-naval-mines-strait-of-hormuz-us-iran-war-irgc-article-156668915"
+ ],
+ "image_queries": [
+  "Strait of Hormuz tanker",
+  "Iranian naval vessel"
+ ],
+ "footage_queries": [
+  "Strait of Hormuz tanker",
+  "Iran oil tanker",
+  "Persian Gulf cargo ship",
+  "Iranian naval vessel",
+  "Strait of Hormuz water",
+  "Iran oil export",
+  "Middle East oil tanker",
+  "Persian Gulf waters",
+  "Iran military ship",
+  "Strait of Hormuz shipping lane"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "Four oil tankers struck sea mines and exploded in a single afternoon near the Strait of Hormuz, according to the IRGC and RT World News.",
+   "src": "AzerNews; RT World News",
+   "vis": {
+    "type": "headline",
+    "kicker": "TANKER EXPLOSIONS",
+    "big": "Four Tankers Hit | By Sea Mines",
+    "sub": "Strait of Hormuz incident",
+    "subAt": "Strait",
+    "photo": "clip-0.mp4",
+    "see": "Strait of Hormuz",
+    "credit": "Footage: U.S. Central Command Public Affairs, 2026, Public domain (US government, DVIDS)"
+   },
+   "say": "Four oil tankers struck sea mines and exploded in a single afternoon near the Strait of Hor-mooz, according to the IRGC and RT World News."
+  },
+  {
+   "id": "01-photo",
+   "text": "The Islamic Revolutionary Guard Corps stated that vessels conducting ship to ship transfers and using unauthorized routes hit the mines.",
+   "src": "azernews.az; rt-english.com",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-4.mp4",
+    "caption": "IRGC reports unauthorized routes",
+    "at": "routes",
+    "see": "Islamic Revolutionary Guard Corps",
+    "credit": "FILE FOOTAGE: U.S. Central Command Public Affairs, 2026, Public domain (US government, DVIDS)"
+   }
+  },
+  {
+   "id": "02-headline",
+   "text": "Independent naval verification of the exact vessel damages and mine locations has not yet been confirmed.",
+   "src": "azernews.az; rt-english.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "NOT CONFIRMED",
+    "big": "Independent Verify | Pending Now",
+    "sub": "Exact damages unverified",
+    "subAt": "damages",
+    "photo": "clip-6.mp4",
+    "see": "Oil tanker ship",
+    "credit": "FILE FOOTAGE: U.S. Naval Forces Central Command / U.S. 5th Fleet, 2020, Public domain (US government, DVIDS)"
+   }
+  },
+  {
+   "id": "03-number",
+   "text": "Roughly 20 percent of global oil supplies pass through this strategic maritime passage.",
+   "src": "azernews.az; rt-english.com",
+   "vis": {
+    "type": "number",
+    "title": "Global Oil Supply",
+    "items": [
+     {
+      "value": "20%",
+      "label": "global oil supplies",
+      "at": "percent"
+     }
+    ],
+    "bg": "clip-0.mp4",
+    "credit": "Footage: U.S. Central Command Public Affairs, 2026, Public domain (US government, DVIDS)"
+   }
+  },
+  {
+   "id": "04-photo",
+   "text": "The IRGC warned that vessels involved in illegal oil transport will face more intensive intelligence monitoring and tighter controls.",
+   "src": "azernews.az",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-5.mp4",
+    "caption": "Tighter control mechanisms announced",
+    "at": "controls",
+    "see": "Port of Khasab",
+    "credit": "FILE FOOTAGE: U.S. Naval Forces Central Command / U.S. 5th Fleet, 2021, Public domain (US government, DVIDS)"
+   }
+  },
+  {
+   "id": "05-outro",
+   "text": "How do shipping companies secure routes here? Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How do shipping companies secure routes here?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Calistemon, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Oil_%26_Chemical_Tanker_Jo_Kari_and_Crude_Oil_Tanker_SFL_Lion_at_BP_Oil_Refinery_Jetty,_Kwinana_and_General_Cargo_Ship_Danzigergracht_at_Kwinana_Bulk_Jetty,_October_2022.jpg",
+   "title": "Oil & Chemical Tanker Jo Kari and Crude Oil Tanker SFL Lion at BP Oil Refinery Jetty, Kwinana and General Cargo Ship Danzigergracht at Kwinana Bulk Jetty, October 2022.jpg",
+   "q": "Oil tanker ship"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "Footage: U.S. Central Command Public Affairs, 2026, Public domain (US government, DVIDS)",
+   "old": false,
+   "rel": true,
+   "page": "https://www.dvidshub.net/video/1031804/centcom-forces-destroy-2nd-irgc-mine-laying-sea-drone",
+   "title": "CENTCOM Forces Destroy 2nd IRGC Mine-laying Sea Drone",
+   "q": "Strait of Hormuz",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: Crowley Maritime, 2018, CC BY 3.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Time_Lapse_Video-_Construction_of_the_LNG-Ready_Tanker_MT_Ohio_at_Philly_Shipyard.webm",
+   "title": "Time Lapse Video- Construction of the LNG-Ready Tanker MT Ohio at Philly Shipyard.webm",
+   "q": "Oil tanker ship",
+   "seg": 0
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "FILE FOOTAGE: Crowley Maritime, 2018, CC BY 3.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Time_Lapse_Video-_Construction_of_the_LNG-Ready_Tanker_MT_Ohio_at_Philly_Shipyard.webm",
+   "title": "Time Lapse Video- Construction of the LNG-Ready Tanker MT Ohio at Philly Shipyard.webm",
+   "q": "Oil tanker ship",
+   "seg": 1
+  },
+  {
+   "file": "clip-3.mp4",
+   "credit": "FILE FOOTAGE: Crowley Maritime, 2018, CC BY 3.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Time_Lapse_Video-_Construction_of_the_LNG-Ready_Tanker_MT_Ohio_at_Philly_Shipyard.webm",
+   "title": "Time Lapse Video- Construction of the LNG-Ready Tanker MT Ohio at Philly Shipyard.webm",
+   "q": "Oil tanker ship",
+   "seg": 2
+  },
+  {
+   "file": "clip-4.mp4",
+   "credit": "FILE FOOTAGE: U.S. Central Command Public Affairs, 2026, Public domain (US government, DVIDS)",
+   "old": true,
+   "rel": true,
+   "page": "https://www.dvidshub.net/video/1014825/us-forces-disable-non-compliant-vessel-arabian-gulf",
+   "title": "U.S. Forces Disable Non-Compliant Vessel in Arabian Gulf",
+   "q": "Iran oil tanker",
+   "seg": 0
+  },
+  {
+   "file": "clip-5.mp4",
+   "credit": "FILE FOOTAGE: U.S. Naval Forces Central Command / U.S. 5th Fleet, 2021, Public domain (US government, DVIDS)",
+   "old": true,
+   "rel": true,
+   "page": "https://www.dvidshub.net/video/794302/unsafe-and-unprofessional-interaction-with-irgcn-fiac-strait-hormuz",
+   "title": "Unsafe and Unprofessional Interaction with IRGCN FIAC in Strait of Hormuz",
+   "q": "Iranian naval vessel",
+   "seg": 0
+  },
+  {
+   "file": "clip-6.mp4",
+   "credit": "FILE FOOTAGE: U.S. Naval Forces Central Command / U.S. 5th Fleet, 2020, Public domain (US government, DVIDS)",
+   "old": true,
+   "rel": true,
+   "page": "https://www.dvidshub.net/video/747671/irgcn-vessels-conduct-unsafe-unprofessional-interaction-with-us-naval-forces-arabian-gulf",
+   "title": "IRGCN Vessels Conduct Unsafe, Unprofessional Interaction with U.S. Naval Forces in Arabian Gulf",
+   "q": "Iranian naval vessel",
+   "seg": 0
+  }
+ ],
+ "ms_voice": "en-US-BrianNeural",
+ "ms_rate": "+12%",
+ "ms_pitch": "+5Hz",
+ "ms_volume": "+8%",
+ "ms_punch": "soft"
+}
