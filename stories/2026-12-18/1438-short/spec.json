@@ -1,0 +1,137 @@
+{
+ "id": "1438-short",
+ "flavor": "care",
+ "format": "short",
+ "style": "editorial",
+ "tone": "tragedy",
+ "comp": "studio",
+ "voice": "ms:en-US-BrianNeural",
+ "date": "Dec 18, 2026",
+ "region": "New York City",
+ "title": "Luigi Mangione Federal Sentencing: Feds Seek Life For CEO Killing #shorts",
+ "story": "Luigi Mangione sentencing live updates: Feds seek life for UnitedHealthcare CEO killing",
+ "sources": [
+  "fox5ny.com: https://www.fox5ny.com/news/luigi-mangione-federal-sentencing-unitedhealthcare-ceo-brian-thompson-death",
+  "clarin.com: https://www.clarin.com/us-news/luigi-mangione-faces-sentencing-today-in-unitedhealthcare-ceo-killing-possible-penalties-charges-and-why-the-death-penalty-is-off-the-table_0_Jkr6k2xkQC.html",
+  "cbsnews.com: https://www.cbsnews.com/news/luigi-mangione-life-sentence-trial-united-healthcare/",
+  "newscord.org: https://newscord.org/article/federal-prosecutors-seek-life-for-luigi-mangione-ahead-of-sentencing--Story_20261218_LuigiMangionetobesen78fbbd1c",
+  "houstonchronicle.com: https://www.houstonchronicle.com/business/article/luigi-mangione-set-to-be-sentenced-on-federal-22587229.php",
+  "pbs.org: https://www.pbs.org/newshour/nation/prosecutors-seek-life-sentence-for-luigi-mangione-liken-healthcare-ceo-killing-to-terrorism"
+ ],
+ "image_queries": [
+  "Manhattan federal courthouse",
+  "UnitedHealthcare building New York"
+ ],
+ "footage_queries": [
+  "Manhattan federal court",
+  "New York City courtroom",
+  "Altoona Pennsylvania",
+  "UnitedHealthcare investor conference",
+  "New York police department"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "Federal prosecutors compare his actions to an act of terrorism when he killed UnitedHealthcare CEO Brian Thompson.",
+   "src": "cbsnews.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "SENTENCING UPDATE",
+    "big": "Feds Seek Life | For CEO Killing",
+    "sub": "Luigi Mangione federal case",
+    "subAt": "Mangione",
+    "see": "Manhattan federal courthouse"
+   }
+  },
+  {
+   "id": "01-photo",
+   "text": "Mangione is scheduled to be sentenced in a Manhattan federal courtroom on Friday, December 18, 2026, after pleading guilty to federal stalking charges.",
+   "src": "fox5ny.com",
+   "vis": {
+    "type": "photo",
+    "caption": "Manhattan federal courtroom",
+    "at": "Manhattan",
+    "see": "Manhattan federal courthouse"
+   },
+   "say": "Manjeeohnee is scheduled to be sentenced in a Manhattan federal courtroom on Friday, December 18, 2026, after pleading guilty to federal stalking charges."
+  },
+  {
+   "id": "02-quote",
+   "text": "Federal prosecutors stated in court filings that Mangione committed a heinous act of violence to make a political point.",
+   "src": "cbsnews.com",
+   "vis": {
+    "type": "quote",
+    "quote": "committed a heinous act of violence to make a political point",
+    "who": "Federal Prosecutors",
+    "at": "heinous",
+    "see": "Manhattan federal courthouse"
+   },
+   "say": "Federal prosecutors stated in court filings that Manjeeohnee committed a heinous act of violence to make a political point."
+  },
+  {
+   "id": "03-versus",
+   "text": "Mangione's defense team has requested a 25-year prison term, arguing he does not have a lifelong pattern of violence.",
+   "src": "fox5ny.com",
+   "vis": {
+    "type": "versus",
+    "left": {
+     "label": "Prosecution",
+     "value": "Life in prison"
+    },
+    "right": {
+     "label": "Defense",
+     "value": "25 years",
+     "at": "requested"
+    }
+   },
+   "say": "Manjeeohnee's defense team has requested a 25-year prison term, arguing he does not have a lifelong pattern of violence."
+  },
+  {
+   "id": "04-number",
+   "text": "U.S. District Judge Margaret M. Garnett has allocated 90-minute presentations to both the prosecution and defense for the hearing.",
+   "src": "pbs.org",
+   "vis": {
+    "type": "number",
+    "title": "Hearing Allotment",
+    "items": [
+     {
+      "value": "90 minutes",
+      "label": "Presentation time",
+      "at": "90-minute"
+     }
+    ]
+   }
+  },
+  {
+   "id": "05-headline",
+   "text": "Mangione is also scheduled to face a separate New York state trial for intentional second-degree murder on February 9, 2027.",
+   "src": "fox5ny.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "NEXT STEPS",
+    "big": "State Trial Set | For February 2027",
+    "sub": "Second-degree murder charges",
+    "subAt": "state",
+    "see": "Manhattan federal courthouse"
+   },
+   "say": "Manjeeohnee is also scheduled to face a separate New York state trial for intentional second-degree murder on February 9, 2027."
+  },
+  {
+   "id": "06-outro",
+   "text": "How can the healthcare system better address patient grievances to prevent such violence? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How can healthcare address grievances to prevent violence?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [],
+ "clips": [],
+ "ms_voice": "en-US-BrianNeural",
+ "ms_rate": "+12%",
+ "ms_pitch": "+5Hz",
+ "ms_volume": "+8%",
+ "ms_punch": "soft"
+}
