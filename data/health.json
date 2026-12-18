@@ -5677,7 +5677,20 @@
    "ok": true,
    "problems": [],
    "actions": []
+  },
+  {
+   "at": "2026-12-18T02:27:53.824Z",
+   "ok": false,
+   "problems": [
+    {
+     "what": "Run 50188558890 failed",
+     "detail": "Azure voice failed: check AZURE_SPEECH_KEY / region, or the free monthly limit.",
+     "fix": "human",
+     "log": "make\tMake the video\t2026-12-18T01:30:46.0674382Z ERROR: [youtube] 0O4v1xWfPxw: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies\nmake\tMake the video\t2026-12-18T01:34:07.4067180Z 29 11.951 The European Commission warned that failing to mee\nmake\tMake the video\t2026-12-18T02:26:47.3218352Z if (spec.pronunciation_hold?.length) throw new Error(`pronunciation still wrong for: ${spec.pronunciation_hold.join(', ')} (add a respelling to kit/qa/news-terms.tsv); not uploaded`);\nmake\tMake the video\t2026-12-18T02:26:47.3219826Z Error: pronunciation still wrong for: Virkkunen (add a respelling to kit/qa/news-terms.tsv); not uploaded\nmake\tMake the video\t2026-12-18T02:26:47.3290170Z UPLOAD FAILED: \nmake\tMake the video\t2026-12-18T02:26:47.4496189Z ##[error]Process completed with exit code 1."
+    }
+   ],
+   "actions": []
   }
  ],
- "status": "healthy"
+ "status": "Run 50188558890 failed"
 }
