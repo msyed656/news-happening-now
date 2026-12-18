@@ -1,0 +1,293 @@
+{
+ "id": "0238-short",
+ "flavor": "care",
+ "format": "short",
+ "style": "journalism",
+ "tone": "conflict",
+ "comp": "studio",
+ "voice": "ms:en-US-BrianNeural",
+ "date": "Dec 18, 2026",
+ "region": "Washington D.C.",
+ "title": "Ilhan Omar Challenges DOJ Over Sealed Search Docs #shorts",
+ "story": "Ilhan Omar’s puzzling deflection turns tables on Trump admin when pressed on sealed docs case",
+ "sources": [
+  "newstral.com: https://newstral.com/en/article/en/1284658192/ilhan-omar-s-puzzling-deflection-turns-tables-on-trump-admin-when-pressed-on-sealed-docs-case",
+  "startribune.com: https://www.startribune.com/judge-orders-more-disclosure-of-ilhan-omar-search-warrant-key-evidence-sealed/601943432",
+  "mprnews.org: https://www.mprnews.org/story/2026/11/17/judge-to-unseal-some-court-records-behind-federal-search-of-ilhan-omars-home",
+  "washingtonsun.com: https://www.washingtonsun.com/legal/ilhan-omar-doj-investigation",
+  "clarin.com: https://www.clarin.com/us-news/us-judge-unseals-ilhan-omar-search-warrant-records-what-the-heavily-redacted-documents-say_0_kvmM9vEdWq.html",
+  "cnn.com: https://www.cnn.com/2026/10/14/politics/judge-limited-justice-department-access-rep-ilhan-omar-records-immigration-fraud"
+ ],
+ "image_queries": [
+  "Ilhan Omar",
+  "Washington DC federal court"
+ ],
+ "footage_queries": [
+  "US Capitol Washington DC",
+  "Department of Justice Washington",
+  "Ilhan Omar press conference",
+  "Washington federal court",
+  "US Capitol building",
+  "Department of Justice building",
+  "Washington DC street view",
+  "federal courthouse Washington",
+  "US Capitol dome",
+  "Washington DC cityscape"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "A federal judge ruled that a sixty-seven page affidavit laying out government evidence in the raid on Representative Ilhan Omar's home stays sealed.",
+   "src": "startribune.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "SEALED DOCS",
+    "big": "Affidavit Stays | Sealed",
+    "sub": "Court keeps evidence secret",
+    "subAt": "sealed",
+    "photo": "img-0.jpg",
+    "see": "Ilhan Omar",
+    "credit": "File photo: Kristie Boyd; U.S. House Office of Photoraphy, Public domain"
+   },
+   "say": "A federal judge ruled that a sixty-seven page affidavit laying out government evidence in the raid on Representative illhahn Omar's home stays sealed."
+  },
+  {
+   "id": "01-quote",
+   "text": "Representative Ilhan Omar challenged the Department of Justice to release its evidence to the public.",
+   "src": "mprnews.org",
+   "vis": {
+    "type": "quote",
+    "quote": "I'm confident in the fact that I didn't do anything wrong",
+    "who": "Rep. Ilhan Omar",
+    "at": "public",
+    "photo": "clip-0.mp4",
+    "see": "Ilhan Omar",
+    "credit": "FILE FOOTAGE: C-SPAN, 2019, Public domain",
+    "bg": "clip-0.mp4"
+   },
+   "say": "Representative illhahn Omar challenged the Department of Justice to release its evidence to the public."
+  },
+  {
+   "id": "02-photo",
+   "text": "Homeland Security Investigations agents searched her Washington home on October twelfth, twenty twenty-six.",
+   "src": "mprnews.org",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-1.mp4",
+    "caption": "Washington D.C. home searched",
+    "at": "home",
+    "see": "US Capitol Washington DC",
+    "credit": "FILE FOOTAGE: C-SPAN, 2019, Public domain"
+   }
+  },
+  {
+   "id": "03-headline",
+   "text": "Homeland Security Investigations agents searched Rep. Ilhan Omar’s Washington, D.C., home as part of a sprawling, long-running federal investigation into historical immigration matters and citizenship paperwork dating back decades, according to the fact sheet summary.",
+   "src": "mprnews.org",
+   "vis": {
+    "type": "headline",
+    "kicker": "HISTORICAL PROBE",
+    "big": "Immigration Matters | Investigated",
+    "sub": "Decades-old paperwork",
+    "subAt": "decades",
+    "photo": "clip-2.mp4",
+    "see": "Department of Justice Washington",
+    "credit": "FILE FOOTAGE: C-SPAN, 2019, Public domain"
+   },
+   "say": "Homeland Security Investigations agents searched Rep. illhahn Omar’s Washington, D.C., home as part of a sprawling, long-running federal investigation into historical immigration matters and citizenship paperwork dating back decades, according to the fact sheet summary."
+  },
+  {
+   "id": "04-versus",
+   "text": "Representative Omar has consistently denied wrongdoing and characterized the probes as a politically motivated attack by the Trump administration.",
+   "src": "clarin.com",
+   "vis": {
+    "type": "versus",
+    "left": {
+     "label": "Omar",
+     "value": "Political attack",
+     "at": "attack"
+    },
+    "right": {
+     "label": "DOJ",
+     "value": "Ongoing probe",
+     "at": "administration"
+    },
+    "bg": "clip-0.mp4",
+    "credit": "FILE FOOTAGE: C-SPAN, 2019, Public domain"
+   }
+  },
+  {
+   "id": "05-outro",
+   "text": "Should the Department of Justice release all evidence to the public? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "Release all evidence?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Kristie Boyd; U.S. House Office of Photoraphy, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Ilhan_Omar,_official_portrait,_116th_Congress.jpg",
+   "title": "Ilhan Omar, official portrait, 116th Congress.jpg",
+   "q": "Ilhan Omar"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: Kristie Boyd; U.S. House Office of Photography, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Ilhan_Omar,_official_portrait,_116th_Congress_(cropped)_A.jpg",
+   "title": "Ilhan Omar, official portrait, 116th Congress (cropped) A.jpg",
+   "q": "Ilhan Omar"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: C-SPAN, 2019, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Exchange_between_Rep._Ilhan_Omar_and_Elliott_Abrams.webm",
+   "title": "Exchange between Rep. Ilhan Omar and Elliott Abrams.webm",
+   "q": "Ilhan Omar",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: C-SPAN, 2019, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Exchange_between_Rep._Ilhan_Omar_and_Elliott_Abrams.webm",
+   "title": "Exchange between Rep. Ilhan Omar and Elliott Abrams.webm",
+   "q": "Ilhan Omar",
+   "seg": 1
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "FILE FOOTAGE: C-SPAN, 2019, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Exchange_between_Rep._Ilhan_Omar_and_Elliott_Abrams.webm",
+   "title": "Exchange between Rep. Ilhan Omar and Elliott Abrams.webm",
+   "q": "Ilhan Omar",
+   "seg": 2
+  },
+  {
+   "file": "clip-3.mp4",
+   "credit": "FILE FOOTAGE: USDAgov, Take, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:World_War_II_aircraft_fly_above_the_skies_of_Washington,_D_C_on_Friday,_May_8,_2015_on_the_70th_anniversary_of_Victory_in_Europe_(VE)_Day,_as_part_of_the_Arsenal_of_Democracy_World_War_II_Victory_Capitol_Flyove_(20150508-OC-LSC-0105).webm",
+   "title": "World War II aircraft fly above the skies of Washington, D C on Friday, May 8, 2015 on the 70th anniversary of Victory in Europe (VE) Day, as part of the Arsenal of Democracy World War II Victory Capitol Flyove (20150508-OC-LSC-0105).webm",
+   "q": "US Capitol Washington DC",
+   "seg": 0
+  },
+  {
+   "file": "clip-4.mp4",
+   "credit": "FILE FOOTAGE: USDAgov, Take, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:World_War_II_aircraft_fly_above_the_skies_of_Washington,_D_C_on_Friday,_May_8,_2015_on_the_70th_anniversary_of_Victory_in_Europe_(VE)_Day,_as_part_of_the_Arsenal_of_Democracy_World_War_II_Victory_Capitol_Flyove_(20150508-OC-LSC-0105).webm",
+   "title": "World War II aircraft fly above the skies of Washington, D C on Friday, May 8, 2015 on the 70th anniversary of Victory in Europe (VE) Day, as part of the Arsenal of Democracy World War II Victory Capitol Flyove (20150508-OC-LSC-0105).webm",
+   "q": "US Capitol Washington DC",
+   "seg": 1
+  },
+  {
+   "file": "clip-5.mp4",
+   "credit": "FILE FOOTAGE: USDAgov, Take, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:World_War_II_aircraft_fly_above_the_skies_of_Washington,_D_C_on_Friday,_May_8,_2015_on_the_70th_anniversary_of_Victory_in_Europe_(VE)_Day,_as_part_of_the_Arsenal_of_Democracy_World_War_II_Victory_Capitol_Flyove_(20150508-OC-LSC-0105).webm",
+   "title": "World War II aircraft fly above the skies of Washington, D C on Friday, May 8, 2015 on the 70th anniversary of Victory in Europe (VE) Day, as part of the Arsenal of Democracy World War II Victory Capitol Flyove (20150508-OC-LSC-0105).webm",
+   "q": "US Capitol Washington DC",
+   "seg": 2
+  },
+  {
+   "file": "clip-6.mp4",
+   "credit": "FILE FOOTAGE: Patrick Leahy, 2020, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Patrick_Leahy_-_William_Barr_And_The_Future_Of_The_Department_Of_Justice.ogv",
+   "title": "Patrick Leahy - William Barr And The Future Of The Department Of Justice.ogv",
+   "q": "Department of Justice Washington",
+   "seg": 0
+  },
+  {
+   "file": "clip-7.mp4",
+   "credit": "FILE FOOTAGE: Patrick Leahy, 2020, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Patrick_Leahy_-_William_Barr_And_The_Future_Of_The_Department_Of_Justice.ogv",
+   "title": "Patrick Leahy - William Barr And The Future Of The Department Of Justice.ogv",
+   "q": "Department of Justice Washington",
+   "seg": 1
+  },
+  {
+   "file": "clip-8.mp4",
+   "credit": "FILE FOOTAGE: Patrick Leahy, 2020, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Patrick_Leahy_-_William_Barr_And_The_Future_Of_The_Department_Of_Justice.ogv",
+   "title": "Patrick Leahy - William Barr And The Future Of The Department Of Justice.ogv",
+   "q": "Department of Justice Washington",
+   "seg": 2
+  },
+  {
+   "file": "clip-9.mp4",
+   "credit": "FILE FOOTAGE: Chief National Guard Bureau, 2021, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:210112-Z-DZ751-0001_B-roll_of_Army_Gen._Daniel_Hokanson_visiting_National_Guard_members_preparing_to_support_the_upcoming_inauguration,_U.S._Capitol,_Washington,_D.C.,_Jan._12,_2021.webm",
+   "title": "210112-Z-DZ751-0001 B-roll of Army Gen. Daniel Hokanson visiting National Guard members preparing to support the upcoming inauguration, U.S. Capitol, Washington, D.C., Jan. 12, 2021.webm",
+   "q": "US Capitol Washington DC",
+   "seg": 0
+  },
+  {
+   "file": "clip-10.mp4",
+   "credit": "FILE FOOTAGE: Chief National Guard Bureau, 2021, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:210112-Z-DZ751-0001_B-roll_of_Army_Gen._Daniel_Hokanson_visiting_National_Guard_members_preparing_to_support_the_upcoming_inauguration,_U.S._Capitol,_Washington,_D.C.,_Jan._12,_2021.webm",
+   "title": "210112-Z-DZ751-0001 B-roll of Army Gen. Daniel Hokanson visiting National Guard members preparing to support the upcoming inauguration, U.S. Capitol, Washington, D.C., Jan. 12, 2021.webm",
+   "q": "US Capitol Washington DC",
+   "seg": 1
+  },
+  {
+   "file": "clip-11.mp4",
+   "credit": "FILE FOOTAGE: Chief National Guard Bureau, 2021, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:210112-Z-DZ751-0001_B-roll_of_Army_Gen._Daniel_Hokanson_visiting_National_Guard_members_preparing_to_support_the_upcoming_inauguration,_U.S._Capitol,_Washington,_D.C.,_Jan._12,_2021.webm",
+   "title": "210112-Z-DZ751-0001 B-roll of Army Gen. Daniel Hokanson visiting National Guard members preparing to support the upcoming inauguration, U.S. Capitol, Washington, D.C., Jan. 12, 2021.webm",
+   "q": "US Capitol Washington DC",
+   "seg": 2
+  },
+  {
+   "file": "clip-12.mp4",
+   "credit": "FILE FOOTAGE: G. Edward Johnson, 2026, CC BY 4.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:DC_Streetcar_3rd_and_H_Streets_NE_Washington_DC_2026-03-18_13-16-37_1.webm",
+   "title": "DC Streetcar 3rd and H Streets NE Washington DC 2026-03-18 13-16-37 1.webm",
+   "q": "Washington DC street view",
+   "seg": 0
+  },
+  {
+   "file": "clip-13.mp4",
+   "credit": "FILE FOOTAGE: U.S. Capitol, 2015, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:New_U.S._Capitol_Dome_Cupola_Windows.webm",
+   "title": "New U.S. Capitol Dome Cupola Windows.webm",
+   "q": "US Capitol dome",
+   "seg": 0
+  }
+ ],
+ "ms_voice": "en-US-BrianNeural",
+ "ms_rate": "+12%",
+ "ms_pitch": "+5Hz",
+ "ms_volume": "+8%",
+ "ms_punch": "soft"
+}
