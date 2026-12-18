@@ -5741,7 +5741,20 @@
    "ok": true,
    "problems": [],
    "actions": []
+  },
+  {
+   "at": "2026-12-18T04:07:12.948Z",
+   "ok": false,
+   "problems": [
+    {
+     "what": "Run 50211431009 failed",
+     "detail": "The script did not pass the format gate.",
+     "fix": "retry",
+     "log": "make\tMake the video\t2026-12-18T04:06:28.5949061Z if (long ? spoken < 1100 : spoken < 80 || spoken > 160) throw new Error(`bad length ${spoken} words`);\nmake\tMake the video\t2026-12-18T04:06:28.5950006Z Error: bad length 1046 words\nmake\tMake the video\t2026-12-18T04:06:28.6033470Z ##[error]Process completed with exit code 1."
+    }
+   ],
+   "actions": []
   }
  ],
- "status": "healthy"
+ "status": "Run 50211431009 failed"
 }
