@@ -1,0 +1,264 @@
+{
+ "id": "1338-short",
+ "flavor": "news",
+ "format": "short",
+ "style": "journalism",
+ "tone": "conflict",
+ "comp": "studio",
+ "voice": "af_heart",
+ "date": "Dec 19, 2026",
+ "region": "Florida",
+ "title": "Trump Plans New Meeting With North Korea's Kim Jong Un #shorts",
+ "story": "Trump Says He Plans to Meet North Korea’s Kim Jong-un ‘Sometime Next Year’",
+ "sources": [
+  "washingtonpost.com: https://www.washingtonpost.com/politics/2026/12/18/trump-forecasts-meeting-with-north-korea-kim-jong-un-2027/",
+  "thv11.com: https://www.thv11.com/article/news/nation-world/trump-meet-north-korea-kim-jong-un-next-year/507-109ae632-ead8-473b-bbd4-84e0c3694f14"
+ ],
+ "image_queries": [
+  "Donald Trump Mar-a-Lago",
+  "Kim Jong Un"
+ ],
+ "footage_queries": [
+  "Donald Trump Florida",
+  "Mar-a-Lago Palm Beach",
+  "Kim Jong Un Pyongyang",
+  "DMZ North South Korea",
+  "White House Washington DC"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "Trump says he plans to meet North Korean leader Kim Jong Un sometime next year.",
+   "src": "washingtonpost.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "NEW SUMMIT",
+    "big": "Trump Plans Kim | Meeting Next Year",
+    "sub": "Washington Post reports agreement",
+    "subAt": "Post",
+    "photo": "clip-4.mp4",
+    "see": "Donald Trump",
+    "credit": "Footage: The White House, 2026, Public domain"
+   },
+   "say": "Trump says he plans to meet North Kor-ee-un leader Kim Jong Un sometime next year."
+  },
+  {
+   "id": "01-photo",
+   "text": "The announcement was made at the Mar-a-Lago estate while hosting South Korean President Lee Jae Myung.",
+   "src": "washingtonpost.com",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-3.mp4",
+    "caption": "Meeting in Florida",
+    "see": "Mar-a-Lago",
+    "credit": "Footage: The White House, 2026, Public domain"
+   },
+   "say": "The announcement was made at the Mahruh-Lahgo estate while hosting South Kor-ee-un President Lee Jae Myeong."
+  },
+  {
+   "id": "02-headline",
+   "text": "Trump stated that the two sides have agreed in principle to the meeting.",
+   "src": "washingtonpost.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "AGREED IN PRINCIPLE",
+    "big": "Sides Agree To | Future Meeting",
+    "sub": "Over seven years since last visit",
+    "subAt": "seven",
+    "photo": "clip-6.mp4",
+    "see": "Kim Jong Un",
+    "credit": "FILE FOOTAGE: War.gov, 2017, Public domain (US government, DVIDS)"
+   }
+  },
+  {
+   "id": "03-quote",
+   "text": "During the meeting, Trump warned South Korea that he could withdraw US troops unless a deal is reached.",
+   "src": "thv11.com",
+   "vis": {
+    "type": "quote",
+    "quote": "Hopefully we can work something out. And if we can't, we'll have to leave.",
+    "who": "Donald Trump, US President",
+    "at": "troops",
+    "photo": "clip-0.mp4",
+    "see": "Donald Trump",
+    "credit": "FILE FOOTAGE: The White House, 2025, Public domain",
+    "bg": "clip-0.mp4"
+   },
+   "say": "During the meeting, Trump warned South Kor-ee-uh that he could withdraw US troops unless a deal is reached."
+  },
+  {
+   "id": "04-number",
+   "text": "Census Bureau data shows the US trade deficit with South Korea rose to $81 billion through October.",
+   "src": "thv11.com",
+   "vis": {
+    "type": "number",
+    "title": "US Trade Deficit",
+    "items": [
+     {
+      "value": "$81 billion",
+      "label": "imported goods deficit",
+      "at": "billion"
+     }
+    ],
+    "bg": "clip-1.mp4",
+    "credit": "FILE FOOTAGE: The White House, 2025, Public domain"
+   },
+   "say": "Census Bureau data shows the US trade deficit with South Kor-ee-uh rose to $81 billion through October."
+  },
+  {
+   "id": "05-headline",
+   "text": "Specific logistics and dates for the 2027 summit remain unclear.",
+   "src": "washingtonpost.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "DETAILS UNCLEAR",
+    "big": "Summit Logistics | Not Yet Set",
+    "sub": "2027 prospective meeting",
+    "subAt": "summit",
+    "photo": "clip-5.mp4",
+    "see": "DMZ Korea",
+    "credit": "Footage: The White House, 2026, Public domain"
+   }
+  },
+  {
+   "id": "06-outro",
+   "text": "What does resuming talks with North Korea change for global security? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "What does resuming talks with North Korea change?",
+    "cta": "Follow for news every hour"
+   },
+   "say": "What does resuming talks with North Kor-ee-uh change for global security? Tell us in the comments. Follow for news every hour."
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: The White House from Washington, DC, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Peng_Liyuan,_Xi_Jingping,_Donald_Trump_and_Melania_Trump_at_the_entrance_of_Mar-a-Lago,_April_2017.jpg",
+   "title": "Peng Liyuan, Xi Jingping, Donald Trump and Melania Trump at the entrance of Mar-a-Lago, April 2017.jpg",
+   "q": "Donald Trump Mar-a-Lago"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: Basile Morin, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Kim_Jong-un_and_Donald_Trump_impersonators.jpg",
+   "title": "Kim Jong-un and Donald Trump impersonators.jpg",
+   "q": "Kim Jong Un"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: The White House, 2025, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Donald_Trump_signs_executive_orders_on_January_30,_2025.webm",
+   "title": "Donald Trump signs executive orders on January 30, 2025.webm",
+   "q": "Donald Trump",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: The White House, 2025, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Donald_Trump_signs_executive_orders_on_January_30,_2025.webm",
+   "title": "Donald Trump signs executive orders on January 30, 2025.webm",
+   "q": "Donald Trump",
+   "seg": 1
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "FILE FOOTAGE: The White House, 2025, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Donald_Trump_signs_executive_orders_on_January_30,_2025.webm",
+   "title": "Donald Trump signs executive orders on January 30, 2025.webm",
+   "q": "Donald Trump",
+   "seg": 2
+  },
+  {
+   "file": "clip-3.mp4",
+   "credit": "Footage: The White House, 2026, Public domain",
+   "old": false,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:President_Trump_Gaggles_with_Press_at_a_Halloween_Party_at_Mar-a-Lago,_Oct._31,_2026.webm",
+   "title": "President Trump Gaggles with Press at a Halloween Party at Mar-a-Lago, Oct. 31, 2026.webm",
+   "q": "Mar-a-Lago",
+   "seg": 0
+  },
+  {
+   "file": "clip-4.mp4",
+   "credit": "Footage: The White House, 2026, Public domain",
+   "old": false,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:President_Trump_Gaggles_with_Press_at_a_Halloween_Party_at_Mar-a-Lago,_Oct._31,_2026.webm",
+   "title": "President Trump Gaggles with Press at a Halloween Party at Mar-a-Lago, Oct. 31, 2026.webm",
+   "q": "Mar-a-Lago",
+   "seg": 1
+  },
+  {
+   "file": "clip-5.mp4",
+   "credit": "Footage: The White House, 2026, Public domain",
+   "old": false,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:President_Trump_Gaggles_with_Press_at_a_Halloween_Party_at_Mar-a-Lago,_Oct._31,_2026.webm",
+   "title": "President Trump Gaggles with Press at a Halloween Party at Mar-a-Lago, Oct. 31, 2026.webm",
+   "q": "Mar-a-Lago",
+   "seg": 2
+  },
+  {
+   "file": "clip-6.mp4",
+   "credit": "FILE FOOTAGE: War.gov, 2017, Public domain (US government, DVIDS)",
+   "old": true,
+   "rel": true,
+   "page": "https://www.dvidshub.net/video/521401/pacom-adm-harris-sasc-hearing-apr-27-2017-clip-7",
+   "title": "PACOM Adm. Harris, SASC Hearing, Apr. 27, 2017, CLIP 7",
+   "q": "Kim Jong Un",
+   "seg": 0
+  },
+  {
+   "file": "clip-7.mp4",
+   "credit": "FILE FOOTAGE: Donny Ferguson, 2017, CC BY 3.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Donny_Ferguson_-_My-tour-of-the-North-Korean-side-of-the-DMZ-1-of-2.webm",
+   "title": "Donny Ferguson - My-tour-of-the-North-Korean-side-of-the-DMZ-1-of-2.webm",
+   "q": "DMZ Korea",
+   "seg": 0
+  },
+  {
+   "file": "clip-8.mp4",
+   "credit": "FILE FOOTAGE: RepresentUs, 2020, CC BY 3.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Dictators_-_Kim_Jong-Un_by_RepresentUs.webm",
+   "title": "Dictators - Kim Jong-Un by RepresentUs.webm",
+   "q": "Kim Jong Un",
+   "seg": 0
+  },
+  {
+   "file": "clip-9.mp4",
+   "credit": "FILE FOOTAGE: RepresentUs, 2020, CC BY 3.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Dictators_-_Kim_Jong-Un_by_RepresentUs.webm",
+   "title": "Dictators - Kim Jong-Un by RepresentUs.webm",
+   "q": "Kim Jong Un",
+   "seg": 1
+  },
+  {
+   "file": "clip-10.mp4",
+   "credit": "FILE FOOTAGE: RepresentUs, 2020, CC BY 3.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Dictators_-_Kim_Jong-Un_by_RepresentUs.webm",
+   "title": "Dictators - Kim Jong-Un by RepresentUs.webm",
+   "q": "Kim Jong Un",
+   "seg": 2
+  }
+ ],
+ "speed": 1.03
+}
