@@ -1,0 +1,199 @@
+{
+ "id": "1738-short",
+ "flavor": "care",
+ "format": "short",
+ "style": "journalism",
+ "tone": "serious",
+ "comp": "studio",
+ "voice": "af_heart",
+ "date": "Dec 19, 2026",
+ "region": "United States",
+ "title": "Christmas Travel Weather Storm Threatens 35 US States #shorts",
+ "story": "Christmas travel weather: Holiday storm threatens flight delays",
+ "sources": [
+  "ap7am.com: https://www.ap7am.com/en/141796/storm-threatens-christmas-travel-in-35-us-states",
+  "wwltv.com: https://www.wwltv.com/video/news/christmas-travel-rush-storms-could-cause-flight-delays-and-difficult-road-conditions/289-ee743bd1-9ab4-4afe-b639-3b71d3d53ca7",
+  "wcnc.com: https://www.wcnc.com/article/weather/weather-impact/severe-weather-threatens-christmas-travel-delayed-flights-highways-north-carolina/275-56db1b1d-a3d2-42d6-8fe8-2f52b8b95d22"
+ ],
+ "image_queries": [
+  "Denver International Airport holiday travel",
+  "National Weather Service radar"
+ ],
+ "footage_queries": [
+  "US airport holiday crowds",
+  "airplane deicing winter snow",
+  "Cascades mountain snow",
+  "Lake Tahoe winter snow",
+  "Phoenix Sky Harbor Airport",
+  "US airport terminal lines",
+  "winter storm highway traffic",
+  "airplane taking off snow",
+  "commercial airliner in flight",
+  "winter weather blizzard"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "A powerful winter storm system is developing and threatening to disrupt Christmas travel across 35 U.S. states.",
+   "src": "ap7am.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "TRAVEL ALERT",
+    "big": "Storm Threatens | 35 U.S. States",
+    "sub": "Holiday travel disruption expected",
+    "subAt": "states",
+    "photo": "img-0.jpg",
+    "see": "Denver International Airport",
+    "credit": "File photo: brewbooks from near Seattle, USA, CC BY-SA 2.0"
+   }
+  },
+  {
+   "id": "01-number",
+   "text": "The FAA projects over 305,000 flights during the busy holiday period, with Wednesday, December 23 expected to be the busiest day.",
+   "src": "wwltv.com",
+   "vis": {
+    "type": "number",
+    "title": "Projected Holiday Flights",
+    "items": [
+     {
+      "value": "305,000",
+      "label": "Total flights",
+      "at": "305,000"
+     },
+     {
+      "value": "50,000",
+      "label": "Flights on Dec 23"
+     }
+    ],
+    "bg": "clip-0.mp4",
+    "credit": "FILE FOOTAGE: Transportation Security Administration, 2025, Public domain (US government, DVIDS)"
+   }
+  },
+  {
+   "id": "02-headline",
+   "text": "Forecasters track up to three feet of potential snowfall in parts of the Cascade mountains and 18 inches at elevations above 7,000 feet in the Lake Tahoe area, with wind gusts reaching up to 100 mph.",
+   "src": "ap7am.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "SEVERE WEATHER",
+    "big": "Up To 3 Feet | Of Snow Expected",
+    "sub": "Mountain regions hit hard",
+    "subAt": "Feet",
+    "photo": "clip-0.mp4",
+    "see": "Cascade mountains snow",
+    "credit": "FILE FOOTAGE: Transportation Security Administration, 2025, Public domain (US government, DVIDS)"
+   }
+  },
+  {
+   "id": "03-quote",
+   "text": "US Transportation Secretary Sean Duffy asked holiday travelers to \"pack their patience\" during a press conference.",
+   "src": "ABC News / WCIV",
+   "vis": {
+    "type": "headline",
+    "big": "Sean Duffy, U.S. Transportation Secretary",
+    "sub": "",
+    "photo": "clip-2.mp4",
+    "see": "Sean Duffy",
+    "credit": "FILE FOOTAGE: 185th Air Refueling Wing, Iowa Air National Guard, 2018, Public domain (US government, DVIDS)"
+   }
+  },
+  {
+   "id": "04-headline",
+   "text": "The exact track and intensity of the storm across the central and eastern U.S. remain uncertain as officials monitor conditions.",
+   "src": "ap7am.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "STORM TRACK",
+    "big": "Exact Impact | Still Uncertain",
+    "sub": "Central and eastern U.S. at risk",
+    "subAt": "uncertain",
+    "photo": "clip-1.mp4",
+    "see": "National Weather Service",
+    "credit": "FILE FOOTAGE: Joint Task Force DC, 2026, Public domain (US government, DVIDS)"
+   }
+  },
+  {
+   "id": "05-list",
+   "text": "Travelers are encouraged to check airline apps and prepare early as officials oversee holiday transit volumes.",
+   "src": "wwltv.com",
+   "vis": {
+    "type": "list",
+    "title": "Traveler Checklist",
+    "items": [
+     {
+      "label": "Monitor conditions"
+     },
+     {
+      "label": "Prepare early",
+      "at": "prepare"
+     },
+     {
+      "label": "Check airline apps",
+      "at": "check"
+     }
+    ],
+    "bg": "clip-2.mp4",
+    "credit": "FILE FOOTAGE: 185th Air Refueling Wing, Iowa Air National Guard, 2018, Public domain (US government, DVIDS)"
+   }
+  },
+  {
+   "id": "06-outro",
+   "text": "How will this storm change your holiday plans? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How will this storm change your holiday plans?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: brewbooks from near Seattle, USA, CC BY-SA 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Crossing_the_Cascade_Mountains_-_Snow_Lake_-_Flickr_-_brewbooks.jpg",
+   "title": "Crossing the Cascade Mountains - Snow Lake - Flickr - brewbooks.jpg",
+   "q": "Cascade mountains snow"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: Xuthoria, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:AmericaFest_2025_-_Sean_Duffy,_Rachel_Campos-Duffy_07_(cropped).jpg",
+   "title": "AmericaFest 2025 - Sean Duffy, Rachel Campos-Duffy 07 (cropped).jpg",
+   "q": "Sean Duffy"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: Transportation Security Administration, 2025, Public domain (US government, DVIDS)",
+   "old": true,
+   "rel": true,
+   "page": "https://www.dvidshub.net/video/986866/denver-south-checkpoint-timelapse-compilation",
+   "title": "Denver South Checkpoint Timelapse Compilation",
+   "q": "Denver International Airport",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: Joint Task Force DC, 2026, Public domain (US government, DVIDS)",
+   "old": true,
+   "rel": true,
+   "page": "https://www.dvidshub.net/video/995337/dc-national-guard-provides-snow-removal-washington-monument",
+   "title": "DC National Guard provides snow removal at the Washington Monument",
+   "q": "National Weather Service",
+   "seg": 0
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "FILE FOOTAGE: 185th Air Refueling Wing, Iowa Air National Guard, 2018, Public domain (US government, DVIDS)",
+   "old": true,
+   "rel": true,
+   "page": "https://www.dvidshub.net/video/586225/iowa-kc-135-crew-chiefs-clear-snow-ice",
+   "title": "Iowa KC-135 crew chiefs clear snow & ice",
+   "q": "airplane deicing winter snow",
+   "seg": 0
+  }
+ ],
+ "speed": 1.03
+}
