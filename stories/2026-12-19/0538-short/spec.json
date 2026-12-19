@@ -1,0 +1,147 @@
+{
+ "id": "0538-short",
+ "flavor": "care",
+ "format": "short",
+ "style": "journalism",
+ "tone": "tragedy",
+ "comp": "studio",
+ "voice": "af_heart",
+ "date": "Dec 19, 2026",
+ "region": "India",
+ "title": "Families Despair After Deadly Coal Mine Explosion In India #shorts",
+ "story": "‘I want my brother back’: Families of missing Indian coal miners despair",
+ "sources": [
+  "gulfnews.com: https://gulfnews.com/world/asia/india/we-want-our-men-back-families-break-down-as-missing-coal-miners-remain-trapped-in-west-bengal-1.500788540",
+  "mathrubhumi.com: https://english.mathrubhumi.com/news/india/a-mothers-wait-a-sisters-tears-an-agonising-wait-for-news-from-the-depths-of-chinakuri-mine-q61hzeop",
+  "aljazeera.com: https://www.aljazeera.com/news/2026/12/18/i-want-my-brother-back-families-of-missing-indian-coal-miners-despair",
+  "theweek.in: https://www.theweek.in/wire-updates/national/2026/12/14/bengal-mine-blast-anguish-turns-to-anger-as-families-protest-alleged-safety-lapses-at-colliery.html",
+  "theprint.in: https://theprint.in/feature/families-unrecorded-asansol-mine-workers-identification-dna/3130757/"
+ ],
+ "image_queries": [
+  "Chinakuri coal mine",
+  "Asansol coal mine India"
+ ],
+ "footage_queries": [
+  "Chinakuri mine West Bengal",
+  "coal mine rescue India",
+  "Asansol mine disaster",
+  "National Disaster Response Force India",
+  "Eastern Coalfields Ltd",
+  "mine rescue operations",
+  "coal miners West Bengal",
+  "Chinakuri colliery",
+  "Paschim Bardhaman district",
+  "India coal mine accident"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "Global News reports carbon monoxide levels in parts of the mine exceeded 40 times the permissible limit.",
+   "src": "Global News",
+   "vis": {
+    "type": "headline",
+    "kicker": "MINE EXPLOSION",
+    "big": "TOXIC GAS | EXCEEDS LIMITS",
+    "sub": "Carbon monoxide levels reached 40 times normal",
+    "subAt": "Carbon",
+    "photo": "img-0.jpg",
+    "see": "Chinakuri coal mine",
+    "credit": "File photo: BengaliHindu, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "01-number",
+   "text": "Al Jazeera reports the death toll has risen to 42 following the blast at Chinakuri No. 3 mine.",
+   "src": "aljazeera.com",
+   "vis": {
+    "type": "number",
+    "title": "Confirmed Deaths",
+    "items": [
+     {
+      "value": "42",
+      "label": "death toll reported",
+      "at": "42"
+     }
+    ]
+   },
+   "say": "Al Jazeera reports the death toll has risen to 42 following the blast at Chynakoori No. 3 mine."
+  },
+  {
+   "id": "02-photo",
+   "text": "Families have gathered outside the site, enduring exhaustion while demanding news of their missing relatives.",
+   "src": "gulfnews.com",
+   "vis": {
+    "type": "photo",
+    "photo": "img-0.jpg",
+    "caption": "Families wait outside the mine site",
+    "at": "site",
+    "see": "Asansol West Bengal",
+    "credit": "File photo: BengaliHindu, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "03-quote",
+   "text": "Sadanand Tanti says every single voice that comes through that loudspeaker brings disappointment.",
+   "src": "aljazeera.com",
+   "vis": {
+    "type": "headline",
+    "big": "Sadanand Tanti, father",
+    "sub": "",
+    "photo": "img-0.jpg",
+    "see": "Sadanand Tanti",
+    "credit": "File photo: BengaliHindu, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "04-list",
+   "text": "Multi-agency rescue teams including the NDRF and Army continue working in hazardous conditions.",
+   "src": "mathrubhumi.com",
+   "vis": {
+    "type": "list",
+    "title": "Rescue Agencies",
+    "items": [
+     {
+      "label": "National Disaster Response Force",
+      "at": "NDRF"
+     },
+     {
+      "label": "Army and medical personnel",
+      "at": "Army"
+     }
+    ]
+   }
+  },
+  {
+   "id": "05-outro",
+   "text": "How do we prevent safety failures at private coal mines? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How do we prevent safety failures at private coal mines?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: BengaliHindu, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:A_Bengali_Hindu_jhatka_chicken_shop_-_Neamatpur,_Asansol,_West_Bengal_2017-12-09_WA0012.jpg",
+   "title": "A Bengali Hindu jhatka chicken shop - Neamatpur, Asansol, West Bengal 2017-12-09 WA0012.jpg",
+   "q": "Asansol West Bengal"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: Biswas Dibyendu, 2022, CC BY-SA 4.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Rarheswar_Siva_Temple_at_Arrah_in_Paschim_Bardhaman_district,_West_Bengal_01.webm",
+   "title": "Rarheswar Siva Temple at Arrah in Paschim Bardhaman district, West Bengal 01.webm",
+   "q": "Paschim Bardhaman district",
+   "seg": 0
+  }
+ ],
+ "speed": 1.03
+}
