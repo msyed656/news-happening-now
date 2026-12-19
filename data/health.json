@@ -6961,6 +6961,19 @@
     }
    ],
    "actions": []
+  },
+  {
+   "at": "2026-12-19T13:55:39.949Z",
+   "ok": false,
+   "problems": [
+    {
+     "what": "Run 50488222930 failed",
+     "detail": "Azure voice failed: check AZURE_SPEECH_KEY / region, or the free monthly limit.",
+     "fix": "human",
+     "log": "make\tMake the video\t2026-12-19T13:13:34.1576135Z if (spec.pronunciation_hold?.length) throw new Error(`pronunciation still wrong for: ${spec.pronunciation_hold.join(', ')} (add a respelling to kit/qa/news-terms.tsv); not uploaded`);\nmake\tMake the video\t2026-12-19T13:13:34.1577849Z Error: pronunciation still wrong for: Mar-a-Lago (add a respelling to kit/qa/news-terms.tsv); not uploaded\nmake\tMake the video\t2026-12-19T13:13:34.1630054Z UPLOAD FAILED: \nmake\tMake the video\t2026-12-19T13:13:34.1972031Z ##[error]Process completed with exit code 1."
+    }
+   ],
+   "actions": []
   }
  ],
  "status": "Run 50488222930 failed"
