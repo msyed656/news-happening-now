@@ -1,0 +1,246 @@
+{
+ "id": "1238-short",
+ "flavor": "mystery",
+ "format": "short",
+ "style": "editorial",
+ "tone": "tragedy",
+ "comp": "studio",
+ "voice": "af_heart",
+ "date": "Dec 19, 2026",
+ "region": "Washington",
+ "title": "Pentagon Releases 81 Declassified UFO Files #shorts",
+ "story": "Pentagon releases declassified UFO files from various federal agencies - ABC News",
+ "sources": [
+  "hespress.com: https://en.hespress.com/151103-the-pentagon-has-released-another-batch-of-ufo-files.html",
+  "vice.com: https://www.vice.com/en/article/is-the-us-government-hiding-alien-bodies-heres-what-the-latest-ufo-files-actually-reveal/"
+ ],
+ "image_queries": [
+  "Pentagon building",
+  "National Archives Washington DC"
+ ],
+ "footage_queries": [
+  "Pentagon building",
+  "National Archives Washington DC",
+  "Minot Air Force Base",
+  "Washington DC historic",
+  "Canadian border",
+  "White House Washington DC",
+  "US federal building",
+  "US radar station",
+  "US military archive",
+  "US government office"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "The Pentagon just dropped 81 declassified records on UFOs, including files stretching back to 1952.",
+   "src": "hespress.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "UFO FILES",
+    "big": "Pentagon Releases | 81 Records",
+    "sub": "Records date back to 1952",
+    "subAt": "1952",
+    "photo": "img-0.jpg",
+    "see": "Pentagon building",
+    "credit": "File photo: \"DoD photo by Master Sgt. Ken Hammond, U.S. Air Force.\", Public domain"
+   },
+   "say": "The Pentagahn just dropped 81 declassified records on UFOs, including files stretching back to 1952."
+  },
+  {
+   "id": "01-number",
+   "text": "Out of that batch, 58 records cover unexplained radar detections and sightings around Washington in 1952.",
+   "src": "hespress.com",
+   "vis": {
+    "type": "number",
+    "title": "Washington Sightings",
+    "items": [
+     {
+      "value": "58",
+      "label": "unexplained radar records",
+      "at": "58"
+     }
+    ]
+   }
+  },
+  {
+   "id": "02-photo",
+   "text": "This ninth batch also features a 2006 archived email detailing a purported 1960s flying saucer crash near the Canadian border.",
+   "src": "hespress.com, vice.com",
+   "vis": {
+    "type": "photo",
+    "photo": "img-1.jpg",
+    "caption": "Canadian border archives",
+    "see": "Canadian border",
+    "at": "border",
+    "credit": "File photo: Wbaron, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "03-quote",
+   "text": "Reports say a federal agent friend claimed a stored alien pilot was unmistakably real, but officials note the crash retrieval allegation remains uncorroborated hearsay.",
+   "src": "vice.com",
+   "vis": {
+    "type": "quote",
+    "quote": "There is absolutely, positively, no doubt about it.",
+    "who": "Robert Biby, investigator",
+    "at": "real"
+   }
+  },
+  {
+   "id": "04-photo",
+   "text": "News special correspondent Ross Coulthart stated that everybody involved has died, leaving no way to take the claim further.",
+   "src": "vice.com",
+   "vis": {
+    "type": "photo",
+    "photo": "img-2.jpg",
+    "caption": "Archived federal records",
+    "see": "National Archives Washington DC",
+    "at": "further",
+    "credit": "File photo: InSapphoWeTrust from Los Angeles, California, USA, CC BY-SA 2.0"
+   }
+  },
+  {
+   "id": "05-headline",
+   "text": "The transparency release also includes a 2026 report involving federal employees witnessing a translucent object close to the ground.",
+   "src": "hespress.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "NEW SIGHTING",
+    "big": "Translucent Object | Witnessed in 2026",
+    "sub": "Recommended for further review",
+    "subAt": "2026",
+    "photo": "img-3.jpg",
+    "see": "US federal building",
+    "credit": "File photo: Michael Barera, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "06-outro",
+   "text": "How should the government handle unverified historical UFO claims? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How should government handle unverified UFO claims?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: \"DoD photo by Master Sgt. Ken Hammond, U.S. Air Force.\", Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:The_Pentagon_US_Department_of_Defense_building.jpg",
+   "title": "The Pentagon US Department of Defense building.jpg",
+   "q": "Pentagon building"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: Wbaron, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Canadian_border_station_at_Chopaka_BC.jpg",
+   "title": "Canadian border station at Chopaka BC.jpg",
+   "q": "Canadian border"
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: InSapphoWeTrust from Los Angeles, California, USA, CC BY-SA 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Detail,_National_Archives,_Washington,_DC_(6265051500).jpg",
+   "title": "Detail, National Archives, Washington, DC (6265051500).jpg",
+   "q": "National Archives Washington DC"
+  },
+  {
+   "file": "img-3.jpg",
+   "credit": "File photo: Michael Barera, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Milwaukee_August_2022_065_(Federal_Building).jpg",
+   "title": "Milwaukee August 2022 065 (Federal Building).jpg",
+   "q": "US federal building"
+  },
+  {
+   "file": "img-4.jpg",
+   "credit": "File photo: CPL Jason Ingersoll, USMC, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:View_of_the_Pentagon_from_the_Navy_Annex_minutes_after_a_hijacked_jetliner_crashed_into_building_at_approximately_0930_on_September_11,_2001_010911-M-CI426-007.jpg",
+   "title": "View of the Pentagon from the Navy Annex minutes after a hijacked jetliner crashed into building at approximately 0930 on September 11, 2001 010911-M-CI426-007.jpg",
+   "q": "Pentagon building"
+  },
+  {
+   "file": "img-5.jpg",
+   "credit": "File photo: Michael Barera, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Washington_DC_August_2014_01_(National_Archives).jpg",
+   "title": "Washington DC August 2014 01 (National Archives).jpg",
+   "q": "National Archives Washington DC"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: The U.S. Army, 2020, CC BY 3.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Washington_D.C._National_Guard_Tidal_Basin_Mission_BGffico-rTw.webm",
+   "title": "Washington D.C. National Guard Tidal Basin Mission BGffico-rTw.webm",
+   "q": "National Archives Washington DC",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: The U.S. Army, 2020, CC BY 3.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Washington_D.C._National_Guard_Tidal_Basin_Mission_BGffico-rTw.webm",
+   "title": "Washington D.C. National Guard Tidal Basin Mission BGffico-rTw.webm",
+   "q": "National Archives Washington DC",
+   "seg": 1
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "FILE FOOTAGE: The U.S. Army, 2020, CC BY 3.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Washington_D.C._National_Guard_Tidal_Basin_Mission_BGffico-rTw.webm",
+   "title": "Washington D.C. National Guard Tidal Basin Mission BGffico-rTw.webm",
+   "q": "National Archives Washington DC",
+   "seg": 2
+  },
+  {
+   "file": "clip-3.mp4",
+   "credit": "FILE FOOTAGE: wayneterp, 2018, CC BY 3.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Washington_Caps_Win_2018_Stanley_Cup_the_steps_at_National_Portrait_Gallery_Watch_Party.webm",
+   "title": "Washington Caps Win 2018 Stanley Cup the steps at National Portrait Gallery Watch Party.webm",
+   "q": "National Archives Washington DC",
+   "seg": 0
+  },
+  {
+   "file": "clip-4.mp4",
+   "credit": "FILE FOOTAGE: wayneterp, Take, CC BY 3.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Washington_Caps_Win_2018_Stanley_Cup_the_steps_at_National_Portrait_Gallery_Watch_Party_(1).webm",
+   "title": "Washington Caps Win 2018 Stanley Cup the steps at National Portrait Gallery Watch Party (1).webm",
+   "q": "National Archives Washington DC",
+   "seg": 0
+  },
+  {
+   "file": "clip-5.mp4",
+   "credit": "FILE FOOTAGE: wayneterp, Take, CC BY 3.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Washington_Caps_Win_2018_Stanley_Cup_the_steps_at_National_Portrait_Gallery_Watch_Party_(1).webm",
+   "title": "Washington Caps Win 2018 Stanley Cup the steps at National Portrait Gallery Watch Party (1).webm",
+   "q": "National Archives Washington DC",
+   "seg": 1
+  },
+  {
+   "file": "clip-6.mp4",
+   "credit": "FILE FOOTAGE: wayneterp, Take, CC BY 3.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Washington_Caps_Win_2018_Stanley_Cup_the_steps_at_National_Portrait_Gallery_Watch_Party_(1).webm",
+   "title": "Washington Caps Win 2018 Stanley Cup the steps at National Portrait Gallery Watch Party (1).webm",
+   "q": "National Archives Washington DC",
+   "seg": 2
+  }
+ ],
+ "speed": 1.03
+}
