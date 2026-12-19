@@ -1,0 +1,190 @@
+{
+ "id": "0437-short",
+ "flavor": "news",
+ "format": "short",
+ "style": "editorial",
+ "tone": "tragedy",
+ "comp": "studio",
+ "voice": "ms:en-US-BrianNeural",
+ "date": "Dec 19, 2026",
+ "region": "India",
+ "title": "Families Despair After Deadly Coal Mine Explosion In India #shorts",
+ "story": "‘I want my brother back’: Families of missing Indian coal miners despair",
+ "sources": [
+  "mathrubhumi.com: https://english.mathrubhumi.com/news/india/a-mothers-wait-a-sisters-tears-an-agonising-wait-for-news-from-the-depths-of-chinakuri-mine-q61hzeop",
+  "aljazeera.com: https://www.aljazeera.com/news/2026/12/18/i-want-my-brother-back-families-of-missing-indian-coal-miners-despair",
+  "gulfnews.com: https://gulfnews.com/world/asia/india/we-want-our-men-back-families-break-down-as-missing-coal-miners-remain-trapped-in-west-bengal-1.500788540",
+  "theprint.in: https://theprint.in/ground-reports/asansol-coal-mine-blast-chinakuri-33-dead-families-dna-tests/3129121/",
+  "hindustantimes.com: https://www.hindustantimes.com/india-news/we-just-want-him-to-come-out-alive-families-of-trapped-bengal-mine-workers-await-their-rescue-101797216818790.html",
+  "theweek.in: https://www.theweek.in/wire-updates/national/2026/12/14/bengal-mine-blast-anguish-turns-to-anger-as-families-protest-alleged-safety-lapses-at-colliery.html"
+ ],
+ "image_queries": [
+  "Asansol India",
+  "coal mine rescue operation"
+ ],
+ "footage_queries": [
+  "India coal mine rescue",
+  "Asansol coal mine accident",
+  "NDRF rescue team India",
+  "West Bengal mine disaster",
+  "Indian Army rescue operation",
+  "Chinakuri mine site",
+  "coal mine security barricades",
+  "hospital DNA testing India",
+  "families waiting outside mine",
+  "rescue workers toxic gas"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "An underground explosion trapped dozens of workers at an Indian coal mine, sparking a multi-day rescue operation.",
+   "src": "aljazeera.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "COAL MINE BLAST",
+    "big": "Deadly Blast | Traps Miners",
+    "sub": "Multi-day rescue underway in West Bengal",
+    "subAt": "West",
+    "photo": "img-0.jpg",
+    "see": "coal mine",
+    "credit": "File photo: Ravi Dwivedi, CC BY-SA 4.0"
+   },
+   "say": "An underground explosion trapped dozens of workers at an Indian coal mine, sparking a multiday rescue operation."
+  },
+  {
+   "id": "01-quote",
+   "text": "Rescuers faced hazardous conditions with toxic gases like carbon monoxide and methane filling the tunnels.",
+   "src": "globalnews.ca",
+   "vis": {
+    "type": "quote",
+    "quote": "Noxious gases, as we know, carbon monoxide was there and H2S and CH4 were there.",
+    "who": "Mayukh Maiti, engineer",
+    "at": "gases",
+    "photo": "img-0.jpg",
+    "see": "Mayukh Maiti",
+    "credit": "File photo: Ravi Dwivedi, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "02-number",
+   "text": "Reports cite a rising death toll reaching 42, while families maintain an agonizing vigil behind security barricades.",
+   "src": "aljazeera.com",
+   "vis": {
+    "type": "number",
+    "title": "Confirmed Death Toll",
+    "items": [
+     {
+      "value": "42",
+      "label": "reported dead",
+      "at": "42"
+     }
+    ]
+   }
+  },
+  {
+   "id": "03-photo",
+   "text": "Medical personnel treated relatives who fell ill from extreme stress, while authorities began DNA testing at the local hospital.",
+   "src": "theprint.in",
+   "vis": {
+    "type": "photo",
+    "photo": "img-0.jpg",
+    "see": "Asansol District Hospital",
+    "caption": "Families await DNA matching results",
+    "at": "DNA",
+    "credit": "File photo: Ravi Dwivedi, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "04-quote",
+   "text": "Sadanand Tanti, father of a missing miner, says every loudspeaker announcement brings nothing but disappointment.",
+   "src": "aljazeera.com",
+   "vis": {
+    "type": "headline",
+    "big": "Sadanand Tanti, father",
+    "sub": "",
+    "photo": "img-0.jpg",
+    "see": "Sadanand Tanti",
+    "credit": "File photo: Ravi Dwivedi, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "05-list",
+   "text": "Multi-agency teams continue operating in shifts around the clock to locate remaining missing workers.",
+   "src": "hindustantimes.com",
+   "vis": {
+    "type": "list",
+    "title": "Rescue Agencies",
+    "items": [
+     {
+      "label": "Eastern Coalfields Ltd",
+      "at": "teams"
+     },
+     {
+      "label": "National Disaster Response Force",
+      "at": "teams"
+     },
+     {
+      "label": "Indian Army",
+      "at": "teams"
+     }
+    ]
+   }
+  },
+  {
+   "id": "06-outro",
+   "text": "How do we prevent safety lapses in restarted mines? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How do we prevent safety lapses in restarted mines?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Ravi Dwivedi, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Asansol_Junction_Railway_Station,_India.jpg",
+   "title": "Asansol Junction Railway Station, India.jpg",
+   "q": "Asansol India"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: thejuicemedia, 2016, CC BY 3.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Honest_Government_Ad_Adani_Coal_Mine-n_C8S4Bz91M.webm",
+   "title": "Honest Government Ad Adani Coal Mine-n C8S4Bz91M.webm",
+   "q": "coal mine",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: thejuicemedia, 2016, CC BY 3.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Honest_Government_Ad_Adani_Coal_Mine-n_C8S4Bz91M.webm",
+   "title": "Honest Government Ad Adani Coal Mine-n C8S4Bz91M.webm",
+   "q": "coal mine",
+   "seg": 1
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "FILE FOOTAGE: thejuicemedia, 2016, CC BY 3.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Honest_Government_Ad_Adani_Coal_Mine-n_C8S4Bz91M.webm",
+   "title": "Honest Government Ad Adani Coal Mine-n C8S4Bz91M.webm",
+   "q": "coal mine",
+   "seg": 2
+  }
+ ],
+ "ms_voice": "en-US-BrianNeural",
+ "ms_rate": "+12%",
+ "ms_pitch": "+5Hz",
+ "ms_volume": "+8%",
+ "ms_punch": "soft"
+}
