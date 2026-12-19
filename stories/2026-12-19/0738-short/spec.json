@@ -1,0 +1,250 @@
+{
+ "id": "0738-short",
+ "flavor": "news",
+ "format": "short",
+ "style": "journalism",
+ "tone": "conflict",
+ "comp": "studio",
+ "voice": "af_heart",
+ "date": "Dec 19, 2026",
+ "region": "United Kingdom",
+ "title": "UK Prime Minister Plans To Scrap House Of Lords #shorts",
+ "story": "UK PM’s plan to scrap the House of Lords faces unusual palace response. What comes next?",
+ "sources": [
+  "cnn.com: https://www.cnn.com/2026/12/18/uk/house-of-lords-andy-burnham-palace-king-charles-response-intl",
+  "the-independent.com: https://www.the-independent.com/news/uk/politics/andy-burnham-house-of-lords-buckingham-palace-10-year-plan-b3105026.html",
+  "newscord.org: https://newscord.org/watchdog/article/ec8caa64-a525-4e3b-94a1-ced59eb6f6fd",
+  "localnews8.com: https://localnews8.com/news/2026/12/18/uk-pms-plan-to-scrap-the-house-of-lords-faces-unusual-palace-response-what-comes-next/",
+  "courthousenews.com: https://www.courthousenews.com/burnham-denies-rift-with-king-charles-iii-over-plan-to-replace-house-of-lords/"
+ ],
+ "image_queries": [
+  "UK Parliament London",
+  "Buckingham Palace London"
+ ],
+ "footage_queries": [
+  "UK Parliament London",
+  "House of Lords chamber",
+  "Buckingham Palace London",
+  "Andy Burnham UK",
+  "King Charles III UK"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "UK Prime Minister Andy Burnham just announced a plan to abolish the 700-year-old House of Lords.",
+   "src": "cnn.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "UK POLITICS",
+    "big": "Abolishing The | House Of Lords",
+    "sub": "700-year-old chamber faces removal",
+    "subAt": "House",
+    "photo": "img-0.jpg",
+    "see": "UK Parliament London",
+    "credit": "File photo: Diliff, CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "01-photo",
+   "text": "The proposal triggered a rare intervention from Buckingham Palace, seeking assurances on how the upper chamber strengths will be protected.",
+   "src": "itv.news.com",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-4.mp4",
+    "caption": "Palace seeks assurances",
+    "at": "Palace",
+    "see": "Buckingham Palace London",
+    "credit": "FILE FOOTAGE: UK Parliament, 2012, CC BY 3.0"
+   }
+  },
+  {
+   "id": "02-quote",
+   "text": "Prime Minister Burnham denied opening up a rift with King Charles III, stating Britain can not be a museum state.",
+   "src": "associatedpress.com",
+   "vis": {
+    "type": "quote",
+    "quote": "Britain can't be a museum state, where we look at the pageantry more than the modern need.",
+    "who": "Andy Burnham, UK Prime Minister",
+    "at": "Burnham",
+    "bg": "clip-5.mp4",
+    "credit": "FILE FOOTAGE: UK Parliament, 2012, CC BY 3.0"
+   }
+  },
+  {
+   "id": "03-headline",
+   "text": "The plan would replace the unelected peers with an elected Senate of the Nations and Regions.",
+   "src": "cnn.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "NEW SENATE",
+    "big": "Elected Senate | Proposed",
+    "sub": "Replacing unelected peers",
+    "subAt": "Senate",
+    "photo": "clip-3.mp4",
+    "see": "House of Lords chamber",
+    "credit": "FILE FOOTAGE: UK Parliament, 2012, CC BY 3.0"
+   }
+  },
+  {
+   "id": "04-versus",
+   "text": "Critics like Conservative deputy leader Alex Burghart called the proposal a dangerous distraction.",
+   "src": "bbc.com",
+   "vis": {
+    "type": "versus",
+    "left": {
+     "label": "Prime Minister",
+     "value": "Modernize politics"
+    },
+    "right": {
+     "label": "Conservatives",
+     "value": "Dangerous distraction",
+     "at": "Conservative"
+    },
+    "bg": "clip-6.mp4",
+    "credit": "FILE FOOTAGE: UK Parliament, 2012, CC BY 3.0"
+   }
+  },
+  {
+   "id": "05-outro",
+   "text": "How should the UK balance centuries of tradition with modern political reform? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How should the UK balance tradition with reform?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Diliff, CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Buckingham_Palace,_London_-_April_2009.jpg",
+   "title": "Buckingham Palace, London - April 2009.jpg",
+   "q": "Buckingham Palace London"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: Kauko Helavuo, 2015, CC BY 3.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:THE_WASHING_(Buckingham_Palace,_London,_UK)_4K.webm",
+   "title": "THE WASHING (Buckingham Palace, London, UK) 4K.webm",
+   "q": "Buckingham Palace London",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: Kauko Helavuo, 2015, CC BY 3.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:THE_WASHING_(Buckingham_Palace,_London,_UK)_4K.webm",
+   "title": "THE WASHING (Buckingham Palace, London, UK) 4K.webm",
+   "q": "Buckingham Palace London",
+   "seg": 1
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "FILE FOOTAGE: Kauko Helavuo, 2015, CC BY 3.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:THE_WASHING_(Buckingham_Palace,_London,_UK)_4K.webm",
+   "title": "THE WASHING (Buckingham Palace, London, UK) 4K.webm",
+   "q": "Buckingham Palace London",
+   "seg": 2
+  },
+  {
+   "file": "clip-3.mp4",
+   "credit": "FILE FOOTAGE: UK Parliament, 2012, CC BY 3.0",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:How_does_the_House_of_Lords_work-_Jump_Start.webm",
+   "title": "How does the House of Lords work- Jump Start.webm",
+   "q": "House of Lords chamber",
+   "seg": 0
+  },
+  {
+   "file": "clip-4.mp4",
+   "credit": "FILE FOOTAGE: UK Parliament, 2012, CC BY 3.0",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:How_does_the_House_of_Lords_work-_Jump_Start.webm",
+   "title": "How does the House of Lords work- Jump Start.webm",
+   "q": "House of Lords chamber",
+   "seg": 1
+  },
+  {
+   "file": "clip-5.mp4",
+   "credit": "FILE FOOTAGE: UK Parliament, 2012, CC BY 3.0",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:How_does_the_House_of_Lords_work-_Jump_Start.webm",
+   "title": "How does the House of Lords work- Jump Start.webm",
+   "q": "House of Lords chamber",
+   "seg": 2
+  },
+  {
+   "file": "clip-6.mp4",
+   "credit": "FILE FOOTAGE: UK Parliament, 2012, CC BY 3.0",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:What_is_the_House_of_Lords-_Jump_Start.webm",
+   "title": "What is the House of Lords- Jump Start.webm",
+   "q": "House of Lords chamber",
+   "seg": 0
+  },
+  {
+   "file": "clip-7.mp4",
+   "credit": "FILE FOOTAGE: UK Parliament, 2012, CC BY 3.0",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:What_is_the_House_of_Lords-_Jump_Start.webm",
+   "title": "What is the House of Lords- Jump Start.webm",
+   "q": "House of Lords chamber",
+   "seg": 1
+  },
+  {
+   "file": "clip-8.mp4",
+   "credit": "FILE FOOTAGE: UK Parliament, 2012, CC BY 3.0",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:What_is_the_House_of_Lords-_Jump_Start.webm",
+   "title": "What is the House of Lords- Jump Start.webm",
+   "q": "House of Lords chamber",
+   "seg": 2
+  },
+  {
+   "file": "clip-9.mp4",
+   "credit": "FILE FOOTAGE: Kauko Helavuo, 2015, CC BY 3.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:%22The_Royal%22_Surprise_2015_(Buckingham_Palace,_London,_UK)_4K.webm",
+   "title": "\"The Royal\" Surprise 2015 (Buckingham Palace, London, UK) 4K.webm",
+   "q": "Buckingham Palace London",
+   "seg": 0
+  },
+  {
+   "file": "clip-10.mp4",
+   "credit": "FILE FOOTAGE: Kauko Helavuo, 2015, CC BY 3.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:%22The_Royal%22_Surprise_2015_(Buckingham_Palace,_London,_UK)_4K.webm",
+   "title": "\"The Royal\" Surprise 2015 (Buckingham Palace, London, UK) 4K.webm",
+   "q": "Buckingham Palace London",
+   "seg": 1
+  },
+  {
+   "file": "clip-11.mp4",
+   "credit": "FILE FOOTAGE: Gzen92, 2011, CC BY-SA 4.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Buckingham_Palace_-_D%C3%A9fil%C3%A9_(Londres,_Angleterre)_(2).ogv",
+   "title": "Buckingham Palace - Défilé (Londres, Angleterre) (2).ogv",
+   "q": "Buckingham Palace London",
+   "seg": 0
+  }
+ ],
+ "speed": 1.03
+}
