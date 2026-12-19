@@ -1,0 +1,251 @@
+{
+ "id": "2308-short",
+ "flavor": "mystery",
+ "format": "short",
+ "style": "collage",
+ "tone": "science",
+ "comp": "studio",
+ "voice": "af_heart",
+ "date": "Dec 19, 2026",
+ "region": "Space",
+ "title": "NASA Images Capture Mysterious Object Near Sun #shorts",
+ "story": "NASA images capture mysterious object near Sun before it vanishes",
+ "sources": [
+  "ukrmedia.news: https://ukrmedia.news/en/science-tech/nasa-soho-bright-object-near-sun-explained/",
+  "ibtimes.co.uk: https://www.ibtimes.co.uk/glowing-object-spotted-nasa-esa-soho-probe-near-sun-prompts-it-was-aliens-remark-debate-1839686"
+ ],
+ "image_queries": [
+  "SOHO spacecraft",
+  "Sun coronagraph"
+ ],
+ "footage_queries": [
+  "SOHO spacecraft LASCO C3",
+  "Sun space observatory",
+  "NASA solar observatory",
+  "spacecraft debris in space",
+  "Lagrangian point L1",
+  "solar coronagraph images",
+  "NASA space footage",
+  "SOHO satellite",
+  "Sun corona imagery",
+  "space instruments"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "A glowing object appeared near the Sun on December 15, 2026, and then vanished.",
+   "src": "ukrmedia.news",
+   "vis": {
+    "type": "headline",
+    "kicker": "SUN ANOMALY",
+    "big": "Mystery Object | Near Sun",
+    "sub": "Captured by SOHO",
+    "subAt": "Sun",
+    "photo": "img-1.jpg",
+    "see": "SOHO spacecraft",
+    "credit": "File photo: NASA, Public domain"
+   }
+  },
+  {
+   "id": "01-photo",
+   "text": "Images captured by the SOHO spacecraft stationed 1.5 million kilometers away show the bright spot.",
+   "src": "ukrmedia.news",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-0.mp4",
+    "caption": "SOHO captures mysterious bright spot",
+    "at": "spacecraft",
+    "see": "SOHO spacecraft",
+    "credit": "FILE FOOTAGE: NASA's Goddard Space Flight Center/SDO, 2017, Public domain"
+   }
+  },
+  {
+   "id": "02-number",
+   "text": "The object appeared at 20:18 UTC and drifted away for about 2 hours before leaving the frame.",
+   "src": "ukrmedia.news; ibtimes.co.uk",
+   "vis": {
+    "type": "number",
+    "title": "Duration and Time",
+    "items": [
+     {
+      "value": "2 hours",
+      "label": "drift duration",
+      "at": "2"
+     }
+    ],
+    "bg": "clip-2.mp4",
+    "credit": "FILE FOOTAGE: NASA's Goddard Space Flight Center/SDO, 2017, Public domain"
+   }
+  },
+  {
+   "id": "03-quote",
+   "text": "UkrMedia News reported that NASA has not issued any official confirmation about the sighting.",
+   "src": "ukrmedia.news",
+   "vis": {
+    "type": "quote",
+    "quote": "NASA has not issued any official confirmation",
+    "who": "UkrMedia News",
+    "bg": "clip-0.mp4",
+    "credit": "FILE FOOTAGE: NASA's Goddard Space Flight Center/SDO, 2017, Public domain"
+   }
+  },
+  {
+   "id": "04-versus",
+   "text": "Blogger Stefan Burns suggested an extraterrestrial origin for the mysterious spot.",
+   "src": "ibtimes.co.uk",
+   "vis": {
+    "type": "versus",
+    "left": {
+     "label": "Stefan Burns",
+     "value": "Extraterrestrial origin",
+     "at": "Burns"
+    },
+    "right": {
+     "label": "Experts",
+     "value": "Spacecraft debris"
+    },
+    "bg": "clip-2.mp4",
+    "credit": "FILE FOOTAGE: NASA's Goddard Space Flight Center/SDO, 2017, Public domain"
+   }
+  },
+  {
+   "id": "05-photo",
+   "text": "Engineering experts attributed it to spacecraft debris or a tiny space rock hitting the camera.",
+   "src": "ibtimes.co.uk",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-1.mp4",
+    "caption": "Experts suggest spacecraft debris",
+    "at": "debris",
+    "see": "SOHO spacecraft",
+    "credit": "FILE FOOTAGE: NASA's Goddard Space Flight Center/SDO, 2017, Public domain"
+   }
+  },
+  {
+   "id": "06-outro",
+   "text": "Is this object space debris or something unknown? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "Is this object space debris or something unknown?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Cgruda, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:NASA_SOHO_spacecraft.png",
+   "title": "NASA SOHO spacecraft.png",
+   "q": "SOHO spacecraft"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: NASA, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:View_from_SOHO_spacecraft_photo16.jpg",
+   "title": "View from SOHO spacecraft photo16.jpg",
+   "q": "SOHO spacecraft"
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: NASA/MSFC, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Skylab_White_Light_Coronagraph_(7018205).jpg",
+   "title": "Skylab White Light Coronagraph (7018205).jpg",
+   "q": "Sun coronagraph"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: NASA's Goddard Space Flight Center/SDO, 2017, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:NASA%27s_Solar_Dynamics_Observatory-_Year_7_Ultra_HD_(4k).webm",
+   "title": "NASA's Solar Dynamics Observatory- Year 7 Ultra HD (4k).webm",
+   "q": "NASA solar observatory",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: NASA's Goddard Space Flight Center/SDO, 2017, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:NASA%27s_Solar_Dynamics_Observatory-_Year_7_Ultra_HD_(4k).webm",
+   "title": "NASA's Solar Dynamics Observatory- Year 7 Ultra HD (4k).webm",
+   "q": "NASA solar observatory",
+   "seg": 1
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "FILE FOOTAGE: NASA's Goddard Space Flight Center/SDO, 2017, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:NASA%27s_Solar_Dynamics_Observatory-_Year_7_Ultra_HD_(4k).webm",
+   "title": "NASA's Solar Dynamics Observatory- Year 7 Ultra HD (4k).webm",
+   "q": "NASA solar observatory",
+   "seg": 2
+  },
+  {
+   "file": "clip-3.mp4",
+   "credit": "FILE FOOTAGE: NASA's Scientific Visualization Studio - Advocates in Manpow, 21 J, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Mirror_Assembly_for_Roman_Space_Telescope_Arrives_to_NASA_Goddard_(SVS3_-_14760_-_Footage_Roman_Mirror_from_RAW_footage).webm",
+   "title": "Mirror Assembly for Roman Space Telescope Arrives to NASA Goddard (SVS3 - 14760 - Footage Roman Mirror from RAW footage).webm",
+   "q": "NASA space footage",
+   "seg": 0
+  },
+  {
+   "file": "clip-4.mp4",
+   "credit": "FILE FOOTAGE: NASA's Scientific Visualization Studio - Advocates in Manpow, 21 J, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Mirror_Assembly_for_Roman_Space_Telescope_Arrives_to_NASA_Goddard_(SVS3_-_14760_-_Footage_Roman_Mirror_from_RAW_footage).webm",
+   "title": "Mirror Assembly for Roman Space Telescope Arrives to NASA Goddard (SVS3 - 14760 - Footage Roman Mirror from RAW footage).webm",
+   "q": "NASA space footage",
+   "seg": 1
+  },
+  {
+   "file": "clip-5.mp4",
+   "credit": "FILE FOOTAGE: NASA's Scientific Visualization Studio - Advocates in Manpow, 21 J, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Mirror_Assembly_for_Roman_Space_Telescope_Arrives_to_NASA_Goddard_(SVS3_-_14760_-_Footage_Roman_Mirror_from_RAW_footage).webm",
+   "title": "Mirror Assembly for Roman Space Telescope Arrives to NASA Goddard (SVS3 - 14760 - Footage Roman Mirror from RAW footage).webm",
+   "q": "NASA space footage",
+   "seg": 2
+  },
+  {
+   "file": "clip-6.mp4",
+   "credit": "FILE FOOTAGE: NASA's Scientific Visualization Studio - eMITS/Scott Wiessin, 29 J, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Roman_Space_Telescope%27s_Instruments_and_Mirror_attached_to_the_Spacecraft_Bus_(SVS1_-_14761_-_Footage_Romans_mirrors_added_to_Instruments_and_Bus).webm",
+   "title": "Roman Space Telescope's Instruments and Mirror attached to the Spacecraft Bus (SVS1 - 14761 - Footage Romans mirrors added to Instruments and Bus).webm",
+   "q": "space instruments",
+   "seg": 0
+  },
+  {
+   "file": "clip-7.mp4",
+   "credit": "FILE FOOTAGE: NASA's Scientific Visualization Studio - eMITS/Scott Wiessin, 29 J, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Roman_Space_Telescope%27s_Instruments_and_Mirror_attached_to_the_Spacecraft_Bus_(SVS1_-_14761_-_Footage_Romans_mirrors_added_to_Instruments_and_Bus).webm",
+   "title": "Roman Space Telescope's Instruments and Mirror attached to the Spacecraft Bus (SVS1 - 14761 - Footage Romans mirrors added to Instruments and Bus).webm",
+   "q": "space instruments",
+   "seg": 1
+  },
+  {
+   "file": "clip-8.mp4",
+   "credit": "FILE FOOTAGE: NASA's Scientific Visualization Studio - eMITS/Scott Wiessin, 29 J, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Roman_Space_Telescope%27s_Instruments_and_Mirror_attached_to_the_Spacecraft_Bus_(SVS1_-_14761_-_Footage_Romans_mirrors_added_to_Instruments_and_Bus).webm",
+   "title": "Roman Space Telescope's Instruments and Mirror attached to the Spacecraft Bus (SVS1 - 14761 - Footage Romans mirrors added to Instruments and Bus).webm",
+   "q": "space instruments",
+   "seg": 2
+  }
+ ],
+ "speed": 1.03
+}
