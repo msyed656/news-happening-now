@@ -1,0 +1,209 @@
+{
+ "id": "1938-short",
+ "flavor": "news",
+ "format": "short",
+ "style": "journalism",
+ "tone": "conflict",
+ "comp": "studio",
+ "voice": "af_heart",
+ "date": "Dec 19, 2026",
+ "region": "France",
+ "title": "France Arrests Hundreds in Christmas Protests #shorts",
+ "story": "Police arrest hundreds as anti-government protests erupt across France amid Christmas rush",
+ "sources": [
+  "gulfnews.com: https://gulfnews.com/world/europe/tear-gas-arrests-as-france-cracks-down-on-pre-christmas-protests-1.500789278",
+  "freepressseries.co.uk: https://www.freepressseries.co.uk/news/national/26832384.france-deploys-70-000-police-officers-ahead-protests-cost-living/",
+  "bdnews24.com: https://bdnews24.com/world/europe/2o9jvakjbf",
+  "wionews.com: https://www.wionews.com/world/70-000-police-officers-boarded-up-stores-france-braces-for-another-nationwide-protest-ahead-of-christmas-1797666032520",
+  "indiatimes.com: https://timesofindia.indiatimes.com/world/europe/france-deploys-70000-police-amid-protest-fears-luxury-stores-board-up-ahead-of-christmas-shopping-rush/articleshow/136874224.cms"
+ ],
+ "image_queries": [
+  "Paris street police",
+  "France protests"
+ ],
+ "footage_queries": [
+  "Paris police tear gas",
+  "France Yellow Vests",
+  "Paris Christmas shopping",
+  "Marseille storefronts",
+  "Paris protest police",
+  "Bordeaux city center",
+  "France police deployment",
+  "Paris Place de la Republique",
+  "France security forces",
+  "Paris luxury boutiques"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "French police used tear gas and arrested 370 people as protests erupted nationwide during the Christmas shopping rush.",
+   "src": "gulfnews.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "FRANCE PROTESTS",
+    "big": "370 Arrested | Christmas Rush",
+    "sub": "Police use tear gas nationwide",
+    "subAt": "arrested",
+    "photo": "img-0.jpg",
+    "see": "Paris police",
+    "credit": "File photo: Jebulon, CC0"
+   }
+  },
+  {
+   "id": "01-number",
+   "text": "Authorities deployed 70,000 police officers and gendarmes, while businesses in Paris and Marseille boarded up windows.",
+   "src": "gulfnews.com",
+   "vis": {
+    "type": "number",
+    "title": "Security Deployment",
+    "items": [
+     {
+      "value": "70,000",
+      "label": "officers deployed",
+      "at": "70,000"
+     }
+    ],
+    "bg": "clip-0.mp4",
+    "credit": "FILE FOOTAGE: Kevin.B, 2013, CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "02-photo",
+   "text": "Court orders banned political demonstrations in central city areas in Paris and Bordeaux to prevent looting.",
+   "src": "gulfnews.com",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-0.mp4",
+    "caption": "Bans in central city areas",
+    "at": "banned",
+    "see": "Paris streets",
+    "credit": "FILE FOOTAGE: Kevin.B, 2013, CC BY-SA 3.0"
+   },
+   "say": "Court orders banned political demonstrations in central city areas in Paris and Bore-doe to prevent looting."
+  },
+  {
+   "id": "03-list",
+   "text": "Protesters included Yellow Vests, trade unions, and students pushing back against rising living costs.",
+   "src": "gulfnews.com",
+   "vis": {
+    "type": "list",
+    "title": "Protester Groups",
+    "items": [
+     {
+      "label": "Yellow Vests activists",
+      "at": "Vests"
+     },
+     {
+      "label": "Trade unions",
+      "at": "unions"
+     },
+     {
+      "label": "Students",
+      "at": "students"
+     }
+    ],
+    "bg": "clip-1.mp4",
+    "credit": "FILE FOOTAGE: Kevin.B, 2013, CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "04-quote",
+   "text": "One Paris banner read, Dear father Christmas, I would like to be able to protest.",
+   "src": "gulfnews.com",
+   "vis": {
+    "type": "quote",
+    "quote": "Dear father Christmas. I would like to be able to protest",
+    "who": "Protester banner in Paris",
+    "at": "banner"
+   }
+  },
+  {
+   "id": "05-headline",
+   "text": "Student group member Coppelia Moreau questioned the limitations, asking if a small permitted area is democracy.",
+   "src": "freepressseries.co.uk",
+   "vis": {
+    "type": "headline",
+    "kicker": "DEBATE",
+    "big": "Is This | Democracy?",
+    "sub": "Student groups question limits",
+    "subAt": "democracy",
+    "photo": "clip-1.mp4",
+    "see": "Coppelia Moreau",
+    "credit": "FILE FOOTAGE: Kevin.B, 2013, CC BY-SA 3.0"
+   },
+   "say": "Student group member Coppelia More-oh questioned the limitations, asking if a small permitted area is democracy."
+  },
+  {
+   "id": "06-outro",
+   "text": "How can governments balance public security with the right to protest? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How can governments balance security and protests?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Jebulon, CC0",
+   "page": "https://commons.wikimedia.org/wiki/File:Citro%C3%ABn_C5_Mk1_Phase_2_Police_Paris_grise.jpg",
+   "title": "Citroën C5 Mk1 Phase 2 Police Paris grise.jpg",
+   "q": "Paris police"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: Kevin.B, 2013, CC BY-SA 3.0",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Police_nationale_x2,_Paris_2013.ogv",
+   "title": "Police nationale x2, Paris 2013.ogv",
+   "q": "Paris police",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: Kevin.B, 2013, CC BY-SA 3.0",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Police_nationale_x2,_Paris_2013.ogv",
+   "title": "Police nationale x2, Paris 2013.ogv",
+   "q": "Paris police",
+   "seg": 1
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "FILE FOOTAGE: CreatorsCloud, 2020, CC BY 3.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Empty_Streets_of_Paris_COVID19.webm",
+   "title": "Empty Streets of Paris COVID19.webm",
+   "q": "Paris streets",
+   "seg": 0
+  },
+  {
+   "file": "clip-3.mp4",
+   "credit": "FILE FOOTAGE: CreatorsCloud, 2020, CC BY 3.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Empty_Streets_of_Paris_COVID19.webm",
+   "title": "Empty Streets of Paris COVID19.webm",
+   "q": "Paris streets",
+   "seg": 1
+  },
+  {
+   "file": "clip-4.mp4",
+   "credit": "FILE FOOTAGE: CreatorsCloud, 2020, CC BY 3.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Empty_Streets_of_Paris_COVID19.webm",
+   "title": "Empty Streets of Paris COVID19.webm",
+   "q": "Paris streets",
+   "seg": 2
+  }
+ ],
+ "speed": 1.03
+}
