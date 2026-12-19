@@ -1,0 +1,204 @@
+{
+ "id": "0237-short",
+ "flavor": "care",
+ "format": "short",
+ "style": "poster",
+ "tone": "serious",
+ "comp": "studio",
+ "voice": "ms:en-US-BrianNeural",
+ "date": "Dec 19, 2026",
+ "region": "United States",
+ "title": "US Soldier Convicted of Wire Fraud Over Maduro Prediction Bets #shorts",
+ "story": "Soldier Who Bet on Maduro Is Guilty of Wire Fraud, but Acquitted of Most Charges",
+ "sources": [
+  "pbs.org: https://www.pbs.org/newshour/nation/u-s-soldier-convicted-of-wire-fraud-in-case-involving-bets-on-maduros-ouster-in-venezuela",
+  "gvwire.com: https://gvwire.com/2026/12/18/us-soldier-convicted-of-wire-fraud-over-polymarket-bets-on-maduros-ouster/",
+  "washingtonpost.com: https://www.washingtonpost.com/national/2026/12/18/soldier-charged-polymarket-maduro-raid/15e59a78-fb35-11f1-bec4-04625276562d_story.html",
+  "aa.com.tr: https://www.aa.com.tr/en/americas/us-soldier-involved-in-maduro-capture-convicted-of-wire-fraud-over-polymarket-bets-reports/4164328",
+  "justice.gov: https://www.justice.gov/opa/pr/us-soldier-charged-using-classified-information-profit-prediction-market-bets",
+  "cnn.com: https://www.cnn.com/2026/12/18/us/van-dyke-trial-verdict"
+ ],
+ "image_queries": [
+  "Manhattan federal court",
+  "U.S. Capitol"
+ ],
+ "footage_queries": [
+  "Manhattan federal court building",
+  "U.S. District Court New York",
+  "U.S. Special Forces",
+  "Caracas street view",
+  "US warship at sea",
+  "New York federal courthouse",
+  "Manhattan courtroom exterior",
+  "U.S. Army soldier uniform",
+  "Polymarket betting platform",
+  "Caracas skyline Venezuela"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "A U.S. Army soldier who helped capture Nicolás Maduro just won a federal wire fraud conviction for betting on it.",
+   "src": "pbs.org; washingtonpost.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "VERDICT REACHED",
+    "big": "Soldier Convicted | Over Maduro Bets",
+    "sub": "Guilty of wire fraud",
+    "subAt": "conviction",
+    "see": "Manhattan federal court"
+   },
+   "say": "AU.S. Army soldier who helped capture Nicolás Maduro just won a federal wire fraud conviction for betting on it."
+  },
+  {
+   "id": "01-number",
+   "text": "Reports say 38-year-old master sergeant Gannon Ken Van Dyke placed thirty-two thousand dollars in bets on Polymarket.",
+   "src": "cnn.com; justice.gov",
+   "vis": {
+    "type": "number",
+    "title": "Initial Stakes",
+    "items": [
+     {
+      "value": "$32,000",
+      "label": "staked across 13 bets",
+      "at": "thousand"
+     }
+    ]
+   }
+  },
+  {
+   "id": "02-number",
+   "text": "Prosecutors say he used insider knowledge while awaiting the mission off the coast of Venezuela to pull in over four hundred thousand dollars in profit.",
+   "src": "justice.gov; washingtonpost.com",
+   "vis": {
+    "type": "number",
+    "title": "Total Winnings",
+    "items": [
+     {
+      "value": "$400,000+",
+      "label": "profit won",
+      "at": "hundred"
+     }
+    ]
+   }
+  },
+  {
+   "id": "03-quote",
+   "text": "Officials say the defendant abused a position of trust and misappropriated sensitive government information for personal gain.",
+   "src": "justice.gov; aa.com.tr",
+   "vis": {
+    "type": "quote",
+    "quote": "The defendant abused a position of trust, misappropriated sensitive government information.",
+    "who": "Sean Buckley, Deputy U.S. Attorney",
+    "at": "defendant"
+   }
+  },
+  {
+   "id": "04-versus",
+   "text": "Defense attorney Mark Geragos says the jury acquitted Van Dyke on four other charges, rejecting claims he used military secrets improperly.",
+   "src": "gvwire.com; washingtonpost.com",
+   "vis": {
+    "type": "versus",
+    "left": {
+     "label": "Guilty",
+     "value": "1 count of wire fraud",
+     "at": "acquitted"
+    },
+    "right": {
+     "label": "Not Guilty",
+     "value": "4 other charges",
+     "at": "charges"
+    }
+   },
+   "say": "Defense attorney Mark guh-RAHG-ohz says the jury acquitted Van Dyke on four other charges, rejecting claims he used military secrets improperly."
+  },
+  {
+   "id": "05-photo",
+   "text": "Records show Van Dyke faces up to twenty years in prison, with sentencing scheduled for June 25.",
+   "src": "cnn.com; justice.gov",
+   "vis": {
+    "type": "photo",
+    "caption": "Sentencing set for June 25",
+    "at": "prison",
+    "see": "Manhattan federal court"
+   }
+  },
+  {
+   "id": "06-outro",
+   "text": "How do prediction markets handle insider trading risks? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How do prediction markets handle insider trading risks?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: Sgt. Adrienne Brooks, 2013, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:U.S._and_Moldovan_Special_Forces_Train_Together_DOD_100736975.webm",
+   "title": "U.S. and Moldovan Special Forces Train Together DOD 100736975.webm",
+   "q": "U.S. Special Forces",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: Sgt. Adrienne Brooks, 2013, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:U.S._and_Moldovan_Special_Forces_Train_Together_DOD_100736975.webm",
+   "title": "U.S. and Moldovan Special Forces Train Together DOD 100736975.webm",
+   "q": "U.S. Special Forces",
+   "seg": 1
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "FILE FOOTAGE: Sgt. Adrienne Brooks, 2013, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:U.S._and_Moldovan_Special_Forces_Train_Together_DOD_100736975.webm",
+   "title": "U.S. and Moldovan Special Forces Train Together DOD 100736975.webm",
+   "q": "U.S. Special Forces",
+   "seg": 2
+  },
+  {
+   "file": "clip-3.mp4",
+   "credit": "FILE FOOTAGE: U.S. Capitol, 2015, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:New_U.S._Capitol_Dome_Cupola_Windows.webm",
+   "title": "New U.S. Capitol Dome Cupola Windows.webm",
+   "q": "U.S. Capitol",
+   "seg": 0
+  },
+  {
+   "file": "clip-4.mp4",
+   "credit": "FILE FOOTAGE: U.S. Capitol, 2015, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:New_U.S._Capitol_Dome_Cupola_Windows.webm",
+   "title": "New U.S. Capitol Dome Cupola Windows.webm",
+   "q": "U.S. Capitol",
+   "seg": 1
+  },
+  {
+   "file": "clip-5.mp4",
+   "credit": "FILE FOOTAGE: U.S. Capitol, 2015, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:New_U.S._Capitol_Dome_Cupola_Windows.webm",
+   "title": "New U.S. Capitol Dome Cupola Windows.webm",
+   "q": "U.S. Capitol",
+   "seg": 2
+  }
+ ],
+ "ms_voice": "en-US-BrianNeural",
+ "ms_rate": "+12%",
+ "ms_pitch": "+5Hz",
+ "ms_volume": "+8%",
+ "ms_punch": "soft"
+}
