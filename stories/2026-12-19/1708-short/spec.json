@@ -1,0 +1,157 @@
+{
+ "id": "1708-short",
+ "flavor": "mystery",
+ "format": "short",
+ "style": "collage",
+ "tone": "science",
+ "comp": "studio",
+ "voice": "af_heart",
+ "date": "Dec 19, 2026",
+ "region": "United States",
+ "title": "Stanford Student Solves Epstein Shredded Files Mystery With AI #shorts",
+ "story": "FBI’s Epstein Mystery Solved as College Kid Fixes Shredded Files",
+ "sources": [
+  "timesnownews.com: https://www.timesnownews.com/world/us/us-news/epstein-files-decoded-stanford-student-thijs-simonian-reveals-shredded-parts-chatgpt-article-156695848",
+  "indiatimes.com: https://timesofindia.indiatimes.com/technology/tech-news/20-year-old-stanford-student-says-that-he-found-109-pages-of-scans-of-shredded-paper-in-epstein-files-shares-how-he-used-gpt-6-3-astra-to-do-what-fbi-could-not/articleshow/136816457.cms",
+  "newsbreak.com: https://www.newsbreak.com/thedailybeast-513346/5078299607006-fbi-s-epstein-mystery-solved-as-college-kid-fixes-shredded-files",
+  "thedailybeast.com: https://www.thedailybeast.com/fbis-epstein-mystery-solved-as-college-kid-fixes-shredded-files",
+  "indianexpress.com: https://indianexpress.com/article/world/stanford-student-chatgpt-reassemble-shredded-epstein-files-fbi-11011551/",
+  "tribuneindia.com: https://www.tribuneindia.com/news/trending/us-student-uses-chatgpt-to-reconstruct-epstein-shredded-documents-claims-90-success-against-fbis-24-7/"
+ ],
+ "image_queries": [
+  "Stanford University campus",
+  "Jeffrey Epstein private island"
+ ],
+ "footage_queries": [
+  "Stanford University campus",
+  "FBI headquarters building",
+  "shredded paper documents",
+  "US Virgin Islands aerial view",
+  "computer code screen"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "A 20-year-old Stanford student just solved a mystery the FBI struggled with for years.",
+   "src": "thedailybeast.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "AI BREAKTHROUGH",
+    "big": "STUDENT SOLVES | FBI MYSTERY",
+    "sub": "Stanford student fixes files",
+    "subAt": "Stanford",
+    "photo": "img-0.jpg",
+    "see": "Stanford University campus",
+    "credit": "File photo: Unknown authorUnknown author, Public domain"
+   }
+  },
+  {
+   "id": "01-number",
+   "text": "Thijs Simonian used OpenAI's ChatGPT model GPT-6.3 Astra to process 109 pages of scanned shredded paper.",
+   "src": "indiatimes.com",
+   "vis": {
+    "type": "number",
+    "title": "Document Volume",
+    "items": [
+     {
+      "value": "109",
+      "label": "pages processed",
+      "at": "109"
+     }
+    ],
+    "bg": "clip-0.mp4",
+    "credit": "FILE FOOTAGE: Federal Bureau of Investigation, 2025, Public domain (US government, DVIDS)"
+   }
+  },
+  {
+   "id": "02-list",
+   "text": "Reports say the reconstructed files revealed everyday items like grocery receipts, travel records, and Amazon orders.",
+   "src": "indianexpress.com",
+   "vis": {
+    "type": "list",
+    "title": "Restored Files",
+    "items": [
+     {
+      "label": "grocery receipts",
+      "at": "grocery"
+     },
+     {
+      "label": "travel records",
+      "at": "travel"
+     }
+    ]
+   }
+  },
+  {
+   "id": "03-photo",
+   "text": "The documents were recovered from Epstein's private island, Little St. James, in the U.S. Virgin Islands.",
+   "src": "tribuneindia.com",
+   "vis": {
+    "type": "photo",
+    "photo": "img-0.jpg",
+    "caption": "Little St. James island",
+    "at": "island",
+    "see": "US Virgin Islands",
+    "credit": "File photo: Unknown authorUnknown author, Public domain"
+   }
+  },
+  {
+   "id": "04-quote",
+   "text": "Simonian stated he completed the digital reassembly within six hours, calling it like solving a puzzle.",
+   "src": "CBS News",
+   "vis": {
+    "type": "quote",
+    "quote": "It's like solving a puzzle",
+    "who": "Thijs Simonian, Stanford Student",
+    "at": "puzzle"
+   }
+  },
+  {
+   "id": "05-headline",
+   "text": "It is not yet confirmed who specifically shredded those exact documents or why they were left next to that desk.",
+   "src": "timesnownews.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "UNANSWERED",
+    "big": "UNKNOWN | SHREDDER MOTIVE",
+    "sub": "Exact details unconfirmed",
+    "subAt": "confirmed",
+    "photo": "clip-0.mp4",
+    "see": "paper shredder",
+    "credit": "FILE FOOTAGE: Federal Bureau of Investigation, 2025, Public domain (US government, DVIDS)"
+   }
+  },
+  {
+   "id": "06-outro",
+   "text": "How will advanced AI change how investigators handle physical evidence? Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How will advanced AI change physical evidence recovery?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Unknown authorUnknown author, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:First_women_voters_in_St_Thoma,_US_Virgin_Islands_(page_1).jpg",
+   "title": "First women voters in St Thoma, US Virgin Islands (page 1).jpg",
+   "q": "US Virgin Islands"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: Federal Bureau of Investigation, 2025, Public domain (US government, DVIDS)",
+   "old": true,
+   "rel": true,
+   "page": "https://www.dvidshub.net/video/974123/fbi-headquarters",
+   "title": "FBI Headquarters",
+   "q": "FBI headquarters building",
+   "seg": 0
+  }
+ ],
+ "speed": 1.03
+}
