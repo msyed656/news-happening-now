@@ -6529,7 +6529,20 @@
    "ok": true,
    "problems": [],
    "actions": []
+  },
+  {
+   "at": "2026-12-19T03:31:28.040Z",
+   "ok": false,
+   "problems": [
+    {
+     "what": "Hourly Short is late",
+     "detail": "last one uploaded 2.3 h ago: https://youtube.com/shorts/j9vTQSNPEo4"
+    }
+   ],
+   "actions": [
+    "restarted the hourly Short chain"
+   ]
   }
  ],
- "status": "healthy"
+ "status": "Hourly Short is late"
 }
