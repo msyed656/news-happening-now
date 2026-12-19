@@ -1,0 +1,174 @@
+{
+ "id": "0038-short",
+ "flavor": "mystery",
+ "format": "short",
+ "style": "journalism",
+ "tone": "serious",
+ "comp": "studio",
+ "voice": "af_heart",
+ "date": "Dec 19, 2026",
+ "region": "Canada and United States",
+ "title": "Abandoned Plane Found in Canada After US Takeoff #shorts",
+ "story": "Pilot's whereabouts remain a mystery as NH plane found abandoned in Canada",
+ "sources": [
+  "fox13news.com: https://www.fox13news.com/news/convicted-hacker-flagged-flight-risk-leaves-us-plane-vanishes-new-hampshire-police-say",
+  "cp24.com: https://www.cp24.com/news/canada/2026/12/18/manhunt-underway-after-american-fugitives-plane-lands-at-quebec-airport/",
+  "newswest9.com: https://www.newswest9.com/article/news/nation-world/missing-pilot-in-new-hampshire-likely-fled-the-country/507-48b0b2c4-1972-4761-a842-97b4d13a446e",
+  "newscentermaine.com: https://www.newscentermaine.com/article/news/crime/us-fugitives-missing-nh-plane-lands-quebec-international-manhunt-continues-crime/97-b6d0eb7f-222b-47ee-8b44-4cb0e6e2bcec",
+  "boston25news.com: https://www.boston25news.com/news/local/new-photos-show-abandoned-plane-canada-linked-pilot-who-vanished-new-hampshire/XCRHKXDBLFHYHOJT7Q6Y5AA2UY/",
+  "citynews.ca: https://montreal.citynews.ca/2026/12/18/plane-american-fugitive-found-quebec/"
+ ],
+ "image_queries": [
+  "Saint Hyacinthe Airport",
+  "Laconia Municipal Airport"
+ ],
+ "footage_queries": [
+  "Saint Hyacinthe Airport",
+  "Laconia Municipal Airport",
+  "Piper PA 28",
+  "Quebec provincial police",
+  "FBI headquarters",
+  "New Hampshire State Police",
+  "Montreal Quebec",
+  "Coos County New Hampshire",
+  "Berlin Regional Airport",
+  "US Canadian border"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "A small airplane that vanished from U.S. radar was found abandoned at an airport in Canada.",
+   "src": "fox13news.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "PLANE MYSTERY",
+    "big": "Abandoned Plane | Found in Canada",
+    "sub": "Vanished from US radar",
+    "subAt": "Canada",
+    "photo": "img-0.jpg",
+    "see": "Saint Hyacinthe Airport",
+    "credit": "File photo: Wilfredo Rodríguez (Wilfredor), CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "01-photo",
+   "text": "The 1973 Piper PA-28 took off from New Hampshire on Sunday, December 13, 2026, before its transponder dropped off radar.",
+   "src": "cp24.com",
+   "vis": {
+    "type": "photo",
+    "photo": "img-0.jpg",
+    "see": "Piper PA 28",
+    "caption": "1973 Piper aircraft",
+    "at": "New",
+    "credit": "File photo: Wilfredo Rodríguez (Wilfredor), CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "02-headline",
+   "text": "On Thursday afternoon, Canadian provincial police located the aircraft abandoned at Saint Hyacinthe Airport in Quebec, with no one on board.",
+   "src": "boston25news.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "QUEBEC DISCOVERY",
+    "big": "No One Found | On Board",
+    "sub": "Located by provincial police",
+    "subAt": "Quebec",
+    "photo": "img-0.jpg",
+    "see": "Montreal Quebec",
+    "credit": "File photo: Wilfredo Rodríguez (Wilfredor), CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "03-number",
+   "text": "Authorities identified the pilot as 31-year-old Andrew Mahn, a federal felon on supervised release following a guilty plea for passport and wire fraud.",
+   "src": "newswest9.com",
+   "vis": {
+    "type": "number",
+    "title": "Pilot Details",
+    "items": [
+     {
+      "value": "31",
+      "label": "Age of Andrew Mahn",
+      "at": "Andrew"
+     }
+    ]
+   }
+  },
+  {
+   "id": "04-quote",
+   "text": "Officials state that Mahn may have left Canada, while his exact current whereabouts remain unconfirmed by law enforcement.",
+   "src": "citynews.ca",
+   "vis": {
+    "type": "quote",
+    "quote": "all indications suggest that the presumed pilot may have left Canada",
+    "who": "Sûreté du Québec",
+    "at": "Canada"
+   }
+  },
+  {
+   "id": "05-photo",
+   "text": "An international manhunt is ongoing as the FBI and Canadian police investigate the circumstances of the flight.",
+   "src": "newscentermaine.com",
+   "vis": {
+    "type": "photo",
+    "photo": "img-0.jpg",
+    "see": "FBI headquarters",
+    "caption": "International investigation ongoing",
+    "at": "FBI",
+    "credit": "File photo: Wilfredo Rodríguez (Wilfredor), CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "06-outro",
+   "text": "How can authorities better secure cross border flights? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How can authorities better secure cross border flights?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Wilfredo Rodríguez (Wilfredor), CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Panorama_360_of_Basilique_Saint-Patrick,_Montreal,_Quebec,_Canada.jpg",
+   "title": "Panorama 360 of Basilique Saint-Patrick, Montreal, Quebec, Canada.jpg",
+   "q": "Montreal Quebec"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: SleaY, 2020, CC BY-SA 4.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Piper_PA-28_aut-40_2020-04-16.webm",
+   "title": "Piper PA-28 aut-40 2020-04-16.webm",
+   "q": "Piper PA 28",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: SleaY, 2020, CC BY-SA 4.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Piper_PA-28_aut-40_2020-04-16.webm",
+   "title": "Piper PA-28 aut-40 2020-04-16.webm",
+   "q": "Piper PA 28",
+   "seg": 1
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "FILE FOOTAGE: SleaY, 2020, CC BY-SA 4.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Piper_PA-28_aut-40_2020-04-16.webm",
+   "title": "Piper PA-28 aut-40 2020-04-16.webm",
+   "q": "Piper PA 28",
+   "seg": 2
+  }
+ ],
+ "speed": 1.03
+}
