@@ -1,0 +1,280 @@
+{
+ "id": "1308-short",
+ "flavor": "care",
+ "format": "short",
+ "style": "editorial",
+ "tone": "conflict",
+ "comp": "studio",
+ "voice": "ms:en-US-BrianNeural",
+ "date": "Dec 19, 2026",
+ "region": "Palm Beach",
+ "title": "Trump Tells South Korea Troops Could Leave Over Trade Gap #shorts",
+ "story": "Trump presses South Korea on trade gap, troop costs at summit",
+ "sources": [
+  "nationthailand.com: https://www.nationthailand.com/news/world/40074823",
+  "internazionale.it: https://www.internazionale.it/ultime-notizie-reuters/2026/12/18/trump-threatens-to-pull-troops-from-south-korea-unless-seoul-pays-more",
+  "pbs.org: https://www.pbs.org/newshour/politics/trump-threatens-to-pull-u-s-troops-from-south-korea-unless-deal-on-trade-is-reached",
+  "channelnewsasia.com: https://www.channelnewsasia.com/world/donald-trump-lee-jae-myung-south-korea-trade-surpls-defence-spending-6726846"
+ ],
+ "image_queries": [
+  "Mar-a-Lago",
+  "Seoul skyline"
+ ],
+ "footage_queries": [
+  "Mar-a-Lago resort",
+  "Palm Beach Florida",
+  "Donald Trump",
+  "South Korea flag",
+  "U.S. Capitol",
+  "Seoul city",
+  "White House",
+  "South Korea military",
+  "Florida coastline",
+  "Washington DC"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "Trump told South Korea that U.S. troops could leave if they don't fix the trade gap.",
+   "src": "nationthailand.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "SUMMIT TENSIONS",
+    "big": "Leave If No Deal | Over Trade Gap",
+    "sub": "Trump presses South Korea",
+    "subAt": "Korea",
+    "photo": "clip-8.mp4",
+    "see": "Donald Trump",
+    "credit": "Footage: The White House, 2026, Public domain"
+   }
+  },
+  {
+   "id": "01-photo",
+   "text": "The two leaders met at the Mar-a-Lago resort in Florida on Friday.",
+   "src": "nationthailand.com",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-9.mp4",
+    "see": "Mar-a-Lago",
+    "caption": "Mar-a-Lago summit in Florida",
+    "at": "Florida",
+    "credit": "Footage: The White House, 2026, Public domain"
+   }
+  },
+  {
+   "id": "02-number",
+   "text": "Trump cited a trade deficit of $90 billion with South Korea.",
+   "src": "nationthailand.com",
+   "vis": {
+    "type": "number",
+    "title": "Trade Deficit",
+    "items": [
+     {
+      "value": "$90 billion",
+      "label": "U.S. trade deficit",
+      "at": "deficit"
+     }
+    ],
+    "bg": "clip-10.mp4",
+    "credit": "Footage: The White House, 2026, Public domain"
+   }
+  },
+  {
+   "id": "03-quote",
+   "text": "Trump stated, Hopefully, we can work something out. And if we can't, we'll have to leave.",
+   "src": "nationthailand.com",
+   "vis": {
+    "type": "quote",
+    "quote": "Hopefully, we can work something out. And if we can't, we'll have to leave.",
+    "who": "Donald Trump, U.S. President",
+    "at": "leave",
+    "bg": "clip-1.mp4",
+    "credit": "FILE FOOTAGE: 1st Marine Aircraft Wing, 2026, Public domain (US government, DVIDS)"
+   }
+  },
+  {
+   "id": "04-number",
+   "text": "President Lee noted South Korea's long-term goal of spending 3.5% of GDP on defense.",
+   "src": "reuters.com",
+   "vis": {
+    "type": "number",
+    "title": "Defense Spending",
+    "items": [
+     {
+      "value": "3.5% of GDP",
+      "label": "defense budget goal",
+      "at": "GDP"
+     }
+    ],
+    "bg": "clip-0.mp4",
+    "credit": "FILE FOOTAGE: AFN Daegu, 2025, Public domain (US government, DVIDS)"
+   }
+  },
+  {
+   "id": "05-photo",
+   "text": "Officials confirmed that both nations agreed to continue consultations on trade and defense costs.",
+   "src": "nationthailand.com",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-0.mp4",
+    "see": "Lee Jae Myung",
+    "caption": "Consultations continue",
+    "at": "consultations",
+    "credit": "FILE FOOTAGE: AFN Daegu, 2025, Public domain (US government, DVIDS)"
+   }
+  },
+  {
+   "id": "06-outro",
+   "text": "How should allies balance trade and defense costs? Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How should allies balance trade and defense costs?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Jud McCranie, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Mar-a-Lago,_Palm_Beach._FL,_US.jpg",
+   "title": "Mar-a-Lago, Palm Beach. FL, US.jpg",
+   "q": "Mar-a-Lago"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: J. Cook for US National Park Service, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Mar-A-Lago,_Palm_Beach,_Florida,_United_States_-_Exterior,_March_1999.jpg",
+   "title": "Mar-A-Lago, Palm Beach, Florida, United States - Exterior, March 1999.jpg",
+   "q": "Mar-a-Lago"
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: mauveine.kim, CC0",
+   "page": "https://commons.wikimedia.org/wiki/File:Seoul_Skyline_Night_2018.jpg",
+   "title": "Seoul Skyline Night 2018.jpg",
+   "q": "Seoul skyline"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: AFN Daegu, 2025, Public domain (US government, DVIDS)",
+   "old": true,
+   "rel": true,
+   "page": "https://www.dvidshub.net/video/985670/us-president-donald-trump-departs-south-korea",
+   "title": "U.S. President Donald Trump Departs South Korea",
+   "q": "Lee Jae Myung",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: 1st Marine Aircraft Wing, 2026, Public domain (US government, DVIDS)",
+   "old": true,
+   "rel": true,
+   "page": "https://www.dvidshub.net/video/1005070/freedom-flag-261-ramps-up-gwangju-air-base",
+   "title": "Freedom Flag 26.1 ramps up at Gwangju Air Base",
+   "q": "South Korea flag",
+   "seg": 0
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "FILE FOOTAGE: U.S. Capitol, 2015, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:New_U.S._Capitol_Dome_Cupola_Windows.webm",
+   "title": "New U.S. Capitol Dome Cupola Windows.webm",
+   "q": "U.S. Capitol",
+   "seg": 0
+  },
+  {
+   "file": "clip-3.mp4",
+   "credit": "FILE FOOTAGE: U.S. Capitol, 2015, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:New_U.S._Capitol_Dome_Cupola_Windows.webm",
+   "title": "New U.S. Capitol Dome Cupola Windows.webm",
+   "q": "U.S. Capitol",
+   "seg": 1
+  },
+  {
+   "file": "clip-4.mp4",
+   "credit": "FILE FOOTAGE: U.S. Capitol, 2015, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:New_U.S._Capitol_Dome_Cupola_Windows.webm",
+   "title": "New U.S. Capitol Dome Cupola Windows.webm",
+   "q": "U.S. Capitol",
+   "seg": 2
+  },
+  {
+   "file": "clip-5.mp4",
+   "credit": "FILE FOOTAGE: Whitehouse.gov, 2009, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:20090512_James_Earl_Jones_-_Othello_(I._iii)_at_the_White_House_(trimmed).ogv",
+   "title": "20090512 James Earl Jones - Othello (I. iii) at the White House (trimmed).ogv",
+   "q": "White House",
+   "seg": 0
+  },
+  {
+   "file": "clip-6.mp4",
+   "credit": "FILE FOOTAGE: Whitehouse.gov, 2009, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:20090512_James_Earl_Jones_-_Othello_(I._iii)_at_the_White_House_(trimmed).ogv",
+   "title": "20090512 James Earl Jones - Othello (I. iii) at the White House (trimmed).ogv",
+   "q": "White House",
+   "seg": 1
+  },
+  {
+   "file": "clip-7.mp4",
+   "credit": "FILE FOOTAGE: Whitehouse.gov, 2009, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:20090512_James_Earl_Jones_-_Othello_(I._iii)_at_the_White_House_(trimmed).ogv",
+   "title": "20090512 James Earl Jones - Othello (I. iii) at the White House (trimmed).ogv",
+   "q": "White House",
+   "seg": 2
+  },
+  {
+   "file": "clip-8.mp4",
+   "credit": "Footage: The White House, 2026, Public domain",
+   "old": false,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:President_Trump_Gaggles_with_Press_at_a_Halloween_Party_at_Mar-a-Lago,_Oct._31,_2026.webm",
+   "title": "President Trump Gaggles with Press at a Halloween Party at Mar-a-Lago, Oct. 31, 2026.webm",
+   "q": "Mar-a-Lago",
+   "seg": 0
+  },
+  {
+   "file": "clip-9.mp4",
+   "credit": "Footage: The White House, 2026, Public domain",
+   "old": false,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:President_Trump_Gaggles_with_Press_at_a_Halloween_Party_at_Mar-a-Lago,_Oct._31,_2026.webm",
+   "title": "President Trump Gaggles with Press at a Halloween Party at Mar-a-Lago, Oct. 31, 2026.webm",
+   "q": "Mar-a-Lago",
+   "seg": 1
+  },
+  {
+   "file": "clip-10.mp4",
+   "credit": "Footage: The White House, 2026, Public domain",
+   "old": false,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:President_Trump_Gaggles_with_Press_at_a_Halloween_Party_at_Mar-a-Lago,_Oct._31,_2026.webm",
+   "title": "President Trump Gaggles with Press at a Halloween Party at Mar-a-Lago, Oct. 31, 2026.webm",
+   "q": "Mar-a-Lago",
+   "seg": 2
+  }
+ ],
+ "pronunciation_hold": [
+  "Mar-a-Lago"
+ ],
+ "ms_voice": "en-US-BrianNeural",
+ "ms_rate": "+12%",
+ "ms_pitch": "+5Hz",
+ "ms_volume": "+8%",
+ "ms_punch": "soft"
+}

@@ -1,10 +1,6 @@
 {
  "covered": [
   {
-   "title": "Breaking news. - Major explosion in Serbia: Hundreds injured, village evacuated",
-   "at": "2026-12-12T10:11:41.357Z"
-  },
-  {
    "title": "A pro-business mayor is shaking up France’s presidential race",
    "at": "2026-12-12T11:13:41.607Z"
   },
@@ -1132,11 +1128,18 @@
    "kind": "long",
    "flavor": "mystery",
    "at": "2026-12-19T13:01:27.506Z"
+  },
+  {
+   "title": "Trump presses South Korea on trade gap, troop costs at summit",
+   "topic": "",
+   "kind": "short",
+   "flavor": "care",
+   "at": "2026-12-19T13:13:34.184Z"
   }
  ],
- "styleIdx": 0,
- "lastStyle": "journalism",
- "voice": "female",
+ "styleIdx": 2,
+ "lastStyle": "editorial",
+ "voice": "brian",
  "log": [
   {
    "at": "2026-12-11T06:27:48.576Z",
@@ -3155,6 +3158,16 @@
    "voice": "female",
    "youtube": "https://youtube.com/shorts/wwAo9GxdS3w",
    "upload_error": null
+  },
+  {
+   "at": "2026-12-19T13:13:34.185Z",
+   "kind": "short",
+   "flavor": "care",
+   "dir": "stories/2026-12-19/1308-short",
+   "style": "editorial",
+   "voice": "brian",
+   "youtube": null,
+   "upload_error": "/home/runner/work/news-happening-now/news-happening-now/tools/upload.mjs:9:44\n    at ModuleJob.run (node:internal/modules/esm/module_job:561:25)\n    at async node:internal/modules/esm/loader:647:26\n    at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:101:5)\n\nNode.js v24.24.0\n"
   }
  ]
 }
