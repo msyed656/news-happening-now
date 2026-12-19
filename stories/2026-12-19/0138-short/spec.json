@@ -1,0 +1,211 @@
+{
+ "id": "0138-short",
+ "flavor": "news",
+ "format": "short",
+ "style": "poster",
+ "tone": "serious",
+ "comp": "studio",
+ "voice": "af_heart",
+ "date": "Dec 19, 2026",
+ "region": "United States",
+ "title": "US Soldier Convicted in Polymarket Maduro Bet Case #shorts",
+ "story": "US soldier found guilty of wire fraud in $400,000 bet on Maduro's ouster",
+ "sources": [
+  "pbs.org: https://www.pbs.org/newshour/nation/u-s-soldier-convicted-of-wire-fraud-in-case-involving-bets-on-maduros-ouster-in-venezuela",
+  "cnn.com: https://www.cnn.com/2026/12/18/us/van-dyke-trial-verdict",
+  "mynorthwest.com: https://mynorthwest.com/national/us-soldier-convicted-of-wire-fraud-in-case-involving-polymarket-bets-on-maduros-ouster-in-venezuela/4313802",
+  "trtworld.com: https://www.trtworld.com/article/66ff973175b2",
+  "newswest9.com: https://www.newswest9.com/article/news/nation-world/us-soldier-charged-inside-info-maduro-capture-prediction-market/507-2594ad79-136c-49b7-931d-0d3241859347"
+ ],
+ "image_queries": [
+  "U.S. District Court for the Southern District of New York",
+  "Caracas"
+ ],
+ "footage_queries": [
+  "Manhattan federal court",
+  "US warship",
+  "Caracas street",
+  "Polymarket logo",
+  "US Special Forces",
+  "Nicolás Maduro",
+  "U.S. District Court",
+  "Federal jury",
+  "Military courtroom",
+  "New York courthouse"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "A U.S. soldier just made over $400,000 betting on the ouster of Nicolás Maduro.",
+   "src": "cnn.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "VERDICT REACHED",
+    "big": "Soldier Wins | $400K Bet",
+    "sub": "Polymarket wager on Maduro",
+    "subAt": "Polymarket",
+    "photo": "img-0.jpg",
+    "see": "Nicolás Maduro",
+    "credit": "File photo: Drug Enforcement Administration, Public domain"
+   },
+   "say": "AU.S. soldier just made over $400,000 betting on the ouster of Nicolás Maduro."
+  },
+  {
+   "id": "01-number",
+   "text": "Master Sergeant Gannon Ken Van Dyke placed wagers totaling roughly $32,000 while on a warship off Venezuela.",
+   "src": "pbs.org",
+   "vis": {
+    "type": "number",
+    "title": "Betting Details",
+    "items": [
+     {
+      "value": "$32,000",
+      "label": "total wagers",
+      "at": "$32,000"
+     },
+     {
+      "value": "$400,000",
+      "label": "total winnings"
+     }
+    ],
+    "bg": "clip-3.mp4",
+    "credit": "FILE FOOTAGE: 88th Air Base Wing, 2025, Public domain (US government, DVIDS)"
+   }
+  },
+  {
+   "id": "02-headline",
+   "text": "A Manhattan federal court jury found him guilty of wire fraud on Friday.",
+   "src": "cnn.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "FEDERAL COURT",
+    "big": "Guilty of | Wire Fraud",
+    "sub": "Manhattan jury decision",
+    "subAt": "jury",
+    "photo": "clip-3.mp4",
+    "see": "U.S. District Court for the Southern District of New York",
+    "credit": "FILE FOOTAGE: 88th Air Base Wing, 2025, Public domain (US government, DVIDS)"
+   }
+  },
+  {
+   "id": "03-versus",
+   "text": "He was acquitted of four other charges, including misuse of classified information.",
+   "src": "trtworld.com",
+   "vis": {
+    "type": "versus",
+    "left": {
+     "label": "Guilty",
+     "value": "Wire fraud"
+    },
+    "right": {
+     "label": "Acquitted",
+     "value": "Four other charges",
+     "at": "acquitted"
+    }
+   }
+  },
+  {
+   "id": "04-quote",
+   "text": "Defense attorney Mark Geragos says the jury agreed he just made a mistake.",
+   "src": "mynorthwest.com",
+   "vis": {
+    "type": "quote",
+    "quote": "We are enormously gratified that the jury found Gannon not guilty on four of five counts.",
+    "who": "Mark Geragos, Defense Attorney",
+    "at": "says"
+   }
+  },
+  {
+   "id": "05-number",
+   "text": "Van Dyke faces up to 20 years in prison, with sentencing scheduled for June 25, 2027.",
+   "src": "newswest9.com",
+   "vis": {
+    "type": "number",
+    "title": "Sentencing",
+    "items": [
+     {
+      "value": "20 years",
+      "label": "max prison sentence",
+      "at": "20"
+     }
+    ]
+   }
+  },
+  {
+   "id": "06-outro",
+   "text": "Where should the line be drawn on prediction markets? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "Where should the line be drawn on prediction markets?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Drug Enforcement Administration, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Nicol%C3%A1s_Maduro_being_escorted_by_the_DEA.jpg",
+   "title": "Nicolás Maduro being escorted by the DEA.jpg",
+   "q": "Nicolás Maduro"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: Ajay Suresh from New York, NY, USA, CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:U.S._District_Court_-_Southern_District_of_New_York_(48129021526).jpg",
+   "title": "U.S. District Court - Southern District of New York (48129021526).jpg",
+   "q": "U.S. District Court for the Southern District of New York"
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: Wilfredo Rodríguez (Wilfredor), CC0",
+   "page": "https://commons.wikimedia.org/wiki/File:El_Para%C3%ADso_tunnel_main_gate_of_Caracas.jpg",
+   "title": "El Paraíso tunnel main gate of Caracas.jpg",
+   "q": "Caracas"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: U.S. Army, circ, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:US_Army_Special_Forces_Dive_Team-1956.ogv",
+   "title": "US Army Special Forces Dive Team-1956.ogv",
+   "q": "US Special Forces",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: U.S. Army, circ, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:US_Army_Special_Forces_Dive_Team-1956.ogv",
+   "title": "US Army Special Forces Dive Team-1956.ogv",
+   "q": "US Special Forces",
+   "seg": 1
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "FILE FOOTAGE: U.S. Army, circ, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:US_Army_Special_Forces_Dive_Team-1956.ogv",
+   "title": "US Army Special Forces Dive Team-1956.ogv",
+   "q": "US Special Forces",
+   "seg": 2
+  },
+  {
+   "file": "clip-3.mp4",
+   "credit": "FILE FOOTAGE: 88th Air Base Wing, 2025, Public domain (US government, DVIDS)",
+   "old": true,
+   "rel": true,
+   "page": "https://www.dvidshub.net/video/958718/wright-patterson-afb-court-room-b-roll",
+   "title": "Wright-Patterson AFB Court Room B-Roll",
+   "q": "Military courtroom",
+   "seg": 0
+  }
+ ],
+ "speed": 1.03
+}
