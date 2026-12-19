@@ -7347,7 +7347,20 @@
    "actions": [
     "restarted the hourly Short chain"
    ]
+  },
+  {
+   "at": "2026-12-19T19:45:48.320Z",
+   "ok": false,
+   "problems": [
+    {
+     "what": "Run 50518304688 failed",
+     "detail": "Azure voice failed: check AZURE_SPEECH_KEY / region, or the free monthly limit.",
+     "fix": "human",
+     "log": "make\tUNKNOWN STEP\t2026-12-19T18:13:21.2401330Z Error: pronunciation still wrong for: Montpellier (add a respelling to kit/qa/news-terms.tsv); not uploaded\nmake\tUNKNOWN STEP\t2026-12-19T18:13:21.2475838Z UPLOAD FAILED: \nmake\tUNKNOWN STEP\t2026-12-19T18:13:21.2858779Z ##[error]Process completed with exit code 1.\nmake\tUNKNOWN STEP\t2026-12-19T18:13:22.0463514Z (node:7239) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.\nmake\tUNKNOWN STEP\t2026-12-19T18:13:23.7475523Z ^[[36;1mgit commit -qm \"story: $(cat .last-story 2>/dev/null || echo failed run)\"^[[0m\nmake\tUNKNOWN STEP\t2026-12-19T18:13:23.7475893Z ^[[36;1m# several runs can finish together: retry, and on a clash keep this run's records (never fails the run)^[[0m"
+    }
+   ],
+   "actions": []
   }
  ],
- "status": "Hourly Short is late; Run 50518304688 failed"
+ "status": "Run 50518304688 failed"
 }
