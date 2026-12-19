@@ -1,0 +1,991 @@
+{
+ "fps": 30,
+ "total": 49.095,
+ "width": 1080,
+ "height": 1920,
+ "style": "editorial",
+ "tone": "conflict",
+ "backdrop": "img-0.jpg",
+ "scenes": [
+  {
+   "id": "00-headline",
+   "start": 0,
+   "voStart": 0.55,
+   "dur": 6.192,
+   "text": "France deployed 70,000 police officers nationwide as cost of living protests hit city centers.",
+   "src": "thehill.com; whio.com",
+   "file": "stories/2026-12-19/1808-short/vo/scene-0.wav",
+   "sentences": [
+    {
+     "text": "France deployed 70,000 police officers nationwide as cost of living protests hit city centers.",
+     "start": 0.55,
+     "end": 5.972
+    }
+   ],
+   "words": [
+    {
+     "w": "France",
+     "k": "france",
+     "start": 0.55,
+     "end": 0.954
+    },
+    {
+     "w": "deployed",
+     "k": "deployed",
+     "start": 0.954,
+     "end": 1.473
+    },
+    {
+     "w": "70,000",
+     "k": "70000",
+     "start": 1.473,
+     "end": 1.877
+    },
+    {
+     "w": "police",
+     "k": "police",
+     "start": 1.877,
+     "end": 2.28
+    },
+    {
+     "w": "officers",
+     "k": "officers",
+     "start": 2.28,
+     "end": 2.8
+    },
+    {
+     "w": "nationwide",
+     "k": "nationwide",
+     "start": 2.8,
+     "end": 3.434
+    },
+    {
+     "w": "as",
+     "k": "as",
+     "start": 3.434,
+     "end": 3.607
+    },
+    {
+     "w": "cost",
+     "k": "cost",
+     "start": 3.607,
+     "end": 3.895
+    },
+    {
+     "w": "of",
+     "k": "of",
+     "start": 3.895,
+     "end": 4.069
+    },
+    {
+     "w": "living",
+     "k": "living",
+     "start": 4.069,
+     "end": 4.472
+    },
+    {
+     "w": "protests",
+     "k": "protests",
+     "start": 4.472,
+     "end": 4.991
+    },
+    {
+     "w": "hit",
+     "k": "hit",
+     "start": 4.991,
+     "end": 5.222
+    },
+    {
+     "w": "city",
+     "k": "city",
+     "start": 5.222,
+     "end": 5.511
+    },
+    {
+     "w": "centers.",
+     "k": "centers",
+     "start": 5.511,
+     "end": 5.972
+    }
+   ],
+   "vis": {
+    "type": "headline",
+    "kicker": "MASSIVE DEPLOYMENT",
+    "big": "70,000 Police | Deployed In France",
+    "sub": "Cost of living protests spark bans",
+    "subAt": "protests",
+    "photo": "img-1.jpg",
+    "see": "French police",
+    "credit": "File photo: Jebulon, CC0"
+   }
+  },
+  {
+   "id": "01-map",
+   "start": 6.192,
+   "voStart": 6.292,
+   "dur": 8.029,
+   "text": "Authorities banned demonstrations and march routes in Paris, Marseille, Lyon, Bordeaux, Rennes, and Montpellier.",
+   "src": "whio.com; newagebd.net",
+   "file": "stories/2026-12-19/1808-short/vo/scene-1.wav",
+   "sentences": [
+    {
+     "text": "Authorities banned demonstrations and march routes in Paris, Marseille, Lyon, Bordeaux, Rennes, and Montpellier.",
+     "start": 6.292,
+     "end": 14.001
+    }
+   ],
+   "words": [
+    {
+     "w": "Authorities",
+     "k": "authorities",
+     "start": 6.292,
+     "end": 7.118
+    },
+    {
+     "w": "banned",
+     "k": "banned",
+     "start": 7.118,
+     "end": 7.6
+    },
+    {
+     "w": "demonstrations",
+     "k": "demonstrations",
+     "start": 7.6,
+     "end": 8.632
+    },
+    {
+     "w": "and",
+     "k": "and",
+     "start": 8.632,
+     "end": 8.908
+    },
+    {
+     "w": "march",
+     "k": "march",
+     "start": 8.908,
+     "end": 9.321
+    },
+    {
+     "w": "routes",
+     "k": "routes",
+     "start": 9.321,
+     "end": 9.802
+    },
+    {
+     "w": "in",
+     "k": "in",
+     "start": 9.802,
+     "end": 10.009
+    },
+    {
+     "w": "Paris,",
+     "k": "paris",
+     "start": 10.009,
+     "end": 10.491
+    },
+    {
+     "w": "Marseille,",
+     "k": "marseille",
+     "start": 10.491,
+     "end": 11.248
+    },
+    {
+     "w": "Lyon,",
+     "k": "lyon",
+     "start": 11.248,
+     "end": 11.661
+    },
+    {
+     "w": "Bordeaux,",
+     "k": "bordeaux",
+     "start": 11.661,
+     "end": 12.349
+    },
+    {
+     "w": "Rennes,",
+     "k": "rennes",
+     "start": 12.349,
+     "end": 12.9
+    },
+    {
+     "w": "and",
+     "k": "and",
+     "start": 12.9,
+     "end": 13.175
+    },
+    {
+     "w": "Montpellier.",
+     "k": "montpellier",
+     "start": 13.175,
+     "end": 14.001
+    }
+   ],
+   "vis": {
+    "type": "map",
+    "title": "Banned Cities",
+    "places": [
+     {
+      "name": "France",
+      "label": "Paris",
+      "at": "Paris"
+     },
+     {
+      "name": "France",
+      "label": "Marseille",
+      "at": "Marseille"
+     }
+    ],
+    "at": "Paris"
+   }
+  },
+  {
+   "id": "02-photo",
+   "start": 14.221,
+   "voStart": 14.321,
+   "dur": 5.886,
+   "text": "Police used tear gas to disperse small crowds after labor unions and youth activists called for the new protests.",
+   "src": "thehill.com; newagebd.net",
+   "file": "stories/2026-12-19/1808-short/vo/scene-2.wav",
+   "sentences": [
+    {
+     "text": "Police used tear gas to disperse small crowds after labor unions and youth activists called for the new protests.",
+     "start": 14.321,
+     "end": 19.887
+    }
+   ],
+   "words": [
+    {
+     "w": "Police",
+     "k": "police",
+     "start": 14.321,
+     "end": 14.666
+    },
+    {
+     "w": "used",
+     "k": "used",
+     "start": 14.666,
+     "end": 14.912
+    },
+    {
+     "w": "tear",
+     "k": "tear",
+     "start": 14.912,
+     "end": 15.158
+    },
+    {
+     "w": "gas",
+     "k": "gas",
+     "start": 15.158,
+     "end": 15.355
+    },
+    {
+     "w": "to",
+     "k": "to",
+     "start": 15.355,
+     "end": 15.503
+    },
+    {
+     "w": "disperse",
+     "k": "disperse",
+     "start": 15.503,
+     "end": 15.946
+    },
+    {
+     "w": "small",
+     "k": "small",
+     "start": 15.946,
+     "end": 16.242
+    },
+    {
+     "w": "crowds",
+     "k": "crowds",
+     "start": 16.242,
+     "end": 16.587
+    },
+    {
+     "w": "after",
+     "k": "after",
+     "start": 16.587,
+     "end": 16.882
+    },
+    {
+     "w": "labor",
+     "k": "labor",
+     "start": 16.882,
+     "end": 17.178
+    },
+    {
+     "w": "unions",
+     "k": "unions",
+     "start": 17.178,
+     "end": 17.523
+    },
+    {
+     "w": "and",
+     "k": "and",
+     "start": 17.523,
+     "end": 17.72
+    },
+    {
+     "w": "youth",
+     "k": "youth",
+     "start": 17.72,
+     "end": 18.015
+    },
+    {
+     "w": "activists",
+     "k": "activists",
+     "start": 18.015,
+     "end": 18.508
+    },
+    {
+     "w": "called",
+     "k": "called",
+     "start": 18.508,
+     "end": 18.853
+    },
+    {
+     "w": "for",
+     "k": "for",
+     "start": 18.853,
+     "end": 19.05
+    },
+    {
+     "w": "the",
+     "k": "the",
+     "start": 19.05,
+     "end": 19.247
+    },
+    {
+     "w": "new",
+     "k": "new",
+     "start": 19.247,
+     "end": 19.444
+    },
+    {
+     "w": "protests.",
+     "k": "protests",
+     "start": 19.444,
+     "end": 19.887
+    }
+   ],
+   "vis": {
+    "type": "photo",
+    "photo": "clip-8.mp4",
+    "caption": "Tear gas used in Paris",
+    "see": "Paris police tear gas",
+    "at": "gas",
+    "credit": "FILE FOOTAGE: Kevin.B, 2013, CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "03-number",
+   "start": 20.107,
+   "voStart": 20.207,
+   "dur": 7.432,
+   "text": "The Interior Ministry says roughly 3,600 people gathered nationwide, including about 600 protesters in Paris.",
+   "src": "whio.com",
+   "file": "stories/2026-12-19/1808-short/vo/scene-3.wav",
+   "sentences": [
+    {
+     "text": "The Interior Ministry says roughly 3,600 people gathered nationwide, including about 600 protesters in Paris.",
+     "start": 20.207,
+     "end": 27.319
+    }
+   ],
+   "words": [
+    {
+     "w": "The",
+     "k": "the",
+     "start": 20.207,
+     "end": 20.468
+    },
+    {
+     "w": "Interior",
+     "k": "interior",
+     "start": 20.468,
+     "end": 21.055
+    },
+    {
+     "w": "Ministry",
+     "k": "ministry",
+     "start": 21.055,
+     "end": 21.642
+    },
+    {
+     "w": "says",
+     "k": "says",
+     "start": 21.642,
+     "end": 21.969
+    },
+    {
+     "w": "roughly",
+     "k": "roughly",
+     "start": 21.969,
+     "end": 22.491
+    },
+    {
+     "w": "3,600",
+     "k": "3600",
+     "start": 22.491,
+     "end": 22.882
+    },
+    {
+     "w": "people",
+     "k": "people",
+     "start": 22.882,
+     "end": 23.339
+    },
+    {
+     "w": "gathered",
+     "k": "gathered",
+     "start": 23.339,
+     "end": 23.926
+    },
+    {
+     "w": "nationwide,",
+     "k": "nationwide",
+     "start": 23.926,
+     "end": 24.709
+    },
+    {
+     "w": "including",
+     "k": "including",
+     "start": 24.709,
+     "end": 25.362
+    },
+    {
+     "w": "about",
+     "k": "about",
+     "start": 25.362,
+     "end": 25.753
+    },
+    {
+     "w": "600",
+     "k": "600",
+     "start": 25.753,
+     "end": 26.014
+    },
+    {
+     "w": "protesters",
+     "k": "protesters",
+     "start": 26.014,
+     "end": 26.732
+    },
+    {
+     "w": "in",
+     "k": "in",
+     "start": 26.732,
+     "end": 26.928
+    },
+    {
+     "w": "Paris.",
+     "k": "paris",
+     "start": 26.928,
+     "end": 27.319
+    }
+   ],
+   "vis": {
+    "type": "number",
+    "title": "Provisional Turnout",
+    "items": [
+     {
+      "value": "3,600",
+      "label": "nationwide",
+      "at": "3,600"
+     },
+     {
+      "value": "600",
+      "label": "in Paris",
+      "at": "600"
+     }
+    ],
+    "bg": "clip-8.mp4",
+    "credit": "FILE FOOTAGE: Kevin.B, 2013, CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "04-quote",
+   "start": 27.539,
+   "voStart": 27.639,
+   "dur": 6.713,
+   "text": "Interior Minister Laurent Nunez criticized organizers for an insurrectionist tone and warned police would be unyielding.",
+   "src": "thehill.com",
+   "file": "stories/2026-12-19/1808-short/vo/scene-4.wav",
+   "sentences": [
+    {
+     "text": "Interior Minister Laurent Nunez criticized organizers for an insurrectionist tone and warned police would be unyielding.",
+     "start": 27.639,
+     "end": 34.032
+    }
+   ],
+   "words": [
+    {
+     "w": "Interior",
+     "k": "interior",
+     "start": 27.639,
+     "end": 28.118
+    },
+    {
+     "w": "Minister",
+     "k": "minister",
+     "start": 28.118,
+     "end": 28.598
+    },
+    {
+     "w": "Laurent",
+     "k": "laurent",
+     "start": 28.598,
+     "end": 29.024
+    },
+    {
+     "w": "Nunez",
+     "k": "nunez",
+     "start": 29.024,
+     "end": 29.344
+    },
+    {
+     "w": "criticized",
+     "k": "criticized",
+     "start": 29.344,
+     "end": 29.93
+    },
+    {
+     "w": "organizers",
+     "k": "organizers",
+     "start": 29.93,
+     "end": 30.516
+    },
+    {
+     "w": "for",
+     "k": "for",
+     "start": 30.516,
+     "end": 30.729
+    },
+    {
+     "w": "an",
+     "k": "an",
+     "start": 30.729,
+     "end": 30.889
+    },
+    {
+     "w": "insurrectionist",
+     "k": "insurrectionist",
+     "start": 30.889,
+     "end": 31.741
+    },
+    {
+     "w": "tone",
+     "k": "tone",
+     "start": 31.741,
+     "end": 32.008
+    },
+    {
+     "w": "and",
+     "k": "and",
+     "start": 32.008,
+     "end": 32.221
+    },
+    {
+     "w": "warned",
+     "k": "warned",
+     "start": 32.221,
+     "end": 32.594
+    },
+    {
+     "w": "police",
+     "k": "police",
+     "start": 32.594,
+     "end": 32.967
+    },
+    {
+     "w": "would",
+     "k": "would",
+     "start": 32.967,
+     "end": 33.286
+    },
+    {
+     "w": "be",
+     "k": "be",
+     "start": 33.286,
+     "end": 33.446
+    },
+    {
+     "w": "unyielding.",
+     "k": "unyielding",
+     "start": 33.446,
+     "end": 34.032
+    }
+   ],
+   "vis": {
+    "type": "headline",
+    "big": "Laurent Nuñez, Interior Minister",
+    "sub": "",
+    "photo": "img-0.jpg",
+    "see": "Laurent Nuñez",
+    "credit": "File photo: Arthur Empereur, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "05-headline",
+   "start": 34.252,
+   "voStart": 34.352,
+   "dur": 5.743,
+   "text": "Authorities plan to maintain strict security parameters and transport checks throughout the weekend heading into Christmas.",
+   "src": "thehill.com; whio.com",
+   "file": "stories/2026-12-19/1808-short/vo/scene-5.wav",
+   "sentences": [
+    {
+     "text": "Authorities plan to maintain strict security parameters and transport checks throughout the weekend heading into Christmas.",
+     "start": 34.352,
+     "end": 39.775
+    }
+   ],
+   "words": [
+    {
+     "w": "Authorities",
+     "k": "authorities",
+     "start": 34.352,
+     "end": 34.881
+    },
+    {
+     "w": "plan",
+     "k": "plan",
+     "start": 34.881,
+     "end": 35.102
+    },
+    {
+     "w": "to",
+     "k": "to",
+     "start": 35.102,
+     "end": 35.234
+    },
+    {
+     "w": "maintain",
+     "k": "maintain",
+     "start": 35.234,
+     "end": 35.631
+    },
+    {
+     "w": "strict",
+     "k": "strict",
+     "start": 35.631,
+     "end": 35.939
+    },
+    {
+     "w": "security",
+     "k": "security",
+     "start": 35.939,
+     "end": 36.336
+    },
+    {
+     "w": "parameters",
+     "k": "parameters",
+     "start": 36.336,
+     "end": 36.821
+    },
+    {
+     "w": "and",
+     "k": "and",
+     "start": 36.821,
+     "end": 36.997
+    },
+    {
+     "w": "transport",
+     "k": "transport",
+     "start": 36.997,
+     "end": 37.438
+    },
+    {
+     "w": "checks",
+     "k": "checks",
+     "start": 37.438,
+     "end": 37.747
+    },
+    {
+     "w": "throughout",
+     "k": "throughout",
+     "start": 37.747,
+     "end": 38.232
+    },
+    {
+     "w": "the",
+     "k": "the",
+     "start": 38.232,
+     "end": 38.408
+    },
+    {
+     "w": "weekend",
+     "k": "weekend",
+     "start": 38.408,
+     "end": 38.761
+    },
+    {
+     "w": "heading",
+     "k": "heading",
+     "start": 38.761,
+     "end": 39.114
+    },
+    {
+     "w": "into",
+     "k": "into",
+     "start": 39.114,
+     "end": 39.334
+    },
+    {
+     "w": "Christmas.",
+     "k": "christmas",
+     "start": 39.334,
+     "end": 39.775
+    }
+   ],
+   "vis": {
+    "type": "headline",
+    "kicker": "SECURITY CHECKS",
+    "big": "Strict Security | Through Weekend",
+    "sub": "Heading into Christmas holiday",
+    "subAt": "Weekend",
+    "photo": "clip-9.mp4",
+    "see": "Paris train station",
+    "credit": "FILE FOOTAGE: Kevin.B, 2013, CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "06-outro",
+   "start": 39.995,
+   "voStart": 40.095,
+   "dur": 9.1,
+   "text": "How can governments balance public safety and the right to protest during economic crises? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "file": "stories/2026-12-19/1808-short/vo/scene-6.wav",
+   "sentences": [
+    {
+     "text": "How can governments balance public safety and the right to protest during economic crises? Tell us in the comments. Follow for news every hour.",
+     "start": 40.095,
+     "end": 47.995
+    }
+   ],
+   "words": [
+    {
+     "w": "How",
+     "k": "how",
+     "start": 40.095,
+     "end": 40.316
+    },
+    {
+     "w": "can",
+     "k": "can",
+     "start": 40.316,
+     "end": 40.537
+    },
+    {
+     "w": "governments",
+     "k": "governments",
+     "start": 40.537,
+     "end": 41.2
+    },
+    {
+     "w": "balance",
+     "k": "balance",
+     "start": 41.2,
+     "end": 41.642
+    },
+    {
+     "w": "public",
+     "k": "public",
+     "start": 41.642,
+     "end": 42.029
+    },
+    {
+     "w": "safety",
+     "k": "safety",
+     "start": 42.029,
+     "end": 42.415
+    },
+    {
+     "w": "and",
+     "k": "and",
+     "start": 42.415,
+     "end": 42.636
+    },
+    {
+     "w": "the",
+     "k": "the",
+     "start": 42.636,
+     "end": 42.857
+    },
+    {
+     "w": "right",
+     "k": "right",
+     "start": 42.857,
+     "end": 43.189
+    },
+    {
+     "w": "to",
+     "k": "to",
+     "start": 43.189,
+     "end": 43.354
+    },
+    {
+     "w": "protest",
+     "k": "protest",
+     "start": 43.354,
+     "end": 43.796
+    },
+    {
+     "w": "during",
+     "k": "during",
+     "start": 43.796,
+     "end": 44.183
+    },
+    {
+     "w": "economic",
+     "k": "economic",
+     "start": 44.183,
+     "end": 44.68
+    },
+    {
+     "w": "crises?",
+     "k": "crises",
+     "start": 44.68,
+     "end": 45.122
+    },
+    {
+     "w": "Tell",
+     "k": "tell",
+     "start": 45.122,
+     "end": 45.398
+    },
+    {
+     "w": "us",
+     "k": "us",
+     "start": 45.398,
+     "end": 45.564
+    },
+    {
+     "w": "in",
+     "k": "in",
+     "start": 45.564,
+     "end": 45.73
+    },
+    {
+     "w": "the",
+     "k": "the",
+     "start": 45.73,
+     "end": 45.951
+    },
+    {
+     "w": "comments.",
+     "k": "comments",
+     "start": 45.951,
+     "end": 46.503
+    },
+    {
+     "w": "Follow",
+     "k": "follow",
+     "start": 46.503,
+     "end": 46.89
+    },
+    {
+     "w": "for",
+     "k": "for",
+     "start": 46.89,
+     "end": 47.111
+    },
+    {
+     "w": "news",
+     "k": "news",
+     "start": 47.111,
+     "end": 47.387
+    },
+    {
+     "w": "every",
+     "k": "every",
+     "start": 47.387,
+     "end": 47.719
+    },
+    {
+     "w": "hour.",
+     "k": "hour",
+     "start": 47.719,
+     "end": 47.995
+    }
+   ],
+   "vis": {
+    "type": "outro",
+    "q": "How can governments balance safety and protest?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "cues": {
+  "boom": {
+   "t": 0,
+   "sfx": "boom"
+  },
+  "01-map.in": {
+   "t": 6.192,
+   "sfx": "whoosh"
+  },
+  "02-photo.in": {
+   "t": 14.221,
+   "sfx": "whoosh"
+  },
+  "03-number.in": {
+   "t": 20.107,
+   "sfx": "whoosh"
+  },
+  "03-number.n0": {
+   "t": 22.491,
+   "sfx": "ticks12"
+  },
+  "03-number.n0end": {
+   "t": 23.491,
+   "sfx": "stamp"
+  },
+  "03-number.n1": {
+   "t": 25.753,
+   "sfx": "ticks12"
+  },
+  "03-number.n1end": {
+   "t": 26.753,
+   "sfx": "stamp"
+  },
+  "04-quote.in": {
+   "t": 27.539,
+   "sfx": "whoosh"
+  },
+  "04-quote.big": {
+   "t": 27.589,
+   "sfx": "thud"
+  },
+  "05-headline.in": {
+   "t": 34.252,
+   "sfx": "whoosh"
+  },
+  "05-headline.big": {
+   "t": 34.302,
+   "sfx": "thud"
+  },
+  "06-outro.in": {
+   "t": 39.995,
+   "sfx": "whoosh"
+  },
+  "06-outro.q": {
+   "t": 40.095,
+   "sfx": "stamp"
+  },
+  "06-outro.cta": {
+   "t": 40.095,
+   "sfx": "pop"
+  }
+ },
+ "sources": [
+  "thehill.com: https://thehill.com/homenews/ap/ap-international/ap-france-deploys-70000-police-and-imposes-restrictions-on-cost-of-living-protests/",
+  "whio.com: https://www.whio.com/news/world/france-deploys-70000/EIOAZQNUEY3APGRGYRRDRSOMEE/",
+  "newagebd.net: https://www.newagebd.net/post/europe/327604/france-deploys-mass-police-presence-for-new-protests"
+ ],
+ "date": "Dec 19, 2026",
+ "region": "France",
+ "tension": "03-number"
+}
