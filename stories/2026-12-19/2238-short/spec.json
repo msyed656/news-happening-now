@@ -1,0 +1,230 @@
+{
+ "id": "2238-short",
+ "flavor": "news",
+ "format": "short",
+ "style": "journalism",
+ "tone": "conflict",
+ "comp": "studio",
+ "voice": "af_heart",
+ "date": "Dec 19, 2026",
+ "region": "Phoenix",
+ "title": "JD Vance Dares Heckler To Speak At Turning Point USA #shorts",
+ "story": "JD Vance yells over jeering crowd during Turning Point speech: ‘Get your a** up here and speak for yourself’",
+ "sources": [
+  "the-independent.com: https://www.the-independent.com/news/world/americas/us-politics/vance-turning-point-speech-crowd-reaction-b3105776.html",
+  "wfaa.com: https://www.wfaa.com/article/syndication/associatedpress/vance-is-taking-center-stage-at-the-turning-point-conference-as-he-considers-a-run-for-president/616-eb82074c-eefc-4eb3-9b07-da5245635b92",
+  "mediaite.com: https://www.mediaite.com/media/news/jd-vance-loses-it-on-ankle-biters-interrupting-his-amfest-speech-get-your-as-on-up-here/",
+  "washingtonsun.com: https://www.washingtonsun.com/campaigns/jd-vance-faces-boos-turning-point-usa-republican-elections-loss",
+  "newsbreak.com: https://www.newsbreak.com/thedailybeast-513346/5080457480064-vance-rages-at-jeering-maga-crowd-in-on-stage-meltdown"
+ ],
+ "image_queries": [
+  "JD Vance",
+  "Phoenix Convention Center"
+ ],
+ "footage_queries": [
+  "JD Vance speaking",
+  "Phoenix Convention Center",
+  "Turning Point USA AmericaFest",
+  "JD Vance podium",
+  "Phoenix auditorium",
+  "Turning Point USA conference",
+  "JD Vance Arizona",
+  "AmericaFest stage",
+  "Phoenix event",
+  "JD Vance speech"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "Vice President JD Vance lashed out at a heckler during a speech, yelling, Get your a** on up here and speak for yourself!",
+   "src": "the-independent.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "TPUSA SPEECH",
+    "big": "JD Vance | Yells At Heckler",
+    "sub": "Phoenix Convention Center",
+    "subAt": "Phoenix",
+    "photo": "img-2.jpg",
+    "see": "JD Vance",
+    "credit": "File photo: Senator Vance Press Office, Public domain"
+   }
+  },
+  {
+   "id": "01-photo",
+   "text": "The Independent and The Washington Sun report Vance faced persistent boos and chants of “Never Vance” from audience members at the AmericaFest conference in Phoenix, Arizona.",
+   "src": "wfaa.com",
+   "vis": {
+    "type": "photo",
+    "photo": "img-0.jpg",
+    "see": "Phoenix Convention Center",
+    "caption": "AmericaFest in Phoenix",
+    "at": "Phoenix",
+    "credit": "File photo: Cygnusloop99, CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "02-quote",
+   "text": "Vance paused multiple times and dismissed the critics as a few ankle biters while thousands of people were in attendance.",
+   "src": "mediaite.com",
+   "vis": {
+    "type": "quote",
+    "quote": "I hear the few ankle biters out there",
+    "who": "JD Vance, Vice President",
+    "at": "ankle"
+   }
+  },
+  {
+   "id": "03-number",
+   "text": "Security escorted a small group of disruptors out of the venue after the 42-year-old vice president challenged them directly.",
+   "src": "washingtonsun.com",
+   "vis": {
+    "type": "number",
+    "title": "Vice President Age",
+    "items": [
+     {
+      "value": "42",
+      "label": "years old"
+     }
+    ]
+   }
+  },
+  {
+   "id": "04-headline",
+   "text": "The Associated Press noted that none of the removed individuals accepted the invitation to speak immediately after the event concluded.",
+   "src": "newsbreak.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "NO DEBATE",
+    "big": "No Hecklers | Took The Stage",
+    "sub": "Associated Press report",
+    "subAt": "report",
+    "photo": "img-1.jpg",
+    "see": "JD Vance",
+    "credit": "File photo: Daniel Torok, Public domain"
+   }
+  },
+  {
+   "id": "05-outro",
+   "text": "How should politicians handle hostile protesters during live speeches? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How should politicians handle hostile protesters?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Cygnusloop99, CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Phoenix_Convention_Center_-_South_on_3rd_St_-_2009-07-06.jpg",
+   "title": "Phoenix Convention Center - South on 3rd St - 2009-07-06.jpg",
+   "q": "Phoenix Convention Center"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: Daniel Torok, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:January_2025_Official_Vice_Presidential_Portrait_of_JD_Vance.jpg",
+   "title": "January 2025 Official Vice Presidential Portrait of JD Vance.jpg",
+   "q": "JD Vance"
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: Senator Vance Press Office, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Senator_JD_Vance_Official_Twitter_Header_Photo.jpg",
+   "title": "Senator JD Vance Official Twitter Header Photo.jpg",
+   "q": "JD Vance"
+  },
+  {
+   "file": "img-3.jpg",
+   "credit": "File photo: Gage Skidmore, CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Phoenix_Convention_Center_by_Gage_Skidmore.jpg",
+   "title": "Phoenix Convention Center by Gage Skidmore.jpg",
+   "q": "Phoenix Convention Center"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: Office of Speaker Mike Johnson, 2025, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:JD_Vance_enters_Oval_Office_for_the_first_time_(January_21,_2025).webm",
+   "title": "JD Vance enters Oval Office for the first time (January 21, 2025).webm",
+   "q": "JD Vance",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: Office of Speaker Mike Johnson, 2025, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:JD_Vance_enters_Oval_Office_for_the_first_time_(January_21,_2025).webm",
+   "title": "JD Vance enters Oval Office for the first time (January 21, 2025).webm",
+   "q": "JD Vance",
+   "seg": 1
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "FILE FOOTAGE: The White House, 2025, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Vice_President_JD_Vance_Swears_In_Sean_Duffy_as_Secretary_of_Transportation.webm",
+   "title": "Vice President JD Vance Swears In Sean Duffy as Secretary of Transportation.webm",
+   "q": "JD Vance",
+   "seg": 0
+  },
+  {
+   "file": "clip-3.mp4",
+   "credit": "FILE FOOTAGE: The White House, 2025, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Vice_President_JD_Vance_Swears_In_Sean_Duffy_as_Secretary_of_Transportation.webm",
+   "title": "Vice President JD Vance Swears In Sean Duffy as Secretary of Transportation.webm",
+   "q": "JD Vance",
+   "seg": 1
+  },
+  {
+   "file": "clip-4.mp4",
+   "credit": "FILE FOOTAGE: The White House, 2025, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Vice_President_JD_Vance_Swears_In_Sean_Duffy_as_Secretary_of_Transportation.webm",
+   "title": "Vice President JD Vance Swears In Sean Duffy as Secretary of Transportation.webm",
+   "q": "JD Vance",
+   "seg": 2
+  },
+  {
+   "file": "clip-5.mp4",
+   "credit": "FILE FOOTAGE: The White House, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Vice_President_JD_Vance_Swears_In_John_Ratcliffe_as_Director_of_the_Central_Intelligence_Agency.webm",
+   "title": "Vice President JD Vance Swears In John Ratcliffe as Director of the Central Intelligence Agency.webm",
+   "q": "JD Vance",
+   "seg": 0
+  },
+  {
+   "file": "clip-6.mp4",
+   "credit": "FILE FOOTAGE: The White House, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Vice_President_JD_Vance_Swears_In_John_Ratcliffe_as_Director_of_the_Central_Intelligence_Agency.webm",
+   "title": "Vice President JD Vance Swears In John Ratcliffe as Director of the Central Intelligence Agency.webm",
+   "q": "JD Vance",
+   "seg": 1
+  },
+  {
+   "file": "clip-7.mp4",
+   "credit": "FILE FOOTAGE: The White House, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Vice_President_JD_Vance_Swears_In_John_Ratcliffe_as_Director_of_the_Central_Intelligence_Agency.webm",
+   "title": "Vice President JD Vance Swears In John Ratcliffe as Director of the Central Intelligence Agency.webm",
+   "q": "JD Vance",
+   "seg": 2
+  }
+ ],
+ "speed": 1.03
+}
