@@ -1,0 +1,188 @@
+{
+ "id": "0608-short",
+ "flavor": "news",
+ "format": "short",
+ "style": "editorial",
+ "tone": "tragedy",
+ "comp": "studio",
+ "voice": "ms:en-US-BrianNeural",
+ "date": "Dec 19, 2026",
+ "region": "India",
+ "title": "Hopes Fade For Survivors After India Coal Mine Blast With 42 Dead #shorts",
+ "story": "Hopes fade for survivors of India coal mine blast with 42 dead",
+ "sources": [
+  "internazionale.it: https://www.internazionale.it/ultime-notizie-reuters/2026/12/19/hopes-fade-for-survivors-of-india-coal-mine-blast-with-42-dead",
+  "theguardian.com: https://www.theguardian.com/world/2026/dec/18/india-coal-mine-blast-explosion-dozens-killed-toxic-gases-rescue-mission",
+  "mining.com: https://www.mining.com/web/india-coal-mine-blast-kills-42-few-hopes-left-for-trapped-workers/",
+  "nst.com.my: https://www.nst.com.my/world/world/2026/12/1602297/hopes-fade-survivors-india-coal-mine-blast-42-dead?source=widget",
+  "tribuneindia.com: https://www.tribuneindia.com/news/india/bengal-coal-mine-blast-42-dead-19-miners-still-missing-as-rescue-operation-continues/"
+ ],
+ "image_queries": [
+  "Chinakuri coal mine",
+  "West Bengal coal mining"
+ ],
+ "footage_queries": [
+  "India coal mine",
+  "Chinakuri mine Asansol",
+  "West Bengal mine rescue",
+  "Coal India mine",
+  "mining accident India",
+  "mine rescue operation",
+  "underground coal mine",
+  "Asansol West Bengal",
+  "Eastern Coalfields mine",
+  "coal mine rescue team"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "Hopes are fading for survivors after a coal mine blast in eastern India left 42 dead.",
+   "src": "theguardian.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "MINE TRAGEDY",
+    "big": "42 DEAD IN | COAL MINE BLAST",
+    "sub": "Hopes fade for survivors",
+    "subAt": "survivors",
+    "see": "Chinakuri coal mine"
+   }
+  },
+  {
+   "id": "01-photo",
+   "text": "The explosion at the Chinakuri No. 3 underground mine trapped more than a dozen workers underground.",
+   "src": "internazionale.it",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-0.mp4",
+    "caption": "Underground explosion in West Bengal",
+    "at": "underground",
+    "see": "Asansol West Bengal",
+    "credit": "FILE FOOTAGE: West Virginia National Guard, 2018, Public domain (US government, DVIDS)"
+   },
+   "say": "The explosion at the Chy-nuh-koori No. 3 underground mine trapped more than a dozen workers underground."
+  },
+  {
+   "id": "02-list",
+   "text": "Rescue operations faced severe impediments, including a 12-hour halt to repair a damaged ventilation fan.",
+   "src": "mining.com",
+   "vis": {
+    "type": "list",
+    "title": "Rescue Obstacles",
+    "items": [
+     {
+      "label": "Toxic gases released",
+      "at": "fan"
+     },
+     {
+      "label": "Passage collapse",
+      "at": "fan"
+     },
+     {
+      "label": "Ventilation halted",
+      "at": "fan"
+     }
+    ],
+    "bg": "clip-0.mp4",
+    "credit": "FILE FOOTAGE: West Virginia National Guard, 2018, Public domain (US government, DVIDS)"
+   }
+  },
+  {
+   "id": "03-quote",
+   "text": "Engineers say the area was initially very gaseous with methane, carbon monoxide, and hydrogen sulfide.",
+   "src": "nst.com.my",
+   "vis": {
+    "type": "quote",
+    "quote": "Initially, it was very gaseous. Noxious gases, as we know, carbon monoxide was there.",
+    "who": "Mayukh Maiti, engineer",
+    "at": "gaseous"
+   }
+  },
+  {
+   "id": "04-headline",
+   "text": "Relatives gathered at the site demanding answers while three private operating company employees were arrested.",
+   "src": "tribuneindia.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "INVESTIGATION",
+    "big": "THREE ARRESTED | RELATIVES DEMAND ANSWERS",
+    "sub": "Families wait at site",
+    "subAt": "answers",
+    "see": "Eastern Coalfields"
+   }
+  },
+  {
+   "id": "05-number",
+   "text": "Teams estimate it will take up to five more days to reach the far end of the mine.",
+   "src": "theguardian.com",
+   "vis": {
+    "type": "number",
+    "title": "Operation Timeline",
+    "items": [
+     {
+      "value": "5",
+      "label": "days to reach far end",
+      "at": "five"
+     }
+    ]
+   }
+  },
+  {
+   "id": "06-outro",
+   "text": "How do we stop simple safety failures from costing miners lives? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How do we stop safety failures costing lives?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: West Virginia National Guard, 2018, Public domain (US government, DVIDS)",
+   "old": true,
+   "rel": true,
+   "page": "https://www.dvidshub.net/video/647999/west-virginia-national-guard-provides-assistance-mining-rescue-operations",
+   "title": "West Virginia National Guard provides assistance to mining rescue operations",
+   "q": "mine rescue operation",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: National Institute for Occupational Safety and Health, U.S. , 2016, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:NIOSH_Research_on_Refuge_Alternatives_for_Underground_Coal_Mines.webm",
+   "title": "NIOSH Research on Refuge Alternatives for Underground Coal Mines.webm",
+   "q": "underground coal mine",
+   "seg": 0
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "FILE FOOTAGE: National Institute for Occupational Safety and Health, U.S. , 2016, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:NIOSH_Research_on_Refuge_Alternatives_for_Underground_Coal_Mines.webm",
+   "title": "NIOSH Research on Refuge Alternatives for Underground Coal Mines.webm",
+   "q": "underground coal mine",
+   "seg": 1
+  },
+  {
+   "file": "clip-3.mp4",
+   "credit": "FILE FOOTAGE: National Institute for Occupational Safety and Health, U.S. , 2016, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:NIOSH_Research_on_Refuge_Alternatives_for_Underground_Coal_Mines.webm",
+   "title": "NIOSH Research on Refuge Alternatives for Underground Coal Mines.webm",
+   "q": "underground coal mine",
+   "seg": 2
+  }
+ ],
+ "ms_voice": "en-US-BrianNeural",
+ "ms_rate": "+12%",
+ "ms_pitch": "+5Hz",
+ "ms_volume": "+8%",
+ "ms_punch": "soft"
+}
