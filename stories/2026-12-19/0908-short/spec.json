@@ -1,0 +1,258 @@
+{
+ "id": "0908-short",
+ "flavor": "news",
+ "format": "short",
+ "style": "journalism",
+ "tone": "conflict",
+ "comp": "studio",
+ "voice": "af_heart",
+ "date": "Dec 19, 2026",
+ "region": "United Kingdom",
+ "title": "PM Andy Burnham Proposes Electing UK Senate By General Election #shorts",
+ "story": "Prime Minister Andy Burnham proposes a smaller UK Senate shaped by general election votes",
+ "sources": [
+  "newscord.org: https://newscord.org/article/burnham-defends-plan-to-replace-house-of-lords-after-palace-raises-concerns--Story_20261218_Britaincantbeamuseumd2dac5a6",
+  "apnews.com: https://apnews.com/video/burnham-says-uk-will-abolish-parliaments-unelected-house-of-lords-a4c93cd3ee5a4564b20c0061fa392de1",
+  "opb.org: https://www.opb.org/article/2026/12/18/british-prime-minister-proposes-abolishing-unelected-house-of-lords/",
+  "straitstimes.com: https://www.straitstimes.com/world/europe/uk-pm-burnham-wants-consensual-path-to-new-400-member-senate",
+  "jurist.org: https://www.jurist.org/news/2026/12/uk-pm-burnham-plans-to-replace-house-of-lords-with-elected-senate/"
+ ],
+ "image_queries": [
+  "UK Parliament London",
+  "Andy Burnham"
+ ],
+ "footage_queries": [
+  "UK Parliament London",
+  "Palace of Westminster",
+  "House of Lords chamber",
+  "House of Commons chamber",
+  "UK Prime Minister",
+  "London Parliament",
+  "Westminster exterior",
+  "UK government building",
+  "British Parliament",
+  "London Big Ben"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "UK Prime Minister Andy Burnham proposed a plan to abolish the 700-year-old House of Lords.",
+   "src": "newscord.org",
+   "vis": {
+    "type": "headline",
+    "kicker": "HOUSE OF LORDS",
+    "big": "Abolish House | of Lords",
+    "sub": "PM Burnham proposes major change",
+    "subAt": "Burnham",
+    "see": "Palace of Westminster"
+   }
+  },
+  {
+   "id": "01-headline",
+   "text": "The unelected upper chamber would be replaced with a smaller Senate of the Nations and Regions.",
+   "src": "jurist.org",
+   "vis": {
+    "type": "headline",
+    "kicker": "NEW SENATE",
+    "big": "Elected Senate | Proposed",
+    "sub": "Replacing Lords",
+    "subAt": "Senate",
+    "photo": "clip-1.mp4",
+    "see": "UK Parliament London",
+    "credit": "FILE FOOTAGE: UK Parliament, 2012, CC BY 3.0"
+   }
+  },
+  {
+   "id": "02-number",
+   "text": "The new chamber would feature around 400 members, roughly half the size of the current House.",
+   "src": "apnews.com",
+   "vis": {
+    "type": "number",
+    "title": "Proposed Senate Size",
+    "items": [
+     {
+      "value": "400",
+      "label": "senate members",
+      "at": "400"
+     }
+    ],
+    "bg": "clip-2.mp4",
+    "credit": "FILE FOOTAGE: UK Parliament, 2012, CC BY 3.0"
+   }
+  },
+  {
+   "id": "03-quote",
+   "text": "Prime Minister Andy Burnham stated he wants every single vote cast to count towards electing the whole of Parliament.",
+   "src": "jurist.org",
+   "vis": {
+    "type": "quote",
+    "quote": "I want every single vote cast to count towards electing the whole of Parliament.",
+    "who": "Andy Burnham, Prime Minister",
+    "at": "stated",
+    "bg": "clip-3.mp4",
+    "credit": "FILE FOOTAGE: UK Parliament, 2012, CC BY 3.0"
+   }
+  },
+  {
+   "id": "04-headline",
+   "text": "The Opposition criticized the plan, calling it a Christmas wish list, according to ABC News.",
+   "src": "ABC News",
+   "vis": {
+    "type": "headline",
+    "kicker": "CRITICS RESPOND",
+    "big": "Christmas | Wish List",
+    "sub": "Opposition criticizes plan",
+    "subAt": "slammed",
+    "photo": "clip-0.mp4",
+    "see": "House of Lords chamber",
+    "credit": "FILE FOOTAGE: UK Parliament, 2012, CC BY 3.0"
+   }
+  },
+  {
+   "id": "05-quote",
+   "text": "Lord Forsyth claimed that the current proposal risks dangerously flawed legislation and US-style gridlock between two elected chambers, according to JURIST.",
+   "src": "JURIST",
+   "vis": {
+    "type": "quote",
+    "quote": "risks dangerously flawed legislation and US-style gridlock between two elected chambers",
+    "who": "Lord Forsyth, Lord Speaker",
+    "bg": "clip-4.mp4",
+    "credit": "FILE FOOTAGE: UK Parliament, 2012, CC BY 3.0"
+   }
+  },
+  {
+   "id": "06-outro",
+   "text": "How can the UK balance an elected upper house with the Commons? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How can the UK balance chambers?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: UK Parliament, 2012, CC BY 3.0",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:How_does_the_House_of_Lords_work-_Jump_Start.webm",
+   "title": "How does the House of Lords work- Jump Start.webm",
+   "q": "House of Lords chamber",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: UK Parliament, 2012, CC BY 3.0",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:How_does_the_House_of_Lords_work-_Jump_Start.webm",
+   "title": "How does the House of Lords work- Jump Start.webm",
+   "q": "House of Lords chamber",
+   "seg": 1
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "FILE FOOTAGE: UK Parliament, 2012, CC BY 3.0",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:How_does_the_House_of_Lords_work-_Jump_Start.webm",
+   "title": "How does the House of Lords work- Jump Start.webm",
+   "q": "House of Lords chamber",
+   "seg": 2
+  },
+  {
+   "file": "clip-3.mp4",
+   "credit": "FILE FOOTAGE: UK Parliament, 2012, CC BY 3.0",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:What_is_the_House_of_Lords-_Jump_Start.webm",
+   "title": "What is the House of Lords- Jump Start.webm",
+   "q": "House of Lords chamber",
+   "seg": 0
+  },
+  {
+   "file": "clip-4.mp4",
+   "credit": "FILE FOOTAGE: UK Parliament, 2012, CC BY 3.0",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:What_is_the_House_of_Lords-_Jump_Start.webm",
+   "title": "What is the House of Lords- Jump Start.webm",
+   "q": "House of Lords chamber",
+   "seg": 1
+  },
+  {
+   "file": "clip-5.mp4",
+   "credit": "FILE FOOTAGE: UK Parliament, 2012, CC BY 3.0",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:What_is_the_House_of_Lords-_Jump_Start.webm",
+   "title": "What is the House of Lords- Jump Start.webm",
+   "q": "House of Lords chamber",
+   "seg": 2
+  },
+  {
+   "file": "clip-6.mp4",
+   "credit": "FILE FOOTAGE: The White House, 2025, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:The_White_House_-_SIGNED_TRADE_AGREEMENT_President_Trump_and_UK_Prime_Minister_@Keir_Starmer.webm",
+   "title": "The White House - SIGNED TRADE AGREEMENT President Trump and UK Prime Minister @Keir Starmer.webm",
+   "q": "UK Prime Minister",
+   "seg": 0
+  },
+  {
+   "file": "clip-7.mp4",
+   "credit": "FILE FOOTAGE: The White House, 2025, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:The_White_House_-_SIGNED_TRADE_AGREEMENT_President_Trump_and_UK_Prime_Minister_@Keir_Starmer.webm",
+   "title": "The White House - SIGNED TRADE AGREEMENT President Trump and UK Prime Minister @Keir Starmer.webm",
+   "q": "UK Prime Minister",
+   "seg": 1
+  },
+  {
+   "file": "clip-8.mp4",
+   "credit": "FILE FOOTAGE: The White House, 2025, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:The_White_House_-_SIGNED_TRADE_AGREEMENT_President_Trump_and_UK_Prime_Minister_@Keir_Starmer.webm",
+   "title": "The White House - SIGNED TRADE AGREEMENT President Trump and UK Prime Minister @Keir Starmer.webm",
+   "q": "UK Prime Minister",
+   "seg": 2
+  },
+  {
+   "file": "clip-9.mp4",
+   "credit": "FILE FOOTAGE: Unknown authorUnknown author LondonsScreenArchive, 1903, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Old_London_Street_Scenes_(1903).webm",
+   "title": "Old London Street Scenes (1903).webm",
+   "q": "London Big Ben",
+   "seg": 0
+  },
+  {
+   "file": "clip-10.mp4",
+   "credit": "FILE FOOTAGE: Unknown authorUnknown author LondonsScreenArchive, 1903, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Old_London_Street_Scenes_(1903).webm",
+   "title": "Old London Street Scenes (1903).webm",
+   "q": "London Big Ben",
+   "seg": 1
+  },
+  {
+   "file": "clip-11.mp4",
+   "credit": "FILE FOOTAGE: Unknown authorUnknown author LondonsScreenArchive, 1903, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Old_London_Street_Scenes_(1903).webm",
+   "title": "Old London Street Scenes (1903).webm",
+   "q": "London Big Ben",
+   "seg": 2
+  }
+ ],
+ "speed": 1.03
+}
