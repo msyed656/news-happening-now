@@ -1,0 +1,283 @@
+{
+ "id": "0638-short",
+ "flavor": "mystery",
+ "format": "short",
+ "style": "editorial",
+ "tone": "serious",
+ "comp": "studio",
+ "voice": "af_heart",
+ "date": "Dec 19, 2026",
+ "region": "Singapore",
+ "title": "Binance $6.3B Heist Linked To Fake Startup #shorts",
+ "story": "The Mystery Firm Behind a Record $6.3 Billion Heist at Binance",
+ "sources": [
+  "dealroom.co: https://dealroom.co/news/183460-fbi-ties-fake-startup-cita-lab-to-record-6-3b-binance-crypto-heist/",
+  "crypto.news: https://crypto.news/binance-6-billion-hack-cita-lab-north-korean-hackers/",
+  "mlq.ai: https://mlq.ai/news/fbi-and-binance-tie-north-korean-front-cita-lab-to-record-63b-crypto-heist/",
+  "bizcommunity.com: https://www.bizcommunity.com/article/fake-job-interview-enabled-63bn-binance-heist-a-warning-for-employers-182856a"
+ ],
+ "image_queries": [
+  "Binance office",
+  "Singapore public housing"
+ ],
+ "footage_queries": [
+  "Singapore public housing",
+  "Binance headquarters",
+  "FBI seal",
+  "North Korea flag",
+  "laptop computer",
+  "cryptocurrency coin",
+  "telegram app",
+  "LinkedIn logo",
+  "cyber security",
+  "court courtroom"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "A fake blockchain startup with no actual registry tricked engineers with job interviews before a record $6.3 billion cryptocurrency heist.",
+   "src": "crypto.news; dealroom.co",
+   "vis": {
+    "type": "headline",
+    "kicker": "MYSTERY FIRM",
+    "big": "$6.3 Billion | Binance Heist",
+    "sub": "Fake startup tricked engineers",
+    "subAt": "engineers",
+    "photo": "img-1.jpg",
+    "see": "Binance headquarters",
+    "credit": "File photo: Rainer Halama, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "01-photo",
+   "text": "Crypto News and MLQ.ai say a Binance software engineer was approached over Telegram by someone posing as the CEO of CITA Lab in September.",
+   "src": "crypto.news; mlq.ai",
+   "vis": {
+    "type": "photo",
+    "photo": "img-0.jpg",
+    "see": "Telegram messaging app",
+    "caption": "Fake CEO interview on Telegram",
+    "at": "September",
+    "credit": "File photo: Aerra Carnicom, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "02-quote",
+   "text": "The engineer downloaded a coding test laced with malware, which allowed threat actors to steal credentials and exfiltrate holdings.",
+   "src": "crypto.news",
+   "vis": {
+    "type": "quote",
+    "quote": "Once on the device, the actors stole credentials, escalated privileges, and exfiltrated the victim company's cryptocurrency holdings.",
+    "who": "The FBI",
+    "at": "credentials"
+   }
+  },
+  {
+   "id": "03-headline",
+   "text": "Officials confirm that CITA Lab was a fictitious front company used by North Korea's TraderTraitor hacking group.",
+   "src": "bizcommunity.com; crypto.news",
+   "vis": {
+    "type": "headline",
+    "kicker": "FBI ATTRIBUTION",
+    "big": "North Korean | Hackers Linked",
+    "sub": "CITA Lab was a front",
+    "subAt": "front",
+    "photo": "img-0.jpg",
+    "see": "North Korea flag",
+    "credit": "File photo: Aerra Carnicom, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "04-headline",
+   "text": "Binance confirmed its internal investigation identified CITA Lab as the entity that targeted its employee.",
+   "src": "dealroom.co; crypto.news",
+   "vis": {
+    "type": "headline",
+    "kicker": "EXCHANGE RESPONSE",
+    "big": "Binance Confirms | Target Identity",
+    "sub": "Internal probe finds CITA Lab",
+    "subAt": "Lab",
+    "photo": "img-1.jpg",
+    "see": "Binance office",
+    "credit": "File photo: Rainer Halama, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "05-versus",
+   "text": "North Korea has denied being behind the theft, leaving state involvement as an official denial versus intelligence attribution.",
+   "src": "crypto.news; mlq.ai",
+   "vis": {
+    "type": "versus",
+    "left": {
+     "label": "FBI",
+     "value": "North Korea hackers",
+     "at": "involvement"
+    },
+    "right": {
+     "label": "North Korea",
+     "value": "Denies involvement",
+     "at": "denied"
+    }
+   }
+  },
+  {
+   "id": "06-outro",
+   "text": "How can remote tech hiring stop fake startup scams? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How can remote tech hiring stop fake startup scams?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Aerra Carnicom, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:CGI_North_Korea_Flag.png",
+   "title": "CGI North Korea Flag.png",
+   "q": "North Korea flag"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: Rainer Halama, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Singapore-Public_Housing-1973-74-WUS08216.jpg",
+   "title": "Singapore-Public Housing-1973-74-WUS08216.jpg",
+   "q": "Singapore public housing"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: Donny Ferguson, 2017, CC BY 3.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Donny_Ferguson_-_Morning-in-Pyongsong_-North-Korea%EF%BC%9A-Propaganda-performance%EF%BC%9A-2-of-2.webm",
+   "title": "Donny Ferguson - Morning-in-Pyongsong -North-Korea：-Propaganda-performance：-2-of-2.webm",
+   "q": "North Korea flag",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: Donny Ferguson, 2017, CC BY 3.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Donny_Ferguson_-_Morning-in-Pyongsong_-North-Korea%EF%BC%9A-Propaganda-performance%EF%BC%9A-1-of-2.webm",
+   "title": "Donny Ferguson - Morning-in-Pyongsong -North-Korea：-Propaganda-performance：-1-of-2.webm",
+   "q": "North Korea flag",
+   "seg": 0
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "FILE FOOTAGE: Donny Ferguson, 2017, CC BY 3.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Donny_Ferguson_-_Morning-in-Pyongsong_-North-Korea%EF%BC%9A-Propaganda-performance%EF%BC%9A-1-of-2.webm",
+   "title": "Donny Ferguson - Morning-in-Pyongsong -North-Korea：-Propaganda-performance：-1-of-2.webm",
+   "q": "North Korea flag",
+   "seg": 1
+  },
+  {
+   "file": "clip-3.mp4",
+   "credit": "FILE FOOTAGE: Donny Ferguson, 2017, CC BY 3.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Donny_Ferguson_-_Morning-in-Pyongsong_-North-Korea%EF%BC%9A-Propaganda-performance%EF%BC%9A-1-of-2.webm",
+   "title": "Donny Ferguson - Morning-in-Pyongsong -North-Korea：-Propaganda-performance：-1-of-2.webm",
+   "q": "North Korea flag",
+   "seg": 2
+  },
+  {
+   "file": "clip-4.mp4",
+   "credit": "FILE FOOTAGE: Info-farmer, 2022, CC0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Using_two_computer_screens_in_a_laptop_for_Tamil_Wikisource_internal_view.webm",
+   "title": "Using two computer screens in a laptop for Tamil Wikisource internal view.webm",
+   "q": "laptop computer",
+   "seg": 0
+  },
+  {
+   "file": "clip-5.mp4",
+   "credit": "FILE FOOTAGE: Info-farmer, 2022, CC0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Using_two_computer_screens_in_a_laptop_for_Tamil_Wikisource_internal_view.webm",
+   "title": "Using two computer screens in a laptop for Tamil Wikisource internal view.webm",
+   "q": "laptop computer",
+   "seg": 1
+  },
+  {
+   "file": "clip-6.mp4",
+   "credit": "FILE FOOTAGE: Info-farmer, 2022, CC0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Using_two_computer_screens_in_a_laptop_for_Tamil_Wikisource_internal_view.webm",
+   "title": "Using two computer screens in a laptop for Tamil Wikisource internal view.webm",
+   "q": "laptop computer",
+   "seg": 2
+  },
+  {
+   "file": "clip-7.mp4",
+   "credit": "FILE FOOTAGE: VOA Learning English, 2016, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Promotional_video_about_VOA_Learning_English_in_Telegram.webm",
+   "title": "Promotional video about VOA Learning English in Telegram.webm",
+   "q": "telegram app",
+   "seg": 0
+  },
+  {
+   "file": "clip-8.mp4",
+   "credit": "FILE FOOTAGE: VOA Learning English, 2016, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Promotional_video_about_VOA_Learning_English_in_Telegram.webm",
+   "title": "Promotional video about VOA Learning English in Telegram.webm",
+   "q": "telegram app",
+   "seg": 1
+  },
+  {
+   "file": "clip-9.mp4",
+   "credit": "FILE FOOTAGE: VOA Learning English, 2016, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Promotional_video_about_VOA_Learning_English_in_Telegram.webm",
+   "title": "Promotional video about VOA Learning English in Telegram.webm",
+   "q": "telegram app",
+   "seg": 2
+  },
+  {
+   "file": "clip-10.mp4",
+   "credit": "FILE FOOTAGE: KSL News Utah, 2025, CC BY 3.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Tyler_Robinson%27s_lawyers_argue_to_remove_cameras_from_courtroom.webm",
+   "title": "Tyler Robinson's lawyers argue to remove cameras from courtroom.webm",
+   "q": "court courtroom",
+   "seg": 0
+  },
+  {
+   "file": "clip-11.mp4",
+   "credit": "FILE FOOTAGE: KSL News Utah, 2025, CC BY 3.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Tyler_Robinson%27s_lawyers_argue_to_remove_cameras_from_courtroom.webm",
+   "title": "Tyler Robinson's lawyers argue to remove cameras from courtroom.webm",
+   "q": "court courtroom",
+   "seg": 1
+  },
+  {
+   "file": "clip-12.mp4",
+   "credit": "FILE FOOTAGE: KSL News Utah, 2025, CC BY 3.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Tyler_Robinson%27s_lawyers_argue_to_remove_cameras_from_courtroom.webm",
+   "title": "Tyler Robinson's lawyers argue to remove cameras from courtroom.webm",
+   "q": "court courtroom",
+   "seg": 2
+  }
+ ],
+ "speed": 1.03
+}
