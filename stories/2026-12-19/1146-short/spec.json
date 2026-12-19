@@ -1,0 +1,143 @@
+{
+ "id": "1146-short",
+ "flavor": "care",
+ "format": "short",
+ "style": "editorial",
+ "tone": "tragedy",
+ "comp": "studio",
+ "voice": "af_heart",
+ "date": "Dec 19, 2026",
+ "region": "Italy",
+ "title": "Migrant Boat Sinks Off Lampedusa Killing 15 #shorts",
+ "story": "Boat sinks off Italy’s Lampedusa killing at least 15 migrants",
+ "sources": [
+  "cp24.com: https://www.cp24.com/news/world/2026/12/18/shipwreck-off-italian-island-of-lampedusa-kills-at-least-15-migrants-including-7-children/",
+  "ghanaweb.com: https://www.ghanaweb.com/GhanaHomePage/NewsArchive/Ghanaians-feared-dead-as-at-least-15-migrants-die-in-dinghy-tragedy-off-Italian-island-2066665",
+  "timesofoman.com: https://timesofoman.com/article/180541-15-dead-two-missing-after-migrant-boat-strikes-rocks-off-italys-lampedusa",
+  "cnn.com: https://www.cnn.com/2026/12/18/europe/lampedusa-migrants-children-dead-intl",
+  "gna.org.gh: https://gna.org.gh/2026/12/at-least-15-dead-after-migrant-boat-hits-rocks-off-lampedusa/"
+ ],
+ "image_queries": [
+  "Lampedusa coast",
+  "Italian Coast Guard boat"
+ ],
+ "footage_queries": [
+  "Lampedusa coast",
+  "Italian Coast Guard",
+  "Mediterranean sea",
+  "Lampedusa harbor",
+  "Italian police boat",
+  "Lampedusa rescue",
+  "Cala Maluk Lampedusa",
+  "Libya Zuwara port",
+  "Italian Red Cross",
+  "Lampedusa island"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "A migrant boat hit rocks just metres from safety off Lampedusa, killing at least 15 people.",
+   "src": "cnn.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "TRAGEDY OFF ITALY",
+    "big": "Boat Sinks | Near Safety",
+    "sub": "At least 15 migrants dead",
+    "subAt": "migrants",
+    "photo": "img-0.jpg",
+    "see": "Lampedusa coast",
+    "credit": "File photo: oscepa, CC BY-SA 2.0"
+   },
+   "say": "A migrant boat hit rocks just metres from safety off lahmpidoozuh, killing at least 15 people."
+  },
+  {
+   "id": "01-number",
+   "text": "Survivor accounts given to the Red Cross and agencies state 49 people were on board the inflatable dinghy that departed from Libya.",
+   "src": "cp24.com",
+   "vis": {
+    "type": "number",
+    "title": "Total on Board",
+    "items": [
+     {
+      "value": "49",
+      "label": "migrants on board",
+      "at": "49"
+     }
+    ]
+   }
+  },
+  {
+   "id": "02-number",
+   "text": "Authorities confirm 32 people survived the shipwreck, while two others remain missing.",
+   "src": "timesofoman.com",
+   "vis": {
+    "type": "number",
+    "title": "Survivors and Missing",
+    "items": [
+     {
+      "value": "32",
+      "label": "survivors",
+      "at": "32"
+     },
+     {
+      "value": "2",
+      "label": "missing",
+      "at": "two"
+     }
+    ]
+   }
+  },
+  {
+   "id": "03-quote",
+   "text": "Lampedusa Mayor Filippo Mannino says he saw heartbreaking scenes on the beach.",
+   "src": "cnn.com",
+   "vis": {
+    "type": "quote",
+    "quote": "I saw heartbreaking scenes ... There are no words.",
+    "who": "Filippo Mannino, Mayor of Lampedusa",
+    "at": "scenes"
+   },
+   "say": "lahmpidoozuh Mayor Filippo Mannino says he saw heartbreaking scenes on the beach."
+  },
+  {
+   "id": "04-quote",
+   "text": "Rosario Valastro (President of the Red Cross) says, \"This is yet another intolerable example of a tragedy in which people pay to risk their lives at sea.\"",
+   "src": "cnn.com",
+   "vis": {
+    "type": "quote",
+    "quote": "This is yet another intolerable example of a tragedy in which people pay to risk their lives at sea.",
+    "who": "Rosario Valastro, Red Cross President",
+    "at": "tragedy"
+   },
+   "say": "Rosario vuh-lahstroh (President of the Red Cross) says, \"This is yet another intolerable example of a tragedy in which people pay to risk their lives at sea.\""
+  },
+  {
+   "id": "05-outro",
+   "text": "How do we stop simple mistakes like this costing lives? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How do we stop mistakes costing lives?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: oscepa, CC BY-SA 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Meeting_with_Guardia_di_Finanza_and_Coast_Guard_at_Favaloro_Pier,_Lampedusa,_7_March_2024_-_11.jpg",
+   "title": "Meeting with Guardia di Finanza and Coast Guard at Favaloro Pier, Lampedusa, 7 March 2024 - 11.jpg",
+   "q": "Lampedusa coast"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: oscepa, CC BY-SA 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Meeting_with_Guardia_di_Finanza_and_Coast_Guard_at_Favaloro_Pier,_Lampedusa,_7_March_2024_-_16.jpg",
+   "title": "Meeting with Guardia di Finanza and Coast Guard at Favaloro Pier, Lampedusa, 7 March 2024 - 16.jpg",
+   "q": "Lampedusa coast"
+  }
+ ],
+ "clips": [],
+ "speed": 1.03
+}
