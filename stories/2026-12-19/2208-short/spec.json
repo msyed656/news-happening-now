@@ -1,0 +1,227 @@
+{
+ "id": "2208-short",
+ "flavor": "care",
+ "format": "short",
+ "style": "editorial",
+ "tone": "serious",
+ "comp": "studio",
+ "voice": "ms:en-US-BrianNeural",
+ "date": "Dec 19, 2026",
+ "region": "United States",
+ "title": "Massive Storm Threatens Christmas Travel Across U.S. #shorts",
+ "story": "Massive storm threatens travel ahead of Christmas across the Eastern half of the U.S.",
+ "sources": [
+  "pbs.org: https://www.pbs.org/newshour/nation/massive-storm-threatens-travel-ahead-of-christmas-across-the-eastern-half-of-the-u-s",
+  "boston25news.com: https://www.boston25news.com/news/national/massive-storm/77GINBEFKAYQXEOBXVIR27OTPU/",
+  "independent.co.uk: https://www.independent.co.uk/news/world/americas/storm-weather-christmas-travel-eastern-usa-b3105782.html",
+  "cbs8.com: https://www.cbs8.com/article/weather/severe-weather/large-storm-system-could-impact-holiday-travel-next-week/507-2b122104-2400-4754-9c46-8a42ee3e0ac9",
+  "post-gazette.com: https://www.post-gazette.com/nation-world/us-weather-storm-snow-rain-SIE7PCAAERCS3646X6OQNIFODI/",
+  "yourvalley.net: https://www.yourvalley.net/stories/a-massive-storm-threatens-travel-ahead-of-christmas-across-the-eastern-half-of-the-us,751090"
+ ],
+ "image_queries": [
+  "US winter storm snow",
+  "airport holiday travel"
+ ],
+ "footage_queries": [
+  "US winter storm",
+  "airport holiday travel",
+  "snowstorm highway",
+  "Pacific Northwest rain",
+  "Midwest snow",
+  "Great Lakes winter",
+  "airplane deicing",
+  "travelers at airport",
+  "winter storm warning",
+  "heavy snow roads"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "About 1.2 million Americans were under a winter storm warning on Saturday, with another 1.5 million under other advisories, as a massive system threatens holiday travel.",
+   "src": "pbs.org; independent.co.uk",
+   "vis": {
+    "type": "headline",
+    "kicker": "WINTER STORM",
+    "big": "1.2 Million Under | Storm Warning",
+    "sub": "Travel threatened",
+    "subAt": "Americans",
+    "see": "US winter storm"
+   }
+  },
+  {
+   "id": "01-number",
+   "text": "The storm impacts the West over the weekend, bringing up to 3 feet of snow in higher elevations.",
+   "src": "pbs.org; cbs8.com",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-0.mp4",
+    "caption": "Mountain Snow",
+    "credit": "FILE FOOTAGE: GOES imagery: CSU/CIRA &amp; NOAA, Take, Public domain"
+   }
+  },
+  {
+   "id": "02-quote",
+   "text": "Meteorologist Andrew Orrison states that this is going to impact pretty much the entire lower 48 one way or the other.",
+   "src": "pbs.org; independent.co.uk",
+   "vis": {
+    "type": "quote",
+    "quote": "It's fair to say that this is going to impact pretty much the entire lower 48",
+    "who": "Andrew Orrison, meteorologist",
+    "at": "impact",
+    "bg": "clip-2.mp4",
+    "credit": "FILE FOOTAGE: GOES imagery: CSU/CIRA &amp; NOAA, Take, Public domain"
+   }
+  },
+  {
+   "id": "03-number",
+   "text": "More than 49,000 flights are expected on both Tuesday and Wednesday ahead of Christmas.",
+   "src": "pbs.org; independent.co.uk",
+   "vis": {
+    "type": "number",
+    "title": "Flight Volume",
+    "items": [
+     {
+      "value": "49,000",
+      "label": "flights expected daily",
+      "at": "flights"
+     }
+    ],
+    "bg": "clip-3.mp4",
+    "credit": "FILE FOOTAGE: Fort Sill Public Affairs, 2020, Public domain (US government, DVIDS)"
+   }
+  },
+  {
+   "id": "04-headline",
+   "text": "Meteorologist Josh Weiss warns travelers to expect delays and cancellations as the system moves eastward.",
+   "src": "pbs.org; post-gazette.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "TRAVEL WARNING",
+    "big": "Expect Delays | And Cancellations",
+    "sub": "Busy travel days",
+    "subAt": "delays",
+    "photo": "clip-1.mp4",
+    "see": "airport holiday travel",
+    "credit": "FILE FOOTAGE: 502d Air Base Wing, 2024, Public domain (US government, DVIDS)"
+   }
+  },
+  {
+   "id": "05-outro",
+   "text": "How can travelers best prepare for major holiday weather disruptions? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How can travelers prepare for weather disruptions?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: GOES imagery: CSU/CIRA &amp; NOAA, Take, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Potent_Winter_Storm_for_Much_of_the_US_(CIRA_2026-01-26_-_nolabels).webm",
+   "title": "Potent Winter Storm for Much of the US (CIRA 2026-01-26 - nolabels).webm",
+   "q": "US winter storm",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: 502d Air Base Wing, 2024, Public domain (US government, DVIDS)",
+   "old": true,
+   "rel": true,
+   "page": "https://www.dvidshub.net/video/949154/2024-jbsa-exodus",
+   "title": "2024 JBSA Exodus",
+   "q": "airport holiday travel",
+   "seg": 0
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "FILE FOOTAGE: GOES imagery: CSU/CIRA &amp; NOAA, Take, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Potent_Winter_Storm_for_Much_of_the_US_(CIRA_2026-01-26_-_labels).webm",
+   "title": "Potent Winter Storm for Much of the US (CIRA 2026-01-26 - labels).webm",
+   "q": "US winter storm",
+   "seg": 0
+  },
+  {
+   "file": "clip-3.mp4",
+   "credit": "FILE FOOTAGE: Fort Sill Public Affairs, 2020, Public domain (US government, DVIDS)",
+   "old": true,
+   "rel": true,
+   "page": "https://www.dvidshub.net/video/781025/soldiers-departing-holiday-block-leave",
+   "title": "Soldiers departing for holiday block leave",
+   "q": "airport holiday travel",
+   "seg": 0
+  },
+  {
+   "file": "clip-4.mp4",
+   "credit": "FILE FOOTAGE: GOES imagery: CSU/CIRA &amp; NOAA, Take, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Heavy_Rain_for_the_Pacific_Northwest_from_Atmospheric_River_(CIRA_2024-10-21_-_labels).webm",
+   "title": "Heavy Rain for the Pacific Northwest from Atmospheric River (CIRA 2024-10-21 - labels).webm",
+   "q": "Pacific Northwest rain",
+   "seg": 0
+  },
+  {
+   "file": "clip-5.mp4",
+   "credit": "FILE FOOTAGE: 185th Air Refueling Wing, Iowa Air National Guard, 2018, Public domain (US government, DVIDS)",
+   "old": true,
+   "rel": true,
+   "page": "https://www.dvidshub.net/video/586225/iowa-kc-135-crew-chiefs-clear-snow-ice",
+   "title": "Iowa KC-135 crew chiefs clear snow & ice",
+   "q": "airplane deicing",
+   "seg": 0
+  },
+  {
+   "file": "clip-6.mp4",
+   "credit": "FILE FOOTAGE: Transportation Security Administration, 2026, Public domain (US government, DVIDS)",
+   "old": true,
+   "rel": true,
+   "page": "https://www.dvidshub.net/video/994522/tsa-confirmid-unprepared-traveler",
+   "title": "TSA ConfirmID Unprepared Traveler",
+   "q": "travelers at airport",
+   "seg": 0
+  },
+  {
+   "file": "clip-7.mp4",
+   "credit": "FILE FOOTAGE: U.S. Coast Guard East, 2009, Public domain (US government, DVIDS)",
+   "old": true,
+   "rel": true,
+   "page": "https://www.dvidshub.net/video/316290/air-station-elizabeth-city-c-130j-hercules-crew-warns-boaters-nc-nj-impending-winter-storm",
+   "title": "Air Station Elizabeth City C-130J Hercules crew warns boaters from N.C. to N.J. of impending winter storm",
+   "q": "winter storm warning",
+   "seg": 0
+  },
+  {
+   "file": "clip-8.mp4",
+   "credit": "FILE FOOTAGE: Marine Corps Air Ground Combat Center, 2023, Public domain (US government, DVIDS)",
+   "old": true,
+   "rel": true,
+   "page": "https://www.dvidshub.net/video/889429/marines-bring-mwtc-back-into-working-order-after-historic-snowstorm",
+   "title": "Marines bring MWTC back into working order after historic snowstorm",
+   "q": "heavy snow roads",
+   "seg": 0
+  },
+  {
+   "file": "clip-9.mp4",
+   "credit": "FILE FOOTAGE: 436th Airlift Wing, 2019, Public domain (US government, DVIDS)",
+   "old": true,
+   "rel": true,
+   "page": "https://www.dvidshub.net/video/654431/airfield-management-tests-runway-friction",
+   "title": "Airfield Management Tests Runway Friction",
+   "q": "US winter storm snow",
+   "seg": 0
+  }
+ ],
+ "ms_voice": "en-US-BrianNeural",
+ "ms_rate": "+12%",
+ "ms_pitch": "+5Hz",
+ "ms_volume": "+8%",
+ "ms_punch": "soft"
+}
