@@ -1,0 +1,162 @@
+{
+ "id": "1008-short",
+ "flavor": "care",
+ "format": "short",
+ "style": "poster",
+ "tone": "serious",
+ "comp": "studio",
+ "voice": "ms:en-US-BrianNeural",
+ "date": "Dec 19, 2026",
+ "region": "France",
+ "title": "France Passes 2027 Budget Amid Fiscal Crisis and Protests #shorts",
+ "story": "France, Besieged by Protests and Fiscal Crisis, Gets an Election-Year Budget",
+ "sources": [
+  "straitstimes.com: https://www.straitstimes.com/world/europe/macrons-government-survives-4-more-no-confidence-votes-over-budget",
+  "rtl.lu: https://today.rtl.lu/news/world/french-parliament-passes-2027-budget-as-no-confidence-measures-fail-226383438",
+  "ing.com: https://think.ing.com/articles/frances-2027-budget-looks-set-to-pass-but-offers-no-fiscal-turnaround/",
+  "crayon.net: https://crayon.net/story/115750/france-besieged-by-protests-and-fiscal-crisis-gets-an-electi",
+  "courthousenews.com: https://www.courthousenews.com/wedged-between-social-unrest-and-budget-crisis-france-puts-off-tough-decisions/",
+  "newsbreak.com: https://www.newsbreak.com/reuters-555486/5068801559862-macron-s-government-survives-4-more-no-confidence-votes-over-budget"
+ ],
+ "image_queries": [
+  "National Assembly Paris",
+  "Sebastien Lecornu"
+ ],
+ "footage_queries": [
+  "France National Assembly",
+  "Paris street protests",
+  "Sebastien Lecornu French Prime Minister",
+  "French parliament building",
+  "Paris demonstrators",
+  "French economy ministry",
+  "Paris protest police",
+  "French finance minister",
+  "Paris demonstrations",
+  "France political protests"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "France just passed its 2027 state budget after the government used a special constitutional power to bypass a vote.",
+   "src": "straitstimes.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "FRANCE BUDGET",
+    "big": "2027 Budget Passes | Without Vote",
+    "sub": "Special constitutional power used",
+    "subAt": "power",
+    "photo": "img-0.jpg",
+    "see": "National Assembly Paris",
+    "credit": "File photo: Wiki leylek, CC BY 4.0"
+   }
+  },
+  {
+   "id": "01-number",
+   "text": "Far-left parties filed multiple no-confidence motions in response, but they fell roughly 100 votes short of the required majority.",
+   "src": "rtl.lu",
+   "vis": {
+    "type": "number",
+    "title": "No-Confidence Margin",
+    "items": [
+     {
+      "value": "100",
+      "label": "votes short of majority",
+      "at": "100"
+     }
+    ]
+   }
+  },
+  {
+   "id": "02-quote",
+   "text": "Economy Minister Roland Lescure called the budget ambitious and balanced, while noting that parliament showed responsibility.",
+   "src": "ing.com",
+   "vis": {
+    "type": "headline",
+    "big": "Roland Lescure, Economy Minister",
+    "sub": "",
+    "photo": "img-1.jpg",
+    "see": "Roland Lescure",
+    "credit": "File photo: Wiki leylek, CC BY 4.0"
+   },
+   "say": "Economy Minister Roland less-cure called the budget ambitious and balanced, while noting that parliament showed responsibility."
+  },
+  {
+   "id": "03-number",
+   "text": "The fiscal package targets a deficit of 5 percent of GDP for 2027, down from 5.4 percent in 2026.",
+   "src": "crayon.net",
+   "vis": {
+    "type": "number",
+    "title": "Deficit Target",
+    "items": [
+     {
+      "value": "5%",
+      "label": "2027 GDP deficit target",
+      "at": "5"
+     },
+     {
+      "value": "5.4%",
+      "label": "2026 deficit level",
+      "at": "5.4"
+     }
+    ]
+   }
+  },
+  {
+   "id": "04-photo",
+   "text": "Meanwhile, the budget battle coincided with nationwide demonstrations over the cost of living and energy prices.",
+   "src": "courthousenews.com",
+   "vis": {
+    "type": "photo",
+    "photo": "img-0.jpg",
+    "caption": "Nationwide demonstrations in France",
+    "at": "demonstrations",
+    "see": "Paris street protests",
+    "credit": "File photo: Wiki leylek, CC BY 4.0"
+   }
+  },
+  {
+   "id": "05-quote",
+   "text": "Lawmaker Jean-Philippe Tanguy stated that in view of the financial crisis risk, this budget is less bad than no budget.",
+   "src": "newsbreak.com",
+   "vis": {
+    "type": "quote",
+    "quote": "less bad than no budget",
+    "who": "Jean-Philippe Tanguy, Lawmaker",
+    "at": "budget"
+   },
+   "say": "Lawmaker zhahn-fee-leep tahng-ghee stated that in view of the financial crisis risk, this budget is less bad than no budget."
+  },
+  {
+   "id": "06-outro",
+   "text": "How can governments balance massive public debt without sparking nationwide protests? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How can governments balance public debt without protests?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Wiki leylek, CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Wikimania_2026,_Tour_of_the_National_Assembly,_Paris_01.jpg",
+   "title": "Wikimania 2026, Tour of the National Assembly, Paris 01.jpg",
+   "q": "National Assembly Paris"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: Wiki leylek, CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Wikimania_2026,_Tour_of_the_National_Assembly,_Paris_06.jpg",
+   "title": "Wikimania 2026, Tour of the National Assembly, Paris 06.jpg",
+   "q": "National Assembly Paris"
+  }
+ ],
+ "clips": [],
+ "ms_voice": "en-US-BrianNeural",
+ "ms_rate": "+12%",
+ "ms_pitch": "+5Hz",
+ "ms_volume": "+8%",
+ "ms_punch": "soft"
+}
