@@ -1,0 +1,219 @@
+{
+ "id": "2108-short",
+ "flavor": "news",
+ "format": "short",
+ "style": "editorial",
+ "tone": "tragedy",
+ "comp": "studio",
+ "voice": "af_heart",
+ "date": "Dec 19, 2026",
+ "region": "Serbia",
+ "title": "US Intelligence Blames Russian Spies For Serbian Factory Blasts #shorts",
+ "story": "U.S. Is Said to Blame Russian Spies for Deadly Serbian Factory Explosions",
+ "sources": [
+  "kyivindependent.com: https://kyivindependent.com/us-intelligence-believes-russian-spies-behind-massive-blasts-at-serbian-defense-plant-sources-tell-nyt/",
+  "aa.com.tr: https://aa.com.tr/en/europe/us-intelligence-blames-russian-spies-for-deadly-serbian-factory-blasts-report/4164774",
+  "clashreport.com: https://clashreport.com/world/articles/u-s-intelligence-reportedly-blames-russia-s-gru-for-serbia-tnt-plant-blasts-312it97r7dk",
+  "hindustantimes.com: https://www.hindustantimes.com/world-news/us-intelligence-believes-russias-spy-agency-is-behind-serbia-explosives-factory-blast-report-101797702061176.html"
+ ],
+ "image_queries": [
+  "Prva Iskra Barič",
+  "Belgrade Serbia"
+ ],
+ "footage_queries": [
+  "Serbia factory explosion",
+  "Prva Iskra factory",
+  "Baric Serbia",
+  "Belgrade Serbia smoke",
+  "Serbia emergency responders",
+  "Serbia defense plant",
+  "Serbia damage",
+  "Serbia evacuation",
+  "Serbia factory fire",
+  "Serbia investigators"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "Massive chain-reaction explosions ripped through a major defense and explosives manufacturing facility in Serbia.",
+   "src": "The New York Times",
+   "vis": {
+    "type": "headline",
+    "kicker": "DEADLY BLASTS",
+    "big": "Explosions Rip Through | Serbian Defense Plant",
+    "sub": "Massive chain-reaction blasts",
+    "subAt": "explosions",
+    "photo": "img-0.jpg",
+    "see": "Prva Iskra Barič",
+    "credit": "File photo: Bjoertvedt, CC BY 4.0"
+   }
+  },
+  {
+   "id": "01-headline",
+   "text": "U.S. intelligence agencies assessed that Russia's military intelligence service was responsible for the sabotage.",
+   "src": "The New York Times",
+   "vis": {
+    "type": "headline",
+    "kicker": "US ASSESSMENT",
+    "big": "Intelligence Blames | Russian Spies",
+    "sub": "GRU responsible for sabotage",
+    "subAt": "assessed",
+    "photo": "img-1.jpg",
+    "see": "Russian Main Intelligence Directorate",
+    "credit": "File photo: Ministry of Defence of the Russian Federation, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "02-number",
+   "text": "The explosions occurred in the early hours around three thirty in the morning on December twelfth, 2026.",
+   "src": "The New York Times",
+   "vis": {
+    "type": "number",
+    "title": "Blast Timeline",
+    "items": [
+     {
+      "value": "Dec 12",
+      "label": "Date of explosions",
+      "at": "twelfth"
+     }
+    ]
+   }
+  },
+  {
+   "id": "03-number",
+   "text": "At least fourteen to sixteen people were killed, and nearly eighteen hundred people were injured.",
+   "src": "The New York Times",
+   "vis": {
+    "type": "number",
+    "title": "Casualties",
+    "items": [
+     {
+      "value": "1,800",
+      "label": "People injured",
+      "at": "eighteen"
+     }
+    ]
+   }
+  },
+  {
+   "id": "04-quote",
+   "text": "Serbia's defense minister stated that investigators have not yet ruled out sabotage.",
+   "src": "The New York Times",
+   "vis": {
+    "type": "quote",
+    "quote": "have not yet ruled out sabotage",
+    "who": "Bratislav Gasic, Defense Minister",
+    "at": "sabotage"
+   }
+  },
+  {
+   "id": "05-photo",
+   "text": "Investigators have confiscated computers and servers containing factory surveillance footage to continue probing the origin of the blasts.",
+   "src": "Hindustan Times",
+   "vis": {
+    "type": "photo",
+    "photo": "img-2.jpg",
+    "see": "Belgrade Serbia",
+    "caption": "Surveillance footage confiscated",
+    "at": "confiscated",
+    "credit": "File photo: Petar Milošević, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "06-outro",
+   "text": "What does this intelligence assessment change for regional security? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "What does this intelligence assessment change?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Bjoertvedt, CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Explosives_factory_Prva_Iskra_in_Bari%C4%8D_2015.jpg",
+   "title": "Explosives factory Prva Iskra in Barič 2015.jpg",
+   "q": "Prva Iskra Barič"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: Ministry of Defence of the Russian Federation, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Memorial_sign_for_the_100th_anniversary_of_the_Main_Intelligence_Directorate_of_the_General_Staff_of_the_Armed_Forces_of_the_Russian_Federation._Version_of_the_image_from_the_website_of_the_RF_Ministry_of_Defense.jpg",
+   "title": "Memorial sign for the 100th anniversary of the Main Intelligence Directorate of the General Staff of the Armed Forces of the Russian Federation. Version of the image from the website of the RF Ministry of Defense.jpg",
+   "q": "Russian Main Intelligence Directorate"
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: Petar Milošević, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Church_of_Saint_Sava_(Belgrade,_Serbia).jpg",
+   "title": "Church of Saint Sava (Belgrade, Serbia).jpg",
+   "q": "Belgrade Serbia"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: TECHNOKRATIA, 1998, CC BY-SA 4.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:19980417_MIRANDA,_Kolos,_Belgrade,_Serbia_-_DJ_Greg_mix_-_VJ_TECHNO.webm",
+   "title": "19980417 MIRANDA, Kolos, Belgrade, Serbia - DJ Greg mix - VJ TECHNO.webm",
+   "q": "Belgrade Serbia",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: TECHNOKRATIA, 1998, CC BY-SA 4.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:19980417_MIRANDA,_Kolos,_Belgrade,_Serbia_-_DJ_Greg_mix_-_VJ_TECHNO.webm",
+   "title": "19980417 MIRANDA, Kolos, Belgrade, Serbia - DJ Greg mix - VJ TECHNO.webm",
+   "q": "Belgrade Serbia",
+   "seg": 1
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "FILE FOOTAGE: TECHNOKRATIA, 1998, CC BY-SA 4.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:19980417_MIRANDA,_Kolos,_Belgrade,_Serbia_-_DJ_Greg_mix_-_VJ_TECHNO.webm",
+   "title": "19980417 MIRANDA, Kolos, Belgrade, Serbia - DJ Greg mix - VJ TECHNO.webm",
+   "q": "Belgrade Serbia",
+   "seg": 2
+  },
+  {
+   "file": "clip-3.mp4",
+   "credit": "FILE FOOTAGE: TECHNOKRATIA, 1995, CC BY-SA 4.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:19950212_NUCLEUS,_Industria,_Belgrade,_Serbia.webm",
+   "title": "19950212 NUCLEUS, Industria, Belgrade, Serbia.webm",
+   "q": "Belgrade Serbia",
+   "seg": 0
+  },
+  {
+   "file": "clip-4.mp4",
+   "credit": "FILE FOOTAGE: TECHNOKRATIA, 1995, CC BY-SA 4.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:19950212_NUCLEUS,_Industria,_Belgrade,_Serbia.webm",
+   "title": "19950212 NUCLEUS, Industria, Belgrade, Serbia.webm",
+   "q": "Belgrade Serbia",
+   "seg": 1
+  },
+  {
+   "file": "clip-5.mp4",
+   "credit": "FILE FOOTAGE: TECHNOKRATIA, 1995, CC BY-SA 4.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:19950212_NUCLEUS,_Industria,_Belgrade,_Serbia.webm",
+   "title": "19950212 NUCLEUS, Industria, Belgrade, Serbia.webm",
+   "q": "Belgrade Serbia",
+   "seg": 2
+  }
+ ],
+ "speed": 1.03
+}
