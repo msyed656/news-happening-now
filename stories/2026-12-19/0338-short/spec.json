@@ -1,0 +1,150 @@
+{
+ "id": "0338-short",
+ "flavor": "mystery",
+ "format": "short",
+ "style": "journalism",
+ "tone": "conflict",
+ "comp": "studio",
+ "voice": "af_heart",
+ "date": "Dec 19, 2026",
+ "region": "Tokyo",
+ "title": "Japan Approves Massive Military Buildup Over Regional Threats #shorts",
+ "story": "Japan approves sweeping overhaul of its security policy",
+ "sources": [
+  "sana.sy: https://sana.sy/en/international/2369631/",
+  "presstv.co.uk: https://www.presstv.co.uk/Detail/2026/12/18/783493/japan-announces-plans-for-largest-military-boost-since-wwii",
+  "japantimes.co.jp: https://www.japantimes.co.jp/news/2026/12/18/japan/politics/japan-revises-national-security-documents/",
+  "tmcnet.com: https://insight.tmcnet.com/insight/japan-approves-defense-overhaul-prioritizing-ai-2ddbda"
+ ],
+ "image_queries": [
+  "Tokyo skyline",
+  "Japanese Prime Minister official portrait"
+ ],
+ "footage_queries": [
+  "Tokyo Diet building",
+  "Japanese Prime Minister",
+  "Tokyo government office",
+  "Japan defense ministry",
+  "Tokyo street scene",
+  "Tokyo Diet interior",
+  "Japan flag Tokyo",
+  "Tokyo parliament",
+  "Japanese capital Tokyo",
+  "Tokyo urban landscape"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "Japan's Cabinet just approved its largest military buildup since World War II.",
+   "src": "japantimes.co.jp",
+   "vis": {
+    "type": "headline",
+    "kicker": "TOKYO SHOCK",
+    "big": "Largest Military | Buildup Since WWII",
+    "sub": "Cabinet approves sweeping security overhaul",
+    "subAt": "approved",
+    "see": "Tokyo Diet building"
+   }
+  },
+  {
+   "id": "01-quote",
+   "text": "Officials say the strategic review was brought forward a year early due to severe international strain.",
+   "src": "japantimes.co.jp",
+   "vis": {
+    "type": "quote",
+    "quote": "The international order is now under severe strain due to a shifting balance of power.",
+    "who": "Sanae Takaichi, Prime Minister",
+    "at": "strain"
+   }
+  },
+  {
+   "id": "02-number",
+   "text": "The five-year Defense Buildup Program allocates 66.3 trillion yen, a 54% increase over the previous plan.",
+   "src": "tmtnet.com",
+   "vis": {
+    "type": "number",
+    "title": "Defense Buildup Funds",
+    "items": [
+     {
+      "value": "66.3 trillion yen",
+      "label": "Five-year defense budget",
+      "at": "trillion"
+     }
+    ]
+   }
+  },
+  {
+   "id": "03-number",
+   "text": "Reports say spending is projected to reach about 3 percent of GDP by fiscal year 2031.",
+   "src": "presstv.co.uk",
+   "vis": {
+    "type": "number",
+    "title": "Projected Spending",
+    "items": [
+     {
+      "value": "~3 percent",
+      "label": "Defense spending as GDP share",
+      "at": "percent"
+     }
+    ]
+   }
+  },
+  {
+   "id": "04-headline",
+   "text": "It is not yet confirmed whether Tokyo will acquire nuclear-powered submarines, with a decision expected by 2027.",
+   "src": "sana.sy",
+   "vis": {
+    "type": "headline",
+    "kicker": "SUBMARINE QUESTION",
+    "big": "Nuclear Subs | Not Yet Confirmed",
+    "sub": "Decision planned by end of fiscal year 2027",
+    "subAt": "confirmed",
+    "see": "Japan defense ministry"
+   }
+  },
+  {
+   "id": "05-outro",
+   "text": "How will this historic defense shift change security in the region? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How will this historic defense shift change security in the region?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: RuinDig/Yuki Uchida, 2022, CC BY 4.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Tokyo-Metropolitan-Government-Office-South-Observation-Room-video---2022-09-25_002.webm",
+   "title": "Tokyo-Metropolitan-Government-Office-South-Observation-Room-video---2022-09-25 002.webm",
+   "q": "Tokyo government office",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: RuinDig/Yuki Uchida, 2022, CC BY 4.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Tokyo-Metropolitan-Government-Office-South-Observation-Room-video---2022-09-25_002.webm",
+   "title": "Tokyo-Metropolitan-Government-Office-South-Observation-Room-video---2022-09-25 002.webm",
+   "q": "Tokyo government office",
+   "seg": 1
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "FILE FOOTAGE: RuinDig/Yuki Uchida, 2022, CC BY 4.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Tokyo-Metropolitan-Government-Office-South-Observation-Room-video---2022-09-25_002.webm",
+   "title": "Tokyo-Metropolitan-Government-Office-South-Observation-Room-video---2022-09-25 002.webm",
+   "q": "Tokyo government office",
+   "seg": 2
+  }
+ ],
+ "speed": 1.03
+}
