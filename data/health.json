@@ -7037,6 +7037,25 @@
     }
    ],
    "actions": []
+  },
+  {
+   "at": "2026-12-19T14:44:36.883Z",
+   "ok": false,
+   "problems": [
+    {
+     "what": "Run 50493955827 failed",
+     "detail": "The script did not pass the format gate.",
+     "fix": "retry",
+     "log": "make\tMake the video\t2026-12-19T14:08:22.5537207Z if (long ? spoken < 1100 : spoken < 80 || spoken > 160) throw new Error(`bad length ${spoken} words`);\nmake\tMake the video\t2026-12-19T14:08:22.5538480Z Error: bad length 78 words\nmake\tMake the video\t2026-12-19T14:08:22.5612395Z ##[error]Process completed with exit code 1."
+    },
+    {
+     "what": "Run 50488222930 failed",
+     "detail": "Azure voice failed: check AZURE_SPEECH_KEY / region, or the free monthly limit.",
+     "fix": "human",
+     "log": "make\tUNKNOWN STEP\t2026-12-19T13:13:34.1577852Z Error: pronunciation still wrong for: Mar-a-Lago (add a respelling to kit/qa/news-terms.tsv); not uploaded\nmake\tUNKNOWN STEP\t2026-12-19T13:13:34.1630082Z UPLOAD FAILED: \nmake\tUNKNOWN STEP\t2026-12-19T13:13:34.1972058Z ##[error]Process completed with exit code 1.\nmake\tUNKNOWN STEP\t2026-12-19T13:13:35.1294536Z (node:8465) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.\nmake\tUNKNOWN STEP\t2026-12-19T13:13:36.1132130Z ^[[36;1mgit commit -qm \"story: $(cat .last-story 2>/dev/null || echo failed run)\"^[[0m\nmake\tUNKNOWN STEP\t2026-12-19T13:13:36.1132781Z ^[[36;1m# several runs can finish together: retry, and on a clash keep this run's records (never fails the run)^[[0m"
+    }
+   ],
+   "actions": []
   }
  ],
  "status": "Run 50493955827 failed; Run 50488222930 failed"
