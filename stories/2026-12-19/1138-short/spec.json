@@ -1,0 +1,180 @@
+{
+ "id": "1138-short",
+ "flavor": "care",
+ "format": "short",
+ "style": "journalism",
+ "tone": "conflict",
+ "comp": "studio",
+ "voice": "ms:en-US-BrianNeural",
+ "date": "Dec 19, 2026",
+ "region": "France",
+ "title": "France Passes 2027 Election-Year Budget Amid Crisis #shorts",
+ "story": "France, Besieged by Protests and Fiscal Crisis, Gets an Election-Year Budget",
+ "sources": [
+  "crayon.net: https://crayon.net/story/115750/france-besieged-by-protests-and-fiscal-crisis-gets-an-electi",
+  "straitstimes.com: https://www.straitstimes.com/world/europe/macrons-government-survives-4-more-no-confidence-votes-over-budget",
+  "ing.com: https://think.ing.com/articles/frances-2027-budget-looks-set-to-pass-but-offers-no-fiscal-turnaround/",
+  "newsbreak.com: https://www.newsbreak.com/reuters-555486/5068801559862-macron-s-government-survives-4-more-no-confidence-votes-over-budget",
+  "courthousenews.com: https://www.courthousenews.com/wedged-between-social-unrest-and-budget-crisis-france-puts-off-tough-decisions/",
+  "eutoday.net: https://eutoday.net/france-2027-budget-lecornu-no-confidence-votes/"
+ ],
+ "image_queries": [
+  "National Assembly Paris",
+  "Sebastien Lecornu"
+ ],
+ "footage_queries": [
+  "Paris National Assembly",
+  "French street protests",
+  "Sebastien Lecornu",
+  "Emmanuel Macron",
+  "Paris police protest",
+  "French parliament building",
+  "Paris demonstrations",
+  "National Assembly interior",
+  "Paris riot police",
+  "Paris cityscape"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "France used special constitutional powers to pass its 2027 budget amidst widespread street protests, according to The Straits Times, Reuters, and France 24.",
+   "src": "The Straits Times, Reuters, France 24",
+   "vis": {
+    "type": "headline",
+    "kicker": "FRANCE BUDGET",
+    "big": "Budget Passed | By Force",
+    "sub": "Special powers used",
+    "subAt": "powers",
+    "photo": "img-0.jpg",
+    "see": "National Assembly Paris",
+    "credit": "File photo: Wiki leylek, CC BY 4.0"
+   }
+  },
+  {
+   "id": "01-number",
+   "text": "Prime Minister Sébastien Lecornu survived four additional no-confidence votes brought by left-wing opponents.",
+   "src": "reuters.com",
+   "vis": {
+    "type": "number",
+    "title": "No-Confidence Motions",
+    "items": [
+     {
+      "value": "4",
+      "label": "votes survived",
+      "at": "four"
+     }
+    ]
+   }
+  },
+  {
+   "id": "02-headline",
+   "text": "According to France 24, The Straits Times, and Reuters, the government used Article 49.3 to bypass a standard vote in a deeply divided parliament.",
+   "src": "France 24, The Straits Times, Reuters",
+   "vis": {
+    "type": "headline",
+    "kicker": "ARTICLE 49.3",
+    "big": "Bypassing | Parliament",
+    "sub": "Article 49.3 invoked",
+    "subAt": "Article",
+    "photo": "img-0.jpg",
+    "see": "French parliament building",
+    "credit": "File photo: Wiki leylek, CC BY 4.0"
+   }
+  },
+  {
+   "id": "03-number",
+   "text": "According to Reuters, The Straits Times, and Politico, the government aims to reach a 5% deficit, down from 5.4%.",
+   "src": "Reuters, The Straits Times, Politico",
+   "vis": {
+    "type": "number",
+    "title": "Deficit Target",
+    "items": [
+     {
+      "value": "5%",
+      "label": "GDP target",
+      "at": "5%"
+     }
+    ]
+   }
+  },
+  {
+   "id": "04-quote",
+   "text": "National Rally lawmaker Jean-Philippe Tanguy said, \"This budget is bad but in this election year and in view of the risk of financial crisis, it is less bad than no budget.\", as reported by Reuters and The Straits Times.",
+   "src": "Reuters, The Straits Times",
+   "vis": {
+    "type": "quote",
+    "quote": "This budget is bad but in this election year and in view of the risk of financial crisis, it is less bad than no budget.",
+    "who": "Jean-Philippe Tanguy, Lawmaker"
+   }
+  },
+  {
+   "id": "05-photo",
+   "text": "The New York Times reports that additional protests are planned as the country heads toward the spring presidential election.",
+   "src": "nytimes.com",
+   "vis": {
+    "type": "photo",
+    "photo": "img-0.jpg",
+    "caption": "Protests continue nationwide",
+    "see": "French street protests",
+    "at": "reports",
+    "credit": "File photo: Wiki leylek, CC BY 4.0"
+   }
+  },
+  {
+   "id": "06-outro",
+   "text": "How will these protests shape the upcoming French election? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How will these protests shape the French election?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Wiki leylek, CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Wikimania_2026,_Tour_of_the_National_Assembly,_Paris_01.jpg",
+   "title": "Wikimania 2026, Tour of the National Assembly, Paris 01.jpg",
+   "q": "National Assembly Paris"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: Unknown authorUnknown author, 2017, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:President_Trump_meets_with_President_Emmanuel_Macron_of_France.webm",
+   "title": "President Trump meets with President Emmanuel Macron of France.webm",
+   "q": "Emmanuel Macron",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: Unknown authorUnknown author, 2017, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:President_Trump_meets_with_President_Emmanuel_Macron_of_France.webm",
+   "title": "President Trump meets with President Emmanuel Macron of France.webm",
+   "q": "Emmanuel Macron",
+   "seg": 1
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "FILE FOOTAGE: Unknown authorUnknown author, 2017, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:President_Trump_meets_with_President_Emmanuel_Macron_of_France.webm",
+   "title": "President Trump meets with President Emmanuel Macron of France.webm",
+   "q": "Emmanuel Macron",
+   "seg": 2
+  }
+ ],
+ "ms_voice": "en-US-BrianNeural",
+ "ms_rate": "+12%",
+ "ms_pitch": "+5Hz",
+ "ms_volume": "+8%",
+ "ms_punch": "soft"
+}
