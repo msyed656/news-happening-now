@@ -1,0 +1,289 @@
+{
+ "id": "0007-short",
+ "flavor": "news",
+ "format": "short",
+ "style": "editorial",
+ "tone": "conflict",
+ "comp": "studio",
+ "voice": "af_heart",
+ "date": "Dec 19, 2026",
+ "region": "Crimea",
+ "title": "Ukraine Strikes Kerch Bridge Again As Zelenskyy Pushes Ceasefire #shorts",
+ "story": "Ukraine strikes Crimea’s Kerch Bridge again as Zelenskyy urges an extended ceasefire",
+ "sources": [
+  "apnews.com: https://apnews.com/article/russia-ukraine-war-crimea-kerch-bridge-67b475736dba82ecbfade32f78d77e52",
+  "idahostatejournal.com: http://www.idahostatejournal.com/news/national/ukraine-strikes-crimeas-kerch-bridge-again-but-causes-no-critical-damage-a-russian-official-says/article_4363952f-4be9-5f2b-ba13-22212e329ca5.html",
+  "cbsnews.com: https://www.cbsnews.com/news/ukraine-russia-crimea-kerch-bridge-moscow-strike/",
+  "ctvnews.ca: https://www.ctvnews.ca/world/russia-ukraine-war/article/ukraine-strikes-crimeas-kerch-bridge-again-as-zelenskyy-urges-an-extended-ceasefire/",
+  "2news.com: https://www.2news.com/news/national/ukraine-strikes-crimeas-kerch-bridge-again-but-causes-no-critical-damage-a-russian-official-says/article_f82189c5-a178-5c6a-8c4b-e6050ee3b025.html"
+ ],
+ "image_queries": [
+  "Kerch Bridge",
+  "Volodymyr Zelenskyy"
+ ],
+ "footage_queries": [
+  "Kerch Bridge",
+  "Crimean Bridge",
+  "Crimea railway",
+  "Russia transport ministry",
+  "Simferopol",
+  "Sevastopol",
+  "Ukraine frontline",
+  "Kyiv government",
+  "Black Sea",
+  "Moscow Kremlin"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "Ukraine launched another air and drone attack on the Kerch Bridge, causing a temporary suspension of traffic across the span.",
+   "src": "apnews.com; idahostatejournal.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "KERCH BRIDGE",
+    "big": "Ukraine Strikes | Bridge Again",
+    "sub": "Traffic suspended after drone attack",
+    "subAt": "traffic",
+    "photo": "img-0.jpg",
+    "see": "Kerch Bridge",
+    "credit": "File photo: Alexxx1979, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "01-number",
+   "text": "Russian officials confirmed that train passenger services later resumed and no critical damage was caused to the 19-kilometer structure.",
+   "src": "apnews.com; ctvnews.ca",
+   "vis": {
+    "type": "number",
+    "title": "Bridge Length",
+    "items": [
+     {
+      "value": "19",
+      "label": "kilometers long",
+      "at": "19-kilometer"
+     }
+    ],
+    "bg": "clip-1.mp4",
+    "credit": "FILE FOOTAGE: Ukrinform TV, 2023, CC BY 3.0"
+   }
+  },
+  {
+   "id": "02-quote",
+   "text": "Moscow-appointed Crimea governor Sergey Aksyonov stated on Telegram that all necessary services are working at the scene.",
+   "src": "apnews.com; 2news.com",
+   "vis": {
+    "type": "quote",
+    "quote": "The enemy has once again attacked the Crimean Bridge.",
+    "who": "Sergey Aksyonov, Crimea Governor",
+    "at": "Telegram",
+    "bg": "clip-2.mp4",
+    "credit": "FILE FOOTAGE: Ukrinform TV, 2023, CC BY 3.0"
+   },
+   "say": "Moscow-appointed cry-mee-uh governor ser-gay awk-soh-nahv stated on Telegram that all necessary services are working at the scene."
+  },
+  {
+   "id": "03-photo",
+   "text": "Ukrainian President Volodymyr Zelenskyy discussed extending holiday ceasefires beyond January 8 during recent talks.",
+   "src": "cbsnews.com; apnews.com",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-0.mp4",
+    "caption": "President Zelenskyy pushes ceasefire talks",
+    "at": "Zelenskyy",
+    "see": "Volodymyr Zelenskyy",
+    "credit": "FILE FOOTAGE: Ukrinform TV, 2023, CC BY 3.0"
+   },
+   "say": "Ukrainian President vuh-lah-duh-mir zuh-len-skee discussed extending holiday ceasefires beyond January 8 during recent talks."
+  },
+  {
+   "id": "04-list",
+   "text": "Planned holiday ceasefires span multiple blocks in December and January, while leaders push for a continuous window through January 8.",
+   "src": "apnews.com; ctvnews.ca",
+   "vis": {
+    "type": "list",
+    "title": "Ceasefire Dates",
+    "items": [
+     {
+      "label": "Dec. 24 to 26",
+      "at": "blocks"
+     },
+     {
+      "label": "Jan. 6 to 8",
+      "at": "window"
+     }
+    ],
+    "bg": "clip-11.mp4",
+    "credit": "FILE FOOTAGE: The White House, 2022, Public domain"
+   }
+  },
+  {
+   "id": "05-outro",
+   "text": "How can lasting holiday ceasefires succeed during ongoing conflict? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How can ceasefires succeed?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Alexxx1979, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Kerch._Crimean_Bridge_P5020707_2350.jpg",
+   "title": "Kerch. Crimean Bridge P5020707 2350.jpg",
+   "q": "Kerch Bridge"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: Alexxx1979, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Kerch._Crimean_Bridge_P5030811_2350.jpg",
+   "title": "Kerch. Crimean Bridge P5030811 2350.jpg",
+   "q": "Kerch Bridge"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: Ukrinform TV, 2023, CC BY 3.0",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Volodymyr_Zelenskyy_met_with_Justin_Trudeau_-_%D0%92%D0%BE%D0%BB%D0%BE%D0%B4%D0%B8%D0%BC%D0%B8%D1%80_%D0%97%D0%B5%D0%BB%D0%B5%D0%BD%D1%81%D1%8C%D0%BA%D0%B8%D0%B9_%D0%B7%D1%83%D1%81%D1%82%D1%80%D1%96%D0%B2%D1%81%D1%8F_%D0%B7_%D0%94%D0%B6%D0%B0%D1%81%D1%82%D1%96%D0%BD%D0%BE%D0%BC_%D0%A2%D1%80%D1%8E%D0%B4%D0%BE.webm",
+   "title": "Volodymyr Zelenskyy met with Justin Trudeau - Володимир Зеленський зустрівся з Джастіном Трюдо.webm",
+   "q": "Volodymyr Zelenskyy",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: Ukrinform TV, 2023, CC BY 3.0",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Volodymyr_Zelenskyy_met_with_Justin_Trudeau_-_%D0%92%D0%BE%D0%BB%D0%BE%D0%B4%D0%B8%D0%BC%D0%B8%D1%80_%D0%97%D0%B5%D0%BB%D0%B5%D0%BD%D1%81%D1%8C%D0%BA%D0%B8%D0%B9_%D0%B7%D1%83%D1%81%D1%82%D1%80%D1%96%D0%B2%D1%81%D1%8F_%D0%B7_%D0%94%D0%B6%D0%B0%D1%81%D1%82%D1%96%D0%BD%D0%BE%D0%BC_%D0%A2%D1%80%D1%8E%D0%B4%D0%BE.webm",
+   "title": "Volodymyr Zelenskyy met with Justin Trudeau - Володимир Зеленський зустрівся з Джастіном Трюдо.webm",
+   "q": "Volodymyr Zelenskyy",
+   "seg": 1
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "FILE FOOTAGE: Ukrinform TV, 2023, CC BY 3.0",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Volodymyr_Zelenskyy_met_with_Justin_Trudeau_-_%D0%92%D0%BE%D0%BB%D0%BE%D0%B4%D0%B8%D0%BC%D0%B8%D1%80_%D0%97%D0%B5%D0%BB%D0%B5%D0%BD%D1%81%D1%8C%D0%BA%D0%B8%D0%B9_%D0%B7%D1%83%D1%81%D1%82%D1%80%D1%96%D0%B2%D1%81%D1%8F_%D0%B7_%D0%94%D0%B6%D0%B0%D1%81%D1%82%D1%96%D0%BD%D0%BE%D0%BC_%D0%A2%D1%80%D1%8E%D0%B4%D0%BE.webm",
+   "title": "Volodymyr Zelenskyy met with Justin Trudeau - Володимир Зеленський зустрівся з Джастіном Трюдо.webm",
+   "q": "Volodymyr Zelenskyy",
+   "seg": 2
+  },
+  {
+   "file": "clip-3.mp4",
+   "credit": "FILE FOOTAGE: Administration of the President of Russia, 2019, CC BY 4.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Train_Crimean_Bridge_2019.webm",
+   "title": "Train Crimean Bridge 2019.webm",
+   "q": "Crimean Bridge",
+   "seg": 0
+  },
+  {
+   "file": "clip-4.mp4",
+   "credit": "FILE FOOTAGE: Administration of the President of Russia, 2019, CC BY 4.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Train_Crimean_Bridge_2019.webm",
+   "title": "Train Crimean Bridge 2019.webm",
+   "q": "Crimean Bridge",
+   "seg": 1
+  },
+  {
+   "file": "clip-5.mp4",
+   "credit": "FILE FOOTAGE: Administration of the President of Russia, 2019, CC BY 4.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Train_Crimean_Bridge_2019.webm",
+   "title": "Train Crimean Bridge 2019.webm",
+   "q": "Crimean Bridge",
+   "seg": 2
+  },
+  {
+   "file": "clip-6.mp4",
+   "credit": "FILE FOOTAGE: Ministry of Defence of the Russian Federation, 2021, CC BY 4.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Water_intake_in_Crimea_to_provide_water_to_the_residents_of_Sevastopol.webm",
+   "title": "Water intake in Crimea to provide water to the residents of Sevastopol.webm",
+   "q": "Sevastopol",
+   "seg": 0
+  },
+  {
+   "file": "clip-7.mp4",
+   "credit": "FILE FOOTAGE: Ministry of Defence of the Russian Federation, 2021, CC BY 4.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Water_intake_in_Crimea_to_provide_water_to_the_residents_of_Sevastopol.webm",
+   "title": "Water intake in Crimea to provide water to the residents of Sevastopol.webm",
+   "q": "Sevastopol",
+   "seg": 1
+  },
+  {
+   "file": "clip-8.mp4",
+   "credit": "FILE FOOTAGE: Ministry of Defence of the Russian Federation, 2021, CC BY 4.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Water_intake_in_Crimea_to_provide_water_to_the_residents_of_Sevastopol.webm",
+   "title": "Water intake in Crimea to provide water to the residents of Sevastopol.webm",
+   "q": "Sevastopol",
+   "seg": 2
+  },
+  {
+   "file": "clip-9.mp4",
+   "credit": "FILE FOOTAGE: Boril Gourinov, 2015, CC BY 3.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Black_sea_underwater_life_at_Sinemorets_coast.webm",
+   "title": "Black sea underwater life at Sinemorets coast.webm",
+   "q": "Black Sea",
+   "seg": 0
+  },
+  {
+   "file": "clip-10.mp4",
+   "credit": "FILE FOOTAGE: Boril Gourinov, 2015, CC BY 3.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Black_sea_underwater_life_at_Sinemorets_coast.webm",
+   "title": "Black sea underwater life at Sinemorets coast.webm",
+   "q": "Black Sea",
+   "seg": 1
+  },
+  {
+   "file": "clip-11.mp4",
+   "credit": "FILE FOOTAGE: The White House, 2022, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:President_Biden_Holds_a_Bilateral_Meeting_with_President_Volodymyr_Zelenskyy_of_Ukraine.webm",
+   "title": "President Biden Holds a Bilateral Meeting with President Volodymyr Zelenskyy of Ukraine.webm",
+   "q": "Volodymyr Zelenskyy",
+   "seg": 0
+  },
+  {
+   "file": "clip-12.mp4",
+   "credit": "FILE FOOTAGE: The White House, 2022, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:President_Biden_Holds_a_Bilateral_Meeting_with_President_Volodymyr_Zelenskyy_of_Ukraine.webm",
+   "title": "President Biden Holds a Bilateral Meeting with President Volodymyr Zelenskyy of Ukraine.webm",
+   "q": "Volodymyr Zelenskyy",
+   "seg": 1
+  },
+  {
+   "file": "clip-13.mp4",
+   "credit": "FILE FOOTAGE: The White House, 2022, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:President_Biden_Holds_a_Bilateral_Meeting_with_President_Volodymyr_Zelenskyy_of_Ukraine.webm",
+   "title": "President Biden Holds a Bilateral Meeting with President Volodymyr Zelenskyy of Ukraine.webm",
+   "q": "Volodymyr Zelenskyy",
+   "seg": 2
+  }
+ ],
+ "speed": 1.03
+}
