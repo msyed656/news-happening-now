@@ -7283,6 +7283,19 @@
     }
    ],
    "actions": []
+  },
+  {
+   "at": "2026-12-19T18:55:41.762Z",
+   "ok": false,
+   "problems": [
+    {
+     "what": "Run 50518304688 failed",
+     "detail": "Azure voice failed: check AZURE_SPEECH_KEY / region, or the free monthly limit.",
+     "fix": "human",
+     "log": "make\tMake the video\t2026-12-19T18:13:21.2399734Z if (spec.pronunciation_hold?.length) throw new Error(`pronunciation still wrong for: ${spec.pronunciation_hold.join(', ')} (add a respelling to kit/qa/news-terms.tsv); not uploaded`);\nmake\tMake the video\t2026-12-19T18:13:21.2401312Z Error: pronunciation still wrong for: Montpellier (add a respelling to kit/qa/news-terms.tsv); not uploaded\nmake\tMake the video\t2026-12-19T18:13:21.2475795Z UPLOAD FAILED: \nmake\tMake the video\t2026-12-19T18:13:21.2858753Z ##[error]Process completed with exit code 1."
+    }
+   ],
+   "actions": []
   }
  ],
  "status": "Run 50518304688 failed"
