@@ -1,0 +1,187 @@
+{
+ "id": "1438-short",
+ "flavor": "care",
+ "format": "short",
+ "style": "editorial",
+ "tone": "serious",
+ "comp": "studio",
+ "voice": "ms:en-US-BrianNeural",
+ "date": "Dec 19, 2026",
+ "region": "France",
+ "title": "France Deploys 70,000 Police For Pre-Christmas Protests #shorts",
+ "story": "Retailers fear shopping disruption as France braces for pre-Christmas protests",
+ "sources": [
+  "cnn.com: https://www.cnn.com/2026/12/19/europe/france-protests-holiday-intl",
+  "straitstimes.com: https://www.straitstimes.com/world/europe/france-faces-fresh-protests-amid-christmas-shopping-rush?ref=latest",
+  "ground.news: https://ground.news/article/french-cities-ramp-up-defences-on-concern-new-unrest-could-disrupt-christmas-shopping",
+  "euronext.com: https://live.euronext.com/en/financial-news/french-retailers-brace-bleak-christmas-protests-darken-festive-mood",
+  "pano.news: https://www.pano.news/news/world/2026/12/19/france-deploys-70000-police-for-protests",
+  "operativmm.az: https://operativmm.az/en/post/french-retailers-fear-disruption-as-pre-christmas-protests-loom/93149"
+ ],
+ "image_queries": [
+  "Paris storefront",
+  "French police"
+ ],
+ "footage_queries": [
+  "Paris street",
+  "French police officers",
+  "Paris storefront",
+  "Marseille street",
+  "Bordeaux city",
+  "Paris commercial area",
+  "French gendarmerie",
+  "Paris protest",
+  "France parliament",
+  "Paris avenue"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "France has deployed 70,000 police officers nationwide as a fresh round of protests hits the busiest Christmas shopping weekend.",
+   "src": "straitstimes.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "FRANCE PROTESTS",
+    "big": "70,000 Police | Deployed Now",
+    "sub": "Security lockdown nationwide",
+    "subAt": "deployed",
+    "photo": "img-1.jpg",
+    "see": "French police",
+    "credit": "File photo: Renée Kools, CC BY 4.0"
+   }
+  },
+  {
+   "id": "01-photo",
+   "text": "Retailers in Paris, Marseille, and Bordeaux are boarding up shop windows out of fear of looting and violence.",
+   "src": "cnn.com",
+   "vis": {
+    "type": "photo",
+    "photo": "img-0.jpg",
+    "caption": "Stores board up windows",
+    "see": "Paris storefront",
+    "credit": "File photo: InSapphoWeTrust from Los Angeles, California, USA, CC BY-SA 2.0"
+   },
+   "say": "Retailers in Paris, Marseille, and Bor-dough are boarding up shop windows out of fear of looting and violence."
+  },
+  {
+   "id": "02-quote",
+   "text": "Interior Minister Laurent Nunez criticized protest organizers for what he called an insurrectionist tone.",
+   "src": "straitstimes.com",
+   "vis": {
+    "type": "quote",
+    "quote": "insurrectionist",
+    "who": "Laurent Nunez, Interior Minister",
+    "at": "insurrectionist"
+   },
+   "say": "Interior Minister Law-rahnt Nunez criticized protest organizers for what he called an insurrectionist tone."
+  },
+  {
+   "id": "03-headline",
+   "text": "Labor unions and the Yellow Vests movement changed their protest plans after the government rejected their original Paris route.",
+   "src": "ground.news",
+   "vis": {
+    "type": "headline",
+    "kicker": "ROUTE CHANGES",
+    "big": "Unions Drop | Paris Route",
+    "sub": "Groups shift plans",
+    "subAt": "dropped",
+    "photo": "img-2.jpg",
+    "see": "Paris street",
+    "credit": "File photo: Jebulon, CC0"
+   }
+  },
+  {
+   "id": "04-photo",
+   "text": "The demonstrations arrive a day after the French government forced its 2027 budget through parliament using a constitutional tool.",
+   "src": "euronext.com",
+   "vis": {
+    "type": "photo",
+    "photo": "img-0.jpg",
+    "caption": "Budget passed in parliament",
+    "see": "France parliament",
+    "at": "parliament",
+    "credit": "File photo: InSapphoWeTrust from Los Angeles, California, USA, CC BY-SA 2.0"
+   }
+  },
+  {
+   "id": "05-outro",
+   "text": "How can cities better balance public protests with protecting local businesses? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How can cities balance protests and businesses?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: InSapphoWeTrust from Los Angeles, California, USA, CC BY-SA 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Montmartre_storefront,_Paris_5_November_2009.jpg",
+   "title": "Montmartre storefront, Paris 5 November 2009.jpg",
+   "q": "Paris storefront"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: Renée Kools, CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Paris_storefront_9_rue_de_Steinkerque_at_night_2026-01-03.jpg",
+   "title": "Paris storefront 9 rue de Steinkerque at night 2026-01-03.jpg",
+   "q": "Paris storefront"
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: Jebulon, CC0",
+   "page": "https://commons.wikimedia.org/wiki/File:Sword_french_commissaire_de_police_-detail-.jpg",
+   "title": "Sword french commissaire de police -detail-.jpg",
+   "q": "French police"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: Karan, 2016, CC BY-SA 4.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Jewish_folk_dance_in_the_street_of_Paris.ogv",
+   "title": "Jewish folk dance in the street of Paris.ogv",
+   "q": "Paris street",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: Ambroise-François Parnaland, 1898, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Street_Traffic_on_the_Champs-%C3%89lys%C3%A9es,_Paris,_1898.webm",
+   "title": "Street Traffic on the Champs-Élysées, Paris, 1898.webm",
+   "q": "Paris street",
+   "seg": 0
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "FILE FOOTAGE: Ambroise-François Parnaland, 1898, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Street_Traffic_on_the_Champs-%C3%89lys%C3%A9es,_Paris,_1898.webm",
+   "title": "Street Traffic on the Champs-Élysées, Paris, 1898.webm",
+   "q": "Paris street",
+   "seg": 1
+  },
+  {
+   "file": "clip-3.mp4",
+   "credit": "FILE FOOTAGE: Ambroise-François Parnaland, 1898, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Street_Traffic_on_the_Champs-%C3%89lys%C3%A9es,_Paris,_1898.webm",
+   "title": "Street Traffic on the Champs-Élysées, Paris, 1898.webm",
+   "q": "Paris street",
+   "seg": 2
+  }
+ ],
+ "ms_voice": "en-US-BrianNeural",
+ "ms_rate": "+12%",
+ "ms_pitch": "+5Hz",
+ "ms_volume": "+8%",
+ "ms_punch": "soft"
+}
