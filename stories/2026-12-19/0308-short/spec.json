@@ -1,0 +1,312 @@
+{
+ "id": "0308-short",
+ "flavor": "news",
+ "format": "short",
+ "style": "journalism",
+ "tone": "serious",
+ "comp": "studio",
+ "voice": "af_heart",
+ "date": "Dec 19, 2026",
+ "region": "Washington, D.C.",
+ "title": "House Ethics Committee Refers Rep. Cory Mills To DOJ Over $450K Cash #shorts",
+ "story": "Rep. Cory Mills referred to DOJ over cash payments, alleged misconduct",
+ "sources": [
+  "krwg.org: https://www.krwg.org/national-news/2026-12-18/rep-cory-mills-referred-to-doj-over-cash-payments-alleged-misconduct",
+  "cnn.com: https://www.cnn.com/2026/12/18/politics/mills-ethics-report-doj-house",
+  "house.gov: https://ethics.house.gov/wp-content/uploads/2026/12/Committee-Report-Rep.-Mills.pdf",
+  "apnews.com: https://apnews.com/article/cory-mills-ethics-criminal-investigation-cash-deposits-a6396b18abe9ffe3e58b34632cdd8b6f",
+  "cbsnews.com: https://www.cbsnews.com/news/cory-mills-house-ethics-committee-justice-department-criminal-investigation/",
+  "cfpublic.org: https://www.cfpublic.org/politics/2026-12-18/cory-mills-criminal-probe"
+ ],
+ "image_queries": [
+  "Capitol building Washington DC",
+  "Cory Mills"
+ ],
+ "footage_queries": [
+  "US Capitol building Washington",
+  "US House of Representatives chamber",
+  "Department of Justice Washington DC",
+  "Cory Mills",
+  "US Capitol dome",
+  "Washington DC federal buildings",
+  "US Capitol exterior",
+  "House office buildings Washington",
+  "US Capitol flag",
+  "Capitol Hill Washington"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "Investigators referred outgoing Republican Representative Cory Mills to the Department of Justice over more than $450,000 in cash deposits.",
+   "src": "apnews.com, cnn.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "ETHICS PROBE",
+    "big": "Rep. Cory Mills | Referred To DOJ",
+    "sub": "Over cash payments",
+    "subAt": "cash",
+    "photo": "img-0.jpg",
+    "see": "Cory Mills",
+    "credit": "File photo: Rep. Cory Mills Press Office, Public domain"
+   }
+  },
+  {
+   "id": "01-number",
+   "text": "The House Ethics Committee report states the cash came from an unknown source and was deposited in increments under $10,000, suggesting an intent to evade federal safeguards.",
+   "src": "apnews.com, cbsnews.com",
+   "vis": {
+    "type": "number",
+    "title": "Cash Deposits",
+    "items": [
+     {
+      "value": "$450,000",
+      "label": "Total cash obtained"
+     },
+     {
+      "value": "$10,000",
+      "label": "Deposit increment limit",
+      "at": "$10,000"
+     }
+    ]
+   }
+  },
+  {
+   "id": "02-photo",
+   "text": "An unnamed woman who lived with Mills testified that every time he came home he had cash and kept money bags in their closet.",
+   "src": "cnn.com, cfpublic.org",
+   "vis": {
+    "type": "photo",
+    "photo": "img-2.jpg",
+    "caption": "Witness testimony details cash in home",
+    "at": "cash",
+    "see": "US Capitol building Washington",
+    "credit": "File photo: Rep. Cory Mills Press Office, Public domain"
+   }
+  },
+  {
+   "id": "03-list",
+   "text": "The bipartisan panel also found improper gifts, travel violations to Syria and Turkey, and a disturbing pattern of conduct toward women, according to the report.",
+   "src": "apnews.com, house.gov",
+   "vis": {
+    "type": "list",
+    "title": "Committee Findings",
+    "items": [
+     {
+      "label": "Improper gifts",
+      "at": "gifts"
+     },
+     {
+      "label": "Travel rules violated",
+      "at": "violations"
+     },
+     {
+      "label": "Conduct toward women",
+      "at": "women"
+     }
+    ]
+   }
+  },
+  {
+   "id": "04-quote",
+   "text": "Mills called the Ethics Committee a kangaroo court, stating he pulled money monthly in fear of bank uncertainty.",
+   "src": "cbsnews.com, krwg.org",
+   "vis": {
+    "type": "quote",
+    "quote": "I pulled money monthly, sometimes weekly, in fear or concern of our bank's uncertainty.",
+    "who": "Rep. Cory Mills",
+    "at": "fear"
+   }
+  },
+  {
+   "id": "05-headline",
+   "text": "The Department of Justice will now review the findings for potential criminal charges.",
+   "src": "apnews.com, cnn.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "NEXT STEPS",
+    "big": "DOJ Review | Pending Charges",
+    "sub": "Investigation handed over",
+    "subAt": "review",
+    "photo": "img-1.jpg",
+    "see": "Department of Justice Washington DC",
+    "credit": "File photo: Another Believer, CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "06-outro",
+   "text": "How can Congress better oversee financial disclosures? Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How can Congress better oversee financial disclosures?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Rep. Cory Mills Press Office, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:U.S._Rep._Cory_Mills_speaking_with_constituents_from_his_D.C._office,_2025.jpg",
+   "title": "U.S. Rep. Cory Mills speaking with constituents from his D.C. office, 2025.jpg",
+   "q": "Cory Mills"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: Another Believer, CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Department_of_Justice,_Washington,_D.C._2012.JPG",
+   "title": "Department of Justice, Washington, D.C. 2012.JPG",
+   "q": "Department of Justice Washington DC"
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: Rep. Cory Mills Press Office, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Rep._Cory_Mills_presiding_as_Chairman_over_the_House_Foreign_Affairs_Oversight_and_Intelligence_Subcommittee,_2025.jpg",
+   "title": "Rep. Cory Mills presiding as Chairman over the House Foreign Affairs Oversight and Intelligence Subcommittee, 2025.jpg",
+   "q": "Cory Mills"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: The White House, 2026, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:President_Trump_Gaggles_with_Press_upon_Arrival_at_the_Capitol_Building,_Jun._24,_2026.webm",
+   "title": "President Trump Gaggles with Press upon Arrival at the Capitol Building, Jun. 24, 2026.webm",
+   "q": "US Capitol building Washington",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: The White House, 2026, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:President_Trump_Gaggles_with_Press_upon_Arrival_at_the_Capitol_Building,_Jun._24,_2026.webm",
+   "title": "President Trump Gaggles with Press upon Arrival at the Capitol Building, Jun. 24, 2026.webm",
+   "q": "US Capitol building Washington",
+   "seg": 1
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "FILE FOOTAGE: The White House, 2026, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:President_Trump_Gaggles_with_Press_upon_Arrival_at_the_Capitol_Building,_Jun._24,_2026.webm",
+   "title": "President Trump Gaggles with Press upon Arrival at the Capitol Building, Jun. 24, 2026.webm",
+   "q": "US Capitol building Washington",
+   "seg": 2
+  },
+  {
+   "file": "clip-3.mp4",
+   "credit": "FILE FOOTAGE: Patrick Leahy, 2020, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Patrick_Leahy_-_William_Barr_And_The_Future_Of_The_Department_Of_Justice.ogv",
+   "title": "Patrick Leahy - William Barr And The Future Of The Department Of Justice.ogv",
+   "q": "Department of Justice Washington DC",
+   "seg": 0
+  },
+  {
+   "file": "clip-4.mp4",
+   "credit": "FILE FOOTAGE: Patrick Leahy, 2020, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Patrick_Leahy_-_William_Barr_And_The_Future_Of_The_Department_Of_Justice.ogv",
+   "title": "Patrick Leahy - William Barr And The Future Of The Department Of Justice.ogv",
+   "q": "Department of Justice Washington DC",
+   "seg": 1
+  },
+  {
+   "file": "clip-5.mp4",
+   "credit": "FILE FOOTAGE: Patrick Leahy, 2020, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Patrick_Leahy_-_William_Barr_And_The_Future_Of_The_Department_Of_Justice.ogv",
+   "title": "Patrick Leahy - William Barr And The Future Of The Department Of Justice.ogv",
+   "q": "Department of Justice Washington DC",
+   "seg": 2
+  },
+  {
+   "file": "clip-6.mp4",
+   "credit": "FILE FOOTAGE: The White House, 2026, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:President_Trump_Gaggles_with_Press_upon_Departure_at_the_Capitol_Building,_Jun._24,_2026.webm",
+   "title": "President Trump Gaggles with Press upon Departure at the Capitol Building, Jun. 24, 2026.webm",
+   "q": "US Capitol building Washington",
+   "seg": 0
+  },
+  {
+   "file": "clip-7.mp4",
+   "credit": "FILE FOOTAGE: The White House, 2026, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:President_Trump_Gaggles_with_Press_upon_Departure_at_the_Capitol_Building,_Jun._24,_2026.webm",
+   "title": "President Trump Gaggles with Press upon Departure at the Capitol Building, Jun. 24, 2026.webm",
+   "q": "US Capitol building Washington",
+   "seg": 1
+  },
+  {
+   "file": "clip-8.mp4",
+   "credit": "FILE FOOTAGE: The White House, 2026, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:President_Trump_Gaggles_with_Press_upon_Departure_at_the_Capitol_Building,_Jun._24,_2026.webm",
+   "title": "President Trump Gaggles with Press upon Departure at the Capitol Building, Jun. 24, 2026.webm",
+   "q": "US Capitol building Washington",
+   "seg": 2
+  },
+  {
+   "file": "clip-9.mp4",
+   "credit": "FILE FOOTAGE: C-SPAN, 2025, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:U.S._House_of_Representatives_Observes_Moment_of_Silence_for_Charlie_Kirk.webm",
+   "title": "U.S. House of Representatives Observes Moment of Silence for Charlie Kirk.webm",
+   "q": "US House of Representatives chamber",
+   "seg": 0
+  },
+  {
+   "file": "clip-10.mp4",
+   "credit": "FILE FOOTAGE: C-SPAN, 2025, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:U.S._House_of_Representatives_Observes_Moment_of_Silence_for_Charlie_Kirk.webm",
+   "title": "U.S. House of Representatives Observes Moment of Silence for Charlie Kirk.webm",
+   "q": "US House of Representatives chamber",
+   "seg": 1
+  },
+  {
+   "file": "clip-11.mp4",
+   "credit": "FILE FOOTAGE: C-SPAN, 2025, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:U.S._House_of_Representatives_Observes_Moment_of_Silence_for_Charlie_Kirk.webm",
+   "title": "U.S. House of Representatives Observes Moment of Silence for Charlie Kirk.webm",
+   "q": "US House of Representatives chamber",
+   "seg": 2
+  },
+  {
+   "file": "clip-12.mp4",
+   "credit": "FILE FOOTAGE: U.S. Capitol, 2015, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:New_U.S._Capitol_Dome_Cupola_Windows.webm",
+   "title": "New U.S. Capitol Dome Cupola Windows.webm",
+   "q": "US Capitol dome",
+   "seg": 0
+  },
+  {
+   "file": "clip-13.mp4",
+   "credit": "FILE FOOTAGE: U.S. Capitol, 2015, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:New_U.S._Capitol_Dome_Cupola_Windows.webm",
+   "title": "New U.S. Capitol Dome Cupola Windows.webm",
+   "q": "US Capitol dome",
+   "seg": 1
+  }
+ ],
+ "speed": 1.03
+}
