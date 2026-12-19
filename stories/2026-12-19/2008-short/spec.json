@@ -1,0 +1,273 @@
+{
+ "id": "2008-short",
+ "flavor": "mystery",
+ "format": "short",
+ "style": "editorial",
+ "tone": "serious",
+ "comp": "studio",
+ "voice": "af_heart",
+ "date": "Dec 19, 2026",
+ "region": "United States",
+ "title": "17 U.S. States Shrink Amid Migration Drop #shorts",
+ "story": "17 states shrink amid Trump's immigration crackdown, the most since World War II",
+ "sources": [
+  "aljazeera.com: https://www.aljazeera.com/news/2026/12/17/us-census-shows-lowest-migration-rate-in-72-years-amid-deportation-blitz",
+  "magnoliatribune.com: https://magnoliatribune.com/2026/12/17/u-s-population-grows-at-the-slowest-rate-ever-recorded/",
+  "opb.org: https://www.opb.org/article/2026/12/17/u-s-population-growth-stalls-as-many-states-and-washington-d-c-see-declines/",
+  "axios.com: https://www.axios.com/2026/12/19/us-population-shrinks-wwii-immigration-states",
+  "newsfromthestates.com: https://www.newsfromthestates.com/article/population-growth-historic-low-17-states-and-dc-saw-losses",
+  "newsbreak.com: https://www.newsbreak.com/politico-560779/5076820655203-trump-s-immigration-crackdown-is-already-reshaping-america-s-demography"
+ ],
+ "image_queries": [
+  "US Capitol",
+  "U.S. Census Bureau"
+ ],
+ "footage_queries": [
+  "US Capitol building",
+  "White House Washington DC",
+  "US immigration border wall",
+  "New York City street",
+  "California state capitol",
+  "Texas state capitol",
+  "US Census Bureau building",
+  "Washington DC streets",
+  "US flag Capitol hill",
+  "American cities skyline"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "For the first time since World War II, 17 states and Washington, D.C., lost population in a single year.",
+   "src": "Associated Press",
+   "vis": {
+    "type": "headline",
+    "kicker": "HISTORIC SHIFT",
+    "big": "17 STATES | SHRINK",
+    "sub": "Most since WWII",
+    "subAt": "states",
+    "photo": "img-1.jpg",
+    "see": "US Capitol building",
+    "credit": "File photo: Miscellaneous Items in High Demand, PPOC, Library of Congres, Public domain"
+   }
+  },
+  {
+   "id": "01-number",
+   "text": "The Census Bureau reports that national growth slowed to a record low as net international migration turned negative.",
+   "src": "Al Jazeera",
+   "vis": {
+    "type": "number",
+    "title": "Net Migration Loss",
+    "items": [
+     {
+      "value": "28,344",
+      "label": "Net migration loss",
+      "at": "negative"
+     }
+    ],
+    "bg": "clip-2.mp4",
+    "credit": "FILE FOOTAGE: The White House, 2026, Public domain"
+   }
+  },
+  {
+   "id": "02-photo",
+   "text": "Outlets report the shift coincides with the administration's hard line immigration enforcement and deportation blitzes.",
+   "src": "Axios",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-0.mp4",
+    "caption": "Immigration enforcement tightens",
+    "see": "White House Washington DC",
+    "at": "enforcement",
+    "credit": "FILE FOOTAGE: The White House, 2026, Public domain"
+   }
+  },
+  {
+   "id": "03-quote",
+   "text": "White House spokesperson Lauren Bis called this a massive win for American workers and families.",
+   "src": "NewsBreak",
+   "vis": {
+    "type": "quote",
+    "quote": "This is a massive win for American workers and families.",
+    "who": "Lauren Bis, White House Spokesperson",
+    "at": "win",
+    "bg": "clip-3.mp4",
+    "credit": "FILE FOOTAGE: The White House, 2026, Public domain"
+   }
+  },
+  {
+   "id": "04-headline",
+   "text": "Researchers note that exact ongoing immigration figures remain difficult to track precisely with available data.",
+   "src": "Stateline",
+   "vis": {
+    "type": "headline",
+    "kicker": "DATA DEBATE",
+    "big": "EXACT NUMBERS | HARD TO TRACK",
+    "sub": "Researchers debate figures",
+    "subAt": "track",
+    "photo": "clip-1.mp4",
+    "see": "U.S. Census Bureau",
+    "credit": "FILE FOOTAGE: The White House, 2026, Public domain"
+   }
+  },
+  {
+   "id": "05-list",
+   "text": "States relying on migration to offset out migration could face struggles to staff hospitals and sustain tax bases.",
+   "src": "Axios",
+   "vis": {
+    "type": "list",
+    "title": "Potential Impacts",
+    "items": [
+     {
+      "label": "Hospital staffing struggles",
+      "at": "hospitals"
+     },
+     {
+      "label": "Tax base shortfalls",
+      "at": "bases"
+     }
+    ],
+    "bg": "clip-4.mp4",
+    "credit": "FILE FOOTAGE: The White House, 2026, Public domain"
+   }
+  },
+  {
+   "id": "06-outro",
+   "text": "How will states sustain public services as population growth slows? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How will states sustain public services?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: U.S. Bureau of the Census, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:U.S._Census_Bureau_Tape_Formats_(1972).png",
+   "title": "U.S. Census Bureau Tape Formats (1972).png",
+   "q": "U.S. Census Bureau"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: Miscellaneous Items in High Demand, PPOC, Library of Congres, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:U.S._Census_Bureau_machines_and_operators_LCCN2007678039.jpg",
+   "title": "U.S. Census Bureau machines and operators LCCN2007678039.jpg",
+   "q": "U.S. Census Bureau"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: The White House, 2026, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:President_Trump_Gaggles_with_Press_upon_Arrival_at_the_Capitol_Building,_Jun._24,_2026.webm",
+   "title": "President Trump Gaggles with Press upon Arrival at the Capitol Building, Jun. 24, 2026.webm",
+   "q": "US Capitol building",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: The White House, 2026, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:President_Trump_Gaggles_with_Press_upon_Arrival_at_the_Capitol_Building,_Jun._24,_2026.webm",
+   "title": "President Trump Gaggles with Press upon Arrival at the Capitol Building, Jun. 24, 2026.webm",
+   "q": "US Capitol building",
+   "seg": 1
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "FILE FOOTAGE: The White House, 2026, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:President_Trump_Gaggles_with_Press_upon_Arrival_at_the_Capitol_Building,_Jun._24,_2026.webm",
+   "title": "President Trump Gaggles with Press upon Arrival at the Capitol Building, Jun. 24, 2026.webm",
+   "q": "US Capitol building",
+   "seg": 2
+  },
+  {
+   "file": "clip-3.mp4",
+   "credit": "FILE FOOTAGE: The White House, 2026, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:President_Trump_Gaggles_with_Press_upon_Departure_at_the_Capitol_Building,_Jun._24,_2026.webm",
+   "title": "President Trump Gaggles with Press upon Departure at the Capitol Building, Jun. 24, 2026.webm",
+   "q": "US Capitol building",
+   "seg": 0
+  },
+  {
+   "file": "clip-4.mp4",
+   "credit": "FILE FOOTAGE: The White House, 2026, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:President_Trump_Gaggles_with_Press_upon_Departure_at_the_Capitol_Building,_Jun._24,_2026.webm",
+   "title": "President Trump Gaggles with Press upon Departure at the Capitol Building, Jun. 24, 2026.webm",
+   "q": "US Capitol building",
+   "seg": 1
+  },
+  {
+   "file": "clip-5.mp4",
+   "credit": "FILE FOOTAGE: The White House, 2026, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:President_Trump_Gaggles_with_Press_upon_Departure_at_the_Capitol_Building,_Jun._24,_2026.webm",
+   "title": "President Trump Gaggles with Press upon Departure at the Capitol Building, Jun. 24, 2026.webm",
+   "q": "US Capitol building",
+   "seg": 2
+  },
+  {
+   "file": "clip-6.mp4",
+   "credit": "FILE FOOTAGE: Government of California, 2019, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Transgender_pride_flag_at_the_California_State_Capitol_on_the_Trans_Day_of_Remembrance_2019.ogv",
+   "title": "Transgender pride flag at the California State Capitol on the Trans Day of Remembrance 2019.ogv",
+   "q": "California state capitol",
+   "seg": 0
+  },
+  {
+   "file": "clip-7.mp4",
+   "credit": "FILE FOOTAGE: Government of California, 2019, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Transgender_pride_flag_at_the_California_State_Capitol_on_the_Trans_Day_of_Remembrance_2019.ogv",
+   "title": "Transgender pride flag at the California State Capitol on the Trans Day of Remembrance 2019.ogv",
+   "q": "California state capitol",
+   "seg": 1
+  },
+  {
+   "file": "clip-8.mp4",
+   "credit": "FILE FOOTAGE: U.S. Department of State, 2014, Public domain (US government, DVIDS)",
+   "old": true,
+   "rel": true,
+   "page": "https://www.dvidshub.net/video/346028/atlanta-skyline-b-roll",
+   "title": "Atlanta Skyline, B-Roll",
+   "q": "American cities skyline",
+   "seg": 0
+  },
+  {
+   "file": "clip-9.mp4",
+   "credit": "FILE FOOTAGE: FBI, 2021, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Capitol-violence-91-afo-010621.ogv",
+   "title": "Capitol-violence-91-afo-010621.ogv",
+   "q": "US Capitol",
+   "seg": 0
+  },
+  {
+   "file": "clip-10.mp4",
+   "credit": "FILE FOOTAGE: FBI, 2021, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Capitol-violence-91-afo-010621.ogv",
+   "title": "Capitol-violence-91-afo-010621.ogv",
+   "q": "US Capitol",
+   "seg": 1
+  }
+ ],
+ "speed": 1.03
+}
