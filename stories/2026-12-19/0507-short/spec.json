@@ -1,0 +1,184 @@
+{
+ "id": "0507-short",
+ "flavor": "mystery",
+ "format": "short",
+ "style": "collage",
+ "tone": "science",
+ "comp": "studio",
+ "voice": "af_heart",
+ "date": "Dec 19, 2026",
+ "region": "North America",
+ "title": "The Mystery Illness of 2026 Sweeping North America #shorts",
+ "story": "Opinion | I survived the mystery illness of 2026. Barely.",
+ "sources": [
+  "washingtonpost.com: https://www.washingtonpost.com/opinions/",
+  "fox26houston.com: https://www.fox26houston.com/news/mystery-illness-2026-whats-causing-symptoms-despite-negative-covid-flu-tests",
+  "hidabroot.com: https://www.hidabroot.com/article/26774",
+  "time.com: https://time.com/article/2026/12/14/mystery-virus-going-around/",
+  "patch.com: https://patch.com/california/across-ca/what-know-mystery-illness-everyone-talking-ca",
+  "theinchealth.com: https://theinchealth.com/mystery-illness-of-2026-experts-explain-what-is-making-people-sick/"
+ ],
+ "image_queries": [
+  "medical laboratory",
+  "doctor consultation"
+ ],
+ "footage_queries": [
+  "North America hospital",
+  "respiratory virus research",
+  "patient coughing",
+  "medical testing laboratory",
+  "winter cold weather",
+  "health clinic waiting room",
+  "stethoscope medical exam",
+  "cough medicine pharmacy",
+  "doctor reviewing chart",
+  "empty hospital hallway"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "Millions are panicking over a severe mystery illness of 2026, but doctors say there is no conspiracy.",
+   "src": "washingtonpost.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "PLAGUE OF 2026",
+    "big": "Mystery Illness | Sweeps Online",
+    "sub": "Severe symptoms test negative",
+    "subAt": "mystery",
+    "photo": "img-2.jpg",
+    "see": "Medical laboratory",
+    "credit": "File photo: Андрей Романенко, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "01-photo",
+   "text": "Reports show patients are testing negative for both COVID-19 and influenza while dealing with deep coughs and fatigue.",
+   "src": "time.com",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-0.mp4",
+    "caption": "Testing negative for flu and COVID",
+    "sub": "COVID-19",
+    "at": "COVID-19",
+    "see": "Stethoscope medical exam",
+    "credit": "FILE FOOTAGE: Defense Department Support to FEMA COVID-19, 2021, Public domain (US government, DVIDS)"
+   }
+  },
+  {
+   "id": "02-headline",
+   "text": "Experts confirm there is no evidence of a new or novel pathogen circulating right now.",
+   "src": "fox26houston.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "NOVEL VIRUS",
+    "big": "No New Pathogen | Experts Confirm",
+    "sub": "Standard bugs are circulating",
+    "subAt": "pathogen",
+    "photo": "clip-1.mp4",
+    "see": "Doctor reviewing chart",
+    "credit": "FILE FOOTAGE: 4th Infantry Division Public Affairs Office, 2026, Public domain (US government, DVIDS)"
+   }
+  },
+  {
+   "id": "03-quote",
+   "text": "Dr Zachary Rubin states that thousands of circulating respiratory viruses are making people sick this time of year.",
+   "src": "patch.com",
+   "vis": {
+    "type": "quote",
+    "quote": "There are thousands of circulating respiratory viruses that are making people sick.",
+    "who": "Dr. Zachary Rubin, Immunologist",
+    "at": "Rubin",
+    "photo": "img-0.jpg",
+    "see": "Pediatrician consultation",
+    "credit": "FILE FOOTAGE: Defense Department Support to FEMA COVID-19, 2021, Public domain (US government, DVIDS)",
+    "bg": "clip-0.mp4"
+   }
+  },
+  {
+   "id": "04-number",
+   "text": "Sources note there are more than 200 respiratory viruses that can cause common cold symptoms during winter.",
+   "src": "theinchealth.com",
+   "vis": {
+    "type": "number",
+    "title": "Respiratory Viruses",
+    "items": [
+     {
+      "value": "200",
+      "label": "viruses causing cold symptoms",
+      "at": "200"
+     }
+    ],
+    "bg": "clip-1.mp4",
+    "credit": "FILE FOOTAGE: 4th Infantry Division Public Affairs Office, 2026, Public domain (US government, DVIDS)"
+   }
+  },
+  {
+   "id": "05-photo",
+   "text": "Health officials explain that we simply forgot these viruses exist because of widespread testing in recent years. What do you think? Tell us in the comments. Follow for news every hour.",
+   "src": "hidabroot.com",
+   "vis": {
+    "type": "outro",
+    "photo": "img-1.jpg",
+    "caption": "Winter respiratory illness",
+    "at": "forgot",
+    "see": "Hospital waiting room",
+    "q": "What do you think?",
+    "cta": "Follow for news every hour",
+    "credit": "File photo: Harrison Keely, CC BY 4.0"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Shixart1985, CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Child_at_doctors_office_during_consultation_with_pediatrician_discussing_health_concerns_and_possible_treatments.jpg",
+   "title": "Child at doctors office during consultation with pediatrician discussing health concerns and possible treatments.jpg",
+   "q": "Pediatrician consultation"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: Harrison Keely, CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:A_waiting_room_at_a_medical_healthcare_clinic,_doctor%27s_office,_hospital.jpg",
+   "title": "A waiting room at a medical healthcare clinic, doctor's office, hospital.jpg",
+   "q": "Hospital waiting room"
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: Андрей Романенко, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Medical_laboratory_in_Galata.jpg",
+   "title": "Medical laboratory in Galata.jpg",
+   "q": "medical laboratory"
+  },
+  {
+   "file": "img-3.jpg",
+   "credit": "File photo: ILO Asia-Pacific, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Doctor_consultation.jpg",
+   "title": "Doctor consultation.jpg",
+   "q": "doctor consultation"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: Defense Department Support to FEMA COVID-19, 2021, Public domain (US government, DVIDS)",
+   "old": true,
+   "rel": true,
+   "page": "https://www.dvidshub.net/video/780719/b-roll-additional-medical-personnel-onboard-riverside-medical-center",
+   "title": "B-ROLL: Additional medical personnel onboard to Riverside Medical Center",
+   "q": "North America hospital",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: 4th Infantry Division Public Affairs Office, 2026, Public domain (US government, DVIDS)",
+   "old": true,
+   "rel": true,
+   "page": "https://www.dvidshub.net/video/1021367/geis-subject-matter-expert-exchange-sgs-26",
+   "title": "GEIS Subject Matter Expert Exchange  SGS 26",
+   "q": "medical testing laboratory",
+   "seg": 0
+  }
+ ],
+ "speed": 1.03
+}
