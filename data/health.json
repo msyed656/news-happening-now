@@ -6815,7 +6815,26 @@
     }
    ],
    "actions": []
+  },
+  {
+   "at": "2026-12-19T11:42:29.176Z",
+   "ok": false,
+   "problems": [
+    {
+     "what": "Hourly Short is late",
+     "detail": "last one uploaded 2.5 h ago: https://youtube.com/shorts/oKQ2YvuhiNc"
+    },
+    {
+     "what": "Run 50477107644 failed",
+     "detail": "Azure voice failed: check AZURE_SPEECH_KEY / region, or the free monthly limit.",
+     "fix": "human",
+     "log": "make\tMake the video\t2026-12-19T11:13:31.7627444Z if (spec.pronunciation_hold?.length) throw new Error(`pronunciation still wrong for: ${spec.pronunciation_hold.join(', ')} (add a respelling to kit/qa/news-terms.tsv); not uploaded`);\nmake\tMake the video\t2026-12-19T11:13:31.7632487Z Error: pronunciation still wrong for: Mons (add a respelling to kit/qa/news-terms.tsv); not uploaded\nmake\tMake the video\t2026-12-19T11:13:31.7692686Z UPLOAD FAILED: \nmake\tMake the video\t2026-12-19T11:13:31.8057485Z ##[error]Process completed with exit code 1."
+    }
+   ],
+   "actions": [
+    "restarted the hourly Short chain"
+   ]
   }
  ],
- "status": "Run 50477107644 failed"
+ "status": "Hourly Short is late; Run 50477107644 failed"
 }
