@@ -1,0 +1,301 @@
+{
+ "id": "0343-short",
+ "flavor": "mystery",
+ "format": "short",
+ "style": "editorial",
+ "tone": "tragedy",
+ "comp": "studio",
+ "voice": "af_heart",
+ "date": "Dec 19, 2026",
+ "region": "Brooklyn",
+ "title": "Teen Released in Subway Murder Case Spotted in Connecticut #shorts",
+ "story": "Teen girl charged in Jacky Liang subway murder spotted for first time just one day after judge released her from custody",
+ "sources": [
+  "globalnews.ca: https://globalnews.ca/news/12198220/judge-releases-teen-girl-accused-of-attempted-assault-nyc-subway-assault/",
+  "cnn.com: https://www.cnn.com/2026/12/16/us/charges-three-suspects-jacky-liang-hnk",
+  "washingtonpost.com: https://www.washingtonpost.com/nation/2026/12/17/jacky-liang-case-15-year-old-suspect-released-mothers-custody/",
+  "fox5ny.com: https://www.fox5ny.com/news/jacky-liang-death-case-15-year-old-suspect-could-be-released-from-custody",
+  "cbsnews.com: https://www.cbsnews.com/newyork/news/jacky-liang-murder-parole-court-hearing-teen-charged/",
+  "straitstimes.com: https://www.straitstimes.com/world/united-states/court-orders-home-release-for-teen-girl-charged-in-new-york-subway-killing"
+ ],
+ "image_queries": [
+  "Brooklyn Family Court",
+  "Stamford Connecticut"
+ ],
+ "footage_queries": [
+  "New York City subway station",
+  "Brooklyn Family Court building",
+  "New York subway train",
+  "New York police tape",
+  "Stamford Connecticut street",
+  "Brooklyn New York street",
+  "New York subway stairs",
+  "New York City transit",
+  "New York courthouse entrance",
+  "Connecticut highway sign"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "A teen charged in the subway attack on Jacky Liang was spotted in Connecticut just one day after her release.",
+   "src": "cbsnews.com; washingtonpost.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "SUBWAY ATTACK",
+    "big": "Teen Released | Spotted in CT",
+    "sub": "Released by a judge",
+    "subAt": "release",
+    "photo": "img-0.jpg",
+    "see": "New York City subway",
+    "credit": "File photo: Phelan, A. B., photographer, Public domain"
+   },
+   "say": "A teen charged in the subway attack on Jacky lee-AHNG was spotted in Connecticut just one day after her release."
+  },
+  {
+   "id": "01-headline",
+   "text": "Brooklyn Family Court Judge Raymi Ramseur-Usher released the 15-year-old girl to live with her mother.",
+   "src": "cnn.com; fox5ny.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "FAMILY COURT",
+    "big": "Judge Paroles | 15-Year-Old",
+    "sub": "Returned to home",
+    "subAt": "girl",
+    "photo": "img-1.jpg",
+    "see": "Brooklyn New York",
+    "credit": "File photo: Adam Cuerden, Public domain"
+   },
+   "say": "Brooklyn Family Court Judge Raymi Ram-ser-Ush-er released the 15-year-old girl to live with her mother."
+  },
+  {
+   "id": "02-photo",
+   "text": "The victim was 42-year-old Chinese immigrant and Brooklyn chef Jie Cai Liang, who died after a subway platform beating.",
+   "src": "cbsnews.com; globalnews.ca",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-0.mp4",
+    "caption": "Chef Jacky Liang",
+    "at": "Liang",
+    "see": "New York City subway station",
+    "credit": "FILE FOOTAGE: GK tramrunner RU, 2021, CC BY-SA 4.0"
+   },
+   "say": "The victim was 42-year-old Chinese immigrant and Brooklyn chef Jie Cai lee-AHNG, who died after a subway platform beating."
+  },
+  {
+   "id": "03-versus",
+   "text": "Prosecutors object to the parole, while the defense says she had no role in the fatal beating.",
+   "src": "washingtonpost.com; straitstimes.com",
+   "vis": {
+    "type": "versus",
+    "left": {
+     "label": "Law Dept",
+     "value": "Objected to release",
+     "at": "object"
+    },
+    "right": {
+     "label": "Defense",
+     "value": "No physical role",
+     "at": "role"
+    },
+    "bg": "clip-0.mp4",
+    "credit": "FILE FOOTAGE: GK tramrunner RU, 2021, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "04-headline",
+   "text": "Under her release conditions, she must stay home in Connecticut and take part in homeschooling.",
+   "src": "cbsnews.com; fox5ny.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "STAY AT HOME",
+    "big": "Confined to | Connecticut Home",
+    "sub": "Virtual monitoring",
+    "subAt": "Connecticut",
+    "photo": "img-2.jpg",
+    "see": "Stamford Connecticut",
+    "credit": "File photo: Dougtone, CC BY-SA 2.0"
+   }
+  },
+  {
+   "id": "05-number",
+   "text": "She is due back in Brooklyn Family Court on January 11, 2027.",
+   "src": "cnn.com; globalnews.ca",
+   "vis": {
+    "type": "photo",
+    "photo": "img-3.jpg",
+    "caption": "Next Court Date",
+    "credit": "File photo: Kidfly182, CC BY 4.0"
+   }
+  },
+  {
+   "id": "06-outro",
+   "text": "How should family courts handle pre-trial release for teens in violent crimes? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How should family courts handle pre-trial release?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Phelan, A. B., photographer, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Reclining_man_looming_over_New_York_City_subway_station_LCCN2017645506.jpg",
+   "title": "Reclining man looming over New York City subway station LCCN2017645506.jpg",
+   "q": "New York City subway"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: Adam Cuerden, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Navy_Yard,_Brooklyn._New_York._1918_-_NH_117794.jpg",
+   "title": "Navy Yard, Brooklyn. New York. 1918 - NH 117794.jpg",
+   "q": "Brooklyn New York"
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: Dougtone, CC BY-SA 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Stamford,_Connecticut_-_15996542544.jpg",
+   "title": "Stamford, Connecticut - 15996542544.jpg",
+   "q": "Stamford Connecticut"
+  },
+  {
+   "file": "img-3.jpg",
+   "credit": "File photo: Kidfly182, CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Supreme_and_Family_Court_Brooklyn_008.jpg",
+   "title": "Supreme and Family Court Brooklyn 008.jpg",
+   "q": "Brooklyn Family Court"
+  },
+  {
+   "file": "img-4.jpg",
+   "credit": "File photo: Dougtone, CC BY-SA 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Stamford,_Connecticut_-_16432934699.jpg",
+   "title": "Stamford, Connecticut - 16432934699.jpg",
+   "q": "Stamford Connecticut"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: GK tramrunner RU, 2021, CC BY-SA 4.0",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:New_York_City_Subway_-_Train_of_R46_cars.webm",
+   "title": "New York City Subway - Train of R46 cars.webm",
+   "q": "New York City subway",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: James H. White, 1899, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:New_Brooklyn_to_New_York_via_Brooklyn_Bridge,_no._2_(1899).webm",
+   "title": "New Brooklyn to New York via Brooklyn Bridge, no. 2 (1899).webm",
+   "q": "Brooklyn New York",
+   "seg": 0
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "FILE FOOTAGE: James H. White, 1899, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:New_Brooklyn_to_New_York_via_Brooklyn_Bridge,_no._2_(1899).webm",
+   "title": "New Brooklyn to New York via Brooklyn Bridge, no. 2 (1899).webm",
+   "q": "Brooklyn New York",
+   "seg": 1
+  },
+  {
+   "file": "clip-3.mp4",
+   "credit": "FILE FOOTAGE: James H. White, 1899, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:New_Brooklyn_to_New_York_via_Brooklyn_Bridge,_no._2_(1899).webm",
+   "title": "New Brooklyn to New York via Brooklyn Bridge, no. 2 (1899).webm",
+   "q": "Brooklyn New York",
+   "seg": 2
+  },
+  {
+   "file": "clip-4.mp4",
+   "credit": "FILE FOOTAGE: Subhashish Panigrahi, 2016, CC BY-SA 4.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:A_beatboxer_making_beats_at_West_Fourth_Street_%E2%80%93_Washington_Square_Subway_station,_New_York_City.webm",
+   "title": "A beatboxer making beats at West Fourth Street – Washington Square Subway station, New York City.webm",
+   "q": "New York City subway station",
+   "seg": 0
+  },
+  {
+   "file": "clip-5.mp4",
+   "credit": "FILE FOOTAGE: Subhashish Panigrahi, 2016, CC BY-SA 4.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:A_beatboxer_making_beats_at_West_Fourth_Street_%E2%80%93_Washington_Square_Subway_station,_New_York_City.webm",
+   "title": "A beatboxer making beats at West Fourth Street – Washington Square Subway station, New York City.webm",
+   "q": "New York City subway station",
+   "seg": 1
+  },
+  {
+   "file": "clip-6.mp4",
+   "credit": "FILE FOOTAGE: the Dronalist, 2022, CC BY 3.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_MTA_Subway_Trains_on_Williamsburg_Bridge,_The_East_River,_Downtown_Manhattan,_Williamsburg_Brooklyn,_420_Kent,_Brooklyn_Shipyard,_Williamsburg_Bank,_New_York_City,_USA.webm",
+   "title": "Aerial view of MTA Subway Trains on Williamsburg Bridge, The East River, Downtown Manhattan, Williamsburg Brooklyn, 420 Kent, Brooklyn Shipyard, Williamsburg Bank, New York City, USA.webm",
+   "q": "New York subway train",
+   "seg": 0
+  },
+  {
+   "file": "clip-7.mp4",
+   "credit": "FILE FOOTAGE: the Dronalist, 2022, CC BY 3.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_MTA_Subway_Trains_on_Williamsburg_Bridge,_The_East_River,_Downtown_Manhattan,_Williamsburg_Brooklyn,_420_Kent,_Brooklyn_Shipyard,_Williamsburg_Bank,_New_York_City,_USA.webm",
+   "title": "Aerial view of MTA Subway Trains on Williamsburg Bridge, The East River, Downtown Manhattan, Williamsburg Brooklyn, 420 Kent, Brooklyn Shipyard, Williamsburg Bank, New York City, USA.webm",
+   "q": "New York subway train",
+   "seg": 1
+  },
+  {
+   "file": "clip-8.mp4",
+   "credit": "FILE FOOTAGE: the Dronalist, 2022, CC BY 3.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_MTA_Subway_Trains_on_Williamsburg_Bridge,_The_East_River,_Downtown_Manhattan,_Williamsburg_Brooklyn,_420_Kent,_Brooklyn_Shipyard,_Williamsburg_Bank,_New_York_City,_USA.webm",
+   "title": "Aerial view of MTA Subway Trains on Williamsburg Bridge, The East River, Downtown Manhattan, Williamsburg Brooklyn, 420 Kent, Brooklyn Shipyard, Williamsburg Bank, New York City, USA.webm",
+   "q": "New York subway train",
+   "seg": 2
+  },
+  {
+   "file": "clip-9.mp4",
+   "credit": "FILE FOOTAGE: website: NextGenNoise dot org, 2016, CC BY 3.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Bernie_Sanders_waves_farewell_to_an_uproarious_crowd_where_he_grew_up_in_Brooklyn_New_York.webm",
+   "title": "Bernie Sanders waves farewell to an uproarious crowd where he grew up in Brooklyn New York.webm",
+   "q": "Brooklyn New York street",
+   "seg": 0
+  },
+  {
+   "file": "clip-10.mp4",
+   "credit": "FILE FOOTAGE: website: NextGenNoise dot org, 2016, CC BY 3.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Bernie_Sanders_waves_farewell_to_an_uproarious_crowd_where_he_grew_up_in_Brooklyn_New_York.webm",
+   "title": "Bernie Sanders waves farewell to an uproarious crowd where he grew up in Brooklyn New York.webm",
+   "q": "Brooklyn New York street",
+   "seg": 1
+  },
+  {
+   "file": "clip-11.mp4",
+   "credit": "FILE FOOTAGE: website: NextGenNoise dot org, 2016, CC BY 3.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Bernie_Sanders_waves_farewell_to_an_uproarious_crowd_where_he_grew_up_in_Brooklyn_New_York.webm",
+   "title": "Bernie Sanders waves farewell to an uproarious crowd where he grew up in Brooklyn New York.webm",
+   "q": "Brooklyn New York street",
+   "seg": 2
+  }
+ ],
+ "speed": 1.03
+}
