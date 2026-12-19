@@ -1,0 +1,136 @@
+{
+ "id": "1538-short",
+ "flavor": "mystery",
+ "format": "short",
+ "style": "journalism",
+ "tone": "serious",
+ "comp": "studio",
+ "voice": "af_heart",
+ "date": "Dec 19, 2026",
+ "region": "New Hampshire",
+ "title": "Missing Hacker's Plane Found in Canada After Judge's Mistake #shorts",
+ "story": "Missing hacker’s plane found in Canada as he reportedly escapes to Russia after judge’s mistake",
+ "sources": [
+  "mlq.ai: https://mlq.ai/news/convicted-hackers-missing-plane-found-in-quebec-as-he-says-hes-in-russia/",
+  "ukrmedia.news: https://ukrmedia.news/en/world/us-hacker-andrew-mahn-flees-plane-russia/",
+  "the-independent.com: https://www.the-independent.com/news/world/americas/crime/andrew-mahn-missing-new-hampshire-pilot-russia-b3105523.html",
+  "newsbreak.com: https://www.newsbreak.com/newsnation-2045693/5077555458760-fugitive-hacker-flees-to-russia-reporter-tracks-down-plane",
+  "ground.news: https://ground.news/article/why-could-andrew-mahn-be-in-russia_1c2e07",
+  "cbsnews.com: https://www.cbsnews.com/boston/news/missing-new-hampshire-plane-found-canada-police/"
+ ],
+ "image_queries": [
+  "Saint-Hyacinthe Airport",
+  "Laconia Municipal Airport"
+ ],
+ "footage_queries": [
+  "New Hampshire airport",
+  "Piper PA-28",
+  "Laconia Municipal Airport",
+  "Quebec police",
+  "Saint-Hyacinthe Airport",
+  "Moscow skyline",
+  "FBI seal",
+  "Montreal airport",
+  "Russian flag",
+  "Boston skyline"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "An abandoned single-engine plane belonging to a 31-year-old American hacker was found unlocked in Canada.",
+   "src": "Wired",
+   "vis": {
+    "type": "headline",
+    "kicker": "PLANE FOUND",
+    "big": "Hacker's Plane | Found in Canada",
+    "sub": "Unlocked aircraft discovered",
+    "subAt": "Canada",
+    "see": "Piper PA-28"
+   }
+  },
+  {
+   "id": "01-number",
+   "text": "Andrew Mahn took off from Laconia Municipal Airport in New Hampshire, disappearing from radar thirty minutes later.",
+   "src": "mlq.ai",
+   "vis": {
+    "type": "number",
+    "title": "Radar Disappearance",
+    "items": [
+     {
+      "value": "30",
+      "label": "Minutes after takeoff",
+      "at": "thirty"
+     }
+    ]
+   }
+  },
+  {
+   "id": "02-photo",
+   "text": "Quebec provincial police found the green-and-white Piper aircraft empty at Saint-Hyacinthe Airport near Montreal.",
+   "src": "ukrmedia.news",
+   "vis": {
+    "type": "photo",
+    "caption": "Found at Saint-Hyacinthe Airport",
+    "at": "empty",
+    "see": "Saint-Hyacinthe Airport"
+   },
+   "say": "Quebec provincial police found the green-and-white Piper aircraft empty at Sant-hyasint Airport near Montreal."
+  },
+  {
+   "id": "03-quote",
+   "text": "Police state that all indications suggest the presumed pilot may have left Canada.",
+   "src": "cbsnews.com",
+   "vis": {
+    "type": "quote",
+    "quote": "all indications suggest that the presumed pilot may have left Canada",
+    "who": "Sûreté du Québec",
+    "at": "Canada"
+   }
+  },
+  {
+   "id": "04-headline",
+   "text": "Reports say Mahn communicated with journalists claiming he is now in Moscow, alongside unconfirmed claims of brought gear.",
+   "src": "the-independent.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "MOSCOW CLAIMS",
+    "big": "Reported Escape | To Russia",
+    "sub": "Location unconfirmed by officials",
+    "subAt": "Russia",
+    "see": "Moscow"
+   }
+  },
+  {
+   "id": "05-list",
+   "text": "The FBI declined to comment as authorities urge anyone with information to submit tips to their online portal.",
+   "src": "newsbreak.com",
+   "vis": {
+    "type": "list",
+    "title": "Next Steps",
+    "items": [
+     {
+      "label": "FBI declines comment",
+      "at": "FBI"
+     },
+     {
+      "label": "Online tips urged",
+      "at": "tips"
+     }
+    ]
+   }
+  },
+  {
+   "id": "06-outro",
+   "text": "How did a convicted hacker slip past supervision to cross international borders? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How did this hacker slip past supervision?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [],
+ "clips": [],
+ "speed": 1.03
+}
