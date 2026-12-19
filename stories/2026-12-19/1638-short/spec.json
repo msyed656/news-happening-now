@@ -1,0 +1,171 @@
+{
+ "id": "1638-short",
+ "flavor": "news",
+ "format": "short",
+ "style": "journalism",
+ "tone": "serious",
+ "comp": "studio",
+ "voice": "ms:en-US-BrianNeural",
+ "date": "Dec 19, 2026",
+ "region": "United States",
+ "title": "17 US States Shrink in Historic Population Drop As Immigration Falls #shorts",
+ "story": "17 states shrink amid Trump's immigration crackdown, the most since World War II",
+ "sources": [
+  "axios.com: https://www.axios.com/2026/12/19/us-population-shrinks-wwii-immigration-states",
+  "wusf.org: https://www.wusf.org/2026-12-17/u-s-population-growth-slows-sharply-as-17-states-and-washington-d-c-see-declines",
+  "boston25news.com: https://www.boston25news.com/news/more-people-left-us/YPWEP5J7FI7HFPV43WRFLTTN6U/",
+  "aljazeera.com: https://www.aljazeera.com/news/2026/12/17/us-census-shows-lowest-migration-rate-in-72-years-amid-deportation-blitz",
+  "wftv.com: https://www.wftv.com/news/more-people-left-us/YPWEP5J7FI7HFPV43WRFLTTN6U/",
+  "newsweek.com: https://www.newsweek.com/map-shows-states-with-population-drops-as-migration-turns-negative-12838740"
+ ],
+ "image_queries": [
+  "US Census Bureau headquarters",
+  "Donald Trump official portrait"
+ ],
+ "footage_queries": [
+  "US Capitol building Washington DC",
+  "U.S. Census Bureau building",
+  "Map of United States states",
+  "California state sign",
+  "New York City street",
+  "Texas highway traffic",
+  "Washington DC skyline",
+  "Immigration customs sign",
+  "US population growth chart",
+  "White House Washington DC"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "Seventeen states and Washington, D.C. saw their population drop, marking the largest decline since World War Two.",
+   "src": "Axios, WUSF, Associated Press",
+   "vis": {
+    "type": "headline",
+    "kicker": "CENSUS DATA",
+    "big": "17 States Shrink | Since World War II",
+    "sub": "Largest drop since 1945",
+    "subAt": "states",
+    "photo": "img-0.jpg",
+    "see": "US Census Bureau building",
+    "credit": "File photo: United States Census Bureau / Oficina del Censo de los Estad, Public domain"
+   }
+  },
+  {
+   "id": "01-number",
+   "text": "The U.S. population grew at its slowest rate ever recorded, adding roughly 507,881 people.",
+   "src": "WFTV",
+   "vis": {
+    "type": "number",
+    "title": "Slowest U.S. Growth",
+    "items": [
+     {
+      "value": "507,881",
+      "label": "total population increase",
+      "at": "roughly"
+     },
+     {
+      "value": "0.15%",
+      "label": "growth rate",
+      "at": "rate"
+     }
+    ],
+    "bg": "clip-2.mp4",
+    "credit": "FILE FOOTAGE: Operation Ardent Vanguard, 2025, Public domain (US government, DVIDS)"
+   }
+  },
+  {
+   "id": "02-photo",
+   "text": "For the first time in seventy-two years, net international migration turned negative with more foreign residents leaving than arriving.",
+   "src": "Al Jazeera, WFTV",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-2.mp4",
+    "caption": "Net migration turns negative",
+    "at": "residents",
+    "see": "Immigration customs sign",
+    "credit": "FILE FOOTAGE: Operation Ardent Vanguard, 2025, Public domain (US government, DVIDS)"
+   }
+  },
+  {
+   "id": "03-quote",
+   "text": "Lauren Bowers of the Census Bureau noted that overall, it meant more states lost population this year than at any time since the end of World War II.",
+   "src": "WUSF, Associated Press",
+   "vis": {
+    "type": "quote",
+    "quote": "more states lost population this year than at any time since the end of World War II",
+    "who": "Lauren Bowers, Census Bureau",
+    "at": "overall"
+   }
+  },
+  {
+   "id": "04-headline",
+   "text": "Outlets directly linked this demographic shift to President Donald Trump and his sweeping immigration crackdown. What do you think? Tell us in the comments. Follow for news every hour.",
+   "src": "Axios, WUSF, Newsweek, Al Jazeera, Associated Press",
+   "vis": {
+    "type": "outro",
+    "kicker": "POLICY SHIFT",
+    "big": "Immigration Crackdown | Linked To Declines",
+    "sub": "Enforcement increases",
+    "subAt": "Trump",
+    "photo": "img-1.jpg",
+    "see": "Donald Trump official portrait",
+    "q": "What do you think?",
+    "cta": "Follow for news every hour",
+    "credit": "File photo: Shealeah Craighead, Public domain"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: United States Census Bureau / Oficina del Censo de los Estad, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Census_Bureau_headquarters,_Suitland,_Maryland,_2007.jpg",
+   "title": "Census Bureau headquarters, Suitland, Maryland, 2007.jpg",
+   "q": "US Census Bureau headquarters"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: Shealeah Craighead, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Donald_Trump_official_portrait.jpg",
+   "title": "Donald Trump official portrait.jpg",
+   "q": "Donald Trump official portrait"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: Minh Nguyễn, 2024, CC0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Evolution_of_United_States_standard_time_zone_boundaries.webm",
+   "title": "Evolution of United States standard time zone boundaries.webm",
+   "q": "Map of United States states",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: Minh Nguyễn, 2024, CC0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Evolution_of_United_States_standard_time_zone_boundaries.webm",
+   "title": "Evolution of United States standard time zone boundaries.webm",
+   "q": "Map of United States states",
+   "seg": 1
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "FILE FOOTAGE: Operation Ardent Vanguard, 2025, Public domain (US government, DVIDS)",
+   "old": true,
+   "rel": true,
+   "page": "https://www.dvidshub.net/video/972461/task-force-sapper-marines-close-gaps-southern-border-barrier-imperial-beach",
+   "title": "Task Force Sapper Marines close gaps in southern border barrier at Imperial Beach",
+   "q": "California state sign",
+   "seg": 0
+  }
+ ],
+ "ms_voice": "en-US-BrianNeural",
+ "ms_rate": "+12%",
+ "ms_pitch": "+5Hz",
+ "ms_volume": "+8%",
+ "ms_punch": "soft"
+}
