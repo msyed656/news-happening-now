@@ -6603,7 +6603,20 @@
    "ok": true,
    "problems": [],
    "actions": []
+  },
+  {
+   "at": "2026-12-19T05:43:30.373Z",
+   "ok": false,
+   "problems": [
+    {
+     "what": "Run 50447014176 failed",
+     "detail": "Azure voice failed: check AZURE_SPEECH_KEY / region, or the free monthly limit.",
+     "fix": "human",
+     "log": "make\tMake the video\t2026-12-19T05:39:43.1544970Z 5 6.238 How do we prevent safety failures at private coal \nmake\tMake the video\t2026-12-19T05:42:43.9960500Z if (recent.items.some((x) => x.snippet.title === pkg.title && x.snippet.resourceId?.videoId !== process.env.REPLACES)) throw new Error('a video with this title is already on the channel');\nmake\tMake the video\t2026-12-19T05:42:43.9961703Z Error: a video with this title is already on the channel\nmake\tMake the video\t2026-12-19T05:42:44.0021703Z UPLOAD FAILED: \nmake\tMake the video\t2026-12-19T05:42:44.0292760Z ##[error]Process completed with exit code 1."
+    }
+   ],
+   "actions": []
   }
  ],
- "status": "healthy"
+ "status": "Run 50447014176 failed"
 }
