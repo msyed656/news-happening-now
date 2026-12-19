@@ -1,0 +1,255 @@
+{
+ "id": "1208-short",
+ "flavor": "news",
+ "format": "short",
+ "style": "journalism",
+ "tone": "conflict",
+ "comp": "studio",
+ "voice": "ms:en-US-BrianNeural",
+ "date": "Dec 19, 2026",
+ "region": "Palm Beach",
+ "title": "Trump Plans Kim Jong Un Meeting While Threatening South Korea Troop Cuts #shorts",
+ "story": "Trump says he'll meet next year with Kim Jong Un while threatening to pull troops from South Korea",
+ "sources": [
+  "ksdk.com: https://www.ksdk.com/article/news/nation-world/trump-meet-north-korea-kim-jong-un-next-year/507-109ae632-ead8-473b-bbd4-84e0c3694f14",
+  "theguardian.com: https://www.theguardian.com/world/2026/dec/19/trump-tells-south-korean-president-us-troops-will-be-pulled-unless-trade-deficit-reduced",
+  "apnews.com: https://apnews.com/video/trump-says-a-meeting-will-be-scheduled-sometime-next-year-with-north-koreas-kim-jong-un-073a5d61b0e44ee2bf8a91f7ab7f8682"
+ ],
+ "image_queries": [
+  "Mar-a-Lago club",
+  "Seoul skyline"
+ ],
+ "footage_queries": [
+  "Donald Trump Palm Beach",
+  "Kim Jong Un Pyongyang",
+  "South Korea military",
+  "Mar-a-Lago exterior",
+  "US military base South Korea",
+  "Seoul government building",
+  "White House Washington DC",
+  "North Korea missile",
+  "US Capitol building",
+  "Panmunjom border"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "President Trump says he'll meet with Kim Jong Un next year while threatening to pull U.S. troops from South Korea.",
+   "src": "ksdk.com, apnews.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "TRUMP ANNOUNCEMENT",
+    "big": "TRUMP TO MEET | KIM JONG UN",
+    "sub": "Troop withdrawal threatened",
+    "subAt": "troops",
+    "photo": "img-2.jpg",
+    "see": "Donald Trump",
+    "credit": "File photo: DHSgov, Public domain"
+   }
+  },
+  {
+   "id": "01-photo",
+   "text": "The statements followed a meeting with South Korean President Lee Jae Myung at the Mar-a-Lago estate in Florida.",
+   "src": "ksdk.com, theguardian.com",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-0.mp4",
+    "caption": "Mar-a-Lago meeting",
+    "at": "Mar-a-Lago",
+    "see": "Mar-a-Lago club",
+    "credit": "FILE FOOTAGE: U.S. Army video by Sgt. William Aquino, Take, Public domain"
+   }
+  },
+  {
+   "id": "02-number",
+   "text": "Reports note the U.S. trade deficit with South Korea reached $81 billion through October.",
+   "src": "ksdk.com, apnews.com",
+   "vis": {
+    "type": "number",
+    "title": "Trade Deficit",
+    "items": [
+     {
+      "value": "$81 billion",
+      "label": "Deficit through October",
+      "at": "billion"
+     }
+    ],
+    "bg": "clip-2.mp4",
+    "credit": "FILE FOOTAGE: 8th Army, 2026, Public domain (US government, DVIDS)"
+   }
+  },
+  {
+   "id": "03-number",
+   "text": "Trump stated that Seoul must pay more for the 28,500 service members stationed there or face a withdrawal.",
+   "src": "ksdk.com, theguardian.com",
+   "vis": {
+    "type": "number",
+    "title": "US Force",
+    "items": [
+     {
+      "value": "28,500",
+      "label": "Service members",
+      "at": "28,500"
+     }
+    ],
+    "bg": "clip-7.mp4",
+    "credit": "FILE FOOTAGE: 8th Army, 2022, Public domain (US government, DVIDS)"
+   }
+  },
+  {
+   "id": "04-quote",
+   "text": "South Korean President Lee Jae Myung emphasized that the nation remains committed through its own national defense.",
+   "src": "theguardian.com",
+   "vis": {
+    "type": "quote",
+    "quote": "Republic of Korea is committed through its own national defence",
+    "who": "Lee Jae Myung, South Korean President",
+    "at": "committed",
+    "bg": "clip-0.mp4",
+    "credit": "FILE FOOTAGE: U.S. Army video by Sgt. William Aquino, Take, Public domain"
+   }
+  },
+  {
+   "id": "05-headline",
+   "text": "Officials confirm no formal troop withdrawal order has been enacted and no summit dates are finalized yet.",
+   "src": "ksdk.com, apnews.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "STATUS UPDATE",
+    "big": "NO DATES SET | YET",
+    "sub": "Discussions continue",
+    "subAt": "Yet",
+    "photo": "clip-1.mp4",
+    "see": "Seoul skyline",
+    "credit": "FILE FOOTAGE: U.S. Army video by Sgt. William Aquino, Take, Public domain"
+   }
+  },
+  {
+   "id": "06-outro",
+   "text": "How should Washington balance trade demands with regional security? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How should Washington balance trade demands with regional security?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Gage Skidmore from Surprise, AZ, United States of America, CC BY-SA 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Mar-A-Lago_Club_(49270628583).jpg",
+   "title": "Mar-A-Lago Club (49270628583).jpg",
+   "q": "Mar-a-Lago club"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: mauveine.kim, CC0",
+   "page": "https://commons.wikimedia.org/wiki/File:Seoul_Skyline_Night_2018.jpg",
+   "title": "Seoul Skyline Night 2018.jpg",
+   "q": "Seoul skyline"
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: DHSgov, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:DHS_Secretary_Kristi_Noem_with_Kimberly_Guilfoyle_at_Mar-a-Lago_Club_in_Palm_Beach,_Florida,_April_3,_2025.jpg",
+   "title": "DHS Secretary Kristi Noem with Kimberly Guilfoyle at Mar-a-Lago Club in Palm Beach, Florida, April 3, 2025.jpg",
+   "q": "Mar-a-Lago club"
+  },
+  {
+   "file": "img-3.jpg",
+   "credit": "File photo: Jimmy McIntyre - Editor HDR One Magazine, CC BY-SA 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Seoul_Skyline_(6907571755).jpg",
+   "title": "Seoul Skyline (6907571755).jpg",
+   "q": "Seoul skyline"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: U.S. Army video by Sgt. William Aquino, Take, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:719th_Military_Intelligence_Battalion_at_Yawolsan,_South_Korea_(1000117).webm",
+   "title": "719th Military Intelligence Battalion at Yawolsan, South Korea (1000117).webm",
+   "q": "South Korea military",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: U.S. Army video by Sgt. William Aquino, Take, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:719th_Military_Intelligence_Battalion_at_Yawolsan,_South_Korea_(1000117).webm",
+   "title": "719th Military Intelligence Battalion at Yawolsan, South Korea (1000117).webm",
+   "q": "South Korea military",
+   "seg": 1
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "FILE FOOTAGE: 8th Army, 2026, Public domain (US government, DVIDS)",
+   "old": true,
+   "rel": true,
+   "page": "https://www.dvidshub.net/video/1000083/719th-military-intelligence-operate-day-and-night-yawolsan-south-korea",
+   "title": "719th Military Intelligence operate day and night at Yawolsan, South Korea",
+   "q": "US military base South Korea",
+   "seg": 0
+  },
+  {
+   "file": "clip-3.mp4",
+   "credit": "FILE FOOTAGE: Department of Defense. Department of the Army. Office of the, 1948, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:KOREAN_GOVERNMENT_TAKES_OVER,_SEOUL,_KOREA.webm",
+   "title": "KOREAN GOVERNMENT TAKES OVER, SEOUL, KOREA.webm",
+   "q": "Seoul government building",
+   "seg": 0
+  },
+  {
+   "file": "clip-4.mp4",
+   "credit": "FILE FOOTAGE: Department of Defense. Department of the Army. Office of the, 1948, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:KOREAN_GOVERNMENT_TAKES_OVER,_SEOUL,_KOREA.webm",
+   "title": "KOREAN GOVERNMENT TAKES OVER, SEOUL, KOREA.webm",
+   "q": "Seoul government building",
+   "seg": 1
+  },
+  {
+   "file": "clip-5.mp4",
+   "credit": "FILE FOOTAGE: Department of Defense. Department of the Army. Office of the, 1948, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:KOREAN_GOVERNMENT_TAKES_OVER,_SEOUL,_KOREA.webm",
+   "title": "KOREAN GOVERNMENT TAKES OVER, SEOUL, KOREA.webm",
+   "q": "Seoul government building",
+   "seg": 2
+  },
+  {
+   "file": "clip-6.mp4",
+   "credit": "FILE FOOTAGE: G. Edward Johnson, 2025, CC BY 4.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:2025-12-17_White_House_ballroom_construction_Washington_DC_11-23-28_1.webm",
+   "title": "2025-12-17 White House ballroom construction Washington DC 11-23-28 1.webm",
+   "q": "White House Washington DC",
+   "seg": 0
+  },
+  {
+   "file": "clip-7.mp4",
+   "credit": "FILE FOOTAGE: 8th Army, 2022, Public domain (US government, DVIDS)",
+   "old": true,
+   "rel": true,
+   "page": "https://www.dvidshub.net/video/846141/readiness-demonstration-korea",
+   "title": "Readiness Demonstration in Korea",
+   "q": "North Korea missile",
+   "seg": 0
+  }
+ ],
+ "ms_voice": "en-US-BrianNeural",
+ "ms_rate": "+12%",
+ "ms_pitch": "+5Hz",
+ "ms_volume": "+8%",
+ "ms_punch": "soft"
+}
