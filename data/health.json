@@ -7189,6 +7189,19 @@
     }
    ],
    "actions": []
+  },
+  {
+   "at": "2026-12-19T16:52:08.951Z",
+   "ok": false,
+   "problems": [
+    {
+     "what": "Run 50499832111 failed",
+     "detail": "Azure voice failed: check AZURE_SPEECH_KEY / region, or the free monthly limit.",
+     "fix": "human",
+     "log": "make\tUNKNOWN STEP\t2026-12-19T15:08:34.0045543Z npm error\nmake\tUNKNOWN STEP\t2026-12-19T15:08:34.0045758Z npm error Node.js v24.24.0\nmake\tUNKNOWN STEP\t2026-12-19T15:08:34.0046229Z npm error A complete log of this run can be found in: /home/runner/.npm/_logs/2026-12-19T15_08_28_475Z-debug-0.log\nmake\tUNKNOWN STEP\t2026-12-19T15:08:34.0472237Z ##[error]Process completed with exit code 1.\nmake\tUNKNOWN STEP\t2026-12-19T15:08:34.3453699Z ^[[36;1mgit commit -qm \"story: $(cat .last-story 2>/dev/null || echo failed run)\"^[[0m\nmake\tUNKNOWN STEP\t2026-12-19T15:08:34.3454180Z ^[[36;1m# several runs can finish together: retry, and on a clash keep this run's records (never fails the run)^[[0m"
+    }
+   ],
+   "actions": []
   }
  ],
  "status": "Run 50499832111 failed"
