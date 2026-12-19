@@ -1,0 +1,298 @@
+{
+ "id": "0708-short",
+ "flavor": "care",
+ "format": "short",
+ "style": "journalism",
+ "tone": "tragedy",
+ "comp": "studio",
+ "voice": "ms:en-US-BrianNeural",
+ "date": "Dec 19, 2026",
+ "region": "San Francisco",
+ "title": "SFPD Corrects Timeline In Road Rage Shooting Of Olivia Kim Quinn #shorts",
+ "story": "SFPD releases new details in off-duty federal officer’s fatal shooting of Olivia Kim Quinn",
+ "sources": [
+  "kqed.org: https://www.kqed.org/news/12114908/what-we-know-about-sfpds-new-details-in-olivia-quinn-kim-case",
+  "missionlocal.org: https://missionlocal.org/2026/12/sfpd-says-off-duty-cbp-officer-called-911-only-after-shooting-olivia-kim-quinn/",
+  "scmp.com: https://www.scmp.com/news/world/united-states-canada/article/3378686/man-who-killed-olivia-kim-quinn-made-emergency-call-only-after-firing-gun-police-now-say",
+  "ktvu.com: https://www.ktvu.com/news/cbp-officer-only-called-911-once-report-he-shot-olivia-quinn-sfpd-gives-new-presentation",
+  "wsls.com: https://www.wsls.com/news/national/2026/12/18/civil-rights-attorney-joins-case-of-woman-killed-by-off-duty-federal-officer-in-road-rage-encounter/",
+  "sfstandard.com: https://sfstandard.com/2026/12/18/olivia-kim-quinn-linked-five-prior-road-rage-incidents-police-town-hall/"
+ ],
+ "image_queries": [
+  "San Francisco City Hall",
+  "San Francisco police car"
+ ],
+ "footage_queries": [
+  "San Francisco police department",
+  "San Francisco City Hall",
+  "San Francisco street",
+  "San Francisco skyline",
+  "San Francisco courthouse",
+  "San Francisco police",
+  "San Francisco patrol car",
+  "San Francisco traffic",
+  "San Francisco road",
+  "San Francisco municipal building"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "Police say an off-duty federal officer only called 911 after fatally shooting Olivia Kim Quinn in San Francisco.",
+   "src": "kqed.org; missionlocal.org",
+   "vis": {
+    "type": "headline",
+    "kicker": "CASE UPDATE",
+    "big": "911 Call Made | After Shooting",
+    "sub": "SFPD corrects previous timeline",
+    "subAt": "SFPD",
+    "photo": "img-0.jpg",
+    "see": "San Francisco Police Department",
+    "credit": "File photo: Daniel Lu (User:dllu), CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "01-photo",
+   "text": "Investigators released dashboard camera footage showing Quinn exiting her car and striking the officer's vehicle with an umbrella.",
+   "src": "ktvu.com; sfstandard.org",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-0.mp4",
+    "caption": "Umbrella used in confrontation",
+    "at": "umbrella",
+    "see": "San Francisco street",
+    "credit": "FILE FOOTAGE: JanGerber, 2012, CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "02-quote",
+   "text": "Police Chief Derrick Lew stated that investigators can now confirm the only 911 call from the subject came after the shots.",
+   "src": "kqed.org",
+   "vis": {
+    "type": "headline",
+    "big": "Chief Derrick Lew, SFPD",
+    "sub": "",
+    "photo": "clip-1.mp4",
+    "see": "San Francisco City Hall",
+    "credit": "FILE FOOTAGE: JanGerber, 2012, CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "03-number",
+   "text": "Records show five prior road rage reports linked to an SUV registered to Quinn dating back to 2018.",
+   "src": "missionlocal.org; scmp.com",
+   "vis": {
+    "type": "number",
+    "title": "Prior Incidents",
+    "items": [
+     {
+      "value": "5",
+      "label": "past aggressive driving reports",
+      "at": "five"
+     }
+    ],
+    "bg": "clip-0.mp4",
+    "credit": "FILE FOOTAGE: JanGerber, 2012, CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "04-quote",
+   "text": "District Attorney Brooke Jenkins notes that the law does not require someone to realistically believe they are about to be killed before using deadly force.",
+   "src": "sfstandard.com",
+   "vis": {
+    "type": "quote",
+    "quote": "The law does not require a person to realistically believe they are about to be killed",
+    "who": "Brooke Jenkins, District Attorney",
+    "at": "Jenkins",
+    "photo": "clip-2.mp4",
+    "see": "San Francisco District Attorney",
+    "credit": "FILE FOOTAGE: JanGerber, 2012, CC BY-SA 3.0",
+    "bg": "clip-2.mp4"
+   }
+  },
+  {
+   "id": "05-headline",
+   "text": "Quinn's family plans to pursue a wrongful-death civil lawsuit while the criminal investigation remains ongoing.",
+   "src": "wsls.com; ktvu.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "LEGAL ACTION",
+    "big": "Civil Lawsuit | Planned",
+    "sub": "Criminal investigation continues",
+    "subAt": "civil",
+    "photo": "img-1.jpg",
+    "see": "San Francisco courthouse",
+    "credit": "File photo: Sanfranman59, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "06-outro",
+   "text": "How can road rage conflicts be de-escalated before turning fatal? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How can road rage conflicts be de-escalated?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Daniel Lu (User:dllu), CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:San_Francisco_Police_Department_motorcycle_officers_line_scan_2026_dllu.jpg",
+   "title": "San Francisco Police Department motorcycle officers line scan 2026 dllu.jpg",
+   "q": "San Francisco Police Department"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: Sanfranman59, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:U.S._Post_Office_%26_Courthouse_(San_Francisco).jpg",
+   "title": "U.S. Post Office & Courthouse (San Francisco).jpg",
+   "q": "San Francisco courthouse"
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: Tobias Kleinlercher / Wikipedia, CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Old_police_car_in_San_Francisco_(TK1).JPG",
+   "title": "Old police car in San Francisco (TK1).JPG",
+   "q": "San Francisco police car"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: JanGerber, 2012, CC BY-SA 3.0",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:2012-07-18_Market_Street_-_San_Francisco.webm",
+   "title": "2012-07-18 Market Street - San Francisco.webm",
+   "q": "San Francisco street",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: JanGerber, 2012, CC BY-SA 3.0",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:2012-07-18_Market_Street_-_San_Francisco.webm",
+   "title": "2012-07-18 Market Street - San Francisco.webm",
+   "q": "San Francisco street",
+   "seg": 1
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "FILE FOOTAGE: JanGerber, 2012, CC BY-SA 3.0",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:2012-07-18_Market_Street_-_San_Francisco.webm",
+   "title": "2012-07-18 Market Street - San Francisco.webm",
+   "q": "San Francisco street",
+   "seg": 2
+  },
+  {
+   "file": "clip-3.mp4",
+   "credit": "FILE FOOTAGE: SFPD, 2018, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:San_Francisco_Police_Bodycam_Video_Of_Fatal_Barbershop_Shootout.webm",
+   "title": "San Francisco Police Bodycam Video Of Fatal Barbershop Shootout.webm",
+   "q": "San Francisco police department",
+   "seg": 0
+  },
+  {
+   "file": "clip-4.mp4",
+   "credit": "FILE FOOTAGE: SFPD, 2018, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:San_Francisco_Police_Bodycam_Video_Of_Fatal_Barbershop_Shootout.webm",
+   "title": "San Francisco Police Bodycam Video Of Fatal Barbershop Shootout.webm",
+   "q": "San Francisco police department",
+   "seg": 1
+  },
+  {
+   "file": "clip-5.mp4",
+   "credit": "FILE FOOTAGE: SFPD, 2018, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:San_Francisco_Police_Bodycam_Video_Of_Fatal_Barbershop_Shootout.webm",
+   "title": "San Francisco Police Bodycam Video Of Fatal Barbershop Shootout.webm",
+   "q": "San Francisco police department",
+   "seg": 2
+  },
+  {
+   "file": "clip-6.mp4",
+   "credit": "FILE FOOTAGE: JanGerber, 2012, CC BY-SA 3.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:2012-07-18_Market_Street_-_San_Francisco.ogv",
+   "title": "2012-07-18 Market Street - San Francisco.ogv",
+   "q": "San Francisco street",
+   "seg": 0
+  },
+  {
+   "file": "clip-7.mp4",
+   "credit": "FILE FOOTAGE: JanGerber, 2012, CC BY-SA 3.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:2012-07-18_Market_Street_-_San_Francisco.ogv",
+   "title": "2012-07-18 Market Street - San Francisco.ogv",
+   "q": "San Francisco street",
+   "seg": 1
+  },
+  {
+   "file": "clip-8.mp4",
+   "credit": "FILE FOOTAGE: JanGerber, 2012, CC BY-SA 3.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:2012-07-18_Market_Street_-_San_Francisco.ogv",
+   "title": "2012-07-18 Market Street - San Francisco.ogv",
+   "q": "San Francisco street",
+   "seg": 2
+  },
+  {
+   "file": "clip-9.mp4",
+   "credit": "FILE FOOTAGE: Todd Anderson, 2014, CC BY 3.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:San_Francisco_Skyline_Timelapse_July_1st,_2014.webm",
+   "title": "San Francisco Skyline Timelapse July 1st, 2014.webm",
+   "q": "San Francisco skyline",
+   "seg": 0
+  },
+  {
+   "file": "clip-10.mp4",
+   "credit": "FILE FOOTAGE: Photograph by Mike Peel (www.mikepeel.net)., Take, CC BY-SA 4.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Police_escorted_buses_in_San_Francisco.webm",
+   "title": "Police escorted buses in San Francisco.webm",
+   "q": "San Francisco police",
+   "seg": 0
+  },
+  {
+   "file": "clip-11.mp4",
+   "credit": "FILE FOOTAGE: Photograph by Mike Peel (www.mikepeel.net)., Take, CC BY-SA 4.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Police_escorted_buses_in_San_Francisco.webm",
+   "title": "Police escorted buses in San Francisco.webm",
+   "q": "San Francisco police",
+   "seg": 1
+  },
+  {
+   "file": "clip-12.mp4",
+   "credit": "FILE FOOTAGE: Photograph by Mike Peel (www.mikepeel.net)., Take, CC BY-SA 4.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Police_escorted_buses_in_San_Francisco.webm",
+   "title": "Police escorted buses in San Francisco.webm",
+   "q": "San Francisco police",
+   "seg": 2
+  }
+ ],
+ "ms_voice": "en-US-BrianNeural",
+ "ms_rate": "+12%",
+ "ms_pitch": "+5Hz",
+ "ms_volume": "+8%",
+ "ms_punch": "soft"
+}
