@@ -1,0 +1,295 @@
+{
+ "id": "1538-short",
+ "flavor": "mystery",
+ "format": "short",
+ "style": "journalism",
+ "tone": "tragedy",
+ "comp": "studio",
+ "voice": "af_heart",
+ "date": "Dec 20, 2026",
+ "region": "Tehran, Iran",
+ "title": "Experts Killed in Mystery Car Blast Near Tehran #shorts",
+ "story": "Senior nuclear technology expert assassinated in mystery car blast near Tehran, report says",
+ "sources": [
+  "indiatimes.com: https://timesofindia.indiatimes.com/world/middle-east/targeted-assassination-iranian-tech-expert-driver-killed-in-car-blast-near-tehran/articleshow/136897696.cms",
+  "clashreport.com: https://clashreport.com/world/articles/vehicle-blast-kills-iranian-tech-specialist-and-driver-west-of-tehran-x7nonawvh7l",
+  "timesofisrael.com: https://www.timesofisrael.com/liveblog_entry/iranian-technological-specialist-driver-killed-in-blast-near-tehran-local-news-agency-assassination/",
+  "middle-east-online.com: https://middle-east-online.com/en/technical-expert-assassinated-car-explosion-west-tehran",
+  "jpost.com: https://www.jpost.com/middle-east/iran-news/article-918762"
+ ],
+ "image_queries": [
+  "Tehran street",
+  "Iran judiciary"
+ ],
+ "footage_queries": [
+  "Tehran street",
+  "Iran city",
+  "Safadasht industrial area",
+  "Tehran province",
+  "Iran emergency services",
+  "Tehran buildings",
+  "Iran police",
+  "Tehran traffic",
+  "Iran landscape",
+  "Tehran cars"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "Two vehicles exploded and caught fire in Safadasht near Tehran, killing 2 people, according to reports.",
+   "src": "timesofisrael.com; clashreport.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "TEHRAN BLAST",
+    "big": "Two Vehicles | Explode Near | Capital",
+    "sub": "Investigation underway",
+    "subAt": "Tehran",
+    "photo": "img-0.jpg",
+    "see": "Tehran",
+    "credit": "File photo: Amir Pashaei, CC BY-SA 4.0"
+   },
+   "say": "Two vehicles exploded and caught fire in Sahfawdaasht near Tehran, killing 2 people, according to reports."
+  },
+  {
+   "id": "01-number",
+   "text": "The incident happened at 8:30 a.m. local time on Sunday in the industrial hub of Safadasht.",
+   "src": "indiatimes.com; middle-east-online.com",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-7.mp4",
+    "caption": "Time of Blast",
+    "credit": "FILE FOOTAGE: omidabouei, 2012, CC BY 3.0"
+   },
+   "say": "The incident happened at 8:30 a.m. local time on Sunday in the industrial hub of Sahfawdaasht."
+  },
+  {
+   "id": "02-photo",
+   "text": "State media initially reported a gas tank rupture, but later shifted to describing a targeted assassination.",
+   "src": "clashreport.com; jpost.com",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-8.mp4",
+    "caption": "Media reports shift on cause",
+    "at": "assassination",
+    "see": "Tehran street",
+    "credit": "FILE FOOTAGE: omidabouei, 2012, CC BY 3.0"
+   }
+  },
+  {
+   "id": "03-quote",
+   "text": "Tasnim News Agency states the incident had a security related dimension and was not an ordinary accident.",
+   "src": "timesofisrael.com; clashreport.com",
+   "vis": {
+    "type": "quote",
+    "quote": "had a security-related dimension and was not an ordinary accident",
+    "who": "Tasnim News Agency",
+    "at": "accident",
+    "bg": "clip-6.mp4",
+    "credit": "FILE FOOTAGE: omidabouei, 2012, CC BY 3.0"
+   }
+  },
+  {
+   "id": "04-headline",
+   "text": "Reports vary on the victims, with Al Arabiya identifying one as a senior wireless communications expert at a nuclear linked company.",
+   "src": "indiatimes.com; middle-east-online.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "VICTIMS UNCONFIRMED",
+    "big": "Experts Call | Backgrounds | Unverified",
+    "sub": "Details remain unclear",
+    "subAt": "company",
+    "photo": "clip-6.mp4",
+    "see": "Tehran",
+    "credit": "FILE FOOTAGE: omidabouei, 2012, CC BY 3.0"
+   },
+   "say": "Reports vary on the victims, with Al Ahrahbeeya identifying one as a senior wireless communications expert at a nuclear linked company."
+  },
+  {
+   "id": "05-list",
+   "text": "The exact cause, the victims backgrounds, and who was behind the incident remain unconfirmed.",
+   "src": "timesofisrael.com; jpost.com",
+   "vis": {
+    "type": "list",
+    "title": "Unconfirmed Details",
+    "items": [
+     {
+      "label": "Exact cause",
+      "at": "cause"
+     },
+     {
+      "label": "Victims backgrounds",
+      "at": "backgrounds"
+     },
+     {
+      "label": "Responsible party",
+      "at": "unconfirmed"
+     }
+    ],
+    "bg": "clip-8.mp4",
+    "credit": "FILE FOOTAGE: omidabouei, 2012, CC BY 3.0"
+   }
+  },
+  {
+   "id": "06-outro",
+   "text": "What does this blast mean for regional security? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "What does this blast mean for regional security?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Amir Pashaei, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:North_of_tehran.jpg",
+   "title": "North of tehran.jpg",
+   "q": "Tehran"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: مانفی, 2014, CC BY-SA 4.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Tehran_expansion.webm",
+   "title": "Tehran expansion.webm",
+   "q": "Tehran",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: مانفی, 2014, CC BY-SA 4.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Tehran_expansion.webm",
+   "title": "Tehran expansion.webm",
+   "q": "Tehran",
+   "seg": 1
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "FILE FOOTAGE: مانفی, 2014, CC BY-SA 4.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Tehran_expansion.webm",
+   "title": "Tehran expansion.webm",
+   "q": "Tehran",
+   "seg": 2
+  },
+  {
+   "file": "clip-3.mp4",
+   "credit": "FILE FOOTAGE: Glimpse of Tehran, 2023, CC BY 3.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Tehran_Morning_Drive_in_Nowrooz,_Seoul_Street,_Chamran_%26_Sadr_Highway.webm",
+   "title": "Tehran Morning Drive in Nowrooz, Seoul Street, Chamran & Sadr Highway.webm",
+   "q": "Tehran street",
+   "seg": 0
+  },
+  {
+   "file": "clip-4.mp4",
+   "credit": "FILE FOOTAGE: Glimpse of Tehran, 2023, CC BY 3.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Tehran_Morning_Drive_in_Nowrooz,_Seoul_Street,_Chamran_%26_Sadr_Highway.webm",
+   "title": "Tehran Morning Drive in Nowrooz, Seoul Street, Chamran & Sadr Highway.webm",
+   "q": "Tehran street",
+   "seg": 1
+  },
+  {
+   "file": "clip-5.mp4",
+   "credit": "FILE FOOTAGE: Glimpse of Tehran, 2023, CC BY 3.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Tehran_Morning_Drive_in_Nowrooz,_Seoul_Street,_Chamran_%26_Sadr_Highway.webm",
+   "title": "Tehran Morning Drive in Nowrooz, Seoul Street, Chamran & Sadr Highway.webm",
+   "q": "Tehran street",
+   "seg": 2
+  },
+  {
+   "file": "clip-6.mp4",
+   "credit": "FILE FOOTAGE: omidabouei, 2012, CC BY 3.0",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Tehran_streets,_a_2012_video.webm",
+   "title": "Tehran streets, a 2012 video.webm",
+   "q": "Tehran",
+   "seg": 0
+  },
+  {
+   "file": "clip-7.mp4",
+   "credit": "FILE FOOTAGE: omidabouei, 2012, CC BY 3.0",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Tehran_streets,_a_2012_video.webm",
+   "title": "Tehran streets, a 2012 video.webm",
+   "q": "Tehran",
+   "seg": 1
+  },
+  {
+   "file": "clip-8.mp4",
+   "credit": "FILE FOOTAGE: omidabouei, 2012, CC BY 3.0",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Tehran_streets,_a_2012_video.webm",
+   "title": "Tehran streets, a 2012 video.webm",
+   "q": "Tehran",
+   "seg": 2
+  },
+  {
+   "file": "clip-9.mp4",
+   "credit": "FILE FOOTAGE: Street Food Tourists, 2024, CC BY 3.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Amazing_Falafel_Shop_in_Tehran_-_IRAN_Street_Food_-_%D9%81%D9%84%D8%A7%D9%81%D9%84.webm",
+   "title": "Amazing Falafel Shop in Tehran - IRAN Street Food - فلافل.webm",
+   "q": "Tehran street",
+   "seg": 0
+  },
+  {
+   "file": "clip-10.mp4",
+   "credit": "FILE FOOTAGE: Street Food Tourists, 2024, CC BY 3.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Amazing_Falafel_Shop_in_Tehran_-_IRAN_Street_Food_-_%D9%81%D9%84%D8%A7%D9%81%D9%84.webm",
+   "title": "Amazing Falafel Shop in Tehran - IRAN Street Food - فلافل.webm",
+   "q": "Tehran street",
+   "seg": 1
+  },
+  {
+   "file": "clip-11.mp4",
+   "credit": "FILE FOOTAGE: Street Food Tourists, 2024, CC BY 3.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Amazing_Falafel_Shop_in_Tehran_-_IRAN_Street_Food_-_%D9%81%D9%84%D8%A7%D9%81%D9%84.webm",
+   "title": "Amazing Falafel Shop in Tehran - IRAN Street Food - فلافل.webm",
+   "q": "Tehran street",
+   "seg": 2
+  },
+  {
+   "file": "clip-12.mp4",
+   "credit": "FILE FOOTAGE: Glimpse of Tehran, 2023, CC BY 3.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Streets_of_Tehran_-_North_Mofatteh_and_Haft-e_Tir_Square.webm",
+   "title": "Streets of Tehran - North Mofatteh and Haft-e Tir Square.webm",
+   "q": "Tehran street",
+   "seg": 0
+  },
+  {
+   "file": "clip-13.mp4",
+   "credit": "FILE FOOTAGE: Glimpse of Tehran, 2023, CC BY 3.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Streets_of_Tehran_-_North_Mofatteh_and_Haft-e_Tir_Square.webm",
+   "title": "Streets of Tehran - North Mofatteh and Haft-e Tir Square.webm",
+   "q": "Tehran street",
+   "seg": 1
+  }
+ ],
+ "speed": 1.03
+}
