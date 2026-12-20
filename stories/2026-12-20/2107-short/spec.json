@@ -1,0 +1,287 @@
+{
+ "id": "2107-short",
+ "flavor": "news",
+ "format": "short",
+ "style": "journalism",
+ "tone": "serious",
+ "comp": "studio",
+ "voice": "af_heart",
+ "date": "Dec 20, 2026",
+ "region": "Washington D.C.",
+ "title": "Tim Scott Doubts Howard Lutnick Hearing Truth On China AI Chips #shorts",
+ "story": "Tim Scott says he’s unsure Howard Lutnick gave ‘the whole truth’ at hearing on chip diversion to China",
+ "sources": [
+  "washingtonpost.com: https://www.washingtonpost.com/business/2026/12/20/sen-tim-scott-says-hes-unsure-if-lutnick-gave-whole-truth-testimony/",
+  "mlq.ai: https://mlq.ai/news/tim-scott-says-lutnick-may-not-have-told-the-whole-truth-on-chips/",
+  "techpolicy.press: https://www.techpolicy.press/transcript-of-commerce-secretary-howard-lutnicks-testimony-to-the-senate-banking-committee/",
+  "time.com: https://time.com/article/2026/12/17/howard-lutnick-senate-testimony-nvidia-chip-diversions-to-china/",
+  "pbs.org: https://www.pbs.org/newshour/politics/watch-live-lutnick-faces-senate-questioning-on-oversight-of-nvidia-chip-exports-to-china",
+  "washingtonexaminer.com: https://www.washingtonexaminer.com/news/senate/4840921/tim-scott-lutnick-nvidia-testimony/"
+ ],
+ "image_queries": [
+  "Tim Scott",
+  "Howard Lutnick"
+ ],
+ "footage_queries": [
+  "US Senate Banking Committee",
+  "Capitol Hill Washington DC",
+  "Commerce Department Washington",
+  "US Capitol building",
+  "Senate hearing room",
+  "Washington D.C. Capitol",
+  "US Senate chamber",
+  "Capitol Hill hearing",
+  "US Capitol exterior",
+  "Washington D.C. streets"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "Senate Banking Committee Chairman Tim Scott says he is unsure if Commerce Secretary Howard Lutnick gave the whole truth during a hearing.",
+   "src": "techpolicy.press; time.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "HEARING DOUBTS",
+    "big": "Scott Questions Lutnick's | Truthfulness",
+    "sub": "Senate Banking Chairman speaks out",
+    "subAt": "Scott",
+    "photo": "clip-9.mp4",
+    "see": "Tim Scott",
+    "credit": "Footage: Joint Task Force DC, 2026, Public domain (US government, DVIDS)"
+   }
+  },
+  {
+   "id": "01-number",
+   "text": "Lutnick testified voluntarily for roughly 3 hours before the Senate Banking Committee on December 17, 2026, facing heavy bipartisan scrutiny.",
+   "src": "techpolicy.press; time.com",
+   "vis": {
+    "type": "number",
+    "title": "Hearing Duration",
+    "items": [
+     {
+      "value": "3",
+      "label": "hours of testimony",
+      "at": "3"
+     }
+    ],
+    "bg": "clip-0.mp4",
+    "credit": "FILE FOOTAGE: United States Department of Health and Human Services, 2025, Public domain"
+   }
+  },
+  {
+   "id": "02-photo",
+   "text": "The Senate Banking Committee says advanced artificial intelligence chips were illicitly smuggled and diverted to China in violation of U.S. export controls.",
+   "src": "techpolicy.press; time.com",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-2.mp4",
+    "caption": "Chips diverted to China",
+    "at": "chips",
+    "see": "Artificial intelligence",
+    "credit": "FILE FOOTAGE: United States Department of Health and Human Services, 2025, Public domain"
+   }
+  },
+  {
+   "id": "03-quote",
+   "text": "Tim Scott stated that documents, emails, and texts do not lie, adding that the committee needs all communications related to the subject.",
+   "src": "techpolicy.press",
+   "vis": {
+    "type": "headline",
+    "big": "Tim Scott, Senator",
+    "sub": "",
+    "photo": "clip-0.mp4",
+    "see": "Tim Scott",
+    "credit": "FILE FOOTAGE: United States Department of Health and Human Services, 2025, Public domain"
+   }
+  },
+  {
+   "id": "04-headline",
+   "text": "The Senate Banking Committee confirmed that Lutnick deflected blame during the hearing onto other administration figures, including Treasury Secretary Scott Bessent.",
+   "src": "techpolicy.press; mlq.ai",
+   "vis": {
+    "type": "headline",
+    "kicker": "BLAME SHIFTED",
+    "big": "Lutnick Points To | Other Officials",
+    "sub": "Treasury and Trade officials named",
+    "subAt": "Lutnick",
+    "photo": "clip-1.mp4",
+    "see": "Howard Lutnick",
+    "credit": "FILE FOOTAGE: United States Department of Health and Human Services, 2025, Public domain"
+   },
+   "say": "The Senate Banking Committee confirmed that Lutnick deflected blame during the hearing onto other administration figures, including Treasury Secretary Scott Bessant."
+  },
+  {
+   "id": "05-list",
+   "text": "The Senate committee is continuing its investigation by examining internal records and seeking further cooperation from key federal officials.",
+   "src": "washingtonpost.com; time.com",
+   "vis": {
+    "type": "list",
+    "title": "Next Steps",
+    "items": [
+     {
+      "label": "Examine internal records",
+      "at": "examining"
+     },
+     {
+      "label": "Seek further cooperation",
+      "at": "seeking"
+     }
+    ],
+    "bg": "clip-2.mp4",
+    "credit": "FILE FOOTAGE: United States Department of Health and Human Services, 2025, Public domain"
+   }
+  },
+  {
+   "id": "06-outro",
+   "text": "How can Congress better secure technology exports? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How can Congress better secure technology exports?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Cyrilht, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Artificial_Intelligence_Scale.png",
+   "title": "Artificial Intelligence Scale.png",
+   "q": "Artificial intelligence"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: United States Department of Health and Human Services, 2025, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Secretary_Kennedy_Visits_Senator_Tim_Scott_in_Charleston,_SC_-_May_7,_2025.webm",
+   "title": "Secretary Kennedy Visits Senator Tim Scott in Charleston, SC - May 7, 2025.webm",
+   "q": "Tim Scott",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: United States Department of Health and Human Services, 2025, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Secretary_Kennedy_Visits_Senator_Tim_Scott_in_Charleston,_SC_-_May_7,_2025.webm",
+   "title": "Secretary Kennedy Visits Senator Tim Scott in Charleston, SC - May 7, 2025.webm",
+   "q": "Tim Scott",
+   "seg": 1
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "FILE FOOTAGE: United States Department of Health and Human Services, 2025, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Secretary_Kennedy_Visits_Senator_Tim_Scott_in_Charleston,_SC_-_May_7,_2025.webm",
+   "title": "Secretary Kennedy Visits Senator Tim Scott in Charleston, SC - May 7, 2025.webm",
+   "q": "Tim Scott",
+   "seg": 2
+  },
+  {
+   "file": "clip-3.mp4",
+   "credit": "FILE FOOTAGE: U.S Senate, 2023, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Senator_Vance_Questions_Efficacy_of_%27Housing_First%27_Policy_at_Senate_Banking_Hearing.webm",
+   "title": "Senator Vance Questions Efficacy of 'Housing First' Policy at Senate Banking Hearing.webm",
+   "q": "US Senate Banking Committee",
+   "seg": 0
+  },
+  {
+   "file": "clip-4.mp4",
+   "credit": "FILE FOOTAGE: U.S Senate, 2023, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Senator_Vance_Questions_Efficacy_of_%27Housing_First%27_Policy_at_Senate_Banking_Hearing.webm",
+   "title": "Senator Vance Questions Efficacy of 'Housing First' Policy at Senate Banking Hearing.webm",
+   "q": "US Senate Banking Committee",
+   "seg": 1
+  },
+  {
+   "file": "clip-5.mp4",
+   "credit": "FILE FOOTAGE: U.S Senate, 2023, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Senator_Vance_Questions_Efficacy_of_%27Housing_First%27_Policy_at_Senate_Banking_Hearing.webm",
+   "title": "Senator Vance Questions Efficacy of 'Housing First' Policy at Senate Banking Hearing.webm",
+   "q": "US Senate Banking Committee",
+   "seg": 2
+  },
+  {
+   "file": "clip-6.mp4",
+   "credit": "FILE FOOTAGE: Terri Sewell, 2018, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Terri_Sewell_speaking_at_HBCU_lunch_at_Capitol_Hill_in_2018.ogv",
+   "title": "Terri Sewell speaking at HBCU lunch at Capitol Hill in 2018.ogv",
+   "q": "Capitol Hill Washington DC",
+   "seg": 0
+  },
+  {
+   "file": "clip-7.mp4",
+   "credit": "FILE FOOTAGE: Terri Sewell, 2018, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Terri_Sewell_speaking_at_HBCU_lunch_at_Capitol_Hill_in_2018.ogv",
+   "title": "Terri Sewell speaking at HBCU lunch at Capitol Hill in 2018.ogv",
+   "q": "Capitol Hill Washington DC",
+   "seg": 1
+  },
+  {
+   "file": "clip-8.mp4",
+   "credit": "FILE FOOTAGE: Terri Sewell, 2018, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Terri_Sewell_speaking_at_HBCU_lunch_at_Capitol_Hill_in_2018.ogv",
+   "title": "Terri Sewell speaking at HBCU lunch at Capitol Hill in 2018.ogv",
+   "q": "Capitol Hill Washington DC",
+   "seg": 2
+  },
+  {
+   "file": "clip-9.mp4",
+   "credit": "Footage: Joint Task Force DC, 2026, Public domain (US government, DVIDS)",
+   "old": false,
+   "rel": true,
+   "page": "https://www.dvidshub.net/video/1031894/aerial-b-roll-us-capitol",
+   "title": "Aerial B-Roll of the U.S. Capitol",
+   "q": "Washington D.C. Capitol",
+   "seg": 0
+  },
+  {
+   "file": "clip-10.mp4",
+   "credit": "FILE FOOTAGE: NASA Johnson, 2016, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Scott_Kelly_Hands_Over_Station_Command_to_Tim_Kopra.webm",
+   "title": "Scott Kelly Hands Over Station Command to Tim Kopra.webm",
+   "q": "Tim Scott",
+   "seg": 0
+  },
+  {
+   "file": "clip-11.mp4",
+   "credit": "FILE FOOTAGE: NASA Johnson, 2016, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Scott_Kelly_Hands_Over_Station_Command_to_Tim_Kopra.webm",
+   "title": "Scott Kelly Hands Over Station Command to Tim Kopra.webm",
+   "q": "Tim Scott",
+   "seg": 1
+  },
+  {
+   "file": "clip-12.mp4",
+   "credit": "FILE FOOTAGE: NASA Johnson, 2016, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Scott_Kelly_Hands_Over_Station_Command_to_Tim_Kopra.webm",
+   "title": "Scott Kelly Hands Over Station Command to Tim Kopra.webm",
+   "q": "Tim Scott",
+   "seg": 2
+  }
+ ],
+ "speed": 1.03
+}
