@@ -1,0 +1,149 @@
+{
+ "id": "0239-short",
+ "flavor": "care",
+ "format": "short",
+ "style": "editorial",
+ "tone": "conflict",
+ "comp": "studio",
+ "voice": "af_heart",
+ "date": "Dec 20, 2026",
+ "region": "Phoenix",
+ "title": "JD Vance Faces Jeers and Ejections at Turning Point Convention #shorts",
+ "story": "Vance fights through jeers and boos to give populist speech at Turning Point convention",
+ "sources": [
+  "pbs.org: https://www.pbs.org/newshour/politics/watch-vance-speaks-at-turning-point-usas-americafest-conference-in-phoenix",
+  "theguardian.com: https://www.theguardian.com/us-news/2026/dec/19/jd-vance-turning-point-convention",
+  "scmp.com: https://www.scmp.com/news/world/united-states-canada/article/3378736/vance-confronts-hecklers-americafest-republican-rift-deepens-over-iran-war",
+  "voz.us: https://voz.us/en/politics/261220/1001482/amid-boos-and-protests-jd-vance-faces-a-hostile-reception-at-the-turning-point-usa-convent.html",
+  "cnn.com: https://www.cnn.com/2026/12/19/politics/vance-nick-fuentes-turning-point-americafest",
+  "the-independent.com: https://www.the-independent.com/news/world/americas/us-politics/vance-turning-point-speech-crowd-reaction-b3105776.html"
+ ],
+ "image_queries": [
+  "Phoenix Convention Center",
+  "JD Vance speaking"
+ ],
+ "footage_queries": [
+  "Phoenix Convention Center exterior",
+  "Phoenix Convention Center interior",
+  "Turning Point USA conference hall",
+  "Turning Point USA stage",
+  "audience at convention",
+  "security guards at venue",
+  "Phoenix Arizona venue",
+  "AmericaFest conference hall",
+  "convention center stage",
+  "political rally crowd"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "Vice President JD Vance faced repeated interruptions, jeers, and boos while delivering a populist speech in Phoenix.",
+   "src": "theguardian.com; voz.us",
+   "vis": {
+    "type": "headline",
+    "kicker": "HOSTILE RECEPTION",
+    "big": "Vance Jeered | At Convention",
+    "sub": "Phoenix Convention Center",
+    "subAt": "Phoenix",
+    "photo": "img-2.jpg",
+    "see": "Phoenix Convention Center",
+    "credit": "File photo: Voice of America, Public domain"
+   }
+  },
+  {
+   "id": "01-number",
+   "text": "The speech lasted roughly 42 minutes, during which security escorted around 150 disruptors out of the venue.",
+   "src": "theguardian.com; the-independent.com; voz.us",
+   "vis": {
+    "type": "number",
+    "title": "People Ejected",
+    "items": [
+     {
+      "value": "150",
+      "label": "people removed",
+      "at": "150"
+     },
+     {
+      "value": "42",
+      "label": "minutes speaking",
+      "at": "42"
+     }
+    ]
+   }
+  },
+  {
+   "id": "02-photo",
+   "text": "A Vance spokesperson described the jeers to NBC News as a coordinated effort by streamer Nick Fuentes and his far-right followers.",
+   "src": "theguardian.com; nbcnews.com",
+   "vis": {
+    "type": "photo",
+    "photo": "img-0.jpg",
+    "caption": "Coordinated protests reported",
+    "see": "JD Vance portrait",
+    "at": "spokesperson",
+    "credit": "File photo: Daniel Torok, Public domain"
+   }
+  },
+  {
+   "id": "03-quote",
+   "text": "Addressing a heckler directly, Vance challenged him to come up on stage and speak for himself.",
+   "src": "pbs.org; theguardian.com",
+   "vis": {
+    "type": "headline",
+    "big": "JD Vance, Vice President",
+    "sub": "",
+    "photo": "img-1.jpg",
+    "see": "JD Vance",
+    "credit": "File photo: Senator Vance Press Office, Public domain"
+   }
+  },
+  {
+   "id": "04-photo",
+   "text": "A conservative journalist reported that organizers played pre-recorded applause to help drown out the booing.",
+   "src": "theguardian.com",
+   "vis": {
+    "type": "photo",
+    "photo": "img-0.jpg",
+    "caption": "Audio played to drown out boos",
+    "see": "Turning Point USA event",
+    "at": "applause",
+    "credit": "File photo: Daniel Torok, Public domain"
+   }
+  },
+  {
+   "id": "05-outro",
+   "text": "How do political factions manage internal splits heading toward the 2028 presidential election cycle? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How do political factions manage internal splits?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Daniel Torok, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:January_2025_Official_Vice_Presidential_Portrait_of_JD_Vance.jpg",
+   "title": "January 2025 Official Vice Presidential Portrait of JD Vance.jpg",
+   "q": "JD Vance portrait"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: Senator Vance Press Office, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Senator_JD_Vance_Official_Twitter_Header_Photo.jpg",
+   "title": "Senator JD Vance Official Twitter Header Photo.jpg",
+   "q": "JD Vance"
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: Voice of America, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:JD_Vance_speaking_at_a_rally_in_Wilmington,_North_Carolina.png",
+   "title": "JD Vance speaking at a rally in Wilmington, North Carolina.png",
+   "q": "JD Vance speaking"
+  }
+ ],
+ "clips": [],
+ "speed": 1.03
+}
