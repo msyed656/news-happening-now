@@ -1,0 +1,262 @@
+{
+ "id": "0008-short",
+ "flavor": "news",
+ "format": "short",
+ "style": "editorial",
+ "tone": "conflict",
+ "comp": "studio",
+ "voice": "af_heart",
+ "date": "Dec 20, 2026",
+ "region": "Israel",
+ "title": "Netanyahu Calls For Toppling Eisenkot Government As Tel Aviv Protests Turn Violent #shorts",
+ "story": "Netanyahu calls for toppling of Eisenkot's government, as Tel Aviv protests again turn violent",
+ "sources": [
+  "internazionale.it: https://www.internazionale.it/ultime-notizie-reuters/2026/12/19/netanyahu-calls-for-toppling-of-eisenkot-s-government-as-tel-aviv-protests-again-turn-violent",
+  "cbsnews.com: https://www.cbsnews.com/news/israel-anti-government-protest-tel-aviv-netanyahu-eisenkot/",
+  "theguardian.com: https://www.theguardian.com/world/2026/dec/19/six-police-injured-during-tel-aviv-protests-against-new-israeli-government",
+  "timesofisrael.com: https://www.timesofisrael.com/30-arrested-as-right-wing-protest-blocks-tel-aviv-highway-for-5-hours-netanyahu-were-just-getting-started/",
+  "ground.news: https://ground.news/article/netanyahu-calls-for-toppling-of-eisenkots-government-as-tel-aviv-protests-again-turn-violent_1b05b2"
+ ],
+ "image_queries": [
+  "Tel Aviv protest",
+  "Benjamin Netanyahu"
+ ],
+ "footage_queries": [
+  "Tel Aviv protest",
+  "Ayalon Highway Israel",
+  "Benjamin Netanyahu speech",
+  "Tel Aviv demonstration",
+  "Israeli police water cannon",
+  "Knesset Israel",
+  "Tel Aviv street fire",
+  "Israel right wing protest",
+  "Gadi Eisenkot government",
+  "Tel Aviv Kaplan street"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "Thousands of right wing demonstrators gathered in central Tel Aviv for anti government rallies.",
+   "src": "Reuters",
+   "vis": {
+    "type": "headline",
+    "kicker": "TEL AVIV UNREST",
+    "big": "Protests Turn | Violent In Israel",
+    "sub": "Thousands gather for anti-government rallies",
+    "subAt": "rallies",
+    "photo": "img-0.jpg",
+    "see": "Tel Aviv protest",
+    "credit": "File photo: Roi Boshi, CC BY-SA 3.0"
+   },
+   "say": "Thousands of right wing demonstrators gathered in central Tel uh-veev for anti government rallies."
+  },
+  {
+   "id": "01-photo",
+   "text": "The protests turned violent as demonstrators hurled stones and lit fires on the Ayalon Highway.",
+   "src": "The Guardian",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-4.mp4",
+    "caption": "Fires lit on the Ayalon Highway",
+    "at": "Highway",
+    "see": "Ayalon Highway Israel",
+    "credit": "FILE FOOTAGE: Voice of America, 2018, Public domain"
+   },
+   "say": "The protests turned violent as demonstrators hurled stones and lit fires on the ah-yuh-lohn Highway."
+  },
+  {
+   "id": "02-number",
+   "text": "Police say six Israeli police officers were injured during the Saturday protests requiring medical treatment.",
+   "src": "Reuters",
+   "vis": {
+    "type": "number",
+    "title": "Injured Officers",
+    "items": [
+     {
+      "value": "6",
+      "label": "Police officers injured",
+      "at": "six"
+     }
+    ],
+    "bg": "clip-6.mp4",
+    "credit": "FILE FOOTAGE: Israeli News Company, 2016, CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "03-headline",
+   "text": "Former Prime Minister Benjamin Netanyahu addressed the crowd remotely calling for the government's ouster.",
+   "src": "The Times of Israel",
+   "vis": {
+    "type": "headline",
+    "kicker": "NETANYAHU SPEAKS",
+    "big": "Call To Oust | Eisenkot Government",
+    "sub": "Former Prime Minister addresses supporters",
+    "subAt": "supporters",
+    "photo": "clip-3.mp4",
+    "see": "Benjamin Netanyahu",
+    "credit": "FILE FOOTAGE: Voice of America, 2018, Public domain"
+   },
+   "say": "Former Prime Minister Benjamin netun-yahoo addressed the crowd remotely calling for the government's ouster."
+  },
+  {
+   "id": "04-quote",
+   "text": "Netanyahu called the administration a government of lies deceit and broken trust.",
+   "src": "Reuters",
+   "vis": {
+    "type": "quote",
+    "quote": "A government of lies, deceit, and broken trust.",
+    "who": "Benjamin Netanyahu, Opposition Leader",
+    "at": "lies",
+    "bg": "clip-7.mp4",
+    "credit": "FILE FOOTAGE: Israeli News Company, 2016, CC BY-SA 3.0"
+   },
+   "say": "netun-yahoo called the administration a government of lies deceit and broken trust."
+  },
+  {
+   "id": "05-photo",
+   "text": "Organizers point toward actions next weekend to continue political pressure.",
+   "src": "Firstpost",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-5.mp4",
+    "caption": "Demonstrations continue in Tel Aviv",
+    "at": "weekend",
+    "see": "Tel Aviv demonstration",
+    "credit": "FILE FOOTAGE: Voice of America, 2018, Public domain"
+   }
+  },
+  {
+   "id": "06-outro",
+   "text": "How can political leaders deescalate rising street violence? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How can leaders deescalate street violence?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Roi Boshi, CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Protest_encampment_in_Lewinsky%27s_garden._South_Tel_Aviv._Sep._2011.jpg",
+   "title": "Protest encampment in Lewinsky's garden. South Tel Aviv. Sep. 2011.jpg",
+   "q": "Tel Aviv protest"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: Chenspec, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Highway_20_(Ayalon)_-_Israel,_February_2024_02.jpg",
+   "title": "Highway 20 (Ayalon) - Israel, February 2024 02.jpg",
+   "q": "Ayalon Highway Israel"
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: Nizzan Cohen, CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Demonstration_against_judicial_reforms_(Tel_Aviv,_25_March_2023).jpg",
+   "title": "Demonstration against judicial reforms (Tel Aviv, 25 March 2023).jpg",
+   "q": "Tel Aviv demonstration"
+  },
+  {
+   "file": "img-3.jpg",
+   "credit": "File photo: Rakoon, CC0",
+   "page": "https://commons.wikimedia.org/wiki/File:20150812_August_2015_in_Tel_Aviv-_Protest_against_the_construction_of_the_Tel_Aviv_Light_Rail_22.jpg",
+   "title": "20150812 August 2015 in Tel Aviv- Protest against the construction of the Tel Aviv Light Rail 22.jpg",
+   "q": "Tel Aviv protest"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: NYC Mayor's Office, 2026, CC BY 4.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:2026-07-21_Benjamin_Netanyahu_is_a_war_criminal._(20260722).webm",
+   "title": "2026-07-21 Benjamin Netanyahu is a war criminal. (20260722).webm",
+   "q": "Benjamin Netanyahu",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: NYC Mayor's Office, 2026, CC BY 4.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:2026-07-21_Benjamin_Netanyahu_is_a_war_criminal._(20260722).webm",
+   "title": "2026-07-21 Benjamin Netanyahu is a war criminal. (20260722).webm",
+   "q": "Benjamin Netanyahu",
+   "seg": 1
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "FILE FOOTAGE: NYC Mayor's Office, 2026, CC BY 4.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:2026-07-21_Benjamin_Netanyahu_is_a_war_criminal._(20260722).webm",
+   "title": "2026-07-21 Benjamin Netanyahu is a war criminal. (20260722).webm",
+   "q": "Benjamin Netanyahu",
+   "seg": 2
+  },
+  {
+   "file": "clip-3.mp4",
+   "credit": "FILE FOOTAGE: Voice of America, 2018, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Plugged_in_With_Greta_Van_Susteren-_Benjamin_Netanyahu.webm",
+   "title": "Plugged in With Greta Van Susteren- Benjamin Netanyahu.webm",
+   "q": "Benjamin Netanyahu speech",
+   "seg": 0
+  },
+  {
+   "file": "clip-4.mp4",
+   "credit": "FILE FOOTAGE: Voice of America, 2018, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Plugged_in_With_Greta_Van_Susteren-_Benjamin_Netanyahu.webm",
+   "title": "Plugged in With Greta Van Susteren- Benjamin Netanyahu.webm",
+   "q": "Benjamin Netanyahu speech",
+   "seg": 1
+  },
+  {
+   "file": "clip-5.mp4",
+   "credit": "FILE FOOTAGE: Voice of America, 2018, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Plugged_in_With_Greta_Van_Susteren-_Benjamin_Netanyahu.webm",
+   "title": "Plugged in With Greta Van Susteren- Benjamin Netanyahu.webm",
+   "q": "Benjamin Netanyahu speech",
+   "seg": 2
+  },
+  {
+   "file": "clip-6.mp4",
+   "credit": "FILE FOOTAGE: Israeli News Company, 2016, CC BY-SA 3.0",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Channel_2_-_Benjamin_Netanyahu.webm",
+   "title": "Channel 2 - Benjamin Netanyahu.webm",
+   "q": "Benjamin Netanyahu",
+   "seg": 0
+  },
+  {
+   "file": "clip-7.mp4",
+   "credit": "FILE FOOTAGE: Israeli News Company, 2016, CC BY-SA 3.0",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Channel_2_-_Benjamin_Netanyahu.webm",
+   "title": "Channel 2 - Benjamin Netanyahu.webm",
+   "q": "Benjamin Netanyahu",
+   "seg": 1
+  },
+  {
+   "file": "clip-8.mp4",
+   "credit": "FILE FOOTAGE: Israeli News Company, 2016, CC BY-SA 3.0",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Channel_2_-_Benjamin_Netanyahu.webm",
+   "title": "Channel 2 - Benjamin Netanyahu.webm",
+   "q": "Benjamin Netanyahu",
+   "seg": 2
+  }
+ ],
+ "speed": 1.03
+}
