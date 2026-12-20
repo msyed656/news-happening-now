@@ -1,0 +1,249 @@
+{
+ "id": "2038-short",
+ "flavor": "care",
+ "format": "short",
+ "style": "journalism",
+ "tone": "tragedy",
+ "comp": "studio",
+ "voice": "af_heart",
+ "date": "Dec 20, 2026",
+ "region": "Ukraine",
+ "title": "Ukraine Attacks Kerch Bridge As Russian Strikes Kill 4 #shorts",
+ "story": "Russia kills 4 in Ukraine as Kyiv attacks Crimea's Kerch Bridge with 200 drones and missiles",
+ "sources": [
+  "aawsat.com: https://english.aawsat.com/world/5354777-russia-kills-4-ukraine-kyiv-attacks-crimea%E2%80%99s-kerch-bridge-200-drones-and-missiles",
+  "wsls.com: https://www.wsls.com/news/world/2026/12/20/russia-kills-4-in-ukraine-as-kyiv-attacks-crimeas-kerch-bridge-with-200-drones-and-missiles/"
+ ],
+ "image_queries": [
+  "Kerch Strait Bridge",
+  "Zaporizhzhia destruction"
+ ],
+ "footage_queries": [
+  "Kerch Bridge Crimea",
+  "Zaporizhzhia Ukraine shelling",
+  "Crimean Bridge",
+  "Ukraine war destruction",
+  "Zaporizhzhia residential building",
+  "Kyiv military staff",
+  "Black Sea",
+  "Russian military strike",
+  "Ukraine frontline",
+  "Crimea peninsula"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "Ukrainian forces launched over 200 drones and missiles at the Kerch Bridge.",
+   "src": "aawsat.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "KERCH BRIDGE",
+    "big": "200+ Drones | Hit Bridge",
+    "sub": "Mass assault targets crossing",
+    "subAt": "assault",
+    "photo": "img-0.jpg",
+    "see": "Kerch Strait Bridge",
+    "credit": "File photo: European Space Agency, CC BY-SA 3.0 igo"
+   }
+  },
+  {
+   "id": "01-quote",
+   "text": "Moscow-installed officials say traffic on the bridge is currently suspended.",
+   "src": "wsls.com",
+   "vis": {
+    "type": "quote",
+    "quote": "Traffic is currently suspended.",
+    "who": "Sergei Aksenov",
+    "at": "suspended",
+    "bg": "clip-2.mp4",
+    "credit": "FILE FOOTAGE: State Emergency Service of Ukraine, 2022, CC BY 4.0"
+   }
+  },
+  {
+   "id": "02-headline",
+   "text": "Kyiv officials state their goal is to see the bridge at the bottom of the Black Sea.",
+   "src": "aawsat.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "MILITARY GOAL",
+    "big": "Targeting | The Bridge",
+    "sub": "Rail tracks and arch hit",
+    "subAt": "hit",
+    "photo": "clip-0.mp4",
+    "see": "Crimean Bridge",
+    "credit": "FILE FOOTAGE: State Emergency Service of Ukraine, 2022, CC BY 4.0"
+   }
+  },
+  {
+   "id": "03-number",
+   "text": "Meanwhile, Russian shelling in Zaporizhzhia killed 4 people and wounded 65.",
+   "src": "wsls.com",
+   "vis": {
+    "type": "number",
+    "title": "Casualties in Zaporizhzhia",
+    "items": [
+     {
+      "value": "4",
+      "label": "people killed",
+      "at": "killed"
+     },
+     {
+      "value": "65",
+      "label": "people wounded",
+      "at": "wounded"
+     }
+    ],
+    "bg": "clip-0.mp4",
+    "credit": "FILE FOOTAGE: State Emergency Service of Ukraine, 2022, CC BY 4.0"
+   },
+   "say": "Meanwhile, Russian shelling in Zap-uh-rizh-ee-uh killed 4 people and wounded 65."
+  },
+  {
+   "id": "04-photo",
+   "text": "President Zelenskyy says Zaporizhzhia comes under such brutal Russian attacks every day.",
+   "src": "wsls.com",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-1.mp4",
+    "caption": "Zaporizhzhia residential areas hit",
+    "at": "Zaporizhzhia",
+    "see": "Zaporizhzhia Ukraine",
+    "credit": "FILE FOOTAGE: State Emergency Service of Ukraine, 2022, CC BY 4.0"
+   },
+   "say": "President Zelenskyy says Zap-uh-rizh-ee-uh comes under such brutal Russian attacks every day."
+  },
+  {
+   "id": "05-outro",
+   "text": "How will these escalating strikes impact upcoming holiday ceasefires? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How will these escalating strikes impact upcoming holiday ceasefires?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: European Space Agency, CC BY-SA 3.0 igo",
+   "page": "https://commons.wikimedia.org/wiki/File:Kerch_Strait_Bridge,_2018-04-14.jpg",
+   "title": "Kerch Strait Bridge, 2018-04-14.jpg",
+   "q": "Kerch Strait Bridge"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: Alexxx1979, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Kerch._Crimean_Bridge_P5030811_2350.jpg",
+   "title": "Kerch. Crimean Bridge P5030811 2350.jpg",
+   "q": "Crimean Bridge"
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: Sergey Ashmarin, CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Railroad_near_Kakhovka_Reservoir_-_Zaporizhzhia,_Ukraine_-_panoramio.jpg",
+   "title": "Railroad near Kakhovka Reservoir - Zaporizhzhia, Ukraine - panoramio.jpg",
+   "q": "Zaporizhzhia Ukraine"
+  },
+  {
+   "file": "img-3.jpg",
+   "credit": "File photo: European Space Agency, CC BY-SA 3.0 igo",
+   "page": "https://commons.wikimedia.org/wiki/File:Kerch_Strait_Bridge,_2018-03-05.jpg",
+   "title": "Kerch Strait Bridge, 2018-03-05.jpg",
+   "q": "Kerch Strait Bridge"
+  },
+  {
+   "file": "img-4.jpg",
+   "credit": "File photo: Zaporizhzhia Regional State Administration, CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Destructions_in_Zaporizhzhia_after_Russian_attack,_2025-01-08_(02).png",
+   "title": "Destructions in Zaporizhzhia after Russian attack, 2025-01-08 (02).png",
+   "q": "Zaporizhzhia destruction"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: State Emergency Service of Ukraine, 2022, CC BY 4.0",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Zaporizhzhia_after_Russian_shelling,_2022-10-11_(001).webm",
+   "title": "Zaporizhzhia after Russian shelling, 2022-10-11 (001).webm",
+   "q": "Zaporizhzhia Ukraine shelling",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: State Emergency Service of Ukraine, 2022, CC BY 4.0",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Zaporizhzhia_after_Russian_shelling,_2022-10-11_(001).webm",
+   "title": "Zaporizhzhia after Russian shelling, 2022-10-11 (001).webm",
+   "q": "Zaporizhzhia Ukraine shelling",
+   "seg": 1
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "FILE FOOTAGE: State Emergency Service of Ukraine, 2022, CC BY 4.0",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Zaporizhzhia_after_Russian_shelling,_2022-10-11_(001).webm",
+   "title": "Zaporizhzhia after Russian shelling, 2022-10-11 (001).webm",
+   "q": "Zaporizhzhia Ukraine shelling",
+   "seg": 2
+  },
+  {
+   "file": "clip-3.mp4",
+   "credit": "FILE FOOTAGE: Administration of the President of Russia, 2019, CC BY 4.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Train_Crimean_Bridge_2019.webm",
+   "title": "Train Crimean Bridge 2019.webm",
+   "q": "Crimean Bridge",
+   "seg": 0
+  },
+  {
+   "file": "clip-4.mp4",
+   "credit": "FILE FOOTAGE: Administration of the President of Russia, 2019, CC BY 4.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Train_Crimean_Bridge_2019.webm",
+   "title": "Train Crimean Bridge 2019.webm",
+   "q": "Crimean Bridge",
+   "seg": 1
+  },
+  {
+   "file": "clip-5.mp4",
+   "credit": "FILE FOOTAGE: Administration of the President of Russia, 2019, CC BY 4.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Train_Crimean_Bridge_2019.webm",
+   "title": "Train Crimean Bridge 2019.webm",
+   "q": "Crimean Bridge",
+   "seg": 2
+  },
+  {
+   "file": "clip-6.mp4",
+   "credit": "FILE FOOTAGE: Boril Gourinov, 2015, CC BY 3.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Black_sea_underwater_life_at_Sinemorets_coast.webm",
+   "title": "Black sea underwater life at Sinemorets coast.webm",
+   "q": "Black Sea",
+   "seg": 0
+  },
+  {
+   "file": "clip-7.mp4",
+   "credit": "FILE FOOTAGE: Boril Gourinov, 2015, CC BY 3.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Black_sea_underwater_life_at_Sinemorets_coast.webm",
+   "title": "Black sea underwater life at Sinemorets coast.webm",
+   "q": "Black Sea",
+   "seg": 1
+  }
+ ],
+ "pronunciation_hold": [
+  "Kerch"
+ ],
+ "speed": 1.03
+}
