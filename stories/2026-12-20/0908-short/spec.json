@@ -1,0 +1,160 @@
+{
+ "id": "0908-short",
+ "flavor": "news",
+ "format": "short",
+ "style": "journalism",
+ "tone": "serious",
+ "comp": "studio",
+ "voice": "af_heart",
+ "date": "Dec 20, 2026",
+ "region": "Israel",
+ "title": "Dozens Injured As Right Wing Protesters Clash With Police In Tel Aviv #shorts",
+ "story": "Dozens injured at Israel’s biggest protest yet against new government",
+ "sources": [
+  "timesofisrael.com: https://www.timesofisrael.com/tens-of-thousands-rally-against-government-in-tel-aviv-29-cops-hurt-over-20-protesters-arrested/",
+  "ft.com: https://www.ft.com/content/19c4617a-9541-4b41-8fb8-5fffbc22fd95?syn-25a6b1a6=1",
+  "the-star.co.ke: https://www.the-star.co.ke/news/world/2026-12-20-dozens-injured-as-israel-anti-government-protests-turn-violent",
+  "thedailystar.net: https://www.thedailystar.net/news/world/news/29-police-wounded-protests-against-new-israeli-govt-turns-violent-4365146",
+  "i24news.tv: https://www.i24news.tv/en/news/israel/politics/artc-at-least-45-arrested-and-dozens-of-police-officers-injured-during-right-wing-protests-in-tel-aviv-live-blog",
+  "rtl.lu: https://today.rtl.lu/news/world/israel-pm-vows-no-surrender-after-violent-anti-government-protests-1899038573"
+ ],
+ "image_queries": [
+  "Tel Aviv street",
+  "Ayalon Highway Tel Aviv"
+ ],
+ "footage_queries": [
+  "Tel Aviv protest",
+  "Israel police water cannon",
+  "Ayalon Highway Tel Aviv",
+  "Tel Aviv demonstration",
+  "Israel protest police",
+  "Kaplan junction Tel Aviv",
+  "Tel Aviv highway blocked",
+  "Israel right wing protest",
+  "Tel Aviv riot",
+  "Israel police clash"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "Dozens of people were injured in Tel Aviv during Israel's biggest protest yet against the new government.",
+   "src": "The Times of Israel",
+   "vis": {
+    "type": "headline",
+    "kicker": "TEL AVIV RIOT",
+    "big": "Dozens Injured | In Major Protest",
+    "sub": "Israel's biggest rally against the new government",
+    "subAt": "goverment",
+    "photo": "img-0.jpg",
+    "see": "Tel Aviv protest",
+    "credit": "File photo: Roi Boshi, CC BY-SA 3.0"
+   },
+   "say": "Dozens of people were injured in Tel uh-veev during Israel's biggest protest yet against the new government."
+  },
+  {
+   "id": "01-photo",
+   "text": "Police say right wing activists threw stones and fireworks at officers, lit fires, and blocked traffic on the Ayalon Highway.",
+   "src": "The Times of Israel",
+   "vis": {
+    "type": "photo",
+    "photo": "img-1.jpg",
+    "caption": "Protesters block highway",
+    "see": "Ayalon Highway Tel Aviv",
+    "at": "Highway",
+    "credit": "File photo: Nizzan Cohen, CC BY 4.0"
+   },
+   "say": "Police say right wing activists threw stones and fireworks at officers, lit fires, and blocked traffic on the eye-uh-lon Highway."
+  },
+  {
+   "id": "02-photo",
+   "text": "Law enforcement responded by deploying water cannons, stun grenades, and tear gas before restoring order after six hours.",
+   "src": "Financial Times",
+   "vis": {
+    "type": "photo",
+    "photo": "img-2.jpg",
+    "caption": "Police deploy water cannons",
+    "see": "Israel police water cannon",
+    "at": "hours",
+    "credit": "File photo: Chenspec, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "03-number",
+   "text": "Police report that 43 officers were injured in the clashes, while 34 people in total were hospitalized.",
+   "src": "The Times of Israel",
+   "vis": {
+    "type": "number",
+    "title": "Casualties reported",
+    "items": [
+     {
+      "value": "43",
+      "label": "officers injured",
+      "at": "43"
+     },
+     {
+      "value": "34",
+      "label": "people hospitalized",
+      "at": "34"
+     }
+    ]
+   }
+  },
+  {
+   "id": "04-versus",
+   "text": "Opposition leader Benjamin Netanyahu called for ongoing demonstrations, while Public Security Minister Yair Golan condemned the violence.",
+   "src": "Financial Times",
+   "vis": {
+    "type": "versus",
+    "left": {
+     "label": "Netanyahu",
+     "value": "Fight everywhere",
+     "at": "Netanyahu"
+    },
+    "right": {
+     "label": "Golan",
+     "value": "Condemns violence",
+     "at": "Golan"
+    }
+   },
+   "say": "Opposition leader Benjamin net-uhn-yah-who called for ongoing demonstrations, while Public Security Minister Yair goh-lahn condemned the violence."
+  },
+  {
+   "id": "05-outro",
+   "text": "How can authorities balance the right to protest with public safety? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How can authorities balance protest rights and safety?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Roi Boshi, CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Protest_encampment_in_Lewinsky%27s_garden._South_Tel_Aviv._Sep._2011.jpg",
+   "title": "Protest encampment in Lewinsky's garden. South Tel Aviv. Sep. 2011.jpg",
+   "q": "Tel Aviv protest"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: Nizzan Cohen, CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Graffiti_in_Nahalat_Binyamin_street_Tel_Aviv.jpg",
+   "title": "Graffiti in Nahalat Binyamin street Tel Aviv.jpg",
+   "q": "Tel Aviv street"
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: Chenspec, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Ayalon_Highway_-_Tel_Aviv,_January_2025_05.jpg",
+   "title": "Ayalon Highway - Tel Aviv, January 2025 05.jpg",
+   "q": "Ayalon Highway Tel Aviv"
+  }
+ ],
+ "clips": [],
+ "pronunciation_hold": [
+  "Yair"
+ ],
+ "speed": 1.03
+}
