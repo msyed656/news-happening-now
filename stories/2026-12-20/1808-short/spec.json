@@ -1,0 +1,151 @@
+{
+ "id": "1808-short",
+ "flavor": "news",
+ "format": "short",
+ "style": "journalism",
+ "tone": "tragedy",
+ "comp": "studio",
+ "voice": "ms:en-US-BrianNeural",
+ "date": "Dec 20, 2026",
+ "region": "Beirut",
+ "title": "Two Dead After Hezbollah Rally Turns Violent in Beirut #shorts",
+ "story": "Hezbollah rallies near government HQ as Lebanon power struggle intensifies",
+ "sources": [
+  "wlrn.org: https://www.wlrn.org/npr-breaking-news/2026-12-20/hezbollah-supporters-stream-into-beirut-for-anti-government-protest",
+  "dailysabah.com: https://www.dailysabah.com/world/mid-east/2-killed-as-hezbollah-stages-massive-anti-govt-rally-in-beirut",
+  "newscord.org: https://newscord.org/watchdog/article/60010b83-2f0b-4f91-b6a6-ccb717e4caa1",
+  "hjnews.com: https://www.hjnews.com/news/national/hezbollah-supporters-stream-into-beirut-in-biggest-anti-government-protest-in-weeks/article_6d494498-ffdd-535f-8b5e-f61115f9caf9.html"
+ ],
+ "image_queries": [
+  "Grand Serail Beirut",
+  "Martyrs Square Beirut"
+ ],
+ "footage_queries": [
+  "Beirut downtown streets",
+  "Grand Serail government headquarters",
+  "Martyrs Square Beirut",
+  "Lebanese army soldiers",
+  "Beirut central district",
+  "Riad al-Solh Square Beirut",
+  "Lebanon capital streets",
+  "Beirut government buildings",
+  "Lebanese flag Beirut",
+  "Beirut urban area"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "Thousands of Hezbollah supporters marched in Beirut before gunfire left two people dead.",
+   "src": "dailysabah.com; wlrn.org",
+   "vis": {
+    "type": "headline",
+    "kicker": "BEIRUT TRAGEDY",
+    "big": "Thousands Rally | Two Dead",
+    "sub": "Gunfire breaks out",
+    "subAt": "gunfire",
+    "photo": "img-0.jpg",
+    "see": "Grand Serail Beirut",
+    "credit": "File photo: Pjposullivan1, CC BY-SA 2.0"
+   }
+  },
+  {
+   "id": "01-photo",
+   "text": "Protesters gathered near the Grand Serail government headquarters in central Beirut.",
+   "src": "newscord.org; hjnews.com",
+   "vis": {
+    "type": "photo",
+    "photo": "img-1.jpg",
+    "caption": "Grand Serail headquarters",
+    "at": "Grand",
+    "see": "Grand Serail Beirut",
+    "credit": "File photo: Raini Svensson, Public domain"
+   },
+   "say": "Protesters gathered near the Grand suh-RAHL government headquarters in central Beirut."
+  },
+  {
+   "id": "02-headline",
+   "text": "According to Daily Sabah and Reuters, the shooting happened in a Sunni-majority district as demonstrators were leaving.",
+   "src": "dailysabah.com; wlrn.org",
+   "vis": {
+    "type": "headline",
+    "kicker": "INVESTIGATION",
+    "big": "Shooting Leaves | Five Injured",
+    "sub": "Trigger unclear",
+    "subAt": "unclear",
+    "photo": "img-2.jpg",
+    "see": "Beirut downtown streets",
+    "credit": "File photo: Middle East Minorities, CC BY 4.0"
+   }
+  },
+  {
+   "id": "03-quote",
+   "text": "Prime Minister Nawaf Salam warned that anyone responsible will face the harshest punishment.",
+   "src": "dailysabah.com",
+   "vis": {
+    "type": "quote",
+    "quote": "the harshest punishment",
+    "who": "Prime Minister Nawaf Salam",
+    "at": "harshest"
+   },
+   "say": "Prime Minister nuh-WAHF suh-LAHM warned that anyone responsible will face the harshest punishment."
+  },
+  {
+   "id": "04-headline",
+   "text": "The Lebanese army quickly secured the area and arrested the shooter.",
+   "src": "newscord.org",
+   "vis": {
+    "type": "headline",
+    "kicker": "ARREST MADE",
+    "big": "Army Secures | The Area",
+    "sub": "Shooter arrested",
+    "subAt": "arrested",
+    "photo": "img-0.jpg",
+    "see": "Lebanese army soldiers",
+    "credit": "File photo: Pjposullivan1, CC BY-SA 2.0"
+   }
+  },
+  {
+   "id": "05-outro",
+   "text": "How can authorities prevent political rallies from turning deadly? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How can authorities prevent rallies from turning deadly?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Pjposullivan1, CC BY-SA 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Grand_Serail,_Government_Palace,_Beirut.jpg",
+   "title": "Grand Serail, Government Palace, Beirut.jpg",
+   "q": "Grand Serail Beirut"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: Raini Svensson, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Grand_Serail_-_Beirut_(night_with_fountain).jpg",
+   "title": "Grand Serail - Beirut (night with fountain).jpg",
+   "q": "Grand Serail Beirut"
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: Middle East Minorities, CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Grand_Serail,_Beirut,_2018.jpg",
+   "title": "Grand Serail, Beirut, 2018.jpg",
+   "q": "Grand Serail Beirut"
+  }
+ ],
+ "clips": [],
+ "pronunciation_hold": [
+  "Hezbollah",
+  "Sabah"
+ ],
+ "ms_voice": "en-US-BrianNeural",
+ "ms_rate": "+12%",
+ "ms_pitch": "+5Hz",
+ "ms_volume": "+8%",
+ "ms_punch": "soft"
+}
