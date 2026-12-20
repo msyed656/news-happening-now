@@ -1,0 +1,230 @@
+{
+ "id": "0308-short",
+ "flavor": "news",
+ "format": "short",
+ "style": "journalism",
+ "tone": "conflict",
+ "comp": "studio",
+ "voice": "ms:en-US-BrianNeural",
+ "date": "Dec 20, 2026",
+ "region": "Middle East",
+ "title": "Iran Widens Maritime War Beyond Strait of Hormuz to Fujairah #shorts",
+ "story": "Iran widens maritime war beyond Strait of Hormuz, targeting ships at anchor",
+ "sources": [
+  "investing.com: https://au.investing.com/news/economy-news/iran-war-threatens-gulf-shipping-as-tehran-tightens-hormuz-restrictions-4830755",
+  "clashreport.com: https://clashreport.com/world/articles/iran-widens-attacks-beyond-strait-of-hormuz-to-target-ship-to-ship-oil-transfers-n6poacpqrf",
+  "indiatimes.com: https://timesofindia.indiatimes.com/world/middle-east/iran-expands-attacks-beyond-hormuz-gulf-oil-lifeline-under-threat-report/articleshow/136696384.cms",
+  "newsbytesapp.com: https://www.newsbytesapp.com/news/world/iran-escalates-ship-attacks-beyond-the-strait-of-hormuz/tldr",
+  "hindustantimes.com: https://www.hindustantimes.com/world-news/iran-expands-attacks-across-persian-gulf-hits-14-vessels-since-december-13-report-101797700651288.html",
+  "cnn.com: https://www.cnn.com/2026/12/19/business/iran-widens-attacks-threatening-oil-supplies-prices"
+ ],
+ "image_queries": [
+  "Gulf of Oman",
+  "Port of Fujairah"
+ ],
+ "footage_queries": [
+  "Gulf of Oman tanker",
+  "Port of Fujairah oil",
+  "Strait of Hormuz shipping",
+  "US Navy warship",
+  "oil tanker at anchor",
+  "commercial shipping Oman",
+  "Iran IRGC Navy boat",
+  "Fujairah oil terminal",
+  "crude oil tanker",
+  "Middle East oil port"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "Iran has widened its maritime war beyond the Strait of Hormuz by targeting commercial ships at anchor in the Gulf of Oman.",
+   "src": "cnn.com; clashreport.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "MARITIME ATTACKS",
+    "big": "Iran Widens | War Beyond | Hormuz",
+    "sub": "Attacks target ships at anchor",
+    "subAt": "anchors",
+    "photo": "clip-1.mp4",
+    "see": "Gulf of Oman",
+    "credit": "Footage: U.S. Central Command Public Affairs, 2026, Public domain (US government, DVIDS)"
+   }
+  },
+  {
+   "id": "01-number",
+   "text": "Hindustan Times and NewsBytes highlight an intensification across a 500-mile stretch of waterways, where fourteen vessels were recently targeted.",
+   "src": "hindustantimes.com; newsbytesapp.com",
+   "vis": {
+    "type": "number",
+    "title": "Vessels Targeted",
+    "items": [
+     {
+      "value": "14",
+      "label": "ships targeted",
+      "at": "fourteen"
+     }
+    ],
+    "bg": "clip-2.mp4",
+    "credit": "FILE FOOTAGE: U.S. Naval Forces Central Command / U.S. 5th Fleet, 2022, Public domain (US government, DVIDS)"
+   }
+  },
+  {
+   "id": "02-number",
+   "text": "Data shows regional crude oil flows through Hormuz dropped in December, while twenty percent of shuttle tankers have been struck at least once.",
+   "src": "cnn.com; hindustantimes.com",
+   "vis": {
+    "type": "number",
+    "title": "Impact on Tankers",
+    "items": [
+     {
+      "value": "20%",
+      "label": "tankers struck",
+      "at": "twenty"
+     }
+    ],
+    "bg": "clip-4.mp4",
+    "credit": "FILE FOOTAGE: U.S. Central Command Public Affairs, 2026, Public domain (US government, DVIDS)"
+   }
+  },
+  {
+   "id": "03-quote",
+   "text": "Officials say this marks an expansion of the geographical footprint of Iranian aggression.",
+   "src": "cnn.com; indiatimes.com",
+   "vis": {
+    "type": "headline",
+    "big": "Dimitris Maniatis, Marisks CEO",
+    "sub": "",
+    "photo": "clip-3.mp4",
+    "see": "Dimitris Maniatis",
+    "credit": "Footage: U.S. Central Command Public Affairs, 2026, Public domain (US government, DVIDS)"
+   }
+  },
+  {
+   "id": "04-photo",
+   "text": "The IRGC Navy has publicly declared that vessels conducting unauthorized ship-to-ship transfers will face strict intelligence monitoring.",
+   "src": "investing.com; clashreport.com",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-0.mp4",
+    "caption": "IRGC Navy issues warning",
+    "at": "declared",
+    "see": "Port of Fujairah",
+    "credit": "FILE FOOTAGE: [null Courtesy], Take, Public domain"
+   }
+  },
+  {
+   "id": "05-list",
+   "text": "Ship operators and energy firms are now evaluating severe risks, while insurers recalculate additional premiums.",
+   "src": "cnn.com; hindustantimes.com",
+   "vis": {
+    "type": "list",
+    "title": "Next Steps",
+    "items": [
+     {
+      "label": "Evaluating risks",
+      "at": "evaluating"
+     },
+     {
+      "label": "Recalculating premiums",
+      "at": "recalculate"
+     }
+    ],
+    "bg": "clip-5.mp4",
+    "credit": "FILE FOOTAGE: Petty Officer 2nd Class Jaleh Shahbazi, Take, Public domain"
+   }
+  },
+  {
+   "id": "06-outro",
+   "text": "How will shipping companies adapt to these outer anchorage attacks? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How will shipping companies adapt to these attacks?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Ginevrajocosa88, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Shipping_vessel_anchored_at_Fujairah_Port_in_UAE.jpg",
+   "title": "Shipping vessel anchored at Fujairah Port in UAE.jpg",
+   "q": "Port of Fujairah"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: Jpbowen, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Fujairah_City_view_north_towards_Fujairah_Port.jpg",
+   "title": "Fujairah City view north towards Fujairah Port.jpg",
+   "q": "Port of Fujairah"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: [null Courtesy], Take, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:M-T_Kylo_Sinking_in_the_Gulf_of_Oman_(1021961).webm",
+   "title": "M-T Kylo Sinking in the Gulf of Oman (1021961).webm",
+   "q": "Gulf of Oman",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "Footage: U.S. Central Command Public Affairs, 2026, Public domain (US government, DVIDS)",
+   "old": false,
+   "rel": true,
+   "page": "https://www.dvidshub.net/video/1031919/us-disables-commercial-tanker-attempting-violate-blockade-against-iran",
+   "title": "U.S. Disables Commercial Tanker Attempting to Violate Blockade Against Iran",
+   "q": "Gulf of Oman tanker",
+   "seg": 0
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "FILE FOOTAGE: U.S. Naval Forces Central Command / U.S. 5th Fleet, 2022, Public domain (US government, DVIDS)",
+   "old": true,
+   "rel": true,
+   "page": "https://www.dvidshub.net/video/847800/unsafe-unprofessional-action-irgcn-vessels-toward-us-naval-forces-arabian-gulf",
+   "title": "Unsafe, Unprofessional Action by IRGCN Vessels toward U.S. Naval Forces in Arabian Gulf",
+   "q": "Strait of Hormuz shipping",
+   "seg": 0
+  },
+  {
+   "file": "clip-3.mp4",
+   "credit": "Footage: U.S. Central Command Public Affairs, 2026, Public domain (US government, DVIDS)",
+   "old": false,
+   "rel": true,
+   "page": "https://www.dvidshub.net/video/1029004/us-forces-disable-cargo-vessel-attempting-violate-naval-blockade",
+   "title": "U.S. Forces Disable Cargo Vessel Attempting to Violate Naval Blockade",
+   "q": "commercial shipping Oman",
+   "seg": 0
+  },
+  {
+   "file": "clip-4.mp4",
+   "credit": "FILE FOOTAGE: U.S. Central Command Public Affairs, 2026, Public domain (US government, DVIDS)",
+   "old": true,
+   "rel": true,
+   "page": "https://www.dvidshub.net/video/1022155/us-destroys-5-irgc-tankers-after-iran-targets-another-american-warship",
+   "title": "U.S. Destroys 5 IRGC Tankers After Iran Targets Another American Warship",
+   "q": "crude oil tanker",
+   "seg": 0
+  },
+  {
+   "file": "clip-5.mp4",
+   "credit": "FILE FOOTAGE: Petty Officer 2nd Class Jaleh Shahbazi, Take, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:CENTCOM_executes_a_blockade_in_the_Gulf_of_Oman_(1002794).webm",
+   "title": "CENTCOM executes a blockade in the Gulf of Oman (1002794).webm",
+   "q": "Gulf of Oman",
+   "seg": 0
+  }
+ ],
+ "ms_voice": "en-US-BrianNeural",
+ "ms_rate": "+12%",
+ "ms_pitch": "+5Hz",
+ "ms_volume": "+8%",
+ "ms_punch": "soft"
+}
