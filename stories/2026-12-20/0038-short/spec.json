@@ -1,0 +1,271 @@
+{
+ "id": "0038-short",
+ "flavor": "mystery",
+ "format": "short",
+ "style": "collage",
+ "tone": "science",
+ "comp": "studio",
+ "voice": "af_heart",
+ "date": "Dec 20, 2026",
+ "region": "Puerto Rico",
+ "title": "Famous 1977 Wow! Signal Solved As Quantum Space Flare #shorts",
+ "story": "The Mysterious Wow! Signal May Have Been a Rare Quantum Phenomenon in Space",
+ "sources": [
+  "sciencealert.com: https://www.sciencealert.com/the-mysterious-wow-signal-may-have-been-a-rare-quantum-phenomenon-in-space",
+  "aroundprague.cz: https://aroundprague.cz/en/news/science/a-hydrogen-cloud-and-a-dead-star-may-explain-the-1977-wow-signal",
+  "seti.org: https://www.seti.org/news/the-wow-signal-a-lingering-mystery-or-a-natural-phenomenon/",
+  "mlq.ai: https://mlq.ai/news/1977-wow-signal-may-have-been-a-rare-quantum-superradiance-flare-in-space/"
+ ],
+ "image_queries": [
+  "Big Ear radio telescope",
+  "Arecibo telescope"
+ ],
+ "footage_queries": [
+  "Big Ear radio telescope",
+  "Arecibo Observatory",
+  "neutron star space",
+  "hydrogen cloud space",
+  "radio waves space"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "Nearly 50 years ago, astronomer Jerry Ehman detected a powerful flash of radio waves that left researchers puzzled.",
+   "src": "ScienceAlert, Around Prague",
+   "vis": {
+    "type": "headline",
+    "kicker": "WOW! SIGNAL",
+    "big": "Mystery Solved | After Decades",
+    "sub": "Spanning nearly 50 years",
+    "subAt": "50",
+    "photo": "img-0.jpg",
+    "see": "Big Ear radio telescope",
+    "credit": "File photo: Tedder, CC BY-SA 4.0"
+   },
+   "say": "Nearly 50 years ago, astronomer Jerry Eeman detected a powerful flash of radio waves that left researchers puzzled."
+  },
+  {
+   "id": "01-number",
+   "text": "The signal lasted 72 seconds and was localized near the 1,420 MHz hydrogen line frequency.",
+   "src": "ScienceAlert, Around Prague",
+   "vis": {
+    "type": "number",
+    "title": "Signal Details",
+    "items": [
+     {
+      "value": "72 seconds",
+      "label": "Total duration",
+      "at": "72"
+     },
+     {
+      "value": "1,420 MHz",
+      "label": "Hydrogen line frequency",
+      "at": "1,420"
+     }
+    ],
+    "bg": "clip-6.mp4",
+    "credit": "FILE FOOTAGE: ESO/L. Calçada, 2016, CC BY 4.0"
+   }
+  },
+  {
+   "id": "02-headline",
+   "text": "A new study in The Astrophysical Journal proposes the event was a rare quantum phenomenon called a HISS event.",
+   "src": "ScienceAlert, Around Prague",
+   "vis": {
+    "type": "headline",
+    "kicker": "NEW STUDY",
+    "big": "Quantum Flare | Not Aliens",
+    "sub": "Published in The Astrophysical Journal",
+    "subAt": "Quantum",
+    "photo": "clip-6.mp4",
+    "see": "neutron star space",
+    "credit": "FILE FOOTAGE: ESO/L. Calçada, 2016, CC BY 4.0"
+   }
+  },
+  {
+   "id": "03-headline",
+   "text": "Led by astrobiologist Abel Méndez, researchers found four similar fainter records in archived Arecibo telescope data.",
+   "src": "ScienceAlert, Around Prague",
+   "vis": {
+    "type": "headline",
+    "kicker": "NEW DATA",
+    "big": "Archived Records | Show Similar",
+    "sub": "Led by Abel Méndez",
+    "subAt": "Arecibo",
+    "photo": "clip-7.mp4",
+    "see": "Arecibo Observatory",
+    "credit": "FILE FOOTAGE: ESO/L. Calçada, 2016, CC BY 4.0"
+   }
+  },
+  {
+   "id": "04-quote",
+   "text": "Abel Méndez explained that their latest observations between February and May 2020 revealed similar narrowband signals near the hydrogen line.",
+   "src": "ScienceAlert",
+   "vis": {
+    "type": "quote",
+    "quote": "Our latest observations, made between February and May 2020, have revealed similar narrowband signals near the hydrogen line.",
+    "who": "Abel Méndez, astrobiologist",
+    "at": "explained",
+    "bg": "clip-7.mp4",
+    "credit": "FILE FOOTAGE: ESO/L. Calçada, 2016, CC BY 4.0"
+   }
+  },
+  {
+   "id": "05-headline",
+   "text": "While documented, Around Prague notes this explanation remains a hypothesis rather than a proven answer since the exact event has never been re-observed.",
+   "src": "Around Prague, ScienceAlert",
+   "vis": {
+    "type": "headline",
+    "kicker": "NOT CONFIRMED",
+    "big": "Hypothesis Only | Needs More Proof",
+    "sub": "Never re-observed",
+    "subAt": "hypothesis",
+    "photo": "img-0.jpg",
+    "see": "radio waves space",
+    "credit": "File photo: Tedder, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "06-outro",
+   "text": "Will astronomers ever confirm the true origin of cosmic transient signals? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "Will astronomers ever confirm cosmic transient signals?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Tedder, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Arecibo_Telescope,_December_2021.jpg",
+   "title": "Arecibo Telescope, December 2021.jpg",
+   "q": "Arecibo telescope"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: U.S. National Science Foundation facility, 2020, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Footage-of-Arecibo-Observatory-collapse.webm",
+   "title": "Footage-of-Arecibo-Observatory-collapse.webm",
+   "q": "Arecibo Observatory",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: U.S. National Science Foundation facility, 2020, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Footage-of-Arecibo-Observatory-collapse.webm",
+   "title": "Footage-of-Arecibo-Observatory-collapse.webm",
+   "q": "Arecibo Observatory",
+   "seg": 1
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "FILE FOOTAGE: U.S. National Science Foundation facility, 2020, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Footage-of-Arecibo-Observatory-collapse.webm",
+   "title": "Footage-of-Arecibo-Observatory-collapse.webm",
+   "q": "Arecibo Observatory",
+   "seg": 2
+  },
+  {
+   "file": "clip-3.mp4",
+   "credit": "FILE FOOTAGE: National Science Foundation, 2020, CC BY 3.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Footage_of_Collapse_Arecibo_Observatory.webm",
+   "title": "Footage of Collapse Arecibo Observatory.webm",
+   "q": "Arecibo Observatory",
+   "seg": 0
+  },
+  {
+   "file": "clip-4.mp4",
+   "credit": "FILE FOOTAGE: National Science Foundation, 2020, CC BY 3.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Footage_of_Collapse_Arecibo_Observatory.webm",
+   "title": "Footage of Collapse Arecibo Observatory.webm",
+   "q": "Arecibo Observatory",
+   "seg": 1
+  },
+  {
+   "file": "clip-5.mp4",
+   "credit": "FILE FOOTAGE: National Science Foundation, 2020, CC BY 3.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Footage_of_Collapse_Arecibo_Observatory.webm",
+   "title": "Footage of Collapse Arecibo Observatory.webm",
+   "q": "Arecibo Observatory",
+   "seg": 2
+  },
+  {
+   "file": "clip-6.mp4",
+   "credit": "FILE FOOTAGE: ESO/L. Calçada, 2016, CC BY 4.0",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:The_polarisation_of_light_emitted_by_a_neutron_star_(video).webm",
+   "title": "The polarisation of light emitted by a neutron star (video).webm",
+   "q": "neutron star space",
+   "seg": 0
+  },
+  {
+   "file": "clip-7.mp4",
+   "credit": "FILE FOOTAGE: ESO/L. Calçada, 2016, CC BY 4.0",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:The_polarisation_of_light_emitted_by_a_neutron_star_(video).webm",
+   "title": "The polarisation of light emitted by a neutron star (video).webm",
+   "q": "neutron star space",
+   "seg": 1
+  },
+  {
+   "file": "clip-8.mp4",
+   "credit": "FILE FOOTAGE: NASA's Scientific Visualization Studio - NASA, 26 J, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Space_Weather_Effects_Animations_(SVS14956_RadioSignals_4K_ProRes).webm",
+   "title": "Space Weather Effects Animations (SVS14956 RadioSignals 4K ProRes).webm",
+   "q": "radio waves space",
+   "seg": 0
+  },
+  {
+   "file": "clip-9.mp4",
+   "credit": "FILE FOOTAGE: Courtesy of the Arecibo Observatory, a U.S. National Science, Take, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Collapse_of_Arecibo_Radio_Telescope_01.webm",
+   "title": "Collapse of Arecibo Radio Telescope 01.webm",
+   "q": "Arecibo telescope",
+   "seg": 0
+  },
+  {
+   "file": "clip-10.mp4",
+   "credit": "FILE FOOTAGE: Courtesy of the Arecibo Observatory, a U.S. National Science, Take, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Collapse_of_Arecibo_Radio_Telescope_01.webm",
+   "title": "Collapse of Arecibo Radio Telescope 01.webm",
+   "q": "Arecibo telescope",
+   "seg": 1
+  },
+  {
+   "file": "clip-11.mp4",
+   "credit": "FILE FOOTAGE: Courtesy of the Arecibo Observatory, a U.S. National Science, Take, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Collapse_of_Arecibo_Radio_Telescope_01.webm",
+   "title": "Collapse of Arecibo Radio Telescope 01.webm",
+   "q": "Arecibo telescope",
+   "seg": 2
+  }
+ ],
+ "speed": 1.03
+}
