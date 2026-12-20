@@ -1,0 +1,163 @@
+{
+ "id": "1438-short",
+ "flavor": "care",
+ "format": "short",
+ "style": "journalism",
+ "tone": "conflict",
+ "comp": "studio",
+ "voice": "ms:en-US-BrianNeural",
+ "date": "Dec 20, 2026",
+ "region": "Washington D.C.",
+ "title": "US Congress Fails to Pass Defense Bill for First Time in 65 Years #shorts",
+ "story": "Defense bill fails to advance despite a six-decade streak of passage in Congress",
+ "sources": [
+  "wusa9.com: https://www.wusa9.com/article/news/nation-world/senate-fails-to-pass-defense-bill-congress/507-0aa12bf9-a2d0-4f09-a387-65a7df8c255d",
+  "clashreport.com: https://clashreport.com/defense/articles/pentagon-policy-bill-collapses-in-house-threatening-65-year-ndaa-streak-nwpn1krf58c",
+  "defence24.com: https://defence24.com/defence-policy/for-the-first-time-in-65-years-congress-has-failed-to-pass-a-bill-crucial-to-the-pentagon"
+ ],
+ "image_queries": [
+  "United States Capitol",
+  "US Senate chamber"
+ ],
+ "footage_queries": [
+  "US Capitol building",
+  "US Senate chamber",
+  "US House of Representatives chamber",
+  "Mike Johnson press conference",
+  "Washington DC Capitol Hill"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "For the first time in 65 years, the annual U.S. defense policy bill has failed to advance in Congress.",
+   "src": "wusa9.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "DEFENSE BILL FAILS",
+    "big": "65-Year Streak | Ends in Congress",
+    "sub": "Senate and House gridlock",
+    "subAt": "Congress",
+    "photo": "img-0.jpg",
+    "see": "United States Capitol",
+    "credit": "File photo: United_States_Capitol_-_west_front.jpg: Architect of the Cap, Public domain"
+   }
+  },
+  {
+   "id": "01-number",
+   "text": "Early Sunday morning, the Senate failed to reach the required 60-vote threshold, tallying 56 to 42.",
+   "src": "wusa9.com, clashreport.com",
+   "vis": {
+    "type": "photo",
+    "photo": "img-0.jpg",
+    "caption": "Senate Vote Tally",
+    "credit": "File photo: United_States_Capitol_-_west_front.jpg: Architect of the Cap, Public domain"
+   }
+  },
+  {
+   "id": "02-number",
+   "text": "Days prior, the Republican-led House also blocked its version after four GOP lawmakers defected.",
+   "src": "wusa9.com, defence24.com",
+   "vis": {
+    "type": "photo",
+    "photo": "img-0.jpg",
+    "caption": "House Vote Tally",
+    "credit": "File photo: United_States_Capitol_-_west_front.jpg: Architect of the Cap, Public domain"
+   }
+  },
+  {
+   "id": "03-photo",
+   "text": "Reports say the package stalled over partisan opposition regarding military action against Iran and leadership transitions.",
+   "src": "wusa9.com",
+   "vis": {
+    "type": "photo",
+    "photo": "img-0.jpg",
+    "caption": "Capitol Hill Gridlock",
+    "see": "US Senate chamber",
+    "at": "stalled",
+    "credit": "File photo: United_States_Capitol_-_west_front.jpg: Architect of the Cap, Public domain"
+   }
+  },
+  {
+   "id": "04-quote",
+   "text": "House Speaker Mike Johnson says Democrats are to blame for the historic breakdown.",
+   "src": "wusa9.com",
+   "vis": {
+    "type": "quote",
+    "quote": "Thanks to the Democrats, there is a good chance that for the first time in 65 years, the bill will not be passed.",
+    "who": "Mike Johnson, House Speaker",
+    "at": "Johnson"
+   }
+  },
+  {
+   "id": "05-headline",
+   "text": "Democrats now plan to take up the defense package next year when they take charge of majorities.",
+   "src": "wusa9.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "WHAT NEXT",
+    "big": "Package Delayed | Until Next Year",
+    "sub": "New majorities take charge",
+    "subAt": "year",
+    "photo": "img-0.jpg",
+    "see": "Mike Johnson",
+    "credit": "File photo: United_States_Capitol_-_west_front.jpg: Architect of the Cap, Public domain"
+   }
+  },
+  {
+   "id": "06-outro",
+   "text": "How will this delay impact military pay and troop levels? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How will this delay impact military pay?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: United_States_Capitol_-_west_front.jpg: Architect of the Cap, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:United_States_Capitol_west_front_edit2.jpg",
+   "title": "United States Capitol west front edit2.jpg",
+   "q": "United States Capitol"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: U.S. House of Representatives, 2025, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Thomas_Massie_on_Epstein_Files_Transparency_Act,_U.S._House_of_Representatives,_November_18,_2025.ogg",
+   "title": "Thomas Massie on Epstein Files Transparency Act, U.S. House of Representatives, November 18, 2025.ogg",
+   "q": "US House of Representatives chamber",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: U.S. House of Representatives, 2025, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Thomas_Massie_on_Epstein_Files_Transparency_Act,_U.S._House_of_Representatives,_November_18,_2025.ogg",
+   "title": "Thomas Massie on Epstein Files Transparency Act, U.S. House of Representatives, November 18, 2025.ogg",
+   "q": "US House of Representatives chamber",
+   "seg": 1
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "FILE FOOTAGE: U.S. House of Representatives, 2025, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Thomas_Massie_on_Epstein_Files_Transparency_Act,_U.S._House_of_Representatives,_November_18,_2025.ogg",
+   "title": "Thomas Massie on Epstein Files Transparency Act, U.S. House of Representatives, November 18, 2025.ogg",
+   "q": "US House of Representatives chamber",
+   "seg": 2
+  }
+ ],
+ "ms_voice": "en-US-BrianNeural",
+ "ms_rate": "+12%",
+ "ms_pitch": "+5Hz",
+ "ms_volume": "+8%",
+ "ms_punch": "soft"
+}
