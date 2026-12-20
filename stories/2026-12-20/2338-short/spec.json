@@ -1,0 +1,237 @@
+{
+ "id": "2338-short",
+ "flavor": "care",
+ "format": "short",
+ "style": "journalism",
+ "tone": "tragedy",
+ "comp": "studio",
+ "voice": "ms:en-US-BrianNeural",
+ "date": "Dec 20, 2026",
+ "region": "New York",
+ "title": "Luigi Mangione Sentenced to Over 35 Years in Prison #shorts",
+ "story": "Inside the Hunt for Luigi Mangione",
+ "sources": [
+  "pbs.org: https://www.pbs.org/newshour/nation/luigi-mangione-sentenced-to-more-than-35-years-in-prison-in-killing-of-unitedhealthcare-ceo",
+  "cbsnews.com: https://www.cbsnews.com/newyork/live-updates/luigi-mangione-awaiting-federal-sentencing-inside-nyc-courtroom/",
+  "justice.gov: https://www.justice.gov/usao-sdny/pr/luigi-mangione-pleads-guilty-connection-his-murder-united-healthcare-ceo-brian",
+  "primevideo.com: https://www.primevideo.com/detail/0P69BU08FKN563E3XQIPCPGE0P"
+ ],
+ "image_queries": [
+  "Luigi Mangione",
+  "New York federal court"
+ ],
+ "footage_queries": [
+  "New York federal court",
+  "Manhattan courthouse",
+  "Luigi Mangione arrest",
+  "Altoona Pennsylvania police",
+  "UnitedHealthcare headquarters",
+  "New York street",
+  "Manhattan street",
+  "courtroom judge",
+  "federal prison",
+  "press conference"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "Luigi Mangione was sentenced in federal court to more than 35 years in prison for the killing of UnitedHealthcare CEO Brian Thompson.",
+   "src": "Associated Press, PBS",
+   "vis": {
+    "type": "headline",
+    "kicker": "COURT UPDATE",
+    "big": "35+ Years | In Prison",
+    "sub": "Sentencing handed down",
+    "subAt": "prison",
+    "photo": "clip-4.mp4",
+    "see": "New York federal court",
+    "credit": "Footage: Atlanta News First, 2026, Public domain"
+   },
+   "say": "Luigi man-gee-oh-nee was sentenced in federal court to more than 35 years in prison for the killing of UnitedHealthcare CEO Brian Thompson."
+  },
+  {
+   "id": "01-number",
+   "text": "The Associated Press and PBS report that the twenty eight year old pleaded guilty in August to federal stalking charges resulting in death.",
+   "src": "Associated Press, PBS, Department of Justice",
+   "vis": {
+    "type": "number",
+    "title": "Defendant Age",
+    "items": [
+     {
+      "value": "28",
+      "label": "years old",
+      "at": "old"
+     }
+    ],
+    "bg": "clip-4.mp4",
+    "credit": "Footage: Atlanta News First, 2026, Public domain"
+   }
+  },
+  {
+   "id": "02-headline",
+   "text": "Officials say the December two thousand twenty four crime took place outside a Manhattan hotel during an investor conference.",
+   "src": "Associated Press, PBS, Wikipedia",
+   "vis": {
+    "type": "headline",
+    "kicker": "THE CRIME",
+    "big": "Manhattan Hotel | Shooting",
+    "sub": "Investor conference attack",
+    "subAt": "hotel",
+    "photo": "clip-5.mp4",
+    "see": "Manhattan hotel",
+    "credit": "Footage: Atlanta News First, 2026, Public domain"
+   }
+  },
+  {
+   "id": "03-quote",
+   "text": "U.S. District Judge Margaret Garnett called the crime an unfathomable act of deep moral evil during Friday proceedings.",
+   "src": "Associated Press, PBS",
+   "vis": {
+    "type": "quote",
+    "quote": "an unfathomable act of deep moral evil",
+    "who": "Judge Margaret Garnett",
+    "at": "evil",
+    "bg": "clip-6.mp4",
+    "credit": "Footage: Atlanta News First, 2026, Public domain"
+   }
+  },
+  {
+   "id": "04-quote",
+   "text": "Victim Paulette Thompson said the killer did not murder a symbol, he murdered Brian.",
+   "src": "Associated Press, PBS",
+   "vis": {
+    "type": "quote",
+    "quote": "The killer did not murder a symbol. He murdered Brian.",
+    "who": "Paulette Thompson",
+    "at": "Brian",
+    "bg": "clip-5.mp4",
+    "credit": "Footage: Atlanta News First, 2026, Public domain"
+   }
+  },
+  {
+   "id": "05-headline",
+   "text": "CBS News notes that ongoing state level proceedings remain part of his broader legal tracking.",
+   "src": "CBS News",
+   "vis": {
+    "type": "headline",
+    "kicker": "LEGAL STATUS",
+    "big": "State Charges | Remain Pending",
+    "sub": "Broader tracking",
+    "subAt": "Pending",
+    "photo": "clip-6.mp4",
+    "see": "New York courthouse",
+    "credit": "Footage: Atlanta News First, 2026, Public domain"
+   }
+  },
+  {
+   "id": "06-outro",
+   "text": "How do we balance public anger and the rule of law? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How do we balance public anger and the rule of law?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Jeffrey Beall, CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Manhattan_Hotel.JPG",
+   "title": "Manhattan Hotel.JPG",
+   "q": "Manhattan hotel"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: Deans Charbal, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Bronx_Borough_Courthouse,_2024-06-16,_Melrose,_South_Bronx,_New_York_01.jpg",
+   "title": "Bronx Borough Courthouse, 2024-06-16, Melrose, South Bronx, New York 01.jpg",
+   "q": "New York courthouse"
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: Quintin Soloviev, CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Luigi_Mangione_arrest_table_in_Altoona.jpg",
+   "title": "Luigi Mangione arrest table in Altoona.jpg",
+   "q": "Luigi Mangione"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: Andre Carrotflower, 2022, CC BY-SA 4.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Wet_%26_Wild_Main_Street,_Buffalo,_New_York_-_20220926.webm",
+   "title": "Wet & Wild Main Street, Buffalo, New York - 20220926.webm",
+   "q": "New York street",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: the Dronalist, 2021, CC BY 3.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Aerial_views_of_Lower_Manhattan_and_Tribeca_in_autumn_at_sunrise_including_56_Leonard,_AT%26T_building,_32_6th_Avenue_and_60_Hudson_Street,_New_York_City,_USA.webm",
+   "title": "Aerial views of Lower Manhattan and Tribeca in autumn at sunrise including 56 Leonard, AT&T building, 32 6th Avenue and 60 Hudson Street, New York City, USA.webm",
+   "q": "Manhattan street",
+   "seg": 0
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "FILE FOOTAGE: the Dronalist, 2021, CC BY 3.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Aerial_views_of_Lower_Manhattan_and_Tribeca_in_autumn_at_sunrise_including_56_Leonard,_AT%26T_building,_32_6th_Avenue_and_60_Hudson_Street,_New_York_City,_USA.webm",
+   "title": "Aerial views of Lower Manhattan and Tribeca in autumn at sunrise including 56 Leonard, AT&T building, 32 6th Avenue and 60 Hudson Street, New York City, USA.webm",
+   "q": "Manhattan street",
+   "seg": 1
+  },
+  {
+   "file": "clip-3.mp4",
+   "credit": "FILE FOOTAGE: the Dronalist, 2021, CC BY 3.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Aerial_views_of_Lower_Manhattan_and_Tribeca_in_autumn_at_sunrise_including_56_Leonard,_AT%26T_building,_32_6th_Avenue_and_60_Hudson_Street,_New_York_City,_USA.webm",
+   "title": "Aerial views of Lower Manhattan and Tribeca in autumn at sunrise including 56 Leonard, AT&T building, 32 6th Avenue and 60 Hudson Street, New York City, USA.webm",
+   "q": "Manhattan street",
+   "seg": 2
+  },
+  {
+   "file": "clip-4.mp4",
+   "credit": "Footage: Atlanta News First, 2026, Public domain",
+   "old": false,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Surveillance_Videos_Of_Luigi_Mangione_Shown_In_Court.webm",
+   "title": "Surveillance Videos Of Luigi Mangione Shown In Court.webm",
+   "q": "Luigi Mangione",
+   "seg": 0
+  },
+  {
+   "file": "clip-5.mp4",
+   "credit": "Footage: Atlanta News First, 2026, Public domain",
+   "old": false,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Surveillance_Videos_Of_Luigi_Mangione_Shown_In_Court.webm",
+   "title": "Surveillance Videos Of Luigi Mangione Shown In Court.webm",
+   "q": "Luigi Mangione",
+   "seg": 1
+  },
+  {
+   "file": "clip-6.mp4",
+   "credit": "Footage: Atlanta News First, 2026, Public domain",
+   "old": false,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Surveillance_Videos_Of_Luigi_Mangione_Shown_In_Court.webm",
+   "title": "Surveillance Videos Of Luigi Mangione Shown In Court.webm",
+   "q": "Luigi Mangione",
+   "seg": 2
+  }
+ ],
+ "ms_voice": "en-US-BrianNeural",
+ "ms_rate": "+12%",
+ "ms_pitch": "+5Hz",
+ "ms_volume": "+8%",
+ "ms_punch": "soft"
+}
