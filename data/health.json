@@ -1,17 +1,6 @@
 {
  "checks": [
   {
-   "at": "2026-12-13T03:40:10.555Z",
-   "ok": false,
-   "problems": [
-    {
-     "what": "Hourly Short is late",
-     "detail": "last one uploaded 1.5 h ago: https://youtube.com/shorts/aaPDOoSYMVU"
-    }
-   ],
-   "actions": []
-  },
-  {
    "at": "2026-12-13T04:11:12.231Z",
    "ok": true,
    "problems": [],
@@ -7526,7 +7515,13 @@
     }
    ],
    "actions": []
+  },
+  {
+   "at": "2026-12-20T11:46:16.248Z",
+   "ok": true,
+   "problems": [],
+   "actions": []
   }
  ],
- "status": "Run 50602771868 failed"
+ "status": "healthy"
 }
