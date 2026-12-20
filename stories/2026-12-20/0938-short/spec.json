@@ -1,0 +1,193 @@
+{
+ "id": "0938-short",
+ "flavor": "mystery",
+ "format": "short",
+ "style": "editorial",
+ "tone": "conflict",
+ "comp": "studio",
+ "voice": "af_heart",
+ "date": "Dec 20, 2026",
+ "region": "Romania",
+ "title": "Romania Confirms Russian Drones Hit Black Sea Ships #shorts",
+ "story": "Ukraine war briefing: Romania has ‘no doubt’ Russia is responsible for drone attacks in Black Sea",
+ "sources": [
+  "theguardian.com: https://www.theguardian.com/world/2026/dec/20/ukraine-war-briefing-romania-has-no-doubt-russia-is-responsible-for-drone-attacks-on-black-sea",
+  "whio.com: https://www.whio.com/news/romanian-president/UFAPIAAJHU3VZNTOBJMT3CJ4O4/",
+  "cbsnews.com: https://www.cbsnews.com/news/romania-russia-drone-ship-f16-interception-nato-war/"
+ ],
+ "image_queries": [
+  "Black Sea",
+  "Sulina port"
+ ],
+ "footage_queries": [
+  "Black Sea",
+  "Romanian flag",
+  "Sulina canal",
+  "Crimean Peninsula",
+  "F-16 fighter jet",
+  "cargo ship",
+  "Danube River",
+  "European Commission",
+  "Romanian coast",
+  "merchant vessel"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "Three commercial ships were hit by drone strikes in the Black Sea near Romania in two separate waves.",
+   "src": "The Guardian, Associated Press",
+   "vis": {
+    "type": "headline",
+    "kicker": "BLACK SEA ATTACKS",
+    "big": "Three Ships Hit | By Drones",
+    "sub": "Attacks near Romania",
+    "subAt": "Romania",
+    "photo": "img-0.jpg",
+    "see": "Black Sea",
+    "credit": "File photo: Norman Kuring / NASA, Public domain"
+   }
+  },
+  {
+   "id": "01-number",
+   "text": "An oil tanker caught fire and its Turkish captain went missing, triggering an active search and rescue operation.",
+   "src": "Associated Press",
+   "vis": {
+    "type": "number",
+    "title": "Missing person",
+    "items": [
+     {
+      "value": "1",
+      "label": "missing captain",
+      "at": "captain"
+     }
+    ],
+    "bg": "clip-3.mp4",
+    "credit": "FILE FOOTAGE: Natochannel, 2020, Public domain (US government, DVIDS)"
+   }
+  },
+  {
+   "id": "02-photo",
+   "text": "Romanian fighter jets also scrambled and shot down another drone that entered national airspace.",
+   "src": "Times Now, The Guardian",
+   "vis": {
+    "type": "photo",
+    "photo": "img-1.jpg",
+    "see": "General Dynamics F-16 Fighting Falcon",
+    "caption": "F-16 jets scrambled",
+    "at": "scrambled",
+    "credit": "File photo: Julian Herzog (Website), CC BY 4.0"
+   }
+  },
+  {
+   "id": "03-quote",
+   "text": "Romanian President Nicusor Dan stated that there is absolutely no doubt this is Russian aggression against commercial vessels.",
+   "src": "The Guardian, Associated Press",
+   "vis": {
+    "type": "quote",
+    "quote": "There is absolutely no doubt: this is Russian aggression against commercial vessels.",
+    "who": "Nicusor Dan, Romanian President",
+    "at": "aggression"
+   },
+   "say": "Romanian President Nee-cus-or Dan stated that there is absolutely no doubt this is Russian aggression against commercial vessels."
+  },
+  {
+   "id": "04-headline",
+   "text": "European Commission President Ursula von der Leyen said the strikes threaten freedom of navigation and European security.",
+   "src": "The Guardian",
+   "vis": {
+    "type": "headline",
+    "kicker": "EU RESPONSE",
+    "big": "Navigation | Threatened",
+    "sub": "Europe stands by Romania",
+    "subAt": "threaten",
+    "photo": "clip-3.mp4",
+    "see": "Ursula von der Leyen",
+    "credit": "FILE FOOTAGE: Natochannel, 2020, Public domain (US government, DVIDS)"
+   },
+   "say": "European Commission President Er-suh-luh von der Leyen said the strikes threaten freedom of navigation and European security."
+  },
+  {
+   "id": "05-outro",
+   "text": "What should Europe do now to secure Black Sea shipping routes? Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "What should Europe do to secure shipping?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Norman Kuring / NASA, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Turquoise_Swirls_in_the_Black_Sea.jpg",
+   "title": "Turquoise Swirls in the Black Sea.jpg",
+   "q": "Black Sea"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: Julian Herzog (Website), CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:RDAF_General_Dynamics_F-16AM_Fighting_Falcon_E-006_Royal_International_Air_Tattoo_2024_01.jpg",
+   "title": "RDAF General Dynamics F-16AM Fighting Falcon E-006 Royal International Air Tattoo 2024 01.jpg",
+   "q": "General Dynamics F-16 Fighting Falcon"
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: Jeff Schmaltz, MODIS Rapid Response Team, NASA/GSFC, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Black_Sea_Nasa_May_25_2004.jpg",
+   "title": "Black Sea Nasa May 25 2004.jpg",
+   "q": "Black Sea"
+  },
+  {
+   "file": "img-3.jpg",
+   "credit": "File photo: M. Bergue, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:M._Bergue,_1877._Sulina._%E2%80%94_Port_turc_sur_un_bras_du_Danube_%C3%A0_son_embouchure.jpg",
+   "title": "M. Bergue, 1877. Sulina. — Port turc sur un bras du Danube à son embouchure.jpg",
+   "q": "Sulina port"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: European Commission, 2020, CC BY 4.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Ursula_von_der_leyen_-_Next_Generation_EU_(27-05-2020).webm",
+   "title": "Ursula von der leyen - Next Generation EU (27-05-2020).webm",
+   "q": "Ursula von der Leyen",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: European Commission, 2020, CC BY 4.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Ursula_von_der_leyen_-_Next_Generation_EU_(27-05-2020).webm",
+   "title": "Ursula von der leyen - Next Generation EU (27-05-2020).webm",
+   "q": "Ursula von der Leyen",
+   "seg": 1
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "FILE FOOTAGE: European Commission, 2020, CC BY 4.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Ursula_von_der_leyen_-_Next_Generation_EU_(27-05-2020).webm",
+   "title": "Ursula von der leyen - Next Generation EU (27-05-2020).webm",
+   "q": "Ursula von der Leyen",
+   "seg": 2
+  },
+  {
+   "file": "clip-3.mp4",
+   "credit": "FILE FOOTAGE: Natochannel, 2020, Public domain (US government, DVIDS)",
+   "old": true,
+   "rel": true,
+   "page": "https://www.dvidshub.net/video/761451/exercise-sea-breeze-2020",
+   "title": "Exercise Sea Breeze 2020",
+   "q": "Romanian coast",
+   "seg": 0
+  }
+ ],
+ "speed": 1.03
+}
