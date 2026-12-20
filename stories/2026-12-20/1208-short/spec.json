@@ -1,0 +1,122 @@
+{
+ "id": "1208-short",
+ "flavor": "news",
+ "format": "short",
+ "style": "editorial",
+ "tone": "tragedy",
+ "comp": "studio",
+ "voice": "ms:en-US-BrianNeural",
+ "date": "Dec 20, 2026",
+ "region": "Serbia",
+ "title": "US Officials Say Russia Behind Serbia Explosives Factory Blast #shorts",
+ "story": "US believes Russia was behind Serbia explosives factory blast: report",
+ "sources": [
+  "indiatimes.com: https://timesofindia.indiatimes.com/world/europe/us-intelligence-believes-russian-spies-behind-deadly-serbian-factory-blast-that-injured-over-injured-over-1800-report/articleshow/136892839.cms",
+  "cbsnews.com: https://www.cbsnews.com/news/serbia-explosion-factory-tnt-sabotage/",
+  "indiatoday.in: https://www.indiatoday.in/world/story/serbia-factory-explosion-us-intelligence-suspects-russian-military-agency-3065257-2026-12-20",
+  "timesofisrael.com: https://www.timesofisrael.com/liveblog_entry/us-believes-russia-was-behind-deadly-blast-as-serbia-explosives-factory-nyt/",
+  "scmp.com: https://www.scmp.com/news/world/europe/article/3378730/us-believes-russia-was-behind-serbia-explosives-factory-blast-report-says"
+ ],
+ "image_queries": [
+  "Prva Iskra factory Serbia",
+  "Belgrade Serbia skyline"
+ ],
+ "footage_queries": [
+  "Prva Iskra factory Serbia",
+  "Baric Serbia explosion",
+  "Serbia factory blast site",
+  "Belgrade Serbia news",
+  "Serbia emergency response",
+  "Prva Iskra facility",
+  "Serbia organized crime prosecutor",
+  "Serbian government building Belgrade",
+  "US intelligence agency report",
+  "Serbia destroyed factory"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "A massive explosion at a Serbian explosives factory left at least 16 people dead and over 1,800 injured.",
+   "src": "cbsnews.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "FACTORY BLAST",
+    "big": "16 Dead In | Serbia Blast",
+    "sub": "Over 1,800 injured in Barič",
+    "subAt": "injured",
+    "see": "Prva Iskra factory Serbia"
+   }
+  },
+  {
+   "id": "01-headline",
+   "text": "Reports from The New York Times say U.S. intelligence believes Russia's military intelligence agency was responsible.",
+   "src": "indiatimes.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "US ASSESSMENT",
+    "big": "Russia Behind | Factory Blast",
+    "sub": "U.S. officials cite GRU",
+    "subAt": "officials",
+    "see": "Prva Iskra factory Serbia"
+   }
+  },
+  {
+   "id": "02-number",
+   "text": "The initial blast on December 12 triggered a magnitude 2.8 tremor felt miles away in the town of Barič.",
+   "src": "cbsnews.com",
+   "vis": {
+    "type": "number",
+    "title": "Tremor Magnitude",
+    "items": [
+     {
+      "value": "2.8",
+      "label": "magnitude tremor",
+      "at": "magnitude"
+     }
+    ]
+   }
+  },
+  {
+   "id": "03-quote",
+   "text": "Acting President Aleksandar Cupic said authorities want to determine the truth about what really happened there.",
+   "src": "indiatoday.in",
+   "vis": {
+    "type": "quote",
+    "quote": "the truth about what really happened there",
+    "who": "Aleksandar Cupic, Acting President",
+    "at": "truth"
+   },
+   "say": "Acting President Ahl-eks-andar Tsoopitch said authorities want to determine the truth about what really happened there."
+  },
+  {
+   "id": "04-headline",
+   "text": "Serbian authorities have not publicly established an official cause, and Russian responsibility remains an unconfirmed intelligence assessment.",
+   "src": "scmp.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "INVESTIGATION",
+    "big": "Cause Not Yet | Confirmed",
+    "sub": "Sabotage not ruled out",
+    "subAt": "Cause",
+    "see": "Belgrade Serbia skyline"
+   }
+  },
+  {
+   "id": "05-outro",
+   "text": "How could this intelligence assessment change relations between Moscow and Belgrade? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How could this change Moscow-Belgrade relations?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [],
+ "clips": [],
+ "ms_voice": "en-US-BrianNeural",
+ "ms_rate": "+12%",
+ "ms_pitch": "+5Hz",
+ "ms_volume": "+8%",
+ "ms_punch": "soft"
+}
