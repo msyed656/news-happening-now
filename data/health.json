@@ -1,12 +1,6 @@
 {
  "checks": [
   {
-   "at": "2026-12-14T02:12:37.650Z",
-   "ok": true,
-   "problems": [],
-   "actions": []
-  },
-  {
    "at": "2026-12-14T02:43:17.208Z",
    "ok": true,
    "problems": [],
@@ -7613,7 +7607,26 @@
    "actions": [
     "restarted the hourly Short chain"
    ]
+  },
+  {
+   "at": "2026-12-20T19:45:13.063Z",
+   "ok": false,
+   "problems": [
+    {
+     "what": "Run 50657739419 failed",
+     "detail": "Azure voice failed: check AZURE_SPEECH_KEY / region, or the free monthly limit.",
+     "fix": "human",
+     "log": "make\tUNKNOWN STEP\t2026-12-20T18:13:24.3283660Z Error: pronunciation still wrong for: Hezbollah, Sabah (add a respelling to kit/qa/news-terms.tsv); not uploaded\nmake\tUNKNOWN STEP\t2026-12-20T18:13:24.3349404Z UPLOAD FAILED: \nmake\tUNKNOWN STEP\t2026-12-20T18:13:24.3738422Z ##[error]Process completed with exit code 1.\nmake\tUNKNOWN STEP\t2026-12-20T18:13:25.6283968Z (node:5427) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.\nmake\tUNKNOWN STEP\t2026-12-20T18:13:27.8801059Z ^[[36;1mgit commit -qm \"story: $(cat .last-story 2>/dev/null || echo failed run)\"^[[0m\nmake\tUNKNOWN STEP\t2026-12-20T18:13:27.8801714Z ^[[36;1m# several runs can finish together: retry, and on a clash keep this run's records (never fails the run)^[[0m"
+    },
+    {
+     "what": "Run 50654517069 failed",
+     "detail": "No story passed the fact check this hour (fewer than 2 independent outlets). Nothing was published, on purpose.",
+     "fix": "retry",
+     "log": "make\tUNKNOWN STEP\t2026-12-20T17:38:29.9014625Z (node:3540) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.\nmake\tUNKNOWN STEP\t2026-12-20T17:39:56.7576466Z if (!cands.length && !process.env.BRIEF) throw new Error('no new trending world story found');\nmake\tUNKNOWN STEP\t2026-12-20T17:39:56.7577394Z Error: no new trending world story found\nmake\tUNKNOWN STEP\t2026-12-20T17:39:56.7623863Z ##[error]Process completed with exit code 1.\nmake\tUNKNOWN STEP\t2026-12-20T17:39:57.1262699Z ^[[36;1mgit commit -qm \"story: $(cat .last-story 2>/dev/null || echo failed run)\"^[[0m\nmake\tUNKNOWN STEP\t2026-12-20T17:39:57.1263316Z ^[[36;1m# several runs can finish together: retry, and on a clash keep this run's records (never fails the run)^[[0m"
+    }
+   ],
+   "actions": []
   }
  ],
- "status": "Hourly Short is late; Run 50657739419 failed; Run 50654517069 failed"
+ "status": "Run 50657739419 failed; Run 50654517069 failed"
 }
