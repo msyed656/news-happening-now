@@ -1,0 +1,237 @@
+{
+ "id": "2212-short",
+ "flavor": "care",
+ "format": "short",
+ "style": "editorial",
+ "tone": "serious",
+ "comp": "studio",
+ "voice": "af_heart",
+ "date": "Dec 20, 2026",
+ "region": "United States",
+ "title": "Winter Storms Threaten Holiday Travel Across 35 States #shorts",
+ "story": "Winter storms could hit much of the US ahead of Christmas",
+ "sources": [
+  "cbsnews.com: https://www.cbsnews.com/news/holiday-travel-maps-storm-latest-forecast/",
+  "weather.com: https://weather.com/2026/12/20/forecast/regional/video/christmas-storm-threatens-travel-northeast-new-york-boston-dc",
+  "aljazeera.com: https://www.aljazeera.com/news/2026/12/20/huge-storm-threatening-xmas-travels-in-us-east-coast-what-to-know",
+  "mensjournal.com: https://www.mensjournal.com/news/winter-storm-warning-aaa-reveals-the-9-hours-u-s-drivers-should-avoid-before-christmas",
+  "cnn.com: https://www.cnn.com/2026/12/20/weather/a-storm-sweeping-the-country-could-disrupt-christmas-travel-climate"
+ ],
+ "image_queries": [
+  "Winter storm snow United States",
+  "Holiday airport travel congestion"
+ ],
+ "footage_queries": [
+  "US winter storm snow",
+  "USA holiday travel airport",
+  "Severe thunderstorms US",
+  "Traffic congestion highway US",
+  "Snow storm winter highway",
+  "US airports holiday crowd",
+  "Severe weather Texas",
+  "Winter storm New York",
+  "Snow covered road US",
+  "Travelers at airport US"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "A powerful cross-country storm system is threatening severe weather and heavy snow across 35 states just ahead of Christmas.",
+   "src": "FOX Weather",
+   "vis": {
+    "type": "headline",
+    "kicker": "SEVERE WEATHER",
+    "big": "Storm Threatens | 35 States",
+    "sub": "Cross-country storm system develops",
+    "subAt": "storm",
+    "photo": "img-0.jpg",
+    "see": "Winter storm snow United States",
+    "credit": "File photo: MODIS Land Rapid Response Team, NASA GSFC, Public domain"
+   }
+  },
+  {
+   "id": "01-number",
+   "text": "More than 6 million people are under winter weather alerts, and 1.5 million face high wind warnings.",
+   "src": "CBS News",
+   "vis": {
+    "type": "number",
+    "title": "Weather Alerts",
+    "items": [
+     {
+      "value": "6 million",
+      "label": "winter weather alerts",
+      "at": "million"
+     },
+     {
+      "value": "1.5 million",
+      "label": "high wind warnings",
+      "at": "million"
+     }
+    ],
+    "bg": "clip-2.mp4",
+    "credit": "FILE FOOTAGE: NOAA, 30 J, Public domain"
+   }
+  },
+  {
+   "id": "02-quote",
+   "text": "U.S. Transportation Secretary Sean Duffy says this holiday period will see the highest air travel volume in 20 years, with travel numbers up 4 percent from last year.",
+   "src": "Al Jazeera",
+   "vis": {
+    "type": "quote",
+    "quote": "This year's Christmas travel is going to be 4 percent more than last year's",
+    "who": "Sean Duffy, U.S. Transportation Secretary",
+    "at": "percent",
+    "bg": "clip-3.mp4",
+    "credit": "FILE FOOTAGE: NOAA, 30 J, Public domain"
+   }
+  },
+  {
+   "id": "03-photo",
+   "text": "Wednesday is expected to be the peak disruptive day for travel, bringing severe weather in the South and heavy snow and rain.",
+   "src": "CBS News, FOX Weather",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-0.mp4",
+    "caption": "Wednesday travel peak",
+    "at": "Wednesday",
+    "see": "Holiday airport travel congestion",
+    "credit": "FILE FOOTAGE: 436th Airlift Wing, 2019, Public domain (US government, DVIDS)"
+   }
+  },
+  {
+   "id": "04-number",
+   "text": "Over 121 million Americans are expected to travel at least 50 miles from home between December 23 and January 3.",
+   "src": "AAA, Men's Journal",
+   "vis": {
+    "type": "number",
+    "title": "Holiday Travel",
+    "items": [
+     {
+      "value": "121.46 million",
+      "label": "travelers expected",
+      "at": "Americans"
+     }
+    ],
+    "bg": "clip-5.mp4",
+    "credit": "FILE FOOTAGE: Arkansas National Guard Public Affairs Office, 2025, Public domain (US government, DVIDS)"
+   }
+  },
+  {
+   "id": "05-headline",
+   "text": "Travelers are advised to monitor local forecasts and check flight trackers to avoid peak holiday congestion.",
+   "src": "The Weather Channel",
+   "vis": {
+    "type": "headline",
+    "kicker": "TRAVEL ADVISORY",
+    "big": "Check Local | Forecasts",
+    "sub": "Monitor flight trackers and delays",
+    "subAt": "forecasts",
+    "photo": "clip-1.mp4",
+    "see": "Airport terminal holiday travelers",
+    "credit": "FILE FOOTAGE: NOAA, 30 J, Public domain"
+   }
+  },
+  {
+   "id": "06-outro",
+   "text": "How will you adjust your holiday travel plans to avoid the storms? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How will you adjust your holiday travel plans?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: MODIS Land Rapid Response Team, NASA GSFC, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Second_Winter_Storm_Dumps_Snow_Across_the_United_States_(MODIS_2024-01-18).jpg",
+   "title": "Second Winter Storm Dumps Snow Across the United States (MODIS 2024-01-18).jpg",
+   "q": "Winter storm snow United States"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: 436th Airlift Wing, 2019, Public domain (US government, DVIDS)",
+   "old": true,
+   "rel": true,
+   "page": "https://www.dvidshub.net/video/654431/airfield-management-tests-runway-friction",
+   "title": "Airfield Management Tests Runway Friction",
+   "q": "Winter storm snow United States",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: NOAA, 30 J, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:NOAA_Satellites_Monitor_Massive_Winter_Storm_(NESDIS_2026-01-30_2026_01_30_Massive_Winter_Storm).webm",
+   "title": "NOAA Satellites Monitor Massive Winter Storm (NESDIS 2026-01-30 2026 01 30 Massive Winter Storm).webm",
+   "q": "US winter storm snow",
+   "seg": 0
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "FILE FOOTAGE: NOAA, 30 J, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:NOAA_Satellites_Monitor_Massive_Winter_Storm_(NESDIS_2026-01-30_2026_01_30_Massive_Winter_Storm).webm",
+   "title": "NOAA Satellites Monitor Massive Winter Storm (NESDIS 2026-01-30 2026 01 30 Massive Winter Storm).webm",
+   "q": "US winter storm snow",
+   "seg": 1
+  },
+  {
+   "file": "clip-3.mp4",
+   "credit": "FILE FOOTAGE: NOAA, 30 J, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:NOAA_Satellites_Monitor_Massive_Winter_Storm_(NESDIS_2026-01-30_2026_01_30_Massive_Winter_Storm).webm",
+   "title": "NOAA Satellites Monitor Massive Winter Storm (NESDIS 2026-01-30 2026 01 30 Massive Winter Storm).webm",
+   "q": "US winter storm snow",
+   "seg": 2
+  },
+  {
+   "file": "clip-4.mp4",
+   "credit": "FILE FOOTAGE: GOES imagery: CSU/CIRA &amp; NOAA, Take, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Severe_Thunderstorms_Batter_the_East_Coast_(CIRA_2026-08-21_-_labels).webm",
+   "title": "Severe Thunderstorms Batter the East Coast (CIRA 2026-08-21 - labels).webm",
+   "q": "Severe thunderstorms US",
+   "seg": 0
+  },
+  {
+   "file": "clip-5.mp4",
+   "credit": "FILE FOOTAGE: Arkansas National Guard Public Affairs Office, 2025, Public domain (US government, DVIDS)",
+   "old": true,
+   "rel": true,
+   "page": "https://www.dvidshub.net/video/953061/arkansas-national-guard-february-winter-response-2025",
+   "title": "Arkansas National Guard February Winter Response 2025",
+   "q": "Snow storm winter highway",
+   "seg": 0
+  },
+  {
+   "file": "clip-6.mp4",
+   "credit": "FILE FOOTAGE: GOES imagery: CSU/CIRA &amp; NOAA, Take, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Moon%E2%80%99s_Shadow_Followed_by_Severe_Weather_in_Texas_(CIRA_2024-04-09_-_labels).webm",
+   "title": "Moon’s Shadow Followed by Severe Weather in Texas (CIRA 2024-04-09 - labels).webm",
+   "q": "Severe weather Texas",
+   "seg": 0
+  },
+  {
+   "file": "clip-7.mp4",
+   "credit": "FILE FOOTAGE: 174th Attack Wing, 2014, Public domain (US government, DVIDS)",
+   "old": true,
+   "rel": true,
+   "page": "https://www.dvidshub.net/video/375534/new-york-air-national-guard-provides-winter-storm-support",
+   "title": "New York Air National Guard Provides Winter Storm Support",
+   "q": "Winter storm New York",
+   "seg": 0
+  }
+ ],
+ "speed": 1.03
+}
