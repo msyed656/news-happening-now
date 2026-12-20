@@ -1,0 +1,158 @@
+{
+ "id": "1238-short",
+ "flavor": "mystery",
+ "format": "short",
+ "style": "journalism",
+ "tone": "tragedy",
+ "comp": "studio",
+ "voice": "af_heart",
+ "date": "Dec 20, 2026",
+ "region": "India",
+ "title": "India Coal Mine Blast Death Toll Reaches 42 After Warnings #shorts",
+ "story": "India’s Deadliest Mine Blast in Decades Came After Safety Warnings From Workers",
+ "sources": [
+  "zaobao.com.sg: https://www.zaobao.com.sg/en/news/world/india-coal-mine-blast-death-toll-rises-42-army-divers-join-search",
+  "wsws.org: https://www.wsws.org/en/articles/2026/12/16/ogfl-d16.html",
+  "sightmagazine.com.au: https://sightmagazine.com.au/news/india-coal-mine-blast-death-toll-rises-to-18-worst-possible-in-two-decades/",
+  "idahostatejournal.com: https://www.idahostatejournal.com/news/up-to-55-miners-feared-still-trapped-after-india-coal-mine-blast-as-death-toll/article_37dd964d-06a0-5302-a6af-b6b9afdec23d.html",
+  "wsbtv.com: https://www.wsbtv.com/news/business/death-toll-coal-mine/SJLFBXL52Y2B5D4SYIDR6H7QKU/",
+  "kens5.com: https://www.kens5.com/article/syndication/associatedpress/death-toll-at-explosion-hit-coal-mine-in-eastern-india-rises-to-42/616-38fcf694-e01d-4a92-a435-4504cf6689ae"
+ ],
+ "image_queries": [
+  "Asansol West Bengal",
+  "Coal mine India"
+ ],
+ "footage_queries": [
+  "India coal mine",
+  "Asansol coal mine",
+  "West Bengal coalfields",
+  "Eastern Coalfields Limited",
+  "India rescue operations",
+  "Chinakuri colliery",
+  "India mine disaster",
+  "Indian army divers",
+  "West Bengal police",
+  "Asansol district"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "Carbon monoxide levels reached up to 80 times safe limits before a deadly explosion ripped through an Indian coal mine.",
+   "src": "zaobao.com.sg; wsws.org",
+   "vis": {
+    "type": "headline",
+    "kicker": "MINE DISASTER",
+    "big": "Gas Explosion | 42 Dead",
+    "sub": "Safe limits exceeded",
+    "subAt": "explosion",
+    "photo": "img-0.jpg",
+    "see": "Coal mine India",
+    "credit": "File photo: https://www.flickr.com/photos/94088966@N00/182619562/, CC BY 2.0"
+   }
+  },
+  {
+   "id": "01-photo",
+   "text": "The blast happened on Sunday, December 13, 2026, at the Chinakuri No. 3 colliery near Asansol, leaving severe underground flooding.",
+   "src": "sightmagazine.com.au; idahostatejournal.com",
+   "vis": {
+    "type": "photo",
+    "photo": "img-0.jpg",
+    "caption": "Chinakuri No. 3 colliery",
+    "at": "colliery",
+    "see": "Asansol West Bengal",
+    "credit": "File photo: https://www.flickr.com/photos/94088966@N00/182619562/, CC BY 2.0"
+   },
+   "say": "The blast happened on Sunday, December 13, 2026, at the Chinnakoory No. 3 colliery near Ahsansole, leaving severe underground flooding."
+  },
+  {
+   "id": "02-quote",
+   "text": "Surviving miner Guddu Kumar states he warned his supervisor about the gas and broken ventilation, but says his warning was ignored.",
+   "src": "wsbtv.com",
+   "vis": {
+    "type": "quote",
+    "quote": "I told my supervisor about the gas formation inside the mine.",
+    "who": "Guddu Kumar, surviving miner",
+    "at": "ignored",
+    "photo": "img-0.jpg",
+    "see": "India coal mine",
+    "credit": "File photo: https://www.flickr.com/photos/94088966@N00/182619562/, CC BY 2.0"
+   }
+  },
+  {
+   "id": "03-versus",
+   "text": "Union leader Nisith Chattaraj accuses the operator of forcing miners to extract 1,000 metric tons of coal daily when infrastructure could safely handle only 300.",
+   "src": "wsws.org",
+   "vis": {
+    "type": "versus",
+    "left": {
+     "label": "Union",
+     "value": "1,000 metric tons daily",
+     "at": "daily"
+    },
+    "right": {
+     "label": "Capacity",
+     "value": "Safe limit 300",
+     "at": "300"
+    }
+   },
+   "say": "Union leader Nisith Chuttarahj accuses the operator of forcing miners to extract 1,000 metric tons of coal daily when infrastructure could safely handle only 300."
+  },
+  {
+   "id": "04-number",
+   "text": "Officials say 42 deaths are confirmed, while 15 to 20 miners remain unaccounted for and six private company individuals have been arrested.",
+   "src": "zaobao.com.sg; kens5.com",
+   "vis": {
+    "type": "number",
+    "title": "Confirmed Casualties",
+    "items": [
+     {
+      "value": "42",
+      "label": "confirmed deaths",
+      "at": "deaths"
+     },
+     {
+      "value": "6",
+      "label": "arrests made",
+      "at": "arrested"
+     }
+    ]
+   }
+  },
+  {
+   "id": "05-headline",
+   "text": "Indian army divers joined the search on Sunday, December 20, 2026, though officials note water is making body recovery extremely difficult.",
+   "src": "sightmagazine.com.au; idahostatejournal.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "RECOVERY EFFORTS",
+    "big": "Army Divers | Join Search",
+    "sub": "Water hinders recovery",
+    "subAt": "search",
+    "photo": "img-0.jpg",
+    "see": "Indian army divers",
+    "credit": "File photo: https://www.flickr.com/photos/94088966@N00/182619562/, CC BY 2.0"
+   }
+  },
+  {
+   "id": "06-outro",
+   "text": "How do we stop ignored safety warnings from costing lives? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How do we stop ignored safety warnings?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: https://www.flickr.com/photos/94088966@N00/182619562/, CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Coal_mine_in_Dhanbad,_India.jpg",
+   "title": "Coal mine in Dhanbad, India.jpg",
+   "q": "Coal mine India"
+  }
+ ],
+ "clips": [],
+ "speed": 1.03
+}
