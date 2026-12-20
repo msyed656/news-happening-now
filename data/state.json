@@ -1,10 +1,6 @@
 {
  "covered": [
   {
-   "title": "G20 Live Updates: Trump Hosts World Leaders in Florida for Economic Summit",
-   "at": "2026-12-14T15:17:41.742Z"
-  },
-  {
    "title": "Tracking severe weather threats across Central Florida Monday | Heavy rain, tornadoes possible",
    "at": "2026-12-14T16:11:52.444Z"
   },
@@ -1291,11 +1287,18 @@
    "kind": "short",
    "flavor": "care",
    "at": "2026-12-20T22:19:52.087Z"
+  },
+  {
+   "title": "Israel’s prime minister condemns anti-government protest that turned violent",
+   "topic": "",
+   "kind": "short",
+   "flavor": "news",
+   "at": "2026-12-20T22:42:43.041Z"
   }
  ],
- "styleIdx": 2,
- "lastStyle": "editorial",
- "voice": "female",
+ "styleIdx": 0,
+ "lastStyle": "journalism",
+ "voice": "brian",
  "log": [
   {
    "at": "2026-12-11T06:27:48.576Z",
@@ -3834,6 +3837,16 @@
    "voice": "female",
    "youtube": "https://youtube.com/shorts/E5-cPHNf1H8",
    "upload_error": null
+  },
+  {
+   "at": "2026-12-20T22:42:43.041Z",
+   "kind": "short",
+   "flavor": "news",
+   "dir": "stories/2026-12-20/2238-short",
+   "style": "journalism",
+   "voice": "brian",
+   "youtube": null,
+   "upload_error": "/home/runner/work/news-happening-now/news-happening-now/tools/upload.mjs:9:44\n    at ModuleJob.run (node:internal/modules/esm/module_job:561:25)\n    at async node:internal/modules/esm/loader:647:26\n    at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:101:5)\n\nNode.js v24.24.0\n"
   }
  ]
 }

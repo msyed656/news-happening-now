@@ -1,0 +1,775 @@
+{
+ "fps": 30,
+ "total": 36.499,
+ "width": 1080,
+ "height": 1920,
+ "style": "journalism",
+ "tone": "conflict",
+ "backdrop": "img-0.jpg",
+ "scenes": [
+  {
+   "id": "00-headline",
+   "start": 0,
+   "voStart": 0.55,
+   "dur": 6.013,
+   "text": "More than 60 people were injured after right-wing anti-government protests turned violent in Tel Aviv.",
+   "src": "The Associated Press, The Guardian",
+   "file": "stories/2026-12-20/2238-short/vo/scene-0.wav",
+   "sentences": [
+    {
+     "text": "More than 60 people were injured after right-wing anti-government protests turned violent in Tel Aviv.",
+     "start": 0.55,
+     "end": 5.793
+    }
+   ],
+   "words": [
+    {
+     "w": "More",
+     "k": "more",
+     "start": 0.55,
+     "end": 0.807
+    },
+    {
+     "w": "than",
+     "k": "than",
+     "start": 0.807,
+     "end": 1.064
+    },
+    {
+     "w": "60",
+     "k": "60",
+     "start": 1.064,
+     "end": 1.218
+    },
+    {
+     "w": "people",
+     "k": "people",
+     "start": 1.218,
+     "end": 1.578
+    },
+    {
+     "w": "were",
+     "k": "were",
+     "start": 1.578,
+     "end": 1.835
+    },
+    {
+     "w": "injured",
+     "k": "injured",
+     "start": 1.835,
+     "end": 2.246
+    },
+    {
+     "w": "after",
+     "k": "after",
+     "start": 2.246,
+     "end": 2.555
+    },
+    {
+     "w": "right-wing",
+     "k": "rightwing",
+     "start": 2.555,
+     "end": 3.12
+    },
+    {
+     "w": "anti-government",
+     "k": "antigovernment",
+     "start": 3.12,
+     "end": 3.943
+    },
+    {
+     "w": "protests",
+     "k": "protests",
+     "start": 3.943,
+     "end": 4.405
+    },
+    {
+     "w": "turned",
+     "k": "turned",
+     "start": 4.405,
+     "end": 4.765
+    },
+    {
+     "w": "violent",
+     "k": "violent",
+     "start": 4.765,
+     "end": 5.176
+    },
+    {
+     "w": "in",
+     "k": "in",
+     "start": 5.176,
+     "end": 5.33
+    },
+    {
+     "w": "Tel",
+     "k": "tel",
+     "start": 5.33,
+     "end": 5.536
+    },
+    {
+     "w": "Aviv.",
+     "k": "aviv",
+     "start": 5.536,
+     "end": 5.793
+    }
+   ],
+   "vis": {
+    "type": "headline",
+    "kicker": "PROTEST VIOLENCE",
+    "big": "60 Injured | In Tel Aviv",
+    "sub": "Mass demonstrations turn violent",
+    "subAt": "injured",
+    "photo": "img-2.jpg",
+    "see": "Tel Aviv protest",
+    "credit": "File photo: Chenspec, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "01-photo",
+   "start": 6.013,
+   "voStart": 6.113,
+   "dur": 5.446,
+   "text": "Demonstrators blocked a major highway, set fires, and clashed with police on Saturday night.",
+   "src": "The Associated Press, 1News",
+   "file": "stories/2026-12-20/2238-short/vo/scene-1.wav",
+   "sentences": [
+    {
+     "text": "Demonstrators blocked a major highway, set fires, and clashed with police on Saturday night.",
+     "start": 6.113,
+     "end": 11.239
+    }
+   ],
+   "words": [
+    {
+     "w": "Demonstrators",
+     "k": "demonstrators",
+     "start": 6.113,
+     "end": 6.893
+    },
+    {
+     "w": "blocked",
+     "k": "blocked",
+     "start": 6.893,
+     "end": 7.339
+    },
+    {
+     "w": "a",
+     "k": "a",
+     "start": 7.339,
+     "end": 7.45
+    },
+    {
+     "w": "major",
+     "k": "major",
+     "start": 7.45,
+     "end": 7.785
+    },
+    {
+     "w": "highway,",
+     "k": "highway",
+     "start": 7.785,
+     "end": 8.286
+    },
+    {
+     "w": "set",
+     "k": "set",
+     "start": 8.286,
+     "end": 8.509
+    },
+    {
+     "w": "fires,",
+     "k": "fires",
+     "start": 8.509,
+     "end": 8.899
+    },
+    {
+     "w": "and",
+     "k": "and",
+     "start": 8.899,
+     "end": 9.122
+    },
+    {
+     "w": "clashed",
+     "k": "clashed",
+     "start": 9.122,
+     "end": 9.567
+    },
+    {
+     "w": "with",
+     "k": "with",
+     "start": 9.567,
+     "end": 9.846
+    },
+    {
+     "w": "police",
+     "k": "police",
+     "start": 9.846,
+     "end": 10.236
+    },
+    {
+     "w": "on",
+     "k": "on",
+     "start": 10.236,
+     "end": 10.403
+    },
+    {
+     "w": "Saturday",
+     "k": "saturday",
+     "start": 10.403,
+     "end": 10.905
+    },
+    {
+     "w": "night.",
+     "k": "night",
+     "start": 10.905,
+     "end": 11.239
+    }
+   ],
+   "vis": {
+    "type": "photo",
+    "photo": "clip-5.mp4",
+    "caption": "Highway blocked by protesters",
+    "at": "highway",
+    "see": "Tel Aviv highway",
+    "credit": "FILE FOOTAGE: Israeli News Company, 2016, CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "02-quote",
+   "start": 11.459,
+   "voStart": 11.559,
+   "dur": 5.272,
+   "text": "Prime Minister Gadi Eisenkot said at a cabinet meeting, \"We will not surrender to violence.\"",
+   "src": "The Guardian",
+   "file": "stories/2026-12-20/2238-short/vo/scene-2.wav",
+   "sentences": [
+    {
+     "text": "Prime Minister Gadi Eisenkot said at a cabinet meeting, \"We will not surrender to violence.\"",
+     "start": 11.559,
+     "end": 16.511
+    }
+   ],
+   "words": [
+    {
+     "w": "Prime",
+     "k": "prime",
+     "start": 11.559,
+     "end": 11.882
+    },
+    {
+     "w": "Minister",
+     "k": "minister",
+     "start": 11.882,
+     "end": 12.366
+    },
+    {
+     "w": "Gadi",
+     "k": "gadi",
+     "start": 12.366,
+     "end": 12.636
+    },
+    {
+     "w": "Eisenkot",
+     "k": "eisenkot",
+     "start": 12.636,
+     "end": 13.12
+    },
+    {
+     "w": "said",
+     "k": "said",
+     "start": 13.12,
+     "end": 13.389
+    },
+    {
+     "w": "at",
+     "k": "at",
+     "start": 13.389,
+     "end": 13.551
+    },
+    {
+     "w": "a",
+     "k": "a",
+     "start": 13.551,
+     "end": 13.658
+    },
+    {
+     "w": "cabinet",
+     "k": "cabinet",
+     "start": 13.658,
+     "end": 14.089
+    },
+    {
+     "w": "meeting,",
+     "k": "meeting",
+     "start": 14.089,
+     "end": 14.573
+    },
+    {
+     "w": "\"We",
+     "k": "we",
+     "start": 14.573,
+     "end": 14.789
+    },
+    {
+     "w": "will",
+     "k": "will",
+     "start": 14.789,
+     "end": 15.058
+    },
+    {
+     "w": "not",
+     "k": "not",
+     "start": 15.058,
+     "end": 15.273
+    },
+    {
+     "w": "surrender",
+     "k": "surrender",
+     "start": 15.273,
+     "end": 15.811
+    },
+    {
+     "w": "to",
+     "k": "to",
+     "start": 15.811,
+     "end": 15.973
+    },
+    {
+     "w": "violence.\"",
+     "k": "violence",
+     "start": 15.973,
+     "end": 16.511
+    }
+   ],
+   "vis": {
+    "type": "quote",
+    "quote": "We will not surrender to violence",
+    "who": "Gadi Eisenkot, Prime Minister",
+    "at": "violence",
+    "photo": "clip-4.mp4",
+    "see": "Gadi Eisenkot",
+    "credit": "FILE FOOTAGE: Israeli News Company, 2016, CC BY-SA 3.0",
+    "bg": "clip-4.mp4"
+   }
+  },
+  {
+   "id": "03-headline",
+   "start": 16.731,
+   "voStart": 16.831,
+   "dur": 6.315,
+   "text": "Public Security Minister Yair Golan accused former Prime Minister Benjamin Netanyahu of fueling hostility.",
+   "src": "The Guardian",
+   "file": "stories/2026-12-20/2238-short/vo/scene-3.wav",
+   "sentences": [
+    {
+     "text": "Public Security Minister Yair Golan accused former Prime Minister Benjamin Netanyahu of fueling hostility.",
+     "start": 16.831,
+     "end": 22.826
+    }
+   ],
+   "words": [
+    {
+     "w": "Public",
+     "k": "public",
+     "start": 16.831,
+     "end": 17.227
+    },
+    {
+     "w": "Security",
+     "k": "security",
+     "start": 17.227,
+     "end": 17.736
+    },
+    {
+     "w": "Minister",
+     "k": "minister",
+     "start": 17.736,
+     "end": 18.245
+    },
+    {
+     "w": "Yair",
+     "k": "yair",
+     "start": 18.245,
+     "end": 18.528
+    },
+    {
+     "w": "Golan",
+     "k": "golan",
+     "start": 18.528,
+     "end": 18.867
+    },
+    {
+     "w": "accused",
+     "k": "accused",
+     "start": 18.867,
+     "end": 19.319
+    },
+    {
+     "w": "former",
+     "k": "former",
+     "start": 19.319,
+     "end": 19.715
+    },
+    {
+     "w": "Prime",
+     "k": "prime",
+     "start": 19.715,
+     "end": 20.055
+    },
+    {
+     "w": "Minister",
+     "k": "minister",
+     "start": 20.055,
+     "end": 20.564
+    },
+    {
+     "w": "Benjamin",
+     "k": "benjamin",
+     "start": 20.564,
+     "end": 21.073
+    },
+    {
+     "w": "Netanyahu",
+     "k": "netanyahu",
+     "start": 21.073,
+     "end": 21.638
+    },
+    {
+     "w": "of",
+     "k": "of",
+     "start": 21.638,
+     "end": 21.808
+    },
+    {
+     "w": "fueling",
+     "k": "fueling",
+     "start": 21.808,
+     "end": 22.26
+    },
+    {
+     "w": "hostility.",
+     "k": "hostility",
+     "start": 22.26,
+     "end": 22.826
+    }
+   ],
+   "vis": {
+    "type": "headline",
+    "kicker": "OFFICIAL ACCUSATIONS",
+    "big": "Netanyahu | Accused Of Incitement",
+    "sub": "Ministers blame opposition rhetoric",
+    "subAt": "Netanyahu",
+    "photo": "clip-6.mp4",
+    "see": "Benjamin Netanyahu",
+    "credit": "FILE FOOTAGE: Zionist Organization of America, 2016, CC BY 3.0"
+   }
+  },
+  {
+   "id": "04-photo",
+   "start": 23.046,
+   "voStart": 23.146,
+   "dur": 5.41,
+   "text": "Netanyahu subsequently told demonstrators to abide by the law while calling for further demonstrations.",
+   "src": "The Times of Israel, The Guardian",
+   "file": "stories/2026-12-20/2238-short/vo/scene-4.wav",
+   "sentences": [
+    {
+     "text": "Netanyahu subsequently told demonstrators to abide by the law while calling for further demonstrations.",
+     "start": 23.146,
+     "end": 28.236
+    }
+   ],
+   "words": [
+    {
+     "w": "Netanyahu",
+     "k": "netanyahu",
+     "start": 23.146,
+     "end": 23.64
+    },
+    {
+     "w": "subsequently",
+     "k": "subsequently",
+     "start": 23.64,
+     "end": 24.283
+    },
+    {
+     "w": "told",
+     "k": "told",
+     "start": 24.283,
+     "end": 24.53
+    },
+    {
+     "w": "demonstrators",
+     "k": "demonstrators",
+     "start": 24.53,
+     "end": 25.222
+    },
+    {
+     "w": "to",
+     "k": "to",
+     "start": 25.222,
+     "end": 25.37
+    },
+    {
+     "w": "abide",
+     "k": "abide",
+     "start": 25.37,
+     "end": 25.666
+    },
+    {
+     "w": "by",
+     "k": "by",
+     "start": 25.666,
+     "end": 25.815
+    },
+    {
+     "w": "the",
+     "k": "the",
+     "start": 25.815,
+     "end": 26.012
+    },
+    {
+     "w": "law",
+     "k": "law",
+     "start": 26.012,
+     "end": 26.21
+    },
+    {
+     "w": "while",
+     "k": "while",
+     "start": 26.21,
+     "end": 26.506
+    },
+    {
+     "w": "calling",
+     "k": "calling",
+     "start": 26.506,
+     "end": 26.902
+    },
+    {
+     "w": "for",
+     "k": "for",
+     "start": 26.902,
+     "end": 27.099
+    },
+    {
+     "w": "further",
+     "k": "further",
+     "start": 27.099,
+     "end": 27.495
+    },
+    {
+     "w": "demonstrations.",
+     "k": "demonstrations",
+     "start": 27.495,
+     "end": 28.236
+    }
+   ],
+   "vis": {
+    "type": "photo",
+    "photo": "clip-3.mp4",
+    "caption": "Netanyahu addresses supporters",
+    "at": "law",
+    "see": "Benjamin Netanyahu",
+    "credit": "FILE FOOTAGE: Israeli News Company, 2016, CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "05-outro",
+   "start": 28.456,
+   "voStart": 28.556,
+   "dur": 8.043,
+   "text": "How can political leaders balance free protest with public safety? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "file": "stories/2026-12-20/2238-short/vo/scene-5.wav",
+   "sentences": [
+    {
+     "text": "How can political leaders balance free protest with public safety? Tell us in the comments. Follow for news every hour.",
+     "start": 28.556,
+     "end": 35.399
+    }
+   ],
+   "words": [
+    {
+     "w": "How",
+     "k": "how",
+     "start": 28.556,
+     "end": 28.786
+    },
+    {
+     "w": "can",
+     "k": "can",
+     "start": 28.786,
+     "end": 29.016
+    },
+    {
+     "w": "political",
+     "k": "political",
+     "start": 29.016,
+     "end": 29.591
+    },
+    {
+     "w": "leaders",
+     "k": "leaders",
+     "start": 29.591,
+     "end": 30.051
+    },
+    {
+     "w": "balance",
+     "k": "balance",
+     "start": 30.051,
+     "end": 30.511
+    },
+    {
+     "w": "free",
+     "k": "free",
+     "start": 30.511,
+     "end": 30.799
+    },
+    {
+     "w": "protest",
+     "k": "protest",
+     "start": 30.799,
+     "end": 31.259
+    },
+    {
+     "w": "with",
+     "k": "with",
+     "start": 31.259,
+     "end": 31.546
+    },
+    {
+     "w": "public",
+     "k": "public",
+     "start": 31.546,
+     "end": 31.949
+    },
+    {
+     "w": "safety?",
+     "k": "safety",
+     "start": 31.949,
+     "end": 32.409
+    },
+    {
+     "w": "Tell",
+     "k": "tell",
+     "start": 32.409,
+     "end": 32.696
+    },
+    {
+     "w": "us",
+     "k": "us",
+     "start": 32.696,
+     "end": 32.869
+    },
+    {
+     "w": "in",
+     "k": "in",
+     "start": 32.869,
+     "end": 33.041
+    },
+    {
+     "w": "the",
+     "k": "the",
+     "start": 33.041,
+     "end": 33.271
+    },
+    {
+     "w": "comments.",
+     "k": "comments",
+     "start": 33.271,
+     "end": 33.846
+    },
+    {
+     "w": "Follow",
+     "k": "follow",
+     "start": 33.846,
+     "end": 34.249
+    },
+    {
+     "w": "for",
+     "k": "for",
+     "start": 34.249,
+     "end": 34.479
+    },
+    {
+     "w": "news",
+     "k": "news",
+     "start": 34.479,
+     "end": 34.766
+    },
+    {
+     "w": "every",
+     "k": "every",
+     "start": 34.766,
+     "end": 35.111
+    },
+    {
+     "w": "hour.",
+     "k": "hour",
+     "start": 35.111,
+     "end": 35.399
+    }
+   ],
+   "vis": {
+    "type": "outro",
+    "q": "How can leaders balance protest with safety?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "cues": {
+  "boom": {
+   "t": 0,
+   "sfx": "boom"
+  },
+  "01-photo.in": {
+   "t": 6.013,
+   "sfx": "whoosh"
+  },
+  "02-quote.in": {
+   "t": 11.459,
+   "sfx": "whoosh"
+  },
+  "02-quote.q": {
+   "t": 15.973,
+   "sfx": "stamp"
+  },
+  "03-headline.in": {
+   "t": 16.731,
+   "sfx": "whoosh"
+  },
+  "03-headline.big": {
+   "t": 16.781,
+   "sfx": "thud"
+  },
+  "04-photo.in": {
+   "t": 23.046,
+   "sfx": "whoosh"
+  },
+  "05-outro.in": {
+   "t": 28.456,
+   "sfx": "whoosh"
+  },
+  "05-outro.q": {
+   "t": 28.556,
+   "sfx": "stamp"
+  },
+  "05-outro.cta": {
+   "t": 28.556,
+   "sfx": "pop"
+  }
+ },
+ "sources": [
+  "newsday.com: https://www.newsday.com/news/nation/israel-government-protest-eisenkot-netanyahu-arabs-violence-x09803",
+  "theguardian.com: https://www.theguardian.com/world/2026/dec/20/gadi-eisenkot-condemns-violence-rightwing-protests-israel-police-injured",
+  "bozemandailychronicle.com: https://www.bozemandailychronicle.com/wire/international/israels-prime-minister-condemns-tel-aviv-protest-that-turned-violent/article_79d15675-f4ca-52df-a76b-6d7f925ae661.html",
+  "postregister.com: https://www.postregister.com/news/israels-prime-minister-condemns-tel-aviv-protest-that-turned-violent/article_fd642899-1ec7-5613-805b-9b3f2e1e3a7f.html",
+  "1news.co.nz: https://www.1news.co.nz/2026/12/21/israel-pm-condemns-anti-government-protest-that-turned-violent/",
+  "reflector.com: https://www.reflector.com/news/national/israels-prime-minister-condemns-tel-aviv-protest-that-turned-violent/article_0901fcb8-ab48-5497-a020-e5de8dae0561.html"
+ ],
+ "date": "Dec 20, 2026",
+ "region": "Israel",
+ "tension": "03-headline"
+}

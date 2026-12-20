@@ -1,0 +1,248 @@
+{
+ "id": "2238-short",
+ "flavor": "news",
+ "format": "short",
+ "style": "journalism",
+ "tone": "conflict",
+ "comp": "studio",
+ "voice": "ms:en-US-BrianNeural",
+ "date": "Dec 20, 2026",
+ "region": "Israel",
+ "title": "Israeli Prime Minister Condemns Protest Violence #shorts",
+ "story": "Israel’s prime minister condemns anti-government protest that turned violent",
+ "sources": [
+  "newsday.com: https://www.newsday.com/news/nation/israel-government-protest-eisenkot-netanyahu-arabs-violence-x09803",
+  "theguardian.com: https://www.theguardian.com/world/2026/dec/20/gadi-eisenkot-condemns-violence-rightwing-protests-israel-police-injured",
+  "bozemandailychronicle.com: https://www.bozemandailychronicle.com/wire/international/israels-prime-minister-condemns-tel-aviv-protest-that-turned-violent/article_79d15675-f4ca-52df-a76b-6d7f925ae661.html",
+  "postregister.com: https://www.postregister.com/news/israels-prime-minister-condemns-tel-aviv-protest-that-turned-violent/article_fd642899-1ec7-5613-805b-9b3f2e1e3a7f.html",
+  "1news.co.nz: https://www.1news.co.nz/2026/12/21/israel-pm-condemns-anti-government-protest-that-turned-violent/",
+  "reflector.com: https://www.reflector.com/news/national/israels-prime-minister-condemns-tel-aviv-protest-that-turned-violent/article_0901fcb8-ab48-5497-a020-e5de8dae0561.html"
+ ],
+ "image_queries": [
+  "Tel Aviv highway",
+  "Benjamin Netanyahu"
+ ],
+ "footage_queries": [
+  "Tel Aviv protest",
+  "Tel Aviv highway",
+  "Israeli police",
+  "Jerusalem cabinet meeting",
+  "Benjamin Netanyahu livestream"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "More than 60 people were injured after right-wing anti-government protests turned violent in Tel Aviv.",
+   "src": "The Associated Press, The Guardian",
+   "vis": {
+    "type": "headline",
+    "kicker": "PROTEST VIOLENCE",
+    "big": "60 Injured | In Tel Aviv",
+    "sub": "Mass demonstrations turn violent",
+    "subAt": "injured",
+    "photo": "img-2.jpg",
+    "see": "Tel Aviv protest",
+    "credit": "File photo: Chenspec, CC BY-SA 4.0"
+   },
+   "say": "More than 60 people were injured after right-wing anti-government protests turned violent in Tel uh-veev."
+  },
+  {
+   "id": "01-photo",
+   "text": "Demonstrators blocked a major highway, set fires, and clashed with police on Saturday night.",
+   "src": "The Associated Press, 1News",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-5.mp4",
+    "caption": "Highway blocked by protesters",
+    "at": "highway",
+    "see": "Tel Aviv highway",
+    "credit": "FILE FOOTAGE: Israeli News Company, 2016, CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "02-quote",
+   "text": "Prime Minister Gadi Eisenkot said at a cabinet meeting, \"We will not surrender to violence.\"",
+   "src": "The Guardian",
+   "vis": {
+    "type": "quote",
+    "quote": "We will not surrender to violence",
+    "who": "Gadi Eisenkot, Prime Minister",
+    "at": "violence",
+    "photo": "clip-4.mp4",
+    "see": "Gadi Eisenkot",
+    "credit": "FILE FOOTAGE: Israeli News Company, 2016, CC BY-SA 3.0",
+    "bg": "clip-4.mp4"
+   }
+  },
+  {
+   "id": "03-headline",
+   "text": "Public Security Minister Yair Golan accused former Prime Minister Benjamin Netanyahu of fueling hostility.",
+   "src": "The Guardian",
+   "vis": {
+    "type": "headline",
+    "kicker": "OFFICIAL ACCUSATIONS",
+    "big": "Netanyahu | Accused Of Incitement",
+    "sub": "Ministers blame opposition rhetoric",
+    "subAt": "Netanyahu",
+    "photo": "clip-6.mp4",
+    "see": "Benjamin Netanyahu",
+    "credit": "FILE FOOTAGE: Zionist Organization of America, 2016, CC BY 3.0"
+   },
+   "say": "Public Security Minister Yair Golan accused former Prime Minister Benjamin net-an-yah-hoo of fueling hostility."
+  },
+  {
+   "id": "04-photo",
+   "text": "Netanyahu subsequently told demonstrators to abide by the law while calling for further demonstrations.",
+   "src": "The Times of Israel, The Guardian",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-3.mp4",
+    "caption": "Netanyahu addresses supporters",
+    "at": "law",
+    "see": "Benjamin Netanyahu",
+    "credit": "FILE FOOTAGE: Israeli News Company, 2016, CC BY-SA 3.0"
+   },
+   "say": "net-an-yah-hoo subsequently told demonstrators to abide by the law while calling for further demonstrations."
+  },
+  {
+   "id": "05-outro",
+   "text": "How can political leaders balance free protest with public safety? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How can leaders balance protest with safety?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Chenspec, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Ayalon_Highway_-_Tel_Aviv,_January_2025_05.jpg",
+   "title": "Ayalon Highway - Tel Aviv, January 2025 05.jpg",
+   "q": "Tel Aviv highway"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: Avi Ohayon, CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Benjamin_Netanyahu,_February_2023.jpg",
+   "title": "Benjamin Netanyahu, February 2023.jpg",
+   "q": "Benjamin Netanyahu"
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: Chenspec, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Ayalon_Highway_-_Tel_Aviv,_January_2025_06.jpg",
+   "title": "Ayalon Highway - Tel Aviv, January 2025 06.jpg",
+   "q": "Tel Aviv highway"
+  },
+  {
+   "file": "img-3.jpg",
+   "credit": "File photo: US Department of State, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Benjamin_Netanyahu_2018.jpg",
+   "title": "Benjamin Netanyahu 2018.jpg",
+   "q": "Benjamin Netanyahu"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: NYC Mayor's Office, 2026, CC BY 4.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:2026-07-21_Benjamin_Netanyahu_is_a_war_criminal._(20260722).webm",
+   "title": "2026-07-21 Benjamin Netanyahu is a war criminal. (20260722).webm",
+   "q": "Benjamin Netanyahu",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: NYC Mayor's Office, 2026, CC BY 4.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:2026-07-21_Benjamin_Netanyahu_is_a_war_criminal._(20260722).webm",
+   "title": "2026-07-21 Benjamin Netanyahu is a war criminal. (20260722).webm",
+   "q": "Benjamin Netanyahu",
+   "seg": 1
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "FILE FOOTAGE: NYC Mayor's Office, 2026, CC BY 4.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:2026-07-21_Benjamin_Netanyahu_is_a_war_criminal._(20260722).webm",
+   "title": "2026-07-21 Benjamin Netanyahu is a war criminal. (20260722).webm",
+   "q": "Benjamin Netanyahu",
+   "seg": 2
+  },
+  {
+   "file": "clip-3.mp4",
+   "credit": "FILE FOOTAGE: Israeli News Company, 2016, CC BY-SA 3.0",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Channel_2_-_Benjamin_Netanyahu.webm",
+   "title": "Channel 2 - Benjamin Netanyahu.webm",
+   "q": "Benjamin Netanyahu",
+   "seg": 0
+  },
+  {
+   "file": "clip-4.mp4",
+   "credit": "FILE FOOTAGE: Israeli News Company, 2016, CC BY-SA 3.0",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Channel_2_-_Benjamin_Netanyahu.webm",
+   "title": "Channel 2 - Benjamin Netanyahu.webm",
+   "q": "Benjamin Netanyahu",
+   "seg": 1
+  },
+  {
+   "file": "clip-5.mp4",
+   "credit": "FILE FOOTAGE: Israeli News Company, 2016, CC BY-SA 3.0",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Channel_2_-_Benjamin_Netanyahu.webm",
+   "title": "Channel 2 - Benjamin Netanyahu.webm",
+   "q": "Benjamin Netanyahu",
+   "seg": 2
+  },
+  {
+   "file": "clip-6.mp4",
+   "credit": "FILE FOOTAGE: Zionist Organization of America, 2016, CC BY 3.0",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Israel_Prime_Minister_Benjamin_Netanyahu.webm",
+   "title": "Israel Prime Minister Benjamin Netanyahu.webm",
+   "q": "Benjamin Netanyahu",
+   "seg": 0
+  },
+  {
+   "file": "clip-7.mp4",
+   "credit": "FILE FOOTAGE: Zionist Organization of America, 2016, CC BY 3.0",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Israel_Prime_Minister_Benjamin_Netanyahu.webm",
+   "title": "Israel Prime Minister Benjamin Netanyahu.webm",
+   "q": "Benjamin Netanyahu",
+   "seg": 1
+  },
+  {
+   "file": "clip-8.mp4",
+   "credit": "FILE FOOTAGE: Zionist Organization of America, 2016, CC BY 3.0",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Israel_Prime_Minister_Benjamin_Netanyahu.webm",
+   "title": "Israel Prime Minister Benjamin Netanyahu.webm",
+   "q": "Benjamin Netanyahu",
+   "seg": 2
+  }
+ ],
+ "pronunciation_hold": [
+  "Yair"
+ ],
+ "ms_voice": "en-US-BrianNeural",
+ "ms_rate": "+12%",
+ "ms_pitch": "+5Hz",
+ "ms_volume": "+8%",
+ "ms_punch": "soft"
+}
