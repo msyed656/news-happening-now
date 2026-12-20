@@ -1,0 +1,185 @@
+{
+ "id": "0808-short",
+ "flavor": "mystery",
+ "format": "short",
+ "style": "journalism",
+ "tone": "conflict",
+ "comp": "studio",
+ "voice": "af_heart",
+ "date": "Dec 20, 2026",
+ "region": "Gulf of Oman",
+ "title": "Iran Widens Maritime Attacks Beyond Strait of Hormuz #shorts",
+ "story": "Iran widens maritime war beyond Strait of Hormuz, targeting ships at anchor",
+ "sources": [
+  "investing.com: https://au.investing.com/news/economy-news/iran-war-threatens-gulf-shipping-as-tehran-tightens-hormuz-restrictions-4830755",
+  "clashreport.com: https://clashreport.com/world/articles/iran-widens-attacks-beyond-strait-of-hormuz-to-target-ship-to-ship-oil-transfers-n6poacpqrf",
+  "timesofisrael.com: https://www.timesofisrael.com/iran-reportedly-hits-at-least-8-oil-tankers-across-mideast-within-24-hours/",
+  "washingtontimes.com: https://www.washingtontimes.com/news/2026/dec/17/irgc-declares-new-era-maritime-control-4-ships-explode-strait-hormuz/",
+  "hindustantimes.com: https://www.hindustantimes.com/world-news/iran-expands-attacks-across-persian-gulf-hits-14-vessels-since-december-13-report-101797700651288.html",
+  "gulfnews.com: https://gulfnews.com/world/mena/us-iran-tensions-strait-of-hormuz-tensions-rise-as-tanker-attacks-fuel-regional-concerns-1.500788071"
+ ],
+ "image_queries": [
+  "Gulf of Oman oil tanker",
+  "Fujairah anchorage"
+ ],
+ "footage_queries": [
+  "Gulf of Oman oil tanker",
+  "Fujairah anchorage shipping",
+  "Strait of Hormuz waters",
+  "US Navy escort ship",
+  "Iran military patrol",
+  "commercial oil tanker at sea",
+  "Oman coastal waters",
+  "Basra port waterway",
+  "shuttle tanker vessel",
+  "maritime salvage craft"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "Reuters and The Times of Israel report Iran hit at least eight oil tankers in a single 24-hour window, widening attacks beyond the Strait of Hormuz.",
+   "src": "reuters.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "OIL TANKERS HIT",
+    "big": "Eight Tankers | Struck in Day",
+    "sub": "Attacks widen past Hormuz",
+    "subAt": "attacks",
+    "photo": "img-0.jpg",
+    "see": "Gulf of Oman oil tanker",
+    "credit": "File photo: Cindy Saine, Public domain"
+   },
+   "say": "Reuters and The Times of Israel report Iran hit at least eight oil tankers in a single 24-hour window, widening attacks beyond the Strait of Hor-mooz."
+  },
+  {
+   "id": "01-quote",
+   "text": "The Islamic Revolutionary Guard Corps declared a \"new era in maritime\" control, targeting vessels performing unauthorized transfers.",
+   "src": "washingtontimes.com",
+   "vis": {
+    "type": "quote",
+    "quote": "new era in maritime",
+    "who": "Islamic Revolutionary Guard Corps",
+    "at": "maritime",
+    "bg": "clip-2.mp4",
+    "credit": "FILE FOOTAGE: U.S. Central Command Public Affairs, 2026, Public domain (US government, DVIDS)"
+   }
+  },
+  {
+   "id": "02-photo",
+   "text": "Gregory Brew, Senior Analyst at Eurasia Group, told The Washington Post that Fujairah's crowded anchorages make for a target-rich environment for the Iranians.",
+   "src": "investing.com",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-0.mp4",
+    "caption": "Fujairah anchorage target zone",
+    "see": "Fujairah anchorage",
+    "credit": "FILE FOOTAGE: [null Courtesy], Take, Public domain"
+   },
+   "say": "Gregory Brew, Senior Analyst at Eurasia Group, told The Washington Post that Foo-jair-uh's crowded anchorages make for a target-rich environment for the Iranians."
+  },
+  {
+   "id": "03-number",
+   "text": "John Walker of EOS Risk Group told The Washington Post and CNN that U.S. escorts cannot guarantee safe passage, while John Walker of EOS Risk Group stated transit insurance premiums rose 40 times pre-war levels.",
+   "src": "hindustantimes.com",
+   "vis": {
+    "type": "number",
+    "title": "Transit Insurance Cost",
+    "items": [
+     {
+      "value": "40 times",
+      "label": "pre-war levels"
+     }
+    ],
+    "bg": "clip-3.mp4",
+    "credit": "FILE FOOTAGE: U.S. Central Command Public Affairs, 2026, Public domain (US government, DVIDS)"
+   }
+  },
+  {
+   "id": "04-headline",
+   "text": "While multiple oil tankers and commercial vessels have been struck or confirmed by the UKMTO, the exact mechanisms behind individual blasts lack independent verification.",
+   "src": "clashreport.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "BLAST MECHANISMS",
+    "big": "Independent | Verification Lacking",
+    "sub": "Details still unconfirmed",
+    "subAt": "unconfirmed",
+    "photo": "clip-1.mp4",
+    "see": "Strait of Hormuz waters",
+    "credit": "FILE FOOTAGE: U.S. Naval Forces Central Command / U.S. 5th Fleet, 2023, Public domain (US government, DVIDS)"
+   }
+  },
+  {
+   "id": "05-outro",
+   "text": "How do shipping firms adapt when traditional naval escorts cannot guarantee safe passage? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How do shipping firms adapt to escort limits?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Cindy Saine, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Mike_Pompeo_talks_about_Gulf_of_Oman_tanker_attacks.jpg",
+   "title": "Mike Pompeo talks about Gulf of Oman tanker attacks.jpg",
+   "q": "Gulf of Oman oil tanker"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: [null Courtesy], Take, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:U_S_Forces_Disable_3rd_Oil_Tanker_Violating_Blockade_in_Gulf_of_Oman_(1010393).webm",
+   "title": "U S Forces Disable 3rd Oil Tanker Violating Blockade in Gulf of Oman (1010393).webm",
+   "q": "Gulf of Oman oil tanker",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: U.S. Naval Forces Central Command / U.S. 5th Fleet, 2023, Public domain (US government, DVIDS)",
+   "old": true,
+   "rel": true,
+   "page": "https://www.dvidshub.net/video/881959/second-merchant-vessel-seized-within-week-iran",
+   "title": "Second Merchant Vessel Seized within a Week by Iran",
+   "q": "Strait of Hormuz waters",
+   "seg": 0
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "FILE FOOTAGE: U.S. Central Command Public Affairs, 2026, Public domain (US government, DVIDS)",
+   "old": true,
+   "rel": true,
+   "page": "https://www.dvidshub.net/video/1010393/us-forces-disable-3rd-oil-tanker-violating-blockade-gulf-oman",
+   "title": "U.S. Forces Disable 3rd Oil Tanker Violating Blockade in Gulf of Oman",
+   "q": "Gulf of Oman oil tanker",
+   "seg": 0
+  },
+  {
+   "file": "clip-3.mp4",
+   "credit": "FILE FOOTAGE: U.S. Central Command Public Affairs, 2026, Public domain (US government, DVIDS)",
+   "old": true,
+   "rel": true,
+   "page": "https://www.dvidshub.net/video/1007639/us-marines-conduct-blockade-operations",
+   "title": "U.S. Marines Conduct Blockade Operations",
+   "q": "commercial oil tanker at sea",
+   "seg": 0
+  },
+  {
+   "file": "clip-4.mp4",
+   "credit": "FILE FOOTAGE: War.gov, 2019, Public domain (US government, DVIDS)",
+   "old": true,
+   "rel": true,
+   "page": "https://www.dvidshub.net/video/690799/unexploded-limpet-mine-removed-m-t-kokuka-courageous-gulf-oman",
+   "title": "Unexploded Limpet Mine Removed From M/T Kokuka Courageous in the Gulf of Oman",
+   "q": "Gulf of Oman oil tanker",
+   "seg": 0
+  }
+ ],
+ "speed": 1.03
+}
