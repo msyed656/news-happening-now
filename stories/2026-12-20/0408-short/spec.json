@@ -1,0 +1,195 @@
+{
+ "id": "0408-short",
+ "flavor": "care",
+ "format": "short",
+ "style": "poster",
+ "tone": "serious",
+ "comp": "studio",
+ "voice": "ms:en-US-BrianNeural",
+ "date": "Dec 20, 2026",
+ "region": "United States",
+ "title": "Massive Christmas Storm Threatens 35 States And Millions Traveling #shorts",
+ "story": "Powerful Christmas week storm threatens holiday travel for millions with snow, severe storms and flooding",
+ "sources": [
+  "cbsnews.com: https://www.cbsnews.com/news/holiday-travel-maps-storm-latest-forecast/",
+  "weather.com: https://weather.com/2026/12/19/forecast/regional/video/christmas-storm-threatens-travel-east-plains",
+  "9news.com: https://www.9news.com/article/news/nation-world/severe-weather-before-christmas-eastern-us-rain-snow-wind/507-b47134c3-f1a9-4990-b5c1-9d7a9d14ff22",
+  "ground.news: https://ground.news/article/significant-christmas-week-storm-to-hit-huge-swath-of-us",
+  "ksdk.com: https://www.ksdk.com/article/news/nation-world/severe-weather-before-christmas-eastern-us-rain-snow-wind/507-b47134c3-f1a9-4990-b5c1-9d7a9d14ff22"
+ ],
+ "image_queries": [
+  "winter snow storm traffic",
+  "airport holiday travel crowd"
+ ],
+ "footage_queries": [
+  "US winter snow storm",
+  "airport holiday travel lines",
+  "highway snow traffic",
+  "severe weather flooding",
+  "Pacific Northwest heavy rain",
+  "airplane on snowy runway",
+  "winter storm warnings",
+  "midwest winter snow",
+  "east coast heavy rain",
+  "holiday travel traffic jam"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "A massive cross-country storm system threatens holiday travel for millions across 35 states in the days leading up to Christmas.",
+   "src": "Fox Weather, CBS News",
+   "vis": {
+    "type": "headline",
+    "kicker": "MASSIVE STORM",
+    "big": "Storm Threatens | 35 States",
+    "sub": "Christmas week travel disrupted",
+    "subAt": "travel",
+    "see": "winter snow storm traffic"
+   }
+  },
+  {
+   "id": "01-number",
+   "text": "AAA anticipates 121.46 million Americans will travel by road at least 50 miles from home during the holiday period.",
+   "src": "CBS News",
+   "vis": {
+    "type": "number",
+    "title": "Road Travelers",
+    "items": [
+     {
+      "value": "121.46 million",
+      "label": "Americans traveling by road",
+      "at": "121.46"
+     }
+    ],
+    "bg": "clip-1.mp4",
+    "credit": "FILE FOOTAGE: 436th Airlift Wing, 2019, Public domain (US government, DVIDS)"
+   }
+  },
+  {
+   "id": "02-number",
+   "text": "The FAA reports that more than 49,000 flights are expected on both Tuesday and Wednesday.",
+   "src": "9NEWS, WNEP, 13WMAZ",
+   "vis": {
+    "type": "number",
+    "title": "Flight Volume",
+    "items": [
+     {
+      "value": "49,000+",
+      "label": "flights expected",
+      "at": "49,000"
+     }
+    ],
+    "bg": "clip-0.mp4",
+    "credit": "FILE FOOTAGE: U.S. Coast Guard East, 2009, Public domain (US government, DVIDS)"
+   }
+  },
+  {
+   "id": "03-quote",
+   "text": "National Weather Service meteorologist Josh Weiss says the busy travel day of December 23 could be quite difficult across the eastern half of the United States.",
+   "src": "9NEWS, WNEP, 13WMAZ",
+   "vis": {
+    "type": "quote",
+    "quote": "expect travel delays, expect travel cancellations",
+    "who": "Josh Weiss, NWS meteorologist",
+    "at": "difficult"
+   },
+   "say": "National Weather Service mee-tee-uh-rawl-uh-jist Josh Weiss says the busy travel day of December 23 could be quite difficult across the eastern half of the United States."
+  },
+  {
+   "id": "04-photo",
+   "text": "The system brings heavy snow and rain from the Plains and Midwest into the South and East Coast.",
+   "src": "CBS News, AccuWeather, 9NEWS",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-1.mp4",
+    "caption": "Heavy snow and rain nationwide",
+    "see": "airport holiday travel lines",
+    "at": "system",
+    "credit": "FILE FOOTAGE: 436th Airlift Wing, 2019, Public domain (US government, DVIDS)"
+   }
+  },
+  {
+   "id": "05-headline",
+   "text": "Conditions should gradually improve by Christmas Day, although lingering wind and snow could remain an issue around the Great Lakes and Northeast.",
+   "src": "CBS News",
+   "vis": {
+    "type": "headline",
+    "kicker": "CHRISTMAS DAY",
+    "big": "Conditions Set | To Improve",
+    "sub": "Lingering wind and snow",
+    "subAt": "improve",
+    "photo": "clip-0.mp4",
+    "see": "winter storm warnings",
+    "credit": "FILE FOOTAGE: U.S. Coast Guard East, 2009, Public domain (US government, DVIDS)"
+   }
+  },
+  {
+   "id": "06-outro",
+   "text": "How will you adjust your holiday travel plans for this storm? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How will you adjust your holiday travel plans?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: U.S. Coast Guard East, 2009, Public domain (US government, DVIDS)",
+   "old": true,
+   "rel": true,
+   "page": "https://www.dvidshub.net/video/316290/air-station-elizabeth-city-c-130j-hercules-crew-warns-boaters-nc-nj-impending-winter-storm",
+   "title": "Air Station Elizabeth City C-130J Hercules crew warns boaters from N.C. to N.J. of impending winter storm",
+   "q": "winter storm warnings",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: 436th Airlift Wing, 2019, Public domain (US government, DVIDS)",
+   "old": true,
+   "rel": true,
+   "page": "https://www.dvidshub.net/video/654431/airfield-management-tests-runway-friction",
+   "title": "Airfield Management Tests Runway Friction",
+   "q": "US winter snow storm",
+   "seg": 0
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "FILE FOOTAGE: NOAA, 21 J, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:NOAA_Satellites_Monitor_Severe_Weather_and_Smoke_(NESDIS_2023-07-21_2023_07_21_Northeast_Inundated_Flooding_Smoke).webm",
+   "title": "NOAA Satellites Monitor Severe Weather and Smoke (NESDIS 2023-07-21 2023 07 21 Northeast Inundated Flooding Smoke).webm",
+   "q": "severe weather flooding",
+   "seg": 0
+  },
+  {
+   "file": "clip-3.mp4",
+   "credit": "FILE FOOTAGE: NOAA, 21 J, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:NOAA_Satellites_Monitor_Severe_Weather_and_Smoke_(NESDIS_2023-07-21_2023_07_21_Northeast_Inundated_Flooding_Smoke).webm",
+   "title": "NOAA Satellites Monitor Severe Weather and Smoke (NESDIS 2023-07-21 2023 07 21 Northeast Inundated Flooding Smoke).webm",
+   "q": "severe weather flooding",
+   "seg": 1
+  },
+  {
+   "file": "clip-4.mp4",
+   "credit": "FILE FOOTAGE: NOAA, 21 J, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:NOAA_Satellites_Monitor_Severe_Weather_and_Smoke_(NESDIS_2023-07-21_2023_07_21_Northeast_Inundated_Flooding_Smoke).webm",
+   "title": "NOAA Satellites Monitor Severe Weather and Smoke (NESDIS 2023-07-21 2023 07 21 Northeast Inundated Flooding Smoke).webm",
+   "q": "severe weather flooding",
+   "seg": 2
+  }
+ ],
+ "ms_voice": "en-US-BrianNeural",
+ "ms_rate": "+12%",
+ "ms_pitch": "+5Hz",
+ "ms_volume": "+8%",
+ "ms_punch": "soft"
+}
