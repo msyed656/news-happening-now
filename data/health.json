@@ -1,17 +1,6 @@
 {
  "checks": [
   {
-   "at": "2026-12-12T15:12:26.105Z",
-   "ok": false,
-   "problems": [
-    {
-     "what": "4-hourly long-form is late",
-     "detail": "last one uploaded 8.0 h ago: https://youtube.com/shorts/FQ_uOyy2Jhk"
-    }
-   ],
-   "actions": []
-  },
-  {
    "at": "2026-12-12T15:21:48.881Z",
    "ok": true,
    "problems": [],
@@ -7371,7 +7360,20 @@
    "actions": [
     "restarted the hourly Short chain"
    ]
+  },
+  {
+   "at": "2026-12-20T07:44:29.000Z",
+   "ok": false,
+   "problems": [
+    {
+     "what": "Run 50592045469 failed",
+     "detail": "The script did not pass the format gate.",
+     "fix": "retry",
+     "log": "make\tMake the video\t2026-12-20T07:14:38.3923199Z if (spec.pronunciation_hold?.length) throw new Error(`pronunciation still wrong for: ${spec.pronunciation_hold.join(', ')} (add a respelling to kit/qa/news-terms.tsv); not uploaded`);\nmake\tMake the video\t2026-12-20T07:14:38.3925843Z Error: pronunciation still wrong for: Bundibugyo, Ghebergesus (add a respelling to kit/qa/news-terms.tsv); not uploaded\nmake\tMake the video\t2026-12-20T07:14:38.3989531Z UPLOAD FAILED: \nmake\tMake the video\t2026-12-20T07:14:38.4418708Z ##[error]Process completed with exit code 1."
+    }
+   ],
+   "actions": []
   }
  ],
- "status": "Hourly Short is late; Run 50592045469 failed"
+ "status": "Run 50592045469 failed"
 }
