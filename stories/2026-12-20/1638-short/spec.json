@@ -1,0 +1,295 @@
+{
+ "id": "1638-short",
+ "flavor": "news",
+ "format": "short",
+ "style": "journalism",
+ "tone": "tragedy",
+ "comp": "studio",
+ "voice": "af_heart",
+ "date": "Dec 20, 2026",
+ "region": "Serbia",
+ "title": "US Links Russia to Serbia Plant Blasts #shorts",
+ "story": "U.S. Links Russia's GRU Military Intelligence to Serbia Plant Blasts, NYT Reports",
+ "sources": [
+  "ft.com: https://www.ft.com/content/62bc5695-3346-4886-86ac-966604afb562?syn-25a6b1a6=1",
+  "kyivpost.com: https://www.kyivpost.com/post/93477",
+  "internazionale.it: https://www.internazionale.it/ultime-notizie-reuters/2026/12/19/us-links-russia-s-gru-military-intelligence-to-serbia-plant-blasts-nyt-reports",
+  "the-independent.com: https://www.the-independent.com/news/world/europe/serbia-belgrade-explosion-russia-cause-b3105856.html"
+ ],
+ "image_queries": [
+  "Belgrade Serbia",
+  "Russian flag"
+ ],
+ "footage_queries": [
+  "Serbia factory",
+  "Belgrade explosion",
+  "Russian intelligence",
+  "US intelligence assessment",
+  "Serbia military",
+  "Barič Serbia",
+  "Belgrade suburb",
+  "Serbia explosives",
+  "investigation scene",
+  "rescue workers"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "U.S. intelligence assesses that Russia's military intelligence agency was responsible for a series of explosions at a Serbian explosives factory, according to The New York Times, Reuters, the Financial Times, and the Kyiv Post.",
+   "src": "The New York Times, Reuters, Financial Times, Kyiv Post",
+   "vis": {
+    "type": "headline",
+    "kicker": "U.S. ASSESSMENT",
+    "big": "Russia GRU Linked | To Serbia Blasts",
+    "sub": "Intelligence report",
+    "subAt": "intelligence",
+    "photo": "img-2.jpg",
+    "see": "Belgrade Serbia",
+    "credit": "File photo: Petar Milošević, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "01-headline",
+   "text": "The explosions occurred on December 12 at the Prva Iskra explosives complex in Barič, a suburb near Belgrade.",
+   "src": "Financial Times, Kyiv Post",
+   "vis": {
+    "type": "headline",
+    "kicker": "FACTORY BLAST",
+    "big": "December 12 Blast | In Barič Serbia",
+    "sub": "Explosives factory",
+    "subAt": "complex",
+    "photo": "img-0.jpg",
+    "see": "Belgrade Serbia",
+    "credit": "File photo: Petar Milošević, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "02-number",
+   "text": "The Financial Times and TV Asahi report 16 people killed, while The New York Times and The Independent note 14 people killed, with more than 1,600 to 1,700 people injured, according to outlets.",
+   "src": "Financial Times, TV Asahi, The New York Times, The Independent, Mirror Now",
+   "vis": {
+    "type": "number",
+    "title": "Casualties and Injuries",
+    "items": [
+     {
+      "value": "14",
+      "label": "people killed",
+      "at": "killed"
+     },
+     {
+      "value": "1,600",
+      "label": "people injured",
+      "at": "injured"
+     }
+    ]
+   }
+  },
+  {
+   "id": "03-quote",
+   "text": "The Russian foreign ministry said in a statement on Friday that it was \"outraged\" by the \"malicious insinuations seeking to suggest a 'Russian connection' to the incident.”",
+   "src": "Financial Times",
+   "vis": {
+    "type": "headline",
+    "big": "Russian foreign ministry",
+    "sub": "",
+    "photo": "img-1.jpg",
+    "see": "Russian foreign ministry",
+    "credit": "File photo: Jack Versloot from Beijing, CC BY 2.0"
+   }
+  },
+  {
+   "id": "04-quote",
+   "text": "Serbia's interim president Aleksandar Čupić stated that he does not exclude any scenario and called for international assistance.",
+   "src": "Financial Times",
+   "vis": {
+    "type": "quote",
+    "quote": "I do not exclude any scenario",
+    "who": "Aleksandar Čupić, Interim President",
+    "at": "scenario"
+   }
+  },
+  {
+   "id": "05-outro",
+   "text": "What does this intelligence assessment change for regional stability? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "What does this change for regional stability?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Petar Milošević, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Church_of_Saint_Sava_(Belgrade,_Serbia).jpg",
+   "title": "Church of Saint Sava (Belgrade, Serbia).jpg",
+   "q": "Belgrade Serbia"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: Jack Versloot from Beijing, CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Ministry_of_Foreign_Affairs_building_in_Moscow,_Russian_Federation.jpg",
+   "title": "Ministry of Foreign Affairs building in Moscow, Russian Federation.jpg",
+   "q": "Russian foreign ministry"
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: Petar Milošević, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:%D0%A1%D1%82%D0%B0%D0%BA%D0%BB%D0%B5%D1%9A%D0%B0%D0%BA,_%D0%91%D0%BE%D1%82%D0%B0%D0%BD%D0%B8%D1%87%D0%BA%D0%B0_%D0%B1%D0%B0%D1%88%D1%82%D0%B0_%D0%88%D0%B5%D0%B2%D1%80%D0%B5%D0%BC%D0%BE%D0%B2%D0%B0%D1%86_(greenhouse_Jevremovac_Botanical_Garden,_Belgrade,_Serbia).jpg",
+   "title": "Стаклењак, Ботаничка башта Јевремовац (greenhouse Jevremovac Botanical Garden, Belgrade, Serbia).jpg",
+   "q": "Belgrade Serbia"
+  },
+  {
+   "file": "img-3.jpg",
+   "credit": "File photo: Francyfabb, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Russian_Tsardom_Flag.png",
+   "title": "Russian Tsardom Flag.png",
+   "q": "Russian flag"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: TECHNOKRATIA, 1998, CC BY-SA 4.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:19980417_MIRANDA,_Kolos,_Belgrade,_Serbia_-_DJ_Greg_mix_-_VJ_TECHNO.webm",
+   "title": "19980417 MIRANDA, Kolos, Belgrade, Serbia - DJ Greg mix - VJ TECHNO.webm",
+   "q": "Belgrade Serbia",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: TECHNOKRATIA, 1998, CC BY-SA 4.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:19980417_MIRANDA,_Kolos,_Belgrade,_Serbia_-_DJ_Greg_mix_-_VJ_TECHNO.webm",
+   "title": "19980417 MIRANDA, Kolos, Belgrade, Serbia - DJ Greg mix - VJ TECHNO.webm",
+   "q": "Belgrade Serbia",
+   "seg": 1
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "FILE FOOTAGE: TECHNOKRATIA, 1998, CC BY-SA 4.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:19980417_MIRANDA,_Kolos,_Belgrade,_Serbia_-_DJ_Greg_mix_-_VJ_TECHNO.webm",
+   "title": "19980417 MIRANDA, Kolos, Belgrade, Serbia - DJ Greg mix - VJ TECHNO.webm",
+   "q": "Belgrade Serbia",
+   "seg": 2
+  },
+  {
+   "file": "clip-3.mp4",
+   "credit": "FILE FOOTAGE: TECHNOKRATIA, 1995, CC BY-SA 4.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:19950212_NUCLEUS,_Industria,_Belgrade,_Serbia.webm",
+   "title": "19950212 NUCLEUS, Industria, Belgrade, Serbia.webm",
+   "q": "Belgrade Serbia",
+   "seg": 0
+  },
+  {
+   "file": "clip-4.mp4",
+   "credit": "FILE FOOTAGE: TECHNOKRATIA, 1995, CC BY-SA 4.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:19950212_NUCLEUS,_Industria,_Belgrade,_Serbia.webm",
+   "title": "19950212 NUCLEUS, Industria, Belgrade, Serbia.webm",
+   "q": "Belgrade Serbia",
+   "seg": 1
+  },
+  {
+   "file": "clip-5.mp4",
+   "credit": "FILE FOOTAGE: TECHNOKRATIA, 1995, CC BY-SA 4.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:19950212_NUCLEUS,_Industria,_Belgrade,_Serbia.webm",
+   "title": "19950212 NUCLEUS, Industria, Belgrade, Serbia.webm",
+   "q": "Belgrade Serbia",
+   "seg": 2
+  },
+  {
+   "file": "clip-6.mp4",
+   "credit": "FILE FOOTAGE: The Justice Department, 2018, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Grand_Jury_Indicts_12_Russian_Intelligence_Officers_for_Hacking_Offenses_Related_to_2016_Election.webm",
+   "title": "Grand Jury Indicts 12 Russian Intelligence Officers for Hacking Offenses Related to 2016 Election.webm",
+   "q": "Russian intelligence",
+   "seg": 0
+  },
+  {
+   "file": "clip-7.mp4",
+   "credit": "FILE FOOTAGE: The Justice Department, 2018, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Grand_Jury_Indicts_12_Russian_Intelligence_Officers_for_Hacking_Offenses_Related_to_2016_Election.webm",
+   "title": "Grand Jury Indicts 12 Russian Intelligence Officers for Hacking Offenses Related to 2016 Election.webm",
+   "q": "Russian intelligence",
+   "seg": 1
+  },
+  {
+   "file": "clip-8.mp4",
+   "credit": "FILE FOOTAGE: The Justice Department, 2018, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Grand_Jury_Indicts_12_Russian_Intelligence_Officers_for_Hacking_Offenses_Related_to_2016_Election.webm",
+   "title": "Grand Jury Indicts 12 Russian Intelligence Officers for Hacking Offenses Related to 2016 Election.webm",
+   "q": "Russian intelligence",
+   "seg": 2
+  },
+  {
+   "file": "clip-9.mp4",
+   "credit": "FILE FOOTAGE: Centers for Disease Control and Prevention, 2010, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:VSI-_Vaccination_Scene_Investigation.webm",
+   "title": "VSI- Vaccination Scene Investigation.webm",
+   "q": "investigation scene",
+   "seg": 0
+  },
+  {
+   "file": "clip-10.mp4",
+   "credit": "FILE FOOTAGE: Centers for Disease Control and Prevention, 2010, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:VSI-_Vaccination_Scene_Investigation.webm",
+   "title": "VSI- Vaccination Scene Investigation.webm",
+   "q": "investigation scene",
+   "seg": 1
+  },
+  {
+   "file": "clip-11.mp4",
+   "credit": "FILE FOOTAGE: Centers for Disease Control and Prevention, 2010, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:VSI-_Vaccination_Scene_Investigation.webm",
+   "title": "VSI- Vaccination Scene Investigation.webm",
+   "q": "investigation scene",
+   "seg": 2
+  },
+  {
+   "file": "clip-12.mp4",
+   "credit": "FILE FOOTAGE: TECHNOKRATIA, 1995, CC BY-SA 4.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:19950506_Barney_York,_Industria,_Belgrade,_Serbia.webm",
+   "title": "19950506 Barney York, Industria, Belgrade, Serbia.webm",
+   "q": "Belgrade Serbia",
+   "seg": 0
+  },
+  {
+   "file": "clip-13.mp4",
+   "credit": "FILE FOOTAGE: TECHNOKRATIA, 1995, CC BY-SA 4.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:19950506_Barney_York,_Industria,_Belgrade,_Serbia.webm",
+   "title": "19950506 Barney York, Industria, Belgrade, Serbia.webm",
+   "q": "Belgrade Serbia",
+   "seg": 1
+  }
+ ],
+ "speed": 1.03
+}
