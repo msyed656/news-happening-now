@@ -1,0 +1,234 @@
+{
+ "id": "0208-short",
+ "flavor": "mystery",
+ "format": "short",
+ "style": "journalism",
+ "tone": "conflict",
+ "comp": "studio",
+ "voice": "af_heart",
+ "date": "Dec 20, 2026",
+ "region": "Cuba",
+ "title": "Cuba Warns US Of Hell On Earth As Tensions Rise #shorts",
+ "story": "Cuba’s leader warns of ‘hell on earth’ if attacked as tensions with US rise",
+ "sources": [
+  "straitstimes.com: https://www.straitstimes.com/world/cuba-leader-vows-hell-on-earth-if-attacked-after-trump-comments",
+  "cibercuba.com: https://en.cibercuba.com/noticias/2026-12-19-u1-e208512-s27061-nid348702-diaz-canel-promete-infierno-tierra-posible-agresion",
+  "newscord.org: https://newscord.org/article/daz-canel-warns-any-invader-faces-hell-on-earth-in-cuba--Story_20261219_Cubasleaderwarnsofhebd958880",
+  "timesnownews.com: https://www.timesnownews.com/world/cuba-president-miguel-daz-canel-warning-us-military-action-trump-article-156700458",
+  "heraldousa.com: https://www.heraldousa.com/latestnews/2026/12/19/diaz-canel-promises-hell-on-earth-if-us-attacks-107484.html",
+  "clashreport.com: https://clashreport.com/world/articles/cuba-warns-of-hell-on-earth-for-any-invader-as-u-s-pressure-mounts-gfmi4bez2qs"
+ ],
+ "image_queries": [
+  "Havana skyline",
+  "Miguel Díaz-Canel"
+ ],
+ "footage_queries": [
+  "Havana Cuba",
+  "National Assembly of People's Power Cuba",
+  "Miguel Díaz-Canel",
+  "Donald Trump Mar-a-Lago",
+  "Cuban military readiness",
+  "Havana streets",
+  "US Capitol building",
+  "White House Washington DC",
+  "Florida coastline",
+  "Caribean sea"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "Cuba has prepared its territory to become hell on earth for any invader, according to Cuban President Miguel Díaz-Canel.",
+   "src": "clashreport.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "CUBA WARNING",
+    "big": "Hell On Earth | For Invaders",
+    "sub": "Diaz-Canel warning",
+    "subAt": "Diaz-Canel",
+    "photo": "img-0.jpg",
+    "see": "Miguel Díaz-Canel",
+    "credit": "File photo: Jorge Royan, CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "01-photo",
+   "text": "This comes as tensions rise with the United States, following nearly 70 years of revolutionary history, according to Clash Report.",
+   "src": "Clash Report",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-4.mp4",
+    "caption": "Rising US tensions",
+    "at": "tensions",
+    "see": "Havana Cuba",
+    "credit": "FILE FOOTAGE: TeleSUR English, 2026, Public domain"
+   }
+  },
+  {
+   "id": "02-quote",
+   "text": "US President Donald Trump predicted that something very dramatic and positive would happen in Cuba within two years.",
+   "src": "straitstimes.com",
+   "vis": {
+    "type": "quote",
+    "quote": "something very dramatic and positive",
+    "who": "Donald Trump, US President",
+    "at": "positive",
+    "photo": "clip-0.mp4",
+    "see": "Donald Trump",
+    "credit": "FILE FOOTAGE: The White House, 2025, Public domain",
+    "bg": "clip-0.mp4"
+   }
+  },
+  {
+   "id": "03-number",
+   "text": "Cuba has intensified defense readiness, holding over 1,700 local defense exercises, according to Clash Report.",
+   "src": "Clash Report",
+   "vis": {
+    "type": "number",
+    "title": "Defense Exercises",
+    "items": [
+     {
+      "value": "1,700+",
+      "label": "Local exercises",
+      "at": "1,700"
+     }
+    ],
+    "bg": "clip-2.mp4",
+    "credit": "FILE FOOTAGE: The White House, 2025, Public domain"
+   }
+  },
+  {
+   "id": "04-headline",
+   "text": "It is not yet confirmed whether the United States has made a formal decision to launch a military attack.",
+   "src": "cibercuba.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "STATUS UNCONFIRMED",
+    "big": "No Formal Attack | Plans Yet",
+    "sub": "Official status",
+    "subAt": "confirmed",
+    "photo": "clip-1.mp4",
+    "see": "White House Washington DC",
+    "credit": "FILE FOOTAGE: The White House, 2025, Public domain"
+   }
+  },
+  {
+   "id": "05-outro",
+   "text": "How can diplomatic talks resolve this crisis? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How can diplomatic talks resolve this crisis?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Jorge Royan, CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:A_95_year_old_woman_with_her_pet_rooster,_Havana,_Cuba.jpg",
+   "title": "A 95 year old woman with her pet rooster, Havana, Cuba.jpg",
+   "q": "Havana Cuba"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: Ad Meskens, CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:South_facade_of_the_White_House,_Washington_DC,_as_seen_from_the_Washington_Monument.jpg",
+   "title": "South facade of the White House, Washington DC, as seen from the Washington Monument.jpg",
+   "q": "White House Washington DC"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: The White House, 2025, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Donald_Trump_signs_executive_orders_on_January_30,_2025.webm",
+   "title": "Donald Trump signs executive orders on January 30, 2025.webm",
+   "q": "Donald Trump",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: The White House, 2025, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Donald_Trump_signs_executive_orders_on_January_30,_2025.webm",
+   "title": "Donald Trump signs executive orders on January 30, 2025.webm",
+   "q": "Donald Trump",
+   "seg": 1
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "FILE FOOTAGE: The White House, 2025, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Donald_Trump_signs_executive_orders_on_January_30,_2025.webm",
+   "title": "Donald Trump signs executive orders on January 30, 2025.webm",
+   "q": "Donald Trump",
+   "seg": 2
+  },
+  {
+   "file": "clip-3.mp4",
+   "credit": "FILE FOOTAGE: G. Edward Johnson, 2025, CC BY 4.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:2025-12-17_White_House_ballroom_construction_Washington_DC_11-23-28_1.webm",
+   "title": "2025-12-17 White House ballroom construction Washington DC 11-23-28 1.webm",
+   "q": "White House Washington DC",
+   "seg": 0
+  },
+  {
+   "file": "clip-4.mp4",
+   "credit": "FILE FOOTAGE: TeleSUR English, 2026, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Cuba_on_Washington-Havana_tensions.webm",
+   "title": "Cuba on Washington-Havana tensions.webm",
+   "q": "Havana Cuba",
+   "seg": 0
+  },
+  {
+   "file": "clip-5.mp4",
+   "credit": "FILE FOOTAGE: TeleSUR English, 2026, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Cuba_on_Washington-Havana_tensions.webm",
+   "title": "Cuba on Washington-Havana tensions.webm",
+   "q": "Havana Cuba",
+   "seg": 1
+  },
+  {
+   "file": "clip-6.mp4",
+   "credit": "FILE FOOTAGE: TeleSUR English, 2026, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Cuba_on_Washington-Havana_tensions.webm",
+   "title": "Cuba on Washington-Havana tensions.webm",
+   "q": "Havana Cuba",
+   "seg": 2
+  },
+  {
+   "file": "clip-7.mp4",
+   "credit": "FILE FOOTAGE: The Trump White House, 2025, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:2025_White_House_Easter_Egg_Roll.webm",
+   "title": "2025 White House Easter Egg Roll.webm",
+   "q": "White House Washington DC",
+   "seg": 0
+  },
+  {
+   "file": "clip-8.mp4",
+   "credit": "FILE FOOTAGE: The Trump White House, 2025, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:2025_White_House_Easter_Egg_Roll.webm",
+   "title": "2025 White House Easter Egg Roll.webm",
+   "q": "White House Washington DC",
+   "seg": 1
+  }
+ ],
+ "speed": 1.03
+}
