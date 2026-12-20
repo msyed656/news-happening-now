@@ -1,0 +1,151 @@
+{
+ "id": "0838-short",
+ "flavor": "care",
+ "format": "short",
+ "style": "poster",
+ "tone": "serious",
+ "comp": "studio",
+ "voice": "ms:en-US-BrianNeural",
+ "date": "Dec 20, 2026",
+ "region": "Japan",
+ "title": "Japan Issues Rare Megaquake Warning After Magnitude 7.4 Earthquake #shorts",
+ "story": "Japan issues ‘megaquake’ warning after magnitude 7.4 earthquake",
+ "sources": [
+  "dimsumdaily.hk: https://www.dimsumdaily.hk/japan-issues-week-long-megaquake-warning-after-violent-magnitude-7-4-earthquake-rattles-eastern-hokkaido/",
+  "alarabiya.net: https://english.alarabiya.net/News/world/2026/12/19/japan-warns-of-possible-major-earthquake-after-magnitude-74-quake-off-hokkaido",
+  "gbnews.com: https://www.gbnews.com/news/japan-earthquake-urgent-megaquake-warning-issued-millions",
+  "thehill.com: https://thehill.com/homenews/ap/ap-international/ap-a-quake-recording-magnitude-7-2-shakes-eastern-hokkaido-japans-weather-agency-says/"
+ ],
+ "image_queries": [
+  "Japan Meteorological Agency building",
+  "Hokkaido coastline Japan"
+ ],
+ "footage_queries": [
+  "Japan earthquake damage",
+  "Hokkaido Japan coast",
+  "Japan Meteorological Agency",
+  "Nemuro Hokkaido Japan",
+  "Chishima Trench map",
+  "Japan tsunami preparedness",
+  "Tokyo emergency management",
+  "Japan seismic monitoring",
+  "Hokkaido street view",
+  "Japan disaster drill"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "Japan just issued a rare megaquake advisory after a powerful 7.4 magnitude earthquake struck off the coast of Hokkaido.",
+   "src": "thehill.com; dimsumdaily.hk",
+   "vis": {
+    "type": "headline",
+    "kicker": "JAPAN QUAKE",
+    "big": "Megaquake Warning | Issued After 7.4 Quake",
+    "sub": "Rare advisory issued for 182 municipalities",
+    "subAt": "advisory",
+    "see": "Hokkaido coastline Japan"
+   },
+   "say": "Japan just issued a rare megaquake advisory after a powerful 7.4 magnitude earthquake struck off the coast of Hoe-kah-doe."
+  },
+  {
+   "id": "01-number",
+   "text": "The Japan Meteorological Agency revised the tremor up to magnitude 7.4 at a depth of 52 kilometers.",
+   "src": "dimsumdaily.hk; thehill.com",
+   "vis": {
+    "type": "number",
+    "title": "Earthquake Stats",
+    "items": [
+     {
+      "value": "7.4",
+      "label": "Magnitude",
+      "at": "7.4"
+     },
+     {
+      "value": "52",
+      "label": "Depth in km",
+      "at": "52"
+     }
+    ]
+   }
+  },
+  {
+   "id": "02-number",
+   "text": "Officials say the estimated probability of a magnitude 8 or greater earthquake within the next week rose from 0.1% to roughly 1%.",
+   "src": "thehill.com; timesnownews.com",
+   "vis": {
+    "type": "number",
+    "title": "Probability Increase",
+    "items": [
+     {
+      "value": "1%",
+      "label": "One week risk",
+      "at": "1%"
+     }
+    ]
+   }
+  },
+  {
+   "id": "03-quote",
+   "text": "Disaster Management Minister Goshi Hosono urged residents to stay calm and continue daily routines while paying close attention.",
+   "src": "thehill.com",
+   "vis": {
+    "type": "quote",
+    "quote": "Please do stay calm and continue on your daily routine",
+    "who": "Goshi Hosono, Disaster Management Minister",
+    "at": "calm"
+   }
+  },
+  {
+   "id": "04-photo",
+   "text": "Nuclear regulatory authorities confirmed no abnormalities at nuclear power plants in Hokkaido and Aomori, and initial tsunami warnings were lifted.",
+   "src": "gbnews.com; mirror.co.uk",
+   "vis": {
+    "type": "photo",
+    "caption": "No major damage reported",
+    "at": "confirmed",
+    "see": "Tomari Nuclear Power Plant Hokkaido"
+   },
+   "say": "Nuclear regulatory authorities confirmed no abnormalities at nuclear power plants in Hoe-kah-doe and Ahmori, and initial tsunami warnings were lifted."
+  },
+  {
+   "id": "05-list",
+   "text": "Residents across 182 municipalities are urged to remain vigilant, review evacuation plans, and check emergency stockpiles for one week.",
+   "src": "thehill.com; gbnews.com",
+   "vis": {
+    "type": "list",
+    "title": "Safety Steps",
+    "items": [
+     {
+      "label": "Remain vigilant for one week",
+      "at": "vigilant"
+     },
+     {
+      "label": "Review evacuation plans",
+      "at": "plans"
+     },
+     {
+      "label": "Check emergency stockpiles",
+      "at": "stockpiles"
+     }
+    ]
+   }
+  },
+  {
+   "id": "06-outro",
+   "text": "What should communities do to prepare for statistical megaquake warnings? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How should communities prepare for statistical megaquake warnings?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [],
+ "clips": [],
+ "ms_voice": "en-US-BrianNeural",
+ "ms_rate": "+12%",
+ "ms_pitch": "+5Hz",
+ "ms_volume": "+8%",
+ "ms_punch": "soft"
+}
