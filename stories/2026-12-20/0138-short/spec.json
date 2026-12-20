@@ -1,0 +1,171 @@
+{
+ "id": "0138-short",
+ "flavor": "news",
+ "format": "short",
+ "style": "editorial",
+ "tone": "serious",
+ "comp": "studio",
+ "voice": "ms:en-US-BrianNeural",
+ "date": "Dec 20, 2026",
+ "region": "United States",
+ "title": "DOT Warns Travelers As Winter Storms Threaten Christmas #shorts",
+ "story": "'Pack your patience,' DOT says, as storms threaten holiday travel",
+ "sources": [
+  "whqr.org: https://www.whqr.org/national/2026-12-19/pack-your-patience-dot-says-as-storms-threaten-holiday-travel",
+  "newscord.org: https://newscord.org/article/storm-forecast-to-disrupt-christmas-travel-across-eastern-us--Story_20261219_Massivestormthreaten265fe1d7",
+  "inquisitr.com: https://www.inquisitr.com/christmas-storm-travel-forecast-weather-service/",
+  "wgcu.org: https://www.wgcu.org/2026-12-19/pack-your-patience-dot-says-as-storms-threaten-holiday-travel",
+  "wrvo.org: https://www.wrvo.org/2026-12-19/pack-your-patience-dot-says-as-storms-threaten-holiday-travel"
+ ],
+ "image_queries": [
+  "Chicago O'Hare International Airport",
+  "US Department of Transportation building"
+ ],
+ "footage_queries": [
+  "Chicago O'Hare International Airport",
+  "US winter snowstorm",
+  "airport security line TSA",
+  "crowded airport terminal",
+  "highway holiday traffic",
+  "winter snow storm road",
+  "airplane deicing winter",
+  "Pacific Northwest rain storm",
+  "Rocky Mountains snow winter",
+  "US Department of Transportation"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "More than 121 million people are planning to travel for the holidays as winter storms threaten the country.",
+   "src": "whqr.org; newscord.org",
+   "vis": {
+    "type": "headline",
+    "kicker": "HOLIDAY TRAVEL",
+    "big": "121 Million | Travelers",
+    "sub": "Winter storms threaten holiday trips",
+    "subAt": "storms",
+    "photo": "img-0.jpg",
+    "see": "Crowded airport terminal",
+    "credit": "File photo: NOAA, Public domain"
+   }
+  },
+  {
+   "id": "01-headline",
+   "text": "The National Weather Service confirms storms will bring snow and heavy rain to central and eastern regions starting Wednesday.",
+   "src": "inquisitr.com; wgcu.org",
+   "vis": {
+    "type": "headline",
+    "kicker": "STORM FORECAST",
+    "big": "Snow And Rain | Expected",
+    "sub": "Eastern regions face difficulties",
+    "subAt": "Eastern",
+    "photo": "clip-0.mp4",
+    "see": "US winter snowstorm",
+    "credit": "FILE FOOTAGE: 118th Wing, Tennessee Air National Guard, 2026, Public domain (US government, DVIDS)"
+   }
+  },
+  {
+   "id": "02-number",
+   "text": "Air travel is expected to peak on Wednesday with nearly 50,000 flights reported by the Federal Aviation Administration.",
+   "src": "wrvo.org; newscord.org",
+   "vis": {
+    "type": "number",
+    "title": "FAA Flight Peak",
+    "items": [
+     {
+      "value": "50,000",
+      "label": "flights on Wednesday",
+      "at": "50,000"
+     }
+    ],
+    "bg": "clip-0.mp4",
+    "credit": "FILE FOOTAGE: 118th Wing, Tennessee Air National Guard, 2026, Public domain (US government, DVIDS)"
+   }
+  },
+  {
+   "id": "03-quote",
+   "text": "Transportation Secretary Sean Duffy projected the holiday travel period to be the highest that we have seen in 20 years.",
+   "src": "whqr.org; wgcu.org",
+   "vis": {
+    "type": "quote",
+    "quote": "highest that we've seen in 20 years",
+    "who": "Sean Duffy, Transportation Secretary",
+    "at": "highest",
+    "bg": "clip-1.mp4",
+    "credit": "FILE FOOTAGE: 185th Air Refueling Wing, Iowa Air National Guard, 2018, Public domain (US government, DVIDS)"
+   }
+  },
+  {
+   "id": "04-quote",
+   "text": "Transportation Secretary Sean Duffy advised travelers to pack their patience and watch for airline updates.",
+   "src": "inquisitr.com; wrvo.org",
+   "vis": {
+    "type": "quote",
+    "quote": "I do want to encourage people to pack their patience.",
+    "who": "Sean Duffy, Transportation Secretary",
+    "at": "patience"
+   }
+  },
+  {
+   "id": "05-headline",
+   "text": "A separate system is expected to bring rain and mountain snow to the Pacific Northwest around Christmas Eve.",
+   "src": "whqr.org; newscord.org",
+   "vis": {
+    "type": "headline",
+    "kicker": "PACIFIC NORTHWEST",
+    "big": "Rain And Snow | Northwest",
+    "sub": "Systems arrive near Christmas Eve",
+    "subAt": "Northwest",
+    "photo": "clip-1.mp4",
+    "see": "Pacific Northwest rain storm",
+    "credit": "FILE FOOTAGE: 185th Air Refueling Wing, Iowa Air National Guard, 2018, Public domain (US government, DVIDS)"
+   }
+  },
+  {
+   "id": "06-outro",
+   "text": "How do travelers prepare for major holiday storm disruptions? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How do travelers prepare for storm disruptions?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: NOAA, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Another_storm_moves_into_the_Pacific_Northwest_with_snow,_wind,_and_rain_GOES-10_(2268-368).jpg",
+   "title": "Another storm moves into the Pacific Northwest with snow, wind, and rain GOES-10 (2268-368).jpg",
+   "q": "Pacific Northwest rain storm"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: 118th Wing, Tennessee Air National Guard, 2026, Public domain (US government, DVIDS)",
+   "old": true,
+   "rel": true,
+   "page": "https://www.dvidshub.net/video/995434/clearing-roads-snow-and-ice",
+   "title": "Clearing the roads of snow and ice",
+   "q": "winter snow storm road",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: 185th Air Refueling Wing, Iowa Air National Guard, 2018, Public domain (US government, DVIDS)",
+   "old": true,
+   "rel": true,
+   "page": "https://www.dvidshub.net/video/586225/iowa-kc-135-crew-chiefs-clear-snow-ice",
+   "title": "Iowa KC-135 crew chiefs clear snow & ice",
+   "q": "airplane deicing winter",
+   "seg": 0
+  }
+ ],
+ "ms_voice": "en-US-BrianNeural",
+ "ms_rate": "+12%",
+ "ms_pitch": "+5Hz",
+ "ms_volume": "+8%",
+ "ms_punch": "soft"
+}
