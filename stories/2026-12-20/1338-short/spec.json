@@ -1,0 +1,256 @@
+{
+ "id": "1338-short",
+ "flavor": "news",
+ "format": "short",
+ "style": "poster",
+ "tone": "serious",
+ "comp": "studio",
+ "voice": "af_heart",
+ "date": "Dec 20, 2026",
+ "region": "United States",
+ "title": "US Winter Storm Threatens Christmas Travel Across 35 States #shorts",
+ "story": "Huge storm threatening Christmas travel on US East Coast: What to know",
+ "sources": [
+  "aljazeera.com: https://www.aljazeera.com/news/2026/12/20/huge-storm-threatening-xmas-travels-in-us-east-coast-what-to-know",
+  "weather.com: https://weather.com/2026/12/19/forecast/regional/video/christmas-storm-threatens-travel-east-plains",
+  "wcnc.com: https://www.wcnc.com/article/news/nation-world/severe-weather-before-christmas-eastern-us-rain-snow-wind/507-b47134c3-f1a9-4990-b5c1-9d7a9d14ff22",
+  "pbs.org: https://www.pbs.org/newshour/nation/massive-storm-threatens-travel-ahead-of-christmas-across-the-eastern-half-of-the-u-s"
+ ],
+ "image_queries": [
+  "US winter storm snow",
+  "holiday travel airport crowds"
+ ],
+ "footage_queries": [
+  "US winter storm",
+  "heavy snow US",
+  "airport holiday travel",
+  "US winter weather",
+  "snowstorm highway traffic",
+  "rain severe weather",
+  "winter storm warnings",
+  "East Coast storm",
+  "US winter snow",
+  "holiday flight delays"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "A powerful winter storm is threatening holiday travel across 35 states ahead of Christmas, according to FOX Weather.",
+   "src": "FOX Weather",
+   "vis": {
+    "type": "headline",
+    "kicker": "SEVERE WEATHER",
+    "big": "Storm Threatens | Christmas Travel",
+    "sub": "Affecting 35 states",
+    "subAt": "states",
+    "photo": "img-0.jpg",
+    "see": "US winter storm",
+    "credit": "File photo: U.S. National Park Service, Public domain"
+   }
+  },
+  {
+   "id": "01-number",
+   "text": "Over 1.2 million Americans in the West are under winter storm warnings with more facing advisories.",
+   "src": "aljazeera.com; wcnc.com",
+   "vis": {
+    "type": "number",
+    "title": "Winter Storm Warnings",
+    "items": [
+     {
+      "value": "1.2 million",
+      "label": "Americans under warning",
+      "at": "million"
+     },
+     {
+      "value": "1.5 million",
+      "label": "facing advisories",
+      "at": "advisories"
+     }
+    ],
+    "bg": "clip-2.mp4",
+    "credit": "FILE FOOTAGE: GOES imagery: CSU/CIRA &amp; NOAA, Take, Public domain"
+   }
+  },
+  {
+   "id": "02-photo",
+   "text": "The system began in Western states and is moving toward the East Coast.",
+   "src": "aljazeera.com; wcnc.com",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-0.mp4",
+    "caption": "Moving Eastward",
+    "at": "East",
+    "see": "snowstorm highway traffic",
+    "credit": "FILE FOOTAGE: 436th Airlift Wing, 2019, Public domain (US government, DVIDS)"
+   }
+  },
+  {
+   "id": "03-number",
+   "text": "The FAA anticipates over 49,000 flights on Tuesday and Wednesday during the peak rush.",
+   "src": "wcnc.com",
+   "vis": {
+    "type": "number",
+    "title": "Expected Flights",
+    "items": [
+     {
+      "value": "49,000+",
+      "label": "flights scheduled",
+      "at": "49,000"
+     }
+    ],
+    "bg": "clip-3.mp4",
+    "credit": "FILE FOOTAGE: NOAA, 2 Ma, Public domain"
+   }
+  },
+  {
+   "id": "04-quote",
+   "text": "Meteorologist Josh Weiss warns that the busy travel day of December 23 could be quite difficult.",
+   "src": "WCNC / PBS News / Associated Press",
+   "vis": {
+    "type": "quote",
+    "quote": "Unfortunately, the busy travel day of Dec. 23 could be quite difficult across the eastern half of the United States. Be prepared, expect travel delays, expect travel cancellations, and just be able to react to those things as best as you can.",
+    "who": "Josh Weiss, National Weather Service",
+    "at": "Weiss",
+    "bg": "clip-4.mp4",
+    "credit": "FILE FOOTAGE: NOAA, 2 Ma, Public domain"
+   }
+  },
+  {
+   "id": "05-headline",
+   "text": "Colder temperatures are confirmed to follow the storm across the entire country.",
+   "src": "aljazeera.com; weather.com; wcnc.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "WEATHER UPDATE",
+    "big": "Colder Air | Follows Storm",
+    "sub": "Nationwide drop",
+    "subAt": "Nationwide",
+    "photo": "clip-1.mp4",
+    "see": "US winter snow",
+    "credit": "FILE FOOTAGE: 130th Airlift Wing, 2025, Public domain (US government, DVIDS)"
+   }
+  },
+  {
+   "id": "06-outro",
+   "text": "How do travelers best prepare for major holiday weather disruptions? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How do travelers prepare for disruptions?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: U.S. National Park Service, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Winter_storm_at_Bryce_Canyon.jpg",
+   "title": "Winter storm at Bryce Canyon.jpg",
+   "q": "US winter storm"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: 436th Airlift Wing, 2019, Public domain (US government, DVIDS)",
+   "old": true,
+   "rel": true,
+   "page": "https://www.dvidshub.net/video/654431/airfield-management-tests-runway-friction",
+   "title": "Airfield Management Tests Runway Friction",
+   "q": "US winter storm",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: 130th Airlift Wing, 2025, Public domain (US government, DVIDS)",
+   "old": true,
+   "rel": true,
+   "page": "https://www.dvidshub.net/video/949341/clearing-snow-charlie-west",
+   "title": "Clearing Snow at Charlie West",
+   "q": "US winter snow",
+   "seg": 0
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "FILE FOOTAGE: GOES imagery: CSU/CIRA &amp; NOAA, Take, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Potent_Winter_Storm_for_Much_of_the_US_(CIRA_2026-01-26_-_nolabels).webm",
+   "title": "Potent Winter Storm for Much of the US (CIRA 2026-01-26 - nolabels).webm",
+   "q": "US winter storm",
+   "seg": 0
+  },
+  {
+   "file": "clip-3.mp4",
+   "credit": "FILE FOOTAGE: NOAA, 2 Ma, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Monumental_U_S_Storm_Brings_Severe_Winter_Weather_Coast_to_Coast_(NESDIS_2023-03-02_2023_03_03_Winter_Storm_Coast_to_Coast).webm",
+   "title": "Monumental U S Storm Brings Severe Winter Weather Coast to Coast (NESDIS 2023-03-02 2023 03 03 Winter Storm Coast to Coast).webm",
+   "q": "US winter weather",
+   "seg": 0
+  },
+  {
+   "file": "clip-4.mp4",
+   "credit": "FILE FOOTAGE: NOAA, 2 Ma, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Monumental_U_S_Storm_Brings_Severe_Winter_Weather_Coast_to_Coast_(NESDIS_2023-03-02_2023_03_03_Winter_Storm_Coast_to_Coast).webm",
+   "title": "Monumental U S Storm Brings Severe Winter Weather Coast to Coast (NESDIS 2023-03-02 2023 03 03 Winter Storm Coast to Coast).webm",
+   "q": "US winter weather",
+   "seg": 1
+  },
+  {
+   "file": "clip-5.mp4",
+   "credit": "FILE FOOTAGE: NOAA, 2 Ma, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Monumental_U_S_Storm_Brings_Severe_Winter_Weather_Coast_to_Coast_(NESDIS_2023-03-02_2023_03_03_Winter_Storm_Coast_to_Coast).webm",
+   "title": "Monumental U S Storm Brings Severe Winter Weather Coast to Coast (NESDIS 2023-03-02 2023 03 03 Winter Storm Coast to Coast).webm",
+   "q": "US winter weather",
+   "seg": 2
+  },
+  {
+   "file": "clip-6.mp4",
+   "credit": "FILE FOOTAGE: U.S. Army Corps of Engineers, Little Rock District, 2026, Public domain (US government, DVIDS)",
+   "old": true,
+   "rel": true,
+   "page": "https://www.dvidshub.net/video/994297/motor-vessel-dorothy-m-janoush-moves-upbound-into-joe-hardin-lock",
+   "title": "Motor vessel Dorothy M. Janoush moves upbound into Joe Hardin Lock",
+   "q": "rain severe weather",
+   "seg": 0
+  },
+  {
+   "file": "clip-7.mp4",
+   "credit": "FILE FOOTAGE: U.S. Coast Guard East, 2009, Public domain (US government, DVIDS)",
+   "old": true,
+   "rel": true,
+   "page": "https://www.dvidshub.net/video/316290/air-station-elizabeth-city-c-130j-hercules-crew-warns-boaters-nc-nj-impending-winter-storm",
+   "title": "Air Station Elizabeth City C-130J Hercules crew warns boaters from N.C. to N.J. of impending winter storm",
+   "q": "winter storm warnings",
+   "seg": 0
+  },
+  {
+   "file": "clip-8.mp4",
+   "credit": "FILE FOOTAGE: GOES imagery: CSU/CIRA &amp; NOAA, Take, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Strong_Winter_Storm_and_Blizzard_Batters_the_East_Coast_(CIRA_2026-02-23_-_nolabels).webm",
+   "title": "Strong Winter Storm and Blizzard Batters the East Coast (CIRA 2026-02-23 - nolabels).webm",
+   "q": "East Coast storm",
+   "seg": 0
+  },
+  {
+   "file": "clip-9.mp4",
+   "credit": "FILE FOOTAGE: GOES imagery: CSU/CIRA &amp; NOAA, Take, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Strong_Winter_Storm_and_Blizzard_Batters_the_East_Coast_(CIRA_2026-02-23_-_nolabels).webm",
+   "title": "Strong Winter Storm and Blizzard Batters the East Coast (CIRA 2026-02-23 - nolabels).webm",
+   "q": "East Coast storm",
+   "seg": 1
+  }
+ ],
+ "speed": 1.03
+}
