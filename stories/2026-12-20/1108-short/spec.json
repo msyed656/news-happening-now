@@ -1,0 +1,244 @@
+{
+ "id": "1108-short",
+ "flavor": "mystery",
+ "format": "short",
+ "style": "journalism",
+ "tone": "tragedy",
+ "comp": "studio",
+ "voice": "af_heart",
+ "date": "Dec 20, 2026",
+ "region": "Caribbean",
+ "title": "US Strike on Alleged Drug Boat Kills Four in Caribbean #shorts",
+ "story": "US strike on alleged drug boat kills four people in Caribbean",
+ "sources": [
+  "cbsnews.com: https://www.cbsnews.com/news/4-killed-u-s-strike-alleged-drug-boat-caribbean-pentagon/",
+  "apnews.com: https://apnews.com/article/boat-strike-survivors-drugs-pacific-ocean-trump-9d7dab04c8464eff230a96249c904351",
+  "aljazeera.com: https://www.aljazeera.com/news/2026/12/19/three-survivors-rescued-after-us-boat-strike-in-pacific",
+  "wam.ae: https://www.wam.ae/en/article/17l1t9o-strike-alleged-drug-boat-caribbean-kills-four"
+ ],
+ "image_queries": [
+  "Caribbean Sea",
+  "US Southern Command"
+ ],
+ "footage_queries": [
+  "Caribbean Sea boat",
+  "US Southern Command headquarters",
+  "Pentagon building Washington",
+  "U.S. military aircraft",
+  "Caribbean patrol boat",
+  "US military operations",
+  "Latin America coast",
+  "naval patrol vessel",
+  "Caribbean waters",
+  "defense department briefing"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "Four people died after a U.S. military strike rocked a boat in the Caribbean Sea.",
+   "src": "Al Jazeera, AP News, Emirates News Agency, The Pentagon",
+   "vis": {
+    "type": "headline",
+    "kicker": "BOAT STRIKE",
+    "big": "Four Killed | in Caribbean",
+    "sub": "U.S. military operation",
+    "subAt": "strike",
+    "photo": "clip-0.mp4",
+    "see": "Caribbean Sea",
+    "credit": "Footage: U.S. Coast Guard Southeast, 2026, Public domain (US government, DVIDS)"
+   }
+  },
+  {
+   "id": "01-quote",
+   "text": "Officials say the vessel was operating along established narcotics trafficking routes.",
+   "src": "Al Jazeera, Emirates News Agency",
+   "vis": {
+    "type": "quote",
+    "quote": "Confirmed intelligence revealed the vessel's active involvement in narco-trafficking",
+    "who": "U.S. Southern Command",
+    "at": "narcotics",
+    "bg": "clip-0.mp4",
+    "credit": "Footage: U.S. Coast Guard Southeast, 2026, Public domain (US government, DVIDS)"
+   }
+  },
+  {
+   "id": "02-number",
+   "text": "The Pentagon notes this was the third strike in as many days on an alleged drug boat.",
+   "src": "AP News, Al Jazeera, The Pentagon",
+   "vis": {
+    "type": "number",
+    "title": "Recent Strikes",
+    "items": [
+     {
+      "value": "3",
+      "label": "strikes in 3 days",
+      "at": "third"
+     }
+    ],
+    "bg": "clip-8.mp4",
+    "credit": "FILE FOOTAGE: U.S. Southern Command, 2025, Public domain (US government, DVIDS)"
+   },
+   "say": "The Pentagahn notes this was the third strike in as many days on an alleged drug boat."
+  },
+  {
+   "id": "03-number",
+   "text": "Reports say at least two hundred fifty seven people have been killed in such strikes since the campaign began.",
+   "src": "Al Jazeera",
+   "vis": {
+    "type": "number",
+    "title": "Total Campaign Casualties",
+    "items": [
+     {
+      "value": "257",
+      "label": "people killed overall",
+      "at": "fifty"
+     }
+    ],
+    "bg": "clip-4.mp4",
+    "credit": "FILE FOOTAGE: U.S. Coast Guard Southeast, 2025, Public domain (US government, DVIDS)"
+   }
+  },
+  {
+   "id": "04-headline",
+   "text": "President Trump has stated that the U.S. is in armed conflict with cartels.",
+   "src": "Al Jazeera",
+   "vis": {
+    "type": "headline",
+    "kicker": "OFFICIAL STANCE",
+    "big": "Armed Conflict | with Cartels",
+    "sub": "Trump administration",
+    "subAt": "conflict",
+    "photo": "clip-4.mp4",
+    "see": "Donald Trump",
+    "credit": "FILE FOOTAGE: U.S. Coast Guard Southeast, 2025, Public domain (US government, DVIDS)"
+   }
+  },
+  {
+   "id": "05-photo",
+   "text": "Independent proof of the vessel's involvement has not yet been confirmed in reports.",
+   "src": "Al Jazeera, AP News",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-8.mp4",
+    "caption": "Verification pending",
+    "at": "confirmed",
+    "see": "Pentagon Washington",
+    "credit": "FILE FOOTAGE: U.S. Southern Command, 2025, Public domain (US government, DVIDS)"
+   }
+  },
+  {
+   "id": "06-outro",
+   "text": "How do we verify intelligence before military strikes happen? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How do we verify intelligence before strikes?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "Footage: U.S. Coast Guard Southeast, 2026, Public domain (US government, DVIDS)",
+   "old": false,
+   "rel": true,
+   "page": "https://www.dvidshub.net/video/1029779/coast-guard-cutter-charles-sexton-stops-2-suspected-drug-vessels-sea",
+   "title": "Coast Guard Cutter charles Sexton stops 2 suspected drug vessels at sea",
+   "q": "Caribbean Sea",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: The White House, 2025, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Donald_Trump_signs_executive_orders_on_January_30,_2025.webm",
+   "title": "Donald Trump signs executive orders on January 30, 2025.webm",
+   "q": "Donald Trump",
+   "seg": 0
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "FILE FOOTAGE: The White House, 2025, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Donald_Trump_signs_executive_orders_on_January_30,_2025.webm",
+   "title": "Donald Trump signs executive orders on January 30, 2025.webm",
+   "q": "Donald Trump",
+   "seg": 1
+  },
+  {
+   "file": "clip-3.mp4",
+   "credit": "FILE FOOTAGE: The White House, 2025, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Donald_Trump_signs_executive_orders_on_January_30,_2025.webm",
+   "title": "Donald Trump signs executive orders on January 30, 2025.webm",
+   "q": "Donald Trump",
+   "seg": 2
+  },
+  {
+   "file": "clip-4.mp4",
+   "credit": "FILE FOOTAGE: U.S. Coast Guard Southeast, 2025, Public domain (US government, DVIDS)",
+   "old": true,
+   "rel": true,
+   "page": "https://www.dvidshub.net/video/954506/coast-guard-offloads-over-141-million-illicit-drugs-interdicted-caribbean-sea",
+   "title": "Coast Guard offloads over $141 million in illicit drugs interdicted in Caribbean Sea",
+   "q": "Caribbean Sea boat",
+   "seg": 0
+  },
+  {
+   "file": "clip-5.mp4",
+   "credit": "FILE FOOTAGE: Japan Ministry of Defense, 2018, CC BY 4.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Regarding_the_incident_of_an_ROK_naval_vessel_directing_its_FC_radar_at_an_MSDF_patrol_aircraft_en.webm",
+   "title": "Regarding the incident of an ROK naval vessel directing its FC radar at an MSDF patrol aircraft en.webm",
+   "q": "naval patrol vessel",
+   "seg": 0
+  },
+  {
+   "file": "clip-6.mp4",
+   "credit": "FILE FOOTAGE: Japan Ministry of Defense, 2018, CC BY 4.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Regarding_the_incident_of_an_ROK_naval_vessel_directing_its_FC_radar_at_an_MSDF_patrol_aircraft_en.webm",
+   "title": "Regarding the incident of an ROK naval vessel directing its FC radar at an MSDF patrol aircraft en.webm",
+   "q": "naval patrol vessel",
+   "seg": 1
+  },
+  {
+   "file": "clip-7.mp4",
+   "credit": "FILE FOOTAGE: Japan Ministry of Defense, 2018, CC BY 4.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Regarding_the_incident_of_an_ROK_naval_vessel_directing_its_FC_radar_at_an_MSDF_patrol_aircraft_en.webm",
+   "title": "Regarding the incident of an ROK naval vessel directing its FC radar at an MSDF patrol aircraft en.webm",
+   "q": "naval patrol vessel",
+   "seg": 2
+  },
+  {
+   "file": "clip-8.mp4",
+   "credit": "FILE FOOTAGE: U.S. Southern Command, 2025, Public domain (US government, DVIDS)",
+   "old": true,
+   "rel": true,
+   "page": "https://www.dvidshub.net/video/987855/lethal-kinetic-strike-nov-10-2025",
+   "title": "Lethal Kinetic Strike, Nov. 10, 2025",
+   "q": "Caribbean waters",
+   "seg": 0
+  },
+  {
+   "file": "clip-9.mp4",
+   "credit": "FILE FOOTAGE: GOES imagery: CSU/CIRA &amp; NOAA, Take, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Tropical_Storm_Ian_Bubbling_in_the_Caribbean_Sea_(CIRA_2022-09-24_-_nolabels).webm",
+   "title": "Tropical Storm Ian Bubbling in the Caribbean Sea (CIRA 2022-09-24 - nolabels).webm",
+   "q": "Caribbean Sea",
+   "seg": 0
+  }
+ ],
+ "speed": 1.03
+}
