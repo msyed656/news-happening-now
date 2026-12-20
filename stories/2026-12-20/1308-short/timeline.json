@@ -1,0 +1,980 @@
+{
+ "fps": 30,
+ "total": 47.537,
+ "width": 1080,
+ "height": 1920,
+ "style": "journalism",
+ "tone": "tragedy",
+ "backdrop": "img-0.jpg",
+ "scenes": [
+  {
+   "id": "00-headline",
+   "start": 0,
+   "voStart": 0.55,
+   "dur": 6.468,
+   "text": "A massive series of explosions flattened a state-supervised explosives and munitions factory in Baric, Serbia.",
+   "src": "apnews.com",
+   "file": "stories/2026-12-20/1308-short/vo/scene-0.wav",
+   "sentences": [
+    {
+     "text": "A massive series of explosions flattened a state-supervised explosives and munitions factory in Baric, Serbia.",
+     "start": 0.55,
+     "end": 6.248
+    }
+   ],
+   "words": [
+    {
+     "w": "A",
+     "k": "a",
+     "start": 0.55,
+     "end": 0.654
+    },
+    {
+     "w": "massive",
+     "k": "massive",
+     "start": 0.654,
+     "end": 1.068
+    },
+    {
+     "w": "series",
+     "k": "series",
+     "start": 1.068,
+     "end": 1.431
+    },
+    {
+     "w": "of",
+     "k": "of",
+     "start": 1.431,
+     "end": 1.586
+    },
+    {
+     "w": "explosions",
+     "k": "explosions",
+     "start": 1.586,
+     "end": 2.156
+    },
+    {
+     "w": "flattened",
+     "k": "flattened",
+     "start": 2.156,
+     "end": 2.674
+    },
+    {
+     "w": "a",
+     "k": "a",
+     "start": 2.674,
+     "end": 2.777
+    },
+    {
+     "w": "state-supervised",
+     "k": "statesupervised",
+     "start": 2.777,
+     "end": 3.658
+    },
+    {
+     "w": "explosives",
+     "k": "explosives",
+     "start": 3.658,
+     "end": 4.228
+    },
+    {
+     "w": "and",
+     "k": "and",
+     "start": 4.228,
+     "end": 4.435
+    },
+    {
+     "w": "munitions",
+     "k": "munitions",
+     "start": 4.435,
+     "end": 4.953
+    },
+    {
+     "w": "factory",
+     "k": "factory",
+     "start": 4.953,
+     "end": 5.367
+    },
+    {
+     "w": "in",
+     "k": "in",
+     "start": 5.367,
+     "end": 5.523
+    },
+    {
+     "w": "Baric,",
+     "k": "baric",
+     "start": 5.523,
+     "end": 5.885
+    },
+    {
+     "w": "Serbia.",
+     "k": "serbia",
+     "start": 5.885,
+     "end": 6.248
+    }
+   ],
+   "vis": {
+    "type": "headline",
+    "kicker": "FACTORY BLAST",
+    "big": "Explosions Ravage | Serbian Plant",
+    "sub": "Massive destruction in Baric",
+    "subAt": "Baric",
+    "photo": "img-0.jpg",
+    "see": "Prva Iskra factory",
+    "credit": "File photo: Bjoertvedt, CC BY 4.0"
+   }
+  },
+  {
+   "id": "01-number",
+   "start": 6.468,
+   "voStart": 6.568,
+   "dur": 7.688,
+   "text": "The early Saturday morning disaster killed 16 people and injured more than 1,700 others, triggering a 2.8 tremor.",
+   "src": "apnews.com, ft.com",
+   "file": "stories/2026-12-20/1308-short/vo/scene-1.wav",
+   "sentences": [
+    {
+     "text": "The early Saturday morning disaster killed 16 people and injured more than 1,700 others, triggering a 2.8 tremor.",
+     "start": 6.568,
+     "end": 13.936
+    }
+   ],
+   "words": [
+    {
+     "w": "The",
+     "k": "the",
+     "start": 6.568,
+     "end": 6.829
+    },
+    {
+     "w": "early",
+     "k": "early",
+     "start": 6.829,
+     "end": 7.22
+    },
+    {
+     "w": "Saturday",
+     "k": "saturday",
+     "start": 7.22,
+     "end": 7.807
+    },
+    {
+     "w": "morning",
+     "k": "morning",
+     "start": 7.807,
+     "end": 8.328
+    },
+    {
+     "w": "disaster",
+     "k": "disaster",
+     "start": 8.328,
+     "end": 8.915
+    },
+    {
+     "w": "killed",
+     "k": "killed",
+     "start": 8.915,
+     "end": 9.372
+    },
+    {
+     "w": "16",
+     "k": "16",
+     "start": 9.372,
+     "end": 9.567
+    },
+    {
+     "w": "people",
+     "k": "people",
+     "start": 9.567,
+     "end": 10.024
+    },
+    {
+     "w": "and",
+     "k": "and",
+     "start": 10.024,
+     "end": 10.285
+    },
+    {
+     "w": "injured",
+     "k": "injured",
+     "start": 10.285,
+     "end": 10.806
+    },
+    {
+     "w": "more",
+     "k": "more",
+     "start": 10.806,
+     "end": 11.132
+    },
+    {
+     "w": "than",
+     "k": "than",
+     "start": 11.132,
+     "end": 11.458
+    },
+    {
+     "w": "1,700",
+     "k": "1700",
+     "start": 11.458,
+     "end": 11.849
+    },
+    {
+     "w": "others,",
+     "k": "others",
+     "start": 11.849,
+     "end": 12.371
+    },
+    {
+     "w": "triggering",
+     "k": "triggering",
+     "start": 12.371,
+     "end": 13.088
+    },
+    {
+     "w": "a",
+     "k": "a",
+     "start": 13.088,
+     "end": 13.219
+    },
+    {
+     "w": "2.8",
+     "k": "28",
+     "start": 13.219,
+     "end": 13.48
+    },
+    {
+     "w": "tremor.",
+     "k": "tremor",
+     "start": 13.48,
+     "end": 13.936
+    }
+   ],
+   "vis": {
+    "type": "number",
+    "title": "Casualties and Impact",
+    "items": [
+     {
+      "value": "16",
+      "label": "people killed",
+      "at": "16"
+     },
+     {
+      "value": "1,700",
+      "label": "people injured",
+      "at": "1,700"
+     },
+     {
+      "value": "2.8",
+      "label": "seismic tremor",
+      "at": "2.8"
+     }
+    ]
+   }
+  },
+  {
+   "id": "02-quote",
+   "start": 14.156,
+   "voStart": 14.256,
+   "dur": 6.305,
+   "text": "Acting National Assembly President Aleksandar Cupic says officials voted to internationalize the probe to find out the truth.",
+   "src": "apnews.com",
+   "file": "stories/2026-12-20/1308-short/vo/scene-2.wav",
+   "sentences": [
+    {
+     "text": "Acting National Assembly President Aleksandar Cupic says officials voted to internationalize the probe to find out the truth.",
+     "start": 14.256,
+     "end": 20.241
+    }
+   ],
+   "words": [
+    {
+     "w": "Acting",
+     "k": "acting",
+     "start": 14.256,
+     "end": 14.591
+    },
+    {
+     "w": "National",
+     "k": "national",
+     "start": 14.591,
+     "end": 15.022
+    },
+    {
+     "w": "Assembly",
+     "k": "assembly",
+     "start": 15.022,
+     "end": 15.453
+    },
+    {
+     "w": "President",
+     "k": "president",
+     "start": 15.453,
+     "end": 15.932
+    },
+    {
+     "w": "Aleksandar",
+     "k": "aleksandar",
+     "start": 15.932,
+     "end": 16.458
+    },
+    {
+     "w": "Cupic",
+     "k": "cupic",
+     "start": 16.458,
+     "end": 16.746
+    },
+    {
+     "w": "says",
+     "k": "says",
+     "start": 16.746,
+     "end": 16.985
+    },
+    {
+     "w": "officials",
+     "k": "officials",
+     "start": 16.985,
+     "end": 17.464
+    },
+    {
+     "w": "voted",
+     "k": "voted",
+     "start": 17.464,
+     "end": 17.751
+    },
+    {
+     "w": "to",
+     "k": "to",
+     "start": 17.751,
+     "end": 17.895
+    },
+    {
+     "w": "internationalize",
+     "k": "internationalize",
+     "start": 17.895,
+     "end": 18.709
+    },
+    {
+     "w": "the",
+     "k": "the",
+     "start": 18.709,
+     "end": 18.9
+    },
+    {
+     "w": "probe",
+     "k": "probe",
+     "start": 18.9,
+     "end": 19.188
+    },
+    {
+     "w": "to",
+     "k": "to",
+     "start": 19.188,
+     "end": 19.331
+    },
+    {
+     "w": "find",
+     "k": "find",
+     "start": 19.331,
+     "end": 19.571
+    },
+    {
+     "w": "out",
+     "k": "out",
+     "start": 19.571,
+     "end": 19.762
+    },
+    {
+     "w": "the",
+     "k": "the",
+     "start": 19.762,
+     "end": 19.954
+    },
+    {
+     "w": "truth.",
+     "k": "truth",
+     "start": 19.954,
+     "end": 20.241
+    }
+   ],
+   "vis": {
+    "type": "headline",
+    "big": "Aleksandar Cupic, Acting President",
+    "sub": "",
+    "photo": "img-0.jpg",
+    "see": "Aleksandar Cupic",
+    "credit": "File photo: Bjoertvedt, CC BY 4.0"
+   }
+  },
+  {
+   "id": "03-headline",
+   "start": 20.461,
+   "voStart": 20.561,
+   "dur": 5.888,
+   "text": "US and allied intelligence assessments point to Russia's military intelligence service being behind the deadly blast.",
+   "src": "ft.com, nytimes.com",
+   "file": "stories/2026-12-20/1308-short/vo/scene-3.wav",
+   "sentences": [
+    {
+     "text": "US and allied intelligence assessments point to Russia's military intelligence service being behind the deadly blast.",
+     "start": 20.561,
+     "end": 26.129
+    }
+   ],
+   "words": [
+    {
+     "w": "US",
+     "k": "us",
+     "start": 20.561,
+     "end": 20.704
+    },
+    {
+     "w": "and",
+     "k": "and",
+     "start": 20.704,
+     "end": 20.894
+    },
+    {
+     "w": "allied",
+     "k": "allied",
+     "start": 20.894,
+     "end": 21.227
+    },
+    {
+     "w": "intelligence",
+     "k": "intelligence",
+     "start": 21.227,
+     "end": 21.846
+    },
+    {
+     "w": "assessments",
+     "k": "assessments",
+     "start": 21.846,
+     "end": 22.417
+    },
+    {
+     "w": "point",
+     "k": "point",
+     "start": 22.417,
+     "end": 22.703
+    },
+    {
+     "w": "to",
+     "k": "to",
+     "start": 22.703,
+     "end": 22.845
+    },
+    {
+     "w": "Russia's",
+     "k": "russias",
+     "start": 22.845,
+     "end": 23.274
+    },
+    {
+     "w": "military",
+     "k": "military",
+     "start": 23.274,
+     "end": 23.702
+    },
+    {
+     "w": "intelligence",
+     "k": "intelligence",
+     "start": 23.702,
+     "end": 24.321
+    },
+    {
+     "w": "service",
+     "k": "service",
+     "start": 24.321,
+     "end": 24.701
+    },
+    {
+     "w": "being",
+     "k": "being",
+     "start": 24.701,
+     "end": 24.987
+    },
+    {
+     "w": "behind",
+     "k": "behind",
+     "start": 24.987,
+     "end": 25.32
+    },
+    {
+     "w": "the",
+     "k": "the",
+     "start": 25.32,
+     "end": 25.51
+    },
+    {
+     "w": "deadly",
+     "k": "deadly",
+     "start": 25.51,
+     "end": 25.843
+    },
+    {
+     "w": "blast.",
+     "k": "blast",
+     "start": 25.843,
+     "end": 26.129
+    }
+   ],
+   "vis": {
+    "type": "headline",
+    "kicker": "INTELLIGENCE REPORTS",
+    "big": "Russia Linked | To Blast",
+    "sub": "Allied intelligence assessments",
+    "subAt": "Russia",
+    "photo": "img-0.jpg",
+    "see": "Moscow Kremlin",
+    "credit": "File photo: Bjoertvedt, CC BY 4.0"
+   }
+  },
+  {
+   "id": "04-quote",
+   "start": 26.349,
+   "voStart": 26.449,
+   "dur": 6.857,
+   "text": "Russian Foreign Ministry Spokeswoman Maria Zakharova rejected the speculations, calling them malicious insinuations.",
+   "src": "rferl.org",
+   "file": "stories/2026-12-20/1308-short/vo/scene-4.wav",
+   "sentences": [
+    {
+     "text": "Russian Foreign Ministry Spokeswoman Maria Zakharova rejected the speculations, calling them malicious insinuations.",
+     "start": 26.449,
+     "end": 32.986
+    }
+   ],
+   "words": [
+    {
+     "w": "Russian",
+     "k": "russian",
+     "start": 26.449,
+     "end": 26.9
+    },
+    {
+     "w": "Foreign",
+     "k": "foreign",
+     "start": 26.9,
+     "end": 27.351
+    },
+    {
+     "w": "Ministry",
+     "k": "ministry",
+     "start": 27.351,
+     "end": 27.858
+    },
+    {
+     "w": "Spokeswoman",
+     "k": "spokeswoman",
+     "start": 27.858,
+     "end": 28.534
+    },
+    {
+     "w": "Maria",
+     "k": "maria",
+     "start": 28.534,
+     "end": 28.872
+    },
+    {
+     "w": "Zakharova",
+     "k": "zakharova",
+     "start": 28.872,
+     "end": 29.436
+    },
+    {
+     "w": "rejected",
+     "k": "rejected",
+     "start": 29.436,
+     "end": 29.943
+    },
+    {
+     "w": "the",
+     "k": "the",
+     "start": 29.943,
+     "end": 30.168
+    },
+    {
+     "w": "speculations,",
+     "k": "speculations",
+     "start": 30.168,
+     "end": 30.957
+    },
+    {
+     "w": "calling",
+     "k": "calling",
+     "start": 30.957,
+     "end": 31.408
+    },
+    {
+     "w": "them",
+     "k": "them",
+     "start": 31.408,
+     "end": 31.69
+    },
+    {
+     "w": "malicious",
+     "k": "malicious",
+     "start": 31.69,
+     "end": 32.253
+    },
+    {
+     "w": "insinuations.",
+     "k": "insinuations",
+     "start": 32.253,
+     "end": 32.986
+    }
+   ],
+   "vis": {
+    "type": "quote",
+    "quote": "outraged by the malicious insinuations seeking to suggest a Russian connection",
+    "who": "Maria Zakharova, Spokeswoman",
+    "at": "Zakharova"
+   }
+  },
+  {
+   "id": "05-photo",
+   "start": 33.206,
+   "voStart": 33.306,
+   "dur": 5.962,
+   "text": "European Union experts from Eurojust are set to arrive in Serbia to help local prosecutors investigate the site.",
+   "src": "apnews.com",
+   "file": "stories/2026-12-20/1308-short/vo/scene-5.wav",
+   "sentences": [
+    {
+     "text": "European Union experts from Eurojust are set to arrive in Serbia to help local prosecutors investigate the site.",
+     "start": 33.306,
+     "end": 38.948
+    }
+   ],
+   "words": [
+    {
+     "w": "European",
+     "k": "european",
+     "start": 33.306,
+     "end": 33.759
+    },
+    {
+     "w": "Union",
+     "k": "union",
+     "start": 33.759,
+     "end": 34.062
+    },
+    {
+     "w": "experts",
+     "k": "experts",
+     "start": 34.062,
+     "end": 34.465
+    },
+    {
+     "w": "from",
+     "k": "from",
+     "start": 34.465,
+     "end": 34.717
+    },
+    {
+     "w": "Eurojust",
+     "k": "eurojust",
+     "start": 34.717,
+     "end": 35.17
+    },
+    {
+     "w": "are",
+     "k": "are",
+     "start": 35.17,
+     "end": 35.371
+    },
+    {
+     "w": "set",
+     "k": "set",
+     "start": 35.371,
+     "end": 35.573
+    },
+    {
+     "w": "to",
+     "k": "to",
+     "start": 35.573,
+     "end": 35.724
+    },
+    {
+     "w": "arrive",
+     "k": "arrive",
+     "start": 35.724,
+     "end": 36.077
+    },
+    {
+     "w": "in",
+     "k": "in",
+     "start": 36.077,
+     "end": 36.228
+    },
+    {
+     "w": "Serbia",
+     "k": "serbia",
+     "start": 36.228,
+     "end": 36.58
+    },
+    {
+     "w": "to",
+     "k": "to",
+     "start": 36.58,
+     "end": 36.732
+    },
+    {
+     "w": "help",
+     "k": "help",
+     "start": 36.732,
+     "end": 36.983
+    },
+    {
+     "w": "local",
+     "k": "local",
+     "start": 36.983,
+     "end": 37.286
+    },
+    {
+     "w": "prosecutors",
+     "k": "prosecutors",
+     "start": 37.286,
+     "end": 37.89
+    },
+    {
+     "w": "investigate",
+     "k": "investigate",
+     "start": 37.89,
+     "end": 38.495
+    },
+    {
+     "w": "the",
+     "k": "the",
+     "start": 38.495,
+     "end": 38.696
+    },
+    {
+     "w": "site.",
+     "k": "site",
+     "start": 38.696,
+     "end": 38.948
+    }
+   ],
+   "vis": {
+    "type": "photo",
+    "photo": "img-0.jpg",
+    "caption": "Eurojust experts arrive in Serbia",
+    "at": "Eurojust",
+    "see": "European Union flag",
+    "credit": "File photo: Bjoertvedt, CC BY 4.0"
+   }
+  },
+  {
+   "id": "06-outro",
+   "start": 39.168,
+   "voStart": 39.268,
+   "dur": 8.369,
+   "text": "How can international investigations prevent industrial sabotage? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "file": "stories/2026-12-20/1308-short/vo/scene-6.wav",
+   "sentences": [
+    {
+     "text": "How can international investigations prevent industrial sabotage? Tell us in the comments. Follow for news every hour.",
+     "start": 39.268,
+     "end": 46.437
+    }
+   ],
+   "words": [
+    {
+     "w": "How",
+     "k": "how",
+     "start": 39.268,
+     "end": 39.511
+    },
+    {
+     "w": "can",
+     "k": "can",
+     "start": 39.511,
+     "end": 39.754
+    },
+    {
+     "w": "international",
+     "k": "international",
+     "start": 39.754,
+     "end": 40.605
+    },
+    {
+     "w": "investigations",
+     "k": "investigations",
+     "start": 40.605,
+     "end": 41.516
+    },
+    {
+     "w": "prevent",
+     "k": "prevent",
+     "start": 41.516,
+     "end": 42.002
+    },
+    {
+     "w": "industrial",
+     "k": "industrial",
+     "start": 42.002,
+     "end": 42.67
+    },
+    {
+     "w": "sabotage?",
+     "k": "sabotage",
+     "start": 42.67,
+     "end": 43.278
+    },
+    {
+     "w": "Tell",
+     "k": "tell",
+     "start": 43.278,
+     "end": 43.582
+    },
+    {
+     "w": "us",
+     "k": "us",
+     "start": 43.582,
+     "end": 43.764
+    },
+    {
+     "w": "in",
+     "k": "in",
+     "start": 43.764,
+     "end": 43.946
+    },
+    {
+     "w": "the",
+     "k": "the",
+     "start": 43.946,
+     "end": 44.189
+    },
+    {
+     "w": "comments.",
+     "k": "comments",
+     "start": 44.189,
+     "end": 44.797
+    },
+    {
+     "w": "Follow",
+     "k": "follow",
+     "start": 44.797,
+     "end": 45.222
+    },
+    {
+     "w": "for",
+     "k": "for",
+     "start": 45.222,
+     "end": 45.465
+    },
+    {
+     "w": "news",
+     "k": "news",
+     "start": 45.465,
+     "end": 45.769
+    },
+    {
+     "w": "every",
+     "k": "every",
+     "start": 45.769,
+     "end": 46.133
+    },
+    {
+     "w": "hour.",
+     "k": "hour",
+     "start": 46.133,
+     "end": 46.437
+    }
+   ],
+   "vis": {
+    "type": "outro",
+    "q": "How can international investigations prevent industrial sabotage?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "cues": {
+  "boom": {
+   "t": 0,
+   "sfx": "boom"
+  },
+  "01-number.in": {
+   "t": 6.468,
+   "sfx": "whoosh"
+  },
+  "01-number.n0": {
+   "t": 9.372,
+   "sfx": "ticks12"
+  },
+  "01-number.n0end": {
+   "t": 10.372,
+   "sfx": "stamp"
+  },
+  "01-number.n1": {
+   "t": 11.458,
+   "sfx": "ticks12"
+  },
+  "01-number.n1end": {
+   "t": 12.458,
+   "sfx": "stamp"
+  },
+  "01-number.n2": {
+   "t": 13.219,
+   "sfx": "ticks12"
+  },
+  "01-number.n2end": {
+   "t": 14.219,
+   "sfx": "stamp"
+  },
+  "02-quote.in": {
+   "t": 14.156,
+   "sfx": "whoosh"
+  },
+  "02-quote.big": {
+   "t": 14.206,
+   "sfx": "thud"
+  },
+  "03-headline.in": {
+   "t": 20.461,
+   "sfx": "whoosh"
+  },
+  "03-headline.big": {
+   "t": 20.511,
+   "sfx": "thud"
+  },
+  "04-quote.in": {
+   "t": 26.349,
+   "sfx": "whoosh"
+  },
+  "04-quote.q": {
+   "t": 28.872,
+   "sfx": "stamp"
+  },
+  "05-photo.in": {
+   "t": 33.206,
+   "sfx": "whoosh"
+  },
+  "06-outro.in": {
+   "t": 39.168,
+   "sfx": "whoosh"
+  },
+  "06-outro.q": {
+   "t": 39.268,
+   "sfx": "stamp"
+  },
+  "06-outro.cta": {
+   "t": 39.268,
+   "sfx": "pop"
+  }
+ },
+ "sources": [
+  "sana.sy: https://sana.sy/en/international/2369963/",
+  "thehill.com: https://thehill.com/homenews/ap/ap-international/ap-serbia-to-seek-international-help-for-probe-into-blasts-at-an-explosives-factory/",
+  "apnews.com: https://apnews.com/article/serbia-blast-investigation-baric-international-prva-iskra-e3385e10545de7a929c7022408fab150",
+  "indiatoday.in: https://www.indiatoday.in/world/story/serbia-factory-explosion-us-intelligence-suspects-russian-military-agency-3065257-2026-12-20",
+  "ft.com: https://www.ft.com/content/62bc5695-3346-4886-86ac-966604afb562?syn-25a6b1a6=1",
+  "rferl.org: https://www.rferl.org/a/33919762.html"
+ ],
+ "date": "Dec 20, 2026",
+ "region": "Serbia",
+ "tension": "03-headline"
+}

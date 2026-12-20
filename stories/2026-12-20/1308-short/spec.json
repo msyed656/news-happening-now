@@ -1,0 +1,159 @@
+{
+ "id": "1308-short",
+ "flavor": "care",
+ "format": "short",
+ "style": "journalism",
+ "tone": "tragedy",
+ "comp": "studio",
+ "voice": "ms:en-US-BrianNeural",
+ "date": "Dec 20, 2026",
+ "region": "Serbia",
+ "title": "Serbia Seeks Probe Help After Factory Blast #shorts",
+ "story": "Serbia seeks international help investigating factory blast amid reports of Russian involvement",
+ "sources": [
+  "sana.sy: https://sana.sy/en/international/2369963/",
+  "thehill.com: https://thehill.com/homenews/ap/ap-international/ap-serbia-to-seek-international-help-for-probe-into-blasts-at-an-explosives-factory/",
+  "apnews.com: https://apnews.com/article/serbia-blast-investigation-baric-international-prva-iskra-e3385e10545de7a929c7022408fab150",
+  "indiatoday.in: https://www.indiatoday.in/world/story/serbia-factory-explosion-us-intelligence-suspects-russian-military-agency-3065257-2026-12-20",
+  "ft.com: https://www.ft.com/content/62bc5695-3346-4886-86ac-966604afb562?syn-25a6b1a6=1",
+  "rferl.org: https://www.rferl.org/a/33919762.html"
+ ],
+ "image_queries": [
+  "Baric Serbia",
+  "Belgrade skyline"
+ ],
+ "footage_queries": [
+  "Serbia factory",
+  "Prva Iskra Baric",
+  "Belgrade emergency",
+  "Serbia rescue",
+  "Baric ruins",
+  "Serbia police",
+  "Belgrade hospital",
+  "Serbia security",
+  "Baric town",
+  "Serbia investigation"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "A massive series of explosions flattened a state-supervised explosives and munitions factory in Baric, Serbia.",
+   "src": "apnews.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "FACTORY BLAST",
+    "big": "Explosions Ravage | Serbian Plant",
+    "sub": "Massive destruction in Baric",
+    "subAt": "Baric",
+    "photo": "img-0.jpg",
+    "see": "Prva Iskra factory",
+    "credit": "File photo: Bjoertvedt, CC BY 4.0"
+   }
+  },
+  {
+   "id": "01-number",
+   "text": "The early Saturday morning disaster killed 16 people and injured more than 1,700 others, triggering a 2.8 tremor.",
+   "src": "apnews.com, ft.com",
+   "vis": {
+    "type": "number",
+    "title": "Casualties and Impact",
+    "items": [
+     {
+      "value": "16",
+      "label": "people killed",
+      "at": "16"
+     },
+     {
+      "value": "1,700",
+      "label": "people injured",
+      "at": "1,700"
+     },
+     {
+      "value": "2.8",
+      "label": "seismic tremor",
+      "at": "2.8"
+     }
+    ]
+   }
+  },
+  {
+   "id": "02-quote",
+   "text": "Acting National Assembly President Aleksandar Cupic says officials voted to internationalize the probe to find out the truth.",
+   "src": "apnews.com",
+   "vis": {
+    "type": "headline",
+    "big": "Aleksandar Cupic, Acting President",
+    "sub": "",
+    "photo": "img-0.jpg",
+    "see": "Aleksandar Cupic",
+    "credit": "File photo: Bjoertvedt, CC BY 4.0"
+   },
+   "say": "Acting National Assembly President Aleksandar Choopick says officials voted to internationalize the probe to find out the truth."
+  },
+  {
+   "id": "03-headline",
+   "text": "US and allied intelligence assessments point to Russia's military intelligence service being behind the deadly blast.",
+   "src": "ft.com, nytimes.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "INTELLIGENCE REPORTS",
+    "big": "Russia Linked | To Blast",
+    "sub": "Allied intelligence assessments",
+    "subAt": "Russia",
+    "photo": "img-0.jpg",
+    "see": "Moscow Kremlin",
+    "credit": "File photo: Bjoertvedt, CC BY 4.0"
+   }
+  },
+  {
+   "id": "04-quote",
+   "text": "Russian Foreign Ministry Spokeswoman Maria Zakharova rejected the speculations, calling them malicious insinuations.",
+   "src": "rferl.org",
+   "vis": {
+    "type": "quote",
+    "quote": "outraged by the malicious insinuations seeking to suggest a Russian connection",
+    "who": "Maria Zakharova, Spokeswoman",
+    "at": "Zakharova"
+   },
+   "say": "Russian Foreign Ministry Spokeswoman Maria Zakahrova rejected the speculations, calling them malicious insinuations."
+  },
+  {
+   "id": "05-photo",
+   "text": "European Union experts from Eurojust are set to arrive in Serbia to help local prosecutors investigate the site.",
+   "src": "apnews.com",
+   "vis": {
+    "type": "photo",
+    "photo": "img-0.jpg",
+    "caption": "Eurojust experts arrive in Serbia",
+    "at": "Eurojust",
+    "see": "European Union flag",
+    "credit": "File photo: Bjoertvedt, CC BY 4.0"
+   }
+  },
+  {
+   "id": "06-outro",
+   "text": "How can international investigations prevent industrial sabotage? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How can international investigations prevent industrial sabotage?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Bjoertvedt, CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Explosives_factory_Prva_Iskra_in_Bari%C4%8D_2015.jpg",
+   "title": "Explosives factory Prva Iskra in Barič 2015.jpg",
+   "q": "Prva Iskra factory"
+  }
+ ],
+ "clips": [],
+ "ms_voice": "en-US-BrianNeural",
+ "ms_rate": "+12%",
+ "ms_pitch": "+5Hz",
+ "ms_volume": "+8%",
+ "ms_punch": "soft"
+}
