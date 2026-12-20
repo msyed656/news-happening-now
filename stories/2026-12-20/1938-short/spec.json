@@ -1,0 +1,155 @@
+{
+ "id": "1938-short",
+ "flavor": "news",
+ "format": "short",
+ "style": "journalism",
+ "tone": "conflict",
+ "comp": "studio",
+ "voice": "ms:en-US-BrianNeural",
+ "date": "Dec 20, 2026",
+ "region": "Beirut",
+ "title": "Thousands Stream Into Beirut For Anti-Government Protest #shorts",
+ "story": "Hezbollah supporters stream into Beirut for anti-government protest",
+ "sources": [
+  "pbs.org: https://www.pbs.org/newshour/world/hezbollah-supporters-stream-into-beirut-in-biggest-anti-government-protest-in-weeks",
+  "wgcu.org: https://www.wgcu.org/2026-12-20/hezbollah-supporters-stream-into-beirut-for-anti-government-protest"
+ ],
+ "image_queries": [
+  "Grand Serail Beirut",
+  "Beirut central district"
+ ],
+ "footage_queries": [
+  "Beirut government buildings",
+  "Grand Serail Beirut",
+  "Beirut street protest",
+  "Lebanese riot police",
+  "Central Beirut Lebanon",
+  "Beirut rally",
+  "Lebanon anti government protest",
+  "Beirut downtown",
+  "Lebanese security forces Beirut",
+  "Beirut capital city"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "Thousands of supporters streamed into central Beirut for the largest anti-government demonstration in weeks.",
+   "src": "pbs.org; wgcu.org",
+   "vis": {
+    "type": "headline",
+    "kicker": "BEIRUT PROTEST",
+    "big": "Thousands Stream Into Beirut",
+    "sub": "Major anti-government demonstration",
+    "subAt": "Beirut",
+    "photo": "img-2.jpg",
+    "see": "Grand Serail Beirut",
+    "credit": "File photo: Raini Svensson, Public domain"
+   }
+  },
+  {
+   "id": "01-photo",
+   "text": "Vehicles traveled from across Lebanon to gather near government headquarters while Lebanese riot police stood behind a large barricade.",
+   "src": "pbs.org; wgcu.org",
+   "vis": {
+    "type": "photo",
+    "photo": "img-0.jpg",
+    "caption": "Riot police guard headquarters",
+    "at": "barricade",
+    "see": "Beirut central district",
+    "credit": "File photo: ansam61@hotmail.com, CC BY 3.0"
+   }
+  },
+  {
+   "id": "02-headline",
+   "text": "Protesters waved yellow Hezbollah flags and set up a stage playing group anthems.",
+   "src": "pbs.org; wgcu.org",
+   "vis": {
+    "type": "headline",
+    "kicker": "GROUP FLAGS",
+    "big": "Yellow Flags Wave",
+    "sub": "Protesters gather near buildings",
+    "subAt": "flags",
+    "photo": "img-1.jpg",
+    "see": "Grand Serail Beirut",
+    "credit": "File photo: Pjposullivan1, CC BY-SA 2.0"
+   },
+   "say": "Protesters waved yellow Hez-buh-lah flags and set up a stage playing group anthems."
+  },
+  {
+   "id": "03-quote",
+   "text": "Associated Press and PBS note that Hezbollah leader Sheikh Naim Kassem addressed protesters in a televised speech accusing the government of making moves that lead Lebanon to ruin.",
+   "src": "pbs.org; wgcu.org",
+   "vis": {
+    "type": "quote",
+    "quote": "to ruin",
+    "who": "Sheikh Naim Kassem, Hezbollah leader",
+    "at": "ruin"
+   },
+   "say": "Associated Press and PBS note that Hez-buh-lah leader Sheikh Naim Kahs-em addressed protesters in a televised speech accusing the government of making moves that lead Lebanon to ruin."
+  },
+  {
+   "id": "04-versus",
+   "text": "Prime Minister Nawaf Salam and President Joseph Aoun refuse to back down on disarming non-state groups and pursuing talks with Israel.",
+   "src": "pbs.org; wgcu.org",
+   "vis": {
+    "type": "versus",
+    "left": {
+     "label": "Government",
+     "value": "Disarm non-state groups"
+    },
+    "right": {
+     "label": "Hezbollah",
+     "value": "Struggle for survival"
+    }
+   },
+   "say": "Prime Minister Nuh-wahf Suh-lahm and President Joseph Ah-oon refuse to back down on disarming non-state groups and pursuing talks with Israel."
+  },
+  {
+   "id": "05-outro",
+   "text": "How can Lebanon resolve this political standoff between the government and Hezbollah? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How can Lebanon resolve this standoff?",
+    "cta": "Follow for news every hour"
+   },
+   "say": "How can Lebanon resolve this political standoff between the government and Hez-buh-lah? Tell us in the comments. Follow for news every hour."
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: ansam61@hotmail.com, CC BY 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Beirut_Central_District,_Beirut,_Lebanon_-_panoramio.jpg",
+   "title": "Beirut Central District, Beirut, Lebanon - panoramio.jpg",
+   "q": "Beirut central district"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: Pjposullivan1, CC BY-SA 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Grand_Serail,_Government_Palace,_Beirut.jpg",
+   "title": "Grand Serail, Government Palace, Beirut.jpg",
+   "q": "Grand Serail Beirut"
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: Raini Svensson, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Grand_Serail_-_Beirut_(night_with_fountain).jpg",
+   "title": "Grand Serail - Beirut (night with fountain).jpg",
+   "q": "Grand Serail Beirut"
+  },
+  {
+   "file": "img-3.jpg",
+   "credit": "File photo: Heinz Hövel, CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Beirut,_Central_District,_Nejmeh_Square.jpg",
+   "title": "Beirut, Central District, Nejmeh Square.jpg",
+   "q": "Beirut central district"
+  }
+ ],
+ "clips": [],
+ "ms_voice": "en-US-BrianNeural",
+ "ms_rate": "+12%",
+ "ms_pitch": "+5Hz",
+ "ms_volume": "+8%",
+ "ms_punch": "soft"
+}
