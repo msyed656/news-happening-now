@@ -1,12 +1,6 @@
 {
  "checks": [
   {
-   "at": "2026-12-14T11:13:56.579Z",
-   "ok": true,
-   "problems": [],
-   "actions": []
-  },
-  {
    "at": "2026-12-14T11:23:00.426Z",
    "ok": true,
    "problems": [],
@@ -7702,7 +7696,26 @@
     }
    ],
    "actions": []
+  },
+  {
+   "at": "2026-12-20T22:43:32.943Z",
+   "ok": false,
+   "problems": [
+    {
+     "what": "Run 50686846784 failed",
+     "detail": "Render crashed (browser/memory).",
+     "fix": "retry",
+     "log": "make\tMake the video\t2026-12-20T22:42:43.0124126Z if (spec.pronunciation_hold?.length) throw new Error(`pronunciation still wrong for: ${spec.pronunciation_hold.join(', ')} (add a respelling to kit/qa/news-terms.tsv); not uploaded`);\nmake\tMake the video\t2026-12-20T22:42:43.0127455Z Error: pronunciation still wrong for: Yair (add a respelling to kit/qa/news-terms.tsv); not uploaded\nmake\tMake the video\t2026-12-20T22:42:43.0175382Z UPLOAD FAILED: \nmake\tMake the video\t2026-12-20T22:42:43.0596961Z ##[error]Process completed with exit code 1."
+    },
+    {
+     "what": "Run 50673699389 failed",
+     "detail": "Azure voice failed: check AZURE_SPEECH_KEY / region, or the free monthly limit.",
+     "fix": "human",
+     "log": "make\tUNKNOWN STEP\t2026-12-20T20:44:11.6769780Z Error: pronunciation still wrong for: Kerch (add a respelling to kit/qa/news-terms.tsv); not uploaded\nmake\tUNKNOWN STEP\t2026-12-20T20:44:11.6825335Z UPLOAD FAILED: \nmake\tUNKNOWN STEP\t2026-12-20T20:44:11.7249024Z ##[error]Process completed with exit code 1.\nmake\tUNKNOWN STEP\t2026-12-20T20:44:12.7613082Z (node:6954) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.\nmake\tUNKNOWN STEP\t2026-12-20T20:44:14.3573797Z ^[[36;1mgit commit -qm \"story: $(cat .last-story 2>/dev/null || echo failed run)\"^[[0m\nmake\tUNKNOWN STEP\t2026-12-20T20:44:14.3574380Z ^[[36;1m# several runs can finish together: retry, and on a clash keep this run's records (never fails the run)^[[0m"
+    }
+   ],
+   "actions": []
   }
  ],
- "status": "Run 50673699389 failed"
+ "status": "Run 50686846784 failed; Run 50673699389 failed"
 }
