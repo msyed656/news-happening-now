@@ -1,0 +1,227 @@
+{
+ "id": "0338-short",
+ "flavor": "mystery",
+ "format": "short",
+ "style": "journalism",
+ "tone": "tragedy",
+ "comp": "studio",
+ "voice": "af_heart",
+ "date": "Dec 20, 2026",
+ "region": "Jordan",
+ "title": "Jordan Prepares Executions After Church Attack #shorts",
+ "story": "Jordan to execute three men for deadly church attack, state media say",
+ "sources": [
+  "aljazeera.com: https://www.aljazeera.com/news/2026/12/20/jordan-to-execute-three-men-for-deadly-church-attack-state-media-say",
+  "middleeasteye.net: https://www.middleeasteye.net/live-blog/live-blog-update/jordan-execute-three-men-sentenced-death-over-church-shooting",
+  "internazionale.it: https://www.internazionale.it/ultime-notizie-reuters/2026/12/19/jordan-to-execute-three-men-over-deadly-church-attack-state-media-says",
+  "arabnews.com: https://www.arabnews.com/middle-east/jordan-to-execute-three-men-over-deadly-church-attack-state-media-says-3017114",
+  "wmbdradio.com: https://wmbdradio.com/2026/12/19/jordan-to-execute-three-men-over-deadly-church-attack-state-media-says/"
+ ],
+ "image_queries": [
+  "Greek Orthodox church",
+  "Karak Jordan"
+ ],
+ "footage_queries": [
+  "Jordan flag",
+  "Jordanian security",
+  "Karak Jordan",
+  "Amman Jordan",
+  "Jordan court",
+  "Jordan mosque",
+  "Jordan street",
+  "Jordan police",
+  "Jordan landscape",
+  "Jordan building"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "State media report Jordan is preparing to execute three men for a deadly church attack.",
+   "src": "Al Jazeera, Reuters",
+   "vis": {
+    "type": "headline",
+    "kicker": "CHURCH ATTACK",
+    "big": "Jordan To Execute | Three Men Tonight",
+    "sub": "State media reports",
+    "subAt": "report",
+    "photo": "img-1.jpg",
+    "see": "Greek Orthodox church",
+    "credit": "File photo: Petar Milošević, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "01-photo",
+   "text": "Gunmen opened fire during a funeral service at a Greek Orthodox church in Hamoud village.",
+   "src": "Al Jazeera, Middle East Eye",
+   "vis": {
+    "type": "photo",
+    "photo": "img-0.jpg",
+    "caption": "Funeral service targeted",
+    "at": "funeral",
+    "see": "Karak Jordan",
+    "credit": "File photo: Petar Milošević, CC BY-SA 4.0"
+   },
+   "say": "Gunmen opened fire during a funeral service at a Greek Orthodox church in ha-mood village."
+  },
+  {
+   "id": "02-number",
+   "text": "Officials say 9 people were killed and 34 others were wounded in the October attack.",
+   "src": "Reuters, Al Jazeera",
+   "vis": {
+    "type": "number",
+    "title": "Casualties in Attack",
+    "items": [
+     {
+      "value": "9",
+      "label": "people killed",
+      "at": "9"
+     },
+     {
+      "value": "34",
+      "label": "people wounded",
+      "at": "34"
+     }
+    ],
+    "bg": "clip-3.mp4",
+    "credit": "FILE FOOTAGE: Natochannel, 2016, Public domain (US government, DVIDS)"
+   }
+  },
+  {
+   "id": "03-quote",
+   "text": "King Abdullah II stated that those behind the shooting would face the harshest penalties.",
+   "src": "Al Jazeera, Reuters",
+   "vis": {
+    "type": "quote",
+    "quote": "harshest penalties",
+    "who": "King Abdullah II",
+    "at": "harshest"
+   },
+   "say": "King ab-dull-uh II stated that those behind the shooting would face the harshest penalties."
+  },
+  {
+   "id": "04-quote",
+   "text": "Minister Mohammad Al Momani says the state will not tolerate those involved in terrorist acts.",
+   "src": "Al Jazeera",
+   "vis": {
+    "type": "quote",
+    "quote": "The state will not tolerate those involved in terrorist acts",
+    "who": "Mohammad Al Momani, Minister",
+    "at": "says"
+   }
+  },
+  {
+   "id": "05-headline",
+   "text": "Outlets report executions were slated for Saturday night, though formal conclusion updates are pending.",
+   "src": "Reuters, Arab News",
+   "vis": {
+    "type": "headline",
+    "kicker": "EXECUTION STATUS",
+    "big": "Pending Updates | On Executions",
+    "sub": "State media announcement",
+    "subAt": "report",
+    "photo": "clip-3.mp4",
+    "see": "Jordan flag",
+    "credit": "FILE FOOTAGE: Natochannel, 2016, Public domain (US government, DVIDS)"
+   }
+  },
+  {
+   "id": "06-outro",
+   "text": "How can governments better protect religious minority sites from extremist violence? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How can governments better protect religious sites?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Petar Milošević, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Saladin_in_Al-Karak_(Jordan)_-_%D9%84%D9%88%D8%A7%D8%A1_%D9%82%D8%B5%D8%A8%D8%A9_%D8%A7%D9%84%D9%83%D8%B1%D9%83.jpg",
+   "title": "Saladin in Al-Karak (Jordan) - لواء قصبة الكرك.jpg",
+   "q": "Karak Jordan"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: Petar Milošević, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Karak_Castle,_Jordan_(%D9%82%D9%84%D8%B9%D8%A9_%D8%A7%D9%84%D9%83%D8%B1%D9%83).jpg",
+   "title": "Karak Castle, Jordan (قلعة الكرك).jpg",
+   "q": "Karak Jordan"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: clintonlibrary42, Take, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:President_Clinton_Arriving_in_Amman,_Jordan_(1994)_(FOIA_2016-0242-F).webm",
+   "title": "President Clinton Arriving in Amman, Jordan (1994) (FOIA 2016-0242-F).webm",
+   "q": "Amman Jordan",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: clintonlibrary42, Take, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:President_Clinton_Arriving_in_Amman,_Jordan_(1994)_(FOIA_2016-0242-F).webm",
+   "title": "President Clinton Arriving in Amman, Jordan (1994) (FOIA 2016-0242-F).webm",
+   "q": "Amman Jordan",
+   "seg": 1
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "FILE FOOTAGE: clintonlibrary42, Take, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:President_Clinton_Arriving_in_Amman,_Jordan_(1994)_(FOIA_2016-0242-F).webm",
+   "title": "President Clinton Arriving in Amman, Jordan (1994) (FOIA 2016-0242-F).webm",
+   "q": "Amman Jordan",
+   "seg": 2
+  },
+  {
+   "file": "clip-3.mp4",
+   "credit": "FILE FOOTAGE: Natochannel, 2016, Public domain (US government, DVIDS)",
+   "old": true,
+   "rel": true,
+   "page": "https://www.dvidshub.net/video/488690/jordan-island-stability-crisis-region-b-roll",
+   "title": "Jordan – An Island of Stability in a Crisis Region, B-Roll",
+   "q": "Jordan street",
+   "seg": 0
+  },
+  {
+   "file": "clip-4.mp4",
+   "credit": "FILE FOOTAGE: Lauren Chinn, 2014, CC BY 3.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:King_of_Jordan,_Abdullah_II_ibn_al-Hussein,_police_escort_down_3rd_St_in_San_Francisco.webm",
+   "title": "King of Jordan, Abdullah II ibn al-Hussein, police escort down 3rd St in San Francisco.webm",
+   "q": "Jordan police",
+   "seg": 0
+  },
+  {
+   "file": "clip-5.mp4",
+   "credit": "FILE FOOTAGE: Lauren Chinn, 2014, CC BY 3.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:King_of_Jordan,_Abdullah_II_ibn_al-Hussein,_police_escort_down_3rd_St_in_San_Francisco.webm",
+   "title": "King of Jordan, Abdullah II ibn al-Hussein, police escort down 3rd St in San Francisco.webm",
+   "q": "Jordan police",
+   "seg": 1
+  },
+  {
+   "file": "clip-6.mp4",
+   "credit": "FILE FOOTAGE: Lauren Chinn, 2014, CC BY 3.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:King_of_Jordan,_Abdullah_II_ibn_al-Hussein,_police_escort_down_3rd_St_in_San_Francisco.webm",
+   "title": "King of Jordan, Abdullah II ibn al-Hussein, police escort down 3rd St in San Francisco.webm",
+   "q": "Jordan police",
+   "seg": 2
+  }
+ ],
+ "speed": 1.03
+}
