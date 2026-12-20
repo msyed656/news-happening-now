@@ -1,0 +1,262 @@
+{
+ "id": "0439-short",
+ "flavor": "news",
+ "format": "short",
+ "style": "journalism",
+ "tone": "conflict",
+ "comp": "studio",
+ "voice": "af_heart",
+ "date": "Dec 20, 2026",
+ "region": "Washington D.C.",
+ "title": "Supreme Court and DOJ Locked in Secret Standoff Over Dobbs Leak #shorts",
+ "story": "Supreme Court ups ante in battle with DOJ over Dobbs leak: NYT",
+ "sources": [
+  "newsfusion.com: https://www.newsfusion.com/news/85964532/supreme-court-lawyers-up-in-secret-standoff-with-trump-doj-over-dobbs-leak-probe",
+  "mediaite.com: https://www.mediaite.com/politics/trump/supreme-court-hires-its-own-lawyer-in-secret-battle-of-wills-with-doj-over-dobbs-decision-leak-report/",
+  "alternet.org: https://www.alternet.org/trump-roberts-court-aligned/",
+  "rawstory.com: https://www.rawstory.com/trump-supreme-court-2678784631/",
+  "newsbreak.com: https://www.newsbreak.com/inquisitr-news-522568/5080616323960-supreme-court-seeks-to-limit-justice-department-s-dobbs-leak-probe-nyt-reports",
+  "ground.news: https://ground.news/article/secret-memo-exposes-alarmed-supreme-courts-extraordinary-face-off-with-trump-doj-nyt"
+ ],
+ "image_queries": [
+  "Supreme Court of the United States",
+  "Department of Justice Washington DC"
+ ],
+ "footage_queries": [
+  "Supreme Court building Washington",
+  "Department of Justice building",
+  "US Capitol Washington DC",
+  "Supreme Court courtroom",
+  "Washington DC streets"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "The New York Times reports the U.S. Supreme Court and Justice Department are in a secret standoff over a federal probe into the 2022 draft abortion opinion leak.",
+   "src": "The New York Times",
+   "vis": {
+    "type": "headline",
+    "kicker": "SECRET STANDOFF",
+    "big": "Supreme Court | Versus DOJ",
+    "sub": "Over 2022 Dobbs leak",
+    "subAt": "Dobbs",
+    "photo": "img-0.jpg",
+    "see": "Supreme Court of the United States",
+    "credit": "File photo: Joe Ravi, CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "01-photo",
+   "text": "The court sent a memo asserting judicial deliberative privilege bars staff from discussing internal matters.",
+   "src": "The New York Times",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-7.mp4",
+    "caption": "October memo issued",
+    "see": "Department of Justice Washington DC",
+    "at": "memo",
+    "credit": "FILE FOOTAGE: Trump White House Archived, 2020, Public domain"
+   }
+  },
+  {
+   "id": "02-headline",
+   "text": "The Supreme Court took the rare step of hiring outside attorney Beth Wilkinson to advise on handling the DOJ, per The New York Times and Fox News.",
+   "src": "The New York Times, Fox News",
+   "vis": {
+    "type": "headline",
+    "kicker": "OUTSIDE COUNSEL",
+    "big": "Beth Wilkinson | Hired",
+    "sub": "To advise justices",
+    "subAt": "Wilkinson",
+    "photo": "clip-8.mp4",
+    "see": "Beth Wilkinson",
+    "credit": "FILE FOOTAGE: Trump White House Archived, 2020, Public domain"
+   }
+  },
+  {
+   "id": "03-number",
+   "text": "The confidential memo invokes privilege across eight sensitive categories, including the Dobbs case outcome and leak responses.",
+   "src": "The New York Times, Fox News",
+   "vis": {
+    "type": "number",
+    "title": "Walled Off Categories",
+    "items": [
+     {
+      "value": "8",
+      "label": "sensitive categories",
+      "at": "eight"
+     }
+    ],
+    "bg": "clip-9.mp4",
+    "credit": "FILE FOOTAGE: Trump White House Archived, 2020, Public domain"
+   }
+  },
+  {
+   "id": "04-quote",
+   "text": "Samuel W. Buell told The New York Times this situation is unprecedented, noting he cannot think of any modern parallel.",
+   "src": "The New York Times",
+   "vis": {
+    "type": "quote",
+    "quote": "Even the investigation having advanced to this stage is unprecedented.",
+    "who": "Samuel W. Buell, Law Professor",
+    "at": "Buell",
+    "bg": "clip-7.mp4",
+    "credit": "FILE FOOTAGE: Trump White House Archived, 2020, Public domain"
+   }
+  },
+  {
+   "id": "05-number",
+   "text": "Prosecutors are racing to bring charges before the five year statute of limitations expires.",
+   "src": "The New York Times, Fox News",
+   "vis": {
+    "type": "number",
+    "title": "Statute of Limitations",
+    "items": [
+     {
+      "value": "5",
+      "label": "year limit",
+      "at": "five"
+     }
+    ],
+    "bg": "clip-9.mp4",
+    "credit": "FILE FOOTAGE: Trump White House Archived, 2020, Public domain"
+   }
+  },
+  {
+   "id": "06-outro",
+   "text": "How should this branch conflict be resolved? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How should this branch conflict be resolved?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Joe Ravi, CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg",
+   "title": "Panorama of United States Supreme Court Building at Dusk.jpg",
+   "q": "Supreme Court of the United States"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: Pacamah, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Supreme_Court_of_the_United_States_(swag).jpg",
+   "title": "Supreme Court of the United States (swag).jpg",
+   "q": "Supreme Court of the United States"
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: Another Believer, CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Department_of_Justice,_Washington,_D.C._2012.JPG",
+   "title": "Department of Justice, Washington, D.C. 2012.JPG",
+   "q": "Department of Justice Washington DC"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: The White House, 2017, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:President_Trump_Announces_Supreme_Court_of_the_United_States_Nominee.webm",
+   "title": "President Trump Announces Supreme Court of the United States Nominee.webm",
+   "q": "Supreme Court of the United States",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: The White House, 2017, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:President_Trump_Announces_Supreme_Court_of_the_United_States_Nominee.webm",
+   "title": "President Trump Announces Supreme Court of the United States Nominee.webm",
+   "q": "Supreme Court of the United States",
+   "seg": 1
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "FILE FOOTAGE: The White House, 2017, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:President_Trump_Announces_Supreme_Court_of_the_United_States_Nominee.webm",
+   "title": "President Trump Announces Supreme Court of the United States Nominee.webm",
+   "q": "Supreme Court of the United States",
+   "seg": 2
+  },
+  {
+   "file": "clip-3.mp4",
+   "credit": "FILE FOOTAGE: USDAgov, Take, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:World_War_II_aircraft_fly_above_the_skies_of_Washington,_D_C_on_Friday,_May_8,_2015_on_the_70th_anniversary_of_Victory_in_Europe_(VE)_Day,_as_part_of_the_Arsenal_of_Democracy_World_War_II_Victory_Capitol_Flyove_(20150508-OC-LSC-0105).webm",
+   "title": "World War II aircraft fly above the skies of Washington, D C on Friday, May 8, 2015 on the 70th anniversary of Victory in Europe (VE) Day, as part of the Arsenal of Democracy World War II Victory Capitol Flyove (20150508-OC-LSC-0105).webm",
+   "q": "US Capitol Washington DC",
+   "seg": 0
+  },
+  {
+   "file": "clip-4.mp4",
+   "credit": "FILE FOOTAGE: USDAgov, Take, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:World_War_II_aircraft_fly_above_the_skies_of_Washington,_D_C_on_Friday,_May_8,_2015_on_the_70th_anniversary_of_Victory_in_Europe_(VE)_Day,_as_part_of_the_Arsenal_of_Democracy_World_War_II_Victory_Capitol_Flyove_(20150508-OC-LSC-0105).webm",
+   "title": "World War II aircraft fly above the skies of Washington, D C on Friday, May 8, 2015 on the 70th anniversary of Victory in Europe (VE) Day, as part of the Arsenal of Democracy World War II Victory Capitol Flyove (20150508-OC-LSC-0105).webm",
+   "q": "US Capitol Washington DC",
+   "seg": 1
+  },
+  {
+   "file": "clip-5.mp4",
+   "credit": "FILE FOOTAGE: USDAgov, Take, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:World_War_II_aircraft_fly_above_the_skies_of_Washington,_D_C_on_Friday,_May_8,_2015_on_the_70th_anniversary_of_Victory_in_Europe_(VE)_Day,_as_part_of_the_Arsenal_of_Democracy_World_War_II_Victory_Capitol_Flyove_(20150508-OC-LSC-0105).webm",
+   "title": "World War II aircraft fly above the skies of Washington, D C on Friday, May 8, 2015 on the 70th anniversary of Victory in Europe (VE) Day, as part of the Arsenal of Democracy World War II Victory Capitol Flyove (20150508-OC-LSC-0105).webm",
+   "q": "US Capitol Washington DC",
+   "seg": 2
+  },
+  {
+   "file": "clip-6.mp4",
+   "credit": "FILE FOOTAGE: G. Edward Johnson, 2026, CC BY 4.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:DC_Streetcar_3rd_and_H_Streets_NE_Washington_DC_2026-03-18_13-16-37_1.webm",
+   "title": "DC Streetcar 3rd and H Streets NE Washington DC 2026-03-18 13-16-37 1.webm",
+   "q": "Washington DC streets",
+   "seg": 0
+  },
+  {
+   "file": "clip-7.mp4",
+   "credit": "FILE FOOTAGE: Trump White House Archived, 2020, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:United_States_Supreme_Court_Associate_Justice_Amy_Coney_Barrett.webm",
+   "title": "United States Supreme Court Associate Justice Amy Coney Barrett.webm",
+   "q": "Supreme Court of the United States",
+   "seg": 0
+  },
+  {
+   "file": "clip-8.mp4",
+   "credit": "FILE FOOTAGE: Trump White House Archived, 2020, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:United_States_Supreme_Court_Associate_Justice_Amy_Coney_Barrett.webm",
+   "title": "United States Supreme Court Associate Justice Amy Coney Barrett.webm",
+   "q": "Supreme Court of the United States",
+   "seg": 1
+  },
+  {
+   "file": "clip-9.mp4",
+   "credit": "FILE FOOTAGE: Trump White House Archived, 2020, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:United_States_Supreme_Court_Associate_Justice_Amy_Coney_Barrett.webm",
+   "title": "United States Supreme Court Associate Justice Amy Coney Barrett.webm",
+   "q": "Supreme Court of the United States",
+   "seg": 2
+  }
+ ],
+ "speed": 1.03
+}
