@@ -1,0 +1,225 @@
+{
+ "id": "1508-short",
+ "flavor": "news",
+ "format": "short",
+ "style": "editorial",
+ "tone": "conflict",
+ "comp": "studio",
+ "voice": "af_heart",
+ "date": "Dec 20, 2026",
+ "region": "Lebanon",
+ "title": "Hezbollah Rallies Near Beirut HQ As Lebanon Power Struggle Intensifies #shorts",
+ "story": "Hezbollah rallies near government HQ as Lebanon power struggle intensifies",
+ "sources": [
+  "wglt.org: https://www.wglt.org/2026-12-20/hezbollah-supporters-stream-into-beirut-for-anti-government-protest",
+  "newscord.org: https://newscord.org/watchdog/article/60010b83-2f0b-4f91-b6a6-ccb717e4caa1",
+  "aroundprague.cz: https://aroundprague.cz/en/news/world/hezbollah-protest-in-beirut-thousands-rally-against-lebanon-s-government",
+  "houstonchronicle.com: https://www.houstonchronicle.com/news/world/article/hezbollah-supporters-stream-into-beirut-in-22590123.php",
+  "whio.com: https://www.whio.com/news/world/hezbollah-supporters/U262H2QCLE4Z3PJ3FXUPWDGMCU/"
+ ],
+ "image_queries": [
+  "Grand Serail Beirut",
+  "Beirut Lebanon"
+ ],
+ "footage_queries": [
+  "Beirut Lebanon streets",
+  "Grand Serail Beirut government headquarters",
+  "Riad al-Solh Square Beirut",
+  "Hezbollah supporters protest Beirut",
+  "Lebanese riot police Beirut",
+  "Beirut central district",
+  "Lebanon government headquarters",
+  "Beirut protest yellow flags",
+  "Beirut traffic highway",
+  "Lebanese flag Beirut"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "Thousands of Hezbollah supporters held major anti-government demonstrations in central Beirut, gathering hundreds of meters away from government buildings.",
+   "src": "wglt.org; newscord.org",
+   "vis": {
+    "type": "headline",
+    "kicker": "BEIRUT PROTESTS",
+    "big": "Thousands Rally | Near Government HQ",
+    "sub": "Tensions rise in central Beirut",
+    "subAt": "Beirut",
+    "photo": "img-0.jpg",
+    "see": "Grand Serail Beirut",
+    "credit": "File photo: Pjposullivan1, CC BY-SA 2.0"
+   },
+   "say": "Thousands of Hez-buh-loh supporters held major anti-government demonstrations in central Beirut, gathering hundreds of meters away from government buildings."
+  },
+  {
+   "id": "01-photo",
+   "text": "Vehicles streamed into the capital from across Lebanon for the protest, featuring sound systems playing group anthems and protesters waving yellow flags.",
+   "src": "aroundprague.cz; houstonchronicle.com",
+   "vis": {
+    "type": "photo",
+    "photo": "img-2.jpg",
+    "caption": "Demonstrations in central Beirut",
+    "at": "protest",
+    "see": "Riad al-Solh Square Beirut",
+    "credit": "File photo: Middle East Minorities, CC BY 4.0"
+   }
+  },
+  {
+   "id": "02-headline",
+   "text": "Lebanese riot police stood behind a large barricade guarding the Grand Serail government headquarters.",
+   "src": "whio.com; newscord.org",
+   "vis": {
+    "type": "headline",
+    "kicker": "SECURITY BARRIER",
+    "big": "Police Guard | Grand Serail",
+    "sub": "Barricades near state offices",
+    "subAt": "guarding",
+    "photo": "img-1.jpg",
+    "see": "Grand Serail Beirut",
+    "credit": "File photo: Raini Svensson, Public domain"
+   },
+   "say": "Lebanese riot police stood behind a large barricade guarding the Grand Suh-rahl government headquarters."
+  },
+  {
+   "id": "03-quote",
+   "text": "In a televised address, Hezbollah leader Sheikh Naim Kassem accused the government of acting on foreign dictates, saying, \"if the current path continues, it will lead Lebanon to ruin.\"",
+   "src": "wglt.org; whio.com",
+   "vis": {
+    "type": "quote",
+    "quote": "if the current path continues, it will lead Lebanon to ruin.",
+    "who": "Sheikh Naim Kassem, Hezbollah leader",
+    "at": "ruin",
+    "photo": "img-3.jpg",
+    "see": "Naim Kassem",
+    "credit": "File photo: Vyacheslav Argenberg, CC BY 4.0"
+   },
+   "say": "In a televised address, Hez-buh-loh leader Sheikh Nah-eem Kassem accused the government of acting on foreign dictates, saying, \"if the current path continues, it will lead Lebanon to ruin.\""
+  },
+  {
+   "id": "04-photo",
+   "text": "The Associated Press and ABC News report the crisis escalated after the government decided to send a seized Hezbollah weapons shipment to the country's highest court for national security crimes.",
+   "src": "aroundprague.cz; houstonchronicle.com",
+   "vis": {
+    "type": "photo",
+    "photo": "img-0.jpg",
+    "caption": "Disputed weapons shipment referred to court",
+    "at": "shipment",
+    "see": "Beirut Lebanon",
+    "credit": "File photo: Pjposullivan1, CC BY-SA 2.0"
+   },
+   "say": "The Associated Press and ABC News report the crisis escalated after the government decided to send a seized Hez-buh-loh weapons shipment to the country's highest court for national security crimes."
+  },
+  {
+   "id": "05-versus",
+   "text": "Lebanese President Joseph Aoun stated that the government would not back down from its stance on disarming non-state groups.",
+   "src": "wglt.org; newscord.org",
+   "vis": {
+    "type": "versus",
+    "left": {
+     "label": "Hezbollah",
+     "value": "Protests will continue",
+     "at": "down"
+    },
+    "right": {
+     "label": "President Aoun",
+     "value": "Government won't back down",
+     "at": "down"
+    }
+   },
+   "say": "Lebanese President Joseph Ah-oon stated that the government would not back down from its stance on disarming non-state groups."
+  },
+  {
+   "id": "06-outro",
+   "text": "How can Lebanon resolve this political power struggle between the state and Hezbollah? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How can Lebanon resolve this power struggle?",
+    "cta": "Follow for news every hour"
+   },
+   "say": "How can Lebanon resolve this political power struggle between the state and Hez-buh-loh? Tell us in the comments. Follow for news every hour."
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Pjposullivan1, CC BY-SA 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Grand_Serail,_Government_Palace,_Beirut.jpg",
+   "title": "Grand Serail, Government Palace, Beirut.jpg",
+   "q": "Grand Serail Beirut"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: Raini Svensson, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Grand_Serail_-_Beirut_(night_with_fountain).jpg",
+   "title": "Grand Serail - Beirut (night with fountain).jpg",
+   "q": "Grand Serail Beirut"
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: Middle East Minorities, CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Grand_Serail,_Beirut,_2018.jpg",
+   "title": "Grand Serail, Beirut, 2018.jpg",
+   "q": "Grand Serail Beirut"
+  },
+  {
+   "file": "img-3.jpg",
+   "credit": "File photo: Vyacheslav Argenberg, CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Beirut_Corniche,_Beirut,_Lebanon.jpg",
+   "title": "Beirut Corniche, Beirut, Lebanon.jpg",
+   "q": "Beirut Lebanon"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: Pavel Kazberov, 2007, CC BY 3.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Beirut,_Lebanon_-_Jun_12,_2007.webm",
+   "title": "Beirut, Lebanon - Jun 12, 2007.webm",
+   "q": "Beirut Lebanon",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: Pavel Kazberov, 2007, CC BY 3.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Beirut,_Lebanon_-_Jun_12,_2007.webm",
+   "title": "Beirut, Lebanon - Jun 12, 2007.webm",
+   "q": "Beirut Lebanon",
+   "seg": 1
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "FILE FOOTAGE: Pavel Kazberov, 2007, CC BY 3.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Beirut,_Lebanon_-_Jun_12,_2007.webm",
+   "title": "Beirut, Lebanon - Jun 12, 2007.webm",
+   "q": "Beirut Lebanon",
+   "seg": 2
+  },
+  {
+   "file": "clip-3.mp4",
+   "credit": "FILE FOOTAGE: https://www.beirutspringfestival.org/, 2026, CC BY 4.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:English_Promo_of_the_Beirut_Spring_Festival_2026,_Lebanon.webm",
+   "title": "English Promo of the Beirut Spring Festival 2026, Lebanon.webm",
+   "q": "Beirut Lebanon",
+   "seg": 0
+  },
+  {
+   "file": "clip-4.mp4",
+   "credit": "FILE FOOTAGE: https://www.beirutspringfestival.org/, 2026, CC BY 4.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:English_Promo_of_the_Beirut_Spring_Festival_2026,_Lebanon.webm",
+   "title": "English Promo of the Beirut Spring Festival 2026, Lebanon.webm",
+   "q": "Beirut Lebanon",
+   "seg": 1
+  }
+ ],
+ "speed": 1.03
+}
