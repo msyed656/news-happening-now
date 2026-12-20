@@ -1,17 +1,6 @@
 {
  "checks": [
   {
-   "at": "2026-12-14T04:11:27.009Z",
-   "ok": false,
-   "problems": [
-    {
-     "what": "4-hourly long-form is late",
-     "detail": "last one uploaded 4.9 h ago: https://youtube.com/shorts/_VSncV2V_qk"
-    }
-   ],
-   "actions": []
-  },
-  {
    "at": "2026-12-14T05:12:43.681Z",
    "ok": false,
    "problems": [
@@ -7646,7 +7635,20 @@
     }
    ],
    "actions": []
+  },
+  {
+   "at": "2026-12-20T20:45:33.582Z",
+   "ok": false,
+   "problems": [
+    {
+     "what": "Run 50673699389 failed",
+     "detail": "Azure voice failed: check AZURE_SPEECH_KEY / region, or the free monthly limit.",
+     "fix": "human",
+     "log": "make\tMake the video\t2026-12-20T20:44:11.6767469Z if (spec.pronunciation_hold?.length) throw new Error(`pronunciation still wrong for: ${spec.pronunciation_hold.join(', ')} (add a respelling to kit/qa/news-terms.tsv); not uploaded`);\nmake\tMake the video\t2026-12-20T20:44:11.6769775Z Error: pronunciation still wrong for: Kerch (add a respelling to kit/qa/news-terms.tsv); not uploaded\nmake\tMake the video\t2026-12-20T20:44:11.6825289Z UPLOAD FAILED: \nmake\tMake the video\t2026-12-20T20:44:11.7248984Z ##[error]Process completed with exit code 1."
+    }
+   ],
+   "actions": []
   }
  ],
- "status": "Run 50657739419 failed"
+ "status": "Run 50673699389 failed"
 }
