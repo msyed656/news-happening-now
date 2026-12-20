@@ -1,0 +1,174 @@
+{
+ "id": "1408-short",
+ "flavor": "mystery",
+ "format": "short",
+ "style": "collage",
+ "tone": "science",
+ "comp": "studio",
+ "voice": "af_heart",
+ "date": "Dec 20, 2026",
+ "region": "United States",
+ "title": "Pentagon Releases New Files Detailing Weird UFO Encounters #shorts",
+ "story": "From 'smoke object' to missile lock on thin air: 10 weirdest Pentagon UFO reports",
+ "sources": [
+  "whmi.com: https://www.whmi.com/news/fox/smoke-object-missile-lock-thin-air-10-weirdest-pentagon-ufo-reports",
+  "cbsnews.com: https://www.cbsnews.com/news/ufo-files-9th-release-pentagon/",
+  "taskandpurpose.com: https://taskandpurpose.com/news/pentagon-ufo-files-2026/"
+ ],
+ "image_queries": [
+  "Pentagon building Washington DC",
+  "US Navy F-18"
+ ],
+ "footage_queries": [
+  "US Pentagon building",
+  "US Navy jet flight",
+  "military radar screen",
+  "commercial airliner flight",
+  "skies California",
+  "coast of Virginia",
+  "FBI headquarters",
+  "US aircraft carrier",
+  "US military aircraft",
+  "night sky clouds"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "A smoke-like object gliding close to the ground is among the weirdest Pentagon UFO reports released by officials.",
+   "src": "cbsnews.com; taskandpurpose.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "NEW FILES",
+    "big": "Pentagon Releases | Weird UFO Reports",
+    "sub": "Smoke object reported",
+    "subAt": "smoke-like",
+    "photo": "clip-0.mp4",
+    "see": "Pentagon building Washington DC",
+    "credit": "Footage: 26th Marine Expeditionary Unit, 2026, Public domain (US government, DVIDS)"
+   },
+   "say": "A smoke-like object gliding close to the ground is among the weirdest Pentagahn UFO reports released by officials."
+  },
+  {
+   "id": "01-number",
+   "text": "Federal personnel and military pilots reported encounters spanning multiple years, featuring a recent 2026 joint report.",
+   "src": "whmi.com; cbsnews.com",
+   "vis": {
+    "type": "number",
+    "title": "Report Timeline",
+    "items": [
+     {
+      "value": "2026",
+      "label": "Latest joint report",
+      "at": "2026"
+     }
+    ],
+    "bg": "clip-0.mp4",
+    "credit": "Footage: 26th Marine Expeditionary Unit, 2026, Public domain (US government, DVIDS)"
+   }
+  },
+  {
+   "id": "02-quote",
+   "text": "Investigators with the All-domain Anomaly Resolution Office detailed witness descriptions in the 2026 memo.",
+   "src": "taskandpurpose.com",
+   "vis": {
+    "type": "quote",
+    "quote": "like looking out a dirty window",
+    "who": "AARO Investigator"
+   }
+  },
+  {
+   "id": "03-photo",
+   "text": "A commercial aircraft had a close call with a cylindrical object passing under its right wing at high altitude.",
+   "src": "cbsnews.com",
+   "vis": {
+    "type": "photo",
+    "caption": "Commercial airliner close call",
+    "at": "aircraft",
+    "see": "commercial airliner in flight"
+   }
+  },
+  {
+   "id": "04-photo",
+   "text": "Military pilots also encountered small metallic and glowing objects, including suitcase sized items moving slowly.",
+   "src": "whmi.com; taskandpurpose.com",
+   "vis": {
+    "type": "photo",
+    "caption": "Military pilot encounter",
+    "at": "pilots",
+    "see": "US Navy F-18"
+   }
+  },
+  {
+   "id": "05-versus",
+   "text": "While the release of government files is confirmed, the actual physical nature and origin of the UAPs remain unconfirmed.",
+   "src": "cbsnews.com; whmi.com",
+   "vis": {
+    "type": "versus",
+    "left": {
+     "label": "Confirmed",
+     "value": "Government file release",
+     "at": "confirmed"
+    },
+    "right": {
+     "label": "Unconfirmed",
+     "value": "Origin and nature",
+     "at": "unconfirmed"
+    }
+   }
+  },
+  {
+   "id": "06-outro",
+   "text": "How do we identify these unexplained objects? Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How do we identify these unexplained objects?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "Footage: 26th Marine Expeditionary Unit, 2026, Public domain (US government, DVIDS)",
+   "old": false,
+   "rel": true,
+   "page": "https://www.dvidshub.net/video/1031764/26th-meu-pmint-f-35b-lightning-ii-carrier-qualification",
+   "title": "26th MEU PMINT| F-35B Lightning II Carrier Qualification",
+   "q": "coast of Virginia",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: U.S. Army video by Sgt. 1st Class Kenneth Tucceri, Take, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:U_S_Military_and_Royal_Moroccan_Armed_Forces_conduct_small_unmanned_aircraft_system_(sUAS)_cadre_course_(1027127).webm",
+   "title": "U S Military and Royal Moroccan Armed Forces conduct small unmanned aircraft system (sUAS) cadre course (1027127).webm",
+   "q": "US military aircraft",
+   "seg": 0
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "FILE FOOTAGE: U.S. Army video by Sgt. 1st Class Kenneth Tucceri, Take, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:U_S_Military_and_Royal_Moroccan_Armed_Forces_conduct_small_unmanned_aircraft_system_(sUAS)_cadre_course_(1027127).webm",
+   "title": "U S Military and Royal Moroccan Armed Forces conduct small unmanned aircraft system (sUAS) cadre course (1027127).webm",
+   "q": "US military aircraft",
+   "seg": 1
+  },
+  {
+   "file": "clip-3.mp4",
+   "credit": "FILE FOOTAGE: U.S. Army video by Sgt. 1st Class Kenneth Tucceri, Take, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:U_S_Military_and_Royal_Moroccan_Armed_Forces_conduct_small_unmanned_aircraft_system_(sUAS)_cadre_course_(1027127).webm",
+   "title": "U S Military and Royal Moroccan Armed Forces conduct small unmanned aircraft system (sUAS) cadre course (1027127).webm",
+   "q": "US military aircraft",
+   "seg": 2
+  }
+ ],
+ "speed": 1.03
+}
