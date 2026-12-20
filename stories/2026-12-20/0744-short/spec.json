@@ -1,0 +1,269 @@
+{
+ "id": "0744-short",
+ "flavor": "news",
+ "format": "short",
+ "style": "editorial",
+ "tone": "conflict",
+ "comp": "studio",
+ "voice": "af_heart",
+ "date": "Dec 20, 2026",
+ "region": "Phoenix, United States",
+ "title": "JD Vance Confronts Hecklers During 40-Minute AmericaFest Speech #shorts",
+ "story": "Vance calls out hecklers as he's booed at conservative conference",
+ "sources": [
+  "kfgo.com: https://kfgo.com/2026/12/19/vance-tests-2028-message-with-young-conservatives-after-republican-midterm-losses/",
+  "pbs.org: https://www.pbs.org/newshour/politics/watch-vance-speaks-at-turning-point-usas-americafest-conference-in-phoenix",
+  "indianexpress.com: https://indianexpress.com/article/world/jd-vance-hits-out-at-hecklers-at-americafest-us-elections-iran-war-illegal-immigration-11013351/"
+ ],
+ "image_queries": [
+  "JD Vance",
+  "Phoenix Convention Center"
+ ],
+ "footage_queries": [
+  "Phoenix Convention Center",
+  "JD Vance speaking",
+  "Turning Point USA conference",
+  "AmericaFest Phoenix",
+  "JD Vance podium",
+  "conservative conference audience",
+  "Phoenix Arizona stage",
+  "JD Vance rally",
+  "Turning Point USA event",
+  "Phoenix convention hall"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "Vice President JD Vance faced repeated hecklers who shouted Never Vance at a conservative conference.",
+   "src": "pbs.org; indianexpress.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "VANCE HECKLED",
+    "big": "Hecklers Interrupt | Vance Speech",
+    "sub": "Protesters shout at event",
+    "subAt": "hecklers",
+    "photo": "img-0.jpg",
+    "see": "JD Vance",
+    "credit": "File photo: Daniel Torok, Public domain"
+   }
+  },
+  {
+   "id": "01-photo",
+   "text": "The confrontation happened Saturday at Turning Point USA's AmericaFest conference in Phoenix, Arizona.",
+   "src": "kfgo.com; pbs.org",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-2.mp4",
+    "caption": "AmericaFest in Phoenix",
+    "at": "Phoenix",
+    "see": "Phoenix Convention Center",
+    "credit": "FILE FOOTAGE: Chase Bohannon, 2026, CC0"
+   }
+  },
+  {
+   "id": "02-headline",
+   "text": "Associated Press and Reuters report some attendees chanted End the War while clusters of critics interrupted the remarks.",
+   "src": "pbs.org; indianexpress.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "CONFERENCE CHAOS",
+    "big": "End The War | Chants Rise",
+    "sub": "Attendees disrupt event",
+    "subAt": "chanted",
+    "photo": "clip-3.mp4",
+    "see": "Turning Point USA",
+    "credit": "FILE FOOTAGE: Chase Bohannon, 2026, CC0"
+   }
+  },
+  {
+   "id": "03-quote",
+   "text": "Vance confronted the detractors and told a heckler to come onto the stage to speak and debate him.",
+   "src": "indianexpress.com; kfgo.com",
+   "vis": {
+    "type": "quote",
+    "quote": "Rather than interrupt the speech that all these thousands of people came to hear, why don't you get your a-- on up here and speak for yourself?",
+    "who": "JD Vance, Vice President",
+    "at": "stage",
+    "photo": "clip-4.mp4",
+    "see": "JD Vance",
+    "credit": "FILE FOOTAGE: Chase Bohannon, 2026, CC0",
+    "bg": "clip-4.mp4"
+   }
+  },
+  {
+   "id": "04-photo",
+   "text": "Security escorted several disruptors out of the venue as supporters drowned out the protests with competing chants.",
+   "src": "pbs.org; kfgo.com",
+   "vis": {
+    "type": "photo",
+    "photo": "img-4.jpg",
+    "caption": "Security removes disruptors",
+    "at": "security",
+    "see": "Phoenix Convention Center",
+    "credit": "File photo: Gage Skidmore, CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "05-number",
+   "text": "Vance later dismissed the critics as ankle biters and delivered a roughly 40-minute speech.",
+   "src": "pbs.org; indianexpress.com",
+   "vis": {
+    "type": "number",
+    "title": "Speech Duration",
+    "items": [
+     {
+      "value": "40",
+      "label": "minute speech",
+      "at": "40-minute"
+     }
+    ],
+    "bg": "clip-2.mp4",
+    "credit": "FILE FOOTAGE: Chase Bohannon, 2026, CC0"
+   }
+  },
+  {
+   "id": "06-outro",
+   "text": "How should political events handle vocal hecklers in the audience? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How should events handle vocal hecklers?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Daniel Torok, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:January_2025_Official_Vice_Presidential_Portrait_of_JD_Vance.jpg",
+   "title": "January 2025 Official Vice Presidential Portrait of JD Vance.jpg",
+   "q": "JD Vance"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: Cygnusloop99, CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Phoenix_Convention_Center_-_South_on_3rd_St_-_2009-07-06.jpg",
+   "title": "Phoenix Convention Center - South on 3rd St - 2009-07-06.jpg",
+   "q": "Phoenix Convention Center"
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: Gage Skidmore, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Turning_Point_USA_headquarters,_September_11,_2025.jpg",
+   "title": "Turning Point USA headquarters, September 11, 2025.jpg",
+   "q": "Turning Point USA"
+  },
+  {
+   "file": "img-3.jpg",
+   "credit": "File photo: Senator Vance Press Office, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Senator_JD_Vance_Official_Twitter_Header_Photo.jpg",
+   "title": "Senator JD Vance Official Twitter Header Photo.jpg",
+   "q": "JD Vance"
+  },
+  {
+   "file": "img-4.jpg",
+   "credit": "File photo: Gage Skidmore, CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Phoenix_Convention_Center_by_Gage_Skidmore.jpg",
+   "title": "Phoenix Convention Center by Gage Skidmore.jpg",
+   "q": "Phoenix Convention Center"
+  },
+  {
+   "file": "img-5.jpg",
+   "credit": "File photo: Ohio Department of Health, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:JD_Vance_Birth_Certificate.jpg",
+   "title": "JD Vance Birth Certificate.jpg",
+   "q": "JD Vance"
+  },
+  {
+   "file": "img-6.jpg",
+   "credit": "File photo: Gage Skidmore from Peoria, AZ, United States of America, CC BY-SA 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Phoenix_Convention_Center_by_Gage_Skidmore_2.jpg",
+   "title": "Phoenix Convention Center by Gage Skidmore 2.jpg",
+   "q": "Phoenix Convention Center"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: Office of Speaker Mike Johnson, 2025, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:JD_Vance_enters_Oval_Office_for_the_first_time_(January_21,_2025).webm",
+   "title": "JD Vance enters Oval Office for the first time (January 21, 2025).webm",
+   "q": "JD Vance",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: Office of Speaker Mike Johnson, 2025, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:JD_Vance_enters_Oval_Office_for_the_first_time_(January_21,_2025).webm",
+   "title": "JD Vance enters Oval Office for the first time (January 21, 2025).webm",
+   "q": "JD Vance",
+   "seg": 1
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "FILE FOOTAGE: Chase Bohannon, 2026, CC0",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Vice_President_Vance_Attending_a_Campaign_Rally_at_the_Hyber_Warehouse_in_Hendersonville,_North_Carolina_(55600243938).webm",
+   "title": "Vice President Vance Attending a Campaign Rally at the Hyber Warehouse in Hendersonville, North Carolina (55600243938).webm",
+   "q": "JD Vance rally",
+   "seg": 0
+  },
+  {
+   "file": "clip-3.mp4",
+   "credit": "FILE FOOTAGE: Chase Bohannon, 2026, CC0",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Vice_President_Vance_Attending_a_Campaign_Rally_at_the_Hyber_Warehouse_in_Hendersonville,_North_Carolina_(55600243938).webm",
+   "title": "Vice President Vance Attending a Campaign Rally at the Hyber Warehouse in Hendersonville, North Carolina (55600243938).webm",
+   "q": "JD Vance rally",
+   "seg": 1
+  },
+  {
+   "file": "clip-4.mp4",
+   "credit": "FILE FOOTAGE: Chase Bohannon, 2026, CC0",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Vice_President_Vance_Attending_a_Campaign_Rally_at_the_Hyber_Warehouse_in_Hendersonville,_North_Carolina_(55600243938).webm",
+   "title": "Vice President Vance Attending a Campaign Rally at the Hyber Warehouse in Hendersonville, North Carolina (55600243938).webm",
+   "q": "JD Vance rally",
+   "seg": 2
+  },
+  {
+   "file": "clip-5.mp4",
+   "credit": "FILE FOOTAGE: The White House, 2025, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Vice_President_JD_Vance_Swears_In_Sean_Duffy_as_Secretary_of_Transportation.webm",
+   "title": "Vice President JD Vance Swears In Sean Duffy as Secretary of Transportation.webm",
+   "q": "JD Vance",
+   "seg": 0
+  },
+  {
+   "file": "clip-6.mp4",
+   "credit": "FILE FOOTAGE: The White House, 2025, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Vice_President_JD_Vance_Swears_In_Sean_Duffy_as_Secretary_of_Transportation.webm",
+   "title": "Vice President JD Vance Swears In Sean Duffy as Secretary of Transportation.webm",
+   "q": "JD Vance",
+   "seg": 1
+  },
+  {
+   "file": "clip-7.mp4",
+   "credit": "FILE FOOTAGE: The White House, 2025, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Vice_President_JD_Vance_Swears_In_Sean_Duffy_as_Secretary_of_Transportation.webm",
+   "title": "Vice President JD Vance Swears In Sean Duffy as Secretary of Transportation.webm",
+   "q": "JD Vance",
+   "seg": 2
+  }
+ ],
+ "speed": 1.03
+}
