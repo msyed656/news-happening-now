@@ -1,0 +1,212 @@
+{
+ "id": "1008-short",
+ "flavor": "care",
+ "format": "short",
+ "style": "journalism",
+ "tone": "serious",
+ "comp": "studio",
+ "voice": "af_heart",
+ "date": "Dec 20, 2026",
+ "region": "Pacific Northwest",
+ "title": "West Coast Faces Winter Storms And Heavy Mountain Snow #shorts",
+ "story": "Multiple Storms Expected Across the Washington, Oregon and California Over Christmas Week",
+ "sources": [
+  "wusa9.com: https://www.wusa9.com/article/news/nation-world/severe-weather-before-christmas-eastern-us-rain-snow-wind/507-b47134c3-f1a9-4990-b5c1-9d7a9d14ff22",
+  "qz.com: https://qz.com/multiple-storms-forecast-northwest-northern-california-christmas-week-121926",
+  "ijpr.org: https://www.ijpr.org/weather/2026-12-18/pacific-storm-brings-high-surf-high-winds-and-snow-throughout-northwest",
+  "pbs.org: https://www.pbs.org/newshour/nation/massive-storm-threatens-travel-ahead-of-christmas-across-the-eastern-half-of-the-u-s",
+  "mensjournal.com: https://www.mensjournal.com/news/new-forecast-shows-16-states-facing-heavy-snow-over-christmas",
+  "alphaweatheranalysis.com: https://www.alphaweatheranalysis.com/news/awa-watch-pacific-northwest-faces-another-powerful-christmas-storm-sequence-with-heavy-rain-and-mountain-snow"
+ ],
+ "image_queries": [
+  "Cascade Mountains snow",
+  "Pacific Northwest rain"
+ ],
+ "footage_queries": [
+  "Pacific Northwest storm",
+  "Cascade Mountains snow",
+  "Northern California rain",
+  "Oregon winter weather",
+  "Washington state snow",
+  "Sierra Nevada snow",
+  "California atmospheric river",
+  "West Coast flooding",
+  "mountain pass snow",
+  "Oregon coast waves"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "Over 1.2 million people are under winter storm warnings across the West as an active cycle of storms hits during Christmas week.",
+   "src": "pbs.org",
+   "vis": {
+    "type": "headline",
+    "kicker": "WINTER STORMS",
+    "big": "1.2M Under | Storm Warnings",
+    "sub": "Active weather cycle in the West",
+    "subAt": "West",
+    "photo": "img-0.jpg",
+    "see": "Cascade Mountains snow",
+    "credit": "File photo: GOES imagery: CSU/CIRA &amp; NOAA, Public domain"
+   }
+  },
+  {
+   "id": "01-photo",
+   "text": "Multiple storms and an atmospheric river system are bringing heavy rain, strong winds, and heavy mountain snow to the Pacific Northwest and Northern California.",
+   "src": "wusa9.com",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-0.mp4",
+    "caption": "Heavy rain and mountain snow",
+    "at": "California",
+    "see": "Pacific Northwest rain",
+    "credit": "FILE FOOTAGE: Forest Service, 2026, Public domain (US government, DVIDS)"
+   }
+  },
+  {
+   "id": "02-number",
+   "text": "Forecasters expect 1 to 3 feet of mountain snow for higher elevations, with individual locations potentially seeing up to 30 inches.",
+   "src": "mensjournal.com",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-1.mp4",
+    "caption": "Mountain Snow Forecast",
+    "credit": "FILE FOOTAGE: U.S. Coast Guard Northwest, 2015, Public domain (US government, DVIDS)"
+   }
+  },
+  {
+   "id": "03-quote",
+   "text": "National Weather Service meteorologist Andrew Orrison reports that this is going to impact pretty much the entire lower 48 one way or the other.",
+   "src": "wusa9.com",
+   "vis": {
+    "type": "quote",
+    "quote": "It's fair to say that this is going to impact pretty much the entire lower 48",
+    "who": "Andrew Orrison, NWS",
+    "at": "impact",
+    "bg": "clip-4.mp4",
+    "credit": "FILE FOOTAGE: GOES imagery: CSU/CIRA &amp; NOAA, Take, Public domain"
+   },
+   "say": "National Weather Service mee-tee-uh-rolujist Andrew Orrison reports that this is going to impact pretty much the entire lower 48 one way or the other."
+  },
+  {
+   "id": "04-photo",
+   "text": "Preliminary rainfall scenarios through Sunday morning depict approximately 3.4 inches in Olympia and nearly 3.9 inches around Portland.",
+   "src": "alphaweatheranalysis.com",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-2.mp4",
+    "caption": "Rainfall totals expected",
+    "at": "Portland",
+    "see": "Oregon winter weather",
+    "credit": "FILE FOOTAGE: California National Guard Primary, 2025, Public domain (US government, DVIDS)"
+   }
+  },
+  {
+   "id": "05-headline",
+   "text": "The active storm pattern is expected to persist through Christmas week, creating ongoing mountain pass travel hazards.",
+   "src": "pbs.org",
+   "vis": {
+    "type": "headline",
+    "kicker": "TRAVEL HAZARDS",
+    "big": "Storms Persist | Through Holidays",
+    "sub": "Mountain pass travel risks",
+    "subAt": "travel",
+    "photo": "clip-3.mp4",
+    "see": "mountain pass snow",
+    "credit": "FILE FOOTAGE: Forest Service, 2025, Public domain (US government, DVIDS)"
+   }
+  },
+  {
+   "id": "06-outro",
+   "text": "How do holiday travelers prepare for shifting storm tracks? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How do holiday travelers prepare for shifting storm tracks?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: GOES imagery: CSU/CIRA &amp; NOAA, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Heavy_Rain_for_the_Pacific_Northwest_from_Atmospheric_River_(CIRA_2024-10-21).png",
+   "title": "Heavy Rain for the Pacific Northwest from Atmospheric River (CIRA 2024-10-21).png",
+   "q": "Pacific Northwest rain"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: Forest Service, 2026, Public domain (US government, DVIDS)",
+   "old": true,
+   "rel": true,
+   "page": "https://www.dvidshub.net/video/998733/aerial-view-mount-shasta",
+   "title": "Aerial View of Mount Shasta",
+   "q": "Cascade Mountains snow",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: U.S. Coast Guard Northwest, 2015, Public domain (US government, DVIDS)",
+   "old": true,
+   "rel": true,
+   "page": "https://www.dvidshub.net/video/434180/coast-guard-station-cape-disappointment-tows-sailing-vessel-across-columbia-river-bar",
+   "title": "Coast Guard Station Cape Disappointment Tows Sailing Vessel Across Columbia River Bar",
+   "q": "Pacific Northwest storm",
+   "seg": 0
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "FILE FOOTAGE: California National Guard Primary, 2025, Public domain (US government, DVIDS)",
+   "old": true,
+   "rel": true,
+   "page": "https://www.dvidshub.net/video/954180/california-military-department-hq-during-rainy-weather",
+   "title": "California Military Department HQ During Rainy Weather",
+   "q": "Northern California rain",
+   "seg": 0
+  },
+  {
+   "file": "clip-3.mp4",
+   "credit": "FILE FOOTAGE: Forest Service, 2025, Public domain (US government, DVIDS)",
+   "old": true,
+   "rel": true,
+   "page": "https://www.dvidshub.net/video/996457/aerial-view-snowy-landscape-near-peddler-hill",
+   "title": "Aerial View of Snowy Landscape near Peddler Hill",
+   "q": "Sierra Nevada snow",
+   "seg": 0
+  },
+  {
+   "file": "clip-4.mp4",
+   "credit": "FILE FOOTAGE: GOES imagery: CSU/CIRA &amp; NOAA, Take, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Late_Season_Atmospheric_River_for_California_(CIRA_2024-04-01_-_nolabels).webm",
+   "title": "Late Season Atmospheric River for California (CIRA 2024-04-01 - nolabels).webm",
+   "q": "California atmospheric river",
+   "seg": 0
+  },
+  {
+   "file": "clip-5.mp4",
+   "credit": "FILE FOOTAGE: 403rd Wing, 2025, Public domain (US government, DVIDS)",
+   "old": true,
+   "rel": true,
+   "page": "https://www.dvidshub.net/video/994171/hurricane-hunters-fly-atmospheric-river-mission-february-2025",
+   "title": "Hurricane Hunters fly atmospheric river mission February 2025",
+   "q": "West Coast flooding",
+   "seg": 0
+  },
+  {
+   "file": "clip-6.mp4",
+   "credit": "FILE FOOTAGE: U.S. Coast Guard Northwest, 2016, Public domain (US government, DVIDS)",
+   "old": true,
+   "rel": true,
+   "page": "https://www.dvidshub.net/video/455733/coast-guard-rescues-three-men-columbia-river-south-jetty-ore",
+   "title": "Coast Guard rescues three men from Columbia River South Jetty, Ore.",
+   "q": "Oregon coast waves",
+   "seg": 0
+  }
+ ],
+ "speed": 1.03
+}
