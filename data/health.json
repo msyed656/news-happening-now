@@ -1,12 +1,6 @@
 {
  "checks": [
   {
-   "at": "2026-12-14T14:15:43.048Z",
-   "ok": true,
-   "problems": [],
-   "actions": []
-  },
-  {
    "at": "2026-12-14T15:12:08.327Z",
    "ok": true,
    "problems": [],
@@ -7739,6 +7733,19 @@
      "detail": "Render crashed (browser/memory).",
      "fix": "retry",
      "log": "make\tMake the video\t2026-12-20T22:42:43.0124126Z if (spec.pronunciation_hold?.length) throw new Error(`pronunciation still wrong for: ${spec.pronunciation_hold.join(', ')} (add a respelling to kit/qa/news-terms.tsv); not uploaded`);\nmake\tMake the video\t2026-12-20T22:42:43.0127455Z Error: pronunciation still wrong for: Yair (add a respelling to kit/qa/news-terms.tsv); not uploaded\nmake\tMake the video\t2026-12-20T22:42:43.0175382Z UPLOAD FAILED: \nmake\tMake the video\t2026-12-20T22:42:43.0596961Z ##[error]Process completed with exit code 1."
+    }
+   ],
+   "actions": []
+  },
+  {
+   "at": "2026-12-20T23:44:47.358Z",
+   "ok": false,
+   "problems": [
+    {
+     "what": "Run 50686846784 failed",
+     "detail": "Azure voice failed: check AZURE_SPEECH_KEY / region, or the free monthly limit.",
+     "fix": "human",
+     "log": "make\tUNKNOWN STEP\t2026-12-20T22:42:43.0127490Z Error: pronunciation still wrong for: Yair (add a respelling to kit/qa/news-terms.tsv); not uploaded\nmake\tUNKNOWN STEP\t2026-12-20T22:42:43.0175407Z UPLOAD FAILED: \nmake\tUNKNOWN STEP\t2026-12-20T22:42:43.0596983Z ##[error]Process completed with exit code 1.\nmake\tUNKNOWN STEP\t2026-12-20T22:42:44.1030110Z (node:7681) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.\nmake\tUNKNOWN STEP\t2026-12-20T22:42:45.5687663Z ^[[36;1mgit commit -qm \"story: $(cat .last-story 2>/dev/null || echo failed run)\"^[[0m\nmake\tUNKNOWN STEP\t2026-12-20T22:42:45.5688696Z ^[[36;1m# several runs can finish together: retry, and on a clash keep this run's records (never fails the run)^[[0m"
     }
    ],
    "actions": []
