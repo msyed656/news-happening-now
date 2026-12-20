@@ -1,0 +1,266 @@
+{
+ "id": "1138-short",
+ "flavor": "care",
+ "format": "short",
+ "style": "journalism",
+ "tone": "tragedy",
+ "comp": "studio",
+ "voice": "af_heart",
+ "date": "Dec 20, 2026",
+ "region": "San Francisco",
+ "title": "New Details Emerge in San Francisco Road Rage Shooting #shorts",
+ "story": "New details emerge after off-duty CBP agent fatally shot teacher in ‘road rage’ case",
+ "sources": [
+  "the-independent.com: https://www.the-independent.com/news/world/americas/crime/san-francisco-border-control-shooting-b3105798.html",
+  "cbsnews.com: https://www.cbsnews.com/sanfrancisco/news/san-francisco-cbp-shooting-border-patrol-officer-educator-killed/",
+  "fox4news.com: https://www.fox4news.com/news/olivia-kim-quinn-protests-san-francisco-community-justice",
+  "newsnationnow.com: https://www.newsnationnow.com/latest-video/off-duty-federal-officer-not-charged-after-deadly-san-francisco-road-rage-confrontation-jesse-webe-qndehj5vuxa/"
+ ],
+ "image_queries": [
+  "San Francisco Sunset District",
+  "Lowell High School San Francisco"
+ ],
+ "footage_queries": [
+  "San Francisco street",
+  "San Francisco 19th Avenue",
+  "San Francisco police car",
+  "San Francisco dashcam",
+  "US Customs and Border Protection badge",
+  "San Francisco courthouse",
+  "San Francisco traffic",
+  "San Francisco neighborhood",
+  "San Francisco street sign",
+  "San Francisco police department"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "Newly released dashcam footage shows a San Francisco educator striking an off-duty federal officer's car with an umbrella before he fatally shot her.",
+   "src": "cbsnews.com; the-independent.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "ROAD RAGE TRAGEDY",
+    "big": "Teacher Killed | By CBP Agent",
+    "sub": "New dashcam video released",
+    "subAt": "dashcam",
+    "photo": "img-0.jpg",
+    "see": "San Francisco street",
+    "credit": "File photo: Dllu, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "01-number",
+   "text": "Police say fifty year old Olivia Kim Quinn was driving on 19th Avenue when a traffic dispute escalated with an off-duty U.S. Customs and Border Protection officer.",
+   "src": "cbsnews.com; newsnationnow.com",
+   "vis": {
+    "type": "number",
+    "title": "Victim Age",
+    "items": [
+     {
+      "value": "50",
+      "label": "Age of Olivia Kim Quinn",
+      "at": "fifty"
+     }
+    ]
+   }
+  },
+  {
+   "id": "02-photo",
+   "text": "Police confirmed an updated timeline showing the officer called 911 only after the shooting took place.",
+   "src": "cbsnews.com; the-independent.com",
+   "vis": {
+    "type": "photo",
+    "photo": "img-2.jpg",
+    "caption": "Updated police timeline",
+    "at": "timeline",
+    "see": "San Francisco police department",
+    "credit": "File photo: Thomas Bros, Public domain"
+   }
+  },
+  {
+   "id": "03-photo",
+   "text": "Investigators note the officer's young daughter was in a car seat in the back of his vehicle during the confrontation.",
+   "src": "cbsnews.com; fox4news.com",
+   "vis": {
+    "type": "photo",
+    "photo": "img-1.jpg",
+    "caption": "Child in vehicle",
+    "at": "daughter",
+    "see": "US Customs and Border Protection badge",
+    "credit": "File photo: U.S. Customs and Border Protection, Public domain"
+   }
+  },
+  {
+   "id": "04-headline",
+   "text": "Quinn's family is now calling for voluntary manslaughter charges against the officer and is preparing to file a wrongful-death lawsuit.",
+   "src": "newsnationnow.com; the-independent.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "FAMILY CALLS FOR CHARGES",
+    "big": "Lawsuit Planned | Over Fatal Shot",
+    "sub": "Family seeks accountability",
+    "subAt": "charges",
+    "photo": "img-0.jpg",
+    "see": "San Francisco courthouse",
+    "credit": "File photo: Dllu, CC BY-SA 4.0"
+   },
+   "say": "Quinn's family is now calling for Vahluntuhree manslaughter charges against the officer and is preparing to file a wrongful-death lawsuit."
+  },
+  {
+   "id": "05-outro",
+   "text": "How do we stop traffic disputes from escalating into fatal violence? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How do we stop traffic disputes from escalating?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Dllu, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:128_Balconies_of_1390_Market_Street,_San_Francisco.jpg",
+   "title": "128 Balconies of 1390 Market Street, San Francisco.jpg",
+   "q": "San Francisco street"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: U.S. Customs and Border Protection, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:United_States_Customs_and_Border_Protection_Honor_Guard_Pipes_and_Drums_badge_(cropped).jpg",
+   "title": "United States Customs and Border Protection Honor Guard Pipes and Drums badge (cropped).jpg",
+   "q": "US Customs and Border Protection badge"
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: Thomas Bros, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Sunset_District,_San_Francisco_1938.jpg",
+   "title": "Sunset District, San Francisco 1938.jpg",
+   "q": "San Francisco Sunset District"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: JanGerber, 2012, CC BY-SA 3.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:2012-07-18_Market_Street_-_San_Francisco.webm",
+   "title": "2012-07-18 Market Street - San Francisco.webm",
+   "q": "San Francisco street",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: JanGerber, 2012, CC BY-SA 3.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:2012-07-18_Market_Street_-_San_Francisco.webm",
+   "title": "2012-07-18 Market Street - San Francisco.webm",
+   "q": "San Francisco street",
+   "seg": 1
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "FILE FOOTAGE: JanGerber, 2012, CC BY-SA 3.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:2012-07-18_Market_Street_-_San_Francisco.webm",
+   "title": "2012-07-18 Market Street - San Francisco.webm",
+   "q": "San Francisco street",
+   "seg": 2
+  },
+  {
+   "file": "clip-3.mp4",
+   "credit": "FILE FOOTAGE: SFPD, 2018, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:San_Francisco_Police_Bodycam_Video_Of_Fatal_Barbershop_Shootout.webm",
+   "title": "San Francisco Police Bodycam Video Of Fatal Barbershop Shootout.webm",
+   "q": "San Francisco police department",
+   "seg": 0
+  },
+  {
+   "file": "clip-4.mp4",
+   "credit": "FILE FOOTAGE: SFPD, 2018, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:San_Francisco_Police_Bodycam_Video_Of_Fatal_Barbershop_Shootout.webm",
+   "title": "San Francisco Police Bodycam Video Of Fatal Barbershop Shootout.webm",
+   "q": "San Francisco police department",
+   "seg": 1
+  },
+  {
+   "file": "clip-5.mp4",
+   "credit": "FILE FOOTAGE: SFPD, 2018, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:San_Francisco_Police_Bodycam_Video_Of_Fatal_Barbershop_Shootout.webm",
+   "title": "San Francisco Police Bodycam Video Of Fatal Barbershop Shootout.webm",
+   "q": "San Francisco police department",
+   "seg": 2
+  },
+  {
+   "file": "clip-6.mp4",
+   "credit": "FILE FOOTAGE: JanGerber, 2012, CC BY-SA 3.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:2012-07-18_Market_Street_-_San_Francisco.ogv",
+   "title": "2012-07-18 Market Street - San Francisco.ogv",
+   "q": "San Francisco street",
+   "seg": 0
+  },
+  {
+   "file": "clip-7.mp4",
+   "credit": "FILE FOOTAGE: JanGerber, 2012, CC BY-SA 3.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:2012-07-18_Market_Street_-_San_Francisco.ogv",
+   "title": "2012-07-18 Market Street - San Francisco.ogv",
+   "q": "San Francisco street",
+   "seg": 1
+  },
+  {
+   "file": "clip-8.mp4",
+   "credit": "FILE FOOTAGE: JanGerber, 2012, CC BY-SA 3.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:2012-07-18_Market_Street_-_San_Francisco.ogv",
+   "title": "2012-07-18 Market Street - San Francisco.ogv",
+   "q": "San Francisco street",
+   "seg": 2
+  },
+  {
+   "file": "clip-9.mp4",
+   "credit": "FILE FOOTAGE: Photograph by Mike Peel (www.mikepeel.net)., Take, CC BY-SA 4.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Police_escorted_buses_in_San_Francisco.webm",
+   "title": "Police escorted buses in San Francisco.webm",
+   "q": "San Francisco police department",
+   "seg": 0
+  },
+  {
+   "file": "clip-10.mp4",
+   "credit": "FILE FOOTAGE: Photograph by Mike Peel (www.mikepeel.net)., Take, CC BY-SA 4.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Police_escorted_buses_in_San_Francisco.webm",
+   "title": "Police escorted buses in San Francisco.webm",
+   "q": "San Francisco police department",
+   "seg": 1
+  },
+  {
+   "file": "clip-11.mp4",
+   "credit": "FILE FOOTAGE: Photograph by Mike Peel (www.mikepeel.net)., Take, CC BY-SA 4.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Police_escorted_buses_in_San_Francisco.webm",
+   "title": "Police escorted buses in San Francisco.webm",
+   "q": "San Francisco police department",
+   "seg": 2
+  }
+ ],
+ "speed": 1.03
+}
