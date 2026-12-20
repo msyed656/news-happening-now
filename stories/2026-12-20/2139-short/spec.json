@@ -1,0 +1,269 @@
+{
+ "id": "2139-short",
+ "flavor": "mystery",
+ "format": "short",
+ "style": "editorial",
+ "tone": "serious",
+ "comp": "studio",
+ "voice": "af_heart",
+ "date": "Dec 20, 2026",
+ "region": "Washington D.C.",
+ "title": "Senate Passes AI Chip Export Controls Amid Nvidia Scandal #shorts",
+ "story": "Senate approves AI chip export control bills amid Nvidia scandal, sends to House",
+ "sources": [
+  "qz.com: https://qz.com/congress-ai-chip-export-controls-nvidia-scandal-house-122026",
+  "the-independent.com: https://www.the-independent.com/news/world/americas/advanced-ai-chips-nvidia-china-us-congress-huang-lutnick-b3106023.html",
+  "moneywise.com: https://moneywise.com/news/top-stories/nvidia-asml-china-chip-export-controls-senate",
+  "techcrunch.com: https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
+  "scmp.com: https://www.scmp.com/news/world/united-states-canada/article/3378776/us-senate-passes-chip-export-restrictions-wake-nvidia-scandal",
+  "casrai.org: https://casrai.org/news/senate-passes-ai-chip-export-controls-package-house-2026"
+ ],
+ "image_queries": [
+  "U.S. Capitol building",
+  "Nvidia headquarters"
+ ],
+ "footage_queries": [
+  "U.S. Capitol building",
+  "US Senate chamber",
+  "US House of Representatives chamber",
+  "Washington D.C."
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "The U.S. Senate passed a strict chip export package overnight following an affair scandal involving Nvidia CEO Jensen Huang.",
+   "src": "qz.com; techcrunch.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "EXPORTERS TARGETED",
+    "big": "Senate Passes | Chip Controls",
+    "sub": "Overnight legislative rush",
+    "subAt": "overnight",
+    "photo": "clip-0.mp4",
+    "see": "U.S. Capitol building",
+    "credit": "Footage: Joint Task Force DC, 2026, Public domain (US government, DVIDS)"
+   }
+  },
+  {
+   "id": "01-number",
+   "text": "The package includes 3 bills designed to block China from accessing advanced American AI compute and semiconductor equipment.",
+   "src": "moneywise.com; scmp.com",
+   "vis": {
+    "type": "number",
+    "title": "Bills in Package",
+    "items": [
+     {
+      "value": "3",
+      "label": "export control bills",
+      "at": "3"
+     }
+    ],
+    "bg": "clip-3.mp4",
+    "credit": "FILE FOOTAGE: Narendra Modi, 2024, CC BY 3.0"
+   }
+  },
+  {
+   "id": "02-photo",
+   "text": "Reports say the rush follows a scandal involving Jensen Huang and an executive at customer firm Megaspeed, whose company acquired billions in advanced Nvidia chips.",
+   "src": "qz.com; the-independent.com",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-1.mp4",
+    "caption": "Nvidia CEO Jensen Huang",
+    "at": "Huang",
+    "see": "Jensen Huang",
+    "credit": "FILE FOOTAGE: Narendra Modi, 2024, CC BY 3.0"
+   }
+  },
+  {
+   "id": "03-quote",
+   "text": "Sen. Chuck Schumer says the bill throws up a giant stop sign telling Nvidia to stop putting profits over American security.",
+   "src": "techcrunch.com; scmp.com",
+   "vis": {
+    "type": "quote",
+    "quote": "stop putting your profits over American security",
+    "who": "Sen. Chuck Schumer",
+    "at": "Schumer",
+    "bg": "clip-0.mp4",
+    "credit": "Footage: Joint Task Force DC, 2026, Public domain (US government, DVIDS)"
+   }
+  },
+  {
+   "id": "04-quote",
+   "text": "Sen. Elizabeth Warren notes passing these bills ensures advanced American technology does not end up in the hands of China.",
+   "src": "moneywise.com; casrai.org",
+   "vis": {
+    "type": "quote",
+    "quote": "critical step forward to ensure advanced American technology does not end up in the hands of China",
+    "who": "Sen. Elizabeth Warren",
+    "at": "Warren",
+    "bg": "clip-2.mp4",
+    "credit": "FILE FOOTAGE: Narendra Modi, 2024, CC BY 3.0"
+   }
+  },
+  {
+   "id": "05-headline",
+   "text": "The legislation is sent to the House, though it is not yet confirmed if they will pass it before the holiday recess.",
+   "src": "qz.com; the-independent.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "NEXT STEPS",
+    "big": "Sent to House | Before Recess",
+    "sub": "Tight legislative window",
+    "subAt": "House",
+    "photo": "clip-2.mp4",
+    "see": "US House of Representatives chamber",
+    "credit": "FILE FOOTAGE: Narendra Modi, 2024, CC BY 3.0"
+   }
+  },
+  {
+   "id": "06-outro",
+   "text": "How will Congress stop future tech leaks before the holiday break? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How will Congress stop future tech leaks?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: United States House of Representatives or Office of the Spea, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:United_States_House_of_Representatives_chamber.jpg",
+   "title": "United States House of Representatives chamber.jpg",
+   "q": "US House of Representatives chamber"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: Coolcaesar, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:NVIDIA_Headquarters.jpg",
+   "title": "NVIDIA Headquarters.jpg",
+   "q": "Nvidia headquarters"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "Footage: Joint Task Force DC, 2026, Public domain (US government, DVIDS)",
+   "old": false,
+   "rel": true,
+   "page": "https://www.dvidshub.net/video/1031894/aerial-b-roll-us-capitol",
+   "title": "Aerial B-Roll of the U.S. Capitol",
+   "q": "U.S. Capitol building",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: Narendra Modi, 2024, CC BY 3.0",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:PM_Modi_is_such_an_incredible_student,_NVIDIA_CEO_Jensen_Huang.webm",
+   "title": "PM Modi is such an incredible student, NVIDIA CEO Jensen Huang.webm",
+   "q": "Jensen Huang",
+   "seg": 0
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "FILE FOOTAGE: Narendra Modi, 2024, CC BY 3.0",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:PM_Modi_is_such_an_incredible_student,_NVIDIA_CEO_Jensen_Huang.webm",
+   "title": "PM Modi is such an incredible student, NVIDIA CEO Jensen Huang.webm",
+   "q": "Jensen Huang",
+   "seg": 1
+  },
+  {
+   "file": "clip-3.mp4",
+   "credit": "FILE FOOTAGE: Narendra Modi, 2024, CC BY 3.0",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:PM_Modi_is_such_an_incredible_student,_NVIDIA_CEO_Jensen_Huang.webm",
+   "title": "PM Modi is such an incredible student, NVIDIA CEO Jensen Huang.webm",
+   "q": "Jensen Huang",
+   "seg": 2
+  },
+  {
+   "file": "clip-4.mp4",
+   "credit": "FILE FOOTAGE: U.S. House of Representatives, 2025, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Thomas_Massie_on_Epstein_Files_Transparency_Act,_U.S._House_of_Representatives,_November_18,_2025.ogg",
+   "title": "Thomas Massie on Epstein Files Transparency Act, U.S. House of Representatives, November 18, 2025.ogg",
+   "q": "US House of Representatives chamber",
+   "seg": 0
+  },
+  {
+   "file": "clip-5.mp4",
+   "credit": "FILE FOOTAGE: U.S. House of Representatives, 2025, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Thomas_Massie_on_Epstein_Files_Transparency_Act,_U.S._House_of_Representatives,_November_18,_2025.ogg",
+   "title": "Thomas Massie on Epstein Files Transparency Act, U.S. House of Representatives, November 18, 2025.ogg",
+   "q": "US House of Representatives chamber",
+   "seg": 1
+  },
+  {
+   "file": "clip-6.mp4",
+   "credit": "FILE FOOTAGE: U.S. House of Representatives, 2025, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Thomas_Massie_on_Epstein_Files_Transparency_Act,_U.S._House_of_Representatives,_November_18,_2025.ogg",
+   "title": "Thomas Massie on Epstein Files Transparency Act, U.S. House of Representatives, November 18, 2025.ogg",
+   "q": "US House of Representatives chamber",
+   "seg": 2
+  },
+  {
+   "file": "clip-7.mp4",
+   "credit": "FILE FOOTAGE: United States House of Representatives, 2021, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Mike_Pence_being_evacuated_from_U.S._Capitol.webm",
+   "title": "Mike Pence being evacuated from U.S. Capitol.webm",
+   "q": "U.S. Capitol building",
+   "seg": 0
+  },
+  {
+   "file": "clip-8.mp4",
+   "credit": "FILE FOOTAGE: C-SPAN, 2025, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:U.S._House_of_Representatives_Observes_Moment_of_Silence_for_Charlie_Kirk.webm",
+   "title": "U.S. House of Representatives Observes Moment of Silence for Charlie Kirk.webm",
+   "q": "US House of Representatives chamber",
+   "seg": 0
+  },
+  {
+   "file": "clip-9.mp4",
+   "credit": "FILE FOOTAGE: C-SPAN, 2025, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:U.S._House_of_Representatives_Observes_Moment_of_Silence_for_Charlie_Kirk.webm",
+   "title": "U.S. House of Representatives Observes Moment of Silence for Charlie Kirk.webm",
+   "q": "US House of Representatives chamber",
+   "seg": 1
+  },
+  {
+   "file": "clip-10.mp4",
+   "credit": "FILE FOOTAGE: C-SPAN, 2025, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:U.S._House_of_Representatives_Observes_Moment_of_Silence_for_Charlie_Kirk.webm",
+   "title": "U.S. House of Representatives Observes Moment of Silence for Charlie Kirk.webm",
+   "q": "US House of Representatives chamber",
+   "seg": 2
+  },
+  {
+   "file": "clip-11.mp4",
+   "credit": "FILE FOOTAGE: Jonathan Eisen, 2015, CC BY 3.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Tunnel_view_from_front_of_Metro_in_Washington,_D.C..webm",
+   "title": "Tunnel view from front of Metro in Washington, D.C..webm",
+   "q": "Washington D.C.",
+   "seg": 0
+  }
+ ],
+ "speed": 1.03
+}
