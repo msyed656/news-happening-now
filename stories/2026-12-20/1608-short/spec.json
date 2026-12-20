@@ -1,0 +1,165 @@
+{
+ "id": "1608-short",
+ "flavor": "care",
+ "format": "short",
+ "style": "editorial",
+ "tone": "tragedy",
+ "comp": "studio",
+ "voice": "ms:en-US-BrianNeural",
+ "date": "Dec 20, 2026",
+ "region": "New York City",
+ "title": "Luigi Mangione Sentenced to 35 Years Over Brian Thompson Killing #shorts",
+ "story": "Luigi Mangione sentenced to 35 years in prison over killing of US healthcare executive",
+ "sources": [
+  "time.com: https://time.com/article/2026/12/19/luigi-mangione-sentenced-to-more-than-35-years-in-prison-what-happens-next/",
+  "opb.org: https://www.opb.org/article/2026/12/18/luigi-mangione-gets-more-than-35-years-in-prison-in-the-killing-of-unitedhealthcare-s-brian-thompson/",
+  "cbsnews.com: https://www.cbsnews.com/newyork/live-updates/luigi-mangione-awaiting-federal-sentencing-inside-nyc-courtroom/",
+  "beckerspayer.com: https://www.beckerspayer.com/payer/luigi-mangione-sentenced-to-35-years-in-killing-of-unitedhealthcare-ceo/",
+  "forbes.com: https://www.forbes.com/sites/antoniopequenoiv/2026/12/18/luigi-mangione-sentenced-to-over-35-years-in-prison/",
+  "cnn.com: https://www.cnn.com/2026/12/19/us/luigi-mangione-federal-sentencing-state-case"
+ ],
+ "image_queries": [
+  "Manhattan federal court",
+  "UnitedHealthcare"
+ ],
+ "footage_queries": [
+  "Manhattan federal court New York",
+  "UnitedHealthcare building",
+  "New York City street"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "Luigi Mangione was sentenced to 35 years and 5 months in prison for the killing of UnitedHealthcare CEO Brian Thompson.",
+   "src": "time.com, cbsnews.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "FEDERAL SENTENCE",
+    "big": "35 Years | in Prison",
+    "sub": "Luigi Mangione sentenced",
+    "subAt": "sentenced",
+    "photo": "clip-1.mp4",
+    "see": "Manhattan federal court",
+    "credit": "Footage: Atlanta News First, 2026, Public domain"
+   },
+   "say": "Luigi manjeeohni was sentenced to 35 years and 5 months in prison for the killing of UnitedHealthcare CEO Brian Thompson."
+  },
+  {
+   "id": "01-quote",
+   "text": "U.S. District Judge Margaret Garnett rejected prosecutors' characterization of the shooting as terrorism, labeling it instead an ideological assassination.",
+   "src": "time.com, forbes.com",
+   "vis": {
+    "type": "quote",
+    "quote": "Two families are destroyed. One life is over.",
+    "who": "Judge Margaret Garnett",
+    "at": "assassination",
+    "bg": "clip-0.mp4",
+    "credit": "Footage: Atlanta News First, 2026, Public domain"
+   }
+  },
+  {
+   "id": "02-photo",
+   "text": "Mangione addressed the court and rejected the public narrative that cast him as a hero.",
+   "src": "cnn.com, time.com",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-0.mp4",
+    "caption": "Mangione in court",
+    "see": "Luigi Mangione",
+    "at": "hero",
+    "credit": "Footage: Atlanta News First, 2026, Public domain"
+   },
+   "say": "manjeeohni addressed the court and rejected the public narrative that cast him as a hero."
+  },
+  {
+   "id": "03-headline",
+   "text": "The Thompson family stated they are deeply disappointed the sentence does not fully reflect the severity of the crime.",
+   "src": "cbsnews.com, beckerspayer.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "FAMILY REACTION",
+    "big": "Sentence Does Not | Reflect Severity",
+    "sub": "Thompson family statement",
+    "subAt": "disappointed",
+    "photo": "clip-2.mp4",
+    "see": "Brian Thompson UnitedHealthcare",
+    "credit": "Footage: Atlanta News First, 2026, Public domain"
+   }
+  },
+  {
+   "id": "04-number",
+   "text": "Mangione still faces an upcoming New York state murder trial scheduled to begin on February 9, 2026.",
+   "src": "time.com, forbes.com",
+   "vis": {
+    "type": "number",
+    "title": "Upcoming State Trial",
+    "items": [
+     {
+      "value": "2026",
+      "label": "Trial year",
+      "at": "2026"
+     }
+    ],
+    "bg": "clip-2.mp4",
+    "credit": "Footage: Atlanta News First, 2026, Public domain"
+   },
+   "say": "manjeeohni still faces an upcoming New York state murder trial scheduled to begin on February 9, 2026."
+  },
+  {
+   "id": "05-outro",
+   "text": "How will upcoming state trials change accountability in this case? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How will upcoming state trials change accountability?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Chad Davis, CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Police_watch_the_UnitedHealthcare_Headquarters_(54190504937).jpg",
+   "title": "Police watch the UnitedHealthcare Headquarters (54190504937).jpg",
+   "q": "UnitedHealthcare"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "Footage: Atlanta News First, 2026, Public domain",
+   "old": false,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Surveillance_Videos_Of_Luigi_Mangione_Shown_In_Court.webm",
+   "title": "Surveillance Videos Of Luigi Mangione Shown In Court.webm",
+   "q": "Luigi Mangione",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "Footage: Atlanta News First, 2026, Public domain",
+   "old": false,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Surveillance_Videos_Of_Luigi_Mangione_Shown_In_Court.webm",
+   "title": "Surveillance Videos Of Luigi Mangione Shown In Court.webm",
+   "q": "Luigi Mangione",
+   "seg": 1
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "Footage: Atlanta News First, 2026, Public domain",
+   "old": false,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Surveillance_Videos_Of_Luigi_Mangione_Shown_In_Court.webm",
+   "title": "Surveillance Videos Of Luigi Mangione Shown In Court.webm",
+   "q": "Luigi Mangione",
+   "seg": 2
+  }
+ ],
+ "ms_voice": "en-US-BrianNeural",
+ "ms_rate": "+12%",
+ "ms_pitch": "+5Hz",
+ "ms_volume": "+8%",
+ "ms_punch": "soft"
+}
