@@ -1,0 +1,227 @@
+{
+ "id": "0108-short",
+ "flavor": "care",
+ "format": "short",
+ "style": "journalism",
+ "tone": "conflict",
+ "comp": "studio",
+ "voice": "af_heart",
+ "date": "Dec 20, 2026",
+ "region": "Tel Aviv, Israel",
+ "title": "Netanyahu Calls Topple Of Eisenkot Government As Tel Aviv Protests Turn Violent #shorts",
+ "story": "Netanyahu calls for toppling of Eisenkot's government, as Tel Aviv protests again turn violent",
+ "sources": [
+  "investing.com: https://www.investing.com/news/world-news/netanyahu-calls-for-toppling-of-eisenkots-government-as-tel-aviv-protests-again-turn-violent-5096679",
+  "theguardian.com: https://www.theguardian.com/world/2026/dec/19/six-police-injured-during-tel-aviv-protests-against-new-israeli-government",
+  "cbsnews.com: https://www.cbsnews.com/news/israel-anti-government-protest-tel-aviv-netanyahu-eisenkot/",
+  "ground.news: https://ground.news/article/netanyahu-calls-for-toppling-of-eisenkots-government-as-tel-aviv-protests-again-turn-violent_d51753",
+  "ajel.sa: https://english.ajel.sa/world/rfd7y1veq",
+  "timesofisrael.com: https://www.timesofisrael.com/liveblog_entry/watch-netanyahu-addresses-tel-aviv-right-wing-protest-via-live-broadcast/"
+ ],
+ "image_queries": [
+  "Tel Aviv protests",
+  "Benjamin Netanyahu"
+ ],
+ "footage_queries": [
+  "Tel Aviv protests",
+  "Kaplan Street Tel Aviv",
+  "Ayalon Highway protest",
+  "Benjamin Netanyahu speaking",
+  "Israeli police water cannon",
+  "Tel Aviv demonstrations",
+  "Knesset Israel",
+  "Gadi Eisenkot",
+  "Tel Aviv riot",
+  "Mansour Abbas"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "Thousands of right-wing protesters clashed with police in Tel Aviv, leaving twenty-nine officers wounded and twenty people arrested.",
+   "src": "theguardian.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "TEL AVIV UNREST",
+    "big": "29 Officers Wounded | In Street Clashes",
+    "sub": "thousands of protesters",
+    "subAt": "Thousands",
+    "photo": "img-1.jpg",
+    "see": "Tel Aviv protests",
+    "credit": "File photo: Unknown authorUnknown author, CC0"
+   },
+   "say": "Thousands of right-wing protesters clashed with police in Tel uh-veev, leaving twenty-nine officers wounded and twenty people arrested."
+  },
+  {
+   "id": "01-photo",
+   "text": "Demonstrators hurled stones, set off fireworks, and lit fires on major roads while law enforcement responded with water cannons.",
+   "src": "reuters.com",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-3.mp4",
+    "caption": "Police use water cannons",
+    "at": "water",
+    "see": "Israeli police water cannon",
+    "credit": "FILE FOOTAGE: Israeli News Company, 2016, CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "02-headline",
+   "text": "Former Prime Minister Benjamin Netanyahu encouraged the rallies and called for the ouster of Prime Minister Gadi Eisenkot's administration.",
+   "src": "timesofisrael.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "POLITICAL CRISIS",
+    "big": "Netanyahu Calls | To Topple Government",
+    "sub": "targets Eisenkot administration",
+    "subAt": "Benjamin",
+    "photo": "clip-4.mp4",
+    "see": "Benjamin Netanyahu",
+    "credit": "FILE FOOTAGE: Israeli News Company, 2016, CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "03-quote",
+   "text": "Netanyahu described the government in a video broadcast as a government of lies, deceit, and broken trust.",
+   "src": "cbsnews.com",
+   "vis": {
+    "type": "quote",
+    "quote": "a government of lies, deceit, and broken trust.",
+    "who": "Benjamin Netanyahu, former Prime Minister",
+    "at": "government",
+    "bg": "clip-3.mp4",
+    "credit": "FILE FOOTAGE: Israeli News Company, 2016, CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "04-headline",
+   "text": "Public Security Minister Yair Golan warned that Netanyahu is fanning the hatred, violence, and chaos in the streets.",
+   "src": "investing.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "OFFICIAL WARNING",
+    "big": "Ministers Warn | Of Rising Chaos",
+    "sub": "fanning hatred and violence",
+    "subAt": "Public",
+    "photo": "clip-5.mp4",
+    "see": "Yair Golan",
+    "credit": "FILE FOOTAGE: Israeli News Company, 2016, CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "05-versus",
+   "text": "Eisenkot and his allies pledged action against violence while right-wing groups vowed to continue fighting the coalition.",
+   "src": "ground.news",
+   "vis": {
+    "type": "versus",
+    "left": {
+     "label": "Government",
+     "value": "Pledge action",
+     "at": "Eisenkot"
+    },
+    "right": {
+     "label": "Protesters",
+     "value": "Continue fighting",
+     "at": "vowed"
+    },
+    "bg": "clip-5.mp4",
+    "credit": "FILE FOOTAGE: Israeli News Company, 2016, CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "06-outro",
+   "text": "How will these protests impact Israel's political stability? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How will these protests impact Israel's political stability?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Shlomi Amsalem, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Yair_Golan_(SHL_9404).jpg",
+   "title": "Yair Golan (SHL 9404).jpg",
+   "q": "Yair Golan"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: Unknown authorUnknown author, CC0",
+   "page": "https://commons.wikimedia.org/wiki/File:Tel_Aviv_protests_2023-01-14.jpg",
+   "title": "Tel Aviv protests 2023-01-14.jpg",
+   "q": "Tel Aviv protests"
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: Avi Ohayon, CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Benjamin_Netanyahu,_February_2023.jpg",
+   "title": "Benjamin Netanyahu, February 2023.jpg",
+   "q": "Benjamin Netanyahu"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: NYC Mayor's Office, 2026, CC BY 4.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:2026-07-21_Benjamin_Netanyahu_is_a_war_criminal._(20260722).webm",
+   "title": "2026-07-21 Benjamin Netanyahu is a war criminal. (20260722).webm",
+   "q": "Benjamin Netanyahu",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: NYC Mayor's Office, 2026, CC BY 4.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:2026-07-21_Benjamin_Netanyahu_is_a_war_criminal._(20260722).webm",
+   "title": "2026-07-21 Benjamin Netanyahu is a war criminal. (20260722).webm",
+   "q": "Benjamin Netanyahu",
+   "seg": 1
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "FILE FOOTAGE: NYC Mayor's Office, 2026, CC BY 4.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:2026-07-21_Benjamin_Netanyahu_is_a_war_criminal._(20260722).webm",
+   "title": "2026-07-21 Benjamin Netanyahu is a war criminal. (20260722).webm",
+   "q": "Benjamin Netanyahu",
+   "seg": 2
+  },
+  {
+   "file": "clip-3.mp4",
+   "credit": "FILE FOOTAGE: Israeli News Company, 2016, CC BY-SA 3.0",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Channel_2_-_Benjamin_Netanyahu.webm",
+   "title": "Channel 2 - Benjamin Netanyahu.webm",
+   "q": "Benjamin Netanyahu",
+   "seg": 0
+  },
+  {
+   "file": "clip-4.mp4",
+   "credit": "FILE FOOTAGE: Israeli News Company, 2016, CC BY-SA 3.0",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Channel_2_-_Benjamin_Netanyahu.webm",
+   "title": "Channel 2 - Benjamin Netanyahu.webm",
+   "q": "Benjamin Netanyahu",
+   "seg": 1
+  },
+  {
+   "file": "clip-5.mp4",
+   "credit": "FILE FOOTAGE: Israeli News Company, 2016, CC BY-SA 3.0",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Channel_2_-_Benjamin_Netanyahu.webm",
+   "title": "Channel 2 - Benjamin Netanyahu.webm",
+   "q": "Benjamin Netanyahu",
+   "seg": 2
+  }
+ ],
+ "speed": 1.03
+}
