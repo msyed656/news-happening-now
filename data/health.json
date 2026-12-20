@@ -1,12 +1,6 @@
 {
  "checks": [
   {
-   "at": "2026-12-14T13:11:33.440Z",
-   "ok": true,
-   "problems": [],
-   "actions": []
-  },
-  {
    "at": "2026-12-14T14:15:43.048Z",
    "ok": true,
    "problems": [],
@@ -7725,6 +7719,19 @@
   },
   {
    "at": "2026-12-20T23:18:02.359Z",
+   "ok": false,
+   "problems": [
+    {
+     "what": "Run 50686846784 failed",
+     "detail": "Render crashed (browser/memory).",
+     "fix": "retry",
+     "log": "make\tMake the video\t2026-12-20T22:42:43.0124126Z if (spec.pronunciation_hold?.length) throw new Error(`pronunciation still wrong for: ${spec.pronunciation_hold.join(', ')} (add a respelling to kit/qa/news-terms.tsv); not uploaded`);\nmake\tMake the video\t2026-12-20T22:42:43.0127455Z Error: pronunciation still wrong for: Yair (add a respelling to kit/qa/news-terms.tsv); not uploaded\nmake\tMake the video\t2026-12-20T22:42:43.0175382Z UPLOAD FAILED: \nmake\tMake the video\t2026-12-20T22:42:43.0596961Z ##[error]Process completed with exit code 1."
+    }
+   ],
+   "actions": []
+  },
+  {
+   "at": "2026-12-20T23:23:02.755Z",
    "ok": false,
    "problems": [
     {
