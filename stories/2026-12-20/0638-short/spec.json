@@ -1,0 +1,235 @@
+{
+ "id": "0638-short",
+ "flavor": "mystery",
+ "format": "short",
+ "style": "editorial",
+ "tone": "serious",
+ "comp": "studio",
+ "voice": "af_heart",
+ "date": "Dec 20, 2026",
+ "region": "New York",
+ "title": "US Soldier Convicted in Maduro Raid Prediction Market Bet #shorts",
+ "story": "A U.S. soldier was convicted of fraud over Maduro raid bets. Here's what to know",
+ "sources": [
+  "wlrn.org: https://www.wlrn.org/national-politics/2026-12-19/a-u-s-soldier-was-convicted-of-fraud-over-maduro-raid-bets-heres-what-to-know",
+  "cbsnews.com: https://www.cbsnews.com/news/gannon-ken-van-dyke-maduro-polymarket-wire-fraud/",
+  "theguardian.com: https://www.theguardian.com/us-news/2026/dec/18/us-soldier-guilty-wire-fraud-polymarket-maduro",
+  "yahoo.com: https://nz.news.yahoo.com/us-army-soldier-convicted-wire-135419468.html",
+  "justice.gov: https://www.justice.gov/opa/pr/us-soldier-charged-using-classified-information-profit-prediction-market-bets",
+  "aljazeera.com: https://www.aljazeera.com/news/2026/12/19/us-soldier-convicted-over-nicolas-maduro-polymarket-bets-acquitted-on-others"
+ ],
+ "image_queries": [
+  "Manhattan federal court",
+  "Nicolás Maduro"
+ ],
+ "footage_queries": [
+  "New York federal court",
+  "US Army Special Forces",
+  "Caracas Venezuela",
+  "Polymarket logo",
+  "Manhattan courthouse",
+  "US District Court",
+  "Fort Bragg North Carolina",
+  "Caracas street",
+  "US Army soldier",
+  "federal jury trial"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "A U.S. soldier made over 400,000 dollars betting on a classified military raid before it even happened.",
+   "src": "justice.gov; cbsnews.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "RAID BETS",
+    "big": "$400,000+ | Profit",
+    "sub": "Inside knowledge used",
+    "subAt": "400,000",
+    "photo": "img-0.jpg",
+    "see": "Polymarket",
+    "credit": "File photo: TriStateGuy, CC BY-SA 4.0"
+   },
+   "say": "AU.S. soldier made over 400,000 dollars betting on a classified military raid before it even happened."
+  },
+  {
+   "id": "01-photo",
+   "text": "Gannon Ken Van Dyke, an 18-year veteran, placed 13 bets on Polymarket using foreknowledge of the operation to capture former Venezuelan President Nicolás Maduro.",
+   "src": "cbsnews.com; theguardian.com",
+   "vis": {
+    "type": "photo",
+    "photo": "img-1.jpg",
+    "caption": "13 bets placed",
+    "at": "13",
+    "see": "Nicolás Maduro",
+    "credit": "File photo: Drug Enforcement Administration, Public domain"
+   },
+   "say": "Gannon Ken Van Dyke, an 18-year veteran, placed 13 bets on Polymarket using foreknowledge of the operation to capture former Venezuelan President Nicolás Muh-duro."
+  },
+  {
+   "id": "02-headline",
+   "text": "A Manhattan federal jury delivered a mixed verdict, finding Van Dyke guilty of one count of wire fraud while acquitting him of four other charges.",
+   "src": "justice.gov; wlrn.org",
+   "vis": {
+    "type": "headline",
+    "kicker": "VERDICT",
+    "big": "Guilty Of | Wire Fraud",
+    "sub": "Mixed jury decision",
+    "subAt": "guilty",
+    "photo": "img-2.jpg",
+    "see": "Manhattan federal court",
+    "credit": "File photo: Eneas de Troya, CC BY 2.0"
+   }
+  },
+  {
+   "id": "03-quote",
+   "text": "Prosecutors say the defendant abused a position of trust to enrich himself while counterparties traded at a disadvantage.",
+   "src": "justice.gov; aljazeera.com",
+   "vis": {
+    "type": "quote",
+    "quote": "The defendant abused a position of trust.",
+    "who": "Sean S. Buckley, Deputy U.S. Attorney",
+    "at": "defendant",
+    "see": "US District Court Southern District of New York"
+   }
+  },
+  {
+   "id": "04-versus",
+   "text": "Defense attorney Mark Geragos stated they are enormously gratified by the four acquittals, adding that jurors noted Van Dyke just made a mistake.",
+   "src": "cbsnews.com; yahoo.com",
+   "vis": {
+    "type": "versus",
+    "left": {
+     "label": "Prosecution",
+     "value": "Abused trust"
+    },
+    "right": {
+     "label": "Defense",
+     "value": "Just made a mistake",
+     "at": "mistake"
+    }
+   }
+  },
+  {
+   "id": "05-number",
+   "text": "Van Dyke faces up to 20 years in prison, with sentencing scheduled for June 25, 2027.",
+   "src": "justice.gov; theguardian.com",
+   "vis": {
+    "type": "number",
+    "title": "Maximum Prison Term",
+    "items": [
+     {
+      "value": "20",
+      "label": "Years maximum",
+      "at": "20"
+     }
+    ]
+   }
+  },
+  {
+   "id": "06-outro",
+   "text": "How should prediction markets prevent insiders from trading on classified events? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How to prevent insiders trading on secrets?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: TriStateGuy, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:The_Polymarket.jpg",
+   "title": "The Polymarket.jpg",
+   "q": "Polymarket"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: Drug Enforcement Administration, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Nicol%C3%A1s_Maduro_being_escorted_by_the_DEA.jpg",
+   "title": "Nicolás Maduro being escorted by the DEA.jpg",
+   "q": "Nicolás Maduro"
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: Eneas de Troya, CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Nicol%C3%A1s_Maduro,_president_of_Venezuela_(2016).jpg",
+   "title": "Nicolás Maduro, president of Venezuela (2016).jpg",
+   "q": "Nicolás Maduro"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: U.S. Army, 1966, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:US_Army_Special_Forces_HALO_training-Circa_1966.ogv",
+   "title": "US Army Special Forces HALO training-Circa 1966.ogv",
+   "q": "US Army Special Forces",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: U.S. Army, 1966, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:US_Army_Special_Forces_HALO_training-Circa_1966.ogv",
+   "title": "US Army Special Forces HALO training-Circa 1966.ogv",
+   "q": "US Army Special Forces",
+   "seg": 1
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "FILE FOOTAGE: U.S. Army, 1966, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:US_Army_Special_Forces_HALO_training-Circa_1966.ogv",
+   "title": "US Army Special Forces HALO training-Circa 1966.ogv",
+   "q": "US Army Special Forces",
+   "seg": 2
+  },
+  {
+   "file": "clip-3.mp4",
+   "credit": "FILE FOOTAGE: U.S. Army video by Spc. Kaelynn Smith, Take, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:B-Roll-_US_Army_Soldiers_and_Royal_Thai_Army_Conducts_Jungle_Survival_Training_during_Hanuman_Guardian_2025_(955428).webm",
+   "title": "B-Roll- US Army Soldiers and Royal Thai Army Conducts Jungle Survival Training during Hanuman Guardian 2025 (955428).webm",
+   "q": "US Army soldier",
+   "seg": 0
+  },
+  {
+   "file": "clip-4.mp4",
+   "credit": "FILE FOOTAGE: Venezolana de Televisión, 2016, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Nicol%C3%A1s_Maduro_y_Keith_Rowley_bailan_calipso_de_El_Callao.webm",
+   "title": "Nicolás Maduro y Keith Rowley bailan calipso de El Callao.webm",
+   "q": "Nicolás Maduro",
+   "seg": 0
+  },
+  {
+   "file": "clip-5.mp4",
+   "credit": "FILE FOOTAGE: Venezolana de Televisión, 2016, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Nicol%C3%A1s_Maduro_y_Keith_Rowley_bailan_calipso_de_El_Callao.webm",
+   "title": "Nicolás Maduro y Keith Rowley bailan calipso de El Callao.webm",
+   "q": "Nicolás Maduro",
+   "seg": 1
+  },
+  {
+   "file": "clip-6.mp4",
+   "credit": "FILE FOOTAGE: Venezolana de Televisión, 2016, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Nicol%C3%A1s_Maduro_y_Keith_Rowley_bailan_calipso_de_El_Callao.webm",
+   "title": "Nicolás Maduro y Keith Rowley bailan calipso de El Callao.webm",
+   "q": "Nicolás Maduro",
+   "seg": 2
+  }
+ ],
+ "speed": 1.03
+}
