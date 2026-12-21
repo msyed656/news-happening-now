@@ -1,12 +1,6 @@
 {
  "checks": [
   {
-   "at": "2026-12-15T22:12:35.427Z",
-   "ok": true,
-   "problems": [],
-   "actions": []
-  },
-  {
    "at": "2026-12-15T22:28:34.825Z",
    "ok": true,
    "problems": [],
@@ -7956,7 +7950,24 @@
     }
    ],
    "actions": []
+  },
+  {
+   "at": "2026-12-21T11:40:55.694Z",
+   "ok": false,
+   "problems": [
+    {
+     "what": "Hourly Short is late",
+     "detail": "last one uploaded 1.4 h ago: https://youtube.com/shorts/NEUGSTDMWgQ"
+    },
+    {
+     "what": "Run 50786931065 failed",
+     "detail": "No story passed the fact check this hour (fewer than 2 independent outlets). Nothing was published, on purpose.",
+     "fix": "retry",
+     "log": "make\tMake the video\t2026-12-21T11:39:39.3785095Z if (!cands.length && !process.env.BRIEF) throw new Error('no new trending world story found');\nmake\tMake the video\t2026-12-21T11:39:39.3785775Z Error: no new trending world story found\nmake\tMake the video\t2026-12-21T11:39:39.3834411Z ##[error]Process completed with exit code 1."
+    }
+   ],
+   "actions": []
   }
  ],
- "status": "Hourly Short is late"
+ "status": "Hourly Short is late; Run 50786931065 failed"
 }
