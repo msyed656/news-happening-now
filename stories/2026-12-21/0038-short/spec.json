@@ -1,0 +1,298 @@
+{
+ "id": "0038-short",
+ "flavor": "mystery",
+ "format": "short",
+ "style": "journalism",
+ "tone": "conflict",
+ "comp": "studio",
+ "voice": "af_heart",
+ "date": "Dec 21, 2026",
+ "region": "Israel",
+ "title": "Eisenkot Vows No Surrender As Netanyahu Protests Turn Violent #shorts",
+ "story": "Israel: Gadi Eisenkot 'won't surrender' after violent far-right protests called by Netanyahu",
+ "sources": [
+  "inquirer.com: https://www.inquirer.com/news/nation-world/israel-protests-violence-eisenkot-netanyahu-arab-parties-trump-20261220.html",
+  "timesofisrael.com: https://www.timesofisrael.com/pm-slams-right-wing-riots-as-police-minister-accuses-netanyahu-of-stoking-intifada/",
+  "kgou.org: https://www.kgou.org/politics-and-government/2026-12-20/thousands-gather-for-israels-biggest-protest-yet-since-prime-minister-eisenkot-took-office",
+  "al-monitor.com: https://www.al-monitor.com/originals/2026/12/israel-pm-vows-no-surrender-after-violent-anti-government-protests",
+  "pbs.org: https://www.pbs.org/newshour/world/israels-prime-minister-condemns-anti-government-protest-that-turned-violent"
+ ],
+ "image_queries": [
+  "Gadi Eisenkot",
+  "Benjamin Netanyahu"
+ ],
+ "footage_queries": [
+  "Tel Aviv Ayalon Highway",
+  "Israeli police protest",
+  "Jerusalem protest Israel",
+  "Benjamin Netanyahu speech",
+  "Gadi Eisenkot Israel",
+  "Yair Golan Israel",
+  "Israel protest fire",
+  "Tel Aviv blockade",
+  "Knesset Israel",
+  "Herzliya Israel"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "Protesters burned police vehicles and blocked highways as rallies called by former Prime Minister Benjamin Netanyahu turned violent.",
+   "src": "timesofisrael.com; al-monitor.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "POLITICAL UNREST",
+    "big": "Protesters Burn Vehicles | Highway Blocked",
+    "sub": "Rallies turn violent",
+    "subAt": "violent",
+    "photo": "img-0.jpg",
+    "see": "Tel Aviv Ayalon Highway",
+    "credit": "File photo: Chenspec, CC BY-SA 4.0"
+   },
+   "say": "Protesters burned police vehicles and blocked highways as rallies called by former Prime Minister Benjamin Netan-yahoo turned violent."
+  },
+  {
+   "id": "01-number",
+   "text": "Reports say 43 to 45 police officers were injured and 45 people were arrested during the Saturday night demonstrations.",
+   "src": "inquirer.com; timesofisrael.com",
+   "vis": {
+    "type": "number",
+    "title": "Casualties & Arrests",
+    "items": [
+     {
+      "value": "45",
+      "label": "police officers injured",
+      "at": "police"
+     },
+     {
+      "value": "45",
+      "label": "people arrested",
+      "at": "arrested"
+     }
+    ],
+    "bg": "clip-8.mp4",
+    "credit": "FILE FOOTAGE: Voice of America, 2018, Public domain"
+   }
+  },
+  {
+   "id": "02-quote",
+   "text": "Prime Minister Gadi Eisenkot stated that officials will not surrender to violence and urged leaders to act responsibly.",
+   "src": "kgou.org; pbs.org",
+   "vis": {
+    "type": "quote",
+    "quote": "We will not surrender to violence",
+    "who": "Gadi Eisenkot, Prime Minister",
+    "at": "violence",
+    "bg": "clip-9.mp4",
+    "credit": "FILE FOOTAGE: Israeli News Company, 2016, CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "03-headline",
+   "text": "Benjamin Netanyahu described the administration as a fraud government and a danger to existence.",
+   "src": "timesofisrael.com; al-monitor.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "OPOSITION STANCE",
+    "big": "Fraud Government | Netanyahu Claims",
+    "sub": "Attacks coalition",
+    "subAt": "government",
+    "photo": "clip-6.mp4",
+    "see": "Benjamin Netanyahu",
+    "credit": "FILE FOOTAGE: Voice of America, 2018, Public domain"
+   },
+   "say": "Benjamin Netan-yahoo described the administration as a fraud government and a danger to existence."
+  },
+  {
+   "id": "04-versus",
+   "text": "Security Minister Yair Golan accused Netanyahu of fueling hatred and putting police lives in danger.",
+   "src": "inquirer.com; timesofisrael.com",
+   "vis": {
+    "type": "versus",
+    "left": {
+     "label": "Eisenkot",
+     "value": "Won't surrender to violence"
+    },
+    "right": {
+     "label": "Golan",
+     "value": "Accuses Netanyahu of hatred",
+     "at": "accused"
+    },
+    "bg": "clip-10.mp4",
+    "credit": "FILE FOOTAGE: Israeli News Company, 2016, CC BY-SA 3.0"
+   },
+   "say": "Security Minister Yair goh-LAHN accused Netan-yahoo of fueling hatred and putting police lives in danger."
+  },
+  {
+   "id": "05-photo",
+   "text": "Political confrontations and right wing protests are expected to continue as the opposition tries to bring down the coalition.",
+   "src": "al-monitor.com; pbs.org",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-7.mp4",
+    "caption": "Protests continue across Israel",
+    "at": "continue",
+    "see": "Knesset Israel",
+    "credit": "FILE FOOTAGE: Voice of America, 2018, Public domain"
+   }
+  },
+  {
+   "id": "06-outro",
+   "text": "How can Israel's government stop political protests from turning violent? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How can political protests stay peaceful?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Chenspec, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Ayalon_Highway_-_Tel_Aviv,_January_2025_05.jpg",
+   "title": "Ayalon Highway - Tel Aviv, January 2025 05.jpg",
+   "q": "Tel Aviv Ayalon Highway"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: יהב טרודלר (Yahav Trudler - Yahav Studio‬‏), CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Gadi_Eisenkot_2_(cropped2).jpg",
+   "title": "Gadi Eisenkot 2 (cropped2).jpg",
+   "q": "Gadi Eisenkot"
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: Avi Ohayon, CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Benjamin_Netanyahu,_February_2023.jpg",
+   "title": "Benjamin Netanyahu, February 2023.jpg",
+   "q": "Benjamin Netanyahu"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: NYC Mayor's Office, 2026, CC BY 4.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:2026-07-21_Benjamin_Netanyahu_is_a_war_criminal._(20260722).webm",
+   "title": "2026-07-21 Benjamin Netanyahu is a war criminal. (20260722).webm",
+   "q": "Benjamin Netanyahu",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: NYC Mayor's Office, 2026, CC BY 4.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:2026-07-21_Benjamin_Netanyahu_is_a_war_criminal._(20260722).webm",
+   "title": "2026-07-21 Benjamin Netanyahu is a war criminal. (20260722).webm",
+   "q": "Benjamin Netanyahu",
+   "seg": 1
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "FILE FOOTAGE: NYC Mayor's Office, 2026, CC BY 4.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:2026-07-21_Benjamin_Netanyahu_is_a_war_criminal._(20260722).webm",
+   "title": "2026-07-21 Benjamin Netanyahu is a war criminal. (20260722).webm",
+   "q": "Benjamin Netanyahu",
+   "seg": 2
+  },
+  {
+   "file": "clip-3.mp4",
+   "credit": "FILE FOOTAGE: Heather Murdock, 2018, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Deadly_Protests_in_Gaza_as_US_Opens_Jerusalem_Embassy.webm",
+   "title": "Deadly Protests in Gaza as US Opens Jerusalem Embassy.webm",
+   "q": "Jerusalem protest Israel",
+   "seg": 0
+  },
+  {
+   "file": "clip-4.mp4",
+   "credit": "FILE FOOTAGE: Heather Murdock, 2018, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Deadly_Protests_in_Gaza_as_US_Opens_Jerusalem_Embassy.webm",
+   "title": "Deadly Protests in Gaza as US Opens Jerusalem Embassy.webm",
+   "q": "Jerusalem protest Israel",
+   "seg": 1
+  },
+  {
+   "file": "clip-5.mp4",
+   "credit": "FILE FOOTAGE: Heather Murdock, 2018, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Deadly_Protests_in_Gaza_as_US_Opens_Jerusalem_Embassy.webm",
+   "title": "Deadly Protests in Gaza as US Opens Jerusalem Embassy.webm",
+   "q": "Jerusalem protest Israel",
+   "seg": 2
+  },
+  {
+   "file": "clip-6.mp4",
+   "credit": "FILE FOOTAGE: Voice of America, 2018, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Plugged_in_With_Greta_Van_Susteren-_Benjamin_Netanyahu.webm",
+   "title": "Plugged in With Greta Van Susteren- Benjamin Netanyahu.webm",
+   "q": "Benjamin Netanyahu speech",
+   "seg": 0
+  },
+  {
+   "file": "clip-7.mp4",
+   "credit": "FILE FOOTAGE: Voice of America, 2018, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Plugged_in_With_Greta_Van_Susteren-_Benjamin_Netanyahu.webm",
+   "title": "Plugged in With Greta Van Susteren- Benjamin Netanyahu.webm",
+   "q": "Benjamin Netanyahu speech",
+   "seg": 1
+  },
+  {
+   "file": "clip-8.mp4",
+   "credit": "FILE FOOTAGE: Voice of America, 2018, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Plugged_in_With_Greta_Van_Susteren-_Benjamin_Netanyahu.webm",
+   "title": "Plugged in With Greta Van Susteren- Benjamin Netanyahu.webm",
+   "q": "Benjamin Netanyahu speech",
+   "seg": 2
+  },
+  {
+   "file": "clip-9.mp4",
+   "credit": "FILE FOOTAGE: Israeli News Company, 2016, CC BY-SA 3.0",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Channel_2_-_Benjamin_Netanyahu.webm",
+   "title": "Channel 2 - Benjamin Netanyahu.webm",
+   "q": "Benjamin Netanyahu",
+   "seg": 0
+  },
+  {
+   "file": "clip-10.mp4",
+   "credit": "FILE FOOTAGE: Israeli News Company, 2016, CC BY-SA 3.0",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Channel_2_-_Benjamin_Netanyahu.webm",
+   "title": "Channel 2 - Benjamin Netanyahu.webm",
+   "q": "Benjamin Netanyahu",
+   "seg": 1
+  },
+  {
+   "file": "clip-11.mp4",
+   "credit": "FILE FOOTAGE: Israeli News Company, 2016, CC BY-SA 3.0",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Channel_2_-_Benjamin_Netanyahu.webm",
+   "title": "Channel 2 - Benjamin Netanyahu.webm",
+   "q": "Benjamin Netanyahu",
+   "seg": 2
+  }
+ ],
+ "pronunciation_hold": [
+  "Yair"
+ ],
+ "speed": 1.03
+}
