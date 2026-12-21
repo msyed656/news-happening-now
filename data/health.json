@@ -1,12 +1,6 @@
 {
  "checks": [
   {
-   "at": "2026-12-16T03:24:29.968Z",
-   "ok": true,
-   "problems": [],
-   "actions": []
-  },
-  {
    "at": "2026-12-16T03:58:32.754Z",
    "ok": false,
    "problems": [
@@ -8098,6 +8092,19 @@
   },
   {
    "at": "2026-12-21T15:17:24.955Z",
+   "ok": false,
+   "problems": [
+    {
+     "what": "Run 50802157448 failed",
+     "detail": "Azure voice failed: check AZURE_SPEECH_KEY / region, or the free monthly limit.",
+     "fix": "human",
+     "log": "make\tUNKNOWN STEP\t2026-12-21T13:13:12.7036805Z Error: pronunciation still wrong for: Aksyonov (add a respelling to kit/qa/news-terms.tsv); not uploaded\nmake\tUNKNOWN STEP\t2026-12-21T13:13:12.7084576Z UPLOAD FAILED: \nmake\tUNKNOWN STEP\t2026-12-21T13:13:12.7517889Z ##[error]Process completed with exit code 1.\nmake\tUNKNOWN STEP\t2026-12-21T13:13:13.6643425Z (node:8048) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.\nmake\tUNKNOWN STEP\t2026-12-21T13:13:15.0995540Z ^[[36;1mgit commit -qm \"story: $(cat .last-story 2>/dev/null || echo failed run)\"^[[0m\nmake\tUNKNOWN STEP\t2026-12-21T13:13:15.0996292Z ^[[36;1m# several runs can finish together: retry, and on a clash keep this run's records (never fails the run)^[[0m"
+    }
+   ],
+   "actions": []
+  },
+  {
+   "at": "2026-12-21T15:21:29.175Z",
    "ok": false,
    "problems": [
     {
