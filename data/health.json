@@ -1,19 +1,6 @@
 {
  "checks": [
   {
-   "at": "2026-12-15T23:49:23.763Z",
-   "ok": false,
-   "problems": [
-    {
-     "what": "Hourly Short is late",
-     "detail": "last one uploaded 1.6 h ago: https://youtube.com/shorts/toXlFgF8UCs"
-    }
-   ],
-   "actions": [
-    "restarted the hourly Short chain"
-   ]
-  },
-  {
    "at": "2026-12-16T00:13:35.626Z",
    "ok": true,
    "problems": [],
@@ -8003,6 +7990,25 @@
      "detail": "No story passed the fact check this hour (fewer than 2 independent outlets). Nothing was published, on purpose.",
      "fix": "retry",
      "log": "make\tMake the video\t2026-12-21T11:39:39.3785095Z if (!cands.length && !process.env.BRIEF) throw new Error('no new trending world story found');\nmake\tMake the video\t2026-12-21T11:39:39.3785775Z Error: no new trending world story found\nmake\tMake the video\t2026-12-21T11:39:39.3834411Z ##[error]Process completed with exit code 1."
+    },
+    {
+     "what": "Run 50782771393 failed",
+     "detail": "No story passed the fact check this hour (fewer than 2 independent outlets). Nothing was published, on purpose.",
+     "fix": "retry",
+     "log": "make\tMake the video\t2026-12-21T12:04:35.6097262Z if (!cands.length && !process.env.BRIEF) throw new Error('no new trending world story found');\nmake\tMake the video\t2026-12-21T12:04:35.6097951Z Error: no new trending world story found\nmake\tMake the video\t2026-12-21T12:04:35.6147792Z ##[error]Process completed with exit code 1."
+    }
+   ],
+   "actions": []
+  },
+  {
+   "at": "2026-12-21T12:45:46.307Z",
+   "ok": false,
+   "problems": [
+    {
+     "what": "Run 50786931065 failed",
+     "detail": "No story passed the fact check this hour (fewer than 2 independent outlets). Nothing was published, on purpose.",
+     "fix": "retry",
+     "log": "make\tUNKNOWN STEP\t2026-12-21T11:38:12.0249259Z (node:3608) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.\nmake\tUNKNOWN STEP\t2026-12-21T11:39:39.3785097Z if (!cands.length && !process.env.BRIEF) throw new Error('no new trending world story found');\nmake\tUNKNOWN STEP\t2026-12-21T11:39:39.3785778Z Error: no new trending world story found\nmake\tUNKNOWN STEP\t2026-12-21T11:39:39.3834425Z ##[error]Process completed with exit code 1.\nmake\tUNKNOWN STEP\t2026-12-21T11:39:39.7296731Z ^[[36;1mgit commit -qm \"story: $(cat .last-story 2>/dev/null || echo failed run)\"^[[0m\nmake\tUNKNOWN STEP\t2026-12-21T11:39:39.7297452Z ^[[36;1m# several runs can finish together: retry, and on a clash keep this run's records (never fails the run)^[[0m"
     },
     {
      "what": "Run 50782771393 failed",
