@@ -1,0 +1,160 @@
+{
+ "id": "0238-short",
+ "flavor": "care",
+ "format": "short",
+ "style": "journalism",
+ "tone": "conflict",
+ "comp": "studio",
+ "voice": "ms:en-US-BrianNeural",
+ "date": "Dec 21, 2026",
+ "region": "Iran",
+ "title": "Iran Shuts Government Offices As US Blockade Squeezes Tehran #shorts",
+ "story": "Iran Accelerates Energy Saving Actions as US Blockade Bites",
+ "sources": [
+  "washingtonexaminer.com: https://www.washingtonexaminer.com/news/world/4840975/iran-government-shutdown-fuel-us-blockade/",
+  "cbsnews.com: https://www.cbsnews.com/news/iran-government-shutdown-save-energy-us-sanctions/",
+  "iranintl.com: https://www.iranintl.com/en/202612084679",
+  "bangkokpost.com: https://www.bangkokpost.com/world/3370721/iran-declares-fresh-public-holiday-to-save-energy",
+  "alquds.com: https://alquds.com/en/posts/285633-iran-faces-the-repercussions-of-the-us-blockade-amidst-a-stifling-energy-crisis",
+  "billingsgazette.com: https://billingsgazette.com/article_8ef0ca58-2c23-4104-bf72-4c1b18b765aa.html"
+ ],
+ "image_queries": [
+  "Tehran skyline",
+  "Iran government building"
+ ],
+ "footage_queries": [
+  "Iran government offices",
+  "Tehran street winter",
+  "Iran natural gas infrastructure",
+  "US Treasury Department",
+  "Tehran buildings",
+  "Iran schools online",
+  "Iran power plant",
+  "Tehran traffic",
+  "Iran energy facilities",
+  "Tehran urban center"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "Iran's Cabinet approved and announced a nationwide closure of government offices and state-run centers for Tuesday to conserve fuel and energy.",
+   "src": "cbsnews.com, washingtonexaminer.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "ENERGY CRISIS",
+    "big": "Iran Shuts | Offices",
+    "sub": "Tuesday closure ordered",
+    "subAt": "Tuesday",
+    "photo": "img-1.jpg",
+    "see": "Tehran skyline",
+    "credit": "File photo: Ninara from Helsinki, Finland, CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "01-photo",
+   "text": "Classes at schools and universities shifted to online learning while public service facilities remain open.",
+   "src": "iranintl.com, bangkokpost.com",
+   "vis": {
+    "type": "photo",
+    "photo": "img-0.jpg",
+    "caption": "Classes shifted online",
+    "at": "online",
+    "see": "Iran government building",
+    "credit": "File photo: Mhsheikholeslami, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "02-number",
+   "text": "Iranian officials estimated a daily natural gas shortfall of up to 300 million cubic meters.",
+   "src": "cbsnews.com, alquds.com",
+   "vis": {
+    "type": "number",
+    "title": "Natural Gas Shortfall",
+    "items": [
+     {
+      "value": "300 million",
+      "label": "cubic meters daily deficit",
+      "at": "300"
+     }
+    ]
+   }
+  },
+  {
+   "id": "03-number",
+   "text": "Officials state a 20 percent energy consumption reduction is necessary to get through the winter.",
+   "src": "billingsgazette.com, cbsnews.com",
+   "vis": {
+    "type": "number",
+    "title": "Required Cut",
+    "items": [
+     {
+      "value": "20%",
+      "label": "energy reduction needed",
+      "at": "20"
+     }
+    ]
+   }
+  },
+  {
+   "id": "04-quote",
+   "text": "U.S. Treasury Secretary Scott Bessent stated that the energy crisis proves that U.S. economic pressure, sanctions, and naval blockades are successfully squeezing Tehran.",
+   "src": "washingtonexaminer.com, cbsnews.com",
+   "vis": {
+    "type": "headline",
+    "big": "Scott Bessent, U.S. Treasury Secretary",
+    "sub": "",
+    "photo": "img-1.jpg",
+    "see": "Scott Bessent",
+    "credit": "File photo: Ninara from Helsinki, Finland, CC BY-SA 3.0"
+   },
+   "say": "U.S. Treasury Secretary Scott Bessunt stated that the energy crisis proves that U.S. economic pressure, sanctions, and naval blockades are successfully squeezing Tehran."
+  },
+  {
+   "id": "05-headline",
+   "text": "Authorities will continue monitoring winter weather and energy demands to determine if further shutdowns are required.",
+   "src": "iranintl.com, billingsgazette.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "NEXT STEPS",
+    "big": "Monitoring | Winter Weather",
+    "sub": "Further shutdowns possible",
+    "subAt": "shutdowns",
+    "photo": "img-0.jpg",
+    "see": "Tehran skyline",
+    "credit": "File photo: Mhsheikholeslami, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "06-outro",
+   "text": "How can governments balance economic blockades with civilian energy needs? Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How can governments balance blockades with civilian energy needs?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Mhsheikholeslami, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Tehran_skyline-_Alborz_Mountains_on_background-20150401.jpg",
+   "title": "Tehran skyline- Alborz Mountains on background-20150401.jpg",
+   "q": "Tehran skyline"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: Ninara from Helsinki, Finland, CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:North_of_Tehran_Skyline_view.jpg",
+   "title": "North of Tehran Skyline view.jpg",
+   "q": "Tehran skyline"
+  }
+ ],
+ "clips": [],
+ "ms_voice": "en-US-BrianNeural",
+ "ms_rate": "+12%",
+ "ms_pitch": "+5Hz",
+ "ms_volume": "+8%",
+ "ms_punch": "soft"
+}
