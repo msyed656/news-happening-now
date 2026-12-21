@@ -1,0 +1,211 @@
+{
+ "id": "1408-short",
+ "flavor": "mystery",
+ "format": "short",
+ "style": "poster",
+ "tone": "serious",
+ "comp": "studio",
+ "voice": "af_heart",
+ "date": "Dec 21, 2026",
+ "region": "United States",
+ "title": "US Winter Storms Disrupt Holiday Travel #shorts",
+ "story": "Millions face holiday travel chaos as powerful snowstorms, hail and tornadoes sweep through the U.S.",
+ "sources": [
+  "wsvn.com: https://wsvn.com/news/us-world/christmas-storm-travel-chaos/",
+  "gulfnews.com: https://gulfnews.com/world/americas/us-braces-for-christmas-travel-chaos-as-major-storm-looms-1.500790037",
+  "tampafp.com: https://www.tampafp.com/millions-face-second-wave-of-holiday-travel-chaos-as-severe-storm-hits-east-coast/"
+ ],
+ "image_queries": [
+  "Seattle-Tacoma International Airport",
+  "US winter storm"
+ ],
+ "footage_queries": [
+  "Seattle-Tacoma International Airport",
+  "Washington state snow",
+  "US winter storm",
+  "airport flight delays",
+  "Seattle snowy runway",
+  "Pacific Northwest snow",
+  "US severe weather",
+  "holiday travel traffic",
+  "winter weather warning",
+  "snowstorm power outages"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "Nearly 400,000 homes and businesses along the West Coast lost power on Sunday evening as a massive storm system swept across the United States.",
+   "src": "CNN",
+   "vis": {
+    "type": "headline",
+    "kicker": "WINTER STORM",
+    "big": "400,000 HOMES | LOSE POWER",
+    "sub": "Cross-country storm system hits",
+    "subAt": "system",
+    "photo": "img-0.jpg",
+    "see": "Seattle-Tacoma International Airport",
+    "credit": "File photo: 4300streetcar, CC BY 4.0"
+   }
+  },
+  {
+   "id": "01-photo",
+   "text": "In the Pacific Northwest, snow and ice caused runway closures and severe flight disruptions at Seattle-Tacoma International Airport.",
+   "src": "wsvn.com",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-2.mp4",
+    "caption": "Runway closures in Seattle",
+    "at": "Seattle-Tacoma",
+    "see": "Seattle-Tacoma International Airport",
+    "credit": "FILE FOOTAGE: 174th Attack Wing, 2014, Public domain (US government, DVIDS)"
+   }
+  },
+  {
+   "id": "02-number",
+   "text": "More than 200 flights were delayed and over 500 canceled into or out of the airport as conditions made all three runways unavailable.",
+   "src": "wsvn.com",
+   "vis": {
+    "type": "number",
+    "title": "Flight Disruptions",
+    "items": [
+     {
+      "value": "200",
+      "label": "flights delayed",
+      "at": "delayed"
+     },
+     {
+      "value": "500",
+      "label": "flights canceled",
+      "at": "canceled"
+     }
+    ],
+    "bg": "clip-3.mp4",
+    "credit": "FILE FOOTAGE: GOES imagery: CSU/CIRA &amp; NOAA, Take, Public domain"
+   }
+  },
+  {
+   "id": "03-headline",
+   "text": "Over 1 million Americans in the West were placed under winter storm warnings, as reported by CNN and Gulf News.",
+   "src": "CNN, Gulf News",
+   "vis": {
+    "type": "headline",
+    "kicker": "STORM WARNINGS",
+    "big": "MILLIONS UNDER | WINTER ALERTS",
+    "sub": "System moving eastward",
+    "subAt": "system",
+    "photo": "clip-0.mp4",
+    "see": "US winter storm",
+    "credit": "FILE FOOTAGE: 436th Airlift Wing, 2019, Public domain (US government, DVIDS)"
+   }
+  },
+  {
+   "id": "04-quote",
+   "text": "Meteorologist Andrew Orrison said: \"It's fair to say that this is going to impact pretty much the entire lower 48, one way or the other.\"",
+   "src": "Gulf News",
+   "vis": {
+    "type": "quote",
+    "quote": "It's fair to say that this is going to impact pretty much the entire lower 48, one way or the other.",
+    "who": "Andrew Orrison, Meteorologist",
+    "at": "lower",
+    "photo": "clip-1.mp4",
+    "see": "Andrew Orrison",
+    "credit": "FILE FOOTAGE: GOES imagery: CSU/CIRA &amp; NOAA, Take, Public domain",
+    "bg": "clip-1.mp4"
+   }
+  },
+  {
+   "id": "05-number",
+   "text": "The Federal Aviation Administration (FAA) stated that more than 49,000 flights are expected on both Tuesday and Wednesday, noted by Gulf News.",
+   "src": "Gulf News",
+   "vis": {
+    "type": "number",
+    "title": "Scheduled Flights",
+    "items": [
+     {
+      "value": "49,000",
+      "label": "expected flights",
+      "at": "49,000"
+     }
+    ],
+    "bg": "clip-0.mp4",
+    "credit": "FILE FOOTAGE: 436th Airlift Wing, 2019, Public domain (US government, DVIDS)"
+   }
+  },
+  {
+   "id": "06-outro",
+   "text": "How can travelers best prepare for sudden severe weather delays? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How can travelers best prepare for sudden severe weather delays?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: 4300streetcar, CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Delta_hangars_at_Seattle-Tacoma_International_Airport_May_2026.jpg",
+   "title": "Delta hangars at Seattle-Tacoma International Airport May 2026.jpg",
+   "q": "Seattle-Tacoma International Airport"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: 4300streetcar, CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Delta_and_Alaska_hangars_at_Seattle-Tacoma_International_Airport_May_2026.jpg",
+   "title": "Delta and Alaska hangars at Seattle-Tacoma International Airport May 2026.jpg",
+   "q": "Seattle-Tacoma International Airport"
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: Walter Siegmund (talk), CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Seattle-Tacoma_International_Airport_8236.JPG",
+   "title": "Seattle-Tacoma International Airport 8236.JPG",
+   "q": "Seattle-Tacoma International Airport"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: 436th Airlift Wing, 2019, Public domain (US government, DVIDS)",
+   "old": true,
+   "rel": true,
+   "page": "https://www.dvidshub.net/video/654431/airfield-management-tests-runway-friction",
+   "title": "Airfield Management Tests Runway Friction",
+   "q": "US winter storm",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: GOES imagery: CSU/CIRA &amp; NOAA, Take, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Storms_Deliver_Severe_Weather_to_the_Southeast_US_(CIRA_2024-02-05_-_labels).webm",
+   "title": "Storms Deliver Severe Weather to the Southeast US (CIRA 2024-02-05 - labels).webm",
+   "q": "US severe weather",
+   "seg": 0
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "FILE FOOTAGE: 174th Attack Wing, 2014, Public domain (US government, DVIDS)",
+   "old": true,
+   "rel": true,
+   "page": "https://www.dvidshub.net/video/380751/air-guards-174th-tackles-winter-weather",
+   "title": "Air Guard's 174th Tackles Winter Weather",
+   "q": "winter weather warning",
+   "seg": 0
+  },
+  {
+   "file": "clip-3.mp4",
+   "credit": "FILE FOOTAGE: GOES imagery: CSU/CIRA &amp; NOAA, Take, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Potent_Winter_Storm_for_Much_of_the_US_(CIRA_2026-01-26_-_nolabels).webm",
+   "title": "Potent Winter Storm for Much of the US (CIRA 2026-01-26 - nolabels).webm",
+   "q": "US winter storm",
+   "seg": 0
+  }
+ ],
+ "speed": 1.03
+}
