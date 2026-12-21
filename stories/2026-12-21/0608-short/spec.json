@@ -1,0 +1,238 @@
+{
+ "id": "0608-short",
+ "flavor": "news",
+ "format": "short",
+ "style": "journalism",
+ "tone": "conflict",
+ "comp": "studio",
+ "voice": "ms:en-US-BrianNeural",
+ "date": "Dec 21, 2026",
+ "region": "Kuala Lumpur",
+ "title": "Barisan Nasional Withdraws Support From Malaysian Prime Minister Anwar Ibrahim #shorts",
+ "story": "Malaysia's Barisan Nasional coalition withdraws support for prime minister",
+ "sources": [
+  "chinadailyasia.com: https://www.chinadailyasia.com/article/644541",
+  "aninews.in: https://www.aninews.in/news/world/asia/malaysias-barisan-nasional-party-withdraws-support-for-anwar-govt-cabinet-representatives-to-resign20261221100623/",
+  "bdnews24.com: https://bdnews24.com/world/south-east-asia/cgkytl4fcj",
+  "kvue.com: https://www.kvue.com/article/syndication/associatedpress/key-partner-in-malaysia-anwars-government-pulls-support-ministers-to-resign-in-major-blow/616-478e5039-e772-4dd9-bc4d-477ea120ee0f",
+  "thehindu.com: https://www.thehindu.com/news/international/key-political-coalition-says-has-withdrawn-support-for-malaysias-unity-government/article71840013.ece"
+ ],
+ "image_queries": [
+  "Perdana Putra Kuala Lumpur",
+  "Anwar Ibrahim"
+ ],
+ "footage_queries": [
+  "Kuala Lumpur Malaysia",
+  "Perdana Putra building",
+  "Malaysian Parliament building",
+  "Kuala Lumpur skyline",
+  "Kuala Lumpur street",
+  "Malaysia government office",
+  "Kuala Lumpur traffic",
+  "Malaysia flag",
+  "Kuala Lumpur downtown",
+  "Malaysia government building"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "Malaysia's Barisan Nasional coalition just pulled its support from Prime Minister Anwar Ibrahim's unity government.",
+   "src": "Associated Press, AFP, Reuters",
+   "vis": {
+    "type": "headline",
+    "kicker": "COALITION SPLIT",
+    "big": "BN Pulls Support | From Anwar Ibrahim",
+    "sub": "Unity government loses key partner",
+    "subAt": "unity",
+    "photo": "img-0.jpg",
+    "see": "Anwar Ibrahim",
+    "credit": "File photo: Chatham House, London, CC BY 2.0"
+   },
+   "say": "Malaysia's bar-E-sohn nah-see-oh-nohl coalition just pulled its support from Prime Minister Anwar ib-ruh-HEEM's unity government."
+  },
+  {
+   "id": "01-number",
+   "text": "All eight ministers and five deputy ministers from the United Malays National Organisation plan to resign from their cabinet posts.",
+   "src": "Associated Press, AFP",
+   "vis": {
+    "type": "number",
+    "title": "Resigning Officials",
+    "items": [
+     {
+      "value": "8",
+      "label": "ministers stepping down",
+      "at": "eight"
+     },
+     {
+      "value": "5",
+      "label": "deputy ministers",
+      "at": "five"
+     }
+    ],
+    "bg": "clip-2.mp4",
+    "credit": "FILE FOOTAGE: Philippine Government - Radio Television Malacañang, 2023, Public domain"
+   }
+  },
+  {
+   "id": "02-number",
+   "text": "Reports say the Malaysian ringgit slid to its lowest level in over a year following the announcement, softening to 4.194 against the US dollar.",
+   "src": "Reuters",
+   "vis": {
+    "type": "number",
+    "title": "Ringgit Exchange Rate",
+    "items": [
+     {
+      "value": "4.194",
+      "label": "rate against US dollar",
+      "at": "4.194"
+     }
+    ],
+    "bg": "clip-0.mp4",
+    "credit": "FILE FOOTAGE: Philippine Government - Radio Television Malacañang, 2023, Public domain"
+   }
+  },
+  {
+   "id": "03-quote",
+   "text": "Barisan Nasional stated they have no longer support the Unity Government and have lost confidence in the Prime Minister.",
+   "src": "AFP",
+   "vis": {
+    "type": "quote",
+    "quote": "no longer support the Unity Government and have lost confidence in the Prime Minister",
+    "who": "Barisan Nasional statement",
+    "at": "support",
+    "bg": "clip-2.mp4",
+    "credit": "FILE FOOTAGE: Philippine Government - Radio Television Malacañang, 2023, Public domain"
+   },
+   "say": "bar-E-sohn nah-see-oh-nohl stated they have no longer support the Unity Government and have lost confidence in the Prime Minister."
+  },
+  {
+   "id": "04-headline",
+   "text": "BN Chairman Ahmad Zahid Hamidi stated that Anwar's recent allegations of a plot to topple the government were an attempt to divert public attention.",
+   "src": "Associated Press, Reuters",
+   "vis": {
+    "type": "headline",
+    "kicker": "PLOT ALLEGATIONS",
+    "big": "Zahid Hamidi Responds | To Topple Claims",
+    "sub": "Dispute over parliament dissolution",
+    "subAt": "dispute",
+    "photo": "clip-0.mp4",
+    "see": "Ahmad Zahid Hamidi",
+    "credit": "FILE FOOTAGE: Philippine Government - Radio Television Malacañang, 2023, Public domain"
+   },
+   "say": "BN Chairman ah-MAHD Zahid hah-mee-di stated that Anwar's recent allegations of a plot to topple the government were an attempt to divert public attention."
+  },
+  {
+   "id": "05-photo",
+   "text": "Officials note Anwar still retains a slim parliamentary majority, while political analyst Bridget Welsh says it will lead to polls.",
+   "src": "Associated Press, AFP, Reuters",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-1.mp4",
+    "caption": "Parliament alignments remain under review",
+    "see": "Kuala Lumpur skyline",
+    "at": "polls",
+    "credit": "FILE FOOTAGE: Philippine Government - Radio Television Malacañang, 2023, Public domain"
+   }
+  },
+  {
+   "id": "06-outro",
+   "text": "How will Malaysia navigate this sudden political shift? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How will Malaysia navigate this sudden political shift?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Chatham House, London, CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Anwar_Ibrahim,_Deputy_Prime_Minister,_Malaysia_(1993-98)_(14452317635)_(cropped).jpg",
+   "title": "Anwar Ibrahim, Deputy Prime Minister, Malaysia (1993-98) (14452317635) (cropped).jpg",
+   "q": "Anwar Ibrahim"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: Media lib at German Wikipedia, CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Kuala_Lumpur_Perdana_Putra.jpg",
+   "title": "Kuala Lumpur Perdana Putra.jpg",
+   "q": "Perdana Putra Kuala Lumpur"
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: Chatham House, London, CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Anwar_Ibrahim,_Deputy_Prime_Minister,_Malaysia_(1993-98)_(14452317635).jpg",
+   "title": "Anwar Ibrahim, Deputy Prime Minister, Malaysia (1993-98) (14452317635).jpg",
+   "q": "Anwar Ibrahim"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: Philippine Government - Radio Television Malacañang, 2023, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Wreath-Laying_at_the_Rizal_Monument_%26_Departure_from_Manila_of_Prime_Minister_Anwar_Ibrahim_of_Malaysia_-_2_March_2023.webm",
+   "title": "Wreath-Laying at the Rizal Monument & Departure from Manila of Prime Minister Anwar Ibrahim of Malaysia - 2 March 2023.webm",
+   "q": "Anwar Ibrahim",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: Philippine Government - Radio Television Malacañang, 2023, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Wreath-Laying_at_the_Rizal_Monument_%26_Departure_from_Manila_of_Prime_Minister_Anwar_Ibrahim_of_Malaysia_-_2_March_2023.webm",
+   "title": "Wreath-Laying at the Rizal Monument & Departure from Manila of Prime Minister Anwar Ibrahim of Malaysia - 2 March 2023.webm",
+   "q": "Anwar Ibrahim",
+   "seg": 1
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "FILE FOOTAGE: Philippine Government - Radio Television Malacañang, 2023, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Wreath-Laying_at_the_Rizal_Monument_%26_Departure_from_Manila_of_Prime_Minister_Anwar_Ibrahim_of_Malaysia_-_2_March_2023.webm",
+   "title": "Wreath-Laying at the Rizal Monument & Departure from Manila of Prime Minister Anwar Ibrahim of Malaysia - 2 March 2023.webm",
+   "q": "Anwar Ibrahim",
+   "seg": 2
+  },
+  {
+   "file": "clip-3.mp4",
+   "credit": "FILE FOOTAGE: Pradana Aumars (talk · contribs), 2016, CC BY-SA 4.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Thunderstorm_Kuala_Lumpur_skyline.webm",
+   "title": "Thunderstorm Kuala Lumpur skyline.webm",
+   "q": "Kuala Lumpur skyline",
+   "seg": 0
+  },
+  {
+   "file": "clip-4.mp4",
+   "credit": "FILE FOOTAGE: Pradana Aumars (talk · contribs), 2016, CC BY-SA 4.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Thunderstorm_Kuala_Lumpur_skyline.webm",
+   "title": "Thunderstorm Kuala Lumpur skyline.webm",
+   "q": "Kuala Lumpur skyline",
+   "seg": 1
+  },
+  {
+   "file": "clip-5.mp4",
+   "credit": "FILE FOOTAGE: Pradana Aumars (talk · contribs), 2016, CC BY-SA 4.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Thunderstorm_Kuala_Lumpur_skyline.webm",
+   "title": "Thunderstorm Kuala Lumpur skyline.webm",
+   "q": "Kuala Lumpur skyline",
+   "seg": 2
+  }
+ ],
+ "ms_voice": "en-US-BrianNeural",
+ "ms_rate": "+12%",
+ "ms_pitch": "+5Hz",
+ "ms_volume": "+8%",
+ "ms_punch": "soft"
+}

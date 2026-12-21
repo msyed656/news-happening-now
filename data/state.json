@@ -1,10 +1,6 @@
 {
  "covered": [
   {
-   "title": "Colombia cuts ties with Cuba and Nicaragua, orders diplomats to leave",
-   "at": "2026-12-15T10:35:22.150Z"
-  },
-  {
    "title": "Teen pleads not guilty to murder of Chinese immigrant in New York",
    "at": "2026-12-15T11:28:24.094Z"
   },
@@ -1330,11 +1326,18 @@
    "kind": "long",
    "flavor": "care",
    "at": "2026-12-21T06:06:09.676Z"
+  },
+  {
+   "title": "Malaysia's Barisan Nasional coalition withdraws support for prime minister",
+   "topic": "",
+   "kind": "short",
+   "flavor": "news",
+   "at": "2026-12-21T06:15:21.137Z"
   }
  ],
- "styleIdx": 2,
- "lastStyle": "editorial",
- "voice": "female",
+ "styleIdx": 0,
+ "lastStyle": "journalism",
+ "voice": "brian",
  "log": [
   {
    "at": "2026-12-11T06:27:48.576Z",
@@ -4003,6 +4006,16 @@
    "voice": "female",
    "youtube": null,
    "upload_error": "/home/runner/work/news-happening-now/news-happening-now/tools/upload.mjs:9:44\n    at ModuleJob.run (node:internal/modules/esm/module_job:561:25)\n    at async node:internal/modules/esm/loader:647:26\n    at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:101:5)\n\nNode.js v24.24.0\n"
+  },
+  {
+   "at": "2026-12-21T06:15:21.137Z",
+   "kind": "short",
+   "flavor": "news",
+   "dir": "stories/2026-12-21/0608-short",
+   "style": "journalism",
+   "voice": "brian",
+   "youtube": "https://youtube.com/shorts/PeDsXIBuIRI",
+   "upload_error": null
   }
  ]
 }
