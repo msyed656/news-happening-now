@@ -1,12 +1,6 @@
 {
  "checks": [
   {
-   "at": "2026-12-15T19:13:33.122Z",
-   "ok": true,
-   "problems": [],
-   "actions": []
-  },
-  {
    "at": "2026-12-15T19:41:53.331Z",
    "ok": false,
    "problems": [
@@ -7902,6 +7896,25 @@
   },
   {
    "at": "2026-12-21T10:02:14.018Z",
+   "ok": false,
+   "problems": [
+    {
+     "what": "Run 50757026727 failed",
+     "detail": "Azure voice failed: check AZURE_SPEECH_KEY / region, or the free monthly limit.",
+     "fix": "human",
+     "log": "make\tUNKNOWN STEP\t2026-12-21T08:44:38.4909379Z Error: pronunciation still wrong for: Snohomish (add a respelling to kit/qa/news-terms.tsv); not uploaded\nmake\tUNKNOWN STEP\t2026-12-21T08:44:38.4971207Z UPLOAD FAILED: \nmake\tUNKNOWN STEP\t2026-12-21T08:44:38.5403334Z ##[error]Process completed with exit code 1.\nmake\tUNKNOWN STEP\t2026-12-21T08:44:39.6379375Z (node:10046) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.\nmake\tUNKNOWN STEP\t2026-12-21T08:44:41.4801904Z ^[[36;1mgit commit -qm \"story: $(cat .last-story 2>/dev/null || echo failed run)\"^[[0m\nmake\tUNKNOWN STEP\t2026-12-21T08:44:41.4802889Z ^[[36;1m# several runs can finish together: retry, and on a clash keep this run's records (never fails the run)^[[0m"
+    },
+    {
+     "what": "Run 50752750341 failed",
+     "detail": "Azure voice failed: check AZURE_SPEECH_KEY / region, or the free monthly limit.",
+     "fix": "human",
+     "log": "make\tUNKNOWN STEP\t2026-12-21T08:14:27.9035299Z Error: pronunciation still wrong for: Malaysia, Nasional, Malaysian (add a respelling to kit/qa/news-terms.tsv); not uploaded\nmake\tUNKNOWN STEP\t2026-12-21T08:14:27.9097414Z UPLOAD FAILED: \nmake\tUNKNOWN STEP\t2026-12-21T08:14:27.9506197Z ##[error]Process completed with exit code 1.\nmake\tUNKNOWN STEP\t2026-12-21T08:14:28.9781367Z (node:8653) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.\nmake\tUNKNOWN STEP\t2026-12-21T08:14:30.9612709Z ^[[36;1mgit commit -qm \"story: $(cat .last-story 2>/dev/null || echo failed run)\"^[[0m\nmake\tUNKNOWN STEP\t2026-12-21T08:14:30.9613205Z ^[[36;1m# several runs can finish together: retry, and on a clash keep this run's records (never fails the run)^[[0m"
+    }
+   ],
+   "actions": []
+  },
+  {
+   "at": "2026-12-21T10:03:58.933Z",
    "ok": false,
    "problems": [
     {
