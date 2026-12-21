@@ -1,0 +1,132 @@
+{
+ "id": "0438-short",
+ "flavor": "news",
+ "format": "short",
+ "style": "collage",
+ "tone": "science",
+ "comp": "studio",
+ "voice": "ms:en-US-BrianNeural",
+ "date": "Dec 21, 2026",
+ "region": "DRC",
+ "title": "Ebola Outbreak Threatens Congolese Megacity With 50% Death Rate #shorts",
+ "story": "A Deadly Virus Nears a Megacity",
+ "sources": [
+  "thetruestory.news: https://thetruestory.news/en/world/story/919847c4-fc0c-11f1-8637-a8a1590471b5",
+  "google.com: https://news.google.com/home/sections/CAQiRENCQVNMUW9JTDIwdk1ETm5aRFVTQW1WdUdnSlZVeUlPQ0FRYUNnb0lMMjB2TURsdWJWOHFDUW9IRWdWWGIzSnNaQ2dBKioIAComCAoiIENCQVNFZ29JTDIwdk1ETm5aRFVTQW1WdUdnSlZVeWdBUAFQAQ?hl=en-US&gl=US&ceid=US%3Aen",
+  "ground.news: https://ground.news/interest/democratic-republic-of-the-congo"
+ ],
+ "image_queries": [
+  "Democratic Republic of the Congo flag",
+  "Kinshasa skyline"
+ ],
+ "footage_queries": [
+  "Congo River",
+  "Kisangani port",
+  "Kinshasa hospital",
+  "Democratic Republic of the Congo road",
+  "DRC health workers",
+  "World Health Organization meeting",
+  "Red Cross volunteers DRC",
+  "Bunia DRC",
+  "Beni DRC",
+  "Congo highway"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "An Ebola epidemic is marching westward across the DRC and has now reached the major port of Kisangani.",
+   "src": "The New York Times",
+   "vis": {
+    "type": "headline",
+    "kicker": "EBOLA THREAT",
+    "big": "Virus Reaches | Kisangani",
+    "sub": "Marching westward across the DRC",
+    "subAt": "westward",
+    "photo": "img-0.jpg",
+    "see": "Congo River Kisangani",
+    "credit": "File photo: CDC Global, CC BY 2.0"
+   }
+  },
+  {
+   "id": "01-number",
+   "text": "The death rate has hit 50 percent, and the World Health Organization calls it the fastest-growing outbreak on record.",
+   "src": "Global News",
+   "vis": {
+    "type": "number",
+    "title": "Death Rate",
+    "items": [
+     {
+      "value": "50%",
+      "label": "DRC outbreak death rate",
+      "at": "percent"
+     }
+    ]
+   }
+  },
+  {
+   "id": "02-photo",
+   "text": "Global News and The Manila Times report that ongoing conflict, violence, and attacks on healthcare facilities are severely hampering the response.",
+   "src": "Global News, The Manila Times",
+   "vis": {
+    "type": "photo",
+    "photo": "img-0.jpg",
+    "caption": "Healthcare workers face severe insecurity",
+    "at": "healthcare",
+    "see": "Democratic Republic of the Congo health workers",
+    "credit": "File photo: CDC Global, CC BY 2.0"
+   }
+  },
+  {
+   "id": "03-quote",
+   "text": "Congo's Health Minister Samuel Roger Kamba warns that protecting Kinshasa means protecting not only the people of Kinshasa, the Congolese or Africans, but the entire world.",
+   "src": "The New York Times",
+   "vis": {
+    "type": "quote",
+    "quote": "Protecting Kinshasa means protecting not only the people of Kinshasa, the Congolese or Africans, but the entire world",
+    "who": "Samuel Roger Kamba, Health Minister",
+    "at": "protecting"
+   }
+  },
+  {
+   "id": "04-number",
+   "text": "Authorities have established a river checkpoint and built a 10 bed treatment center in Kinshasa.",
+   "src": "The New York Times",
+   "vis": {
+    "type": "number",
+    "title": "Treatment Center",
+    "items": [
+     {
+      "value": "10",
+      "label": "bed capacity",
+      "at": "bed"
+     }
+    ]
+   }
+  },
+  {
+   "id": "05-outro",
+   "text": "How do we stop regional conflict from derailing critical health responses? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How do we stop regional conflict from derailing critical health responses?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: CDC Global, CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Democratic_Republic_of_Congo_Training_Healthcare_Workers_(36813869690).jpg",
+   "title": "Democratic Republic of Congo Training Healthcare Workers (36813869690).jpg",
+   "q": "Democratic Republic of the Congo health workers"
+  }
+ ],
+ "clips": [],
+ "ms_voice": "en-US-BrianNeural",
+ "ms_rate": "+12%",
+ "ms_pitch": "+5Hz",
+ "ms_volume": "+8%",
+ "ms_punch": "soft"
+}
