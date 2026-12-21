@@ -1,0 +1,289 @@
+{
+ "id": "1738-short",
+ "flavor": "care",
+ "format": "short",
+ "style": "journalism",
+ "tone": "conflict",
+ "comp": "studio",
+ "voice": "af_heart",
+ "date": "Dec 21, 2026",
+ "region": "Israel",
+ "title": "Israel Increases Yair Golan Security After Protests #shorts",
+ "story": "Israel increases security minister’s protection after violent rightwing protests",
+ "sources": [
+  "theguardian.com: https://www.theguardian.com/world/2026/dec/21/israel-increases-protection-security-minister-yair-golan-violent-rightwing-protests",
+  "timesofisrael.com: https://www.timesofisrael.com/yair-golan-to-receive-highest-level-security-due-to-concrete-threats-of-assassination/",
+  "pbs.org: https://www.pbs.org/newshour/world/israels-prime-minister-condemns-anti-government-protest-that-turned-violent",
+  "middleeasteye.net: https://www.middleeasteye.net/news/israel-approves-national-guard-ben-gvir-far-right-security-minister",
+  "nprillinois.org: https://www.nprillinois.org/2026-12-20/thousands-gather-for-israels-biggest-protest-yet-since-prime-minister-eisenkot-took-office"
+ ],
+ "image_queries": [
+  "Yair Golan",
+  "Benjamin Netanyahu"
+ ],
+ "footage_queries": [
+  "Tel Aviv protest",
+  "Israel police clash",
+  "Yair Golan",
+  "Benjamin Netanyahu",
+  "Israel Knesset",
+  "Tel Aviv street",
+  "Israel police",
+  "Israel flag protest",
+  "Jerusalem street",
+  "Israel government"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "Security for Israel's Public Security Minister Yair Golan was raised to the highest level after security guards discovered a bullet near his home.",
+   "src": "timesofisrael.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "HIGHEST LEVEL",
+    "big": "Bullet Found Near | Minister's Home",
+    "sub": "Threat level raised",
+    "subAt": "level",
+    "photo": "img-1.jpg",
+    "see": "Yair Golan",
+    "credit": "File photo: US Department of State, Public domain"
+   }
+  },
+  {
+   "id": "01-headline",
+   "text": "Reports say protests organized by supporters of former Prime Minister Benjamin Netanyahu led to roads being blocked, fires being set, and clashes with police.",
+   "src": "theguardian.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "WEEKEND RIOTS",
+    "big": "Clashes And Fires | In Israel",
+    "sub": "Protests escalate",
+    "subAt": "protests",
+    "photo": "img-0.jpg",
+    "see": "Benjamin Netanyahu",
+    "credit": "File photo: Avi Ohayon, CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "02-number",
+   "text": "Witnesses and reports confirm that more than 6 dozen police officers and protesters were injured during the weekend unrest in Tel Aviv.",
+   "src": "timesofisrael.com",
+   "vis": {
+    "type": "number",
+    "title": "Reported Injuries",
+    "items": [
+     {
+      "value": "60",
+      "label": "injured police and protesters",
+      "at": "dozen"
+     }
+    ],
+    "bg": "clip-0.mp4",
+    "credit": "FILE FOOTAGE: U.S. Embassy Tel Aviv, 2017, Public domain (US government, DVIDS)"
+   },
+   "say": "Witnesses and reports confirm that more than 6 dozen police officers and protesters were injured during the weekend unrest in Tel uh-veev."
+  },
+  {
+   "id": "03-quote",
+   "text": "Public Security Minister Yair Golan described the unrest as the Netanyahu intifada, stating that Arab citizens, journalists, and police officers are under attack.",
+   "src": "theguardian.com",
+   "vis": {
+    "type": "headline",
+    "big": "Yair Golan, Public Security Minister",
+    "sub": "",
+    "photo": "clip-0.mp4",
+    "see": "Yair Golan",
+    "credit": "FILE FOOTAGE: U.S. Embassy Tel Aviv, 2017, Public domain (US government, DVIDS)"
+   }
+  },
+  {
+   "id": "04-versus",
+   "text": "Prime Minister Gadi Eisenkot condemned the unrest, stating that pushing for street violence to advance a political agenda is very dangerous.",
+   "src": "pbs.org",
+   "vis": {
+    "type": "versus",
+    "left": {
+     "label": "Golan",
+     "value": "Holds Netanyahu responsible"
+    },
+    "right": {
+     "label": "Eisenkot",
+     "value": "Condemns street violence",
+     "at": "Eisenkot"
+    }
+   }
+  },
+  {
+   "id": "05-photo",
+   "text": "Minister Golan has asked Prime Minister Eisenkot to convene an emergency meeting across government branches to address the violence.",
+   "src": "timesofisrael.com",
+   "vis": {
+    "type": "photo",
+    "photo": "img-0.jpg",
+    "caption": "Emergency meeting requested",
+    "at": "meeting",
+    "see": "Israel Knesset",
+    "credit": "File photo: Avi Ohayon, CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "06-outro",
+   "text": "How can political leaders de-escalate street violence? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How can political leaders de-escalate street violence?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Avi Ohayon, CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Benjamin_Netanyahu,_February_2023.jpg",
+   "title": "Benjamin Netanyahu, February 2023.jpg",
+   "q": "Benjamin Netanyahu"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: US Department of State, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Benjamin_Netanyahu_2018.jpg",
+   "title": "Benjamin Netanyahu 2018.jpg",
+   "q": "Benjamin Netanyahu"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: U.S. Embassy Tel Aviv, 2017, Public domain (US government, DVIDS)",
+   "old": true,
+   "rel": true,
+   "page": "https://www.dvidshub.net/video/509622/idf-officers-visit-uss-george-h-w-bush-sea",
+   "title": "IDF Officers Visit USS George H. W. Bush at Sea",
+   "q": "Yair Golan",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: NYC Mayor's Office, 2026, CC BY 4.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:2026-07-21_Benjamin_Netanyahu_is_a_war_criminal._(20260722).webm",
+   "title": "2026-07-21 Benjamin Netanyahu is a war criminal. (20260722).webm",
+   "q": "Benjamin Netanyahu",
+   "seg": 0
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "FILE FOOTAGE: NYC Mayor's Office, 2026, CC BY 4.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:2026-07-21_Benjamin_Netanyahu_is_a_war_criminal._(20260722).webm",
+   "title": "2026-07-21 Benjamin Netanyahu is a war criminal. (20260722).webm",
+   "q": "Benjamin Netanyahu",
+   "seg": 1
+  },
+  {
+   "file": "clip-3.mp4",
+   "credit": "FILE FOOTAGE: NYC Mayor's Office, 2026, CC BY 4.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:2026-07-21_Benjamin_Netanyahu_is_a_war_criminal._(20260722).webm",
+   "title": "2026-07-21 Benjamin Netanyahu is a war criminal. (20260722).webm",
+   "q": "Benjamin Netanyahu",
+   "seg": 2
+  },
+  {
+   "file": "clip-4.mp4",
+   "credit": "FILE FOOTAGE: Israeli News Company, 2016, CC BY-SA 3.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Channel_2_-_Benjamin_Netanyahu.webm",
+   "title": "Channel 2 - Benjamin Netanyahu.webm",
+   "q": "Benjamin Netanyahu",
+   "seg": 0
+  },
+  {
+   "file": "clip-5.mp4",
+   "credit": "FILE FOOTAGE: Israeli News Company, 2016, CC BY-SA 3.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Channel_2_-_Benjamin_Netanyahu.webm",
+   "title": "Channel 2 - Benjamin Netanyahu.webm",
+   "q": "Benjamin Netanyahu",
+   "seg": 1
+  },
+  {
+   "file": "clip-6.mp4",
+   "credit": "FILE FOOTAGE: Israeli News Company, 2016, CC BY-SA 3.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Channel_2_-_Benjamin_Netanyahu.webm",
+   "title": "Channel 2 - Benjamin Netanyahu.webm",
+   "q": "Benjamin Netanyahu",
+   "seg": 2
+  },
+  {
+   "file": "clip-7.mp4",
+   "credit": "FILE FOOTAGE: דוד שי, 2023, CC BY-SA 4.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Israel_Police_Orchestra,_Purim_2023.webm",
+   "title": "Israel Police Orchestra, Purim 2023.webm",
+   "q": "Israel police",
+   "seg": 0
+  },
+  {
+   "file": "clip-8.mp4",
+   "credit": "FILE FOOTAGE: דוד שי, 2023, CC BY-SA 4.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Israel_Police_Orchestra,_Purim_2023.webm",
+   "title": "Israel Police Orchestra, Purim 2023.webm",
+   "q": "Israel police",
+   "seg": 1
+  },
+  {
+   "file": "clip-9.mp4",
+   "credit": "FILE FOOTAGE: דוד שי, 2023, CC BY-SA 4.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Israel_Police_Orchestra,_Purim_2023.webm",
+   "title": "Israel Police Orchestra, Purim 2023.webm",
+   "q": "Israel police",
+   "seg": 2
+  },
+  {
+   "file": "clip-10.mp4",
+   "credit": "FILE FOOTAGE: Zionist Organization of America, 2016, CC BY 3.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Israel_Prime_Minister_Benjamin_Netanyahu.webm",
+   "title": "Israel Prime Minister Benjamin Netanyahu.webm",
+   "q": "Benjamin Netanyahu",
+   "seg": 0
+  },
+  {
+   "file": "clip-11.mp4",
+   "credit": "FILE FOOTAGE: Zionist Organization of America, 2016, CC BY 3.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Israel_Prime_Minister_Benjamin_Netanyahu.webm",
+   "title": "Israel Prime Minister Benjamin Netanyahu.webm",
+   "q": "Benjamin Netanyahu",
+   "seg": 1
+  },
+  {
+   "file": "clip-12.mp4",
+   "credit": "FILE FOOTAGE: Zionist Organization of America, 2016, CC BY 3.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Israel_Prime_Minister_Benjamin_Netanyahu.webm",
+   "title": "Israel Prime Minister Benjamin Netanyahu.webm",
+   "q": "Benjamin Netanyahu",
+   "seg": 2
+  }
+ ],
+ "speed": 1.03
+}
