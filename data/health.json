@@ -1,19 +1,6 @@
 {
  "checks": [
   {
-   "at": "2026-12-16T05:43:42.509Z",
-   "ok": false,
-   "problems": [
-    {
-     "what": "Run 49707246739 failed",
-     "detail": "No story passed the fact check this hour (fewer than 2 independent outlets). Nothing was published, on purpose.",
-     "fix": "retry",
-     "log": "make\tUNKNOWN STEP\t2026-12-16T04:07:57.1098022Z (node:3829) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.\nmake\tUNKNOWN STEP\t2026-12-16T04:08:26.7515256Z if (!cands.length && !process.env.BRIEF) throw new Error('no new trending world story found');\nmake\tUNKNOWN STEP\t2026-12-16T04:08:26.7515912Z Error: no new trending world story found\nmake\tUNKNOWN STEP\t2026-12-16T04:08:26.7562940Z ##[error]Process completed with exit code 1.\nmake\tUNKNOWN STEP\t2026-12-16T04:08:26.9588052Z ^[[36;1mgit commit -qm \"story: $(cat .last-story 2>/dev/null || echo failed run)\"^[[0m\nmake\tUNKNOWN STEP\t2026-12-16T04:08:26.9588683Z ^[[36;1m# several runs can finish together: retry, and on a clash keep this run's records (never fails the run)^[[0m"
-    }
-   ],
-   "actions": []
-  },
-  {
    "at": "2026-12-16T05:53:10.907Z",
    "ok": false,
    "problems": [
@@ -8077,7 +8064,20 @@
    "ok": true,
    "problems": [],
    "actions": []
+  },
+  {
+   "at": "2026-12-21T16:54:29.689Z",
+   "ok": false,
+   "problems": [
+    {
+     "what": "Run 50825020402 failed",
+     "detail": "Azure voice failed: check AZURE_SPEECH_KEY / region, or the free monthly limit.",
+     "fix": "human",
+     "log": "make\tMake the video\t2026-12-21T16:09:46.3818536Z ERROR: [youtube] XRVQMbPGzGI: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies\nmake\tMake the video\t2026-12-21T16:09:47.2283508Z ERROR: [youtube] TLH3gXrPCTU: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies\nmake\tMake the video\t2026-12-21T16:52:52.6126967Z if (spec.pronunciation_hold?.length) throw new Error(`pronunciation still wrong for: ${spec.pronunciation_hold.join(', ')} (add a respelling to kit/qa/news-terms.tsv); not uploaded`);\nmake\tMake the video\t2026-12-21T16:52:52.6128478Z Error: pronunciation still wrong for: Jens-Frederik, Egede, Naalakkersuisut, Maduro (add a respelling to kit/qa/news-terms.tsv); not uploaded\nmake\tMake the video\t2026-12-21T16:52:52.6169812Z UPLOAD FAILED: \nmake\tMake the video\t2026-12-21T16:52:52.7225719Z ##[error]Process completed with exit code 1."
+    }
+   ],
+   "actions": []
   }
  ],
- "status": "healthy"
+ "status": "Run 50825020402 failed"
 }
