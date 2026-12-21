@@ -1,25 +1,6 @@
 {
  "checks": [
   {
-   "at": "2026-12-16T10:13:37.357Z",
-   "ok": false,
-   "problems": [
-    {
-     "what": "Run 49760250753 failed",
-     "detail": "Azure voice failed: check AZURE_SPEECH_KEY / region, or the free monthly limit.",
-     "fix": "human",
-     "log": "make\tMake the video\t2026-12-16T09:38:27.2173236Z ERROR: [youtube] VLNAwMwVAyk: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies\nmake\tMake the video\t2026-12-16T09:38:28.1877528Z ERROR: [youtube] QHJ9t5wgdK0: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies\nmake\tMake the video\t2026-12-16T09:45:54.5179759Z if (spec.pronunciation_hold?.length) throw new Error(`pronunciation still wrong for: ${spec.pronunciation_hold.join(', ')} (add a respelling to kit/qa/news-terms.tsv); not uploaded`);\nmake\tMake the video\t2026-12-16T09:45:54.5182376Z Error: pronunciation still wrong for: currently (add a respelling to kit/qa/news-terms.tsv); not uploaded\nmake\tMake the video\t2026-12-16T09:45:54.5243823Z UPLOAD FAILED: \nmake\tMake the video\t2026-12-16T09:45:54.5645586Z ##[error]Process completed with exit code 1."
-    },
-    {
-     "what": "Run 49745370020 failed",
-     "detail": "Azure voice failed: check AZURE_SPEECH_KEY / region, or the free monthly limit.",
-     "fix": "human",
-     "log": "make\tUNKNOWN STEP\t2026-12-16T08:13:11.0486234Z Error: pronunciation still wrong for: Taiz, al-Asbahi, Arabia (add a respelling to kit/qa/news-terms.tsv); not uploaded\nmake\tUNKNOWN STEP\t2026-12-16T08:13:11.0520076Z UPLOAD FAILED: \nmake\tUNKNOWN STEP\t2026-12-16T08:13:11.0783843Z ##[error]Process completed with exit code 1.\nmake\tUNKNOWN STEP\t2026-12-16T08:13:11.9100218Z (node:4705) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.\nmake\tUNKNOWN STEP\t2026-12-16T08:13:14.4356630Z ^[[36;1mgit commit -qm \"story: $(cat .last-story 2>/dev/null || echo failed run)\"^[[0m\nmake\tUNKNOWN STEP\t2026-12-16T08:13:14.4357312Z ^[[36;1m# several runs can finish together: retry, and on a clash keep this run's records (never fails the run)^[[0m"
-    }
-   ],
-   "actions": []
-  },
-  {
    "at": "2026-12-16T10:31:58.042Z",
    "ok": false,
    "problems": [
@@ -7972,7 +7953,26 @@
     }
    ],
    "actions": []
+  },
+  {
+   "at": "2026-12-21T20:43:08.059Z",
+   "ok": false,
+   "problems": [
+    {
+     "what": "Run 50887879458 failed",
+     "detail": "Render crashed (browser/memory).",
+     "fix": "retry",
+     "log": "make\tMake the video\t2026-12-21T20:42:08.2653139Z if (spec.pronunciation_hold?.length) throw new Error(`pronunciation still wrong for: ${spec.pronunciation_hold.join(', ')} (add a respelling to kit/qa/news-terms.tsv); not uploaded`);\nmake\tMake the video\t2026-12-21T20:42:08.2654611Z Error: pronunciation still wrong for: Birgir (add a respelling to kit/qa/news-terms.tsv); not uploaded\nmake\tMake the video\t2026-12-21T20:42:08.2716166Z UPLOAD FAILED: \nmake\tMake the video\t2026-12-21T20:42:08.3063180Z ##[error]Process completed with exit code 1."
+    },
+    {
+     "what": "Run 50882345801 failed",
+     "detail": "Azure voice failed: check AZURE_SPEECH_KEY / region, or the free monthly limit.",
+     "fix": "human",
+     "log": "make\tMake the video\t2026-12-21T20:14:24.7966784Z if (spec.pronunciation_hold?.length) throw new Error(`pronunciation still wrong for: ${spec.pronunciation_hold.join(', ')} (add a respelling to kit/qa/news-terms.tsv); not uploaded`);\nmake\tMake the video\t2026-12-21T20:14:24.7968651Z Error: pronunciation still wrong for: Yair (add a respelling to kit/qa/news-terms.tsv); not uploaded\nmake\tMake the video\t2026-12-21T20:14:24.8027232Z UPLOAD FAILED: \nmake\tMake the video\t2026-12-21T20:14:24.8405713Z ##[error]Process completed with exit code 1."
+    }
+   ],
+   "actions": []
   }
  ],
- "status": "Run 50882345801 failed"
+ "status": "Run 50887879458 failed; Run 50882345801 failed"
 }
