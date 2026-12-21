@@ -1,12 +1,6 @@
 {
  "checks": [
   {
-   "at": "2026-12-14T15:18:23.180Z",
-   "ok": true,
-   "problems": [],
-   "actions": []
-  },
-  {
    "at": "2026-12-14T16:12:21.128Z",
    "ok": true,
    "problems": [],
@@ -7756,7 +7750,26 @@
     }
    ],
    "actions": []
+  },
+  {
+   "at": "2026-12-21T00:07:21.009Z",
+   "ok": false,
+   "problems": [
+    {
+     "what": "Run 50690070111 failed",
+     "detail": "The script did not pass the format gate.",
+     "fix": "retry",
+     "log": "make\tMake the video\t2026-12-21T00:05:42.7118196Z if (long ? spoken < 1100 : spoken < 80 || spoken > 160) throw new Error(`bad length ${spoken} words`);\nmake\tMake the video\t2026-12-21T00:05:42.7119920Z Error: bad length 1084 words\nmake\tMake the video\t2026-12-21T00:05:42.7174589Z ##[error]Process completed with exit code 1."
+    },
+    {
+     "what": "Run 50686846784 failed",
+     "detail": "Azure voice failed: check AZURE_SPEECH_KEY / region, or the free monthly limit.",
+     "fix": "human",
+     "log": "make\tUNKNOWN STEP\t2026-12-20T22:42:43.0127490Z Error: pronunciation still wrong for: Yair (add a respelling to kit/qa/news-terms.tsv); not uploaded\nmake\tUNKNOWN STEP\t2026-12-20T22:42:43.0175407Z UPLOAD FAILED: \nmake\tUNKNOWN STEP\t2026-12-20T22:42:43.0596983Z ##[error]Process completed with exit code 1.\nmake\tUNKNOWN STEP\t2026-12-20T22:42:44.1030110Z (node:7681) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.\nmake\tUNKNOWN STEP\t2026-12-20T22:42:45.5687663Z ^[[36;1mgit commit -qm \"story: $(cat .last-story 2>/dev/null || echo failed run)\"^[[0m\nmake\tUNKNOWN STEP\t2026-12-20T22:42:45.5688696Z ^[[36;1m# several runs can finish together: retry, and on a clash keep this run's records (never fails the run)^[[0m"
+    }
+   ],
+   "actions": []
   }
  ],
- "status": "Run 50686846784 failed"
+ "status": "Run 50690070111 failed; Run 50686846784 failed"
 }
