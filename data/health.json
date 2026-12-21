@@ -1,12 +1,6 @@
 {
  "checks": [
   {
-   "at": "2026-12-14T18:14:26.804Z",
-   "ok": true,
-   "problems": [],
-   "actions": []
-  },
-  {
    "at": "2026-12-14T19:15:31.997Z",
    "ok": true,
    "problems": [],
@@ -7795,7 +7789,26 @@
     }
    ],
    "actions": []
+  },
+  {
+   "at": "2026-12-21T01:14:36.799Z",
+   "ok": false,
+   "problems": [
+    {
+     "what": "Run 50698687593 failed",
+     "detail": "The script did not pass the format gate.",
+     "fix": "retry",
+     "log": "make\tMake the video\t2026-12-21T00:39:48.4550819Z dvids search failed for \"Herzliya Israel\": Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON\nmake\tMake the video\t2026-12-21T00:39:49.6662128Z dvids search failed for \"Gadi Eisenkot\": Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON\nmake\tMake the video\t2026-12-21T00:45:36.0019211Z if (spec.pronunciation_hold?.length) throw new Error(`pronunciation still wrong for: ${spec.pronunciation_hold.join(', ')} (add a respelling to kit/qa/news-terms.tsv); not uploaded`);\nmake\tMake the video\t2026-12-21T00:45:36.0020892Z Error: pronunciation still wrong for: Yair (add a respelling to kit/qa/news-terms.tsv); not uploaded\nmake\tMake the video\t2026-12-21T00:45:36.0087241Z UPLOAD FAILED: \nmake\tMake the video\t2026-12-21T00:45:36.0514697Z ##[error]Process completed with exit code 1."
+    },
+    {
+     "what": "Run 50690070111 failed",
+     "detail": "The script did not pass the format gate.",
+     "fix": "retry",
+     "log": "9] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.\nmake\tUNKNOWN STEP\t2026-12-21T00:05:42.7118200Z if (long ? spoken < 1100 : spoken < 80 || spoken > 160) throw new Error(`bad length ${spoken} words`);\nmake\tUNKNOWN STEP\t2026-12-21T00:05:42.7119953Z Error: bad length 1084 words\nmake\tUNKNOWN STEP\t2026-12-21T00:05:42.7174610Z ##[error]Process completed with exit code 1.\nmake\tUNKNOWN STEP\t2026-12-21T00:05:43.0819741Z ^[[36;1mgit commit -qm \"story: $(cat .last-story 2>/dev/null || echo failed run)\"^[[0m\nmake\tUNKNOWN STEP\t2026-12-21T00:05:43.0820210Z ^[[36;1m# several runs can finish together: retry, and on a clash keep this run's records (never fails the run)^[[0m"
+    }
+   ],
+   "actions": []
   }
  ],
- "status": "Run 50690070111 failed; Run 50686846784 failed"
+ "status": "Run 50698687593 failed; Run 50690070111 failed"
 }
