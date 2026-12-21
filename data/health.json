@@ -1,6 +1,12 @@
 {
  "checks": [
   {
+   "at": "2026-12-14T21:12:04.874Z",
+   "ok": true,
+   "problems": [],
+   "actions": []
+  },
+  {
    "at": "2026-12-14T22:12:30.652Z",
    "ok": true,
    "problems": [],
@@ -7824,20 +7830,7 @@
    "actions": []
   },
   {
-   "at": "2026-12-21T02:17:13.193Z",
-   "ok": false,
-   "problems": [
-    {
-     "what": "Run 50698687593 failed",
-     "detail": "The script did not pass the format gate.",
-     "fix": "retry",
-     "log": "make\tUNKNOWN STEP\t2026-12-21T00:45:36.0020897Z Error: pronunciation still wrong for: Yair (add a respelling to kit/qa/news-terms.tsv); not uploaded\nmake\tUNKNOWN STEP\t2026-12-21T00:45:36.0087278Z UPLOAD FAILED: \nmake\tUNKNOWN STEP\t2026-12-21T00:45:36.0514722Z ##[error]Process completed with exit code 1.\nmake\tUNKNOWN STEP\t2026-12-21T00:45:37.0737242Z (node:9635) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.\nmake\tUNKNOWN STEP\t2026-12-21T00:45:39.2944940Z ^[[36;1mgit commit -qm \"story: $(cat .last-story 2>/dev/null || echo failed run)\"^[[0m\nmake\tUNKNOWN STEP\t2026-12-21T00:45:39.2945446Z ^[[36;1m# several runs can finish together: retry, and on a clash keep this run's records (never fails the run)^[[0m"
-    }
-   ],
-   "actions": []
-  },
-  {
-   "at": "2026-12-21T02:18:19.896Z",
+   "at": "2026-12-21T02:29:41.296Z",
    "ok": false,
    "problems": [
     {
