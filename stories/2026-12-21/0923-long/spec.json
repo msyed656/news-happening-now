@@ -1,0 +1,905 @@
+{
+ "id": "0923-long",
+ "flavor": "care",
+ "format": "long",
+ "style": "poster",
+ "tone": "serious",
+ "comp": "studio",
+ "voice": "ms:en-US-BrianNeural",
+ "date": "Dec 21, 2026",
+ "region": "Seattle, Washington",
+ "title": "Sea-Tac Tarmac Gridlock: Hundreds Stranded In Seattle Snowstorm",
+ "story": "Hundreds stranded on Sea-Tac tarmac as snowstorm catches WA off guard",
+ "sources": [
+  "nezt.com: https://www.nezt.com/journal/snow-stops-flights-at-seattle-tacoma-airport-about-474-cancelled-sunday-more-on-monday",
+  "king5.com: https://www.king5.com/article/news/local/trapped-for-6-hours-and-running-out-of-water-passengers-stranded-at-sea/281-93e31c68-53c0-470f-aadc-6fe4f679a8c6",
+  "kiro7.com: https://www.kiro7.com/news/local/hundreds-passengers-stuck-sea-tac-tarmac-hours-amid-snowstorm-ground-stop/OU35R7BYSNHOFACWPVKR7OTGMA/",
+  "thecontrail.org: https://www.thecontrail.org/seattle-airport-faa-ground-stop-snow-ice-dec-2026/",
+  "nacionale.com: https://www.nacionale.com/en/articles/why-were-sea-tac-passengers-stuck-on-tarmac-hours-snow-alaska-apology-3-hour-rule",
+  "mynorthwest.com: https://mynorthwest.com/chokepoints/faa-issues-ground-stop/4314438",
+  "portseattle.org: https://www.portseattle.org/page/tarmac-delay-plan",
+  "faa.gov: https://www.fly.faa.gov/fly/flyfaa/flyfaaindex?ARPT=SEA&p=1"
+ ],
+ "image_queries": [
+  "Seattle-Tacoma International Airport winter",
+  "Alaska Airlines aircraft snow",
+  "Sea-Tac airport tarmac winter",
+  "Seattle snowstorm 2026"
+ ],
+ "footage_queries": [
+  "Seattle-Tacoma International Airport plane",
+  "Seattle snowstorm airport",
+  "Alaska Airlines airplane snow",
+  "Sea-Tac tarmac plane",
+  "Seattle airport terminal interior",
+  "FAA air traffic control center",
+  "Seattle snowplow runway",
+  "Seattle City Light power outage",
+  "Puget Sound Energy crew",
+  "Stevens Pass snowstorm",
+  "Seattle snow accumulation",
+  "Alaska Airlines gate terminal",
+  "Sea-Tac baggage claim concourse",
+  "Seattle weather forecast screen",
+  "Seattle airport departure board",
+  "Sea-Tac airport exterior snow",
+  "De-icing truck airplane",
+  "Alaska Airlines tarmac aircraft",
+  "Seattle Metro highway snow",
+  "Sea-Tac control tower"
+ ],
+ "scenes": [
+  {
+   "id": "00-photo",
+   "text": "Hundreds of holiday travelers sat stranded inside idling planes on the tarmac at Seattle-Tacoma International Airport for up to six hours while looking at their destination gates through airplane windows. A sudden winter storm caught Western Washington off guard on Sunday, December 20, 2026.",
+   "src": "Seattle Times",
+   "vis": {
+    "type": "photo",
+    "photo": "img-0.jpg",
+    "see": "Seattle-Tacoma International Airport",
+    "caption": "Stranded aircraft at Sea-Tac",
+    "at": "Airport",
+    "credit": "File photo: 4300streetcar, CC BY 4.0"
+   }
+  },
+  {
+   "id": "01-headline",
+   "text": "Outlets reported that the National Weather Service in Seattle did not issue winter weather advisories until snow was already accumulating on the ground. The unexpected snowfall struck right during the heavy Christmas holiday travel rush.",
+   "src": "Seattle Times",
+   "vis": {
+    "type": "headline",
+    "kicker": "WEATHER SURPRISE",
+    "big": "Snowstorm Catches | Region Off Guard",
+    "sub": "Advisories issued after snow accumulated",
+    "subAt": "snow",
+    "photo": "img-0.jpg",
+    "see": "Seattle snowstorm",
+    "credit": "File photo: 4300streetcar, CC BY 4.0"
+   }
+  },
+  {
+   "id": "02-headline",
+   "text": "The Federal Aviation Administration issued an official ground stop for all arrivals at Sea-Tac starting at 1:38 p.m. PST on Sunday. Federal regulators extended the ground stop through the afternoon and evening as visibility dropped to one quarter of a mile.",
+   "src": "FAA",
+   "vis": {
+    "type": "headline",
+    "kicker": "FAA GROUND STOP",
+    "big": "Arrivals Halted | At Sea-Tac",
+    "sub": "Ground stop issued Sunday afternoon",
+    "subAt": "ground",
+    "photo": "img-1.jpg",
+    "see": "Federal Aviation Administration",
+    "credit": "File photo: Photo (c)2007 Derek Ramsey (Ram-Man), CC BY-SA 2.5"
+   }
+  },
+  {
+   "id": "03-number",
+   "text": "By 3:53 p.m. PST on Sunday, airport sensors recorded three inches of heavy snow accumulating on the ground at Sea-Tac. Nearby mountain passes saw much higher totals, including 23 inches of snow in 24 hours at Stevens Pass.",
+   "src": "FAA",
+   "vis": {
+    "type": "number",
+    "title": "Snowfall Accumulation",
+    "items": [
+     {
+      "value": "3 inches",
+      "label": "Snow depth at Sea-Tac",
+      "at": "inches"
+     },
+     {
+      "value": "23 inches",
+      "label": "24-hr snow at Stevens Pass",
+      "at": "Stevens"
+     }
+    ],
+    "photo": "img-1.jpg",
+    "see": "Stevens Pass",
+    "credit": "File photo: Photo (c)2007 Derek Ramsey (Ram-Man), CC BY-SA 2.5"
+   }
+  },
+  {
+   "id": "04-list",
+   "text": "Inside the aircraft, passengers faced dwindling food and water supplies with minimal food service while sitting on taxiways. Many travelers reported receiving mixed messages about when they would be able to deboard.",
+   "src": "KING 5",
+   "vis": {
+    "type": "list",
+    "title": "Passenger Conditions",
+    "items": [
+     {
+      "label": "Dwindling food and water",
+      "at": "supplies"
+     },
+     {
+      "label": "Minimal food service",
+      "at": "service"
+     },
+     {
+      "label": "Mixed deboarding messages",
+      "at": "deboard"
+     }
+    ],
+    "photo": "img-2.jpg",
+    "see": "Seattle-Tacoma International Airport",
+    "credit": "File photo: 4300streetcar, CC BY 4.0"
+   }
+  },
+  {
+   "id": "05-number",
+   "text": "The heavy wet snow and strong winds also knocked out power across the region. Local utilities reported between 26,000 and 75,000 customers lost power, with broader regional estimates crossing 420,000 customers.",
+   "src": "KIRO 7",
+   "vis": {
+    "type": "number",
+    "title": "Power Outages",
+    "items": [
+     {
+      "value": "75,000",
+      "label": "Local customers without power",
+      "at": "customers"
+     },
+     {
+      "value": "420,000",
+      "label": "Broader regional estimate",
+      "at": "420,000"
+     }
+    ],
+    "photo": "img-3.jpg",
+    "see": "Puget Sound Energy",
+    "credit": "File photo: Carl T. Bergstrom, CC BY 2.0"
+   }
+  },
+  {
+   "id": "06-photo",
+   "text": "Hundreds of passengers on multiple flights were caught in the gridlock, including Alaska Airlines flights coming from Las Vegas and Idaho Falls. Named travelers in news reports shared their experiences after sitting on the tarmac for hours.",
+   "src": "KING 5",
+   "vis": {
+    "type": "photo",
+    "photo": "img-2.jpg",
+    "see": "Alaska Airlines",
+    "caption": "Alaska Airlines aircraft gridlock",
+    "at": "Airlines",
+    "credit": "File photo: 4300streetcar, CC BY 4.0"
+   }
+  },
+  {
+   "id": "07-photo",
+   "text": "Passenger Travis Gibbs was traveling on an Alaska Airlines flight from Las Vegas when his plane was held on the tarmac. He praised the flight crew but criticized the overall airport response.",
+   "src": "KING 5",
+   "vis": {
+    "type": "photo",
+    "photo": "img-3.jpg",
+    "see": "Alaska Airlines",
+    "caption": "Passenger account on Las Vegas flight",
+    "at": "Gibbs",
+    "credit": "File photo: Carl T. Bergstrom, CC BY 2.0"
+   }
+  },
+  {
+   "id": "08-quote",
+   "text": "Travis Gibbs said, \"The plane crew has been delightful. They're doing what they can... It's just a failure on all levels.\"",
+   "src": "KING 5",
+   "vis": {
+    "type": "quote",
+    "quote": "The plane crew has been delightful. They're doing what they can... It's just a failure on all levels.",
+    "who": "Travis Gibbs, Passenger",
+    "at": "delightful",
+    "photo": "img-4.jpg",
+    "see": "Travis Gibbs",
+    "credit": "File photo: Walter Siegmund (talk), CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "09-photo",
+   "text": "Passenger Aimee Lykins was traveling from Idaho Falls when her flight landed at Sea-Tac and remained stuck on the tarmac. She described the growing frustration among travelers on board.",
+   "src": "KING 5",
+   "vis": {
+    "type": "photo",
+    "photo": "img-4.jpg",
+    "see": "Seattle-Tacoma International Airport",
+    "caption": "Passenger account on Idaho Falls flight",
+    "at": "Lykins",
+    "credit": "File photo: Walter Siegmund (talk), CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "10-quote",
+   "text": "Aimee Lykins told reporters, \"I think we are all feeling a little stuck, frustrated, hungry and dehydrated.\"",
+   "src": "KING 5",
+   "vis": {
+    "type": "quote",
+    "quote": "I think we are all feeling a little stuck, frustrated, hungry and dehydrated.",
+    "who": "Aimee Lykins, Passenger",
+    "at": "dehydrated",
+    "photo": "img-5.jpg",
+    "see": "Aimee Lykins",
+    "credit": "File photo: Walter Siegmund (talk), CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "11-photo",
+   "text": "Passenger Steven Baruch arrived on a flight from Las Vegas and watched terminal gates from his seat. He questioned why ground crews could not bring mobile stairs to let passengers walk to the terminal.",
+   "src": "KING 5",
+   "vis": {
+    "type": "photo",
+    "photo": "img-5.jpg",
+    "see": "Seattle-Tacoma International Airport",
+    "caption": "Arriving passenger near gates",
+    "at": "Baruch",
+    "credit": "File photo: Walter Siegmund (talk), CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "12-quote",
+   "text": "Steven Baruch said, \"Several people, including myself, have asked if they could just bring stairs so we can walk 100 feet to the [gate]...\"",
+   "src": "KING 5",
+   "vis": {
+    "type": "quote",
+    "quote": "Several people, including myself, have asked if they could just bring stairs...",
+    "who": "Steven Baruch, Passenger",
+    "at": "stairs",
+    "photo": "img-6.jpg",
+    "see": "Steven Baruch",
+    "credit": "File photo: DestinationFearFan, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "13-headline",
+   "text": "What do you think about how airlines and airport authorities handle tarmac delays during winter weather? Tell us in the comments.",
+   "src": "KING 5",
+   "vis": {
+    "type": "headline",
+    "kicker": "AUDIENCE QUESTION",
+    "big": "How Should Airports | Handle Delays?",
+    "sub": "Share your views in the comments below",
+    "subAt": "comments",
+    "photo": "img-0.jpg",
+    "see": "Seattle-Tacoma International Airport",
+    "credit": "File photo: 4300streetcar, CC BY 4.0"
+   }
+  },
+  {
+   "id": "14-number",
+   "text": "The flight disruptions caused massive schedule collapses across the country. The Seattle Times reported an estimated 474 cancellations and 244 delays at Sea-Tac on Sunday based on FlightAware data.",
+   "src": "Seattle Times",
+   "vis": {
+    "type": "number",
+    "title": "Sunday Disruptions",
+    "items": [
+     {
+      "value": "474",
+      "label": "Sunday Cancellations",
+      "at": "474"
+     },
+     {
+      "value": "244",
+      "label": "Sunday Delays",
+      "at": "244"
+     }
+    ],
+    "photo": "img-0.jpg",
+    "see": "Seattle-Tacoma International Airport",
+    "credit": "File photo: 4300streetcar, CC BY 4.0"
+   }
+  },
+  {
+   "id": "15-number",
+   "text": "Other local news outlets reported varying tallies as the storm progressed. Tracking figures from KOMO News cited between 375 and 538 cancellations during peak evening tallies, while other regional trackers cited 141 to 168 cancellations specifically for Sunday.",
+   "src": "KOMO News",
+   "vis": {
+    "type": "number",
+    "title": "Peak Cancellation Estimates",
+    "items": [
+     {
+      "value": "538",
+      "label": "Peak evening cancellations",
+      "at": "538"
+     },
+     {
+      "value": "168",
+      "label": "Regional Sunday tracker",
+      "at": "168"
+     }
+    ],
+    "photo": "img-0.jpg",
+    "see": "Seattle-Tacoma International Airport",
+    "credit": "File photo: 4300streetcar, CC BY 4.0"
+   }
+  },
+  {
+   "id": "16-headline",
+   "text": "The disruption extended well past Sunday night. The Seattle Times reported that airlines pre-canceled more than 390 flights for Monday, December 21, as operations remained severely degraded.",
+   "src": "Seattle Times",
+   "vis": {
+    "type": "headline",
+    "kicker": "MONDAY CANCELLATIONS",
+    "big": "Over 390 Flights | Pre-Canceled",
+    "sub": "Disruptions extended into Monday",
+    "subAt": "pre-canceled",
+    "photo": "img-0.jpg",
+    "see": "Seattle-Tacoma International Airport",
+    "credit": "File photo: 4300streetcar, CC BY 4.0"
+   }
+  },
+  {
+   "id": "17-photo",
+   "text": "The crisis began unfolding on Sunday, December 20, when an unexpected snowstorm hit the Seattle metro region right as holiday travel peaked. NWS forecasters issued advisories only after snow began accumulating.",
+   "src": "Seattle Times",
+   "vis": {
+    "type": "photo",
+    "photo": "img-0.jpg",
+    "see": "Seattle-Tacoma International Airport",
+    "caption": "Timeline of Sunday snowstorm",
+    "at": "snowstorm",
+    "credit": "File photo: 4300streetcar, CC BY 4.0"
+   }
+  },
+  {
+   "id": "18-list",
+   "text": "At 1:38 p.m. PST on Sunday, the FAA issued its ground stop for arriving flights at Sea-Tac. Planes already in the air landed but quickly filled up available taxiway space and gate areas.",
+   "src": "FAA",
+   "vis": {
+    "type": "list",
+    "title": "Sunday Timeline",
+    "items": [
+     {
+      "label": "1:38 PM: FAA ground stop",
+      "at": "ground"
+     },
+     {
+      "label": "Afternoon: Gate spaces fill",
+      "at": "gate"
+     }
+    ],
+    "photo": "img-7.jpg",
+    "see": "Federal Aviation Administration",
+    "credit": "File photo: Sea Cow, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "19-headline",
+   "text": "As afternoon turned to evening, planes sat idling on the tarmac for over six hours. Severe de-icing and snow removal operational issues prevented planes from reaching open gates or departing.",
+   "src": "Seattle Times",
+   "vis": {
+    "type": "headline",
+    "kicker": "TARMAC GRIDLOCK",
+    "big": "Idling Planes | Trapped Six Hours",
+    "sub": "De-icing and snow clearance bottlenecks",
+    "subAt": "tarmac",
+    "photo": "img-0.jpg",
+    "see": "Seattle-Tacoma International Airport",
+    "credit": "File photo: 4300streetcar, CC BY 4.0"
+   }
+  },
+  {
+   "id": "20-photo",
+   "text": "Tarmac delays extended late into Sunday night across multiple airlines. Thousands of passengers faced lingering delays inside airplanes and throughout terminal concourses.",
+   "src": "Seattle Times",
+   "vis": {
+    "type": "photo",
+    "photo": "img-0.jpg",
+    "see": "Seattle-Tacoma International Airport",
+    "caption": "Late night delays at Sea-Tac",
+    "at": "concourses",
+    "credit": "File photo: 4300streetcar, CC BY 4.0"
+   }
+  },
+  {
+   "id": "21-headline",
+   "text": "Alaska Airlines released an official statement on December 20 explaining the cause of the widespread grounding and flight cancellations.",
+   "src": "Alaska Airlines",
+   "vis": {
+    "type": "headline",
+    "kicker": "AIRLINE STATEMENT",
+    "big": "Alaska Airlines | Cites Snow Capacity",
+    "sub": "Statement issued Dec. 20, 2026",
+    "subAt": "statement",
+    "photo": "img-8.jpg",
+    "see": "Alaska Airlines",
+    "credit": "File photo: Sea Cow, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "22-quote",
+   "text": "Alaska Airlines stated, \"Winter weather and limited snow-removal capacity by the Port of Seattle have led to a ground stop at Seattle-Tacoma International Airport (SEA) on Dec. 20.\"",
+   "src": "Alaska Airlines",
+   "vis": {
+    "type": "quote",
+    "quote": "Winter weather and limited snow-removal capacity by the Port of Seattle have led to a ground stop...",
+    "who": "Alaska Airlines Statement",
+    "at": "capacity",
+    "photo": "img-9.jpg",
+    "see": "Alaska Airlines",
+    "credit": "File photo: NTSBgov, Public domain"
+   }
+  },
+  {
+   "id": "23-list",
+   "text": "Alaska Airlines later stated that they were \"deeply sorry to every guest who was held on the tarmac.\" The airline outlined plans to restore normal operations safely, contact impacted guests directly, and issue travel waivers.",
+   "src": "Alaska Airlines",
+   "vis": {
+    "type": "list",
+    "title": "Alaska Airlines Response Plan",
+    "items": [
+     {
+      "label": "Restore safe operations",
+      "at": "safely"
+     },
+     {
+      "label": "Contact impacted guests",
+      "at": "impacted"
+     },
+     {
+      "label": "Issue travel waivers",
+      "at": "waivers"
+     }
+    ],
+    "photo": "img-6.jpg",
+    "see": "Alaska Airlines",
+    "credit": "File photo: DestinationFearFan, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "24-headline",
+   "text": "The Port of Seattle, which operates Sea-Tac, offered its operational perspective on the storm response. Airport spokesperson Perry Cooper stated on December 20 that snowplows were actively working to clear the runways.",
+   "src": "MyNorthwest",
+   "vis": {
+    "type": "headline",
+    "kicker": "PORT OF SEATTLE",
+    "big": "Plows Working | To Clear Runways",
+    "sub": "Port spokesperson Perry Cooper",
+    "subAt": "snowplows",
+    "photo": "img-10.jpg",
+    "see": "Port of Seattle",
+    "credit": "File photo: Mertbiol, CC0"
+   }
+  },
+  {
+   "id": "25-photo",
+   "text": "Perry Cooper encouraged travelers to plan ahead due to ongoing runway conditions and roadway slush around the airport complex.",
+   "src": "KIRO 7",
+   "vis": {
+    "type": "photo",
+    "photo": "img-7.jpg",
+    "see": "Port of Seattle",
+    "caption": "Airport guidance for travelers",
+    "at": "Cooper",
+    "credit": "File photo: Sea Cow, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "26-list",
+   "text": "Under Sea-Tac's official Tarmac Delay Contingency Plan, the airport mandates directing common-use or tenant air carriers to make gates available to deplane aircraft to the maximum extent practicable. The policy also directs overflow aircraft to off-gate parking positions such as Cargo 5 and Cargo 7.",
+   "src": "Port of Seattle",
+   "vis": {
+    "type": "list",
+    "title": "Airport Contingency Rules",
+    "items": [
+     {
+      "label": "Make gates available",
+      "at": "gates"
+     },
+     {
+      "label": "Maximum extent practicable",
+      "at": "practicable"
+     },
+     {
+      "label": "Direct overflow to Cargo 5 & 7",
+      "at": "Cargo"
+     }
+    ],
+    "photo": "img-8.jpg",
+    "see": "Port of Seattle",
+    "credit": "File photo: Sea Cow, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "27-photo",
+   "text": "The Federal Aviation Administration managed air traffic programs from its Command Center. Federal regulators halted certain departing flights bound for Sea-Tac and updated extensions with a medium probability designation throughout the storm.",
+   "src": "FAA",
+   "vis": {
+    "type": "photo",
+    "photo": "img-9.jpg",
+    "see": "Federal Aviation Administration",
+    "caption": "FAA Air Traffic Control Center",
+    "at": "Command",
+    "credit": "File photo: NTSBgov, Public domain"
+   }
+  },
+  {
+   "id": "28-versus",
+   "text": "Key aspects of the operational breakdown remain disputed between travelers, airlines, and airport management. Passenger Melissa Dougherty reported that pilots announced Port of Seattle authorities refused requests to move parked planes off gates to let delayed arrivals unload.",
+   "src": "Contrail News",
+   "vis": {
+    "type": "versus",
+    "left": {
+     "label": "Passengers/Pilots",
+     "value": "Gates denied",
+     "at": "refused"
+    },
+    "right": {
+     "label": "Contingency Rules",
+     "value": "Practicable limit",
+     "at": "management"
+    },
+    "photo": "img-0.jpg",
+    "see": "Seattle-Tacoma International Airport",
+    "credit": "File photo: 4300streetcar, CC BY 4.0"
+   }
+  },
+  {
+   "id": "29-headline",
+   "text": "While passengers reported hearing that gate-sharing requests were denied, airport contingency guidelines mandate gate-sharing only to the maximum extent practicable. The exact operational bottleneck remains a point of contention.",
+   "src": "Contrail News",
+   "vis": {
+    "type": "headline",
+    "kicker": "DISPUTED BOTTLENECK",
+    "big": "Gate Access Rules | Under Scrutiny",
+    "sub": "Practicable limits vs passenger reports",
+    "subAt": "bottleneck",
+    "photo": "img-0.jpg",
+    "see": "Seattle-Tacoma International Airport",
+    "credit": "File photo: 4300streetcar, CC BY 4.0"
+   }
+  },
+  {
+   "id": "30-photo",
+   "text": "Another disputed issue involves de-icing operations on the ground. Passengers on multiple flights reported being told by flight crews that de-icing equipment was failing or ineffective due to heavy, wet falling snow and strong wind.",
+   "src": "KING 5",
+   "vis": {
+    "type": "photo",
+    "photo": "img-0.jpg",
+    "see": "Seattle-Tacoma International Airport",
+    "caption": "De-icing operation reports",
+    "at": "de-icing",
+    "credit": "File photo: 4300streetcar, CC BY 4.0"
+   }
+  },
+  {
+   "id": "31-headline",
+   "text": "Formal technical post-mortems from airlines regarding potential equipment failure remain unconfirmed. Full tallies of exact passenger counts affected across all delayed or diverted aircraft are also still developing.",
+   "src": "Seattle Times",
+   "vis": {
+    "type": "headline",
+    "kicker": "UNCONFIRMED DETAILS",
+    "big": "Equipment Reports | Unconfirmed",
+    "sub": "Full passenger totals developing",
+    "subAt": "post-mortems",
+    "photo": "img-0.jpg",
+    "see": "Seattle-Tacoma International Airport",
+    "credit": "File photo: 4300streetcar, CC BY 4.0"
+   }
+  },
+  {
+   "id": "32-photo",
+   "text": "How should airports handle sudden weather shifts when gate capacity runs out? Tell us in the comments.",
+   "src": "KING 5",
+   "vis": {
+    "type": "photo",
+    "photo": "img-0.jpg",
+    "see": "Seattle-Tacoma International Airport",
+    "caption": "Share your thoughts in the comments",
+    "at": "capacity",
+    "credit": "File photo: 4300streetcar, CC BY 4.0"
+   }
+  },
+  {
+   "id": "33-list",
+   "text": "Airlines encouraged all travelers to check their flight status online at sites like alaskaair.com before heading out to Sea-Tac. With over 390 flights pre-canceled for Monday, December 21, widespread travel disruptions continued into the week.",
+   "src": "Alaska Airlines",
+   "vis": {
+    "type": "list",
+    "title": "Traveler Next Steps",
+    "items": [
+     {
+      "label": "Check status online",
+      "at": "status"
+     },
+     {
+      "label": "Monitor pre-cancellations",
+      "at": "pre-canceled"
+     },
+     {
+      "label": "Expect ongoing delays",
+      "at": "disruptions"
+     }
+    ],
+    "photo": "img-10.jpg",
+    "see": "Alaska Airlines",
+    "credit": "File photo: Mertbiol, CC0"
+   }
+  },
+  {
+   "id": "34-photo",
+   "text": "Ground crews and airlines worked to clear accumulated snow, ice aircraft, and reposition stranded planes back into active schedules. Restoring full operations depended heavily on weather stabilization and runway clearance speed.",
+   "src": "MyNorthwest",
+   "vis": {
+    "type": "photo",
+    "photo": "img-0.jpg",
+    "see": "Seattle-Tacoma International Airport",
+    "caption": "Ground crews clearing snow",
+    "at": "snow",
+    "credit": "File photo: 4300streetcar, CC BY 4.0"
+   }
+  },
+  {
+   "id": "35-headline",
+   "text": "This incident highlights how quickly severe weather can paralyze major aviation hubs during peak holiday travel periods. When snow removal capacity falls behind heavy snowfall, cascading delays lock up aircraft on taxiways.",
+   "src": "Seattle Times",
+   "vis": {
+    "type": "headline",
+    "kicker": "SYSTEMIC VULNERABILITY",
+    "big": "Severe Weather | Paralyzes Hub",
+    "sub": "Cascading delays gridlock taxiways",
+    "subAt": "aviation",
+    "photo": "img-0.jpg",
+    "see": "Seattle-Tacoma International Airport",
+    "credit": "File photo: 4300streetcar, CC BY 4.0"
+   }
+  },
+  {
+   "id": "36-photo",
+   "text": "For hundreds of passengers, sitting inside an idling plane for over six hours with scarce food and water turned a holiday trip into a grueling ordeal. The inability to reach gates just yards away fueled widespread frustration.",
+   "src": "KING 5",
+   "vis": {
+    "type": "photo",
+    "photo": "img-0.jpg",
+    "see": "Seattle-Tacoma International Airport",
+    "caption": "Holiday travelers stranded inside aircraft",
+    "at": "hours",
+    "credit": "File photo: 4300streetcar, CC BY 4.0"
+   }
+  },
+  {
+   "id": "37-number",
+   "text": "The winter storm disrupted more than just air travel across Western Washington. Mountain pass closures, such as 23 inches of snow at Stevens Pass, combined with power outages for up to 420,000 regional customers, isolated communities.",
+   "src": "KIRO 7",
+   "vis": {
+    "type": "number",
+    "title": "Regional Impact",
+    "items": [
+     {
+      "value": "23 inches",
+      "label": "Stevens Pass snowfall",
+      "at": "Stevens"
+     },
+     {
+      "value": "420,000",
+      "label": "Regional power outages",
+      "at": "420,000"
+     }
+    ],
+    "photo": "img-11.jpg",
+    "see": "Stevens Pass",
+    "credit": "File photo: Buidhe, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "38-headline",
+   "text": "The gridlock raised fresh questions about how airport contingency plans function during unexpected weather events. Gate availability rules dictate off-gate parking actions, but physical snow conditions can limit execution.",
+   "src": "Port of Seattle",
+   "vis": {
+    "type": "headline",
+    "kicker": "CONTINGENCY PLANS",
+    "big": "Questions Raised | Over Execution",
+    "sub": "Off-gate parking rules under review",
+    "subAt": "contingency",
+    "photo": "img-12.jpg",
+    "see": "Port of Seattle",
+    "credit": "File photo: Sea Cow, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "39-photo",
+   "text": "As holiday travel continues, airlines and airport authorities face scrutiny over snow removal readiness and passenger communication. Travelers remain urged to monitor weather warnings and flight updates closely.",
+   "src": "Alaska Airlines",
+   "vis": {
+    "type": "photo",
+    "photo": "img-0.jpg",
+    "see": "Seattle-Tacoma International Airport",
+    "caption": "Scrutiny over winter travel readiness",
+    "at": "scrutiny",
+    "credit": "File photo: 4300streetcar, CC BY 4.0"
+   }
+  },
+  {
+   "id": "40-photo",
+   "text": "What changes would you like to see to better protect passengers during multi-hour tarmac delays? Tell us in the comments.",
+   "src": "KING 5",
+   "vis": {
+    "type": "photo",
+    "photo": "img-0.jpg",
+    "see": "Seattle-Tacoma International Airport",
+    "caption": "What changes are needed?",
+    "at": "delays",
+    "credit": "File photo: 4300streetcar, CC BY 4.0"
+   }
+  },
+  {
+   "id": "41-list",
+   "text": "To recap, an unexpected snowstorm led to an FAA ground stop at Sea-Tac on December 20, 2026. Hundreds of passengers spent up to six hours stranded on the tarmac while hundreds of flights were delayed or canceled.",
+   "src": "Seattle Times",
+   "vis": {
+    "type": "list",
+    "title": "Summary of Facts",
+    "items": [
+     {
+      "label": "FAA ground stop on Dec. 20",
+      "at": "FAA"
+     },
+     {
+      "label": "Up to 6-hr tarmac delays",
+      "at": "tarmac"
+     },
+     {
+      "label": "474+ cancellations reported",
+      "at": "canceled"
+     }
+    ],
+    "photo": "img-0.jpg",
+    "see": "Seattle-Tacoma International Airport",
+    "credit": "File photo: 4300streetcar, CC BY 4.0"
+   }
+  },
+  {
+   "id": "42-versus",
+   "text": "Alaska Airlines cited limited Port of Seattle snow removal capacity for the ground stop, while airport officials emphasized active snowplow operations. Technical reviews of de-icing equipment and full passenger impact numbers remain ongoing.",
+   "src": "MyNorthwest",
+   "vis": {
+    "type": "versus",
+    "left": {
+     "label": "Alaska Airlines",
+     "value": "Limited snow removal",
+     "at": "capacity"
+    },
+    "right": {
+     "label": "Port of Seattle",
+     "value": "Active snowplows",
+     "at": "snowplow"
+    },
+    "photo": "img-0.jpg",
+    "see": "Seattle-Tacoma International Airport",
+    "credit": "File photo: 4300streetcar, CC BY 4.0"
+   }
+  },
+  {
+   "id": "43-photo",
+   "text": "As travel resumes, the December 20 storm serves as a stark reminder of the fragile balance between severe weather and airport ground infrastructure.",
+   "src": "Seattle Times",
+   "vis": {
+    "type": "photo",
+    "photo": "img-0.jpg",
+    "see": "Seattle-Tacoma International Airport",
+    "caption": "Sea-Tac infrastructure after storm",
+    "at": "infrastructure",
+    "credit": "File photo: 4300streetcar, CC BY 4.0"
+   }
+  },
+  {
+   "id": "44-outro",
+   "text": "How can airports better handle sudden storms to protect stranded passengers? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How can airports better handle sudden storms to protect stranded passengers?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: 4300streetcar, CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Delta_hangars_at_Seattle-Tacoma_International_Airport_May_2026.jpg",
+   "title": "Delta hangars at Seattle-Tacoma International Airport May 2026.jpg",
+   "q": "Seattle-Tacoma International Airport"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: Photo (c)2007 Derek Ramsey (Ram-Man), CC BY-SA 2.5",
+   "page": "https://commons.wikimedia.org/wiki/File:Stevens_Pass_Signs_2700px.jpg",
+   "title": "Stevens Pass Signs 2700px.jpg",
+   "q": "Stevens Pass"
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: 4300streetcar, CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Delta_and_Alaska_hangars_at_Seattle-Tacoma_International_Airport_May_2026.jpg",
+   "title": "Delta and Alaska hangars at Seattle-Tacoma International Airport May 2026.jpg",
+   "q": "Seattle-Tacoma International Airport"
+  },
+  {
+   "file": "img-3.jpg",
+   "credit": "File photo: Carl T. Bergstrom, CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Puget_Sound_Energy_(3028272601).jpg",
+   "title": "Puget Sound Energy (3028272601).jpg",
+   "q": "Puget Sound Energy"
+  },
+  {
+   "file": "img-4.jpg",
+   "credit": "File photo: Walter Siegmund (talk), CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Seattle-Tacoma_International_Airport_8236.JPG",
+   "title": "Seattle-Tacoma International Airport 8236.JPG",
+   "q": "Seattle-Tacoma International Airport"
+  },
+  {
+   "file": "img-5.jpg",
+   "credit": "File photo: Walter Siegmund (talk), CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Seattle-Tacoma_International_Airport_8245.JPG",
+   "title": "Seattle-Tacoma International Airport 8245.JPG",
+   "q": "Seattle-Tacoma International Airport"
+  },
+  {
+   "file": "img-6.jpg",
+   "credit": "File photo: DestinationFearFan, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Alaska_Airlines_Badge.jpg",
+   "title": "Alaska Airlines Badge.jpg",
+   "q": "Alaska Airlines"
+  },
+  {
+   "file": "img-7.jpg",
+   "credit": "File photo: Sea Cow, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Port_of_Seattle_S.jpg",
+   "title": "Port of Seattle S.jpg",
+   "q": "Port of Seattle"
+  },
+  {
+   "file": "img-8.jpg",
+   "credit": "File photo: Sea Cow, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Port_of_Seattle_SW.jpg",
+   "title": "Port of Seattle SW.jpg",
+   "q": "Port of Seattle"
+  },
+  {
+   "file": "img-9.jpg",
+   "credit": "File photo: NTSBgov, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Panelist_Dr_Don_Arendt,_Federal_Aviation_Administration_(9723959837).jpg",
+   "title": "Panelist Dr Don Arendt, Federal Aviation Administration (9723959837).jpg",
+   "q": "Federal Aviation Administration"
+  },
+  {
+   "file": "img-10.jpg",
+   "credit": "File photo: Mertbiol, CC0",
+   "page": "https://commons.wikimedia.org/wiki/File:N646QX_Alaska_Airlines_at_SAN_02.jpg",
+   "title": "N646QX Alaska Airlines at SAN 02.jpg",
+   "q": "Alaska Airlines"
+  },
+  {
+   "file": "img-11.jpg",
+   "credit": "File photo: Buidhe, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Stevens_Pass_ski_run.jpg",
+   "title": "Stevens Pass ski run.jpg",
+   "q": "Stevens Pass"
+  },
+  {
+   "file": "img-12.jpg",
+   "credit": "File photo: Sea Cow, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Port_of_Seattle_2_Stadiums.jpg",
+   "title": "Port of Seattle 2 Stadiums.jpg",
+   "q": "Port of Seattle"
+  }
+ ],
+ "clips": [],
+ "ms_voice": "en-US-BrianNeural",
+ "ms_rate": "+12%",
+ "ms_pitch": "+5Hz",
+ "ms_volume": "+8%",
+ "ms_punch": "soft"
+}
