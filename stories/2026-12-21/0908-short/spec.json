@@ -1,0 +1,182 @@
+{
+ "id": "0908-short",
+ "flavor": "news",
+ "format": "short",
+ "style": "editorial",
+ "tone": "serious",
+ "comp": "studio",
+ "voice": "af_heart",
+ "date": "Dec 21, 2026",
+ "region": "Washington",
+ "title": "Over 400,000 Without Power as Heavy Snow Hits Western Washington #shorts",
+ "story": "Tens of thousands without power in western WA as snow hits region",
+ "sources": [
+  "king5.com: https://www.king5.com/article/weather/severe-weather/live-map-thousands-without-power-winter-storm-gale-warning/281-2f24f57e-01fe-429c-a990-856b62d23502",
+  "watchers.news: https://watchers.news/2026/12/21/over-427-000-customers-without-power-in-washington-as-winter-storm-hits-puget-sound-usa/",
+  "fox13seattle.com: https://www.fox13seattle.com/live-blog/news/live-updates-possible-wa-lowland-snow-heaviest-expected-sunday-night-monday",
+  "axios.com: https://amp.axios.com/western-washington-snow-storm-christmas-week-2026-725eb341-c8f1-4708-863f-920d0ec2a0e8.html",
+  "myedmondsnews.com: https://myedmondsnews.com/2026/12/thousands-without-power-after-snow-blankets-south-snohomish-county/",
+  "newsbytesapp.com: https://www.newsbytesapp.com/news/world/western-washington-snowstorm-cuts-power-to-almost-400000-customers/tldr"
+ ],
+ "image_queries": [
+  "Seattle snow",
+  "Seattle-Tacoma International Airport"
+ ],
+ "footage_queries": [
+  "Seattle snow storm",
+  "Seattle power outages",
+  "Seattle-Tacoma International Airport snow",
+  "Washington state winter storm",
+  "Snohomish County snow",
+  "Puget Sound winter storm",
+  "Washington state snow",
+  "Seattle winter weather",
+  "Washington state power lines",
+  "Seattle snow traffic"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "Over 400,000 customers lost power across western Washington as a heavy winter storm struck the region.",
+   "src": "king5.com; fox13seattle.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "MAJOR OUTAGES",
+    "big": "400,000+ WITHOUT POWER | IN WESTERN WASHINGTON",
+    "sub": "Severe winter storm hits region",
+    "subAt": "storm",
+    "photo": "img-0.jpg",
+    "see": "Seattle snow storm",
+    "credit": "File photo: Seattle City Council from Seattle, CC BY 2.0"
+   }
+  },
+  {
+   "id": "01-number",
+   "text": "Seattle-Tacoma International Airport recorded 3 inches of snow by late Sunday afternoon, tying its December 20 snowfall record from 2008.",
+   "src": "king5.com",
+   "vis": {
+    "type": "number",
+    "title": "Snow Accumulation Record",
+    "items": [
+     {
+      "value": "3",
+      "label": "inches of snow recorded",
+      "at": "inches"
+     }
+    ],
+    "bg": "clip-0.mp4",
+    "credit": "FILE FOOTAGE: Voice of America, 2020, Public domain"
+   }
+  },
+  {
+   "id": "02-headline",
+   "text": "Seattle City Light reported active power outages affecting tens of thousands of residents as crews worked overnight.",
+   "src": "king5.com; watchers.news",
+   "vis": {
+    "type": "headline",
+    "kicker": "UTILITY CREWS",
+    "big": "WORKING OVERNIGHT | TO RESTORE POWER",
+    "sub": "Crews respond to outages",
+    "subAt": "Crews",
+    "photo": "clip-0.mp4",
+    "see": "Seattle power outages",
+    "credit": "FILE FOOTAGE: Voice of America, 2020, Public domain"
+   }
+  },
+  {
+   "id": "03-photo",
+   "text": "The storm also led to a ground stop at Sea-Tac Airport and transit cancellations, including Amtrak trains between Seattle and Portland.",
+   "src": "king5.com",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-2.mp4",
+    "caption": "Transit and flight disruptions",
+    "at": "ground",
+    "see": "Seattle-Tacoma International Airport",
+    "credit": "FILE FOOTAGE: Voice of America, 2020, Public domain"
+   }
+  },
+  {
+   "id": "04-headline",
+   "text": "State transportation officials and local police urged drivers to stay off roads unless necessary during the Monday commute due to lingering ice.",
+   "src": "king5.com; fox13seattle.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "TRAVEL WARNING",
+    "big": "STAY OFF ROADS | UNLESS NECESSARY",
+    "sub": "Icy roads during commute",
+    "subAt": "roads",
+    "photo": "clip-1.mp4",
+    "see": "Washington state snow",
+    "credit": "FILE FOOTAGE: Voice of America, 2020, Public domain"
+   },
+   "say": "State transportation officials and local police urged drivers to stay off roads unless nes-uh-sair-ee during the Monday commute due to lingering ice."
+  },
+  {
+   "id": "05-outro",
+   "text": "How can regional infrastructure be better prepared for sudden winter storms? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How can infrastructure better handle sudden storms?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Seattle City Council from Seattle, CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Seattle_Center_Snowstorm_Feb._2021_(51520200192)_(1).jpg",
+   "title": "Seattle Center Snowstorm Feb. 2021 (51520200192) (1).jpg",
+   "q": "Seattle snow storm"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: 4300streetcar, CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Delta_hangars_at_Seattle-Tacoma_International_Airport_May_2026.jpg",
+   "title": "Delta hangars at Seattle-Tacoma International Airport May 2026.jpg",
+   "q": "Seattle-Tacoma International Airport"
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: 4300streetcar, CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Delta_and_Alaska_hangars_at_Seattle-Tacoma_International_Airport_May_2026.jpg",
+   "title": "Delta and Alaska hangars at Seattle-Tacoma International Airport May 2026.jpg",
+   "q": "Seattle-Tacoma International Airport"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: Voice of America, 2020, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Heavy_Snow_Blankets_Towns_in_Washington_State.webm",
+   "title": "Heavy Snow Blankets Towns in Washington State.webm",
+   "q": "Washington state snow",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: Voice of America, 2020, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Heavy_Snow_Blankets_Towns_in_Washington_State.webm",
+   "title": "Heavy Snow Blankets Towns in Washington State.webm",
+   "q": "Washington state snow",
+   "seg": 1
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "FILE FOOTAGE: Voice of America, 2020, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Heavy_Snow_Blankets_Towns_in_Washington_State.webm",
+   "title": "Heavy Snow Blankets Towns in Washington State.webm",
+   "q": "Washington state snow",
+   "seg": 2
+  }
+ ],
+ "speed": 1.03
+}
