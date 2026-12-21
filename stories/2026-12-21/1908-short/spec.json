@@ -1,0 +1,198 @@
+{
+ "id": "1908-short",
+ "flavor": "care",
+ "format": "short",
+ "style": "journalism",
+ "tone": "serious",
+ "comp": "studio",
+ "voice": "af_heart",
+ "date": "Dec 21, 2026",
+ "region": "Texas",
+ "title": "Texas Braces For Severe Storms And Freezing Cold Front #shorts",
+ "story": "Texas braces for severe storms, snow and a freeze. Here’s when.",
+ "sources": [
+  "kvue.com: https://www.kvue.com/article/weather/weather-impact/weather-impact-alert-storms-tuesday-night-strong-cold-front/269-ef0dad16-0d1e-49ab-a047-36ac9aea7430",
+  "mysanantonio.com: https://www.mysanantonio.com/news/weather/article/texas-freeze-meteorologists-22585748.php"
+ ],
+ "image_queries": [
+  "Texas highway",
+  "Austin Texas skyline"
+ ],
+ "footage_queries": [
+  "Central Texas landscape",
+  "Texas storm clouds",
+  "Interstate 35 traffic",
+  "Austin weather radar",
+  "Texas winter weather"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "Central Texas is bracing for potential strong-to-severe storms and a strong cold front moving through the state, according to news outlets.",
+   "src": "kvue.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "SEVERE WEATHER",
+    "big": "Texas Braces | For Storms",
+    "sub": "Cold front moving in",
+    "subAt": "front",
+    "photo": "img-0.jpg",
+    "see": "Texas highway",
+    "credit": "File photo: Texas Watchdog, CC BY-SA 2.0"
+   }
+  },
+  {
+   "id": "01-photo",
+   "text": "The KVUE Weather Team reports that the main line of storms is timed for Tuesday night.",
+   "src": "kvue.com",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-0.mp4",
+    "caption": "Storms moving in",
+    "at": "storms",
+    "see": "Central Texas landscape",
+    "credit": "FILE FOOTAGE: Marine Forces Reserve (MARFORRES), 2017, Public domain (US government, DVIDS)"
+   }
+  },
+  {
+   "id": "02-photo",
+   "text": "Meteorologists report that the main threat of storms is forecasted along and east of Interstate 35.",
+   "src": "kvue.com",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-3.mp4",
+    "caption": "Along Interstate 35",
+    "at": "Interstate",
+    "see": "Interstate 35 traffic",
+    "credit": "FILE FOOTAGE: NOAA, 6 Ma, Public domain"
+   }
+  },
+  {
+   "id": "03-number",
+   "text": "The KVUE Weather Team states that the timing of the main storm line is forecasted from 10 p.m. Tuesday to 2 a.m. early Wednesday morning.",
+   "src": "kvue.com",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-1.mp4",
+    "caption": "Storm Timing",
+    "credit": "FILE FOOTAGE: NOAA, 6 Ma, Public domain"
+   }
+  },
+  {
+   "id": "04-photo",
+   "text": "Exact localized impacts, damage reports, or specific rainfall and wind maximums are not yet confirmed as the front has not yet arrived, according to KVUE.",
+   "src": "kvue.com",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-2.mp4",
+    "caption": "Impacts not yet confirmed",
+    "at": "confirmed",
+    "see": "Austin weather radar",
+    "credit": "FILE FOOTAGE: NOAA, 6 Ma, Public domain"
+   }
+  },
+  {
+   "id": "05-outro",
+   "text": "How should drivers prepare for sudden severe weather changes on the road? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How should drivers prepare for sudden severe weather changes?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Texas Watchdog, CC BY-SA 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Old_Texas_Highway_Patrol_car.jpg",
+   "title": "Old Texas Highway Patrol car.jpg",
+   "q": "Texas highway"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: OregonDOT, CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Light_traffic_on_the_Interstate_Bridge.jpg",
+   "title": "Light traffic on the Interstate Bridge.jpg",
+   "q": "Interstate 35 traffic"
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: David Martin Davies from San Antonio, USA, CC BY-SA 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Texas_Highway_Patrol_gunboats_in_Rio_Grande_River.jpg",
+   "title": "Texas Highway Patrol gunboats in Rio Grande River.jpg",
+   "q": "Texas highway"
+  },
+  {
+   "file": "img-3.jpg",
+   "credit": "File photo: Steve, CC BY-SA 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Austin_Texas_skyline,_December_2023_-_Evening.jpg",
+   "title": "Austin Texas skyline, December 2023 - Evening.jpg",
+   "q": "Austin Texas skyline"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: Marine Forces Reserve (MARFORRES), 2017, Public domain (US government, DVIDS)",
+   "old": true,
+   "rel": true,
+   "page": "https://www.dvidshub.net/video/547706/b-roll-package-4th-reconnaissance-marines-support-rescue-efforts-wake-hurricane-harvey-part-2",
+   "title": "B-Roll package: 4th Reconnaissance Marines support rescue efforts in wake of Hurricane Harvey [Part 2]",
+   "q": "Texas highway",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: NOAA, 6 Ma, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Earth_from_Orbit-_Texas_Dry_Line_Drives_Storms_(NESDIS_2021-05-06).webm",
+   "title": "Earth from Orbit- Texas Dry Line Drives Storms (NESDIS 2021-05-06).webm",
+   "q": "Texas storm clouds",
+   "seg": 0
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "FILE FOOTAGE: NOAA, 6 Ma, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Earth_from_Orbit-_Texas_Dry_Line_Drives_Storms_(NESDIS_2021-05-06).webm",
+   "title": "Earth from Orbit- Texas Dry Line Drives Storms (NESDIS 2021-05-06).webm",
+   "q": "Texas storm clouds",
+   "seg": 1
+  },
+  {
+   "file": "clip-3.mp4",
+   "credit": "FILE FOOTAGE: NOAA, 6 Ma, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Earth_from_Orbit-_Texas_Dry_Line_Drives_Storms_(NESDIS_2021-05-06).webm",
+   "title": "Earth from Orbit- Texas Dry Line Drives Storms (NESDIS 2021-05-06).webm",
+   "q": "Texas storm clouds",
+   "seg": 2
+  },
+  {
+   "file": "clip-4.mp4",
+   "credit": "FILE FOOTAGE: Texas Military Department, 2026, Public domain (US government, DVIDS)",
+   "old": true,
+   "rel": true,
+   "page": "https://www.dvidshub.net/video/1032003/winter-storm-fern-b-roll-package",
+   "title": "Winter Storm Fern B-Roll Package",
+   "q": "Texas winter weather",
+   "seg": 0
+  },
+  {
+   "file": "clip-5.mp4",
+   "credit": "FILE FOOTAGE: Marine Forces Reserve (MARFORRES), 2017, Public domain (US government, DVIDS)",
+   "old": true,
+   "rel": true,
+   "page": "https://www.dvidshub.net/video/547690/b-roll-package-4th-reconnaissance-marines-support-rescue-efforts-wake-hurricane-harvey-part-1",
+   "title": "B-Roll package: 4th Reconnaissance Marines support rescue efforts in wake of Hurricane Harvey [Part 1]",
+   "q": "Texas highway",
+   "seg": 0
+  }
+ ],
+ "speed": 1.03
+}
