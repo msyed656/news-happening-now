@@ -1,0 +1,288 @@
+{
+ "id": "0007-short",
+ "flavor": "news",
+ "format": "short",
+ "style": "editorial",
+ "tone": "conflict",
+ "comp": "studio",
+ "voice": "af_heart",
+ "date": "Dec 21, 2026",
+ "region": "United States",
+ "title": "Melania Trump Demands Apology From Rep. Massie Over Epstein Remarks #shorts",
+ "story": "Melania Trump demands Rep. Massie apologize over Epstein allegations",
+ "sources": [
+  "washingtonpost.com: https://www.washingtonpost.com/politics/2026/12/20/melania-trump-accuses-rep-thomas-massie-lies-over-epstein-comments/",
+  "scmp.com: https://www.scmp.com/news/world/united-states-canada/article/3378732/melania-trump-demands-apology-us-lawmaker-over-epstein-comments",
+  "the-independent.com: https://www.the-independent.com/news/world/americas/us-politics/thomas-massie-melania-trump-epstein-files-veto-b3105975.html",
+  "tmz.com: https://www.tmz.com/2026/12/20/thomas-massie-doubles-down-on-melania-trump-claims/",
+  "thewrap.com: https://www.thewrap.com/media-platforms/politics/thomas-massie-melania-trump-epstein-files-claims/"
+ ],
+ "image_queries": [
+  "Melania Trump",
+  "Thomas Massie"
+ ],
+ "footage_queries": [
+  "US Capitol building",
+  "US House of Representatives chamber",
+  "White House exterior",
+  "Theo Von studio",
+  "Meet the Press studio",
+  "Washington DC streets",
+  "US Capitol dome",
+  "Washington Monument",
+  "US Supreme Court",
+  "White House press briefing room"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "First Lady Melania Trump is demanding an apology and a retraction after Representative Thomas Massie speculated about unreleased Epstein files on a podcast.",
+   "src": "the-independent.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "EPSTEIN FILES",
+    "big": "Melania Demands | An Apology",
+    "sub": "Rep. Massie podcast claims",
+    "subAt": "podcast",
+    "photo": "img-1.jpg",
+    "see": "Melania Trump",
+    "credit": "File photo: Gage Skidmore from Surprise, AZ, United States of America, CC BY-SA 2.0"
+   },
+   "say": "First Lady Muhlawnia Trump is demanding an apology and a retraction after Representative Thomas Massie speculated about unreleased Epstein files on a podcast."
+  },
+  {
+   "id": "01-photo",
+   "text": "The Independent, TMZ, and TheWrap report that Rep. Massie claimed on a podcast that unreleased government files contain information embarrassing to the First Lady.",
+   "src": "the-independent.com",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-13.mp4",
+    "caption": "Podcast speculations made",
+    "at": "podcast",
+    "see": "Thomas Massie",
+    "credit": "FILE FOOTAGE: Thomas Massie, 2025, Public domain"
+   }
+  },
+  {
+   "id": "02-headline",
+   "text": "Melania Trump responded on social media, calling his claims lies and baseless innuendo.",
+   "src": "washingtonpost.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "SOCIAL MEDIA",
+    "big": "Claims Called | Baseless Lies",
+    "sub": "First Lady responds",
+    "subAt": "lies",
+    "photo": "clip-0.mp4",
+    "see": "Melania Trump",
+    "credit": "FILE FOOTAGE: Trump White House Archived, Take, Public domain"
+   },
+   "say": "Muhlawnia Trump responded on social media, calling his claims lies and baseless innuendo."
+  },
+  {
+   "id": "03-quote",
+   "text": "Melania Trump told him to have the dignity to correct the record and apologize.",
+   "src": "the-independent.com",
+   "vis": {
+    "type": "quote",
+    "quote": "have the dignity to correct the record",
+    "who": "Melania Trump, First Lady",
+    "at": "apologize",
+    "photo": "clip-3.mp4",
+    "see": "Melania Trump",
+    "credit": "FILE FOOTAGE: The White House, 2025, Public domain",
+    "bg": "clip-3.mp4"
+   },
+   "say": "Muhlawnia Trump told him to have the dignity to correct the record and apologize."
+  },
+  {
+   "id": "04-versus",
+   "text": "The Independent, TMZ, and TheWrap report that Rep. Massie has doubled down on his remarks and opted not to apologize.",
+   "src": "tmz.com",
+   "vis": {
+    "type": "versus",
+    "left": {
+     "label": "Melania Trump",
+     "value": "Demands apology",
+     "at": "apologize"
+    },
+    "right": {
+     "label": "Rep. Massie",
+     "value": "No apology",
+     "at": "apologize"
+    },
+    "bg": "clip-1.mp4",
+    "credit": "FILE FOOTAGE: Trump White House Archived, Take, Public domain"
+   }
+  },
+  {
+   "id": "05-outro",
+   "text": "Whether any unreleased Epstein files actually mention the First Lady remains unverified. How should public figures handle unverified podcast claims? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How should figures handle podcast claims?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Gage Skidmore from Peoria, AZ, United States of America, CC BY-SA 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Thomas_Massie_(33750448408).jpg",
+   "title": "Thomas Massie (33750448408).jpg",
+   "q": "Thomas Massie"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: Gage Skidmore from Surprise, AZ, United States of America, CC BY-SA 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Thomas_Massie_(8561647254).jpg",
+   "title": "Thomas Massie (8561647254).jpg",
+   "q": "Thomas Massie"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: Trump White House Archived, Take, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:A_Message_from_First_Lady_Melania_Trump_(January_2021).webm",
+   "title": "A Message from First Lady Melania Trump (January 2021).webm",
+   "q": "Melania Trump",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: Trump White House Archived, Take, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:A_Message_from_First_Lady_Melania_Trump_(January_2021).webm",
+   "title": "A Message from First Lady Melania Trump (January 2021).webm",
+   "q": "Melania Trump",
+   "seg": 1
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "FILE FOOTAGE: Trump White House Archived, Take, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:A_Message_from_First_Lady_Melania_Trump_(January_2021).webm",
+   "title": "A Message from First Lady Melania Trump (January 2021).webm",
+   "q": "Melania Trump",
+   "seg": 2
+  },
+  {
+   "file": "clip-3.mp4",
+   "credit": "FILE FOOTAGE: The White House, 2025, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Melania-Trump-October-2025-Blue-Room.webm",
+   "title": "Melania-Trump-October-2025-Blue-Room.webm",
+   "q": "Melania Trump",
+   "seg": 0
+  },
+  {
+   "file": "clip-4.mp4",
+   "credit": "FILE FOOTAGE: The White House, 2025, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Melania-Trump-October-2025-Blue-Room.webm",
+   "title": "Melania-Trump-October-2025-Blue-Room.webm",
+   "q": "Melania Trump",
+   "seg": 1
+  },
+  {
+   "file": "clip-5.mp4",
+   "credit": "FILE FOOTAGE: The White House, 2025, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Melania-Trump-October-2025-Blue-Room.webm",
+   "title": "Melania-Trump-October-2025-Blue-Room.webm",
+   "q": "Melania Trump",
+   "seg": 2
+  },
+  {
+   "file": "clip-6.mp4",
+   "credit": "FILE FOOTAGE: G. Edward Johnson, 2026, CC BY 4.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:DC_Streetcar_3rd_and_H_Streets_NE_Washington_DC_2026-03-18_13-16-37_1.webm",
+   "title": "DC Streetcar 3rd and H Streets NE Washington DC 2026-03-18 13-16-37 1.webm",
+   "q": "Washington DC streets",
+   "seg": 0
+  },
+  {
+   "file": "clip-7.mp4",
+   "credit": "FILE FOOTAGE: VOA Learning English, 2017, CC BY 3.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:US_Supreme_Court_Justices.webm",
+   "title": "US Supreme Court Justices.webm",
+   "q": "US Supreme Court",
+   "seg": 0
+  },
+  {
+   "file": "clip-8.mp4",
+   "credit": "FILE FOOTAGE: VOA Learning English, 2017, CC BY 3.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:US_Supreme_Court_Justices.webm",
+   "title": "US Supreme Court Justices.webm",
+   "q": "US Supreme Court",
+   "seg": 1
+  },
+  {
+   "file": "clip-9.mp4",
+   "credit": "FILE FOOTAGE: VOA Learning English, 2017, CC BY 3.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:US_Supreme_Court_Justices.webm",
+   "title": "US Supreme Court Justices.webm",
+   "q": "US Supreme Court",
+   "seg": 2
+  },
+  {
+   "file": "clip-10.mp4",
+   "credit": "FILE FOOTAGE: Amerika'nın Sesi, 2017, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Donald_Trump_Beyaz_Saray%27a_ula%C5%9Ft%C4%B1._Trump_ve_e%C5%9Fi_Melania_Trump%27%C4%B1,_Barack_ve_Mi....webm",
+   "title": "Donald Trump Beyaz Saray'a ulaştı. Trump ve eşi Melania Trump'ı, Barack ve Mi....webm",
+   "q": "Melania Trump",
+   "seg": 0
+  },
+  {
+   "file": "clip-11.mp4",
+   "credit": "FILE FOOTAGE: Amerika'nın Sesi, 2017, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Donald_Trump_Beyaz_Saray%27a_ula%C5%9Ft%C4%B1._Trump_ve_e%C5%9Fi_Melania_Trump%27%C4%B1,_Barack_ve_Mi....webm",
+   "title": "Donald Trump Beyaz Saray'a ulaştı. Trump ve eşi Melania Trump'ı, Barack ve Mi....webm",
+   "q": "Melania Trump",
+   "seg": 1
+  },
+  {
+   "file": "clip-12.mp4",
+   "credit": "FILE FOOTAGE: Amerika'nın Sesi, 2017, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Donald_Trump_Beyaz_Saray%27a_ula%C5%9Ft%C4%B1._Trump_ve_e%C5%9Fi_Melania_Trump%27%C4%B1,_Barack_ve_Mi....webm",
+   "title": "Donald Trump Beyaz Saray'a ulaştı. Trump ve eşi Melania Trump'ı, Barack ve Mi....webm",
+   "q": "Melania Trump",
+   "seg": 2
+  },
+  {
+   "file": "clip-13.mp4",
+   "credit": "FILE FOOTAGE: Thomas Massie, 2025, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Congressman_Thomas_Massie_on_Epstein_Files_Transparency_Act_Release_Deadline_-_12-18-2025.webm",
+   "title": "Congressman Thomas Massie on Epstein Files Transparency Act Release Deadline - 12-18-2025.webm",
+   "q": "Thomas Massie",
+   "seg": 0
+  }
+ ],
+ "speed": 1.03
+}
