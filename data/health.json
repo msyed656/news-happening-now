@@ -1,23 +1,6 @@
 {
  "checks": [
   {
-   "at": "2026-12-14T23:42:43.920Z",
-   "ok": false,
-   "problems": [
-    {
-     "what": "Hourly Short is late",
-     "detail": "last one uploaded 1.5 h ago: https://youtube.com/shorts/jFBCsjbYdpM"
-    },
-    {
-     "what": "Run 49404833659 failed",
-     "detail": "The script did not pass the format gate.",
-     "fix": "retry",
-     "log": "make\tMake the video\t2026-12-14T23:08:02.9734096Z if (long ? spoken < 1100 : spoken < 80 || spoken > 160) throw new Error(`bad length ${spoken} words`);\nmake\tMake the video\t2026-12-14T23:08:02.9735516Z Error: bad length 78 words\nmake\tMake the video\t2026-12-14T23:08:02.9817785Z ##[error]Process completed with exit code 1."
-    }
-   ],
-   "actions": []
-  },
-  {
    "at": "2026-12-15T00:12:11.701Z",
    "ok": false,
    "problems": [
@@ -7845,6 +7828,12 @@
   },
   {
    "at": "2026-12-21T03:15:27.815Z",
+   "ok": true,
+   "problems": [],
+   "actions": []
+  },
+  {
+   "at": "2026-12-21T03:31:51.422Z",
    "ok": true,
    "problems": [],
    "actions": []
