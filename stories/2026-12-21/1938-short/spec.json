@@ -1,0 +1,170 @@
+{
+ "id": "1938-short",
+ "flavor": "news",
+ "format": "short",
+ "style": "editorial",
+ "tone": "conflict",
+ "comp": "studio",
+ "voice": "ms:en-US-BrianNeural",
+ "date": "Dec 21, 2026",
+ "region": "Israel",
+ "title": "Israel Escalates Security For Minister Yair Golan After Threats #shorts",
+ "story": "Israel increases security minister’s protection after violent rightwing protests",
+ "sources": [
+  "timesofisrael.com: https://www.timesofisrael.com/yair-golan-to-receive-highest-level-security-due-to-concrete-threats-of-assassination/",
+  "theguardian.com: https://www.theguardian.com/world/2026/dec/21/israel-increases-protection-security-minister-yair-golan-violent-rightwing-protests",
+  "newscord.org: https://newscord.org/article/israel-boosts-yair-golans-security-after-reported-murder-threats--Story_20261220_Golanproposesemergened04965a",
+  "nprillinois.org: https://www.nprillinois.org/2026-12-20/thousands-gather-for-israels-biggest-protest-yet-since-prime-minister-eisenkot-took-office"
+ ],
+ "image_queries": [
+  "Yair Golan",
+  "Tel Aviv protest"
+ ],
+ "footage_queries": [
+  "Israel protest police",
+  "Tel Aviv demonstration",
+  "Yair Golan security",
+  "Benjamin Netanyahu supporters",
+  "Israel street clashes",
+  "Tel Aviv police officers",
+  "Israel government meeting",
+  "Tel Aviv road blocking",
+  "Israel public security",
+  "Jerusalem government building"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "Security for Israel's Public Security Minister Yair Golan was raised to the highest level following concrete assassination threats.",
+   "src": "The Times of Israel, The Guardian",
+   "vis": {
+    "type": "headline",
+    "kicker": "HIGHEST THREAT LEVEL",
+    "big": "Golan Protection Raised | Amid Assassination Threats",
+    "sub": "Security increased to highest tier",
+    "subAt": "highest",
+    "photo": "img-0.jpg",
+    "see": "Yair Golan",
+    "credit": "File photo: Roi Boshi, CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "01-photo",
+   "text": "Demonstrations organized by former Prime Minister Benjamin Netanyahu supporters featured crowds blocking roads and clashing with police, according to The Guardian and The Times of Israel.",
+   "src": "The Guardian, The Times of Israel",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-0.mp4",
+    "caption": "Protests across Israel",
+    "see": "Tel Aviv protest",
+    "credit": "FILE FOOTAGE: U.S. Embassy Tel Aviv, 2017, Public domain (US government, DVIDS)"
+   }
+  },
+  {
+   "id": "02-number",
+   "text": "The Times of Israel and The Guardian say 43 police officers were injured and 45 people were arrested during demonstrations in Tel Aviv.",
+   "src": "The Times of Israel, The Guardian",
+   "vis": {
+    "type": "number",
+    "title": "Protest Casualties",
+    "items": [
+     {
+      "value": "43",
+      "label": "injured police officers",
+      "at": "43"
+     },
+     {
+      "value": "45",
+      "label": "people arrested",
+      "at": "45"
+     }
+    ],
+    "bg": "clip-0.mp4",
+    "credit": "FILE FOOTAGE: U.S. Embassy Tel Aviv, 2017, Public domain (US government, DVIDS)"
+   },
+   "say": "The Times of Israel and The Guardian say 43 police officers were injured and 45 people were arrested during demonstrations in Tel uh-veev."
+  },
+  {
+   "id": "03-quote",
+   "text": "Public Security Minister Yair Golan described the situation as \"Netanyahu's intifada: severe violence, wild incitement\".",
+   "src": "The Guardian",
+   "vis": {
+    "type": "quote",
+    "quote": "Netanyahu's intifada: severe violence, wild incitement",
+    "who": "Yair Golan, Public Security Minister",
+    "at": "intifada"
+   }
+  },
+  {
+   "id": "04-photo",
+   "text": "Prime Minister Gadi Eisenkot stated that pushing for violence in the streets to advance a political agenda is very dangerous. What do you think? Tell us in the comments. Follow for news every hour.",
+   "src": "NPR Illinois",
+   "vis": {
+    "type": "outro",
+    "photo": "img-0.jpg",
+    "caption": "Prime Minister Gadi Eisenkot",
+    "at": "Eisenkot",
+    "see": "Gadi Eisenkot",
+    "q": "What do you think?",
+    "cta": "Follow for news every hour",
+    "credit": "File photo: Roi Boshi, CC BY-SA 3.0"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Roi Boshi, CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Protest_encampment_in_Lewinsky%27s_garden._South_Tel_Aviv._Sep._2011.jpg",
+   "title": "Protest encampment in Lewinsky's garden. South Tel Aviv. Sep. 2011.jpg",
+   "q": "Tel Aviv protest"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: U.S. Embassy Tel Aviv, 2017, Public domain (US government, DVIDS)",
+   "old": true,
+   "rel": true,
+   "page": "https://www.dvidshub.net/video/509622/idf-officers-visit-uss-george-h-w-bush-sea",
+   "title": "IDF Officers Visit USS George H. W. Bush at Sea",
+   "q": "Yair Golan",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: Trump White House Archived, 2020, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:President_Trump_Participates_in_a_Bilateral_Meeting_with_the_Prime_Minister_of_the_State_of_Israel_January_27_2020.webm",
+   "title": "President Trump Participates in a Bilateral Meeting with the Prime Minister of the State of Israel January 27 2020.webm",
+   "q": "Israel government meeting",
+   "seg": 0
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "FILE FOOTAGE: Trump White House Archived, 2020, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:President_Trump_Participates_in_a_Bilateral_Meeting_with_the_Prime_Minister_of_the_State_of_Israel_January_27_2020.webm",
+   "title": "President Trump Participates in a Bilateral Meeting with the Prime Minister of the State of Israel January 27 2020.webm",
+   "q": "Israel government meeting",
+   "seg": 1
+  },
+  {
+   "file": "clip-3.mp4",
+   "credit": "FILE FOOTAGE: Trump White House Archived, 2020, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:President_Trump_Participates_in_a_Bilateral_Meeting_with_the_Prime_Minister_of_the_State_of_Israel_January_27_2020.webm",
+   "title": "President Trump Participates in a Bilateral Meeting with the Prime Minister of the State of Israel January 27 2020.webm",
+   "q": "Israel government meeting",
+   "seg": 2
+  }
+ ],
+ "ms_voice": "en-US-BrianNeural",
+ "ms_rate": "+12%",
+ "ms_pitch": "+5Hz",
+ "ms_volume": "+8%",
+ "ms_punch": "soft"
+}
