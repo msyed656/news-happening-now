@@ -1,0 +1,286 @@
+{
+ "id": "0808-short",
+ "flavor": "mystery",
+ "format": "short",
+ "style": "journalism",
+ "tone": "conflict",
+ "comp": "studio",
+ "voice": "af_heart",
+ "date": "Dec 21, 2026",
+ "region": "Kuala Lumpur",
+ "title": "Malaysia Ally Withdraws Support From PM Anwar Ibrahim #shorts",
+ "story": "Malaysia headed for snap polls? Key ally 'loses confidence' in PM Anwar, withdraws support days after his",
+ "sources": [
+  "apnews.com: https://apnews.com/article/malaysia-anwar-partner-withdraw-0808ff89a3b66483c08d2ddfe1ddcb8c",
+  "astroawani.com: https://international.astroawani.com/politics-news/malaysias-barisan-nasional-coalition-withdraws-support-pm-ministers-resign",
+  "indiatimes.com: https://timesofindia.indiatimes.com/world/rest-of-world/malaysia-headed-for-snap-polls-key-ally-loses-confidence-in-pm-anwar-withdraws-support-days-after-his-claim-of-plot-to-topple-govt/articleshow/136908783.cms",
+  "tbsnews.net: https://www.tbsnews.net/worldbiz/asia/malaysias-barisan-nasional-coalition-withdraws-support-pm-ministers-resign-1638816",
+  "thevibes.com: https://www.thevibes.com/articles/news/131015/breaking-point-in-putrajaya-bn-exits-the-madani-coalition-what-comes-next",
+  "wtaq.com: https://wtaq.com/2026/12/20/malaysias-barisan-nasional-coalition-withdraws-support-for-pm-ministers-to-resign/"
+ ],
+ "image_queries": [
+  "Kuala Lumpur Malaysia",
+  "Anwar Ibrahim"
+ ],
+ "footage_queries": [
+  "Kuala Lumpur Malaysia",
+  "Parliament of Malaysia",
+  "Anwar Ibrahim",
+  "Barisan Nasional",
+  "Malaysian flag"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "Just days after denying any plot, a key political ally abruptly pulled its support from Malaysia's prime minister.",
+   "src": "apnews.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "SUDDEN SHIFT",
+    "big": "Key Ally Pulls Support | From Malaysia PM",
+    "sub": "Days after denials",
+    "subAt": "denials",
+    "photo": "img-0.jpg",
+    "see": "Anwar Ibrahim",
+    "credit": "File photo: Chatham House, London, CC BY 2.0"
+   }
+  },
+  {
+   "id": "01-photo",
+   "text": "Barisan Nasional announced it is withdrawing from the unity government and pulling all ministers from the Cabinet.",
+   "src": "thevibes.com",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-10.mp4",
+    "caption": "Cabinet ministers resign",
+    "at": "Cabinet",
+    "see": "Kuala Lumpur Malaysia",
+    "credit": "FILE FOOTAGE: Philippine Government - Radio Television Malacañang, 2023, Public domain"
+   }
+  },
+  {
+   "id": "02-number",
+   "text": "The Business Standard notes the Malaysian ringgit slid to its lowest in over a year, softening against the dollar.",
+   "src": "tbsnews.net",
+   "vis": {
+    "type": "number",
+    "title": "Market Impact",
+    "items": [
+     {
+      "value": "4.194",
+      "label": "Ringgit against US dollar",
+      "at": "slid"
+     }
+    ],
+    "bg": "clip-11.mp4",
+    "credit": "FILE FOOTAGE: Philippine Government - Radio Television Malacañang, 2023, Public domain"
+   }
+  },
+  {
+   "id": "03-quote",
+   "text": "Barisan Nasional Chairman Ahmad Zahid Hamidi claims the move is an attempt to create divisions within UMNO.",
+   "src": "astroawani.com",
+   "vis": {
+    "type": "quote",
+    "quote": "This move by the prime minister is seen as an attempt to create divisions",
+    "who": "Ahmad Zahid Hamidi, Deputy PM",
+    "at": "claims",
+    "photo": "clip-9.mp4",
+    "see": "Ahmad Zahid Hamidi",
+    "credit": "FILE FOOTAGE: Philippine Government - Radio Television Malacañang, 2023, Public domain",
+    "bg": "clip-9.mp4"
+   },
+   "say": "Barisan Nasional Chairman ah-MAHD Zahid Haahmeedi claims the move is an attempt to create divisions within UMNO."
+  },
+  {
+   "id": "04-list",
+   "text": "Officials confirm Anwar Ibrahim still retains a simple parliamentary majority with 126 seats, though he loses his supermajority.",
+   "src": "reuters.com",
+   "vis": {
+    "type": "list",
+    "title": "Parliamentary Impact",
+    "items": [
+     {
+      "label": "126 seats retained",
+      "at": "retains"
+     },
+     {
+      "label": "Supermajority lost",
+      "at": "loses"
+     }
+    ],
+    "bg": "clip-9.mp4",
+    "credit": "FILE FOOTAGE: Philippine Government - Radio Television Malacañang, 2023, Public domain"
+   },
+   "say": "Officials confirm Anwar ib-ruh-HEEM still retains a simple parliamentary majority with 126 seats, though he loses his supermajority."
+  },
+  {
+   "id": "05-outro",
+   "text": "What does this political crisis mean for Malaysia's future stability? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "What does this political crisis mean for stability?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Chatham House, London, CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Anwar_Ibrahim,_Deputy_Prime_Minister,_Malaysia_(1993-98)_(14452317635)_(cropped).jpg",
+   "title": "Anwar Ibrahim, Deputy Prime Minister, Malaysia (1993-98) (14452317635) (cropped).jpg",
+   "q": "Anwar Ibrahim"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: Peter P. Othagoer, CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Passer_montanus_malaccensis_@_Kuala_Lumpur,_Malaysia_(1).jpg",
+   "title": "Passer montanus malaccensis @ Kuala Lumpur, Malaysia (1).jpg",
+   "q": "Kuala Lumpur Malaysia"
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: GerifalteDelSabana, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Butorides_striata_javanica_@_Kuala_Lumpur,_Malaysia_(1).jpg",
+   "title": "Butorides striata javanica @ Kuala Lumpur, Malaysia (1).jpg",
+   "q": "Kuala Lumpur Malaysia"
+  },
+  {
+   "file": "img-3.jpg",
+   "credit": "File photo: Chatham House, London, CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Anwar_Ibrahim,_Deputy_Prime_Minister,_Malaysia_(1993-98)_(14452317635).jpg",
+   "title": "Anwar Ibrahim, Deputy Prime Minister, Malaysia (1993-98) (14452317635).jpg",
+   "q": "Anwar Ibrahim"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: jazzcool, 2018, CC BY 3.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:KL_Monorail_-_MRL_-_Kuala_Lumpur_-_Malaysia_-_Bahn_-_Train_-_Railway.webm",
+   "title": "KL Monorail - MRL - Kuala Lumpur - Malaysia - Bahn - Train - Railway.webm",
+   "q": "Kuala Lumpur Malaysia",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: jazzcool, 2018, CC BY 3.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:KL_Monorail_-_MRL_-_Kuala_Lumpur_-_Malaysia_-_Bahn_-_Train_-_Railway.webm",
+   "title": "KL Monorail - MRL - Kuala Lumpur - Malaysia - Bahn - Train - Railway.webm",
+   "q": "Kuala Lumpur Malaysia",
+   "seg": 1
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "FILE FOOTAGE: jazzcool, 2018, CC BY 3.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:KL_Monorail_-_MRL_-_Kuala_Lumpur_-_Malaysia_-_Bahn_-_Train_-_Railway.webm",
+   "title": "KL Monorail - MRL - Kuala Lumpur - Malaysia - Bahn - Train - Railway.webm",
+   "q": "Kuala Lumpur Malaysia",
+   "seg": 2
+  },
+  {
+   "file": "clip-3.mp4",
+   "credit": "FILE FOOTAGE: Meandkancil2020, 2020, CC BY-SA 4.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Malaysia-Airlines-_Negaraku_-MH89-A350-941-Landing-Kuala-Lumpur-_KLIA_-from-Tokyo-_Narita_-_ZAM.ogv",
+   "title": "Malaysia-Airlines- Negaraku -MH89-A350-941-Landing-Kuala-Lumpur- KLIA -from-Tokyo- Narita - ZAM.ogv",
+   "q": "Kuala Lumpur Malaysia",
+   "seg": 0
+  },
+  {
+   "file": "clip-4.mp4",
+   "credit": "FILE FOOTAGE: Meandkancil2020, 2020, CC BY-SA 4.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Malaysia-Airlines-_Negaraku_-MH89-A350-941-Landing-Kuala-Lumpur-_KLIA_-from-Tokyo-_Narita_-_ZAM.ogv",
+   "title": "Malaysia-Airlines- Negaraku -MH89-A350-941-Landing-Kuala-Lumpur- KLIA -from-Tokyo- Narita - ZAM.ogv",
+   "q": "Kuala Lumpur Malaysia",
+   "seg": 1
+  },
+  {
+   "file": "clip-5.mp4",
+   "credit": "FILE FOOTAGE: Meandkancil2020, 2020, CC BY-SA 4.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Malaysia-Airlines-_Negaraku_-MH89-A350-941-Landing-Kuala-Lumpur-_KLIA_-from-Tokyo-_Narita_-_ZAM.ogv",
+   "title": "Malaysia-Airlines- Negaraku -MH89-A350-941-Landing-Kuala-Lumpur- KLIA -from-Tokyo- Narita - ZAM.ogv",
+   "q": "Kuala Lumpur Malaysia",
+   "seg": 2
+  },
+  {
+   "file": "clip-6.mp4",
+   "credit": "FILE FOOTAGE: jazzcool, 2018, CC BY 3.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:KTM_Train_-_Malaysia_-_Kuala_Lumpur_-_Bahn_-_Railway_-_Vonat_-_Keretapi.webm",
+   "title": "KTM Train - Malaysia - Kuala Lumpur - Bahn - Railway - Vonat - Keretapi.webm",
+   "q": "Kuala Lumpur Malaysia",
+   "seg": 0
+  },
+  {
+   "file": "clip-7.mp4",
+   "credit": "FILE FOOTAGE: jazzcool, 2018, CC BY 3.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:KTM_Train_-_Malaysia_-_Kuala_Lumpur_-_Bahn_-_Railway_-_Vonat_-_Keretapi.webm",
+   "title": "KTM Train - Malaysia - Kuala Lumpur - Bahn - Railway - Vonat - Keretapi.webm",
+   "q": "Kuala Lumpur Malaysia",
+   "seg": 1
+  },
+  {
+   "file": "clip-8.mp4",
+   "credit": "FILE FOOTAGE: jazzcool, 2018, CC BY 3.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:KTM_Train_-_Malaysia_-_Kuala_Lumpur_-_Bahn_-_Railway_-_Vonat_-_Keretapi.webm",
+   "title": "KTM Train - Malaysia - Kuala Lumpur - Bahn - Railway - Vonat - Keretapi.webm",
+   "q": "Kuala Lumpur Malaysia",
+   "seg": 2
+  },
+  {
+   "file": "clip-9.mp4",
+   "credit": "FILE FOOTAGE: Philippine Government - Radio Television Malacañang, 2023, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Wreath-Laying_at_the_Rizal_Monument_%26_Departure_from_Manila_of_Prime_Minister_Anwar_Ibrahim_of_Malaysia_-_2_March_2023.webm",
+   "title": "Wreath-Laying at the Rizal Monument & Departure from Manila of Prime Minister Anwar Ibrahim of Malaysia - 2 March 2023.webm",
+   "q": "Anwar Ibrahim",
+   "seg": 0
+  },
+  {
+   "file": "clip-10.mp4",
+   "credit": "FILE FOOTAGE: Philippine Government - Radio Television Malacañang, 2023, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Wreath-Laying_at_the_Rizal_Monument_%26_Departure_from_Manila_of_Prime_Minister_Anwar_Ibrahim_of_Malaysia_-_2_March_2023.webm",
+   "title": "Wreath-Laying at the Rizal Monument & Departure from Manila of Prime Minister Anwar Ibrahim of Malaysia - 2 March 2023.webm",
+   "q": "Anwar Ibrahim",
+   "seg": 1
+  },
+  {
+   "file": "clip-11.mp4",
+   "credit": "FILE FOOTAGE: Philippine Government - Radio Television Malacañang, 2023, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Wreath-Laying_at_the_Rizal_Monument_%26_Departure_from_Manila_of_Prime_Minister_Anwar_Ibrahim_of_Malaysia_-_2_March_2023.webm",
+   "title": "Wreath-Laying at the Rizal Monument & Departure from Manila of Prime Minister Anwar Ibrahim of Malaysia - 2 March 2023.webm",
+   "q": "Anwar Ibrahim",
+   "seg": 2
+  }
+ ],
+ "pronunciation_hold": [
+  "Malaysia",
+  "Nasional",
+  "Malaysian"
+ ],
+ "speed": 1.03
+}
