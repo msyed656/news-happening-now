@@ -1,0 +1,234 @@
+{
+ "id": "0637-short",
+ "flavor": "mystery",
+ "format": "short",
+ "style": "editorial",
+ "tone": "serious",
+ "comp": "studio",
+ "voice": "af_heart",
+ "date": "Dec 21, 2026",
+ "region": "Washington D.C.",
+ "title": "Trump Officials Celebrate As 17 States Shrink From Crackdown #shorts",
+ "story": "Trump Officials Celebrate Immigrant Exodus With an Eye Toward Accelerating It",
+ "sources": [
+  "mcgill.ca: https://www.mcgill.ca/it/fr/aggregator/sources/1",
+  "google.com: https://news.google.com/home/sections/CAQiSkNCQVNNUW9JTDIwdk1ETm5aRFVTQW1WdUdnSlZVeUlPQ0FRYUNnb0lMMjB2TURWcWFHY3FEUW9MRWdsSVpXRmtiR2x1WlhNb0FBKioIAComCAoiIENCQVNFZ29JTDIwdk1ETm5aRFVTQW1WdUdnSlZVeWdBUAFQAQ?hl=en-US&gl=US&ceid=US%3Aen",
+  "kawarthanow.com: https://kawarthanow.com/news-headlines/",
+  "whitehouse.gov: https://www.whitehouse.gov/presidential-actions/2026/02/national-angel-family-day-2026/",
+  "news-decoder.com: https://news-decoder.com/decoder-a-migration-in-how-americans-view-immigration/"
+ ],
+ "image_queries": [
+  "Stephen Miller official portrait",
+  "US Capitol Washington DC"
+ ],
+ "footage_queries": [
+  "White House Washington DC",
+  "US Capitol building",
+  "Washington DC streets",
+  "US border fence",
+  "immigration office sign",
+  "US Capitol dome",
+  "Washington DC aerial view",
+  "White House press briefing room",
+  "US Capitol dusk",
+  "Washington DC flags"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "Seventeen states have shrunk as more people leave the United States than arrive.",
+   "src": "google.com, mcgill.ca",
+   "vis": {
+    "type": "headline",
+    "kicker": "POPULATION SHIFT",
+    "big": "17 STATES SHRINK | MIGRATION LOW",
+    "sub": "Historic low in net international migration",
+    "subAt": "low",
+    "photo": "img-0.jpg",
+    "see": "US Capitol Washington DC",
+    "credit": "File photo: Alvesgaspar, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "01-headline",
+   "text": "Reports say Trump administration officials exulted in the news due to a recent immigration crackdown.",
+   "src": "whitehouse.gov, kawarthanow.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "OFFICIAL REACTION",
+    "big": "OFFICIALS EXULT | CRACKDOWN WORKS",
+    "sub": "White House celebrates departures",
+    "subAt": "departures",
+    "photo": "clip-0.mp4",
+    "see": "Stephen Miller official portrait",
+    "credit": "FILE FOOTAGE: Operation Ardent Vanguard, 2025, Public domain (US government, DVIDS)"
+   }
+  },
+  {
+   "id": "02-photo",
+   "text": "White House Chief of Staff Stephen Miller joined officials looking to accelerate this immigrant exodus.",
+   "src": "news-decoder.com, google.com",
+   "vis": {
+    "type": "photo",
+    "photo": "img-2.jpg",
+    "caption": "Stephen Miller and officials",
+    "at": "exodus",
+    "see": "Stephen Miller official portrait",
+    "credit": "File photo: Andra C Taylor Jr, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "03-number",
+   "text": "The Census Bureau confirmed that net international migration hit a historic low.",
+   "src": "mcgill.ca, kawarthanow.com",
+   "vis": {
+    "type": "number",
+    "title": "Migration Metric",
+    "items": [
+     {
+      "value": "17",
+      "label": "states shrunk"
+     }
+    ],
+    "bg": "clip-0.mp4",
+    "credit": "FILE FOOTAGE: Operation Ardent Vanguard, 2025, Public domain (US government, DVIDS)"
+   }
+  },
+  {
+   "id": "04-headline",
+   "text": "Officials confirm the population outflows result from enforcement policies, but the long term economic fallout remains unconfirmed.",
+   "src": "whitehouse.gov, news-decoder.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "UNCONFIRMED IMPACT",
+    "big": "LONG TERM EFFECTS | STILL UNFOLDING",
+    "sub": "Economic fallout remains unclear",
+    "subAt": "unclear",
+    "photo": "img-0.jpg",
+    "see": "White House Washington DC",
+    "credit": "File photo: Alvesgaspar, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "05-headline",
+   "text": "The administration is eyeing further measures to accelerate the outflow of immigrants.",
+   "src": "google.com, mcgill.ca",
+   "vis": {
+    "type": "headline",
+    "kicker": "NEXT STEPS",
+    "big": "ACCELERATING | THE EXODUS",
+    "sub": "Further enforcement measures planned",
+    "subAt": "planned",
+    "photo": "img-1.jpg",
+    "see": "US Capitol Washington DC",
+    "credit": "File photo: DXR, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "06-outro",
+   "vis": {
+    "type": "outro",
+    "q": "What does a shrinking population mean for the economy?",
+    "cta": "Follow for news every hour"
+   },
+   "text": "What does a shrinking population mean for the economy? Tell us in the comments. Follow for news every hour.",
+   "src": ""
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Alvesgaspar, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Capitol_Washington_October_2016-1.jpg",
+   "title": "Capitol Washington October 2016-1.jpg",
+   "q": "US Capitol Washington DC"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: DXR, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:U.S._Capitol,_Washington,_D.C.,_West_View_20110826_1.jpg",
+   "title": "U.S. Capitol, Washington, D.C., West View 20110826 1.jpg",
+   "q": "US Capitol Washington DC"
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: Andra C Taylor Jr, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:US_Capitol,_Washington,_DC_USA.jpg",
+   "title": "US Capitol, Washington, DC USA.jpg",
+   "q": "US Capitol Washington DC"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: Operation Ardent Vanguard, 2025, Public domain (US government, DVIDS)",
+   "old": true,
+   "rel": true,
+   "page": "https://www.dvidshub.net/video/986012/unloading-fence-posts-concertina-wire-b-roll",
+   "title": "Unloading fence posts for concertina wire (B-Roll)",
+   "q": "US border fence",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: https://www.youtube.com/c/WhiteHouse/, 2021, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:President_Biden_Signs_Executive_Orders_Advancing_His_Priority_to_Modernize_Our_Immigration_System.webm",
+   "title": "President Biden Signs Executive Orders Advancing His Priority to Modernize Our Immigration System.webm",
+   "q": "immigration office sign",
+   "seg": 0
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "FILE FOOTAGE: https://www.youtube.com/c/WhiteHouse/, 2021, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:President_Biden_Signs_Executive_Orders_Advancing_His_Priority_to_Modernize_Our_Immigration_System.webm",
+   "title": "President Biden Signs Executive Orders Advancing His Priority to Modernize Our Immigration System.webm",
+   "q": "immigration office sign",
+   "seg": 1
+  },
+  {
+   "file": "clip-3.mp4",
+   "credit": "FILE FOOTAGE: https://www.youtube.com/c/WhiteHouse/, 2021, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:President_Biden_Signs_Executive_Orders_Advancing_His_Priority_to_Modernize_Our_Immigration_System.webm",
+   "title": "President Biden Signs Executive Orders Advancing His Priority to Modernize Our Immigration System.webm",
+   "q": "immigration office sign",
+   "seg": 2
+  },
+  {
+   "file": "clip-4.mp4",
+   "credit": "FILE FOOTAGE: USDAgov, Take, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:World_War_II_aircraft_fly_above_the_skies_of_Washington,_D_C_on_Friday,_May_8,_2015_on_the_70th_anniversary_of_Victory_in_Europe_(VE)_Day,_as_part_of_the_Arsenal_of_Democracy_World_War_II_Victory_Capitol_Flyove_(20150508-OC-LSC-0105).webm",
+   "title": "World War II aircraft fly above the skies of Washington, D C on Friday, May 8, 2015 on the 70th anniversary of Victory in Europe (VE) Day, as part of the Arsenal of Democracy World War II Victory Capitol Flyove (20150508-OC-LSC-0105).webm",
+   "q": "US Capitol Washington DC",
+   "seg": 0
+  },
+  {
+   "file": "clip-5.mp4",
+   "credit": "FILE FOOTAGE: USDAgov, Take, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:World_War_II_aircraft_fly_above_the_skies_of_Washington,_D_C_on_Friday,_May_8,_2015_on_the_70th_anniversary_of_Victory_in_Europe_(VE)_Day,_as_part_of_the_Arsenal_of_Democracy_World_War_II_Victory_Capitol_Flyove_(20150508-OC-LSC-0105).webm",
+   "title": "World War II aircraft fly above the skies of Washington, D C on Friday, May 8, 2015 on the 70th anniversary of Victory in Europe (VE) Day, as part of the Arsenal of Democracy World War II Victory Capitol Flyove (20150508-OC-LSC-0105).webm",
+   "q": "US Capitol Washington DC",
+   "seg": 1
+  },
+  {
+   "file": "clip-6.mp4",
+   "credit": "FILE FOOTAGE: USDAgov, Take, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:World_War_II_aircraft_fly_above_the_skies_of_Washington,_D_C_on_Friday,_May_8,_2015_on_the_70th_anniversary_of_Victory_in_Europe_(VE)_Day,_as_part_of_the_Arsenal_of_Democracy_World_War_II_Victory_Capitol_Flyove_(20150508-OC-LSC-0105).webm",
+   "title": "World War II aircraft fly above the skies of Washington, D C on Friday, May 8, 2015 on the 70th anniversary of Victory in Europe (VE) Day, as part of the Arsenal of Democracy World War II Victory Capitol Flyove (20150508-OC-LSC-0105).webm",
+   "q": "US Capitol Washington DC",
+   "seg": 2
+  }
+ ],
+ "speed": 1.03
+}
