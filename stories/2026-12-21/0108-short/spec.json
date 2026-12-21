@@ -1,0 +1,254 @@
+{
+ "id": "0108-short",
+ "flavor": "care",
+ "format": "short",
+ "style": "editorial",
+ "tone": "serious",
+ "comp": "studio",
+ "voice": "ms:en-US-BrianNeural",
+ "date": "Dec 21, 2026",
+ "region": "United States",
+ "title": "Christmas Storm Threatens 35 States And Millions Of Holiday Travelers #shorts",
+ "story": "Christmas week storm begins in West with feet of snow possible as 35+ states brace for impacts",
+ "sources": [
+  "cbsnews.com: https://www.cbsnews.com/news/holiday-travel-maps-storm-latest-forecast/",
+  "hindustantimes.com: https://www.hindustantimes.com/world-news/us-news/christmas-week-storm-threatens-travel-across-35-us-states-with-snow-flooding-and-severe-weather-check-alerts-and-warnings-101797686434370.html",
+  "deeparrival.com: https://deeparrival.com/news/christmas-week-storm-35-states-travel-december-22-25-2026/",
+  "ibtimes.com: https://mx.ibtimes.com/christmas-week-us-storm-travel-7360"
+ ],
+ "image_queries": [
+  "Washington Cascades snow",
+  "US winter storm radar"
+ ],
+ "footage_queries": [
+  "Washington Cascades snow",
+  "US winter storm",
+  "holiday travel traffic",
+  "snow covered highway",
+  "severe thunderstorm rain",
+  "airport holiday crowds",
+  "winter snow storm",
+  "mountain snow storm",
+  "heavy winter snow",
+  "US weather radar"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "A major, multi-day cross-country storm system is developing and moving across the United States, threatening over 35 states as millions of holiday travelers head out.",
+   "src": "cbsnews.com, hindustantimes.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "MAJOR STORM",
+    "big": "35+ States | Brace For Impact",
+    "sub": "Christmas week storm begins",
+    "subAt": "storm",
+    "see": "Winter storm"
+   },
+   "say": "A major, mull-tee-day cross-country storm system is developing and moving across the United States, threatening over 35 states as millions of holiday travelers head out."
+  },
+  {
+   "id": "01-number",
+   "text": "The system began moving ashore in the West over the weekend, with up to three feet of snow possible in the Washington Cascades.",
+   "src": "deeparrival.com, ibtimes.com",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-0.mp4",
+    "caption": "Snow Forecast",
+    "credit": "FILE FOOTAGE: NOAA, 30 J, Public domain"
+   }
+  },
+  {
+   "id": "02-number",
+   "text": "Mountain areas expect wind gusts exceeding 50 mph, which threatens power outages during the busy travel week.",
+   "src": "hindustantimes.com, ibtimes.com",
+   "vis": {
+    "type": "number",
+    "title": "Wind Gusts",
+    "items": [
+     {
+      "value": "50+",
+      "label": "mph wind gusts",
+      "at": "50"
+     }
+    ],
+    "bg": "clip-2.mp4",
+    "credit": "FILE FOOTAGE: NOAA, 30 J, Public domain"
+   }
+  },
+  {
+   "id": "03-quote",
+   "text": "CBS meteorologist Andrew Kozak stated that the timing could be much worse, noting the storm affects nearly all of the lower 48 states.",
+   "src": "cbsnews.com",
+   "vis": {
+    "type": "quote",
+    "quote": "The timing could be much worse",
+    "who": "Andrew Kozak, CBS Meteorologist",
+    "at": "worse",
+    "bg": "clip-6.mp4",
+    "credit": "FILE FOOTAGE: Voice of America, 2020, Public domain"
+   }
+  },
+  {
+   "id": "04-photo",
+   "text": "The storm will track through the Plains, Midwest, Deep South, and East Coast through Christmas Day, bringing severe weather and heavy rain.",
+   "src": "cbsnews.com, hindustantimes.com",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-1.mp4",
+    "caption": "Cross-country storm path",
+    "at": "Coast",
+    "see": "US weather map",
+    "credit": "FILE FOOTAGE: NOAA, 30 J, Public domain"
+   }
+  },
+  {
+   "id": "05-outro",
+   "text": "How will this massive storm affect your holiday travel plans? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How will this storm affect your travel?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: NOAA, 30 J, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:NOAA_Satellites_Monitor_Massive_Winter_Storm_(NESDIS_2026-01-30_2026_01_30_Massive_Winter_Storm).webm",
+   "title": "NOAA Satellites Monitor Massive Winter Storm (NESDIS 2026-01-30 2026 01 30 Massive Winter Storm).webm",
+   "q": "Winter storm",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: NOAA, 30 J, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:NOAA_Satellites_Monitor_Massive_Winter_Storm_(NESDIS_2026-01-30_2026_01_30_Massive_Winter_Storm).webm",
+   "title": "NOAA Satellites Monitor Massive Winter Storm (NESDIS 2026-01-30 2026 01 30 Massive Winter Storm).webm",
+   "q": "Winter storm",
+   "seg": 1
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "FILE FOOTAGE: NOAA, 30 J, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:NOAA_Satellites_Monitor_Massive_Winter_Storm_(NESDIS_2026-01-30_2026_01_30_Massive_Winter_Storm).webm",
+   "title": "NOAA Satellites Monitor Massive Winter Storm (NESDIS 2026-01-30 2026 01 30 Massive Winter Storm).webm",
+   "q": "Winter storm",
+   "seg": 2
+  },
+  {
+   "file": "clip-3.mp4",
+   "credit": "FILE FOOTAGE: NASA Goddard, 2012, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:The_Ocean_A_Driving_Force_for_Weather_and_Climate.webm",
+   "title": "The Ocean A Driving Force for Weather and Climate.webm",
+   "q": "US weather map",
+   "seg": 0
+  },
+  {
+   "file": "clip-4.mp4",
+   "credit": "FILE FOOTAGE: NASA Goddard, 2012, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:The_Ocean_A_Driving_Force_for_Weather_and_Climate.webm",
+   "title": "The Ocean A Driving Force for Weather and Climate.webm",
+   "q": "US weather map",
+   "seg": 1
+  },
+  {
+   "file": "clip-5.mp4",
+   "credit": "FILE FOOTAGE: NASA Goddard, 2012, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:The_Ocean_A_Driving_Force_for_Weather_and_Climate.webm",
+   "title": "The Ocean A Driving Force for Weather and Climate.webm",
+   "q": "US weather map",
+   "seg": 2
+  },
+  {
+   "file": "clip-6.mp4",
+   "credit": "FILE FOOTAGE: Voice of America, 2020, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Heavy_Snow_Blankets_Towns_in_Washington_State.webm",
+   "title": "Heavy Snow Blankets Towns in Washington State.webm",
+   "q": "Washington Cascades snow",
+   "seg": 0
+  },
+  {
+   "file": "clip-7.mp4",
+   "credit": "FILE FOOTAGE: Voice of America, 2020, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Heavy_Snow_Blankets_Towns_in_Washington_State.webm",
+   "title": "Heavy Snow Blankets Towns in Washington State.webm",
+   "q": "Washington Cascades snow",
+   "seg": 1
+  },
+  {
+   "file": "clip-8.mp4",
+   "credit": "FILE FOOTAGE: Voice of America, 2020, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Heavy_Snow_Blankets_Towns_in_Washington_State.webm",
+   "title": "Heavy Snow Blankets Towns in Washington State.webm",
+   "q": "Washington Cascades snow",
+   "seg": 2
+  },
+  {
+   "file": "clip-9.mp4",
+   "credit": "FILE FOOTAGE: GOES imagery: CSU/CIRA &amp; NOAA, Take, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Potent_Winter_Storm_for_Much_of_the_US_(CIRA_2026-01-26_-_nolabels).webm",
+   "title": "Potent Winter Storm for Much of the US (CIRA 2026-01-26 - nolabels).webm",
+   "q": "US winter storm",
+   "seg": 0
+  },
+  {
+   "file": "clip-10.mp4",
+   "credit": "FILE FOOTAGE: Indiana National Guard Headquarters, 2022, Public domain (US government, DVIDS)",
+   "old": true,
+   "rel": true,
+   "page": "https://www.dvidshub.net/video/830306/blizzard-blast-2022",
+   "title": "Blizzard Blast 2022",
+   "q": "snow covered highway",
+   "seg": 0
+  },
+  {
+   "file": "clip-11.mp4",
+   "credit": "FILE FOOTAGE: 118th Wing, Tennessee Air National Guard, 2026, Public domain (US government, DVIDS)",
+   "old": true,
+   "rel": true,
+   "page": "https://www.dvidshub.net/video/995434/clearing-roads-snow-and-ice",
+   "title": "Clearing the roads of snow and ice",
+   "q": "winter snow storm",
+   "seg": 0
+  },
+  {
+   "file": "clip-12.mp4",
+   "credit": "FILE FOOTAGE: Marine Corps Air Ground Combat Center, 2023, Public domain (US government, DVIDS)",
+   "old": true,
+   "rel": true,
+   "page": "https://www.dvidshub.net/video/889429/marines-bring-mwtc-back-into-working-order-after-historic-snowstorm",
+   "title": "Marines bring MWTC back into working order after historic snowstorm",
+   "q": "heavy winter snow",
+   "seg": 0
+  }
+ ],
+ "ms_voice": "en-US-BrianNeural",
+ "ms_rate": "+12%",
+ "ms_pitch": "+5Hz",
+ "ms_volume": "+8%",
+ "ms_punch": "soft"
+}
