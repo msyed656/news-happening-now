@@ -1,12 +1,6 @@
 {
  "checks": [
   {
-   "at": "2026-12-15T17:12:33.084Z",
-   "ok": true,
-   "problems": [],
-   "actions": []
-  },
-  {
    "at": "2026-12-15T17:50:55.267Z",
    "ok": true,
    "problems": [],
@@ -7862,7 +7856,30 @@
     }
    ],
    "actions": []
+  },
+  {
+   "at": "2026-12-21T09:07:58.009Z",
+   "ok": false,
+   "problems": [
+    {
+     "what": "Hourly Short is late",
+     "detail": "last one uploaded 1.4 h ago: https://youtube.com/shorts/MpQIATb69q4"
+    },
+    {
+     "what": "Run 50757026727 failed",
+     "detail": "Azure voice failed: check AZURE_SPEECH_KEY / region, or the free monthly limit.",
+     "fix": "human",
+     "log": "make\tMake the video\t2026-12-21T08:44:38.4907959Z if (spec.pronunciation_hold?.length) throw new Error(`pronunciation still wrong for: ${spec.pronunciation_hold.join(', ')} (add a respelling to kit/qa/news-terms.tsv); not uploaded`);\nmake\tMake the video\t2026-12-21T08:44:38.4909376Z Error: pronunciation still wrong for: Snohomish (add a respelling to kit/qa/news-terms.tsv); not uploaded\nmake\tMake the video\t2026-12-21T08:44:38.4971159Z UPLOAD FAILED: \nmake\tMake the video\t2026-12-21T08:44:38.5403295Z ##[error]Process completed with exit code 1."
+    },
+    {
+     "what": "Run 50752750341 failed",
+     "detail": "Azure voice failed: check AZURE_SPEECH_KEY / region, or the free monthly limit.",
+     "fix": "human",
+     "log": "make\tMake the video\t2026-12-21T08:14:27.9032950Z if (spec.pronunciation_hold?.length) throw new Error(`pronunciation still wrong for: ${spec.pronunciation_hold.join(', ')} (add a respelling to kit/qa/news-terms.tsv); not uploaded`);\nmake\tMake the video\t2026-12-21T08:14:27.9035292Z Error: pronunciation still wrong for: Malaysia, Nasional, Malaysian (add a respelling to kit/qa/news-terms.tsv); not uploaded\nmake\tMake the video\t2026-12-21T08:14:27.9097394Z UPLOAD FAILED: \nmake\tMake the video\t2026-12-21T08:14:27.9506164Z ##[error]Process completed with exit code 1."
+    }
+   ],
+   "actions": []
   }
  ],
- "status": "Run 50757026727 failed; Run 50752750341 failed"
+ "status": "Hourly Short is late; Run 50757026727 failed; Run 50752750341 failed"
 }
