@@ -1,0 +1,141 @@
+{
+ "id": "2108-short",
+ "flavor": "news",
+ "format": "short",
+ "style": "editorial",
+ "tone": "tragedy",
+ "comp": "studio",
+ "voice": "af_heart",
+ "date": "Dec 21, 2026",
+ "region": "Iceland",
+ "title": "Police Shot Two Polar Bears In Iceland After Rare Sighting #shorts",
+ "story": "2 polar bears wandered into Iceland. They were then shot and killed",
+ "sources": [
+  "geo.tv: https://www.geo.tv/latest/696001-two-polar-bears-shot-dead-in-iceland-after-rare-sighting-near-farm",
+  "theanimalreader.com: https://www.theanimalreader.com/2026/12/21/two-polar-bears-believed-to-be-mother-and-cub-shot-dead-in-iceland/",
+  "yahoo.com: https://nz.news.yahoo.com/two-polar-bears-killed-iceland-185942801.html",
+  "cbc.ca: https://www.cbc.ca/news/world/polar-bears-killed-iceland-9.7470644",
+  "mirror.co.uk: https://www.mirror.co.uk/news/world-news/polar-bears-iceland-shot-dead-37999350",
+  "newscord.org: https://newscord.org/article/icelandic-police-kill-two-polar-bears-after-rare-sighting--Story_20261221_Twopolarbearskilledi9bc69976"
+ ],
+ "image_queries": [
+  "Skagi peninsula Iceland",
+  "Marine and Freshwater Research Institute Reykjavík"
+ ],
+ "footage_queries": [
+  "Icelandic Coast Guard helicopter",
+  "Skagi peninsula Iceland",
+  "polar bear ice floe",
+  "Icelandic police car",
+  "Reykjavík harbor",
+  "Icelandic landscape winter",
+  "Greenland sea ice",
+  "northwestern Iceland coast",
+  "thermal imaging drone",
+  "Marine Research Institute Iceland"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "Roughly 600 polar bear sightings have been recorded in Iceland since the ninth century, according to the Icelandic Institute of Natural History.",
+   "src": "geo.tv",
+   "vis": {
+    "type": "headline",
+    "kicker": "RARE SIGHTING",
+    "big": "600 SIGHTINGS | IN ICELAND",
+    "sub": "Recorded since the ninth century",
+    "subAt": "century",
+    "photo": "img-0.jpg",
+    "see": "Skagi peninsula Iceland",
+    "credit": "File photo: Claus Ableiter, CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "01-photo",
+   "text": "Two polar bears, believed to be a mother and her cub, came ashore in northwestern Iceland.",
+   "src": "theanimalreader.com",
+   "vis": {
+    "type": "photo",
+    "photo": "img-0.jpg",
+    "caption": "Bears ashore in Iceland",
+    "at": "Iceland",
+    "see": "polar bear on ice",
+    "credit": "File photo: Claus Ableiter, CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "02-number",
+   "text": "A search operation involved roughly 100 people, the coast guard, helicopters, and drones, according to Geo News, BBC, The Mirror, and CTV News.",
+   "src": "mirror.co.uk",
+   "vis": {
+    "type": "number",
+    "title": "Search Team",
+    "items": [
+     {
+      "value": "100",
+      "label": "People in search operation",
+      "at": "100"
+     }
+    ]
+   }
+  },
+  {
+   "id": "03-quote",
+   "text": "Police chief Birgir Jonasson says trying methods other than killing them carries significant risk.",
+   "src": "geo.tv",
+   "vis": {
+    "type": "quote",
+    "quote": "Trying methods other than killing them carries significant risk.",
+    "who": "Birgir Jonasson, Police Chief",
+    "at": "risk"
+   }
+  },
+  {
+   "id": "04-photo",
+   "text": "Police say the smaller bear was killed around midday on Sunday, and the larger bear shortly after midnight.",
+   "src": "yahoo.com",
+   "vis": {
+    "type": "photo",
+    "photo": "img-0.jpg",
+    "caption": "Bears shot by police",
+    "at": "midnight",
+    "see": "Icelandic Coast Guard",
+    "credit": "File photo: Claus Ableiter, CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "05-photo",
+   "text": "The carcasses are being transferred to the Marine and Freshwater Research Institute in Reykjavík for testing.",
+   "src": "geo.tv",
+   "vis": {
+    "type": "photo",
+    "photo": "img-0.jpg",
+    "caption": "Transferred to Reykjavík",
+    "at": "Reykjavík",
+    "see": "Marine and Freshwater Research Institute Reykjavík",
+    "credit": "File photo: Claus Ableiter, CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "06-outro",
+   "text": "How can authorities better handle rare wildlife arrivals? Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How can authorities better handle rare wildlife arrivals?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Claus Ableiter, CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:2_Arrival_of_Thor_-_Icelandic_Coast_Guard_2011-10-27_Reykjavik.jpg",
+   "title": "2 Arrival of Thor - Icelandic Coast Guard 2011-10-27 Reykjavik.jpg",
+   "q": "Icelandic Coast Guard"
+  }
+ ],
+ "clips": [],
+ "speed": 1.03
+}
