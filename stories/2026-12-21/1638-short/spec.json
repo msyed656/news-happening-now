@@ -1,0 +1,186 @@
+{
+ "id": "1638-short",
+ "flavor": "news",
+ "format": "short",
+ "style": "editorial",
+ "tone": "conflict",
+ "comp": "studio",
+ "voice": "ms:en-US-BrianNeural",
+ "date": "Dec 21, 2026",
+ "region": "Israel",
+ "title": "Netanyahu Supporters Riot in Tel Aviv Demanding Government Fall #shorts",
+ "story": "Netanyahu’s strategy: Turn violent protests into a path back to power",
+ "sources": [
+  "pbs.org: https://www.pbs.org/newshour/world/israels-prime-minister-condemns-anti-government-protest-that-turned-violent",
+  "ksl.com: https://www.ksl.com/article/51653314/netanyahu-takes-the-campaign-against-eisenkots-new-government-to-the-streets",
+  "wsws.org: https://www.wsws.org/en/articles/2026/12/20/pnoj-d20.html",
+  "timesofisrael.com: https://www.timesofisrael.com/cagily-whipping-up-protesters-netanyahu-stokes-a-fire-that-could-burn-israel-and-himself/",
+  "bignewsnetwork.com: https://www.bignewsnetwork.com/news/279516699/netanyahu-backed-protests-test-israels-hopes-for-a-diplomatic-reset",
+  "aa.com.tr: https://aa.com.tr/en/world/netanyahu-declares-start-of-struggle-against-israels-new-government-amid-street-protests/4157156"
+ ],
+ "image_queries": [
+  "Benjamin Netanyahu",
+  "Tel Aviv protest"
+ ],
+ "footage_queries": [
+  "Tel Aviv protest",
+  "Ayalon Highway Israel",
+  "Benjamin Netanyahu",
+  "Israel police water cannon",
+  "Tel Aviv riot",
+  "Kaplan intersection Tel Aviv",
+  "Benjamin Netanyahu video link",
+  "Gadi Eisenkot Israel",
+  "Tel Aviv demonstration",
+  "Israel protests highway"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "Thousands of right-wing protesters clashed with police in Tel Aviv during a mass anti-government rally.",
+   "src": "pbs.org",
+   "vis": {
+    "type": "headline",
+    "kicker": "TEL AVIV UNREST",
+    "big": "Protesters Clash | With Police",
+    "sub": "Thousands rally",
+    "subAt": "Thousands",
+    "photo": "img-0.jpg",
+    "see": "Tel Aviv protest",
+    "credit": "File photo: Roi Boshi, CC BY-SA 3.0"
+   },
+   "say": "Thousands of right-wing protesters clashed with police in Tel uh-veev during a mass anti-government rally."
+  },
+  {
+   "id": "01-photo",
+   "text": "Demonstrators blocked the Ayalon Highway, lit bonfires, and launched pyrotechnics while police responded with water cannons.",
+   "src": "reuters.com",
+   "vis": {
+    "type": "photo",
+    "photo": "img-0.jpg",
+    "caption": "Highway blocked in Tel Aviv",
+    "at": "blocked",
+    "see": "Ayalon Highway Israel",
+    "credit": "File photo: Roi Boshi, CC BY-SA 3.0"
+   },
+   "say": "Demonstrators blocked the eye-uh-lahn Highway, lit bonfires, and launched pyrotechnics while police responded with water cannons."
+  },
+  {
+   "id": "02-number",
+   "text": "AP and alternative reporting state that between 7,000 and 8,000 people participated in the demonstrations on Saturday night.",
+   "src": "apnews.com",
+   "vis": {
+    "type": "number",
+    "title": "Protester Estimate",
+    "items": [
+     {
+      "value": "8,000",
+      "label": "demonstrators",
+      "at": "8,000"
+     }
+    ]
+   }
+  },
+  {
+   "id": "03-quote",
+   "text": "Former Prime Minister Benjamin Netanyahu addressed the rally via video link, urging supporters to \"Bring down the government,\" calling it a \"government of lies, deceit, and breach of trust\".",
+   "src": "timesofisrael.com",
+   "vis": {
+    "type": "quote",
+    "quote": "Bring down the government",
+    "who": "Benjamin Netanyahu, Opposition Leader",
+    "at": "Bring"
+   }
+  },
+  {
+   "id": "04-headline",
+   "text": "Prime Minister Gadi Eisenkot condemned the surging street violence following the unrest.",
+   "src": "wsws.org",
+   "vis": {
+    "type": "headline",
+    "kicker": "OFFICIAL REACTION",
+    "big": "Eisenkot Condemns | Street Violence",
+    "sub": "Condemning riots",
+    "subAt": "Condemns",
+    "photo": "img-0.jpg",
+    "see": "Gadi Eisenkot",
+    "credit": "File photo: Roi Boshi, CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "05-list",
+   "text": "Police and media totals report that dozens of demonstrators were arrested and between 10 to 40+ police officers were injured.",
+   "src": "ksl.com",
+   "vis": {
+    "type": "list",
+    "title": "Incident Totals",
+    "items": [
+     {
+      "label": "Dozens arrested",
+      "at": "arrested"
+     },
+     {
+      "label": "Officers injured",
+      "at": "injured"
+     }
+    ]
+   }
+  },
+  {
+   "id": "06-outro",
+   "text": "How will these protests impact the stability of the new government? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How will these protests impact government stability?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Roi Boshi, CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Protest_encampment_in_Lewinsky%27s_garden._South_Tel_Aviv._Sep._2011.jpg",
+   "title": "Protest encampment in Lewinsky's garden. South Tel Aviv. Sep. 2011.jpg",
+   "q": "Tel Aviv protest"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: NYC Mayor's Office, 2026, CC BY 4.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:2026-07-21_Benjamin_Netanyahu_is_a_war_criminal._(20260722).webm",
+   "title": "2026-07-21 Benjamin Netanyahu is a war criminal. (20260722).webm",
+   "q": "Benjamin Netanyahu",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: NYC Mayor's Office, 2026, CC BY 4.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:2026-07-21_Benjamin_Netanyahu_is_a_war_criminal._(20260722).webm",
+   "title": "2026-07-21 Benjamin Netanyahu is a war criminal. (20260722).webm",
+   "q": "Benjamin Netanyahu",
+   "seg": 1
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "FILE FOOTAGE: NYC Mayor's Office, 2026, CC BY 4.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:2026-07-21_Benjamin_Netanyahu_is_a_war_criminal._(20260722).webm",
+   "title": "2026-07-21 Benjamin Netanyahu is a war criminal. (20260722).webm",
+   "q": "Benjamin Netanyahu",
+   "seg": 2
+  }
+ ],
+ "ms_voice": "en-US-BrianNeural",
+ "ms_rate": "+12%",
+ "ms_pitch": "+5Hz",
+ "ms_volume": "+8%",
+ "ms_punch": "soft"
+}
