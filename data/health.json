@@ -1,12 +1,6 @@
 {
  "checks": [
   {
-   "at": "2026-12-16T01:15:24.646Z",
-   "ok": true,
-   "problems": [],
-   "actions": []
-  },
-  {
    "at": "2026-12-16T02:10:56.734Z",
    "ok": true,
    "problems": [],
@@ -8047,6 +8041,25 @@
   },
   {
    "at": "2026-12-21T13:45:11.541Z",
+   "ok": false,
+   "problems": [
+    {
+     "what": "Run 50802157448 failed",
+     "detail": "The script did not pass the format gate.",
+     "fix": "retry",
+     "log": "make\tMake the video\t2026-12-21T13:13:12.7034938Z if (spec.pronunciation_hold?.length) throw new Error(`pronunciation still wrong for: ${spec.pronunciation_hold.join(', ')} (add a respelling to kit/qa/news-terms.tsv); not uploaded`);\nmake\tMake the video\t2026-12-21T13:13:12.7036802Z Error: pronunciation still wrong for: Aksyonov (add a respelling to kit/qa/news-terms.tsv); not uploaded\nmake\tMake the video\t2026-12-21T13:13:12.7084539Z UPLOAD FAILED: \nmake\tMake the video\t2026-12-21T13:13:12.7517860Z ##[error]Process completed with exit code 1."
+    },
+    {
+     "what": "Run 50786931065 failed",
+     "detail": "No story passed the fact check this hour (fewer than 2 independent outlets). Nothing was published, on purpose.",
+     "fix": "retry",
+     "log": "make\tUNKNOWN STEP\t2026-12-21T11:38:12.0249259Z (node:3608) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.\nmake\tUNKNOWN STEP\t2026-12-21T11:39:39.3785097Z if (!cands.length && !process.env.BRIEF) throw new Error('no new trending world story found');\nmake\tUNKNOWN STEP\t2026-12-21T11:39:39.3785778Z Error: no new trending world story found\nmake\tUNKNOWN STEP\t2026-12-21T11:39:39.3834425Z ##[error]Process completed with exit code 1.\nmake\tUNKNOWN STEP\t2026-12-21T11:39:39.7296731Z ^[[36;1mgit commit -qm \"story: $(cat .last-story 2>/dev/null || echo failed run)\"^[[0m\nmake\tUNKNOWN STEP\t2026-12-21T11:39:39.7297452Z ^[[36;1m# several runs can finish together: retry, and on a clash keep this run's records (never fails the run)^[[0m"
+    }
+   ],
+   "actions": []
+  },
+  {
+   "at": "2026-12-21T13:48:12.369Z",
    "ok": false,
    "problems": [
     {
