@@ -1,31 +1,6 @@
 {
  "checks": [
   {
-   "at": "2026-12-16T06:49:06.751Z",
-   "ok": false,
-   "problems": [
-    {
-     "what": "Run 49733511083 failed",
-     "detail": "Azure voice failed: check AZURE_SPEECH_KEY / region, or the free monthly limit.",
-     "fix": "human",
-     "log": "make\tRender + publish a written story\t2026-12-16T06:24:03.4444321Z if (spec.pronunciation_hold?.length) throw new Error(`pronunciation still wrong for: ${spec.pronunciation_hold.join(', ')} (add a respelling to kit/qa/news-terms.tsv); not uploaded`);\nmake\tRender + publish a written story\t2026-12-16T06:24:03.4446123Z Error: pronunciation still wrong for: Nvidia, Reports (add a respelling to kit/qa/news-terms.tsv); not uploaded\nmake\tRender + publish a written story\t2026-12-16T06:24:03.4483919Z ##[error]Process completed with exit code 1."
-    },
-    {
-     "what": "Run 49728986952 failed",
-     "detail": "Azure voice failed: check AZURE_SPEECH_KEY / region, or the free monthly limit.",
-     "fix": "human",
-     "log": "make\tRender + publish a written story\t2026-12-16T05:46:54.6388239Z ERROR: [youtube] LhvTsuJEbIA: Video unavailable. This content isn’t available.\nmake\tRender + publish a written story\t2026-12-16T05:46:55.4786492Z ERROR: [youtube] qNhZAA7E3Ss: Video unavailable. This content isn’t available.\nmake\tRender + publish a written story\t2026-12-16T05:46:56.4891369Z ERROR: [youtube] XRVQMbPGzGI: Video unavailable. This content isn’t available.\nmake\tRender + publish a written story\t2026-12-16T05:50:59.9891749Z if (spec.pronunciation_hold?.length) throw new Error(`pronunciation still wrong for: ${spec.pronunciation_hold.join(', ')} (add a respelling to kit/qa/news-terms.tsv); not uploaded`);\nmake\tRender + publish a written story\t2026-12-16T05:50:59.9893470Z Error: pronunciation still wrong for: unconfirmed (add a respelling to kit/qa/news-terms.tsv); not uploaded\nmake\tRender + publish a written story\t2026-12-16T05:50:59.9921428Z ##[error]Process completed with exit code 1."
-    },
-    {
-     "what": "Run 49728036145 failed",
-     "detail": "Azure voice failed: check AZURE_SPEECH_KEY / region, or the free monthly limit.",
-     "fix": "human",
-     "log": "make\tUNKNOWN STEP\t2026-12-16T05:44:06.0050214Z if (spec.pronunciation_hold?.length) throw new Error(`pronunciation still wrong for: ${spec.pronunciation_hold.join(', ')} (add a respelling to kit/qa/news-terms.tsv); not uploaded`);\nmake\tUNKNOWN STEP\t2026-12-16T05:44:06.0051884Z Error: pronunciation still wrong for: unconfirmed (add a respelling to kit/qa/news-terms.tsv); not uploaded\nmake\tUNKNOWN STEP\t2026-12-16T05:44:06.0102730Z ##[error]Process completed with exit code 1.\nmake\tUNKNOWN STEP\t2026-12-16T05:44:06.7745366Z (node:5270) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.\nmake\tUNKNOWN STEP\t2026-12-16T05:44:08.5317928Z ^[[36;1mgit commit -qm \"story: $(cat .last-story 2>/dev/null || echo failed run)\"^[[0m\nmake\tUNKNOWN STEP\t2026-12-16T05:44:08.5318361Z ^[[36;1m# several runs can finish together: retry, and on a clash keep this run's records (never fails the run)^[[0m"
-    }
-   ],
-   "actions": []
-  },
-  {
    "at": "2026-12-16T07:13:49.776Z",
    "ok": false,
    "problems": [
@@ -8071,7 +8046,24 @@
     }
    ],
    "actions": []
+  },
+  {
+   "at": "2026-12-21T18:11:32.282Z",
+   "ok": false,
+   "problems": [
+    {
+     "what": "Hourly Short is late",
+     "detail": "last one uploaded 2.5 h ago: https://youtube.com/shorts/TZOw5LgMhB4"
+    },
+    {
+     "what": "Run 50848017728 failed",
+     "detail": "Azure voice failed: check AZURE_SPEECH_KEY / region, or the free monthly limit.",
+     "fix": "human",
+     "log": "make\tMake the video\t2026-12-21T17:15:48.9871581Z if (spec.pronunciation_hold?.length) throw new Error(`pronunciation still wrong for: ${spec.pronunciation_hold.join(', ')} (add a respelling to kit/qa/news-terms.tsv); not uploaded`);\nmake\tMake the video\t2026-12-21T17:15:48.9873343Z Error: pronunciation still wrong for: Yair (add a respelling to kit/qa/news-terms.tsv); not uploaded\nmake\tMake the video\t2026-12-21T17:15:48.9933661Z UPLOAD FAILED: \nmake\tMake the video\t2026-12-21T17:15:49.0312860Z ##[error]Process completed with exit code 1."
+    }
+   ],
+   "actions": []
   }
  ],
- "status": "Run 50848017728 failed"
+ "status": "Hourly Short is late; Run 50848017728 failed"
 }
