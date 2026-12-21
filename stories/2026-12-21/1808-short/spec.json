@@ -1,0 +1,135 @@
+{
+ "id": "1808-short",
+ "flavor": "news",
+ "format": "short",
+ "style": "editorial",
+ "tone": "tragedy",
+ "comp": "studio",
+ "voice": "ms:en-US-BrianNeural",
+ "date": "Dec 21, 2026",
+ "region": "United Kingdom",
+ "title": "Philip Young Sentenced to Life in Prison for Drugging Wife #shorts",
+ "story": "Philip Young Sentenced to Life in Prison for Drugging and Raping Wife Along With Others",
+ "sources": [
+  "thehill.com: https://thehill.com/homenews/ap/ap-international/ap-a-man-who-raped-his-wife-and-invited-men-to-abuse-her-for-years-faces-sentencing-in-uk/mlite/",
+  "theguardian.com: https://www.theguardian.com/society/2026/dec/21/philip-young-jailed-drug-rape-joanne-young",
+  "thejournal.ie: https://www.thejournal.ie/philip-young-sentencing-rape-7265920-Dec2026/",
+  "cbsnews.com: https://www.cbsnews.com/news/uk-philip-young-sentenced-drugging-raping-wife-other-men-abuse/",
+  "ctvnews.ca: https://www.ctvnews.ca/world/article/a-man-who-raped-his-wife-and-invited-men-to-abuse-her-for-years-faces-sentencing-in-uk/",
+  "cbc.ca: https://www.cbc.ca/news/world/british-man-sentenced-joanne-young-9.7470128"
+ ],
+ "image_queries": [
+  "Winchester Crown Court",
+  "Swindon Wiltshire"
+ ],
+ "footage_queries": [
+  "Winchester Crown Court exterior",
+  "UK court building",
+  "Swindon England street",
+  "police tape UK",
+  "court gavel UK",
+  "UK courtroom",
+  "law books UK",
+  "police car UK",
+  "court exterior sign",
+  "judge bench UK"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "The Associated Press, The Guardian, and The Independent report that a former Conservative councillor in the UK has been sentenced to life in prison for a decade of abuse.",
+   "src": "The Associated Press, The Guardian, and The Independent",
+   "vis": {
+    "type": "headline",
+    "kicker": "LIFE SENTENCE",
+    "big": "UK Former Councillor | Jailed For Life",
+    "sub": "Decade of abuse",
+    "subAt": "abuse",
+    "photo": "img-0.jpg",
+    "see": "Winchester Crown Court",
+    "credit": "File photo: Nigel Thompson, CC BY-SA 2.0"
+   }
+  },
+  {
+   "id": "01-number",
+   "text": "Philip Young pleaded guilty to 56 charges, which included multiple counts of rape and administering a substance.",
+   "src": "thehill.com",
+   "vis": {
+    "type": "number",
+    "title": "Guilty Pleas",
+    "items": [
+     {
+      "value": "56",
+      "label": "charges",
+      "at": "charges"
+     }
+    ]
+   }
+  },
+  {
+   "id": "02-photo",
+   "text": "The fact sheet states he placed online advertisements inviting strangers to his family home in Swindon to assault his sedated wife.",
+   "src": "cbsnews.com",
+   "vis": {
+    "type": "photo",
+    "photo": "img-0.jpg",
+    "caption": "Swindon family home",
+    "at": "home",
+    "see": "Swindon",
+    "credit": "File photo: Nigel Thompson, CC BY-SA 2.0"
+   }
+  },
+  {
+   "id": "03-quote",
+   "text": "Judge Pushpinder Saini stated at Winchester Crown Court, \"This was a campaign of rape of the most wicked and deceptive type imaginable.\"",
+   "src": "ctvnews.ca",
+   "vis": {
+    "type": "quote",
+    "quote": "This was a campaign of rape of the most wicked and deceptive type imaginable.",
+    "who": "Judge Pushpinder Saini",
+    "at": "campaign"
+   }
+  },
+  {
+   "id": "04-number",
+   "text": "Four co-defendants received prison sentences ranging from 9 to 14 years for raping or sexually assaulting Joanne Young.",
+   "src": "cbc.ca",
+   "vis": {
+    "type": "number",
+    "title": "Co-defendant Sentences",
+    "items": [
+     {
+      "value": "14",
+      "label": "maximum years",
+      "at": "years"
+     }
+    ]
+   }
+  },
+  {
+   "id": "05-outro",
+   "text": "How can legal systems better protect victims of domestic abuse facilitated online? Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How can legal systems better protect victims?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Nigel Thompson, CC BY-SA 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Swindon_railway_station,_Wiltshire_-_geograph.org.uk_-_7564345.jpg",
+   "title": "Swindon railway station, Wiltshire - geograph.org.uk - 7564345.jpg",
+   "q": "Swindon Wiltshire"
+  }
+ ],
+ "clips": [],
+ "ms_voice": "en-US-BrianNeural",
+ "ms_rate": "+12%",
+ "ms_pitch": "+5Hz",
+ "ms_volume": "+8%",
+ "ms_punch": "soft"
+}
