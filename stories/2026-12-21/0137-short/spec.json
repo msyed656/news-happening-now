@@ -1,0 +1,147 @@
+{
+ "id": "0137-short",
+ "flavor": "news",
+ "format": "short",
+ "style": "journalism",
+ "tone": "conflict",
+ "comp": "studio",
+ "voice": "af_heart",
+ "date": "Dec 21, 2026",
+ "region": "Phoenix",
+ "title": "JD Vance Booed By Protesters Chanting John McEntee Name At TPUSA #shorts",
+ "story": "John McEntee, a Trump Loyalist, Disrupts Vance’s Political Homecoming",
+ "sources": [
+  "gazettengr.com: https://gazettengr.com/jd-vance-booed-by-young-conservatives-at-turning-point-event/",
+  "tucson.com: https://tucson.com/news/state-regional/government-politics/article_8b8c1c7c-45b6-42a6-8ee0-121177c9f78c.html",
+  "mediaite.com: https://www.mediaite.com/media/news/ex-trump-aide-vaults-into-bettors-top-4-of-2028-gop-contenders-after-bashing-iran-war-in-wild-tpusa-speech/",
+  "southshorepress.com: https://www.southshorepress.com/national/former-trump-aide-john-mcentee-draws-2028-buzz-after-americafest-speech-9df06c64",
+  "cnn.com: https://www.cnn.com/2026/12/19/politics/jd-vance-turning-point-americafest",
+  "aroundprague.cz: https://aroundprague.cz/en/news/world/vance-booed-at-a-conservative-conference-in-phoenix-as-the-crowd-chanted"
+ ],
+ "image_queries": [
+  "Phoenix Convention Center",
+  "JD Vance"
+ ],
+ "footage_queries": [
+  "Phoenix Convention Center",
+  "JD Vance",
+  "Turning Point USA",
+  "AmericaFest conference",
+  "US Vice President speech"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "Vice President JD Vance faced loud boos and chants for rival John McEntee during a speech in Phoenix.",
+   "src": "tucson.com; gazettengr.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "CONFERENCE DISRUPTION",
+    "big": "JD Vance Booed | By Protesters",
+    "sub": "Chants for McEntee",
+    "subAt": "McEntee",
+    "photo": "img-1.jpg",
+    "see": "JD Vance",
+    "credit": "File photo: Gage Skidmore, CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "01-number",
+   "text": "Witnesses and local reports state that roughly 50 to 150 dissidents heckled Vance and chanted Never Vance at the event.",
+   "src": "tucson.com",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-0.mp4",
+    "caption": "Estimated Protesters",
+    "credit": "FILE FOOTAGE: Joint Base Elmendorf-Richardson, 2026, Public domain (US government, DVIDS)"
+   }
+  },
+  {
+   "id": "02-quote",
+   "text": "Vance challenged a heckler directly during his speech, asking why they did not come up on stage.",
+   "src": "tucson.com; mediaite.com",
+   "vis": {
+    "type": "quote",
+    "quote": "why don't you get your ass on up here and speak for yourself?",
+    "who": "JD Vance, Vice President",
+    "at": "Vance",
+    "bg": "clip-0.mp4",
+    "credit": "FILE FOOTAGE: Joint Base Elmendorf-Richardson, 2026, Public domain (US government, DVIDS)"
+   }
+  },
+  {
+   "id": "03-photo",
+   "text": "The disruption followed a speech a day earlier by John McEntee criticizing recent foreign policy.",
+   "src": "mediaite.com; southshorepress.com",
+   "vis": {
+    "type": "photo",
+    "photo": "img-2.jpg",
+    "caption": "John McEntee spoke prior",
+    "at": "McEntee",
+    "see": "John McEntee",
+    "credit": "File photo: Daniel Torok, Public domain"
+   }
+  },
+  {
+   "id": "04-headline",
+   "text": "A spokesperson for JD Vance characterized the jeers as an astroturfed attempt to discredit him.",
+   "src": "gazettengr.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "CAMPAIGN TENSIONS",
+    "big": "Disruption Called | Astroturfed",
+    "sub": "Spokesperson response",
+    "subAt": "astroturfed",
+    "photo": "img-0.jpg",
+    "see": "Phoenix Convention Center",
+    "credit": "File photo: Cygnusloop99, CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "05-outro",
+   "text": "How do these internal fractures change the future of the conservative movement? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How do these internal conservative fractures change politics?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Cygnusloop99, CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Phoenix_Convention_Center_-_South_on_3rd_St_-_2009-07-06.jpg",
+   "title": "Phoenix Convention Center - South on 3rd St - 2009-07-06.jpg",
+   "q": "Phoenix Convention Center"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: Gage Skidmore, CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Phoenix_Convention_Center_by_Gage_Skidmore.jpg",
+   "title": "Phoenix Convention Center by Gage Skidmore.jpg",
+   "q": "Phoenix Convention Center"
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: Daniel Torok, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:January_2025_Official_Vice_Presidential_Portrait_of_JD_Vance.jpg",
+   "title": "January 2025 Official Vice Presidential Portrait of JD Vance.jpg",
+   "q": "JD Vance"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: Joint Base Elmendorf-Richardson, 2026, Public domain (US government, DVIDS)",
+   "old": true,
+   "rel": true,
+   "page": "https://www.dvidshub.net/video/1025949/jber-highlights-joint-mission-capabilities-while-hosting-vpotus",
+   "title": "JBER highlights joint mission capabilities while hosting VPOTUS",
+   "q": "JD Vance",
+   "seg": 0
+  }
+ ],
+ "speed": 1.03
+}
