@@ -1,35 +1,6 @@
 {
  "checks": [
   {
-   "at": "2026-12-16T13:09:02.211Z",
-   "ok": false,
-   "problems": [
-    {
-     "what": "Hourly Short is late",
-     "detail": "last one uploaded 2.9 h ago: https://youtube.com/shorts/N2wKP-VbJEc"
-    },
-    {
-     "what": "Run 49798221498 failed",
-     "detail": "The script did not pass the format gate.",
-     "fix": "retry",
-     "log": "make\tMake the video\t2026-12-16T13:08:17.3748692Z if (long ? spoken < 1100 : spoken < 80 || spoken > 160) throw new Error(`bad length ${spoken} words`);\nmake\tMake the video\t2026-12-16T13:08:17.3749750Z Error: bad length 188 words\nmake\tMake the video\t2026-12-16T13:08:17.3845811Z ##[error]Process completed with exit code 1."
-    },
-    {
-     "what": "Run 49782162947 failed",
-     "detail": "Azure voice failed: check AZURE_SPEECH_KEY / region, or the free monthly limit.",
-     "fix": "human",
-     "log": "make\tUNKNOWN STEP\t2026-12-16T11:42:40.7093233Z Error: pronunciation still wrong for: Gramercy (add a respelling to kit/qa/news-terms.tsv); not uploaded\nmake\tUNKNOWN STEP\t2026-12-16T11:42:40.7131405Z UPLOAD FAILED: \nmake\tUNKNOWN STEP\t2026-12-16T11:42:40.7532503Z ##[error]Process completed with exit code 1.\nmake\tUNKNOWN STEP\t2026-12-16T11:42:41.5740332Z (node:4714) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.\nmake\tUNKNOWN STEP\t2026-12-16T11:42:43.1129428Z ^[[36;1mgit commit -qm \"story: $(cat .last-story 2>/dev/null || echo failed run)\"^[[0m\nmake\tUNKNOWN STEP\t2026-12-16T11:42:43.1129865Z ^[[36;1m# several runs can finish together: retry, and on a clash keep this run's records (never fails the run)^[[0m"
-    },
-    {
-     "what": "Run 49777685317 failed",
-     "detail": "Azure voice failed: check AZURE_SPEECH_KEY / region, or the free monthly limit.",
-     "fix": "human",
-     "log": "make\tMake the video\t2026-12-16T12:06:12.4617418Z ERROR: [youtube] wymMn-SmALY: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies\nmake\tMake the video\t2026-12-16T12:06:14.8873966Z ERROR: [youtube] gCdZYDpzt7A: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies\nmake\tMake the video\t2026-12-16T12:44:26.6740928Z if (spec.pronunciation_hold?.length) throw new Error(`pronunciation still wrong for: ${spec.pronunciation_hold.join(', ')} (add a respelling to kit/qa/news-terms.tsv); not uploaded`);\nmake\tMake the video\t2026-12-16T12:44:26.6742763Z Error: pronunciation still wrong for: February (add a respelling to kit/qa/news-terms.tsv); not uploaded\nmake\tMake the video\t2026-12-16T12:44:26.6808655Z UPLOAD FAILED: \nmake\tMake the video\t2026-12-16T12:44:26.7911390Z ##[error]Process completed with exit code 1."
-    }
-   ],
-   "actions": []
-  },
-  {
    "at": "2026-12-16T13:19:10.633Z",
    "ok": false,
    "problems": [
@@ -7932,6 +7903,25 @@
   },
   {
    "at": "2026-12-21T23:10:18.241Z",
+   "ok": false,
+   "problems": [
+    {
+     "what": "Run 50916207829 failed",
+     "detail": "The script did not pass the format gate.",
+     "fix": "retry",
+     "log": "make\tMake the video\t2026-12-21T23:08:38.1708701Z if (long ? spoken < 1100 : spoken < 80 || spoken > 160) throw new Error(`bad length ${spoken} words`);\nmake\tMake the video\t2026-12-21T23:08:38.1710812Z Error: bad length 164 words\nmake\tMake the video\t2026-12-21T23:08:38.1805159Z ##[error]Process completed with exit code 1."
+    },
+    {
+     "what": "Run 50910611997 failed",
+     "detail": "Azure voice failed: check AZURE_SPEECH_KEY / region, or the free monthly limit.",
+     "fix": "human",
+     "log": "make\tMake the video\t2026-12-21T22:44:17.3138254Z if (spec.pronunciation_hold?.length) throw new Error(`pronunciation still wrong for: ${spec.pronunciation_hold.join(', ')} (add a respelling to kit/qa/news-terms.tsv); not uploaded`);\nmake\tMake the video\t2026-12-21T22:44:17.3140859Z Error: pronunciation still wrong for: Yair (add a respelling to kit/qa/news-terms.tsv); not uploaded\nmake\tMake the video\t2026-12-21T22:44:17.3209814Z UPLOAD FAILED: \nmake\tMake the video\t2026-12-21T22:44:17.3628704Z ##[error]Process completed with exit code 1."
+    }
+   ],
+   "actions": []
+  },
+  {
+   "at": "2026-12-21T23:15:22.737Z",
    "ok": false,
    "problems": [
     {
