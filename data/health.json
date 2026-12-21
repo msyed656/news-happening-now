@@ -1,12 +1,6 @@
 {
  "checks": [
   {
-   "at": "2026-12-15T23:24:16.340Z",
-   "ok": true,
-   "problems": [],
-   "actions": []
-  },
-  {
    "at": "2026-12-15T23:49:23.763Z",
    "ok": false,
    "problems": [
@@ -7999,7 +7993,26 @@
    "actions": [
     "restarted the hourly Short chain"
    ]
+  },
+  {
+   "at": "2026-12-21T12:14:57.938Z",
+   "ok": false,
+   "problems": [
+    {
+     "what": "Run 50786931065 failed",
+     "detail": "No story passed the fact check this hour (fewer than 2 independent outlets). Nothing was published, on purpose.",
+     "fix": "retry",
+     "log": "make\tMake the video\t2026-12-21T11:39:39.3785095Z if (!cands.length && !process.env.BRIEF) throw new Error('no new trending world story found');\nmake\tMake the video\t2026-12-21T11:39:39.3785775Z Error: no new trending world story found\nmake\tMake the video\t2026-12-21T11:39:39.3834411Z ##[error]Process completed with exit code 1."
+    },
+    {
+     "what": "Run 50782771393 failed",
+     "detail": "No story passed the fact check this hour (fewer than 2 independent outlets). Nothing was published, on purpose.",
+     "fix": "retry",
+     "log": "make\tMake the video\t2026-12-21T12:04:35.6097262Z if (!cands.length && !process.env.BRIEF) throw new Error('no new trending world story found');\nmake\tMake the video\t2026-12-21T12:04:35.6097951Z Error: no new trending world story found\nmake\tMake the video\t2026-12-21T12:04:35.6147792Z ##[error]Process completed with exit code 1."
+    }
+   ],
+   "actions": []
   }
  ],
- "status": "Hourly Short is late; Run 50786931065 failed; Run 50782771393 failed"
+ "status": "Run 50786931065 failed; Run 50782771393 failed"
 }
