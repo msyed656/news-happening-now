@@ -1,0 +1,238 @@
+{
+ "id": "0508-short",
+ "flavor": "mystery",
+ "format": "short",
+ "style": "journalism",
+ "tone": "conflict",
+ "comp": "studio",
+ "voice": "af_heart",
+ "date": "Dec 21, 2026",
+ "region": "Washington, D.C.",
+ "title": "Sen. Kennedy Says Lutnick Is Dodging Nvidia Export Control Questions #shorts",
+ "story": "Sen. Kennedy says Lutnick is \"good at dodging\" on Nvidia, but he needs to \"tell us what's going on\"",
+ "sources": [
+  "cbsnews.com: https://www.cbsnews.com/news/john-kennedy-nividia-howard-lutnick-testimony-senate/",
+  "theguardian.com: https://www.theguardian.com/us-news/2026/dec/17/howard-lutnick-senate-hearing-nvidia"
+ ],
+ "image_queries": [
+  "John Kennedy US Senator",
+  "Howard Lutnick"
+ ],
+ "footage_queries": [
+  "US Capitol Washington DC",
+  "US Senate chamber",
+  "Senate Banking Committee",
+  "Washington DC Capitol building"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "CBS News and Newsmax report that Commerce Secretary Howard Lutnick evaded direct answers during a hearing on advanced Nvidia chips.",
+   "src": "CBS News, Newsmax",
+   "vis": {
+    "type": "headline",
+    "kicker": "CHIP CONTROLS",
+    "big": "Lutnick Dodges | On Nvidia",
+    "sub": "Senate questions enforcement",
+    "subAt": "enforcement",
+    "photo": "clip-0.mp4",
+    "see": "Howard Lutnick",
+    "credit": "Footage: C-SPAN, 2026, Public domain"
+   }
+  },
+  {
+   "id": "01-photo",
+   "text": "Republican Senator John Kennedy stated that Lutnick is good at dodging and bobbing and weaving.",
+   "src": "cbsnews.com",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-4.mp4",
+    "see": "John Kennedy US Senator",
+    "caption": "Sen. John Kennedy speaks",
+    "at": "Kennedy",
+    "credit": "Footage: Joint Task Force DC, 2026, Public domain (US government, DVIDS)"
+   }
+  },
+  {
+   "id": "02-number",
+   "text": "Senators raised bipartisan concerns over export controls reaching China, citing that 50% of computing capacity utilized by the Communist Party of China is based on Nvidia advanced chips.",
+   "src": "cbsnews.com",
+   "vis": {
+    "type": "number",
+    "title": "China computing capacity",
+    "items": [
+     {
+      "value": "50%",
+      "label": "based on Nvidia chips",
+      "at": "50%"
+     }
+    ],
+    "bg": "clip-0.mp4",
+    "credit": "Footage: C-SPAN, 2026, Public domain"
+   }
+  },
+  {
+   "id": "03-quote",
+   "text": "During the prior Senate hearing, Lutnick deflected blame and stated that officials were not starstruck by Jensen Huang.",
+   "src": "cbsnews.com",
+   "vis": {
+    "type": "quote",
+    "quote": "This department was not",
+    "who": "Howard Lutnick, Commerce Secretary",
+    "bg": "clip-4.mp4",
+    "credit": "Footage: Joint Task Force DC, 2026, Public domain (US government, DVIDS)"
+   }
+  },
+  {
+   "id": "04-number",
+   "text": "Senators stated that export controls on these chips are not being enforced after two years of Lutnick serving in his role.",
+   "src": "cbsnews.com",
+   "vis": {
+    "type": "number",
+    "title": "Tenure duration",
+    "items": [
+     {
+      "value": "2 years",
+      "label": "as Commerce Secretary",
+      "at": "two"
+     }
+    ]
+   }
+  },
+  {
+   "id": "05-list",
+   "text": "The Senate committee is preparing to expand its investigation and expects to seek testimony from other officials.",
+   "src": "cbsnews.com",
+   "vis": {
+    "type": "list",
+    "title": "Next steps",
+    "items": [
+     {
+      "label": "Expand investigation",
+      "at": "investigation"
+     },
+     {
+      "label": "Seek more testimony",
+      "at": "testimony"
+     }
+    ]
+   }
+  },
+  {
+   "id": "06-outro",
+   "text": "How can Congress effectively enforce export controls on advanced technology? Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How can Congress enforce export controls?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Cecil W. Stoughton / Adam Cuerden, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:President_Kennedy_and_his_brothers._Attorney_General_Robert_F._Kennedy,_Senator_Edward_Moore_Kennedy,_President_John..._-_NARA_-_194238_-_Restoration.jpg",
+   "title": "President Kennedy and his brothers. Attorney General Robert F. Kennedy, Senator Edward Moore Kennedy, President John... - NARA - 194238 - Restoration.jpg",
+   "q": "John Kennedy US Senator"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: United States Congress, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Senator_John_Kennedy,_official_portrait,_115th_Congress.jpg",
+   "title": "Senator John Kennedy, official portrait, 115th Congress.jpg",
+   "q": "John Kennedy US Senator"
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: Daniel Torok, CC BY 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Howard_Lutnick_2025_(cropped).jpg",
+   "title": "Howard Lutnick 2025 (cropped).jpg",
+   "q": "Howard Lutnick"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "Footage: C-SPAN, 2026, Public domain",
+   "old": false,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Commerce_Secretary_Howard_Lutnick_-_%22I_expect_Alice_Huang_to_be_indicted%22.webm",
+   "title": "Commerce Secretary Howard Lutnick - \"I expect Alice Huang to be indicted\".webm",
+   "q": "Howard Lutnick",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: Six Mile Regional Library District, 2014, CC BY 3.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Senator_John_F._Kennedy_at_Bellemore_Village_in_Granite_City.webm",
+   "title": "Senator John F. Kennedy at Bellemore Village in Granite City.webm",
+   "q": "John Kennedy US Senator",
+   "seg": 0
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "FILE FOOTAGE: Six Mile Regional Library District, 2014, CC BY 3.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Senator_John_F._Kennedy_at_Bellemore_Village_in_Granite_City.webm",
+   "title": "Senator John F. Kennedy at Bellemore Village in Granite City.webm",
+   "q": "John Kennedy US Senator",
+   "seg": 1
+  },
+  {
+   "file": "clip-3.mp4",
+   "credit": "FILE FOOTAGE: Six Mile Regional Library District, 2014, CC BY 3.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Senator_John_F._Kennedy_at_Bellemore_Village_in_Granite_City.webm",
+   "title": "Senator John F. Kennedy at Bellemore Village in Granite City.webm",
+   "q": "John Kennedy US Senator",
+   "seg": 2
+  },
+  {
+   "file": "clip-4.mp4",
+   "credit": "Footage: Joint Task Force DC, 2026, Public domain (US government, DVIDS)",
+   "old": false,
+   "rel": true,
+   "page": "https://www.dvidshub.net/video/1031894/aerial-b-roll-us-capitol",
+   "title": "Aerial B-Roll of the U.S. Capitol",
+   "q": "Washington DC Capitol building",
+   "seg": 0
+  },
+  {
+   "file": "clip-5.mp4",
+   "credit": "FILE FOOTAGE: U.S. Congress, 2025, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Senator_John_Kennedy_-_%22Stop_Paying_Members_Of_Congress_During_Government_Shutdowns.%22.webm",
+   "title": "Senator John Kennedy - \"Stop Paying Members Of Congress During Government Shutdowns.\".webm",
+   "q": "John Kennedy US Senator",
+   "seg": 0
+  },
+  {
+   "file": "clip-6.mp4",
+   "credit": "FILE FOOTAGE: U.S. Congress, 2025, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Senator_John_Kennedy_-_%22Stop_Paying_Members_Of_Congress_During_Government_Shutdowns.%22.webm",
+   "title": "Senator John Kennedy - \"Stop Paying Members Of Congress During Government Shutdowns.\".webm",
+   "q": "John Kennedy US Senator",
+   "seg": 1
+  },
+  {
+   "file": "clip-7.mp4",
+   "credit": "FILE FOOTAGE: U.S. Congress, 2025, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Senator_John_Kennedy_-_%22Stop_Paying_Members_Of_Congress_During_Government_Shutdowns.%22.webm",
+   "title": "Senator John Kennedy - \"Stop Paying Members Of Congress During Government Shutdowns.\".webm",
+   "q": "John Kennedy US Senator",
+   "seg": 2
+  }
+ ],
+ "speed": 1.03
+}
