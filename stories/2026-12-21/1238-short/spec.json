@@ -1,0 +1,210 @@
+{
+ "id": "1238-short",
+ "flavor": "mystery",
+ "format": "short",
+ "style": "journalism",
+ "tone": "conflict",
+ "comp": "studio",
+ "voice": "af_heart",
+ "date": "Dec 21, 2026",
+ "region": "United States",
+ "title": "US Democrats Shift Country 14 Points Left In 2026 Midterms #shorts",
+ "story": "'Monumental' midterm leaves lessons, questions heading into presidential election",
+ "sources": [
+  "wglt.org: https://www.wglt.org/2026-12-21/monumental-midterm-leaves-lessons-questions-heading-into-presidential-election",
+  "ground.news: https://ground.news/article/5adaac18-84fa-41fe-ad8c-408aad14cacc"
+ ],
+ "image_queries": [
+  "US Capitol building Washington DC",
+  "NPR headquarters Washington DC"
+ ],
+ "footage_queries": [
+  "US Capitol building",
+  "US House of Representatives chamber",
+  "United States Senate chamber",
+  "Democratic Party campaign event",
+  "US election results map",
+  "US midterm elections voting",
+  "White House Washington DC",
+  "Washington DC political protest",
+  "US Capitol dome sunset",
+  "US political campaign rally"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "Democrats won the House by the largest margin in 50 years during the 2026 midterms.",
+   "src": "wglt.org; ground.news",
+   "vis": {
+    "type": "headline",
+    "kicker": "HISTORIC SHIFT",
+    "big": "Biggest Margin | In 50 Years",
+    "sub": "Midterm elections analysis",
+    "subAt": "midterms",
+    "photo": "img-0.jpg",
+    "see": "US Capitol building",
+    "credit": "File photo: Ted Eytan, CC BY-SA 2.0"
+   }
+  },
+  {
+   "id": "01-photo",
+   "text": "NPR published an analysis utilizing data compiled across all 435 congressional races nationwide.",
+   "src": "wglt.org",
+   "vis": {
+    "type": "photo",
+    "photo": "img-0.jpg",
+    "see": "NPR headquarters Washington DC",
+    "caption": "NPR data analysis",
+    "at": "NPR",
+    "credit": "File photo: Ted Eytan, CC BY-SA 2.0"
+   }
+  },
+  {
+   "id": "02-number",
+   "text": "Data showed that the majority of the country shifted an average of 14 points to the left.",
+   "src": "ground.news",
+   "vis": {
+    "type": "number",
+    "title": "National Shift",
+    "items": [
+     {
+      "value": "14",
+      "label": "points left",
+      "at": "14"
+     }
+    ]
+   }
+  },
+  {
+   "id": "03-quote",
+   "text": "Jim Curry, a political science professor at Notre Dame University, described the outcome, according to NPR: \"This essentially sits in the pantheon of modern midterm beat downs.\".",
+   "src": "wglt.org; ground.news",
+   "vis": {
+    "type": "quote",
+    "quote": "This essentially sits in the pantheon of modern midterm beat downs.",
+    "who": "Jim Curry, Professor",
+    "at": "outcome"
+   }
+  },
+  {
+   "id": "04-list",
+   "text": "Democrats now control majorities in the Senate and House, plus hold a majority of governors offices.",
+   "src": "wglt.org",
+   "vis": {
+    "type": "list",
+    "title": "Confirmed Victories",
+    "items": [
+     {
+      "label": "Senate majority",
+      "at": "Senate"
+     },
+     {
+      "label": "House majority",
+      "at": "House"
+     },
+     {
+      "label": "Governors offices",
+      "at": "governors"
+     }
+    ]
+   }
+  },
+  {
+   "id": "05-headline",
+   "text": "It is not yet confirmed how sustainable this political dominance will be heading into the 2028 presidential contest.",
+   "src": "ground.news",
+   "vis": {
+    "type": "headline",
+    "kicker": "WHAT COMES NEXT",
+    "big": "2028 Presidential | Race Strategy",
+    "sub": "Sustainability unconfirmed",
+    "subAt": "sustained",
+    "photo": "img-0.jpg",
+    "see": "White House Washington DC",
+    "credit": "File photo: Ted Eytan, CC BY-SA 2.0"
+   }
+  },
+  {
+   "id": "06-outro",
+   "text": "How will parties adapt their strategies for 2028? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How will parties adapt for 2028?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Ted Eytan, CC BY-SA 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:NPR_Headquarters,_Washington,_DC_(40745276801).jpg",
+   "title": "NPR Headquarters, Washington, DC (40745276801).jpg",
+   "q": "NPR headquarters Washington DC"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: U.S. House of Representatives, 2025, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Thomas_Massie_on_Epstein_Files_Transparency_Act,_U.S._House_of_Representatives,_November_18,_2025.ogg",
+   "title": "Thomas Massie on Epstein Files Transparency Act, U.S. House of Representatives, November 18, 2025.ogg",
+   "q": "US House of Representatives chamber",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: U.S. House of Representatives, 2025, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Thomas_Massie_on_Epstein_Files_Transparency_Act,_U.S._House_of_Representatives,_November_18,_2025.ogg",
+   "title": "Thomas Massie on Epstein Files Transparency Act, U.S. House of Representatives, November 18, 2025.ogg",
+   "q": "US House of Representatives chamber",
+   "seg": 1
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "FILE FOOTAGE: U.S. House of Representatives, 2025, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Thomas_Massie_on_Epstein_Files_Transparency_Act,_U.S._House_of_Representatives,_November_18,_2025.ogg",
+   "title": "Thomas Massie on Epstein Files Transparency Act, U.S. House of Representatives, November 18, 2025.ogg",
+   "q": "US House of Representatives chamber",
+   "seg": 2
+  },
+  {
+   "file": "clip-3.mp4",
+   "credit": "FILE FOOTAGE: The White House, 2026, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:President_Trump_Gaggles_with_Press_upon_Arrival_at_the_Capitol_Building,_Jun._24,_2026.webm",
+   "title": "President Trump Gaggles with Press upon Arrival at the Capitol Building, Jun. 24, 2026.webm",
+   "q": "US Capitol building Washington DC",
+   "seg": 0
+  },
+  {
+   "file": "clip-4.mp4",
+   "credit": "FILE FOOTAGE: The White House, 2026, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:President_Trump_Gaggles_with_Press_upon_Arrival_at_the_Capitol_Building,_Jun._24,_2026.webm",
+   "title": "President Trump Gaggles with Press upon Arrival at the Capitol Building, Jun. 24, 2026.webm",
+   "q": "US Capitol building Washington DC",
+   "seg": 1
+  },
+  {
+   "file": "clip-5.mp4",
+   "credit": "FILE FOOTAGE: The White House, 2026, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:President_Trump_Gaggles_with_Press_upon_Arrival_at_the_Capitol_Building,_Jun._24,_2026.webm",
+   "title": "President Trump Gaggles with Press upon Arrival at the Capitol Building, Jun. 24, 2026.webm",
+   "q": "US Capitol building Washington DC",
+   "seg": 2
+  }
+ ],
+ "speed": 1.03
+}
