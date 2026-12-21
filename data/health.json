@@ -1,19 +1,6 @@
 {
  "checks": [
   {
-   "at": "2026-12-15T15:59:46.463Z",
-   "ok": false,
-   "problems": [
-    {
-     "what": "Hourly Short is late",
-     "detail": "last one uploaded 1.8 h ago: https://youtube.com/shorts/5MalKTNV4v8"
-    }
-   ],
-   "actions": [
-    "restarted the hourly Short chain"
-   ]
-  },
-  {
    "at": "2026-12-15T16:11:37.118Z",
    "ok": true,
    "problems": [],
@@ -7836,7 +7823,20 @@
    "ok": true,
    "problems": [],
    "actions": []
+  },
+  {
+   "at": "2026-12-21T08:15:34.859Z",
+   "ok": false,
+   "problems": [
+    {
+     "what": "Run 50752750341 failed",
+     "detail": "Azure voice failed: check AZURE_SPEECH_KEY / region, or the free monthly limit.",
+     "fix": "human",
+     "log": "make\tMake the video\t2026-12-21T08:14:27.9032950Z if (spec.pronunciation_hold?.length) throw new Error(`pronunciation still wrong for: ${spec.pronunciation_hold.join(', ')} (add a respelling to kit/qa/news-terms.tsv); not uploaded`);\nmake\tMake the video\t2026-12-21T08:14:27.9035292Z Error: pronunciation still wrong for: Malaysia, Nasional, Malaysian (add a respelling to kit/qa/news-terms.tsv); not uploaded\nmake\tMake the video\t2026-12-21T08:14:27.9097394Z UPLOAD FAILED: \nmake\tMake the video\t2026-12-21T08:14:27.9506164Z ##[error]Process completed with exit code 1."
+    }
+   ],
+   "actions": []
   }
  ],
- "status": "healthy"
+ "status": "Run 50752750341 failed"
 }
