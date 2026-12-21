@@ -1,0 +1,202 @@
+{
+ "id": "0409-short",
+ "flavor": "care",
+ "format": "short",
+ "style": "journalism",
+ "tone": "conflict",
+ "comp": "studio",
+ "voice": "af_heart",
+ "date": "Dec 21, 2026",
+ "region": "New York",
+ "title": "New York Local Governments Sue Trump Over Lake Ontario Name Change #shorts",
+ "story": "Local New York governments sue Trump over Lake Ontario name change",
+ "sources": [
+  "pbs.org: https://www.pbs.org/newshour/politics/upstate-new-york-governments-sue-trump-over-renaming-lake-ontario",
+  "theguardian.com: https://www.theguardian.com/us-news/2026/dec/20/new-york-trump-lawsuit-lake-ontario-america-rename-order",
+  "aljazeera.com: https://www.aljazeera.com/news/2026/12/20/local-new-york-governments-sue-trump-over-lake-ontario-name-change",
+  "mediaite.com: https://www.mediaite.com/politics/trump/new-york-communities-sue-trump-after-tourists-on-both-sides-angered-over-lake-ontario-name-change/",
+  "kens5.com: https://www.kens5.com/article/syndication/associatedpress/upstate-new-york-governments-sue-trump-over-renaming-lake-ontario/616-4447aaa3-d5d3-4740-898f-9f284419084c"
+ ],
+ "image_queries": [
+  "Lake Ontario",
+  "Rochester New York skyline"
+ ],
+ "footage_queries": [
+  "Lake Ontario shoreline",
+  "Rochester New York city hall",
+  "Monroe County building New York",
+  "US federal court exterior",
+  "Lake Ontario water view",
+  "White House Washington DC",
+  "Department of the Interior building",
+  "Upstate New York landscape",
+  "Lake Ontario map",
+  "Rochester New York street"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "Local New York governments just filed a federal lawsuit against President Trump over a name change.",
+   "src": "pbs.org",
+   "vis": {
+    "type": "headline",
+    "kicker": "LAKE ONTARIO SUE",
+    "big": "New York | Sues Trump",
+    "sub": "Federal lawsuit filed",
+    "subAt": "lawsuit",
+    "photo": "img-0.jpg",
+    "see": "Lake Ontario",
+    "credit": "File photo: SAF1999, CC0"
+   }
+  },
+  {
+   "id": "01-photo",
+   "text": "The city of Rochester and Monroe County want to overturn the executive order renaming Lake Ontario to Lake America.",
+   "src": "theguardian.com",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-1.mp4",
+    "caption": "Lake Ontario renamed",
+    "at": "order",
+    "see": "Rochester New York",
+    "credit": "FILE FOOTAGE: U.S. Army Corps of Engineers, Buffalo District, 2026, Public domain (US government, DVIDS)"
+   }
+  },
+  {
+   "id": "02-quote",
+   "text": "Monroe County Executive Adam Bello stated, \"Our community was denied a voice in a decision that directly affects us.\"",
+   "src": "13WHAM",
+   "vis": {
+    "type": "quote",
+    "quote": "Our community was denied a voice in a decision that directly affects us",
+    "who": "Adam Bello, Monroe County Executive",
+    "at": "voice",
+    "photo": "clip-0.mp4",
+    "see": "Adam Bello",
+    "credit": "FILE FOOTAGE: Sikander Iqbal, Take, CC BY-SA 4.0",
+    "bg": "clip-0.mp4"
+   }
+  },
+  {
+   "id": "03-number",
+   "text": "The lake has held the name Ontario for about 400 years, dating back long before the United States was founded.",
+   "src": "pbs.org",
+   "vis": {
+    "type": "number",
+    "title": "History",
+    "items": [
+     {
+      "value": "400",
+      "label": "years named Ontario",
+      "at": "400"
+     }
+    ],
+    "bg": "clip-3.mp4",
+    "credit": "FILE FOOTAGE: Fabian Roudra Baroi, 2022, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "04-versus",
+   "text": "White House Spokesperson Taylor Rogers stated, \"The President is putting America First — across the board — just as he promised.\"",
+   "src": "Al Jazeera",
+   "vis": {
+    "type": "versus",
+    "left": {
+     "label": "Plaintiffs",
+     "value": "Defend local history"
+    },
+    "right": {
+     "label": "White House",
+     "value": "Putting America first",
+     "at": "first"
+    },
+    "bg": "clip-0.mp4",
+    "credit": "FILE FOOTAGE: Sikander Iqbal, Take, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "05-headline",
+   "text": "The federal court case will now proceed as plaintiffs seek to have the order declared unlawful.",
+   "src": "kens5.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "COURT BATTLE",
+    "big": "Order | Challenged",
+    "sub": "Lawsuit proceeds in court",
+    "subAt": "court",
+    "photo": "clip-2.mp4",
+    "see": "US District Court",
+    "credit": "FILE FOOTAGE: U.S. Army Corps of Engineers Headquarters, 2020, Public domain (US government, DVIDS)"
+   }
+  },
+  {
+   "id": "06-outro",
+   "text": "How should local landmarks be renamed? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How should local landmarks be renamed?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: SAF1999, CC0",
+   "page": "https://commons.wikimedia.org/wiki/File:Lake_Ontario_Shoreline.jpg",
+   "title": "Lake Ontario Shoreline.jpg",
+   "q": "Lake Ontario"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: Andre Carrotflower, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Genesee_River_and_downtown_skyline_from_Ford_Street_bridge,_Rochester,_New_York_-_20190914.jpg",
+   "title": "Genesee River and downtown skyline from Ford Street bridge, Rochester, New York - 20190914.jpg",
+   "q": "Rochester New York skyline"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: Sikander Iqbal, Take, CC BY-SA 4.0",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Lake_Ontario_at_Marie_Curtis_Park_in_Toronto.webm",
+   "title": "Lake Ontario at Marie Curtis Park in Toronto.webm",
+   "q": "Lake Ontario",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: U.S. Army Corps of Engineers, Buffalo District, 2026, Public domain (US government, DVIDS)",
+   "old": true,
+   "rel": true,
+   "page": "https://www.dvidshub.net/video/1008515/rochester-harbor-dredging-b-roll",
+   "title": "Rochester Harbor Dredging B-Roll",
+   "q": "Rochester New York",
+   "seg": 0
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "FILE FOOTAGE: U.S. Army Corps of Engineers Headquarters, 2020, Public domain (US government, DVIDS)",
+   "old": true,
+   "rel": true,
+   "page": "https://www.dvidshub.net/video/826151/chimney-bluff-state-park-shoreline-broll",
+   "title": "Chimney Bluff State Park Shoreline Broll",
+   "q": "Lake Ontario shoreline",
+   "seg": 0
+  },
+  {
+   "file": "clip-3.mp4",
+   "credit": "FILE FOOTAGE: Fabian Roudra Baroi, 2022, CC BY-SA 4.0",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Seagulls_on_Ontario_Lake_01.webm",
+   "title": "Seagulls on Ontario Lake 01.webm",
+   "q": "Lake Ontario",
+   "seg": 0
+  }
+ ],
+ "speed": 1.03
+}
