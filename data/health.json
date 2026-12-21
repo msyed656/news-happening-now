@@ -1,25 +1,6 @@
 {
  "checks": [
   {
-   "at": "2026-12-16T06:14:29.934Z",
-   "ok": false,
-   "problems": [
-    {
-     "what": "Run 49728986952 failed",
-     "detail": "Azure voice failed: check AZURE_SPEECH_KEY / region, or the free monthly limit.",
-     "fix": "human",
-     "log": "make\tRender + publish a written story\t2026-12-16T05:46:54.6388239Z ERROR: [youtube] LhvTsuJEbIA: Video unavailable. This content isn’t available.\nmake\tRender + publish a written story\t2026-12-16T05:46:55.4786492Z ERROR: [youtube] qNhZAA7E3Ss: Video unavailable. This content isn’t available.\nmake\tRender + publish a written story\t2026-12-16T05:46:56.4891369Z ERROR: [youtube] XRVQMbPGzGI: Video unavailable. This content isn’t available.\nmake\tRender + publish a written story\t2026-12-16T05:50:59.9891749Z if (spec.pronunciation_hold?.length) throw new Error(`pronunciation still wrong for: ${spec.pronunciation_hold.join(', ')} (add a respelling to kit/qa/news-terms.tsv); not uploaded`);\nmake\tRender + publish a written story\t2026-12-16T05:50:59.9893470Z Error: pronunciation still wrong for: unconfirmed (add a respelling to kit/qa/news-terms.tsv); not uploaded\nmake\tRender + publish a written story\t2026-12-16T05:50:59.9921428Z ##[error]Process completed with exit code 1."
-    },
-    {
-     "what": "Run 49728036145 failed",
-     "detail": "Azure voice failed: check AZURE_SPEECH_KEY / region, or the free monthly limit.",
-     "fix": "human",
-     "log": "make\tRender + publish a written story\t2026-12-16T05:39:28.4552460Z ERROR: [youtube] LhvTsuJEbIA: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies\nmake\tRender + publish a written story\t2026-12-16T05:39:29.4195088Z ERROR: [youtube] qNhZAA7E3Ss: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies\nmake\tRender + publish a written story\t2026-12-16T05:39:30.3523844Z ERROR: [youtube] XRVQMbPGzGI: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies\nmake\tRender + publish a written story\t2026-12-16T05:44:06.0049795Z if (spec.pronunciation_hold?.length) throw new Error(`pronunciation still wrong for: ${spec.pronunciation_hold.join(', ')} (add a respelling to kit/qa/news-terms.tsv); not uploaded`);\nmake\tRender + publish a written story\t2026-12-16T05:44:06.0051880Z Error: pronunciation still wrong for: unconfirmed (add a respelling to kit/qa/news-terms.tsv); not uploaded\nmake\tRender + publish a written story\t2026-12-16T05:44:06.0102707Z ##[error]Process completed with exit code 1."
-    }
-   ],
-   "actions": []
-  },
-  {
    "at": "2026-12-16T06:45:11.487Z",
    "ok": false,
    "problems": [
@@ -8060,6 +8041,31 @@
     {
      "what": "Hourly Short is late",
      "detail": "last one uploaded 1.5 h ago: https://youtube.com/shorts/TZOw5LgMhB4"
+    },
+    {
+     "what": "Run 50848017728 failed",
+     "detail": "Azure voice failed: check AZURE_SPEECH_KEY / region, or the free monthly limit.",
+     "fix": "human",
+     "log": "make\tMake the video\t2026-12-21T17:15:48.9871581Z if (spec.pronunciation_hold?.length) throw new Error(`pronunciation still wrong for: ${spec.pronunciation_hold.join(', ')} (add a respelling to kit/qa/news-terms.tsv); not uploaded`);\nmake\tMake the video\t2026-12-21T17:15:48.9873343Z Error: pronunciation still wrong for: Yair (add a respelling to kit/qa/news-terms.tsv); not uploaded\nmake\tMake the video\t2026-12-21T17:15:48.9933661Z UPLOAD FAILED: \nmake\tMake the video\t2026-12-21T17:15:49.0312860Z ##[error]Process completed with exit code 1."
+    },
+    {
+     "what": "Run 50825020402 failed",
+     "detail": "Azure voice failed: check AZURE_SPEECH_KEY / region, or the free monthly limit.",
+     "fix": "human",
+     "log": "make\tMake the video\t2026-12-21T16:09:46.3818536Z ERROR: [youtube] XRVQMbPGzGI: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies\nmake\tMake the video\t2026-12-21T16:09:47.2283508Z ERROR: [youtube] TLH3gXrPCTU: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies\nmake\tMake the video\t2026-12-21T16:52:52.6126967Z if (spec.pronunciation_hold?.length) throw new Error(`pronunciation still wrong for: ${spec.pronunciation_hold.join(', ')} (add a respelling to kit/qa/news-terms.tsv); not uploaded`);\nmake\tMake the video\t2026-12-21T16:52:52.6128478Z Error: pronunciation still wrong for: Jens-Frederik, Egede, Naalakkersuisut, Maduro (add a respelling to kit/qa/news-terms.tsv); not uploaded\nmake\tMake the video\t2026-12-21T16:52:52.6169812Z UPLOAD FAILED: \nmake\tMake the video\t2026-12-21T16:52:52.7225719Z ##[error]Process completed with exit code 1."
+    }
+   ],
+   "actions": [
+    "restarted the hourly Short chain"
+   ]
+  },
+  {
+   "at": "2026-12-21T17:32:10.702Z",
+   "ok": false,
+   "problems": [
+    {
+     "what": "Hourly Short is late",
+     "detail": "last one uploaded 1.8 h ago: https://youtube.com/shorts/TZOw5LgMhB4"
     },
     {
      "what": "Run 50848017728 failed",
