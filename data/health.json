@@ -1,23 +1,6 @@
 {
  "checks": [
   {
-   "at": "2026-12-16T04:57:31.447Z",
-   "ok": false,
-   "problems": [
-    {
-     "what": "Hourly Short is late",
-     "detail": "last one uploaded 2.8 h ago: https://youtube.com/shorts/R1_u4zScQpw"
-    },
-    {
-     "what": "Run 49707246739 failed",
-     "detail": "No story passed the fact check this hour (fewer than 2 independent outlets). Nothing was published, on purpose.",
-     "fix": "retry",
-     "log": "make\tMake the video\t2026-12-16T04:08:26.7515253Z if (!cands.length && !process.env.BRIEF) throw new Error('no new trending world story found');\nmake\tMake the video\t2026-12-16T04:08:26.7515910Z Error: no new trending world story found\nmake\tMake the video\t2026-12-16T04:08:26.7562898Z ##[error]Process completed with exit code 1."
-    }
-   ],
-   "actions": []
-  },
-  {
    "at": "2026-12-16T05:15:40.641Z",
    "ok": false,
    "problems": [
@@ -8092,6 +8075,12 @@
   },
   {
    "at": "2026-12-21T16:16:55.795Z",
+   "ok": true,
+   "problems": [],
+   "actions": []
+  },
+  {
+   "at": "2026-12-21T16:36:05.951Z",
    "ok": true,
    "problems": [],
    "actions": []
