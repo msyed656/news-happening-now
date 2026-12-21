@@ -1,0 +1,261 @@
+{
+ "id": "0307-short",
+ "flavor": "news",
+ "format": "short",
+ "style": "editorial",
+ "tone": "conflict",
+ "comp": "studio",
+ "voice": "af_heart",
+ "date": "Dec 21, 2026",
+ "region": "Washington, D.C.",
+ "title": "US Defense Bill Fails For First Time In Over Six Decades #shorts",
+ "story": "Annual defense bill fails for first time in over six decades",
+ "sources": [
+  "latimes.com: https://www.latimes.com/world-nation/story/2026-12-20/defense-bill-fails-to-advance-despite-six-decade-streak-of-passage-in-congress",
+  "kyivindependent.com: https://kyivindependent.com/u-s-senate-fails-to-pass-national-defense-bill-stalling-ukraine-funding/",
+  "supertalk.fm: https://www.supertalk.fm/defense-bill-fails-to-advance-despite-a-6-decade-streak-of-passage-in-congress/",
+  "houstonchronicle.com: https://www.houstonchronicle.com/news/politics/article/defense-bill-fails-to-advance-despite-a-22590116.php",
+  "newsday.com: https://www.newsday.com/news/nation/senate-approve-defense-bill-ndaa-iran-war-g54776"
+ ],
+ "image_queries": [
+  "United States Capitol",
+  "US Senate chamber"
+ ],
+ "footage_queries": [
+  "United States Capitol",
+  "US Senate chamber",
+  "Washington DC Congress",
+  "US Capitol building",
+  "U.S. Senate",
+  "US Capitol exterior",
+  "Senate floor",
+  "US Capitol dome",
+  "Congress interior",
+  "Capitol Hill Washington"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "For the first time in over six decades, the annual U.S. defense bill has failed to pass.",
+   "src": "The Associated Press, LA Times",
+   "vis": {
+    "type": "headline",
+    "kicker": "DEFENSE BILL FAILS",
+    "big": "6-Decade Streak | Broken in Senate",
+    "sub": "Historic vote failure",
+    "subAt": "Historic",
+    "photo": "img-1.jpg",
+    "see": "United States Capitol",
+    "credit": "File photo: Brady-Handy Photograph Collection (Library of Congress), Public domain"
+   }
+  },
+  {
+   "id": "01-number",
+   "text": "The Associated Press and LA Times report the Senate vote reached 56 to 42 early Sunday, falling short of the 60-vote threshold required to advance.",
+   "src": "The Associated Press, LA Times",
+   "vis": {
+    "type": "number",
+    "title": "Senate Vote Tally",
+    "items": [
+     {
+      "value": "60",
+      "label": "Threshold needed"
+     }
+    ],
+    "bg": "clip-5.mp4",
+    "credit": "FILE FOOTAGE: U.S. House of Representatives, 2025, Public domain"
+   }
+  },
+  {
+   "id": "02-photo",
+   "text": "The Associated Press and LA Times report the House of Representatives also previously failed to move its version of the approximately $1 trillion package.",
+   "src": "The Associated Press, LA Times",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-3.mp4",
+    "caption": "House and Senate impasse",
+    "at": "House",
+    "see": "US House of Representatives chamber",
+    "credit": "FILE FOOTAGE: U.S. House of Representatives, 2025, Public domain"
+   }
+  },
+  {
+   "id": "03-quote",
+   "text": "Sen. Jack Reed said colleagues did not fully understand that the bill contains critical issues like troop pay increases.",
+   "src": "The Associated Press",
+   "vis": {
+    "type": "quote",
+    "quote": "unfortunately, I don't think we presented it well enough",
+    "who": "Sen. Jack Reed, Rhode Island",
+    "at": "Jack",
+    "bg": "clip-9.mp4",
+    "credit": "FILE FOOTAGE: National Guard Bureau, 2023, Public domain (US government, DVIDS)"
+   }
+  },
+  {
+   "id": "04-headline",
+   "text": "The Associated Press and LA Times report the delay stemmed largely from Democratic opposition to the Trump administration's military operations and offensive actions against Iran.",
+   "src": "The Associated Press, LA Times",
+   "vis": {
+    "type": "headline",
+    "kicker": "POLICY STALEMATE",
+    "big": "Iran Operations | Spark Opposition",
+    "sub": "Congressional debate",
+    "subAt": "Congressional",
+    "photo": "clip-4.mp4",
+    "see": "Washington DC Congress",
+    "credit": "FILE FOOTAGE: U.S. House of Representatives, 2025, Public domain"
+   }
+  },
+  {
+   "id": "05-list",
+   "text": "The Associated Press and LA Times note Democrats prefer to tackle the defense bill next year when they take charge of congressional majorities in January.",
+   "src": "The Associated Press, LA Times",
+   "vis": {
+    "type": "list",
+    "title": "Next Steps",
+    "items": [
+     {
+      "label": "Action planned next year",
+      "at": "year"
+     },
+     {
+      "label": "Majorities change in January",
+      "at": "January"
+     }
+    ],
+    "bg": "clip-3.mp4",
+    "credit": "FILE FOOTAGE: U.S. House of Representatives, 2025, Public domain"
+   }
+  },
+  {
+   "id": "06-outro",
+   "text": "How should lawmakers handle the defense bill delay moving forward? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How should lawmakers handle the defense bill delay?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: William Henry Jackson, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Library_of_Congress,_Washington,_D.C._-_c._1902.jpg",
+   "title": "Library of Congress, Washington, D.C. - c. 1902.jpg",
+   "q": "Washington DC Congress"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: Brady-Handy Photograph Collection (Library of Congress), Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:US_Senate_Chamber_c1873.jpg",
+   "title": "US Senate Chamber c1873.jpg",
+   "q": "US Senate chamber"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: U.S. Capitol, 2013, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:United_States_Capitol_Dome_Restoration.webm",
+   "title": "United States Capitol Dome Restoration.webm",
+   "q": "United States Capitol",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: U.S. Capitol, 2013, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:United_States_Capitol_Dome_Restoration.webm",
+   "title": "United States Capitol Dome Restoration.webm",
+   "q": "United States Capitol",
+   "seg": 1
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "FILE FOOTAGE: U.S. Capitol, 2013, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:United_States_Capitol_Dome_Restoration.webm",
+   "title": "United States Capitol Dome Restoration.webm",
+   "q": "United States Capitol",
+   "seg": 2
+  },
+  {
+   "file": "clip-3.mp4",
+   "credit": "FILE FOOTAGE: U.S. House of Representatives, 2025, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Thomas_Massie_on_Epstein_Files_Transparency_Act,_U.S._House_of_Representatives,_November_18,_2025.ogg",
+   "title": "Thomas Massie on Epstein Files Transparency Act, U.S. House of Representatives, November 18, 2025.ogg",
+   "q": "US House of Representatives chamber",
+   "seg": 0
+  },
+  {
+   "file": "clip-4.mp4",
+   "credit": "FILE FOOTAGE: U.S. House of Representatives, 2025, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Thomas_Massie_on_Epstein_Files_Transparency_Act,_U.S._House_of_Representatives,_November_18,_2025.ogg",
+   "title": "Thomas Massie on Epstein Files Transparency Act, U.S. House of Representatives, November 18, 2025.ogg",
+   "q": "US House of Representatives chamber",
+   "seg": 1
+  },
+  {
+   "file": "clip-5.mp4",
+   "credit": "FILE FOOTAGE: U.S. House of Representatives, 2025, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Thomas_Massie_on_Epstein_Files_Transparency_Act,_U.S._House_of_Representatives,_November_18,_2025.ogg",
+   "title": "Thomas Massie on Epstein Files Transparency Act, U.S. House of Representatives, November 18, 2025.ogg",
+   "q": "US House of Representatives chamber",
+   "seg": 2
+  },
+  {
+   "file": "clip-6.mp4",
+   "credit": "FILE FOOTAGE: U.S. Capitol Police, 2023, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Join_the_United_States_Capitol_Police_-_Protective_Services_Bureau.webm",
+   "title": "Join the United States Capitol Police - Protective Services Bureau.webm",
+   "q": "United States Capitol",
+   "seg": 0
+  },
+  {
+   "file": "clip-7.mp4",
+   "credit": "FILE FOOTAGE: U.S. Capitol Police, 2023, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Join_the_United_States_Capitol_Police_-_Protective_Services_Bureau.webm",
+   "title": "Join the United States Capitol Police - Protective Services Bureau.webm",
+   "q": "United States Capitol",
+   "seg": 1
+  },
+  {
+   "file": "clip-8.mp4",
+   "credit": "FILE FOOTAGE: U.S. Capitol Police, 2023, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Join_the_United_States_Capitol_Police_-_Protective_Services_Bureau.webm",
+   "title": "Join the United States Capitol Police - Protective Services Bureau.webm",
+   "q": "United States Capitol",
+   "seg": 2
+  },
+  {
+   "file": "clip-9.mp4",
+   "credit": "FILE FOOTAGE: National Guard Bureau, 2023, Public domain (US government, DVIDS)",
+   "old": true,
+   "rel": true,
+   "page": "https://www.dvidshub.net/video/885404/cngb-sac-d-testimony",
+   "title": "CNGB SAC-D Testimony",
+   "q": "Capitol Hill Washington",
+   "seg": 0
+  }
+ ],
+ "speed": 1.03
+}
