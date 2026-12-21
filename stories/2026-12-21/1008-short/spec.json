@@ -1,0 +1,163 @@
+{
+ "id": "1008-short",
+ "flavor": "care",
+ "format": "short",
+ "style": "editorial",
+ "tone": "serious",
+ "comp": "studio",
+ "voice": "af_heart",
+ "date": "Dec 21, 2026",
+ "region": "Seattle",
+ "title": "Snow and Ice Trap Passengers in Seattle Airport Ground Stop #shorts",
+ "story": "Snow, ice trigger hundreds of flight cancelations for Seattle-Tacoma International Airport",
+ "sources": [
+  "king5.com: https://www.king5.com/article/weather/severe-weather/snow-triggers-ground-stop-sea-airport/281-387a4eb7-4974-46b3-aae7-58f732de0f8a",
+  "kiro7.com: https://www.kiro7.com/news/local/hundreds-passengers-stuck-sea-tac-tarmac-hours-amid-snowstorm-ground-stop/OU35R7BYSNHOFACWPVKR7OTGMA/",
+  "thecontrail.org: https://www.thecontrail.org/seattle-airport-faa-ground-stop-snow-ice-dec-2026/"
+ ],
+ "image_queries": [
+  "Seattle-Tacoma International Airport",
+  "Seattle snow storm"
+ ],
+ "footage_queries": [
+  "Seattle-Tacoma International Airport",
+  "Seattle snow storm",
+  "Seattle airport runway snow",
+  "Seattle airport terminal",
+  "Seattle mountain passes snow",
+  "Seattle traffic snow",
+  "Puget Sound snow",
+  "Alaska Airlines airplane",
+  "Seattle winter weather",
+  "Seattle snow accumulation"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "Hundreds of flights were canceled in Seattle after heavy snow and ice triggered a ground stop at Sea-Tac Airport.",
+   "src": "king5.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "GROUND STOP",
+    "big": "Hundreds of Flights | Canceled in Seattle",
+    "sub": "Snow and ice shut down airport runways.",
+    "subAt": "Seattle",
+    "photo": "img-0.jpg",
+    "see": "Seattle-Tacoma International Airport",
+    "credit": "File photo: 4300streetcar, CC BY 4.0"
+   }
+  },
+  {
+   "id": "01-number",
+   "text": "The FAA halted arrivals on Sunday afternoon as visibility dropped and all three airport runways closed at various points.",
+   "src": "kiro7.com",
+   "vis": {
+    "type": "number",
+    "title": "Weather Impacts",
+    "items": [
+     {
+      "value": "474",
+      "label": "flights canceled",
+      "at": "afternoon"
+     },
+     {
+      "value": "3",
+      "label": "inches of snow",
+      "at": "visibility"
+     }
+    ]
+   }
+  },
+  {
+   "id": "02-photo",
+   "text": "Some passengers reported being stuck on parked or taxiing aircraft for up to 6 hours during the chaotic night.",
+   "src": "thecontrail.org",
+   "vis": {
+    "type": "photo",
+    "photo": "img-1.jpg",
+    "caption": "Passengers stuck on tarmac",
+    "at": "hours",
+    "see": "Seattle-Tacoma International Airport",
+    "credit": "File photo: 4300streetcar, CC BY 4.0"
+   }
+  },
+  {
+   "id": "03-quote",
+   "text": "Airport officials stated that recovering from weather disruptions of this magnitude takes time and affects schedules.",
+   "src": "king5.com",
+   "vis": {
+    "type": "headline",
+    "big": "SEA Officials",
+    "sub": "",
+    "photo": "img-2.jpg",
+    "see": "SEA Officials",
+    "credit": "File photo: Illmatique, CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "04-number",
+   "text": "Broader impacts included tens of thousands of power outages and treacherous mountain pass conditions across the region.",
+   "src": "kiro7.com",
+   "vis": {
+    "type": "number",
+    "title": "Power Outages",
+    "items": [
+     {
+      "value": "26,000",
+      "label": "customers without power",
+      "at": "thousands"
+     }
+    ]
+   }
+  },
+  {
+   "id": "05-outro",
+   "text": "How can major airports better handle sudden severe winter weather to prevent lengthy tarmac delays? Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How can airports prevent lengthy tarmac delays?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: 4300streetcar, CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Delta_hangars_at_Seattle-Tacoma_International_Airport_May_2026.jpg",
+   "title": "Delta hangars at Seattle-Tacoma International Airport May 2026.jpg",
+   "q": "Seattle-Tacoma International Airport"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: 4300streetcar, CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Delta_and_Alaska_hangars_at_Seattle-Tacoma_International_Airport_May_2026.jpg",
+   "title": "Delta and Alaska hangars at Seattle-Tacoma International Airport May 2026.jpg",
+   "q": "Seattle-Tacoma International Airport"
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: Illmatique, CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Engineers_and_officials_standing_in_front_of_the_Pavilion_of_Friendship.jpg",
+   "title": "Engineers and officials standing in front of the Pavilion of Friendship.jpg",
+   "q": "SEA Officials"
+  },
+  {
+   "file": "img-3.jpg",
+   "credit": "File photo: Walter Siegmund (talk), CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Seattle-Tacoma_International_Airport_8236.JPG",
+   "title": "Seattle-Tacoma International Airport 8236.JPG",
+   "q": "Seattle-Tacoma International Airport"
+  },
+  {
+   "file": "img-4.jpg",
+   "credit": "File photo: Seattle City Council from Seattle, CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Seattle_Center_Snowstorm_Feb._2021_(51520200192)_(1).jpg",
+   "title": "Seattle Center Snowstorm Feb. 2021 (51520200192) (1).jpg",
+   "q": "Seattle snow storm"
+  }
+ ],
+ "clips": [],
+ "speed": 1.03
+}
