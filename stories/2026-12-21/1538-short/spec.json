@@ -1,0 +1,221 @@
+{
+ "id": "1538-short",
+ "flavor": "mystery",
+ "format": "short",
+ "style": "editorial",
+ "tone": "conflict",
+ "comp": "studio",
+ "voice": "af_heart",
+ "date": "Dec 21, 2026",
+ "region": "Gaza",
+ "title": "French FM Jean-Noël Barrot Enters Gaza Border #shorts",
+ "story": "French FM enters Gaza, calls on Israel to lift blockade",
+ "sources": [
+  "timesofisrael.com: https://www.timesofisrael.com/french-fm-symbolically-enters-gaza-becoming-1st-foreign-minister-to-do-so-since-oct-7/",
+  "thenationalnews.com: https://www.thenationalnews.com/news/mena/2026/12/21/french-fm-enters-gaza-netanyahus-blockade-has-been-lifted/",
+  "israelnationalnews.com: https://www.israelnationalnews.com/news/439178",
+  "jpost.com: https://www.jpost.com/israel-news/article-918843",
+  "cbsnews.com: https://www.cbsnews.com/news/french-foreign-minister-barrot-enters-gaza/",
+  "jns.org: https://www.jns.org/news/israel-news/french-fm-briefly-enters-gaza-says-netanyahu-era-blockade-lifted"
+ ],
+ "image_queries": [
+  "Kerem Shalom border crossing",
+  "Jean-Noël Barrot"
+ ],
+ "footage_queries": [
+  "Kerem Shalom crossing",
+  "Gaza border aid",
+  "Gaza humanitarian trucks",
+  "Jean-Noël Barrot Gaza",
+  "Gaza Strip border",
+  "Kerem Shalom gate",
+  "Gaza aid convoy",
+  "Israel Gaza border",
+  "Gaza crossing point",
+  "French aid Gaza"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "French Foreign Minister Jean-Noël Barrot just became the first foreign minister to enter Gaza since the war began.",
+   "src": "timesofisrael.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "GAZA BORDER",
+    "big": "French Minister Enters | Gaza Strip",
+    "sub": "First visit since the war began",
+    "subAt": "Gaza",
+    "photo": "img-0.jpg",
+    "see": "Jean-Noël Barrot",
+    "credit": "File photo: Aurore Martignoni / European Union, 2024 / EC - Audiovisual , CC BY 4.0"
+   },
+   "say": "French Foreign Minister Zhon-noël Bah-ro just became the first foreign minister to enter Gaza since the war began."
+  },
+  {
+   "id": "01-number",
+   "text": "On Monday, Barrot visited the Kerem Shalom border crossing, overseeing seven humanitarian trucks carrying tents for Palestinian families.",
+   "src": "thenationalnews.com",
+   "vis": {
+    "type": "number",
+    "title": "Trucks crossing",
+    "items": [
+     {
+      "value": "7",
+      "label": "humanitarian trucks carrying tents",
+      "at": "seven"
+     }
+    ],
+    "bg": "clip-1.mp4",
+    "credit": "FILE FOOTAGE: U.S. Embassy Tel Aviv, 2017, Public domain (US government, DVIDS)"
+   },
+   "say": "On Monday, Bah-ro visited the Kerem Shuh-lom border crossing, overseeing seven humanitarian trucks carrying tents for Palestinian families."
+  },
+  {
+   "id": "02-quote",
+   "text": "Barrot stated that for the first time in three years, the blockade imposed by Benjamin Netanyahu's government had been lifted.",
+   "src": "jpost.com",
+   "vis": {
+    "type": "headline",
+    "big": "Jean-Noël Barrot, French Foreign Minister",
+    "sub": "",
+    "photo": "clip-0.mp4",
+    "see": "Jean-Noël Barrot",
+    "credit": "FILE FOOTAGE: U.S. Department of State, 2025, Public domain (US government, DVIDS)"
+   },
+   "say": "Bah-ro stated that for the first time in three years, the blockade imposed by Benjamin Netanyahu's government had been lifted."
+  },
+  {
+   "id": "03-versus",
+   "text": "Israeli Foreign Ministry officials disputed this, stating no blockade was broken because none existed and aid flows regularly.",
+   "src": "israelnationalnews.com",
+   "vis": {
+    "type": "versus",
+    "left": {
+     "label": "France",
+     "value": "Blockade lifted"
+    },
+    "right": {
+     "label": "Israel",
+     "value": "No blockade existed",
+     "at": "existed"
+    },
+    "bg": "clip-5.mp4",
+    "credit": "FILE FOOTAGE: U.S. Embassy Tel Aviv, 2017, Public domain (US government, DVIDS)"
+   }
+  },
+  {
+   "id": "04-number",
+   "text": "Nearly 90 tonnes of French humanitarian aid and ambulances are expected to follow in the coming days.",
+   "src": "cbsnews.com",
+   "vis": {
+    "type": "number",
+    "title": "Upcoming aid",
+    "items": [
+     {
+      "value": "90",
+      "label": "tonnes of French aid",
+      "at": "90"
+     }
+    ],
+    "bg": "clip-0.mp4",
+    "credit": "FILE FOOTAGE: U.S. Department of State, 2025, Public domain (US government, DVIDS)"
+   }
+  },
+  {
+   "id": "05-outro",
+   "text": "What does this high level diplomatic visit change for the people on the ground? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "What does this visit change?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Aurore Martignoni / European Union, 2024 / EC - Audiovisual , CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Jean-No%C3%ABl_Barrot_-_2024.jpg",
+   "title": "Jean-Noël Barrot - 2024.jpg",
+   "q": "Jean-Noël Barrot"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: U.S. Embassy Jerusalem, CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Kerem_Shalom_border_crossing_-_US_Shannon_visit_(29233312732).jpg",
+   "title": "Kerem Shalom border crossing - US Shannon visit (29233312732).jpg",
+   "q": "Kerem Shalom border crossing"
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: Tomohiro Ohsumi / European Union, 2023 / EC - Audiovisual Se, CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Jean-No%C3%ABl_Barrot_2023_cropped.jpg",
+   "title": "Jean-Noël Barrot 2023 cropped.jpg",
+   "q": "Jean-Noël Barrot"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: U.S. Department of State, 2025, Public domain (US government, DVIDS)",
+   "old": true,
+   "rel": true,
+   "page": "https://www.dvidshub.net/video/960691/secretary-rubio-meets-with-french-foreign-minister-jean-noel-barrot",
+   "title": "Secretary Rubio meets with French Foreign Minister Jean-Noël Barrot",
+   "q": "Jean-Noël Barrot",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: U.S. Embassy Tel Aviv, 2017, Public domain (US government, DVIDS)",
+   "old": true,
+   "rel": true,
+   "page": "https://www.dvidshub.net/video/546876/special-representative-international-negotiations-jason-greenblatt-spent-day-touring-gaza-border",
+   "title": "Special Representative for International Negotiations Jason Greenblatt spent a day touring the Gaza border",
+   "q": "Kerem Shalom crossing",
+   "seg": 0
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "FILE FOOTAGE: U.S. Embassy Jerusalem, 2017, CC BY 3.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Ambassador_Haley_visits_Israel%E2%80%99s_border_with_Gaza.webm",
+   "title": "Ambassador Haley visits Israel’s border with Gaza.webm",
+   "q": "Israel Gaza border",
+   "seg": 0
+  },
+  {
+   "file": "clip-3.mp4",
+   "credit": "FILE FOOTAGE: U.S. Embassy Jerusalem, 2017, CC BY 3.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Ambassador_Haley_visits_Israel%E2%80%99s_border_with_Gaza.webm",
+   "title": "Ambassador Haley visits Israel’s border with Gaza.webm",
+   "q": "Israel Gaza border",
+   "seg": 1
+  },
+  {
+   "file": "clip-4.mp4",
+   "credit": "FILE FOOTAGE: U.S. Embassy Jerusalem, 2017, CC BY 3.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Ambassador_Haley_visits_Israel%E2%80%99s_border_with_Gaza.webm",
+   "title": "Ambassador Haley visits Israel’s border with Gaza.webm",
+   "q": "Israel Gaza border",
+   "seg": 2
+  },
+  {
+   "file": "clip-5.mp4",
+   "credit": "FILE FOOTAGE: U.S. Embassy Tel Aviv, 2017, Public domain (US government, DVIDS)",
+   "old": true,
+   "rel": true,
+   "page": "https://www.dvidshub.net/video/530182/ambassador-haley-visits-israels-border-with-gaza",
+   "title": "Ambassador Haley visits Israel’s border with Gaza",
+   "q": "Kerem Shalom border crossing",
+   "seg": 0
+  }
+ ],
+ "speed": 1.03
+}
