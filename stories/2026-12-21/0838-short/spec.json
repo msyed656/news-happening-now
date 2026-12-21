@@ -1,0 +1,180 @@
+{
+ "id": "0838-short",
+ "flavor": "care",
+ "format": "short",
+ "style": "editorial",
+ "tone": "serious",
+ "comp": "studio",
+ "voice": "af_heart",
+ "date": "Dec 21, 2026",
+ "region": "Western Washington",
+ "title": "Winter Storm Leaves Hundreds Of Thousands Without Power in Western Washington #shorts",
+ "story": "Tens of thousands without power in western WA as snow hits region",
+ "sources": [
+  "king5.com: https://www.king5.com/article/weather/severe-weather/live-map-thousands-without-power-winter-storm-gale-warning/281-2f24f57e-01fe-429c-a990-856b62d23502",
+  "newsbytesapp.com: https://www.newsbytesapp.com/news/world/western-washington-snowstorm-cuts-power-to-almost-400000-customers/tldr",
+  "fox13seattle.com: https://www.fox13seattle.com/news/nearly-140000-without-power-western-wa-snow-hits-region",
+  "hindustantimes.com: https://www.hindustantimes.com/world-news/us-news/nearly-400-000-customers-left-without-power-across-western-washington-as-snow-falls-across-region-101797834321358.html",
+  "nacionale.com: https://www.nacionale.com/en/articles/why-does-snow-knock-out-power-seattle-puget-sound-trees-wet-snow-pse-city-light"
+ ],
+ "image_queries": [
+  "Seattle snowy street",
+  "Western Washington winter storm"
+ ],
+ "footage_queries": [
+  "Washington state snow storm",
+  "Seattle snow power lines",
+  "Snohomish County snow",
+  "King County winter storm",
+  "Western Washington snow",
+  "Puget Sound snow",
+  "Seattle winter weather",
+  "Washington downed power lines",
+  "Seattle snow traffic",
+  "Washington snow plows"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "NewsBytes noted that Seattle received 3 inches of unexpectedly heavy snow.",
+   "src": "NewsBytes",
+   "vis": {
+    "type": "headline",
+    "kicker": "SNOW STORM",
+    "big": "Seattle Gets | Heavy Snow",
+    "sub": "Three inches of unexpected snow hits the region",
+    "subAt": "unexpectedly",
+    "photo": "img-0.jpg",
+    "see": "Seattle snow",
+    "credit": "File photo: Joe Mabel, CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "01-number",
+   "text": "KING 5 reported that more than 470,000 customers were without power across six utilities as of 10:30 p.m. Sunday.",
+   "src": "king5.com",
+   "vis": {
+    "type": "number",
+    "title": "Power Outages",
+    "items": [
+     {
+      "value": "470,000",
+      "label": "customers without power",
+      "at": "470,000"
+     }
+    ],
+    "bg": "clip-0.mp4",
+    "credit": "FILE FOOTAGE: Voice of America, 2020, Public domain"
+   }
+  },
+  {
+   "id": "02-photo",
+   "text": "Fallen power lines sparked fires in Snohomish County and led to the closure of U.S. 101 in Mason County.",
+   "src": "fox13seattle.com",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-0.mp4",
+    "caption": "Fallen lines spark fires and road closures",
+    "at": "fires",
+    "see": "Snohomish County Washington",
+    "credit": "FILE FOOTAGE: Voice of America, 2020, Public domain"
+   }
+  },
+  {
+   "id": "03-headline",
+   "text": "Seattle Fire Department crews responded after people were reportedly trapped in their vehicles by a downed live wire at Golden Gardens.",
+   "src": "fox13seattle.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "EMERGENCY RESPONSE",
+    "big": "Trapped By | Live Wires",
+    "sub": "Crews respond at Golden Gardens",
+    "subAt": "trapped",
+    "photo": "clip-2.mp4",
+    "see": "Seattle Fire Department",
+    "credit": "FILE FOOTAGE: Voice of America, 2020, Public domain"
+   }
+  },
+  {
+   "id": "04-quote",
+   "text": "Puget Sound Energy said that windy weather and heavy snowfall caused outages to over 100,000 customers across their service area.",
+   "src": "king5.com",
+   "vis": {
+    "type": "quote",
+    "quote": "The windy weather and heavy snowfall caused power outages to over 100,000 customers",
+    "who": "Puget Sound Energy",
+    "at": "said",
+    "bg": "clip-2.mp4",
+    "credit": "FILE FOOTAGE: Voice of America, 2020, Public domain"
+   }
+  },
+  {
+   "id": "05-photo",
+   "text": "Utility crews are working continuously through the night to clear debris and navigate snow-impacted access routes.",
+   "src": "king5.com",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-1.mp4",
+    "caption": "Crews working to restore power",
+    "at": "continuously",
+    "see": "Washington utility truck",
+    "credit": "FILE FOOTAGE: Voice of America, 2020, Public domain"
+   }
+  },
+  {
+   "id": "06-outro",
+   "text": "How can regional infrastructure be better prepared for heavy winter storms? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How can infrastructure handle heavy winter storms?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Joe Mabel, CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Seattle_Fire_Department_-_Battalion_6_command_vehicle.jpg",
+   "title": "Seattle Fire Department - Battalion 6 command vehicle.jpg",
+   "q": "Seattle Fire Department"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: Voice of America, 2020, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Heavy_Snow_Blankets_Towns_in_Washington_State.webm",
+   "title": "Heavy Snow Blankets Towns in Washington State.webm",
+   "q": "Washington state snow storm",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: Voice of America, 2020, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Heavy_Snow_Blankets_Towns_in_Washington_State.webm",
+   "title": "Heavy Snow Blankets Towns in Washington State.webm",
+   "q": "Washington state snow storm",
+   "seg": 1
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "FILE FOOTAGE: Voice of America, 2020, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Heavy_Snow_Blankets_Towns_in_Washington_State.webm",
+   "title": "Heavy Snow Blankets Towns in Washington State.webm",
+   "q": "Washington state snow storm",
+   "seg": 2
+  }
+ ],
+ "pronunciation_hold": [
+  "Snohomish"
+ ],
+ "speed": 1.03
+}
