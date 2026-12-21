@@ -1,0 +1,260 @@
+{
+ "id": "2238-short",
+ "flavor": "news",
+ "format": "short",
+ "style": "editorial",
+ "tone": "conflict",
+ "comp": "studio",
+ "voice": "ms:en-US-BrianNeural",
+ "date": "Dec 21, 2026",
+ "region": "Israel",
+ "title": "Israel Boosts Minister's Security Amid Violent Protests #shorts",
+ "story": "Amid Right-Wing Protests, Israel Boosts Security Around Minister",
+ "sources": [
+  "newscord.org: https://newscord.org/article/israel-boosts-yair-golans-security-after-reported-murder-threats--Story_20261220_Golanproposesemergened04965a",
+  "jfeed.com: https://www.jfeed.com/news-israel/yair-golan-security-highest-threat-level",
+  "timesofisrael.com: https://www.timesofisrael.com/pm-slams-right-wing-riots-as-police-minister-accuses-netanyahu-of-stoking-intifada/",
+  "theguardian.com: https://www.theguardian.com/world/2026/dec/21/israel-increases-protection-security-minister-yair-golan-violent-rightwing-protests",
+  "expressnews.com: https://www.expressnews.com/news/world/article/israel-s-prime-minister-condemns-tel-aviv-protest-22590161.php",
+  "arabnews.com: https://www.arabnews.com/middle-east/israel-vows-to-protect-media-after-attacks-in-right-wing-protests-3016952"
+ ],
+ "image_queries": [
+  "Yair Golan",
+  "Tel Aviv protest"
+ ],
+ "footage_queries": [
+  "Israel protest",
+  "Tel Aviv street",
+  "Knesset building",
+  "Israeli police",
+  "Benjamin Netanyahu rally",
+  "Rosh Haayin",
+  "Jerusalem street",
+  "Israel flag",
+  "Tel Aviv clash",
+  "Israel parliament"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "Israel's security services raised the threat level for Public Security Minister Yair Golan to the highest tier.",
+   "src": "theguardian.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "SECURITY UPDATE",
+    "big": "Threat Level Raised | For Yair Golan",
+    "sub": "Security services step up detail",
+    "subAt": "level",
+    "photo": "img-0.jpg",
+    "see": "Yair Golan",
+    "credit": "File photo: Shlomi Amsalem, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "01-photo",
+   "text": "Reports say intense right-wing protests outside Golan's home involved blocked traffic and a burned palm tree.",
+   "src": "newscord.org",
+   "vis": {
+    "type": "photo",
+    "photo": "img-1.jpg",
+    "see": "Rosh Haayin",
+    "caption": "Protests outside Golan's home",
+    "at": "protests",
+    "credit": "File photo: Shlomo Seter, CC BY 4.0"
+   }
+  },
+  {
+   "id": "02-photo",
+   "text": "Over the weekend, widespread demonstrations in Tel Aviv triggered fierce clashes, road blockages, and fires.",
+   "src": "timesofisrael.com",
+   "vis": {
+    "type": "photo",
+    "photo": "img-2.jpg",
+    "see": "Tel Aviv protest",
+    "caption": "Clashes in Tel Aviv",
+    "at": "clashes",
+    "credit": "File photo: Roi Boshi, CC BY-SA 3.0"
+   },
+   "say": "Over the weekend, widespread demonstrations in Tel Uh-veev triggered fierce clashes, road blockages, and fires."
+  },
+  {
+   "id": "03-number",
+   "text": "Reports indicate 43 police officers were injured and 45 protesters were arrested during the weekend violence.",
+   "src": "theguardian.com",
+   "vis": {
+    "type": "number",
+    "title": "Weekend Casualties",
+    "items": [
+     {
+      "value": "43",
+      "label": "police injured",
+      "at": "police"
+     },
+     {
+      "value": "45",
+      "label": "protesters arrested",
+      "at": "protesters"
+     }
+    ]
+   }
+  },
+  {
+   "id": "04-quote",
+   "text": "Minister Golan described the unrest as Netanyahu's intifada, holding him responsible for the consequences of the incitement.",
+   "src": "theguardian.com",
+   "vis": {
+    "type": "headline",
+    "big": "Yair Golan, Public Security Minister",
+    "sub": "",
+    "photo": "img-3.jpg",
+    "see": "Yair Golan",
+    "credit": "File photo: Laliv g, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "05-photo",
+   "text": "Former Prime Minister Benjamin Netanyahu urged supporters at a Tel Aviv rally to fight everywhere for their existence while respecting the law.",
+   "src": "newscord.org",
+   "vis": {
+    "type": "photo",
+    "photo": "img-4.jpg",
+    "see": "Benjamin Netanyahu",
+    "caption": "Benjamin Netanyahu addressing supporters",
+    "at": "rally",
+    "credit": "File photo: Avi Ohayon, CC BY-SA 3.0"
+   },
+   "say": "Former Prime Minister Benjamin Netanyahu urged supporters at a Tel Uh-veev rally to fight everywhere for their existence while respecting the law."
+  },
+  {
+   "id": "06-outro",
+   "text": "How can authorities balance public safety and political protests here? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How can authorities balance safety and protests?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Shlomi Amsalem, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Yair_Golan_(SHL_9404).jpg",
+   "title": "Yair Golan (SHL 9404).jpg",
+   "q": "Yair Golan"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: Shlomo Seter, CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Children_of_Rosh_Haayin_(FL45765410).jpg",
+   "title": "Children of Rosh Haayin (FL45765410).jpg",
+   "q": "Rosh Haayin"
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: Roi Boshi, CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Protest_encampment_in_Lewinsky%27s_garden._South_Tel_Aviv._Sep._2011.jpg",
+   "title": "Protest encampment in Lewinsky's garden. South Tel Aviv. Sep. 2011.jpg",
+   "q": "Tel Aviv protest"
+  },
+  {
+   "file": "img-3.jpg",
+   "credit": "File photo: Laliv g, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Yair_Golan_2020.jpg",
+   "title": "Yair Golan 2020.jpg",
+   "q": "Yair Golan"
+  },
+  {
+   "file": "img-4.jpg",
+   "credit": "File photo: Avi Ohayon, CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Benjamin_Netanyahu,_February_2023.jpg",
+   "title": "Benjamin Netanyahu, February 2023.jpg",
+   "q": "Benjamin Netanyahu"
+  },
+  {
+   "file": "img-5.jpg",
+   "credit": "File photo: דוד שי, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Yair_Golan_interviewed_by_two_students.jpg",
+   "title": "Yair Golan interviewed by two students.jpg",
+   "q": "Yair Golan"
+  },
+  {
+   "file": "img-6.jpg",
+   "credit": "File photo: Rakoon, CC0",
+   "page": "https://commons.wikimedia.org/wiki/File:20150812_August_2015_in_Tel_Aviv-_Protest_against_the_construction_of_the_Tel_Aviv_Light_Rail_22.jpg",
+   "title": "20150812 August 2015 in Tel Aviv- Protest against the construction of the Tel Aviv Light Rail 22.jpg",
+   "q": "Tel Aviv protest"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: NYC Mayor's Office, 2026, CC BY 4.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:2026-07-21_Benjamin_Netanyahu_is_a_war_criminal._(20260722).webm",
+   "title": "2026-07-21 Benjamin Netanyahu is a war criminal. (20260722).webm",
+   "q": "Benjamin Netanyahu",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: NYC Mayor's Office, 2026, CC BY 4.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:2026-07-21_Benjamin_Netanyahu_is_a_war_criminal._(20260722).webm",
+   "title": "2026-07-21 Benjamin Netanyahu is a war criminal. (20260722).webm",
+   "q": "Benjamin Netanyahu",
+   "seg": 1
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "FILE FOOTAGE: NYC Mayor's Office, 2026, CC BY 4.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:2026-07-21_Benjamin_Netanyahu_is_a_war_criminal._(20260722).webm",
+   "title": "2026-07-21 Benjamin Netanyahu is a war criminal. (20260722).webm",
+   "q": "Benjamin Netanyahu",
+   "seg": 2
+  },
+  {
+   "file": "clip-3.mp4",
+   "credit": "FILE FOOTAGE: Devilal, 2023, CC0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Flag_Of_Israel.webm",
+   "title": "Flag Of Israel.webm",
+   "q": "Israel flag",
+   "seg": 0
+  },
+  {
+   "file": "clip-4.mp4",
+   "credit": "FILE FOOTAGE: Devilal, 2023, CC0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Flag_Of_Israel.webm",
+   "title": "Flag Of Israel.webm",
+   "q": "Israel flag",
+   "seg": 1
+  },
+  {
+   "file": "clip-5.mp4",
+   "credit": "FILE FOOTAGE: Devilal, 2023, CC0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Flag_Of_Israel.webm",
+   "title": "Flag Of Israel.webm",
+   "q": "Israel flag",
+   "seg": 2
+  }
+ ],
+ "pronunciation_hold": [
+  "Yair"
+ ],
+ "ms_voice": "en-US-BrianNeural",
+ "ms_rate": "+12%",
+ "ms_pitch": "+5Hz",
+ "ms_volume": "+8%",
+ "ms_punch": "soft"
+}
