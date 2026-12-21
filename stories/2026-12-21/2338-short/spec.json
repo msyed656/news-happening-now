@@ -1,0 +1,134 @@
+{
+ "id": "2338-short",
+ "flavor": "care",
+ "format": "short",
+ "style": "journalism",
+ "tone": "tragedy",
+ "comp": "studio",
+ "voice": "af_heart",
+ "date": "Dec 21, 2026",
+ "region": "Buffalo, New York",
+ "title": "Buffalo Market Gunman Convicted Of Hate Crimes #shorts",
+ "story": "Man who killed 10 Black people at Buffalo market is convicted of hate crimes, could get death sentence",
+ "sources": [
+  "courthousenews.com: https://www.courthousenews.com/guilty-verdict-in-hate-crime-killing-of-black-people-at-a-new-york-supermarket-may-lead-to-execution/",
+  "theguardian.com: https://www.theguardian.com/us-news/2026/dec/21/payton-gendron-hate-crime-buffalo-shooting",
+  "kvue.com: https://www.kvue.com/article/news/nation-world/closing-arguments-begin-trial-buffalo-supermarket-shooter-payton-gendron/507-4411f09f-d57e-4dc1-8a00-1adcdb2e705b",
+  "pbs.org: https://www.pbs.org/newshour/nation/man-who-killed-10-black-people-at-buffalo-market-is-convicted-of-hate-crimes-could-get-death-sentence"
+ ],
+ "image_queries": [
+  "Robert H. Jackson Federal Courthouse",
+  "Tops Friendly Market Buffalo"
+ ],
+ "footage_queries": [
+  "Buffalo New York courthouse",
+  "Tops Friendly Market Buffalo",
+  "Robert H. Jackson Federal Courthouse",
+  "Buffalo supermarket shooting",
+  "US District Court Buffalo",
+  "Federal courthouse New York",
+  "Buffalo New York street",
+  "Buffalo grocery store",
+  "Federal court trial",
+  "Buffalo community memorial"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "A federal jury convicted Payton Gendron on more than 20 counts for the mass shooting at a Buffalo grocery store.",
+   "src": "courthousenews.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "VERDICT REACHED",
+    "big": "Buffalo Gunman | Convicted",
+    "sub": "Guilty on federal hate crimes",
+    "subAt": "convicted",
+    "see": "Robert H. Jackson Federal Courthouse"
+   }
+  },
+  {
+   "id": "01-number",
+   "text": "Associated Press, Courthouse News Service, The Guardian, PBS, and CBC News report 10 Black people were killed and three others survived their wounds during the May 2022 attack.",
+   "src": "theguardian.com",
+   "vis": {
+    "type": "number",
+    "title": "Casualties in Attack",
+    "items": [
+     {
+      "value": "10",
+      "label": "people killed",
+      "at": "killed"
+     },
+     {
+      "value": "3",
+      "label": "survivors",
+      "at": "survived"
+     }
+    ]
+   }
+  },
+  {
+   "id": "02-quote",
+   "text": "Prosecutor Craig Gestring told the court that 10 different people lost their lives because they were Black.",
+   "src": "pbs.org",
+   "vis": {
+    "type": "quote",
+    "quote": "Ten different people, 10 different lives, but they all had one thing in common",
+    "who": "Craig Gestring, Prosecutor",
+    "at": "court"
+   },
+   "say": "Prosecutor Craig Ghestring told the court that 10 different people lost their lives because they were Black."
+  },
+  {
+   "id": "03-photo",
+   "text": "Defense lawyer Sonya Zoghlin conceded during the trial that there was no defense because he is guilty.",
+   "src": "courthousenews.com",
+   "vis": {
+    "type": "photo",
+    "caption": "Defense concedes guilt in trial",
+    "see": "Robert H. Jackson Federal Courthouse",
+    "at": "trial"
+   }
+  },
+  {
+   "id": "04-headline",
+   "text": "Gendron is already serving a life sentence without parole, but the fact sheet confirms the penalty phase begins January 11.",
+   "src": "kvue.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "SENTENCING PHASE",
+    "big": "Death Penalty | Decision Next",
+    "sub": "Court reconvenes January 11",
+    "subAt": "January",
+    "see": "US District Court Buffalo"
+   }
+  },
+  {
+   "id": "05-outro",
+   "text": "How do hate crime trials address community trauma? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How do hate crime trials address community trauma?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: Andre Carrotflower, 2022, CC BY-SA 4.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Wet_%26_Wild_Main_Street,_Buffalo,_New_York_-_20220926.webm",
+   "title": "Wet & Wild Main Street, Buffalo, New York - 20220926.webm",
+   "q": "Buffalo New York street",
+   "seg": 0
+  }
+ ],
+ "pronunciation_hold": [
+  "Gendron"
+ ],
+ "speed": 1.03
+}
