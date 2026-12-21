@@ -1,12 +1,6 @@
 {
  "checks": [
   {
-   "at": "2026-12-15T12:17:46.504Z",
-   "ok": true,
-   "problems": [],
-   "actions": []
-  },
-  {
    "at": "2026-12-15T13:11:52.888Z",
    "ok": true,
    "problems": [],
@@ -7812,6 +7806,19 @@
   },
   {
    "at": "2026-12-21T06:16:16.997Z",
+   "ok": false,
+   "problems": [
+    {
+     "what": "Run 50725161760 failed",
+     "detail": "Azure voice failed: check AZURE_SPEECH_KEY / region, or the free monthly limit.",
+     "fix": "human",
+     "log": "make\tMake the video\t2026-12-21T06:06:09.6523690Z if (spec.pronunciation_hold?.length) throw new Error(`pronunciation still wrong for: ${spec.pronunciation_hold.join(', ')} (add a respelling to kit/qa/news-terms.tsv); not uploaded`);\nmake\tMake the video\t2026-12-21T06:06:09.6525904Z Error: pronunciation still wrong for: Ghebreyesus (add a respelling to kit/qa/news-terms.tsv); not uploaded\nmake\tMake the video\t2026-12-21T06:06:09.6580710Z UPLOAD FAILED: \nmake\tMake the video\t2026-12-21T06:06:09.7902205Z ##[error]Process completed with exit code 1."
+    }
+   ],
+   "actions": []
+  },
+  {
+   "at": "2026-12-21T06:19:58.313Z",
    "ok": false,
    "problems": [
     {
