@@ -1,0 +1,170 @@
+{
+ "id": "1238-short",
+ "flavor": "mystery",
+ "format": "short",
+ "style": "journalism",
+ "tone": "conflict",
+ "comp": "studio",
+ "voice": "af_heart",
+ "date": "Dec 22, 2026",
+ "region": "Minnesota",
+ "title": "Klobuchar Appoints Kelly Morrison to Senate Seat #shorts",
+ "story": "Minnesota Gov.-elect Klobuchar names Democratic US Rep. Kelly Morrison to replace her in the Senate",
+ "sources": [
+  "washingtonpost.com: https://www.washingtonpost.com/politics/2026/12/21/senate-klobuchar-morrison/e1e1ecb0-fd49-11f1-80de-af242cb53285_story.html",
+  "kare11.com: https://www.kare11.com/article/news/politics/who-is-kelly-morrison-klobuchar-names-her-senate-replacement/89-3317080f-9f44-4514-8f3a-b4ab71bad5e9",
+  "fox9.com: https://www.fox9.com/news/amy-klobuchar-names-rep-kelly-morrison-minnesotas-us-senate-seat"
+ ],
+ "image_queries": [
+  "Amy Klobuchar",
+  "Kelly Morrison"
+ ],
+ "footage_queries": [
+  "US Capitol building",
+  "Minnesota State Capitol",
+  "US Senate chamber",
+  "US House of Representatives chamber"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "Minnesota's first medical doctor in the U.S. Senate is stepping up, as Governor-elect Amy Klobuchar names Kelly Morrison to her seat.",
+   "src": "washingtonpost.com; kare11.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "SENATE APPOINTMENT",
+    "big": "Doctor Named | To Senate",
+    "sub": "First in state history",
+    "subAt": "first",
+    "photo": "img-1.jpg",
+    "see": "Kelly Morrison",
+    "credit": "File photo: Gage Skidmore from Peoria, AZ, United States of America, CC BY-SA 2.0"
+   }
+  },
+  {
+   "id": "01-quote",
+   "text": "Klobuchar called Morrison the right person for the moment, highlighting her background as an OB-GYN and state lawmaker.",
+   "src": "fox9.com; kare11.com",
+   "vis": {
+    "type": "quote",
+    "quote": "Kelly will be the first doctor to represent our state in the Senate",
+    "who": "Amy Klobuchar, Governor-elect",
+    "at": "right",
+    "photo": "clip-2.mp4",
+    "see": "Amy Klobuchar",
+    "credit": "FILE FOOTAGE: The Circus on SHOWTIME, 2019, CC BY 3.0",
+    "bg": "clip-2.mp4"
+   }
+  },
+  {
+   "id": "02-number",
+   "text": "Morrison currently represents Minnesota's 3rd Congressional District and brings 20 years of medical experience to Washington.",
+   "src": "washingtonpost.com; fox9.com",
+   "vis": {
+    "type": "number",
+    "title": "Experience and District",
+    "items": [
+     {
+      "value": "20",
+      "label": "years as an OB-GYN",
+      "at": "20"
+     },
+     {
+      "value": "3rd",
+      "label": "Congressional District",
+      "at": "3rd"
+     }
+    ],
+    "bg": "clip-0.mp4",
+    "credit": "FILE FOOTAGE: The Circus on SHOWTIME, 2019, CC BY 3.0"
+   }
+  },
+  {
+   "id": "03-photo",
+   "text": "The appointment becomes official after Klobuchar is sworn in as governor on January 4, 2027.",
+   "src": "kare11.com; fox9.com",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-0.mp4",
+    "caption": "Minnesota State Capitol",
+    "at": "official",
+    "see": "Minnesota State Capitol",
+    "credit": "FILE FOOTAGE: The Circus on SHOWTIME, 2019, CC BY 3.0"
+   }
+  },
+  {
+   "id": "04-headline",
+   "text": "A special election is officially set for November 2, 2027, to determine who finishes the remainder of the Senate term.",
+   "src": "washingtonpost.com; kare11.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "SPECIAL ELECTION",
+    "big": "Voters Decide | In November",
+    "sub": "Term runs through 2031",
+    "subAt": "election",
+    "photo": "clip-1.mp4",
+    "see": "US Capitol building",
+    "credit": "FILE FOOTAGE: The Circus on SHOWTIME, 2019, CC BY 3.0"
+   }
+  },
+  {
+   "id": "05-outro",
+   "text": "How will having a medical doctor shape health care debates in the Senate? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How will a doctor shape Senate health care debates?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: United States Senate, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Amy_Klobuchar,_official_portrait,_113th_Congress.jpg",
+   "title": "Amy Klobuchar, official portrait, 113th Congress.jpg",
+   "q": "Amy Klobuchar"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: Gage Skidmore from Peoria, AZ, United States of America, CC BY-SA 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Amy_Klobuchar_(48626679577).jpg",
+   "title": "Amy Klobuchar (48626679577).jpg",
+   "q": "Amy Klobuchar"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: The Circus on SHOWTIME, 2019, CC BY 3.0",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Sen._Amy_Klobuchar-_%E2%80%9CPeople_Are_Tired_of_the_Chaos%E2%80%9D_-_BONUS_Clip_-_THE_CIRCUS.webm",
+   "title": "Sen. Amy Klobuchar- “People Are Tired of the Chaos” - BONUS Clip - THE CIRCUS.webm",
+   "q": "Amy Klobuchar",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: The Circus on SHOWTIME, 2019, CC BY 3.0",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Sen._Amy_Klobuchar-_%E2%80%9CPeople_Are_Tired_of_the_Chaos%E2%80%9D_-_BONUS_Clip_-_THE_CIRCUS.webm",
+   "title": "Sen. Amy Klobuchar- “People Are Tired of the Chaos” - BONUS Clip - THE CIRCUS.webm",
+   "q": "Amy Klobuchar",
+   "seg": 1
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "FILE FOOTAGE: The Circus on SHOWTIME, 2019, CC BY 3.0",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Sen._Amy_Klobuchar-_%E2%80%9CPeople_Are_Tired_of_the_Chaos%E2%80%9D_-_BONUS_Clip_-_THE_CIRCUS.webm",
+   "title": "Sen. Amy Klobuchar- “People Are Tired of the Chaos” - BONUS Clip - THE CIRCUS.webm",
+   "q": "Amy Klobuchar",
+   "seg": 2
+  }
+ ],
+ "speed": 1.03
+}
