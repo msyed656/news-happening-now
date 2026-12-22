@@ -1,35 +1,6 @@
 {
  "checks": [
   {
-   "at": "2026-12-16T15:11:21.128Z",
-   "ok": false,
-   "problems": [
-    {
-     "what": "Hourly Short is late",
-     "detail": "last one uploaded 5.0 h ago: https://youtube.com/shorts/N2wKP-VbJEc"
-    },
-    {
-     "what": "Run 49821800197 failed",
-     "detail": "Network or Gemini rate-limit hiccup.",
-     "fix": "retry",
-     "log": "make\tMake the video\t2026-12-16T15:08:28.2356099Z image search failed for \"Sabaki River\": fetch failed\nmake\tMake the video\t2026-12-16T15:10:38.5043791Z if (spec.pronunciation_hold?.length) throw new Error(`pronunciation still wrong for: ${spec.pronunciation_hold.join(', ')} (add a respelling to kit/qa/news-terms.tsv); not uploaded`);\nmake\tMake the video\t2026-12-16T15:10:38.5045482Z Error: pronunciation still wrong for: Mwarogo, Karembo (add a respelling to kit/qa/news-terms.tsv); not uploaded\nmake\tMake the video\t2026-12-16T15:10:38.5102496Z UPLOAD FAILED: \nmake\tMake the video\t2026-12-16T15:10:38.5406280Z ##[error]Process completed with exit code 1."
-    },
-    {
-     "what": "Run 49815453822 failed",
-     "detail": "Azure voice failed: check AZURE_SPEECH_KEY / region, or the free monthly limit.",
-     "fix": "human",
-     "log": "make\tMake the video\t2026-12-16T14:38:35.9666195Z ERROR: [youtube] MEFXHDHgveQ: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies\nmake\tMake the video\t2026-12-16T14:38:36.9813364Z ERROR: [youtube] MdTS1i_zDsw: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies\nmake\tMake the video\t2026-12-16T14:43:39.3294243Z if (spec.pronunciation_hold?.length) throw new Error(`pronunciation still wrong for: ${spec.pronunciation_hold.join(', ')} (add a respelling to kit/qa/news-terms.tsv); not uploaded`);\nmake\tMake the video\t2026-12-16T14:43:39.3296753Z Error: pronunciation still wrong for: Chinakuri (add a respelling to kit/qa/news-terms.tsv); not uploaded\nmake\tMake the video\t2026-12-16T14:43:39.3368232Z UPLOAD FAILED: \nmake\tMake the video\t2026-12-16T14:43:39.3780124Z ##[error]Process completed with exit code 1."
-    },
-    {
-     "what": "Run 49809552453 failed",
-     "detail": "The script did not pass the format gate.",
-     "fix": "retry",
-     "log": "make\tMake the video\t2026-12-16T14:08:35.7963946Z ERROR: [youtube] 9JYvcEVlu3s: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies\nmake\tMake the video\t2026-12-16T14:08:36.6498784Z ERROR: [youtube] 8ytbAVpDBXs: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies\nmake\tMake the video\t2026-12-16T14:11:53.1767736Z if (spec.pronunciation_hold?.length) throw new Error(`pronunciation still wrong for: ${spec.pronunciation_hold.join(', ')} (add a respelling to kit/qa/news-terms.tsv); not uploaded`);\nmake\tMake the video\t2026-12-16T14:11:53.1769359Z Error: pronunciation still wrong for: Novaya, Zelenskyy (add a respelling to kit/qa/news-terms.tsv); not uploaded\nmake\tMake the video\t2026-12-16T14:11:53.1834126Z UPLOAD FAILED: \nmake\tMake the video\t2026-12-16T14:11:53.2181647Z ##[error]Process completed with exit code 1."
-    }
-   ],
-   "actions": []
-  },
-  {
    "at": "2026-12-16T15:37:48.092Z",
    "ok": false,
    "problems": [
@@ -7922,6 +7893,35 @@
   },
   {
    "at": "2026-12-22T01:01:46.220Z",
+   "ok": false,
+   "problems": [
+    {
+     "what": "Hourly Short is late",
+     "detail": "last one uploaded 2.8 h ago: https://youtube.com/shorts/szogDAfEtVo"
+    },
+    {
+     "what": "Run 50921531434 failed",
+     "detail": "Render crashed (browser/memory).",
+     "fix": "retry",
+     "log": "make\tUNKNOWN STEP\t2026-12-21T23:42:44.6351469Z Error: pronunciation still wrong for: Gendron (add a respelling to kit/qa/news-terms.tsv); not uploaded\nmake\tUNKNOWN STEP\t2026-12-21T23:42:44.6416757Z UPLOAD FAILED: \nmake\tUNKNOWN STEP\t2026-12-21T23:42:44.6854031Z ##[error]Process completed with exit code 1.\nmake\tUNKNOWN STEP\t2026-12-21T23:42:45.6311985Z (node:4810) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.\nmake\tUNKNOWN STEP\t2026-12-21T23:42:47.2342431Z ^[[36;1mgit commit -qm \"story: $(cat .last-story 2>/dev/null || echo failed run)\"^[[0m\nmake\tUNKNOWN STEP\t2026-12-21T23:42:47.2342962Z ^[[36;1m# several runs can finish together: retry, and on a clash keep this run's records (never fails the run)^[[0m"
+    },
+    {
+     "what": "Run 50916207829 failed",
+     "detail": "The script did not pass the format gate.",
+     "fix": "retry",
+     "log": "make\tUNKNOWN STEP\t2026-12-21T23:08:12.1923543Z (node:3761) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.\nmake\tUNKNOWN STEP\t2026-12-21T23:08:38.1708718Z if (long ? spoken < 1100 : spoken < 80 || spoken > 160) throw new Error(`bad length ${spoken} words`);\nmake\tUNKNOWN STEP\t2026-12-21T23:08:38.1710816Z Error: bad length 164 words\nmake\tUNKNOWN STEP\t2026-12-21T23:08:38.1805178Z ##[error]Process completed with exit code 1.\nmake\tUNKNOWN STEP\t2026-12-21T23:08:38.7783545Z ^[[36;1mgit commit -qm \"story: $(cat .last-story 2>/dev/null || echo failed run)\"^[[0m\nmake\tUNKNOWN STEP\t2026-12-21T23:08:38.7784205Z ^[[36;1m# several runs can finish together: retry, and on a clash keep this run's records (never fails the run)^[[0m"
+    },
+    {
+     "what": "Run 50910611997 failed",
+     "detail": "Azure voice failed: check AZURE_SPEECH_KEY / region, or the free monthly limit.",
+     "fix": "human",
+     "log": "make\tUNKNOWN STEP\t2026-12-21T22:44:17.3140902Z Error: pronunciation still wrong for: Yair (add a respelling to kit/qa/news-terms.tsv); not uploaded\nmake\tUNKNOWN STEP\t2026-12-21T22:44:17.3209831Z UPLOAD FAILED: \nmake\tUNKNOWN STEP\t2026-12-21T22:44:17.3628729Z ##[error]Process completed with exit code 1.\nmake\tUNKNOWN STEP\t2026-12-21T22:44:18.6823929Z (node:5601) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.\nmake\tUNKNOWN STEP\t2026-12-21T22:44:20.8596837Z ^[[36;1mgit commit -qm \"story: $(cat .last-story 2>/dev/null || echo failed run)\"^[[0m\nmake\tUNKNOWN STEP\t2026-12-21T22:44:20.8597586Z ^[[36;1m# several runs can finish together: retry, and on a clash keep this run's records (never fails the run)^[[0m"
+    }
+   ],
+   "actions": []
+  },
+  {
+   "at": "2026-12-22T01:03:43.834Z",
    "ok": false,
    "problems": [
     {
