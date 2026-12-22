@@ -1,44 +1,6 @@
 {
  "checks": [
   {
-   "at": "2026-12-16T22:48:16.037Z",
-   "ok": false,
-   "problems": [
-    {
-     "what": "Hourly Short is late",
-     "detail": "last one uploaded 7.1 h ago: https://youtube.com/shorts/fUf792rDPwc"
-    },
-    {
-     "what": "4-hourly long-form is late",
-     "detail": "last one uploaded 6.0 h ago: https://youtube.com/shorts/MmNRIDlVgpE"
-    },
-    {
-     "what": "Run 49916858340 failed",
-     "detail": "YouTube login no longer works: the refresh token or client secret changed. Re-authorize and update the YT_* secrets.",
-     "fix": "human",
-     "log": "make\tMake the video\t2026-12-16T22:41:28.1633754Z if (!tok.access_token) throw new Error('YouTube auth failed: ' + (tok.error || 'no token'));\nmake\tMake the video\t2026-12-16T22:41:28.1634991Z Error: YouTube auth failed: invalid_grant\nmake\tMake the video\t2026-12-16T22:41:28.1983603Z UPLOAD FAILED: \nmake\tMake the video\t2026-12-16T22:41:28.2321186Z ##[error]Process completed with exit code 1."
-    },
-    {
-     "what": "Run 49910982362 failed",
-     "detail": "YouTube login no longer works: the refresh token or client secret changed. Re-authorize and update the YT_* secrets.",
-     "fix": "human",
-     "log": "make\tMake the video\t2026-12-16T22:08:15.5818168Z ERROR: [youtube] IYJnEVPvAz4: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies\nmake\tMake the video\t2026-12-16T22:08:16.4988507Z ERROR: [youtube] ffiXKXGZ57Q: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies\nmake\tMake the video\t2026-12-16T22:13:24.0287710Z if (!tok.access_token) throw new Error('YouTube auth failed: ' + (tok.error || 'no token'));\nmake\tMake the video\t2026-12-16T22:13:24.0289031Z Error: YouTube auth failed: invalid_grant\nmake\tMake the video\t2026-12-16T22:13:24.0721851Z UPLOAD FAILED: \nmake\tMake the video\t2026-12-16T22:13:24.1163414Z ##[error]Process completed with exit code 1."
-    },
-    {
-     "what": "Run 49904991157 failed",
-     "detail": "YouTube login no longer works: the refresh token or client secret changed. Re-authorize and update the YT_* secrets.",
-     "fix": "human",
-     "log": "make\tUNKNOWN STEP\t2026-12-16T21:43:24.7120107Z Error: YouTube auth failed: invalid_grant\nmake\tUNKNOWN STEP\t2026-12-16T21:43:24.7611536Z UPLOAD FAILED: \nmake\tUNKNOWN STEP\t2026-12-16T21:43:24.8015368Z ##[error]Process completed with exit code 1.\nmake\tUNKNOWN STEP\t2026-12-16T21:43:25.7475500Z (node:4962) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.\nmake\tUNKNOWN STEP\t2026-12-16T21:43:27.2302426Z ^[[36;1mgit commit -qm \"story: $(cat .last-story 2>/dev/null || echo failed run)\"^[[0m\nmake\tUNKNOWN STEP\t2026-12-16T21:43:27.2303950Z ^[[36;1m# several runs can finish together: retry, and on a clash keep this run's records (never fails the run)^[[0m"
-    },
-    {
-     "what": "YouTube login check failed",
-     "detail": "invalid_grant: re-authorize the channel and update YT_REFRESH_TOKEN",
-     "fix": "human"
-    }
-   ],
-   "actions": []
-  },
-  {
    "at": "2026-12-16T23:08:45.843Z",
    "ok": false,
    "problems": [
@@ -7265,6 +7227,12 @@
   },
   {
    "at": "2026-12-22T08:43:38.564Z",
+   "ok": true,
+   "problems": [],
+   "actions": []
+  },
+  {
+   "at": "2026-12-22T08:48:28.040Z",
    "ok": true,
    "problems": [],
    "actions": []
