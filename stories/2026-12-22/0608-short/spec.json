@@ -1,0 +1,245 @@
+{
+ "id": "0608-short",
+ "flavor": "news",
+ "format": "short",
+ "style": "editorial",
+ "tone": "conflict",
+ "comp": "studio",
+ "voice": "ms:en-US-BrianNeural",
+ "date": "Dec 22, 2026",
+ "region": "United States",
+ "title": "Trump Calls John McEntee After Iran War Speech #shorts",
+ "story": "President Trump Watched John McEntee’s Speech At Turning Point. Then He Called Him.",
+ "sources": [
+  "alternet.org: https://www.alternet.org/trump-mcentee/",
+  "newsfusion.com: https://www.newsfusion.com/news/86233783/president-trump-watched-john-mcentee-s-speech-at-turning-point-then-he-called-hi",
+  "radaronline.com: https://radaronline.com/p/donald-trumps-former-personal-aide-turns-prezs-own-words-against-him-as-he-brands-iran-war-a-big-fat-mistake-sparking-usa-chants-at-conservative-summit/",
+  "mediaite.com: https://www.mediaite.com/media/news/ex-trump-aide-who-made-splash-at-tpusa-event-seen-giving-fake-money-to-homeless-people-in-disturbing-unearthed-gag/",
+  "time.com: https://time.com/article/2026/12/21/john-mcentee-trump-official-turned-influencer/",
+  "coasttv.com: https://www.coasttv.com/news/national/john-mcentee-used-to-carry-trumps-bags-can-he-ride-a-social-media-wave-into/article_29072265-d67b-54bb-9ab5-1eda3c5498ea.html"
+ ],
+ "image_queries": [
+  "Donald Trump",
+  "Turning Point USA"
+ ],
+ "footage_queries": [
+  "Phoenix Arizona",
+  "Donald Trump",
+  "White House"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "Former White House aide John McEntee called the ongoing war in Iran a big, fat mistake during a speech in Phoenix.",
+   "src": "alternet.org; time.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "IRAN WAR",
+    "big": "Big, Fat | Mistake",
+    "sub": "McEntee speech in Phoenix",
+    "subAt": "Phoenix",
+    "photo": "img-1.jpg",
+    "see": "Turning Point USA",
+    "credit": "File photo: Gage Skidmore, CC BY-SA 4.0"
+   },
+   "say": "Former White House aide John Mack-en-tee called the ongoing war in Iran a big, fat mistake during a speech in Phoenix."
+  },
+  {
+   "id": "01-photo",
+   "text": "President Donald Trump watched the speech at the Turning Point USA conference and placed a friendly phone call to McEntee.",
+   "src": "newsfusion.com; radaronline.com",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-7.mp4",
+    "caption": "Trump calls McEntee",
+    "at": "McEntee",
+    "see": "Donald Trump",
+    "credit": "FILE FOOTAGE: The White House, 2025, Public domain"
+   },
+   "say": "President Donald Trump watched the speech at the Turning Point USA conference and placed a friendly phone call to Mack-en-tee."
+  },
+  {
+   "id": "02-headline",
+   "text": "Axios reporter Marc Caputo's source described the interaction as an attaboy for faithfully serving him during his first administration.",
+   "src": "axios.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "PHONE CALL",
+    "big": "Friendly | Call",
+    "sub": "Axios reports details",
+    "subAt": "Axios",
+    "photo": "clip-9.mp4",
+    "see": "Axios",
+    "credit": "FILE FOOTAGE: The White House, 2025, Public domain"
+   },
+   "say": "ak see ose reporter Marc Caputo's source described the interaction as an attaboy for faithfully serving him during his first administration."
+  },
+  {
+   "id": "03-number",
+   "text": "Polymarket and Kalshi betting market shares and speculation regarding a 2028 presidential bid have surged following the speech and call, according to media outlets.",
+   "src": "time.com; coasttv.com",
+   "number": 36,
+   "vis": {
+    "type": "number",
+    "title": "2028 Odds",
+    "items": [
+     {
+      "value": "36",
+      "label": "McEntee age"
+     }
+    ],
+    "bg": "clip-7.mp4",
+    "credit": "FILE FOOTAGE: The White House, 2025, Public domain"
+   }
+  },
+  {
+   "id": "04-headline",
+   "text": "McEntee stated to the Associated Press that there is no official campaign yet, but they welcome everyone.",
+   "src": "newsfusion.com; radaronline.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "2028 BID",
+    "big": "No Campaign | Yet",
+    "sub": "AP reports response",
+    "subAt": "campaign",
+    "photo": "clip-8.mp4",
+    "see": "John McEntee",
+    "credit": "FILE FOOTAGE: The White House, 2025, Public domain"
+   },
+   "say": "Mack-en-tee stated to the Associated Press that there is no official campaign yet, but they welcome everyone."
+  },
+  {
+   "id": "05-outro",
+   "text": "How will outspoken critics shape the future of the Republican party? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How will critics shape the party?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Foteini Kyriakopoulou, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:National_Park_Axios.jpg",
+   "title": "National Park Axios.jpg",
+   "q": "Axios"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: Gage Skidmore, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Turning_Point_USA_headquarters,_September_11,_2025.jpg",
+   "title": "Turning Point USA headquarters, September 11, 2025.jpg",
+   "q": "Turning Point USA"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: The Hellenic Trainspotters, 2015, CC BY 3.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Freight_Trains_at_Axios_Junction,_Central_Macedonia,_September_2015..webm",
+   "title": "Freight Trains at Axios Junction, Central Macedonia, September 2015..webm",
+   "q": "Axios",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: The Hellenic Trainspotters, 2015, CC BY 3.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Freight_Trains_at_Axios_Junction,_Central_Macedonia,_September_2015..webm",
+   "title": "Freight Trains at Axios Junction, Central Macedonia, September 2015..webm",
+   "q": "Axios",
+   "seg": 1
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "FILE FOOTAGE: The Hellenic Trainspotters, 2015, CC BY 3.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Freight_Trains_at_Axios_Junction,_Central_Macedonia,_September_2015..webm",
+   "title": "Freight Trains at Axios Junction, Central Macedonia, September 2015..webm",
+   "q": "Axios",
+   "seg": 2
+  },
+  {
+   "file": "clip-3.mp4",
+   "credit": "FILE FOOTAGE: Google Earth, 2016, CC BY 3.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Google_Timelapse-_Phoenix,_Arizona.webm",
+   "title": "Google Timelapse- Phoenix, Arizona.webm",
+   "q": "Phoenix Arizona",
+   "seg": 0
+  },
+  {
+   "file": "clip-4.mp4",
+   "credit": "FILE FOOTAGE: Whitehouse.gov, 2009, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:20090512_James_Earl_Jones_-_Othello_(I._iii)_at_the_White_House_(trimmed).ogv",
+   "title": "20090512 James Earl Jones - Othello (I. iii) at the White House (trimmed).ogv",
+   "q": "White House",
+   "seg": 0
+  },
+  {
+   "file": "clip-5.mp4",
+   "credit": "FILE FOOTAGE: Whitehouse.gov, 2009, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:20090512_James_Earl_Jones_-_Othello_(I._iii)_at_the_White_House_(trimmed).ogv",
+   "title": "20090512 James Earl Jones - Othello (I. iii) at the White House (trimmed).ogv",
+   "q": "White House",
+   "seg": 1
+  },
+  {
+   "file": "clip-6.mp4",
+   "credit": "FILE FOOTAGE: Whitehouse.gov, 2009, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:20090512_James_Earl_Jones_-_Othello_(I._iii)_at_the_White_House_(trimmed).ogv",
+   "title": "20090512 James Earl Jones - Othello (I. iii) at the White House (trimmed).ogv",
+   "q": "White House",
+   "seg": 2
+  },
+  {
+   "file": "clip-7.mp4",
+   "credit": "FILE FOOTAGE: The White House, 2025, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Donald_Trump_signs_executive_orders_on_January_30,_2025.webm",
+   "title": "Donald Trump signs executive orders on January 30, 2025.webm",
+   "q": "Donald Trump",
+   "seg": 0
+  },
+  {
+   "file": "clip-8.mp4",
+   "credit": "FILE FOOTAGE: The White House, 2025, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Donald_Trump_signs_executive_orders_on_January_30,_2025.webm",
+   "title": "Donald Trump signs executive orders on January 30, 2025.webm",
+   "q": "Donald Trump",
+   "seg": 1
+  },
+  {
+   "file": "clip-9.mp4",
+   "credit": "FILE FOOTAGE: The White House, 2025, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Donald_Trump_signs_executive_orders_on_January_30,_2025.webm",
+   "title": "Donald Trump signs executive orders on January 30, 2025.webm",
+   "q": "Donald Trump",
+   "seg": 2
+  }
+ ],
+ "ms_voice": "en-US-BrianNeural",
+ "ms_rate": "+12%",
+ "ms_pitch": "+5Hz",
+ "ms_volume": "+8%",
+ "ms_punch": "soft"
+}
