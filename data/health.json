@@ -1,44 +1,6 @@
 {
  "checks": [
   {
-   "at": "2026-12-16T22:36:38.715Z",
-   "ok": false,
-   "problems": [
-    {
-     "what": "Hourly Short is late",
-     "detail": "last one uploaded 6.9 h ago: https://youtube.com/shorts/fUf792rDPwc"
-    },
-    {
-     "what": "4-hourly long-form is late",
-     "detail": "last one uploaded 5.8 h ago: https://youtube.com/shorts/MmNRIDlVgpE"
-    },
-    {
-     "what": "Run 49910982362 failed",
-     "detail": "YouTube login no longer works: the refresh token or client secret changed. Re-authorize and update the YT_* secrets.",
-     "fix": "human",
-     "log": "make\tMake the video\t2026-12-16T22:08:15.5818168Z ERROR: [youtube] IYJnEVPvAz4: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies\nmake\tMake the video\t2026-12-16T22:08:16.4988507Z ERROR: [youtube] ffiXKXGZ57Q: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies\nmake\tMake the video\t2026-12-16T22:13:24.0287710Z if (!tok.access_token) throw new Error('YouTube auth failed: ' + (tok.error || 'no token'));\nmake\tMake the video\t2026-12-16T22:13:24.0289031Z Error: YouTube auth failed: invalid_grant\nmake\tMake the video\t2026-12-16T22:13:24.0721851Z UPLOAD FAILED: \nmake\tMake the video\t2026-12-16T22:13:24.1163414Z ##[error]Process completed with exit code 1."
-    },
-    {
-     "what": "Run 49904991157 failed",
-     "detail": "YouTube login no longer works: the refresh token or client secret changed. Re-authorize and update the YT_* secrets.",
-     "fix": "human",
-     "log": "make\tMake the video\t2026-12-16T21:38:15.6651620Z ERROR: [youtube] xDX7FLe2e9o: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies\nmake\tMake the video\t2026-12-16T21:38:16.6459701Z ERROR: [youtube] 4qV0XYl4k4g: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies\nmake\tMake the video\t2026-12-16T21:43:24.7118819Z if (!tok.access_token) throw new Error('YouTube auth failed: ' + (tok.error || 'no token'));\nmake\tMake the video\t2026-12-16T21:43:24.7120104Z Error: YouTube auth failed: invalid_grant\nmake\tMake the video\t2026-12-16T21:43:24.7611493Z UPLOAD FAILED: \nmake\tMake the video\t2026-12-16T21:43:24.8015338Z ##[error]Process completed with exit code 1."
-    },
-    {
-     "what": "Run 49899023927 failed",
-     "detail": "YouTube login no longer works: the refresh token or client secret changed. Re-authorize and update the YT_* secrets.",
-     "fix": "human",
-     "log": "make\tUNKNOWN STEP\t2026-12-16T21:14:22.7612800Z Error: YouTube auth failed: invalid_grant\nmake\tUNKNOWN STEP\t2026-12-16T21:14:22.8019920Z UPLOAD FAILED: \nmake\tUNKNOWN STEP\t2026-12-16T21:14:22.8386938Z ##[error]Process completed with exit code 1.\nmake\tUNKNOWN STEP\t2026-12-16T21:14:23.7447938Z (node:5504) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.\nmake\tUNKNOWN STEP\t2026-12-16T21:14:25.8143189Z ^[[36;1mgit commit -qm \"story: $(cat .last-story 2>/dev/null || echo failed run)\"^[[0m\nmake\tUNKNOWN STEP\t2026-12-16T21:14:25.8143679Z ^[[36;1m# several runs can finish together: retry, and on a clash keep this run's records (never fails the run)^[[0m"
-    },
-    {
-     "what": "YouTube login check failed",
-     "detail": "invalid_grant: re-authorize the channel and update YT_REFRESH_TOKEN",
-     "fix": "human"
-    }
-   ],
-   "actions": []
-  },
-  {
    "at": "2026-12-16T22:42:18.832Z",
    "ok": false,
    "problems": [
@@ -7329,6 +7291,12 @@
   },
   {
    "at": "2026-12-22T08:15:33.626Z",
+   "ok": true,
+   "problems": [],
+   "actions": []
+  },
+  {
+   "at": "2026-12-22T08:32:00.130Z",
    "ok": true,
    "problems": [],
    "actions": []
