@@ -1,0 +1,180 @@
+{
+ "id": "0738-short",
+ "flavor": "news",
+ "format": "short",
+ "style": "editorial",
+ "tone": "conflict",
+ "comp": "studio",
+ "voice": "af_heart",
+ "date": "Dec 22, 2026",
+ "region": "Israel",
+ "title": "Israel's New PM Pushes Gaza Peace Plan Before Trump Meeting #shorts",
+ "story": "Israel's new prime minister discusses Gaza peace plan before trip to US for a meeting with Trump",
+ "sources": [
+  "washingtonpost.com: https://www.washingtonpost.com/world/2026/12/21/israel-eisenkot-trump-gaza-december-21-2026/1fcf4ce2-fd2d-11f1-80de-af242cb53285_story.html",
+  "aa.com.tr: https://aa.com.tr/en/americas/israeli-prime-minister-to-urge-trump-to-extend-us-military-aid-through-2028-report/4166684",
+  "channelnewsasia.com: https://www.channelnewsasia.com/world/new-israeli-pm-seeks-show-trump-ally-israel-6731051",
+  "independent.co.uk: https://www.independent.co.uk/bulletin/news/trump-israel-eisenkot-gaza-florida-b3106827.html",
+  "time.com: https://time.com/article/2026/12/21/what-to-expect-from-trump-s-first-meeting-with-israel-s-new-prime-minister/"
+ ],
+ "image_queries": [
+  "Gadi Eisenkot",
+  "Mar-a-Lago"
+ ],
+ "footage_queries": [
+  "Jerusalem old city",
+  "Gaza Strip border",
+  "Cairo skyline",
+  "Mar-a-Lago resort",
+  "White House exterior",
+  "Gaza rubble",
+  "Israeli flag",
+  "US flag",
+  "Gaza aid trucks",
+  "Knesset building"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "Israel's new Prime Minister just met with international officials and Egypt's president before heading to Florida for talks with Donald Trump.",
+   "src": "washingtonpost.com; aa.com.tr",
+   "vis": {
+    "type": "headline",
+    "kicker": "GAZA DIPLOMACY",
+    "big": "Eisenkot Meets | Trump Next",
+    "sub": "Fresh regional talks",
+    "subAt": "talks",
+    "photo": "img-0.jpg",
+    "see": "Gadi Eisenkot",
+    "credit": "File photo: WAFA in contract with a local company (APAimages)‏‏, CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "01-quote",
+   "text": "Gadi Eisenkot stated that Tuesday's meeting with Trump will be very short and focused.",
+   "src": "washingtonpost.com; independent.co.uk",
+   "vis": {
+    "type": "quote",
+    "quote": "very short and focused",
+    "who": "Gadi Eisenkot, Prime Minister",
+    "at": "focused",
+    "photo": "img-0.jpg",
+    "see": "Donald Trump",
+    "credit": "File photo: WAFA in contract with a local company (APAimages)‏‏, CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "02-headline",
+   "text": "Discussions center heavily on the U.S. brokered Gaza peace plan and regional conflicts.",
+   "src": "channelnewsasia.com; time.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "PEACE PLAN",
+    "big": "20 Points | For Gaza",
+    "sub": "U.S. led Board of Peace",
+    "subAt": "Peace",
+    "photo": "img-0.jpg",
+    "see": "Gaza Strip",
+    "credit": "File photo: WAFA in contract with a local company (APAimages)‏‏, CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "03-headline",
+   "text": "Eisenkot's office emphasized their shared interest in the demilitarization of the Gaza Strip and the dismantling of Hamas capabilities.",
+   "src": "washingtonpost.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "SECURITY GOALS",
+    "big": "Demilitarize | Gaza Strip",
+    "sub": "Shared objectives",
+    "subAt": "objectives",
+    "photo": "img-0.jpg",
+    "see": "Jerusalem",
+    "credit": "File photo: WAFA in contract with a local company (APAimages)‏‏, CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "04-headline",
+   "text": "Egyptian President Abdel Fattah el-Sissi called for the implementation of Trump's peace plan in Gaza.",
+   "src": "aa.com.tr",
+   "vis": {
+    "type": "headline",
+    "kicker": "EGYPT STANCE",
+    "big": "Implement | Peace Plan",
+    "sub": "President el-Sissi",
+    "subAt": "el-Sissi",
+    "photo": "img-0.jpg",
+    "see": "Abdel Fattah el-Sissi",
+    "credit": "File photo: WAFA in contract with a local company (APAimages)‏‏, CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "05-number",
+   "text": "Eisenkot is also seeking to preserve annual U.S. military assistance amounting to 3.8 billion dollars.",
+   "src": "time.com",
+   "vis": {
+    "type": "number",
+    "title": "U.S. Aid to Israel",
+    "items": [
+     {
+      "value": "$3.8 billion",
+      "label": "annual military assistance",
+      "at": "billion"
+     }
+    ]
+   }
+  },
+  {
+   "id": "06-outro",
+   "text": "How can this new diplomatic push actually achieve lasting peace in Gaza? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How can this diplomatic push achieve lasting peace?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: WAFA in contract with a local company (APAimages)‏‏, CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Damage_in_Gaza_Strip_during_the_October_2023_-_29.jpg",
+   "title": "Damage in Gaza Strip during the October 2023 - 29.jpg",
+   "q": "Gaza Strip"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: YeshuaAgapao, 2015, CC BY 3.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Jerusalem_Old_City_Walking_to_the_Western_Wall_4K.webm",
+   "title": "Jerusalem Old City Walking to the Western Wall 4K.webm",
+   "q": "Jerusalem old city",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: YeshuaAgapao, 2015, CC BY 3.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Jerusalem_Old_City_Walking_to_the_Western_Wall_4K.webm",
+   "title": "Jerusalem Old City Walking to the Western Wall 4K.webm",
+   "q": "Jerusalem old city",
+   "seg": 1
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "FILE FOOTAGE: YeshuaAgapao, 2015, CC BY 3.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Jerusalem_Old_City_Walking_to_the_Western_Wall_4K.webm",
+   "title": "Jerusalem Old City Walking to the Western Wall 4K.webm",
+   "q": "Jerusalem old city",
+   "seg": 2
+  }
+ ],
+ "speed": 1.03
+}
