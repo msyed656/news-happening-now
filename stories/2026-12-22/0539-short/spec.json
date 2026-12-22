@@ -1,0 +1,194 @@
+{
+ "id": "0539-short",
+ "flavor": "care",
+ "format": "short",
+ "style": "journalism",
+ "tone": "tragedy",
+ "comp": "studio",
+ "voice": "af_heart",
+ "date": "Dec 22, 2026",
+ "region": "Middle East",
+ "title": "Israel's PM Discusses Gaza Plan Before Trump Meeting #shorts",
+ "story": "Israel's new prime minister discusses Gaza peace plan before trip to US for a meeting with Trump",
+ "sources": [
+  "aawsat.com: https://english.aawsat.com/arab-world/5355362-eisenkot-discusses-gaza-peace-plan-traveling-us",
+  "beloitdailynews.com: https://www.beloitdailynews.com/news/national-news/israels-new-prime-minister-discusses-gaza-peace-plan-before-trip-to-us-for-a-meeting/article_be1c39c4-59b3-5e56-ad13-1bacbadce324.html",
+  "timesofisrael.com: https://www.timesofisrael.com/liveblog_entry/eisenkot-before-flying-to-us-we-will-discuss-joint-action-to-advance-mutual-interests/",
+  "newsday.com: https://www.newsday.com/news/nation/israel-eisenkot-trump-gaza-december-21-2026-f48227",
+  "jpost.com: https://www.jpost.com/israel-news/politics-and-diplomacy/article-918905"
+ ],
+ "image_queries": [
+  "Gadi Eisenkot",
+  "Donald Trump"
+ ],
+ "footage_queries": [
+  "Gaza strip rubble",
+  "Gaza Strip buildings",
+  "Gaza city street",
+  "Gaza border",
+  "Israel government building",
+  "Mar-a-Lago Florida",
+  "White House Washington",
+  "Gaza aid trucks",
+  "Gaza destruction",
+  "Gaza smoke"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "Israel's new Prime Minister Gadi Eisenkot is heading to the United States to meet President Donald Trump for talks expected to last 75 minutes.",
+   "src": "Associated Press, The Jerusalem Post",
+   "vis": {
+    "type": "headline",
+    "kicker": "NEW PM",
+    "big": "GAZA PLAN | US TRIP",
+    "sub": "Eisenkot meets Trump",
+    "subAt": "Trump",
+    "photo": "img-0.jpg",
+    "see": "Gadi Eisenkot",
+    "credit": "File photo: יהב טרודלר (Yahav Trudler - Yahav Studio‬‏), CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "01-photo",
+   "text": "Before flying, Eisenkot held preparatory meetings with Egypt's president and the Board of Peace regarding the Gaza peace plan and regional security.",
+   "src": "Associated Press, The Times of Israel",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-1.mp4",
+    "see": "Abdel Fattah el Sisi",
+    "caption": "Talks on Gaza peace plan",
+    "at": "plan",
+    "credit": "FILE FOOTAGE: The White House, 2025, Public domain"
+   }
+  },
+  {
+   "id": "02-quote",
+   "text": "The Board of Peace stated that Eisenkot made clear Israel will not accept Hamas remaining armed if they fail to comply with agreements.",
+   "src": "Associated Press, Newsday",
+   "vis": {
+    "type": "quote",
+    "quote": "should Hamas fail to comply, Israel will not accept Hamas remaining armed",
+    "who": "Board of Peace",
+    "at": "armed",
+    "bg": "clip-2.mp4",
+    "credit": "FILE FOOTAGE: The White House, 2025, Public domain"
+   }
+  },
+  {
+   "id": "03-number",
+   "text": "Meanwhile, territory health officials say Israeli strikes in Gaza killed at least 7 people.",
+   "src": "Associated Press, Asharq Al-Awsat, Newsday",
+   "vis": {
+    "type": "number",
+    "title": "Casualties reported",
+    "items": [
+     {
+      "value": "7",
+      "label": "people killed in Gaza strikes",
+      "at": "7"
+     }
+    ],
+    "bg": "clip-0.mp4",
+    "credit": "FILE FOOTAGE: The White House, 2025, Public domain"
+   }
+  },
+  {
+   "id": "04-headline",
+   "text": "Eisenkot described the upcoming U.S. meeting as very short and focused.",
+   "src": "Associated Press, The Times of Israel",
+   "vis": {
+    "type": "headline",
+    "kicker": "WHITE HOUSE",
+    "big": "FOCUSED TALKS | ON SECURITY",
+    "sub": "Meetings in Florida",
+    "subAt": "security",
+    "photo": "clip-0.mp4",
+    "see": "Donald Trump",
+    "credit": "FILE FOOTAGE: The White House, 2025, Public domain"
+   }
+  },
+  {
+   "id": "05-outro",
+   "text": "How can these high level talks successfully secure the demilitarization of Gaza? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How can these talks secure Gaza's demilitarization?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: יהב טרודלר (Yahav Trudler - Yahav Studio‬‏), CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Gadi_Eisenkot_2_(cropped2).jpg",
+   "title": "Gadi Eisenkot 2 (cropped2).jpg",
+   "q": "Gadi Eisenkot"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: The White House, 2025, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Donald_Trump_signs_executive_orders_on_January_30,_2025.webm",
+   "title": "Donald Trump signs executive orders on January 30, 2025.webm",
+   "q": "Donald Trump",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: The White House, 2025, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Donald_Trump_signs_executive_orders_on_January_30,_2025.webm",
+   "title": "Donald Trump signs executive orders on January 30, 2025.webm",
+   "q": "Donald Trump",
+   "seg": 1
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "FILE FOOTAGE: The White House, 2025, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Donald_Trump_signs_executive_orders_on_January_30,_2025.webm",
+   "title": "Donald Trump signs executive orders on January 30, 2025.webm",
+   "q": "Donald Trump",
+   "seg": 2
+  },
+  {
+   "file": "clip-3.mp4",
+   "credit": "FILE FOOTAGE: Trump White House Archived, Take, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:President_Donald_J._Trump_Departure_Ceremony.webm",
+   "title": "President Donald J. Trump Departure Ceremony.webm",
+   "q": "Donald Trump",
+   "seg": 0
+  },
+  {
+   "file": "clip-4.mp4",
+   "credit": "FILE FOOTAGE: Trump White House Archived, Take, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:President_Donald_J._Trump_Departure_Ceremony.webm",
+   "title": "President Donald J. Trump Departure Ceremony.webm",
+   "q": "Donald Trump",
+   "seg": 1
+  },
+  {
+   "file": "clip-5.mp4",
+   "credit": "FILE FOOTAGE: Trump White House Archived, Take, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:President_Donald_J._Trump_Departure_Ceremony.webm",
+   "title": "President Donald J. Trump Departure Ceremony.webm",
+   "q": "Donald Trump",
+   "seg": 2
+  }
+ ],
+ "speed": 1.03
+}
