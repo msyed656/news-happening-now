@@ -1,0 +1,183 @@
+{
+ "id": "1738-short",
+ "flavor": "care",
+ "format": "short",
+ "style": "editorial",
+ "tone": "tragedy",
+ "comp": "studio",
+ "voice": "ms:en-US-BrianNeural",
+ "date": "Dec 22, 2026",
+ "region": "Iraq",
+ "title": "Drone Strike in Iraq Kills Four As Iran Hits Kuwait Base #shorts",
+ "story": "Drone strike in Iraq kills at least four as Iran hits Kuwait base",
+ "sources": [
+  "newsfusion.com: https://www.newsfusion.com/news/86312642/drone-strike-in-iraq-kills-at-least-four-as-iran-hits-kuwait-base",
+  "ft.com: https://www.ft.com/content/29854c6c-72c0-421f-a583-62d4f7ea1e6f?syn-25a6b1a6=1",
+  "timesofisrael.com: https://www.timesofisrael.com/commander-in-pro-iran-kataeb-hezbollah-said-among-4-killed-in-iraq-car-attack/",
+  "yahoo.com: https://malaysia.news.yahoo.com/drone-strike-iraq-kills-least-134412327.html",
+  "krem.com: https://www.krem.com/article/news/nation-world/attack-on-iran/iran-blames-united-states-drone-strike-iraq-killed-iranians-iraqi/507-5cdbedb4-f0e3-4b1e-bb7d-6d98a9e0da61",
+  "indianexpress.com: https://indianexpress.com/article/world/us-israel-iran-war-live-updates-tehran-attacks-us-patriot-system-kuwait-airbase-gulf-strike-trump-hormuz-shipping-indian-oil-prices-today-11015723/"
+ ],
+ "image_queries": [
+  "Ali Al Salem Air Base",
+  "Dhi Qar province"
+ ],
+ "footage_queries": [
+  "Iraq highway",
+  "Basra Iraq",
+  "Kuwait air base",
+  "Strait of Hormuz",
+  "Iran flag",
+  "US military vehicle",
+  "Baghdad street",
+  "Shalamcheh border",
+  "Persian Gulf tanker",
+  "Tehran street"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "A drone strike targeted and hit a vehicle in southern Iraq, killing at least four people.",
+   "src": "ft.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "DEADLY ATTACK",
+    "big": "Drone Strike | Hits Iraq",
+    "sub": "Four people killed in southern Iraq",
+    "subAt": "four",
+    "photo": "img-2.jpg",
+    "see": "Dhi Qar province",
+    "credit": "File photo: U.S. Air Force Photo by Staff Sgt. Daryn Murphy, Public domain"
+   }
+  },
+  {
+   "id": "01-number",
+   "text": "Iran's consulate and foreign ministry reported three of the victims were Iranian nationals, while militia and security sources reported a total of four people killed.",
+   "src": "indianexpress.com",
+   "vis": {
+    "type": "number",
+    "title": "Confirmed Victims",
+    "items": [
+     {
+      "value": "3",
+      "label": "Iranian nationals",
+      "at": "three"
+     },
+     {
+      "value": "4",
+      "label": "Total killed",
+      "at": "four"
+     }
+    ],
+    "bg": "clip-0.mp4",
+    "credit": "FILE FOOTAGE: Combined Joint Task Force - Operation Inherent Resolve, 2015, Public domain (US government, DVIDS)"
+   }
+  },
+  {
+   "id": "02-headline",
+   "text": "Following the strike, Iran's Revolutionary Guard launched missile and drone attacks targeting Kuwait's Ali Al Salem Air Base.",
+   "src": "newsfusion.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "KUWAIT ATTACK",
+    "big": "Iran Targets | Air Base",
+    "sub": "Missiles and drones launched at Kuwait",
+    "subAt": "Kuwait's",
+    "photo": "clip-0.mp4",
+    "see": "Ali Al Salem Air Base",
+    "credit": "FILE FOOTAGE: Combined Joint Task Force - Operation Inherent Resolve, 2015, Public domain (US government, DVIDS)"
+   }
+  },
+  {
+   "id": "03-photo",
+   "text": "Kuwaiti authorities reported that their air defenses successfully intercepted the incoming hostile missiles and drones.",
+   "src": "yahoo.com",
+   "vis": {
+    "type": "photo",
+    "photo": "img-1.jpg",
+    "caption": "Kuwait air defenses intercept attacks",
+    "see": "Ali Al Salem Air Base",
+    "credit": "File photo: U.S. Air Force photo by Senior Airmen Monica Roybal, Public domain"
+   }
+  },
+  {
+   "id": "04-quote",
+   "text": "Iraqi Prime Minister Ali al-Zaidi stated that the drone strike caused an explosion that \"violated Iraq's sovereignty\" and called it a \"clear violation of international laws and norms,\" as reported by Euronews and The Indian Express.",
+   "src": "euronews.com",
+   "vis": {
+    "type": "quote",
+    "quote": "violated Iraq's sovereignty",
+    "who": "Prime Minister Ali al-Zaidi",
+    "at": "sovereignty"
+   }
+  },
+  {
+   "id": "05-versus",
+   "text": "While an unnamed U.S. official confirmed Washington carried out the strike, the U.S. Department of Defense formally declined to comment.",
+   "src": "ft.com",
+   "vis": {
+    "type": "versus",
+    "left": {
+     "label": "U.S. Official",
+     "value": "Confirmed strike",
+     "at": "confirmed"
+    },
+    "right": {
+     "label": "Pentagon",
+     "value": "Declined comment",
+     "at": "comment"
+    }
+   }
+  },
+  {
+   "id": "06-outro",
+   "text": "How can regional authorities prevent shadow wars from escalating further? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How can regional authorities prevent shadow wars?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: U.S. Air Force photo by Senior Airmen Monica Roybal, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Ali_Al_Salem_Air_Base_Sacred_Space_for_Wicca_and_Earth-Based_Religions.jpg",
+   "title": "Ali Al Salem Air Base Sacred Space for Wicca and Earth-Based Religions.jpg",
+   "q": "Ali Al Salem Air Base"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: U.S. Air Force photo by Senior Airmen Monica Roybal, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Items_used_for_an_Earth-based_faith_in_Ali_Al_Salem_Air_Base_Sacred_Space_for_Wicca_and_Earth-based_Religions.jpg",
+   "title": "Items used for an Earth-based faith in Ali Al Salem Air Base Sacred Space for Wicca and Earth-based Religions.jpg",
+   "q": "Ali Al Salem Air Base"
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: U.S. Air Force Photo by Staff Sgt. Daryn Murphy, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Evacuees_arrive_at_Ali_Al_Salem_Air_Base_210823-F-RW874-0004.jpg",
+   "title": "Evacuees arrive at Ali Al Salem Air Base 210823-F-RW874-0004.jpg",
+   "q": "Ali Al Salem Air Base"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: Combined Joint Task Force - Operation Inherent Resolve, 2015, Public domain (US government, DVIDS)",
+   "old": true,
+   "rel": true,
+   "page": "https://www.dvidshub.net/video/435307/nov-11-cjtf-oir-strikes-isil-ied-near-sinjar",
+   "title": "Nov. 11: CJTF-OIR Strikes ISIL IED Near Sinjar",
+   "q": "Iraq highway",
+   "seg": 0
+  }
+ ],
+ "ms_voice": "en-US-BrianNeural",
+ "ms_rate": "+12%",
+ "ms_pitch": "+5Hz",
+ "ms_volume": "+8%",
+ "ms_punch": "soft"
+}
