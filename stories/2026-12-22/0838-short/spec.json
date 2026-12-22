@@ -1,0 +1,187 @@
+{
+ "id": "0838-short",
+ "flavor": "care",
+ "format": "short",
+ "style": "journalism",
+ "tone": "conflict",
+ "comp": "studio",
+ "voice": "ms:en-US-BrianNeural",
+ "date": "Dec 22, 2026",
+ "region": "Washington, D.C.",
+ "title": "GSA Sells Red Cross HQ To Trump Foundation For $25M #shorts",
+ "story": "Top Democrats vow to stop reported plans to sell historic Red Cross HQ to Trump’s library foundation",
+ "sources": [
+  "cnn.com: https://www.cnn.com/2026/12/21/politics/red-cross-building-sale-trump-library",
+  "newsbreak.com: https://www.newsbreak.com/upi-news-510013/5084527497583-democrats-vow-to-block-red-cross-hq-sale-to-trump-library-foundation",
+  "clickondetroit.com: https://www.clickondetroit.com/news/politics/2026/12/22/red-cross-says-it-will-meet-with-white-house-following-report-its-headquarters-will-be-sold/",
+  "mediaite.com: https://www.mediaite.com/media/tv/former-trump-adviser-gobsmacked-by-presidents-red-cross-deal-ultimate-insider-dealing/",
+  "forbes.com: https://www.forbes.com/sites/siladityaray/2026/12/22/trump-administration-to-sell-red-cross-headquarters-to-his-library-foundation-at-steep-discount-drawing-backlash/",
+  "thedeepdive.ca: https://thedeepdive.ca/democrats-call-25-million-red-cross-headquarters-sale-to-trump-library-illegal/"
+ ],
+ "image_queries": [
+  "American Red Cross National Headquarters",
+  "General Services Administration Washington DC"
+ ],
+ "footage_queries": [
+  "American Red Cross Washington D.C. headquarters",
+  "White House Washington DC exterior",
+  "US Capitol building Washington DC",
+  "General Services Administration building Washington DC"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "The federal government agreed to sell the historic American Red Cross headquarters to the Donald J. Trump Presidential Library Foundation for $25 million without an open market listing.",
+   "src": "The Washington Post, CNN, The Associated Press",
+   "vis": {
+    "type": "headline",
+    "kicker": "HQ SALE",
+    "big": "Red Cross HQ Sold | For $25 Million",
+    "sub": "No open market listing",
+    "subAt": "open",
+    "photo": "img-0.jpg",
+    "see": "American Red Cross National Headquarters",
+    "credit": "File photo: Euthman, CC BY 4.0"
+   }
+  },
+  {
+   "id": "01-number",
+   "text": "D.C. tax records assess the three building property at $111.8 million, meaning the sale price is under a quarter of its estimated value.",
+   "src": "Forbes, The Associated Press",
+   "vis": {
+    "type": "number",
+    "title": "Property Valuation",
+    "items": [
+     {
+      "value": "$111.8M",
+      "label": "Assessed value",
+      "at": "$111.8"
+     },
+     {
+      "value": "$25M",
+      "label": "Agreed price"
+     }
+    ]
+   }
+  },
+  {
+   "id": "02-quote",
+   "text": "Incoming House Speaker Hakeem Jeffries called the agreement the classic definition of corrupt self dealing and stated they will not let it stand.",
+   "src": "CNN, UPI, Forbes",
+   "vis": {
+    "type": "headline",
+    "big": "Hakeem Jeffries, Incoming House Speaker",
+    "sub": "",
+    "photo": "img-2.jpg",
+    "see": "Hakeem Jeffries",
+    "credit": "File photo: Blanche Higgins Schroer, Public domain"
+   }
+  },
+  {
+   "id": "03-photo",
+   "text": "The American Red Cross stated it was not consulted and saw no legal basis through which the buildings can be sold.",
+   "src": "The Associated Press, Forbes",
+   "vis": {
+    "type": "photo",
+    "photo": "img-1.jpg",
+    "caption": "American Red Cross unconsulted",
+    "see": "American Red Cross National Headquarters",
+    "at": "consulted",
+    "credit": "File photo: Blanche Higgins Schroer, Public domain"
+   }
+  },
+  {
+   "id": "04-versus",
+   "text": "Democratic lawmakers including Jamie Raskin and Robert Garcia vowed to use oversight and appropriations powers to shut down the transaction.",
+   "src": "CNN, Forbes",
+   "vis": {
+    "type": "versus",
+    "left": {
+     "label": "GSA",
+     "value": "Sale followed all laws"
+    },
+    "right": {
+     "label": "Democrats",
+     "value": "Vowed to block deal"
+    }
+   }
+  },
+  {
+   "id": "05-headline",
+   "text": "The GSA expects the sale to close in 90 days while the Red Cross seeks meetings with the White House. What do you think? Tell us in the comments. Follow for news every hour.",
+   "src": "The Associated Press",
+   "vis": {
+    "type": "outro",
+    "kicker": "NEXT STEPS",
+    "big": "90 Day Close | Red Cross Meets White House",
+    "sub": "Legal challenges expected",
+    "subAt": "close",
+    "photo": "img-0.jpg",
+    "see": "White House Washington DC",
+    "q": "What do you think?",
+    "cta": "Follow for news every hour",
+    "credit": "File photo: Euthman, CC BY 4.0"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Euthman, CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:American_Red_Cross_national_headquarters_1984.jpg",
+   "title": "American Red Cross national headquarters 1984.jpg",
+   "q": "American Red Cross National Headquarters"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: Blanche Higgins Schroer, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:American_Red_Cross_National_Headquarters_02.jpg",
+   "title": "American Red Cross National Headquarters 02.jpg",
+   "q": "American Red Cross National Headquarters"
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: Blanche Higgins Schroer, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:American_Red_Cross_National_Headquarters_01.jpg",
+   "title": "American Red Cross National Headquarters 01.jpg",
+   "q": "American Red Cross National Headquarters"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: C-Span, Take, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Rep._Pete_Aguilar_(D-CA)_Nominates_Minority_Leader_Hakeem_Jeffries_(D-NY)_for_Speaker_of_the_House_October_2023_1st_Ballot.webm",
+   "title": "Rep. Pete Aguilar (D-CA) Nominates Minority Leader Hakeem Jeffries (D-NY) for Speaker of the House October 2023 1st Ballot.webm",
+   "q": "Hakeem Jeffries",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: C-Span, Take, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Rep._Pete_Aguilar_(D-CA)_Nominates_Minority_Leader_Hakeem_Jeffries_(D-NY)_for_Speaker_of_the_House_October_2023_1st_Ballot.webm",
+   "title": "Rep. Pete Aguilar (D-CA) Nominates Minority Leader Hakeem Jeffries (D-NY) for Speaker of the House October 2023 1st Ballot.webm",
+   "q": "Hakeem Jeffries",
+   "seg": 1
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "FILE FOOTAGE: C-Span, Take, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Rep._Pete_Aguilar_(D-CA)_Nominates_Minority_Leader_Hakeem_Jeffries_(D-NY)_for_Speaker_of_the_House_October_2023_1st_Ballot.webm",
+   "title": "Rep. Pete Aguilar (D-CA) Nominates Minority Leader Hakeem Jeffries (D-NY) for Speaker of the House October 2023 1st Ballot.webm",
+   "q": "Hakeem Jeffries",
+   "seg": 2
+  }
+ ],
+ "ms_voice": "en-US-BrianNeural",
+ "ms_rate": "+12%",
+ "ms_pitch": "+5Hz",
+ "ms_volume": "+8%",
+ "ms_punch": "soft"
+}
