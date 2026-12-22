@@ -1,0 +1,162 @@
+{
+ "id": "2208-short",
+ "flavor": "care",
+ "format": "short",
+ "style": "journalism",
+ "tone": "serious",
+ "comp": "studio",
+ "voice": "af_heart",
+ "date": "Dec 22, 2026",
+ "region": "United States",
+ "title": "Severe Storms Threaten Holiday Travel As Seattle Faces Power Outages #shorts",
+ "story": "Severe storms threaten to snarl holiday travel as Seattle faces lingering power outages",
+ "sources": [
+  "ctvnews.ca: https://www.ctvnews.ca/climate-and-environment/article/severe-storms-threaten-to-snarl-holiday-travel-as-seattle-faces-lingering-power-outages/",
+  "hngnews.com: http://www.hngnews.com/nation_world/severe-storms-threaten-to-snarl-holiday-travel-as-seattle-faces-lingering-power-outages/article_2e2d02ed-65c1-54db-b8a4-00114d05d3be.html",
+  "wsls.com: https://www.wsls.com/news/national/2026/12/22/severe-storms-threaten-to-snarl-holiday-travel-as-seattle-faces-lingering-power-outages/"
+ ],
+ "image_queries": [
+  "Seattle-Tacoma International Airport",
+  "Winter storm snow"
+ ],
+ "footage_queries": [
+  "Seattle airport snow",
+  "winter highway snow",
+  "airport check-in line",
+  "airplane deicing",
+  "snow removal truck",
+  "highway traffic jam",
+  "rainy airport runway",
+  "power lines snow",
+  "travelers at airport",
+  "storm clouds weather"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "An estimated 120 million Americans are expected to travel over the holidays while severe storms threaten trips.",
+   "src": "Associated Press",
+   "vis": {
+    "type": "headline",
+    "kicker": "TRAVEL ALERT",
+    "big": "120 Million | Americans Traveling",
+    "sub": "Severe weather threatens holiday plans",
+    "subAt": "weather",
+    "photo": "img-1.jpg",
+    "see": "Crowded airport terminal",
+    "credit": "File photo: Wilfredo Rodríguez (Wilfredor), CC0"
+   }
+  },
+  {
+   "id": "01-photo",
+   "text": "Transportation officials prepared airports and highways for a multi-hazard weather system bringing heavy rain, snow, and high winds.",
+   "src": "Associated Press",
+   "vis": {
+    "type": "photo",
+    "photo": "img-0.jpg",
+    "caption": "Highways and airports prepare",
+    "see": "Winter highway snow",
+    "at": "highways",
+    "credit": "File photo: Department of the Interior. U.S. Fish and Wildlife Service. , Public domain"
+   },
+   "say": "Transportation officials prepared airports and highways for a multihazard weather system bringing heavy rain, snow, and high winds."
+  },
+  {
+   "id": "02-number",
+   "text": "Nearly 50,000 flights were predicted to take off across the country on Wednesday as the busiest day for travel.",
+   "src": "Associated Press",
+   "vis": {
+    "type": "number",
+    "title": "Wednesday Flights",
+    "items": [
+     {
+      "value": "50,000",
+      "label": "flights predicted",
+      "at": "50,000"
+     }
+    ],
+    "bg": "clip-0.mp4",
+    "credit": "FILE FOOTAGE: 118th Wing, Tennessee Air National Guard, 2026, Public domain (US government, DVIDS)"
+   }
+  },
+  {
+   "id": "03-headline",
+   "text": "Meanwhile, residents around Seattle dealt with extended power outages following a surprise snowstorm that brought the area to a standstill.",
+   "src": "Associated Press",
+   "vis": {
+    "type": "headline",
+    "kicker": "SEATTLE IMPACT",
+    "big": "Power Outages | In Seattle",
+    "sub": "Surprise snowstorm strands travelers",
+    "subAt": "Seattle",
+    "photo": "clip-0.mp4",
+    "see": "Seattle-Tacoma International Airport",
+    "credit": "FILE FOOTAGE: 118th Wing, Tennessee Air National Guard, 2026, Public domain (US government, DVIDS)"
+   }
+  },
+  {
+   "id": "04-quote",
+   "text": "AAA spokesman Robert Sinclair stated: “I think so many people traveling despite the economy, especially what's happening with gasoline prices, demonstrates the resiliency of the American public and their strong desire to see family and friends when there is a holiday.”",
+   "src": "Associated Press",
+   "vis": {
+    "type": "quote",
+    "quote": "I think so many people traveling despite the economy, especially what's happening with gasoline prices, demonstrates the resiliency of the American public and their strong desire to see family and friends when there is a holiday.",
+    "who": "Robert Sinclair, AAA spokesman",
+    "at": "resiliency"
+   },
+   "say": "AAA spokesman Robert Sin-clair stated: “I think so many people traveling despite the economy, especially what's happening with gasoline prices, demonstrates the resiliency of the American public and their strong desire to see family and friends when there is a holiday.”"
+  },
+  {
+   "id": "05-photo",
+   "text": "Transportation Secretary Sean Duffy wrote on X to spread holiday cheer by giving fellow passengers and airline workers some grace.",
+   "src": "Associated Press",
+   "vis": {
+    "type": "photo",
+    "photo": "img-0.jpg",
+    "caption": "Officials urge holiday patience",
+    "see": "Airport check-in line",
+    "at": "grace",
+    "credit": "File photo: Department of the Interior. U.S. Fish and Wildlife Service. , Public domain"
+   }
+  },
+  {
+   "id": "06-outro",
+   "text": "How do you handle unexpected holiday travel delays? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How do you handle travel delays?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Department of the Interior. U.S. Fish and Wildlife Service. , Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Dalton_Highway_snow_in_early_winter_-_DPLA_-_eae1ecaa3410317743853721e6fef536.jpg",
+   "title": "Dalton Highway snow in early winter - DPLA - eae1ecaa3410317743853721e6fef536.jpg",
+   "q": "Winter highway snow"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: Wilfredo Rodríguez (Wilfredor), CC0",
+   "page": "https://commons.wikimedia.org/wiki/File:Saint_Sacrement,_Quebec_city_in_winter,_after_a_snow_storm_03.jpg",
+   "title": "Saint Sacrement, Quebec city in winter, after a snow storm 03.jpg",
+   "q": "Winter storm snow"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: 118th Wing, Tennessee Air National Guard, 2026, Public domain (US government, DVIDS)",
+   "old": true,
+   "rel": true,
+   "page": "https://www.dvidshub.net/video/995434/clearing-roads-snow-and-ice",
+   "title": "Clearing the roads of snow and ice",
+   "q": "Winter storm snow",
+   "seg": 0
+  }
+ ],
+ "speed": 1.03
+}
