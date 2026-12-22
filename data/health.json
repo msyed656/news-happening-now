@@ -1,35 +1,6 @@
 {
  "checks": [
   {
-   "at": "2026-12-17T03:43:05.605Z",
-   "ok": false,
-   "problems": [
-    {
-     "what": "4-hourly long-form is late",
-     "detail": "last one uploaded 10.9 h ago: https://youtube.com/shorts/MmNRIDlVgpE"
-    },
-    {
-     "what": "Run 49960784345 failed",
-     "detail": "YouTube login no longer works: the refresh token or client secret changed. Re-authorize and update the YT_* secrets.",
-     "fix": "human",
-     "log": "make\tMake the video\t2026-12-17T03:10:49.9499496Z if (!tok.access_token) throw new Error('YouTube auth failed: ' + (tok.error || 'no token'));\nmake\tMake the video\t2026-12-17T03:10:49.9501315Z Error: YouTube auth failed: invalid_grant\nmake\tMake the video\t2026-12-17T03:10:49.9798053Z UPLOAD FAILED: \nmake\tMake the video\t2026-12-17T03:10:50.0098532Z ##[error]Process completed with exit code 1."
-    },
-    {
-     "what": "Run 49956500563 failed",
-     "detail": "YouTube login no longer works: the refresh token or client secret changed. Re-authorize and update the YT_* secrets.",
-     "fix": "human",
-     "log": "make\tUNKNOWN STEP\t2026-12-17T02:41:23.5056670Z Error: YouTube auth failed: invalid_grant\nmake\tUNKNOWN STEP\t2026-12-17T02:41:23.5393156Z UPLOAD FAILED: \nmake\tUNKNOWN STEP\t2026-12-17T02:41:23.5676057Z ##[error]Process completed with exit code 1.\nmake\tUNKNOWN STEP\t2026-12-17T02:41:24.3716283Z (node:4623) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.\nmake\tUNKNOWN STEP\t2026-12-17T02:41:26.8904802Z ^[[36;1mgit commit -qm \"story: $(cat .last-story 2>/dev/null || echo failed run)\"^[[0m\nmake\tUNKNOWN STEP\t2026-12-17T02:41:26.8905296Z ^[[36;1m# several runs can finish together: retry, and on a clash keep this run's records (never fails the run)^[[0m"
-    },
-    {
-     "what": "Run 49952150789 failed",
-     "detail": "YouTube login no longer works: the refresh token or client secret changed. Re-authorize and update the YT_* secrets.",
-     "fix": "human",
-     "log": "make\tUNKNOWN STEP\t2026-12-17T02:15:07.5398768Z Error: YouTube auth failed: invalid_grant\nmake\tUNKNOWN STEP\t2026-12-17T02:15:07.5917465Z UPLOAD FAILED: \nmake\tUNKNOWN STEP\t2026-12-17T02:15:07.6300474Z ##[error]Process completed with exit code 1.\nmake\tUNKNOWN STEP\t2026-12-17T02:15:08.7322700Z (node:6347) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.\nmake\tUNKNOWN STEP\t2026-12-17T02:15:11.2685457Z ^[[36;1mgit commit -qm \"story: $(cat .last-story 2>/dev/null || echo failed run)\"^[[0m\nmake\tUNKNOWN STEP\t2026-12-17T02:15:11.2686118Z ^[[36;1m# several runs can finish together: retry, and on a clash keep this run's records (never fails the run)^[[0m"
-    }
-   ],
-   "actions": []
-  },
-  {
    "at": "2026-12-17T04:10:12.340Z",
    "ok": false,
    "problems": [
@@ -6695,6 +6666,19 @@
   },
   {
    "at": "2026-12-22T14:10:33.100Z",
+   "ok": false,
+   "problems": [
+    {
+     "what": "Run 51071353839 failed",
+     "detail": "The script did not pass the format gate.",
+     "fix": "retry",
+     "log": "make\tMake the video\t2026-12-22T14:09:14.1853134Z if (long ? spoken < 1100 : spoken < 80 || spoken > 160) throw new Error(`bad length ${spoken} words`);\nmake\tMake the video\t2026-12-22T14:09:14.1853807Z Error: bad length 171 words\nmake\tMake the video\t2026-12-22T14:09:14.1899818Z ##[error]Process completed with exit code 1."
+    }
+   ],
+   "actions": []
+  },
+  {
+   "at": "2026-12-22T14:43:20.594Z",
    "ok": false,
    "problems": [
     {
