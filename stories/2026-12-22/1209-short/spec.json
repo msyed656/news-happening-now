@@ -1,0 +1,139 @@
+{
+ "id": "1209-short",
+ "flavor": "news",
+ "format": "short",
+ "style": "editorial",
+ "tone": "tragedy",
+ "comp": "studio",
+ "voice": "ms:en-US-BrianNeural",
+ "date": "Dec 22, 2026",
+ "region": "Iraq",
+ "title": "Iraq PM Condemns Deadly Drone Strike on Vehicle #shorts",
+ "story": "Iraq PM says drone hit vehicle after report of US strike targeting Iranians",
+ "sources": [
+  "al-monitor.com: https://www.al-monitor.com/originals/2026/12/iraq-pm-says-drone-hit-vehicle-after-report-us-strike-targeting-iranians",
+  "investing.com: https://www.investing.com/news/world-news/us-struck-iranian-targets-in-iraq-axios-reports-5098906",
+  "internazionale.it: https://www.internazionale.it/ultime-notizie-reuters/2026/12/21/iraq-opens-probe-after-four-charred-bodies-found-in-burned-vehicle"
+ ],
+ "image_queries": [
+  "Dhi Qar Governorate",
+  "Basra Iraq"
+ ],
+ "footage_queries": [
+  "Iraq highway",
+  "Dhi Qar General Hospital",
+  "Basra street",
+  "Baghdad highway",
+  "Iraq security forces",
+  "Iraq Prime Minister Ali al-Zaidi",
+  "Iran consulate Basra",
+  "Kataib Hezbollah",
+  "US Iraq drone strike",
+  "Iraq protest crowd"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "Four charred bodies were recovered after a drone attacked a vehicle in southern Iraq, according to reports.",
+   "src": "al-monitor.com; investing.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "DEADLY STRIKE",
+    "big": "Drone Hits Vehicle | In Southern Iraq",
+    "sub": "Four bodies recovered",
+    "subAt": "Four",
+    "photo": "img-0.jpg",
+    "see": "Dhi Qar Governorate",
+    "credit": "File photo: Own workbased on work by User:PanchoS, CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "01-number",
+   "text": "The Iran consulate in Basra stated that three Iranian citizens were killed, while Kataib Hezbollah named four victims including a senior commander.",
+   "src": "al-monitor.com; internazionale.it",
+   "vis": {
+    "type": "number",
+    "title": "Confirmed Casualties",
+    "items": [
+     {
+      "value": "4",
+      "label": "total bodies found",
+      "at": "four"
+     },
+     {
+      "value": "3",
+      "label": "Iranian citizens",
+      "at": "three"
+     }
+    ]
+   },
+   "say": "The Iran consulate in Basra stated that three Iranian citizens were killed, while Kuh-tah-ib Hez-buh-lah named four victims including a senior commander."
+  },
+  {
+   "id": "02-photo",
+   "text": "Reports say the United States carried out a strike targeting Iranian elements, though official direct military confirmation remains unconfirmed.",
+   "src": "investing.com; al-monitor.com",
+   "vis": {
+    "type": "photo",
+    "photo": "img-0.jpg",
+    "caption": "Strike target under investigation",
+    "at": "reports",
+    "see": "Basra Iraq",
+    "credit": "File photo: Own workbased on work by User:PanchoS, CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "03-quote",
+   "text": "Iraqi Prime Minister Ali al-Zaidi described the drone attack as a flagrant violation of international law.",
+   "src": "al-monitor.com; internazionale.it",
+   "vis": {
+    "type": "headline",
+    "big": "Ali al-Zaidi, Iraqi Prime Minister",
+    "sub": "",
+    "photo": "img-0.jpg",
+    "see": "Ali al-Zaidi",
+    "credit": "File photo: Own workbased on work by User:PanchoS, CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "04-headline",
+   "text": "Crowds gathered outside Dhi Qar General Hospital chanting No to America, while authorities launched an investigation.",
+   "src": "al-monitor.com; investing.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "INVESTIGATION",
+    "big": "Crowds Protest | Outside Hospital",
+    "sub": "Official inquiry ordered",
+    "subAt": "Crowds",
+    "photo": "img-0.jpg",
+    "see": "Dhi Qar General Hospital",
+    "credit": "File photo: Own workbased on work by User:PanchoS, CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "05-outro",
+   "text": "How can regional stability be maintained amidst these escalating tensions? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How to prevent escalation in Iraq?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Own workbased on work by User:PanchoS, CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Iraq_Governorates_2015(numbered).png",
+   "title": "Iraq Governorates 2015(numbered).png",
+   "q": "Dhi Qar Governorate"
+  }
+ ],
+ "clips": [],
+ "ms_voice": "en-US-BrianNeural",
+ "ms_rate": "+12%",
+ "ms_pitch": "+5Hz",
+ "ms_volume": "+8%",
+ "ms_punch": "soft"
+}
