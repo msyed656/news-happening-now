@@ -1,31 +1,6 @@
 {
  "checks": [
   {
-   "at": "2026-12-17T07:52:40.161Z",
-   "ok": false,
-   "problems": [
-    {
-     "what": "Hourly Short is late",
-     "detail": "last one uploaded 1.7 h ago: https://youtube.com/shorts/3njHU-REFCk"
-    },
-    {
-     "what": "Run 49997796174 failed",
-     "detail": "Azure voice failed: check AZURE_SPEECH_KEY / region, or the free monthly limit.",
-     "fix": "human",
-     "log": "make\tMake the video\t2026-12-17T07:37:54.5916026Z     throw new Error(`Gemini ${r.status}: ${j.error?.message}`);\nmake\tMake the video\t2026-12-17T07:37:54.5919291Z Error: Gemini 402: Your prepayment credits are depleted. Please go to AI Studio at https://aistudio.google.com/projects to manage your project and billing. Adding funds can also move you to a higher tier with higher rate limits. See your progress at https://aistudio.google.com/billing. For billing questions, contact Cloud Billing support. Learn more at https://aistudio.google.com/docs/billing#prepay. \nmake\tMake the video\t2026-12-17T07:37:54.5972315Z ##[error]Process completed with exit code 1."
-    },
-    {
-     "what": "Run 49993493604 failed",
-     "detail": "Azure voice failed: check AZURE_SPEECH_KEY / region, or the free monthly limit.",
-     "fix": "human",
-     "log": "make\tMake the video\t2026-12-17T07:08:03.6597232Z     throw new Error(`Gemini ${r.status}: ${j.error?.message}`);\nmake\tMake the video\t2026-12-17T07:08:03.6600168Z Error: Gemini 402: Your prepayment credits are depleted. Please go to AI Studio at https://aistudio.google.com/projects to manage your project and billing. Adding funds can also move you to a higher tier with higher rate limits. See your progress at https://aistudio.google.com/billing. For billing questions, contact Cloud Billing support. Learn more at https://aistudio.google.com/docs/billing#prepay. \nmake\tMake the video\t2026-12-17T07:08:03.6687230Z ##[error]Process completed with exit code 1."
-    }
-   ],
-   "actions": [
-    "restarted the hourly Short chain"
-   ]
-  },
-  {
    "at": "2026-12-17T08:03:39.455Z",
    "ok": false,
    "problems": [
@@ -6663,6 +6638,25 @@
   },
   {
    "at": "2026-12-22T18:45:03.801Z",
+   "ok": false,
+   "problems": [
+    {
+     "what": "Run 51125119635 failed",
+     "detail": "Render crashed (browser/memory).",
+     "fix": "retry",
+     "log": "make\tMake the video\t2026-12-22T18:11:01.4864263Z 3 6.135 Adviser Mohammad Mokhber called it a terrorist att\nmake\tMake the video\t2026-12-22T18:14:20.8294696Z if (spec.pronunciation_hold?.length) throw new Error(`pronunciation still wrong for: ${spec.pronunciation_hold.join(', ')} (add a respelling to kit/qa/news-terms.tsv); not uploaded`);\nmake\tMake the video\t2026-12-22T18:14:20.8296497Z Error: pronunciation still wrong for: Mokhber (add a respelling to kit/qa/news-terms.tsv); not uploaded\nmake\tMake the video\t2026-12-22T18:14:20.8364085Z UPLOAD FAILED: \nmake\tMake the video\t2026-12-22T18:14:20.8754647Z ##[error]Process completed with exit code 1."
+    },
+    {
+     "what": "Run 51111724199 failed",
+     "detail": "Azure voice failed: check AZURE_SPEECH_KEY / region, or the free monthly limit.",
+     "fix": "human",
+     "log": "make\tUNKNOWN STEP\t2026-12-22T17:14:57.3362073Z Error: pronunciation still wrong for: Urumqi (add a respelling to kit/qa/news-terms.tsv); not uploaded\nmake\tUNKNOWN STEP\t2026-12-22T17:14:57.3405927Z UPLOAD FAILED: \nmake\tUNKNOWN STEP\t2026-12-22T17:14:57.3682217Z ##[error]Process completed with exit code 1.\nmake\tUNKNOWN STEP\t2026-12-22T17:14:58.3553183Z (node:4797) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.\nmake\tUNKNOWN STEP\t2026-12-22T17:15:00.8204269Z ^[[36;1mgit commit -qm \"story: $(cat .last-story 2>/dev/null || echo failed run)\"^[[0m\nmake\tUNKNOWN STEP\t2026-12-22T17:15:00.8204736Z ^[[36;1m# several runs can finish together: retry, and on a clash keep this run's records (never fails the run)^[[0m"
+    }
+   ],
+   "actions": []
+  },
+  {
+   "at": "2026-12-22T18:53:29.024Z",
    "ok": false,
    "problems": [
     {
