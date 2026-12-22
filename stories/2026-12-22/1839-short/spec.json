@@ -1,0 +1,130 @@
+{
+ "id": "1839-short",
+ "flavor": "mystery",
+ "format": "short",
+ "style": "collage",
+ "tone": "science",
+ "comp": "studio",
+ "voice": "af_heart",
+ "date": "Dec 22, 2026",
+ "region": "South Dakota",
+ "title": "Dark Matter Detector Captures Unexplained 248 keV Signal #shorts",
+ "story": "A Dark Matter Detector Has Picked Up a Mysterious Signal Physicists Can't Explain",
+ "sources": [
+  "sciencealert.com: https://www.sciencealert.com/a-dark-matter-detector-has-picked-up-a-mysterious-signal-physicists-cant-explain",
+  "qz.com: https://qz.com/dark-matter-lz-detector-signal-wimp-south-dakota-091426",
+  "northwestern.edu: https://news.northwestern.edu/stories/2026/09/dark-matter-detector-picks-up-a-mysterious-signal",
+  "cbsnews.com: https://www.cbsnews.com/chicago/news/scientists-northwestern-other-institutions-mysterious-signal-dark-matter-detector/",
+  "nationalgeographic.com: https://www.nationalgeographic.com/science/article/dark-matter-particle-detection-wimps",
+  "sciencedaily.com: https://www.sciencedaily.com/releases/2026/09/260904000313.htm"
+ ],
+ "image_queries": [
+  "Sanford Underground Research Facility",
+  "Liquid xenon detector"
+ ],
+ "footage_queries": [
+  "Sanford Underground Research Facility",
+  "Lead South Dakota mine",
+  "Lawrence Berkeley National Laboratory",
+  "University of Bristol physics lab",
+  "Liquid xenon chamber",
+  "Dark matter detector tank",
+  "Underground laboratory facility",
+  "Particle physics laboratory",
+  "Xenon detector facility",
+  "Deep underground laboratory"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "A deep underground dark matter detector just captured a mysterious signal scientists cannot explain.",
+   "src": "sciencealert.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "PHYSICS MYSTERY",
+    "big": "MYSTERIOUS SIGNAL | DETECTED",
+    "sub": "Clean interaction logged",
+    "subAt": "signal",
+    "see": "Sanford Underground Research Facility"
+   }
+  },
+  {
+   "id": "01-number",
+   "text": "ScienceAlert reports researchers at the LUX-ZEPLIN experiment recorded a single particle interaction inside a 7-ton liquid xenon chamber.",
+   "src": "sciencealert.com",
+   "vis": {
+    "type": "number",
+    "title": "Xenon Chamber Capacity",
+    "items": [
+     {
+      "value": "7 tons",
+      "label": "liquid xenon chamber",
+      "at": "7-ton"
+     }
+    ]
+   }
+  },
+  {
+   "id": "02-number",
+   "text": "The event produced an unexpected energy level of 248 kiloelectronvolts deep inside the tank.",
+   "src": "sciencealert.com",
+   "vis": {
+    "type": "number",
+    "title": "Energy Level",
+    "items": [
+     {
+      "value": "248 keV",
+      "label": "estimated energy",
+      "at": "248"
+     }
+    ]
+   }
+  },
+  {
+   "id": "03-quote",
+   "text": "Physicist Sam Eriksen of the University of Bristol says it stands out because researchers expect only 0.01 background events across the whole dataset.",
+   "src": "sciencealert.com",
+   "vis": {
+    "type": "headline",
+    "big": "Sam Eriksen, Physicist",
+    "sub": "",
+    "see": "Sam Eriksen"
+   }
+  },
+  {
+   "id": "04-photo",
+   "text": "Officials emphasize that it is not confirmed to be dark matter or a new physics discovery yet.",
+   "src": "sciencealert.com",
+   "vis": {
+    "type": "photo",
+    "caption": "Unexplained anomaly in detector",
+    "at": "confirmed",
+    "see": "Sanford Underground Research Facility"
+   }
+  },
+  {
+   "id": "05-photo",
+   "text": "Physicists continue to analyze data to determine if conventional explanations can eventually account for it.",
+   "src": "sciencealert.com",
+   "vis": {
+    "type": "photo",
+    "caption": "Ongoing data analysis",
+    "at": "data",
+    "see": "Lawrence Berkeley National Laboratory"
+   }
+  },
+  {
+   "id": "06-outro",
+   "text": "Could this mysterious signal be the first real glimpse of dark matter? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "Is this dark matter?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [],
+ "clips": [],
+ "speed": 1.03
+}
