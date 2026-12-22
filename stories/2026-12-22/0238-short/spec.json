@@ -1,0 +1,134 @@
+{
+ "id": "0238-short",
+ "flavor": "care",
+ "format": "short",
+ "style": "journalism",
+ "tone": "tragedy",
+ "comp": "studio",
+ "voice": "af_heart",
+ "date": "Dec 22, 2026",
+ "region": "Iceland",
+ "title": "Police Kill Polar Bears in Northern Iceland #shorts",
+ "story": "Police kill polar bears, likely a mother and her cub, in Iceland, Icelandic Institute of Natural History said",
+ "sources": [
+  "washingtonpost.com: https://www.washingtonpost.com/world/2026/12/21/iceland-polar-bears-greenland/80c392d4-fd31-11f1-80de-af242cb53285_story.html",
+  "indiatimes.com: https://timesofindia.indiatimes.com/world/europe/why-did-iceland-police-shoot-dead-polar-bear-and-her-cub-after-rare-sighting/articleshow/136929795.cms",
+  "ctvnews.ca: https://www.ctvnews.ca/world/article/police-kill-polar-bears-likely-a-mother-and-her-cub-in-iceland/",
+  "straitstimes.com: https://www.straitstimes.com/world/europe/icelandic-police-kill-2-polar-bears-believed-to-be-mother-and-cub",
+  "icelandreview.com: https://www.icelandreview.com/news/adult-polar-bear-remains-missing-after-cub-is-killed-on-skagi/",
+  "the-independent.com: https://www.the-independent.com/news/world/europe/polar-bears-killed-iceland-police-shooting-b3106429.html"
+ ],
+ "image_queries": [
+  "Skagaströnd Iceland",
+  "Icelandic Institute of Natural History"
+ ],
+ "footage_queries": [
+  "Iceland police",
+  "Iceland landscape",
+  "polar bear ice",
+  "Skagaströnd Iceland",
+  "Icelandic Institute of Natural History",
+  "northern Iceland",
+  "Iceland search and rescue",
+  "Icelandic nature",
+  "Icelandic coast",
+  "polar bear Arctic"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "Police in Iceland shot and killed two polar bears after they came ashore.",
+   "src": "washingtonpost.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "POLAR BEARS",
+    "big": "Two Bears | Killed in Iceland",
+    "sub": "Shot by police",
+    "subAt": "bears",
+    "see": "Polar bear"
+   }
+  },
+  {
+   "id": "01-photo",
+   "text": "Local residents were told to stay indoors while authorities searched the area with drones and helicopters.",
+   "src": "ctvnews.ca",
+   "vis": {
+    "type": "photo",
+    "see": "Skagaströnd Iceland",
+    "caption": "Residents told to stay indoors",
+    "at": "indoors"
+   }
+  },
+  {
+   "id": "02-number",
+   "text": "The animals, believed to be a mother and her cub, were spotted 200 kilometers north of Reykjavik.",
+   "src": "straitstimes.com",
+   "vis": {
+    "type": "number",
+    "title": "Distance from Reykjavik",
+    "items": [
+     {
+      "value": "200",
+      "label": "Kilometers north",
+      "at": "kilometers"
+     }
+    ]
+   },
+   "say": "The animals, believed to be a mother and her cub, were spotted 200 kilometers north of Rake-yavik."
+  },
+  {
+   "id": "03-quote",
+   "text": "Police stated there was no indication of other polar bears in the area.",
+   "src": "icelandreview.com",
+   "vis": {
+    "type": "quote",
+    "quote": "There was no indication of other polar bears in the area.",
+    "who": "Police",
+    "at": "stated"
+   }
+  },
+  {
+   "id": "04-photo",
+   "text": "The Icelandic Institute of Natural History provided information on the bears.",
+   "src": "the-independent.com",
+   "vis": {
+    "type": "photo",
+    "see": "Icelandic Institute of Natural History",
+    "caption": "Icelandic Institute of Natural History",
+    "at": "Institute"
+   }
+  },
+  {
+   "id": "05-list",
+   "text": "Polar bears are protected under Icelandic law, but can legally be killed if they pose a threat.",
+   "src": "indiatimes.com",
+   "vis": {
+    "type": "list",
+    "title": "Legal Status",
+    "items": [
+     {
+      "label": "Protected under law",
+      "at": "protected"
+     },
+     {
+      "label": "Threat exception",
+      "at": "threat"
+     }
+    ]
+   }
+  },
+  {
+   "id": "06-outro",
+   "text": "How can remote areas better handle rare wildlife arrivals safely? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How can remote areas handle wildlife arrivals?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [],
+ "clips": [],
+ "speed": 1.03
+}
