@@ -1,0 +1,230 @@
+{
+ "id": "2046-short",
+ "flavor": "care",
+ "format": "short",
+ "style": "journalism",
+ "tone": "conflict",
+ "comp": "studio",
+ "voice": "ms:en-US-BrianNeural",
+ "date": "Dec 22, 2026",
+ "region": "Washington, D.C.",
+ "title": "Hegseth Summoned To Testify By Senate Panel In January #shorts",
+ "story": "Hegseth Summoned to Testify Before Senate Panel in January",
+ "sources": [
+  "cbsnews.com: https://www.cbsnews.com/news/hegseth-senate-armed-services-january-12-2027/",
+  "wusa9.com: https://www.wusa9.com/article/news/nation-world/pete-hegseth-jack-reed-letter-iran-war-testimony-congress/507-d2cb0573-0998-403f-9ee0-be4d36c1995e",
+  "washingtonpost.com: https://www.washingtonpost.com/politics/2026/12/22/hegseth-summoned-congressional-testimony-iran-war/",
+  "theguardian.com: https://www.theguardian.com/us-news/2026/dec/22/pete-hegseth-testify-iran-senate",
+  "inquirer.com: https://www.inquirer.com/news/nation-world/hegseth-hearing-iran-war-senate-armed-services-committee-jack-reed-20261222.html",
+  "aa.com.tr: https://www.aa.com.tr/en/us-israel-iran-war/us-defense-chief-hegseth-summoned-to-testify-on-iran-war/4167616"
+ ],
+ "image_queries": [
+  "Pete Hegseth",
+  "US Capitol building Washington DC"
+ ],
+ "footage_queries": [
+  "US Capitol building Washington DC",
+  "Pentagon Washington DC",
+  "Senate Armed Services Committee room",
+  "US Capitol interior",
+  "Defense Secretary Pete Hegseth",
+  "US Capitol steps",
+  "Washington DC government buildings",
+  "US Capitol dome",
+  "Pentagon press briefing room",
+  "US Congress hearing room"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "Defense Secretary Pete Hegseth has been summoned by incoming Senate leaders to testify about the ten month war with Iran.",
+   "src": "CBS News, The New York Times",
+   "vis": {
+    "type": "headline",
+    "kicker": "SENATE SUMMONS",
+    "big": "HEGSETH CALLED | TO TESTIFY",
+    "sub": "First public hearings on Iran war",
+    "subAt": "war",
+    "photo": "img-0.jpg",
+    "see": "Pete Hegseth",
+    "credit": "File photo: U.S. Department of Defense, Public domain"
+   }
+  },
+  {
+   "id": "01-photo",
+   "text": "Incoming Democratic Committee Chairman Jack Reed sent the letter to the Pentagon, setting hearings to start on January 12.",
+   "src": "CNN, The New York Times, The Washington Post",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-1.mp4",
+    "caption": "Jack Reed leads committee",
+    "at": "Pentagon",
+    "see": "Jack Reed politician",
+    "credit": "FILE FOOTAGE: The White House, 2026, Public domain"
+   },
+   "say": "Incoming Democratic Committee Chairman Jack Reed sent the letter to the Pentagahn, setting hearings to start on January 12."
+  },
+  {
+   "id": "02-quote",
+   "text": "Senator Reed said that accountability for Department of Defense leadership is imperative and long overdue.",
+   "src": "CBS News, Anadolu Agency",
+   "vis": {
+    "type": "quote",
+    "quote": "Accountability for Department of Defense leadership is imperative and long overdue.",
+    "who": "Sen. Jack Reed",
+    "at": "leadership",
+    "photo": "clip-0.mp4",
+    "see": "US Capitol building Washington DC",
+    "credit": "FILE FOOTAGE: The White House, 2026, Public domain",
+    "bg": "clip-0.mp4"
+   }
+  },
+  {
+   "id": "03-number",
+   "text": "Senator Jack Reed said that we are ten months into a war with Iran, and Congress has not held a single public hearing on its rationale, costs, conduct, or end state.",
+   "src": "CBS News, PBS News",
+   "vis": {
+    "type": "number",
+    "title": "Conflict Duration",
+    "items": [
+     {
+      "value": "10",
+      "label": "months of war with Iran",
+      "at": "ten"
+     }
+    ],
+    "bg": "clip-0.mp4",
+    "credit": "FILE FOOTAGE: The White House, 2026, Public domain"
+   }
+  },
+  {
+   "id": "04-headline",
+   "text": "A senior Pentagon official stated the department looks forward to discussing its historic achievements in the next Congress.",
+   "src": "CNN, PBS News",
+   "vis": {
+    "type": "headline",
+    "kicker": "PENTAGON RESPONSE",
+    "big": "LOOKING FORWARD | TO DISCUSSING",
+    "sub": "Historic achievements cited",
+    "subAt": "achievements",
+    "photo": "clip-2.mp4",
+    "see": "Pentagon Washington DC",
+    "credit": "FILE FOOTAGE: The White House, 2026, Public domain"
+   },
+   "say": "A senior Pentagahn official stated the department looks forward to discussing its historic achievements in the next Congress."
+  },
+  {
+   "id": "05-versus",
+   "text": "Outlets note the Pentagon has not yet stated whether Pete Hegseth will voluntarily attend.",
+   "src": "CBS News",
+   "vis": {
+    "type": "versus",
+    "left": {
+     "label": "Committee",
+     "value": "Summoned to hearings"
+    },
+    "right": {
+     "label": "Pentagon",
+     "value": "Attendance unconfirmed",
+     "at": "Pentagon"
+    },
+    "bg": "clip-2.mp4",
+    "credit": "FILE FOOTAGE: The White House, 2026, Public domain"
+   },
+   "say": "Outlets note the Pentagahn has not yet stated whether Pete Hegseth will voluntarily attend."
+  },
+  {
+   "id": "06-outro",
+   "text": "What does effective congressional oversight change during an ongoing conflict? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "What does oversight change during conflict?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: U.S. Department of Defense, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Pete_Hegseth_Official_Portrait.jpg",
+   "title": "Pete Hegseth Official Portrait.jpg",
+   "q": "Pete Hegseth"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: U.S. Secretary of Defense, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Pete_Hegseth_2025_(cropped).jpg",
+   "title": "Pete Hegseth 2025 (cropped).jpg",
+   "q": "Pete Hegseth"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: The White House, 2026, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:President_Trump_Gaggles_with_Press_upon_Arrival_at_the_Capitol_Building,_Jun._24,_2026.webm",
+   "title": "President Trump Gaggles with Press upon Arrival at the Capitol Building, Jun. 24, 2026.webm",
+   "q": "US Capitol building Washington DC",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: The White House, 2026, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:President_Trump_Gaggles_with_Press_upon_Arrival_at_the_Capitol_Building,_Jun._24,_2026.webm",
+   "title": "President Trump Gaggles with Press upon Arrival at the Capitol Building, Jun. 24, 2026.webm",
+   "q": "US Capitol building Washington DC",
+   "seg": 1
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "FILE FOOTAGE: The White House, 2026, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:President_Trump_Gaggles_with_Press_upon_Arrival_at_the_Capitol_Building,_Jun._24,_2026.webm",
+   "title": "President Trump Gaggles with Press upon Arrival at the Capitol Building, Jun. 24, 2026.webm",
+   "q": "US Capitol building Washington DC",
+   "seg": 2
+  },
+  {
+   "file": "clip-3.mp4",
+   "credit": "FILE FOOTAGE: The White House, 2026, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:President_Trump_Gaggles_with_Press_upon_Departure_at_the_Capitol_Building,_Jun._24,_2026.webm",
+   "title": "President Trump Gaggles with Press upon Departure at the Capitol Building, Jun. 24, 2026.webm",
+   "q": "US Capitol building Washington DC",
+   "seg": 0
+  },
+  {
+   "file": "clip-4.mp4",
+   "credit": "FILE FOOTAGE: The White House, 2026, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:President_Trump_Gaggles_with_Press_upon_Departure_at_the_Capitol_Building,_Jun._24,_2026.webm",
+   "title": "President Trump Gaggles with Press upon Departure at the Capitol Building, Jun. 24, 2026.webm",
+   "q": "US Capitol building Washington DC",
+   "seg": 1
+  },
+  {
+   "file": "clip-5.mp4",
+   "credit": "FILE FOOTAGE: The White House, 2026, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:President_Trump_Gaggles_with_Press_upon_Departure_at_the_Capitol_Building,_Jun._24,_2026.webm",
+   "title": "President Trump Gaggles with Press upon Departure at the Capitol Building, Jun. 24, 2026.webm",
+   "q": "US Capitol building Washington DC",
+   "seg": 2
+  }
+ ],
+ "ms_voice": "en-US-BrianNeural",
+ "ms_rate": "+12%",
+ "ms_pitch": "+5Hz",
+ "ms_volume": "+8%",
+ "ms_punch": "soft"
+}
