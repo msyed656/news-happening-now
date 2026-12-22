@@ -1,0 +1,179 @@
+{
+ "id": "1308-short",
+ "flavor": "care",
+ "format": "short",
+ "style": "journalism",
+ "tone": "tragedy",
+ "comp": "studio",
+ "voice": "ms:en-US-BrianNeural",
+ "date": "Dec 22, 2026",
+ "region": "Iran",
+ "title": "Iran Vows Painful Revenge After Deadly Strikes #shorts",
+ "story": "Iranian security chief warns of \"painful revenge\" for \"hasty assassinations\" in Iraq and Tehran",
+ "sources": [
+  "cbsnews.com: https://www.cbsnews.com/news/iran-iraq-tehran-security-chief-painful-revenge-hasty-assassinations/",
+  "middleeastmonitor.com: https://www.middleeastmonitor.com/20261222-iran-threatens-painful-revenge-against-enemies-over-assassinations/",
+  "jpost.com: https://www.jpost.com/middle-east/iran-news/article-918960",
+  "dailysabah.com: https://www.dailysabah.com/world/mid-east/iran-vows-revenge-over-suspected-us-assassinations-in-iraq",
+  "news.cn: https://english.news.cn/20261222/0d52e508d4d84087a062ba1e2ba7cf51/c.html",
+  "tasnimnews.ir: https://www.tasnimnews.ir/en/news/2026/12/22/3778659/a-painful-revenge-awaits-enemies-of-iranian-nation-snsc-chief"
+ ],
+ "image_queries": [
+  "Tehran street view",
+  "Baghdad highway"
+ ],
+ "footage_queries": [
+  "Iraq highway",
+  "Tehran street",
+  "Iran Supreme National Security Council",
+  "Basra Baghdad highway",
+  "Dhi Qar governorate",
+  "Safadasht Tehran",
+  "Shalamcheh border crossing",
+  "Kataib Hezbollah",
+  "US Iran military conflict",
+  "Iraqi Prime Minister Ali al-Zaidi"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "Five Iranian nationals have been killed in sudden explosions across Iraq and Iran, sparking urgent threats of revenge.",
+   "src": "cbsnews.com; tasnimnews.ir",
+   "vis": {
+    "type": "headline",
+    "kicker": "DEADLY ATTACKS",
+    "big": "Five Iranians | Killed in Blasts",
+    "sub": "Iran threatens revenge",
+    "subAt": "revenge",
+    "photo": "img-0.jpg",
+    "see": "Tehran street view",
+    "credit": "File photo: Tameem.bustam, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "01-number",
+   "text": "On Monday, a vehicle on a highway in Iraq's Dhi Qar province was struck, killing four people including three Iranians and an Iraqi militia commander.",
+   "src": "middleeastmonitor.com",
+   "vis": {
+    "type": "number",
+    "title": "Iraq Vehicle Strike",
+    "items": [
+     {
+      "value": "4",
+      "label": "people killed in Iraq",
+      "at": "four"
+     }
+    ]
+   }
+  },
+  {
+   "id": "02-photo",
+   "text": "Just a day earlier, a car exploded west of Tehran, killing an Iranian technology specialist and his driver.",
+   "src": "jpost.com; news.cn",
+   "vis": {
+    "type": "photo",
+    "photo": "img-0.jpg",
+    "caption": "Tehran explosion site",
+    "see": "Safadasht Tehran",
+    "at": "Tehran",
+    "credit": "File photo: Tameem.bustam, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "03-quote",
+   "text": "Iran's Foreign Ministry stated that Tehran strongly condemns the attack by Americans on a vehicle on the Basra-Baghdad highway.",
+   "src": "tasnimnews.ir",
+   "vis": {
+    "type": "headline",
+    "big": "Iran's Foreign Ministry",
+    "sub": "",
+    "photo": "img-0.jpg",
+    "see": "Iran's Foreign Ministry",
+    "credit": "File photo: Tameem.bustam, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "04-quote",
+   "text": "Mohsen Rezaei, secretary of Iran's Supreme National Security Council, warned via X that a painful revenge awaits them.",
+   "src": "middleeastmonitor.com",
+   "vis": {
+    "type": "quote",
+    "quote": "A painful revenge awaits them",
+    "who": "Mohsen Rezaei, SNSC Secretary",
+    "at": "Rezaei"
+   },
+   "say": "Mohsen Reh-zah-ee, secretary of Iran's Supreme National Security Council, warned via X that a painful revenge awaits them."
+  },
+  {
+   "id": "05-headline",
+   "text": "While Iraqi Prime Minister Ali al-Zaidi ordered an investigation into the drone attack, the remains of the victims were transferred back to Iran.",
+   "src": "cbsnews.com; dailysabah.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "INVESTIGATION",
+    "big": "Remains Returned | To Iran",
+    "sub": "Iraq launches probe",
+    "subAt": "probe",
+    "photo": "img-0.jpg",
+    "see": "Shalamcheh border crossing",
+    "credit": "File photo: Tameem.bustam, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "06-outro",
+   "text": "How will these retaliatory threats shape the ongoing conflict in the region? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How does this change regional conflict?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Tameem.bustam, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Baghdad-Amman_Highway.jpg",
+   "title": "Baghdad-Amman Highway.jpg",
+   "q": "Baghdad highway"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: Glimpse of Tehran, 2023, CC BY 3.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Tehran_Morning_Drive_in_Nowrooz,_Seoul_Street,_Chamran_%26_Sadr_Highway.webm",
+   "title": "Tehran Morning Drive in Nowrooz, Seoul Street, Chamran & Sadr Highway.webm",
+   "q": "Tehran street",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: Glimpse of Tehran, 2023, CC BY 3.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Tehran_Morning_Drive_in_Nowrooz,_Seoul_Street,_Chamran_%26_Sadr_Highway.webm",
+   "title": "Tehran Morning Drive in Nowrooz, Seoul Street, Chamran & Sadr Highway.webm",
+   "q": "Tehran street",
+   "seg": 1
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "FILE FOOTAGE: Glimpse of Tehran, 2023, CC BY 3.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Tehran_Morning_Drive_in_Nowrooz,_Seoul_Street,_Chamran_%26_Sadr_Highway.webm",
+   "title": "Tehran Morning Drive in Nowrooz, Seoul Street, Chamran & Sadr Highway.webm",
+   "q": "Tehran street",
+   "seg": 2
+  }
+ ],
+ "ms_voice": "en-US-BrianNeural",
+ "ms_rate": "+12%",
+ "ms_pitch": "+5Hz",
+ "ms_volume": "+8%",
+ "ms_punch": "soft"
+}
