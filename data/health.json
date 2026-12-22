@@ -1,44 +1,6 @@
 {
  "checks": [
   {
-   "at": "2026-12-17T01:13:56.121Z",
-   "ok": false,
-   "problems": [
-    {
-     "what": "Hourly Short is late",
-     "detail": "last one uploaded 9.5 h ago: https://youtube.com/shorts/fUf792rDPwc"
-    },
-    {
-     "what": "4-hourly long-form is late",
-     "detail": "last one uploaded 8.4 h ago: https://youtube.com/shorts/MmNRIDlVgpE"
-    },
-    {
-     "what": "Run 49942983167 failed",
-     "detail": "YouTube login no longer works: the refresh token or client secret changed. Re-authorize and update the YT_* secrets.",
-     "fix": "human",
-     "log": "make\tMake the video\t2026-12-17T01:13:20.6127771Z if (!tok.access_token) throw new Error('YouTube auth failed: ' + (tok.error || 'no token'));\nmake\tMake the video\t2026-12-17T01:13:20.6138383Z Error: YouTube auth failed: invalid_grant\nmake\tMake the video\t2026-12-17T01:13:20.6568633Z UPLOAD FAILED: \nmake\tMake the video\t2026-12-17T01:13:20.6911652Z ##[error]Process completed with exit code 1."
-    },
-    {
-     "what": "Run 49938166821 failed",
-     "detail": "YouTube login no longer works: the refresh token or client secret changed. Re-authorize and update the YT_* secrets.",
-     "fix": "human",
-     "log": "make\tMake the video\t2026-12-17T00:38:32.2779307Z ERROR: [youtube] 4qV0XYl4k4g: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies\nmake\tMake the video\t2026-12-17T00:38:33.2145587Z ERROR: [youtube] xDX7FLe2e9o: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies\nmake\tMake the video\t2026-12-17T00:42:45.6142563Z if (!tok.access_token) throw new Error('YouTube auth failed: ' + (tok.error || 'no token'));\nmake\tMake the video\t2026-12-17T00:42:45.6143393Z Error: YouTube auth failed: invalid_grant\nmake\tMake the video\t2026-12-17T00:42:45.6585434Z UPLOAD FAILED: \nmake\tMake the video\t2026-12-17T00:42:45.6997444Z ##[error]Process completed with exit code 1."
-    },
-    {
-     "what": "Run 49933309603 failed",
-     "detail": "Azure voice failed: check AZURE_SPEECH_KEY / region, or the free monthly limit.",
-     "fix": "human",
-     "log": "make\tUNKNOWN STEP\t2026-12-17T00:11:26.1746005Z Error: pronunciation still wrong for: Guterres (add a respelling to kit/qa/news-terms.tsv); not uploaded\nmake\tUNKNOWN STEP\t2026-12-17T00:11:26.1796985Z UPLOAD FAILED: \nmake\tUNKNOWN STEP\t2026-12-17T00:11:26.2205807Z ##[error]Process completed with exit code 1.\nmake\tUNKNOWN STEP\t2026-12-17T00:11:27.1854627Z (node:4693) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.\nmake\tUNKNOWN STEP\t2026-12-17T00:11:29.5470811Z ^[[36;1mgit commit -qm \"story: $(cat .last-story 2>/dev/null || echo failed run)\"^[[0m\nmake\tUNKNOWN STEP\t2026-12-17T00:11:29.5471382Z ^[[36;1m# several runs can finish together: retry, and on a clash keep this run's records (never fails the run)^[[0m"
-    },
-    {
-     "what": "YouTube login check failed",
-     "detail": "invalid_grant: re-authorize the channel and update YT_REFRESH_TOKEN",
-     "fix": "human"
-    }
-   ],
-   "actions": []
-  },
-  {
    "at": "2026-12-17T01:23:20.945Z",
    "ok": false,
    "problems": [
@@ -7008,6 +6970,19 @@
   },
   {
    "at": "2026-12-22T11:15:35.257Z",
+   "ok": false,
+   "problems": [
+    {
+     "what": "Run 51018149679 failed",
+     "detail": "Azure voice failed: check AZURE_SPEECH_KEY / region, or the free monthly limit.",
+     "fix": "human",
+     "log": "make\tUNKNOWN STEP\t2026-12-22T09:45:44.1266679Z Error: pronunciation still wrong for: Urumqi (add a respelling to kit/qa/news-terms.tsv); not uploaded\nmake\tUNKNOWN STEP\t2026-12-22T09:45:44.1323147Z UPLOAD FAILED: \nmake\tUNKNOWN STEP\t2026-12-22T09:45:44.1711107Z ##[error]Process completed with exit code 1.\nmake\tUNKNOWN STEP\t2026-12-22T09:45:45.2975330Z (node:4936) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.\nmake\tUNKNOWN STEP\t2026-12-22T09:45:47.5041422Z ^[[36;1mgit commit -qm \"story: $(cat .last-story 2>/dev/null || echo failed run)\"^[[0m\nmake\tUNKNOWN STEP\t2026-12-22T09:45:47.5042156Z ^[[36;1m# several runs can finish together: retry, and on a clash keep this run's records (never fails the run)^[[0m"
+    }
+   ],
+   "actions": []
+  },
+  {
+   "at": "2026-12-22T11:17:22.826Z",
    "ok": false,
    "problems": [
     {
