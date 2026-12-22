@@ -1,42 +1,6 @@
 {
  "checks": [
   {
-   "at": "2026-12-16T17:16:08.816Z",
-   "ok": false,
-   "problems": [
-    {
-     "what": "Hourly Short is late",
-     "detail": "last one uploaded 1.6 h ago: https://youtube.com/shorts/fUf792rDPwc"
-    },
-    {
-     "what": "Run 49848327408 failed",
-     "detail": "YouTube login no longer works: the refresh token or client secret changed. Re-authorize and update the YT_* secrets.",
-     "fix": "human",
-     "log": "make\tMake the video\t2026-12-16T17:14:59.6359328Z if (!tok.access_token) throw new Error('YouTube auth failed: ' + (tok.error || 'no token'));\nmake\tMake the video\t2026-12-16T17:14:59.6361747Z Error: YouTube auth failed: invalid_grant\nmake\tMake the video\t2026-12-16T17:14:59.6738175Z UPLOAD FAILED: \nmake\tMake the video\t2026-12-16T17:14:59.7176029Z ##[error]Process completed with exit code 1."
-    },
-    {
-     "what": "Run 49835008442 failed",
-     "detail": "Azure voice failed: check AZURE_SPEECH_KEY / region, or the free monthly limit.",
-     "fix": "human",
-     "log": "make\tUNKNOWN STEP\t2026-12-16T16:13:09.5877047Z Error: pronunciation still wrong for: Zelenskyy (add a respelling to kit/qa/news-terms.tsv); not uploaded\nmake\tUNKNOWN STEP\t2026-12-16T16:13:09.5946837Z UPLOAD FAILED: \nmake\tUNKNOWN STEP\t2026-12-16T16:13:09.6337658Z ##[error]Process completed with exit code 1.\nmake\tUNKNOWN STEP\t2026-12-16T16:13:10.6246200Z (node:5615) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.\nmake\tUNKNOWN STEP\t2026-12-16T16:13:12.2482008Z ^[[36;1mgit commit -qm \"story: $(cat .last-story 2>/dev/null || echo failed run)\"^[[0m\nmake\tUNKNOWN STEP\t2026-12-16T16:13:12.2483113Z ^[[36;1m# several runs can finish together: retry, and on a clash keep this run's records (never fails the run)^[[0m"
-    },
-    {
-     "what": "Run 49821800197 failed",
-     "detail": "Network or Gemini rate-limit hiccup.",
-     "fix": "retry",
-     "log": "make\tUNKNOWN STEP\t2026-12-16T15:10:38.5045485Z Error: pronunciation still wrong for: Mwarogo, Karembo (add a respelling to kit/qa/news-terms.tsv); not uploaded\nmake\tUNKNOWN STEP\t2026-12-16T15:10:38.5102525Z UPLOAD FAILED: \nmake\tUNKNOWN STEP\t2026-12-16T15:10:38.5406300Z ##[error]Process completed with exit code 1.\nmake\tUNKNOWN STEP\t2026-12-16T15:10:39.2060255Z (node:5448) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.\nmake\tUNKNOWN STEP\t2026-12-16T15:10:40.1631225Z ^[[36;1mgit commit -qm \"story: $(cat .last-story 2>/dev/null || echo failed run)\"^[[0m\nmake\tUNKNOWN STEP\t2026-12-16T15:10:40.1631591Z ^[[36;1m# several runs can finish together: retry, and on a clash keep this run's records (never fails the run)^[[0m"
-    },
-    {
-     "what": "YouTube login check failed",
-     "detail": "invalid_grant: re-authorize the channel and update YT_REFRESH_TOKEN",
-     "fix": "human"
-    }
-   ],
-   "actions": [
-    "restarted the hourly Short chain"
-   ]
-  },
-  {
    "at": "2026-12-16T17:42:35.145Z",
    "ok": false,
    "problems": [
@@ -7866,6 +7830,19 @@
   },
   {
    "at": "2026-12-22T03:13:21.911Z",
+   "ok": false,
+   "problems": [
+    {
+     "what": "Run 50936738144 failed",
+     "detail": "No story passed the fact check this hour (fewer than 2 independent outlets). Nothing was published, on purpose.",
+     "fix": "retry",
+     "log": "make\tUNKNOWN STEP\t2026-12-22T01:08:35.1099909Z (node:3597) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.\nmake\tUNKNOWN STEP\t2026-12-22T01:10:00.1077384Z if (!cands.length && !process.env.BRIEF) throw new Error('no new trending world story found');\nmake\tUNKNOWN STEP\t2026-12-22T01:10:00.1078470Z Error: no new trending world story found\nmake\tUNKNOWN STEP\t2026-12-22T01:10:00.1125811Z ##[error]Process completed with exit code 1.\nmake\tUNKNOWN STEP\t2026-12-22T01:10:00.4639291Z ^[[36;1mgit commit -qm \"story: $(cat .last-story 2>/dev/null || echo failed run)\"^[[0m\nmake\tUNKNOWN STEP\t2026-12-22T01:10:00.4639741Z ^[[36;1m# several runs can finish together: retry, and on a clash keep this run's records (never fails the run)^[[0m"
+    }
+   ],
+   "actions": []
+  },
+  {
+   "at": "2026-12-22T03:26:19.553Z",
    "ok": false,
    "problems": [
     {
