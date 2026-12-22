@@ -1,0 +1,240 @@
+{
+ "id": "1618-short",
+ "flavor": "care",
+ "format": "short",
+ "style": "journalism",
+ "tone": "tragedy",
+ "comp": "studio",
+ "voice": "ms:en-US-BrianNeural",
+ "date": "Dec 22, 2026",
+ "region": "South Sudan",
+ "title": "South Sudan Faces Imminent Famine Warning #shorts",
+ "story": "Famine to hit several areas of South Sudan imminently, experts warn",
+ "sources": [
+  "tengrinews.kz: https://en.tengrinews.kz/emergencies/famine-to-hit-parts-of-south-sudan-imminently-experts-warn-275590/",
+  "apnews.com: https://apnews.com/article/south-sudan-fighting-famine-warning-f1fe7afaa431e48d3a02a01123fea88b%C2%A0",
+  "un.org: https://news.un.org/en/story/2026/12/1169040",
+  "cnbcafrica.com: https://www.cnbcafrica.com/2026/un-food-agency-chief-pledges-action-to-stop-famine-reaching-parts-of-south-sudan/",
+  "sej.org: https://www.sej.org/headlines/parts-south-sudan-face-imminent-threat-famine-peace-deal-falters",
+  "unicef.org.au: https://www.unicef.org.au/media-release/unicef-and-un-agencies-warn-famine-is-projected-in-three-areas-of-south-sudan"
+ ],
+ "image_queries": [
+  "South Sudan landscape",
+  "Juba South Sudan"
+ ],
+ "footage_queries": [
+  "South Sudan refugee camp",
+  "South Sudan village",
+  "South Sudan people",
+  "Juba market",
+  "United Nations South Sudan",
+  "World Food Programme aid",
+  "South Sudan children",
+  "Jonglei State",
+  "Nyirol South Sudan",
+  "Akobo South Sudan"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "Experts warn that famine is expected to strike parts of South Sudan imminently by the end of March.",
+   "src": "tengrinews.kz; apnews.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "IMMINENT FAMINE",
+    "big": "Famine Expected | In South Sudan",
+    "sub": "Panel warns of crisis",
+    "subAt": "imminently",
+    "photo": "img-0.jpg",
+    "see": "South Sudan landscape",
+    "credit": "File photo: ERCC - Emergency Response Coordination Centre, Public domain"
+   }
+  },
+  {
+   "id": "01-number",
+   "text": "7.3 million people are projected to face severe hunger between December and March, reports say.",
+   "src": "tengrinews.kz; apnews.com",
+   "vis": {
+    "type": "number",
+    "title": "Severe Hunger",
+    "items": [
+     {
+      "value": "7.3M",
+      "label": "people facing severe hunger",
+      "at": "7.3"
+     }
+    ]
+   }
+  },
+  {
+   "id": "02-photo",
+   "text": "Officials say 2.2 million children are or will become acutely malnourished.",
+   "src": "apnews.com; un.org",
+   "vis": {
+    "type": "photo",
+    "photo": "img-0.jpg",
+    "see": "South Sudan children",
+    "caption": "Millions of children malnourished",
+    "at": "children",
+    "credit": "File photo: ERCC - Emergency Response Coordination Centre, Public domain"
+   }
+  },
+  {
+   "id": "03-headline",
+   "text": "AP reports that 465,000 people have been displaced and over 1,000 killed by fighting since January.",
+   "src": "apnews.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "DISPLACEMENT",
+    "big": "465,000 Displaced | By Fighting",
+    "sub": "Over 1,000 killed",
+    "subAt": "displaced",
+    "photo": "img-0.jpg",
+    "see": "South Sudan refugee camp",
+    "credit": "File photo: ERCC - Emergency Response Coordination Centre, Public domain"
+   }
+  },
+  {
+   "id": "04-quote",
+   "text": "UNICEF Executive Director Catherine Russell said that parents are watching children grow weaker and urged that nutrition services be funded now.",
+   "src": "un.org",
+   "vis": {
+    "type": "quote",
+    "quote": "We can still prevent famine, but only if nutrition services are funded now",
+    "who": "Catherine Russell, UNICEF",
+    "at": "urged"
+   }
+  },
+  {
+   "id": "05-headline",
+   "text": "If declared, this would be South Sudan's third famine since gaining independence in 2011.",
+   "src": "apnews.com; tengrinews.kz",
+   "vis": {
+    "type": "headline",
+    "kicker": "THIRD FAMINE",
+    "big": "Third Famine | Since 2011",
+    "sub": "Crisis deepens",
+    "subAt": "independence",
+    "photo": "img-0.jpg",
+    "see": "Juba South Sudan",
+    "credit": "File photo: ERCC - Emergency Response Coordination Centre, Public domain"
+   }
+  },
+  {
+   "id": "06-outro",
+   "text": "How can international donors prevent this preventable famine before the rains block access roads? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How can donors prevent this preventable famine?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: ERCC - Emergency Response Coordination Centre, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:ECHO_South_Sudan_Editable_A4_Landscape.png",
+   "title": "ECHO South Sudan Editable A4 Landscape.png",
+   "q": "South Sudan landscape"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: VOA Africa, 2022, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:My_Life_as_a_Refugee-_VOA_South_Sudan_Editor.webm",
+   "title": "My Life as a Refugee- VOA South Sudan Editor.webm",
+   "q": "South Sudan refugee camp",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: VOA Africa, 2022, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:My_Life_as_a_Refugee-_VOA_South_Sudan_Editor.webm",
+   "title": "My Life as a Refugee- VOA South Sudan Editor.webm",
+   "q": "South Sudan refugee camp",
+   "seg": 1
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "FILE FOOTAGE: VOA Africa, 2022, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:My_Life_as_a_Refugee-_VOA_South_Sudan_Editor.webm",
+   "title": "My Life as a Refugee- VOA South Sudan Editor.webm",
+   "q": "South Sudan refugee camp",
+   "seg": 2
+  },
+  {
+   "file": "clip-3.mp4",
+   "credit": "FILE FOOTAGE: VOA Africa, 2016, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Salva_Kiir_Delivers_Apology_to_South_Sudanese_People.webm",
+   "title": "Salva Kiir Delivers Apology to South Sudanese People.webm",
+   "q": "South Sudan people",
+   "seg": 0
+  },
+  {
+   "file": "clip-4.mp4",
+   "credit": "FILE FOOTAGE: VOA Africa, 2016, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Salva_Kiir_Delivers_Apology_to_South_Sudanese_People.webm",
+   "title": "Salva Kiir Delivers Apology to South Sudanese People.webm",
+   "q": "South Sudan people",
+   "seg": 1
+  },
+  {
+   "file": "clip-5.mp4",
+   "credit": "FILE FOOTAGE: VOA Africa, 2016, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Salva_Kiir_Delivers_Apology_to_South_Sudanese_People.webm",
+   "title": "Salva Kiir Delivers Apology to South Sudanese People.webm",
+   "q": "South Sudan people",
+   "seg": 2
+  },
+  {
+   "file": "clip-6.mp4",
+   "credit": "FILE FOOTAGE: Doctors Without Borders / MSF-USA, 2013, CC BY 3.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Jawaher,_A_Refugee%27s_Story_in_Maban,_South_Sudan.webm",
+   "title": "Jawaher, A Refugee's Story in Maban, South Sudan.webm",
+   "q": "South Sudan children",
+   "seg": 0
+  },
+  {
+   "file": "clip-7.mp4",
+   "credit": "FILE FOOTAGE: Doctors Without Borders / MSF-USA, 2013, CC BY 3.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Jawaher,_A_Refugee%27s_Story_in_Maban,_South_Sudan.webm",
+   "title": "Jawaher, A Refugee's Story in Maban, South Sudan.webm",
+   "q": "South Sudan children",
+   "seg": 1
+  },
+  {
+   "file": "clip-8.mp4",
+   "credit": "FILE FOOTAGE: Doctors Without Borders / MSF-USA, 2013, CC BY 3.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Jawaher,_A_Refugee%27s_Story_in_Maban,_South_Sudan.webm",
+   "title": "Jawaher, A Refugee's Story in Maban, South Sudan.webm",
+   "q": "South Sudan children",
+   "seg": 2
+  }
+ ],
+ "ms_voice": "en-US-BrianNeural",
+ "ms_rate": "+12%",
+ "ms_pitch": "+5Hz",
+ "ms_volume": "+8%",
+ "ms_punch": "soft"
+}
