@@ -1,25 +1,6 @@
 {
  "checks": [
   {
-   "at": "2026-12-16T13:44:34.591Z",
-   "ok": false,
-   "problems": [
-    {
-     "what": "Run 49798221498 failed",
-     "detail": "The script did not pass the format gate.",
-     "fix": "retry",
-     "log": "make\tMake the video\t2026-12-16T13:08:17.3748692Z if (long ? spoken < 1100 : spoken < 80 || spoken > 160) throw new Error(`bad length ${spoken} words`);\nmake\tMake the video\t2026-12-16T13:08:17.3749750Z Error: bad length 188 words\nmake\tMake the video\t2026-12-16T13:08:17.3845811Z ##[error]Process completed with exit code 1."
-    },
-    {
-     "what": "Run 49782162947 failed",
-     "detail": "Azure voice failed: check AZURE_SPEECH_KEY / region, or the free monthly limit.",
-     "fix": "human",
-     "log": "make\tUNKNOWN STEP\t2026-12-16T11:42:40.7093233Z Error: pronunciation still wrong for: Gramercy (add a respelling to kit/qa/news-terms.tsv); not uploaded\nmake\tUNKNOWN STEP\t2026-12-16T11:42:40.7131405Z UPLOAD FAILED: \nmake\tUNKNOWN STEP\t2026-12-16T11:42:40.7532503Z ##[error]Process completed with exit code 1.\nmake\tUNKNOWN STEP\t2026-12-16T11:42:41.5740332Z (node:4714) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.\nmake\tUNKNOWN STEP\t2026-12-16T11:42:43.1129428Z ^[[36;1mgit commit -qm \"story: $(cat .last-story 2>/dev/null || echo failed run)\"^[[0m\nmake\tUNKNOWN STEP\t2026-12-16T11:42:43.1129865Z ^[[36;1m# several runs can finish together: retry, and on a clash keep this run's records (never fails the run)^[[0m"
-    }
-   ],
-   "actions": []
-  },
-  {
    "at": "2026-12-16T14:09:25.094Z",
    "ok": false,
    "problems": [
@@ -7938,6 +7919,37 @@
     }
    ],
    "actions": []
+  },
+  {
+   "at": "2026-12-22T00:05:36.513Z",
+   "ok": false,
+   "problems": [
+    {
+     "what": "Hourly Short is late",
+     "detail": "last one uploaded 1.8 h ago: https://youtube.com/shorts/szogDAfEtVo"
+    },
+    {
+     "what": "Run 50921531434 failed",
+     "detail": "Render crashed (browser/memory).",
+     "fix": "retry",
+     "log": "make\tMake the video\t2026-12-21T23:42:44.6349780Z if (spec.pronunciation_hold?.length) throw new Error(`pronunciation still wrong for: ${spec.pronunciation_hold.join(', ')} (add a respelling to kit/qa/news-terms.tsv); not uploaded`);\nmake\tMake the video\t2026-12-21T23:42:44.6351466Z Error: pronunciation still wrong for: Gendron (add a respelling to kit/qa/news-terms.tsv); not uploaded\nmake\tMake the video\t2026-12-21T23:42:44.6416732Z UPLOAD FAILED: \nmake\tMake the video\t2026-12-21T23:42:44.6854003Z ##[error]Process completed with exit code 1."
+    },
+    {
+     "what": "Run 50916207829 failed",
+     "detail": "The script did not pass the format gate.",
+     "fix": "retry",
+     "log": "make\tMake the video\t2026-12-21T23:08:38.1708701Z if (long ? spoken < 1100 : spoken < 80 || spoken > 160) throw new Error(`bad length ${spoken} words`);\nmake\tMake the video\t2026-12-21T23:08:38.1710812Z Error: bad length 164 words\nmake\tMake the video\t2026-12-21T23:08:38.1805159Z ##[error]Process completed with exit code 1."
+    },
+    {
+     "what": "Run 50910611997 failed",
+     "detail": "Azure voice failed: check AZURE_SPEECH_KEY / region, or the free monthly limit.",
+     "fix": "human",
+     "log": "make\tUNKNOWN STEP\t2026-12-21T22:44:17.3140902Z Error: pronunciation still wrong for: Yair (add a respelling to kit/qa/news-terms.tsv); not uploaded\nmake\tUNKNOWN STEP\t2026-12-21T22:44:17.3209831Z UPLOAD FAILED: \nmake\tUNKNOWN STEP\t2026-12-21T22:44:17.3628729Z ##[error]Process completed with exit code 1.\nmake\tUNKNOWN STEP\t2026-12-21T22:44:18.6823929Z (node:5601) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.\nmake\tUNKNOWN STEP\t2026-12-21T22:44:20.8596837Z ^[[36;1mgit commit -qm \"story: $(cat .last-story 2>/dev/null || echo failed run)\"^[[0m\nmake\tUNKNOWN STEP\t2026-12-21T22:44:20.8597586Z ^[[36;1m# several runs can finish together: retry, and on a clash keep this run's records (never fails the run)^[[0m"
+    }
+   ],
+   "actions": [
+    "restarted the hourly Short chain"
+   ]
   }
  ],
  "status": "Hourly Short is late; Run 50921531434 failed; Run 50916207829 failed; Run 50910611997 failed"
