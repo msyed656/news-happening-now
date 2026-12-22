@@ -1,0 +1,152 @@
+{
+ "id": "1108-short",
+ "flavor": "mystery",
+ "format": "short",
+ "style": "editorial",
+ "tone": "conflict",
+ "comp": "studio",
+ "voice": "af_heart",
+ "date": "Dec 22, 2026",
+ "region": "Nigeria",
+ "title": "Nigeria Shuts Border Crossings Over Niger Refugee Influx #shorts",
+ "story": "Nigeria shuts some Niger border crossings over refugee influx",
+ "sources": [
+  "hindustantimes.com: https://www.hindustantimes.com/world-news/nigeria-closes-border-crossings-with-niger-following-influx-of-arab-nomads-101797926951356.html",
+  "turkiyetoday.com: https://www.turkiyetoday.com/world/nigeria-shuts-some-niger-border-crossings-as-migrants-top-20000-3235034",
+  "graphic.com.gh: https://www.graphic.com.gh/international/international-news/nigeria-shuts-border-crossings-after-influx-of-arabs-expelled-from-niger.html",
+  "galaxytvonline.com: https://www.galaxytvonline.com/news/local-news/tinubu-orders-border-restrictions-over-20-000-niger-migrants",
+  "infonews.ca: https://infonews.ca/news/8016020/nigeria-closes-border-crossings-with-niger-after-an-influx-of-arab-nomads/",
+  "allafrica.com: https://allafrica.com/stories/202612220117.html"
+ ],
+ "image_queries": [
+  "Nigeria Niger border",
+  "Lake Chad region"
+ ],
+ "footage_queries": [
+  "Nigeria border security",
+  "Niger border crossing",
+  "Lake Chad basin",
+  "Borno state Nigeria",
+  "Yobe state Nigeria",
+  "President Bola Tinubu",
+  "Nigerian Immigration Service",
+  "Refugees moving across border",
+  "Africa border patrol",
+  "ECOWAS summit map"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "Over 20,000 migrants from Niger have crossed into northeastern Nigeria, prompting immediate border closures by authorities.",
+   "src": "hindustantimes.com; allafrica.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "MASS INFLUX",
+    "big": "Over 20,000 | Migrants Arrive",
+    "sub": "Borno and Yobe states",
+    "subAt": "arrived",
+    "photo": "img-0.jpg",
+    "see": "Lake Chad region",
+    "credit": "File photo: lattons @ Mapillary.com, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "01-number",
+   "text": "President Bola Tinubu ordered selected border crossings shut after Niger told the Mahamid Arab minority to leave by the end of December.",
+   "src": "graphic.com.gh; turkiyetoday.com",
+   "vis": {
+    "type": "number",
+    "title": "Migrants Recorded",
+    "items": [
+     {
+      "value": "20,000",
+      "label": "total profiled in Borno and Yobe"
+     },
+     {
+      "value": "13,000",
+      "label": "Mahamid Arabs in Yobe state",
+      "at": "minority"
+     }
+    ]
+   }
+  },
+  {
+   "id": "02-quote",
+   "text": "Interior Minister Olubunmi Tunji-Ojo says security intelligence indicates criminal and terrorist elements in the Lake Chad axis are trying to exploit this movement.",
+   "src": "galaxytvonline.com; infonews.ca",
+   "vis": {
+    "type": "quote",
+    "quote": "Security intelligence indicates that criminal and terrorist elements in the Lake Chad axis are attempting to exploit this movement.",
+    "who": "Olubunmi Tunji-Ojo, Interior Minister",
+    "at": "says"
+   }
+  },
+  {
+   "id": "03-headline",
+   "text": "Information Minister Mohammed Idris clarifies that this directive is not a total closure of all borders, but targets specific routes tied to migrant movement.",
+   "src": "graphic.com.gh; allafrica.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "BORDER POLICY",
+    "big": "Targeted Closures | Not Total Ban",
+    "sub": "Selected routes only",
+    "subAt": "routes",
+    "photo": "img-0.jpg",
+    "see": "Nigeria border security",
+    "credit": "File photo: lattons @ Mapillary.com, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "04-versus",
+   "text": "While over 20,000 migrants are being held in secured centers, exact details on whether individual migrants maintain links to terrorist networks remain unconfirmed.",
+   "src": "infonews.ca; turkiyetoday.com",
+   "vis": {
+    "type": "versus",
+    "left": {
+     "label": "Government",
+     "value": "Exploited by terrorists",
+     "at": "terrorist"
+    },
+    "right": {
+     "label": "Community",
+     "value": "Deny allegations"
+    }
+   }
+  },
+  {
+   "id": "05-list",
+   "text": "Nigeria has deployed a multi-agency security task force and is holding diplomatic talks with Niger and Chad to reach a final resolution. What do you think? Tell us in the comments. Follow for news every hour.",
+   "src": "hindustantimes.com; graphic.com.gh",
+   "vis": {
+    "type": "outro",
+    "title": "Active Measures",
+    "items": [
+     {
+      "label": "Security task force deployed",
+      "at": "task"
+     },
+     {
+      "label": "Diplomatic talks underway",
+      "at": "talks"
+     },
+     {
+      "label": "Secured holding centers"
+     }
+    ],
+    "q": "What do you think?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: lattons @ Mapillary.com, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Niger_Nigeria_border_in_Birni-N%E2%80%99Konni.jpg",
+   "title": "Niger Nigeria border in Birni-N’Konni.jpg",
+   "q": "Nigeria Niger border"
+  }
+ ],
+ "clips": [],
+ "speed": 1.03
+}
