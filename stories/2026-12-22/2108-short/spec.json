@@ -1,0 +1,218 @@
+{
+ "id": "2108-short",
+ "flavor": "news",
+ "format": "short",
+ "style": "journalism",
+ "tone": "conflict",
+ "comp": "studio",
+ "voice": "ms:en-US-BrianNeural",
+ "date": "Dec 22, 2026",
+ "region": "Cuba",
+ "title": "US Military Ramps Up Activity Near Cuba As Tensions Escalate #shorts",
+ "story": "U.S. ramps up military activity near Cuba as tensions with Havana escalate",
+ "sources": [
+  "cbsnews.com: https://www.cbsnews.com/news/united-states-cuba-military-activity-havana/",
+  "wusa9.com: https://www.wusa9.com/article/news/nation-world/us-military-exercises-in-caribbean-sea-cuba/507-54b205f4-df5a-429b-bc7c-78675d50bd21",
+  "inquirer.com: https://www.inquirer.com/news/nation-world/us-military-plan-strike-cuba-raid-castro-drones-troops-guantanamo-20261222.html",
+  "cnn.com: https://edition.cnn.com/2026/12/17/politics/cuba-military-planning-potential-us-operation",
+  "azernews.az: https://www.azernews.az/region/269716.html",
+  "ctvnews.ca: https://www.ctvnews.ca/world/article/us-military-holds-drills-near-guantanamo-bay-in-cuba-as-tension-rises/"
+ ],
+ "image_queries": [
+  "Guantanamo Bay Naval Station",
+  "Havana skyline"
+ ],
+ "footage_queries": [
+  "Guantanamo Bay naval base",
+  "Caribbean Sea",
+  "US Navy amphibious ship",
+  "US Marines training",
+  "Havana Cuba street",
+  "US Southern Command",
+  "White House Washington",
+  "Pentagon building",
+  "Mexico City skyline",
+  "US Navy fleet"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "The U.S. military is running active training exercises in the Caribbean Sea near Cuba and Guantanamo Bay.",
+   "src": "Associated Press",
+   "vis": {
+    "type": "headline",
+    "kicker": "MILITARY BUILDUP",
+    "big": "U.S. Forces Near | Cuba Exercises",
+    "sub": "Training in the Caribbean Sea",
+    "subAt": "Caribbean",
+    "photo": "clip-7.mp4",
+    "see": "Guantanamo Bay Naval Station",
+    "credit": "Footage: Naval Air Station Oceana, 2026, Public domain (US government, DVIDS)"
+   }
+  },
+  {
+   "id": "01-number",
+   "text": "Current and former officials stated that high-level planning for possible action against Cuba is underway, with hundreds of troops heading to the region.",
+   "src": "CNN",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-0.mp4",
+    "caption": "Troops and Planning",
+    "credit": "FILE FOOTAGE: 24th Marine Expeditionary Unit, 2026, Public domain (US government, DVIDS)"
+   }
+  },
+  {
+   "id": "02-quote",
+   "text": "U.S. Southern Command stated that the training aims to strengthen the ability of U.S. forces to operate.",
+   "src": "Associated Press",
+   "vis": {
+    "type": "quote",
+    "quote": "strengthen the ability of U.S. forces to operate",
+    "who": "SOUTHCOM Spokesperson",
+    "at": "strengthen",
+    "bg": "clip-3.mp4",
+    "credit": "FILE FOOTAGE: TeleSUR English, 2026, Public domain"
+   }
+  },
+  {
+   "id": "03-quote",
+   "text": "Cuban President Miguel Díaz-Canel warned that anyone who attacked Cuba would encounter \"hell on Earth\".",
+   "src": "CBS News",
+   "vis": {
+    "type": "quote",
+    "quote": "hell on Earth",
+    "who": "Miguel Díaz-Canel, Cuban President",
+    "at": "hell",
+    "bg": "clip-4.mp4",
+    "credit": "FILE FOOTAGE: U.S. Coast Guard Headquarters, 2026, Public domain (US government, DVIDS)"
+   }
+  },
+  {
+   "id": "04-photo",
+   "text": "Mexican President Claudia Sheinbaum also publicly warned against foreign military action in the region.",
+   "src": "CBS News",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-2.mp4",
+    "caption": "Claudia Sheinbaum warns against action",
+    "at": "warned",
+    "see": "Claudia Sheinbaum",
+    "credit": "FILE FOOTAGE: TeleSUR English, 2026, Public domain"
+   }
+  },
+  {
+   "id": "05-headline",
+   "text": "The Philadelphia Inquirer noted that sweeping U.S. energy restrictions have already severely worsened Cuba's economic crisis.",
+   "src": "The Philadelphia Inquirer",
+   "vis": {
+    "type": "headline",
+    "kicker": "ECONOMIC CRISIS",
+    "big": "Energy Sanctions | Choke Off Oil",
+    "sub": "Severe humanitarian impact",
+    "subAt": "sanctions",
+    "photo": "clip-1.mp4",
+    "see": "Havana Cuba",
+    "credit": "FILE FOOTAGE: TeleSUR English, 2026, Public domain"
+   },
+   "say": "The Philadelphia Inkwire noted that sweeping U.S. energy restrictions have already severely worsened Cuba's economic crisis."
+  },
+  {
+   "id": "06-outro",
+   "text": "How can diplomacy de-escalate rising tensions in the Caribbean? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How can diplomacy de-escalate rising tensions?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: 24th Marine Expeditionary Unit, 2026, Public domain (US government, DVIDS)",
+   "old": true,
+   "rel": true,
+   "page": "https://www.dvidshub.net/video/1009389/lcf-24-long-range-fast-roping-drills",
+   "title": "LCF-24:  Long Range Fast-roping Drills",
+   "q": "Guantanamo Bay Naval Station",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: TeleSUR English, 2026, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Cuba_on_Washington-Havana_tensions.webm",
+   "title": "Cuba on Washington-Havana tensions.webm",
+   "q": "Havana Cuba",
+   "seg": 0
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "FILE FOOTAGE: TeleSUR English, 2026, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Cuba_on_Washington-Havana_tensions.webm",
+   "title": "Cuba on Washington-Havana tensions.webm",
+   "q": "Havana Cuba",
+   "seg": 1
+  },
+  {
+   "file": "clip-3.mp4",
+   "credit": "FILE FOOTAGE: TeleSUR English, 2026, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Cuba_on_Washington-Havana_tensions.webm",
+   "title": "Cuba on Washington-Havana tensions.webm",
+   "q": "Havana Cuba",
+   "seg": 2
+  },
+  {
+   "file": "clip-4.mp4",
+   "credit": "FILE FOOTAGE: U.S. Coast Guard Headquarters, 2026, Public domain (US government, DVIDS)",
+   "old": true,
+   "rel": true,
+   "page": "https://www.dvidshub.net/video/1025259/motor-vessel-grace-interdiction",
+   "title": "Motor Vessel Grace Interdiction",
+   "q": "Caribbean Sea",
+   "seg": 0
+  },
+  {
+   "file": "clip-5.mp4",
+   "credit": "FILE FOOTAGE: 26th Marine Expeditionary Unit, 2026, Public domain (US government, DVIDS)",
+   "old": true,
+   "rel": true,
+   "page": "https://www.dvidshub.net/video/998648/2nd-aa-bn-acvs-conclude-tcat-261-with-ship-shore-movement",
+   "title": "2nd AA Bn ACVs conclude TCAT 26.1 with ship-to-shore movement",
+   "q": "US Navy amphibious ship",
+   "seg": 0
+  },
+  {
+   "file": "clip-6.mp4",
+   "credit": "FILE FOOTAGE: G. Edward Johnson, 2025, CC BY 4.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:2025-12-17_White_House_ballroom_construction_Washington_DC_11-23-28_1.webm",
+   "title": "2025-12-17 White House ballroom construction Washington DC 11-23-28 1.webm",
+   "q": "White House Washington",
+   "seg": 0
+  },
+  {
+   "file": "clip-7.mp4",
+   "credit": "Footage: Naval Air Station Oceana, 2026, Public domain (US government, DVIDS)",
+   "old": false,
+   "rel": true,
+   "page": "https://www.dvidshub.net/video/1031827/flight-operations-nas-oceana",
+   "title": "Flight Operations at NAS Oceana",
+   "q": "US Navy fleet",
+   "seg": 0
+  }
+ ],
+ "ms_voice": "en-US-BrianNeural",
+ "ms_rate": "+12%",
+ "ms_pitch": "+5Hz",
+ "ms_volume": "+8%",
+ "ms_punch": "soft"
+}
