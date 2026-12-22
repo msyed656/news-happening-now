@@ -1,40 +1,6 @@
 {
  "checks": [
   {
-   "at": "2026-12-16T18:14:26.283Z",
-   "ok": false,
-   "problems": [
-    {
-     "what": "Hourly Short is late",
-     "detail": "last one uploaded 2.5 h ago: https://youtube.com/shorts/fUf792rDPwc"
-    },
-    {
-     "what": "Run 49861361372 failed",
-     "detail": "YouTube login no longer works: the refresh token or client secret changed. Re-authorize and update the YT_* secrets.",
-     "fix": "human",
-     "log": "make\tMake the video\t2026-12-16T18:13:26.4784777Z if (!tok.access_token) throw new Error('YouTube auth failed: ' + (tok.error || 'no token'));\nmake\tMake the video\t2026-12-16T18:13:26.4786821Z Error: YouTube auth failed: invalid_grant\nmake\tMake the video\t2026-12-16T18:13:26.5175796Z UPLOAD FAILED: \nmake\tMake the video\t2026-12-16T18:13:26.5576168Z ##[error]Process completed with exit code 1."
-    },
-    {
-     "what": "Run 49854840644 failed",
-     "detail": "YouTube login no longer works: the refresh token or client secret changed. Re-authorize and update the YT_* secrets.",
-     "fix": "human",
-     "log": "make\tMake the video\t2026-12-16T17:41:47.8744234Z if (!tok.access_token) throw new Error('YouTube auth failed: ' + (tok.error || 'no token'));\nmake\tMake the video\t2026-12-16T17:41:47.8747071Z Error: YouTube auth failed: invalid_grant\nmake\tMake the video\t2026-12-16T17:41:47.9262691Z UPLOAD FAILED: \nmake\tMake the video\t2026-12-16T17:41:47.9603285Z ##[error]Process completed with exit code 1."
-    },
-    {
-     "what": "Run 49848327408 failed",
-     "detail": "YouTube login no longer works: the refresh token or client secret changed. Re-authorize and update the YT_* secrets.",
-     "fix": "human",
-     "log": "make\tMake the video\t2026-12-16T17:14:59.6359328Z if (!tok.access_token) throw new Error('YouTube auth failed: ' + (tok.error || 'no token'));\nmake\tMake the video\t2026-12-16T17:14:59.6361747Z Error: YouTube auth failed: invalid_grant\nmake\tMake the video\t2026-12-16T17:14:59.6738175Z UPLOAD FAILED: \nmake\tMake the video\t2026-12-16T17:14:59.7176029Z ##[error]Process completed with exit code 1."
-    },
-    {
-     "what": "YouTube login check failed",
-     "detail": "invalid_grant: re-authorize the channel and update YT_REFRESH_TOKEN",
-     "fix": "human"
-    }
-   ],
-   "actions": []
-  },
-  {
    "at": "2026-12-16T18:43:42.062Z",
    "ok": false,
    "problems": [
@@ -7764,6 +7730,12 @@
   },
   {
    "at": "2026-12-22T04:18:28.833Z",
+   "ok": true,
+   "problems": [],
+   "actions": []
+  },
+  {
+   "at": "2026-12-22T04:42:39.767Z",
    "ok": true,
    "problems": [],
    "actions": []
