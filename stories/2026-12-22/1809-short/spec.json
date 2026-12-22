@@ -1,0 +1,224 @@
+{
+ "id": "1809-short",
+ "flavor": "news",
+ "format": "short",
+ "style": "journalism",
+ "tone": "tragedy",
+ "comp": "studio",
+ "voice": "af_heart",
+ "date": "Dec 22, 2026",
+ "region": "Iraq",
+ "title": "Iran Vows Response After Drone Strike Kills Four In Iraq #shorts",
+ "story": "Iran says attack that killed Iranians in Iraq will not go unanswered",
+ "sources": [
+  "iranintl.com: https://www.iranintl.com/en/liveblog/x",
+  "middleeasteye.net: https://www.middleeasteye.net/live-blog/live-blog-update/iran-says-attack-killed-iranians-iraq-will-not-go-unanswered",
+  "aa.com.tr: https://aa.com.tr/en/middle-east/iran-vows-decisive-response-to-deadly-attack-on-its-nationals-in-iraq/4167668",
+  "israel.com: https://www.israel.com/news/iran-vows-response-after-strike-in-iraq-kills-three-iranians-and-militia-command",
+  "timesofisrael.com: https://www.timesofisrael.com/liveblog_entry/iran-warns-attack-on-its-nationals-and-interests-in-iraq-will-not-go-unanswered/",
+  "wanaen.com: https://wanaen.com/terrorist-attack-on-iranian-nationals-in-iraq-will-not-go-unanswered/"
+ ],
+ "image_queries": [
+  "Dhi Qar province Iraq",
+  "Baghdad Basra highway"
+ ],
+ "footage_queries": [
+  "Iraq highway",
+  "Dhi Qar province",
+  "Basra highway",
+  "Baghdad highway",
+  "Iraq drone strike",
+  "IRGC emblem",
+  "Kataib Hezbollah flag",
+  "Iraqi flag",
+  "Iran flag",
+  "Iraq map"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "A drone strike on a highway in southern Iraq left four people dead.",
+   "src": "middleeasteye.net",
+   "vis": {
+    "type": "headline",
+    "kicker": "DEADLY STRIKE",
+    "big": "Drone Strike | Kills Four",
+    "sub": "Southern Iraq attack",
+    "subAt": "strike",
+    "photo": "img-1.jpg",
+    "see": "Dhi Qar province",
+    "credit": "File photo: B.J. Weiner, U.S. Army, Public domain"
+   }
+  },
+  {
+   "id": "01-number",
+   "text": "WANA reported the dead include Iranian nationals and an Iraqi citizen.",
+   "src": "wanaen.com",
+   "vis": {
+    "type": "number",
+    "title": "Casualties",
+    "items": [
+     {
+      "value": "4",
+      "label": "people killed"
+     }
+    ],
+    "bg": "clip-6.mp4",
+    "credit": "FILE FOOTAGE: Combined Joint Task Force - Operation Inherent Resolve, 2015, Public domain (US government, DVIDS)"
+   }
+  },
+  {
+   "id": "02-photo",
+   "text": "Officials identified the victims as members of the Islamic Revolutionary Guard Corps and a militia commander.",
+   "src": "iranintl.com",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-6.mp4",
+    "caption": "IRGC members targeted",
+    "see": "Islamic Revolutionary Guard Corps",
+    "at": "victims",
+    "credit": "FILE FOOTAGE: Combined Joint Task Force - Operation Inherent Resolve, 2015, Public domain (US government, DVIDS)"
+   }
+  },
+  {
+   "id": "03-quote",
+   "text": "Adviser Mohammad Mokhber called it a terrorist attack and stated it will certainly not go unanswered.",
+   "src": "aa.com.tr",
+   "vis": {
+    "type": "headline",
+    "big": "Mohammad Mokhber, Adviser",
+    "sub": "",
+    "photo": "img-0.jpg",
+    "see": "Mohammad Mokhber",
+    "credit": "File photo: khamenei.ir, CC BY 4.0"
+   }
+  },
+  {
+   "id": "04-headline",
+   "text": "No government has officially claimed responsibility for the drone strike.",
+   "src": "israel.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "NO CLAIM",
+    "big": "Responsibility | Unconfirmed",
+    "sub": "Attribution disputed",
+    "subAt": "unclaimed",
+    "photo": "clip-7.mp4",
+    "see": "Baghdad Iraq",
+    "credit": "FILE FOOTAGE: U.S. Central Command Public Affairs, 2015, Public domain (US government, DVIDS)"
+   }
+  },
+  {
+   "id": "05-outro",
+   "text": "How can regional authorities prevent further escalation after this attack? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How can regional authorities prevent further escalation?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: khamenei.ir, CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:MohammadMokhber2024_(cropped).jpg",
+   "title": "MohammadMokhber2024 (cropped).jpg",
+   "q": "Mohammad Mokhber"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: B.J. Weiner, U.S. Army, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Train_station_Dhi_Qar_province,_Iraq.JPEG",
+   "title": "Train station Dhi Qar province, Iraq.JPEG",
+   "q": "Dhi Qar province Iraq"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: NAVCENT Public Affairs, 2023, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Oil_tanker_Niovi_seized_by_Iran%27s_Islamic_Revolutionary_Guard_Corps_Navy.webm",
+   "title": "Oil tanker Niovi seized by Iran's Islamic Revolutionary Guard Corps Navy.webm",
+   "q": "Islamic Revolutionary Guard Corps",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: NAVCENT Public Affairs, 2023, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Oil_tanker_Niovi_seized_by_Iran%27s_Islamic_Revolutionary_Guard_Corps_Navy.webm",
+   "title": "Oil tanker Niovi seized by Iran's Islamic Revolutionary Guard Corps Navy.webm",
+   "q": "Islamic Revolutionary Guard Corps",
+   "seg": 1
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "FILE FOOTAGE: NAVCENT Public Affairs, 2023, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Oil_tanker_Niovi_seized_by_Iran%27s_Islamic_Revolutionary_Guard_Corps_Navy.webm",
+   "title": "Oil tanker Niovi seized by Iran's Islamic Revolutionary Guard Corps Navy.webm",
+   "q": "Islamic Revolutionary Guard Corps",
+   "seg": 2
+  },
+  {
+   "file": "clip-3.mp4",
+   "credit": "FILE FOOTAGE: VGrigas (WMF), 2017, CC BY-SA 3.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Wikimeetup_Baghdad,_Iraq.webm",
+   "title": "Wikimeetup Baghdad, Iraq.webm",
+   "q": "Baghdad Iraq",
+   "seg": 0
+  },
+  {
+   "file": "clip-4.mp4",
+   "credit": "FILE FOOTAGE: VGrigas (WMF), 2017, CC BY-SA 3.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Wikimeetup_Baghdad,_Iraq.webm",
+   "title": "Wikimeetup Baghdad, Iraq.webm",
+   "q": "Baghdad Iraq",
+   "seg": 1
+  },
+  {
+   "file": "clip-5.mp4",
+   "credit": "FILE FOOTAGE: VGrigas (WMF), 2017, CC BY-SA 3.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Wikimeetup_Baghdad,_Iraq.webm",
+   "title": "Wikimeetup Baghdad, Iraq.webm",
+   "q": "Baghdad Iraq",
+   "seg": 2
+  },
+  {
+   "file": "clip-6.mp4",
+   "credit": "FILE FOOTAGE: Combined Joint Task Force - Operation Inherent Resolve, 2015, Public domain (US government, DVIDS)",
+   "old": true,
+   "rel": true,
+   "page": "https://www.dvidshub.net/video/435307/nov-11-cjtf-oir-strikes-isil-ied-near-sinjar",
+   "title": "Nov. 11: CJTF-OIR Strikes ISIL IED Near Sinjar",
+   "q": "Iraq highway",
+   "seg": 0
+  },
+  {
+   "file": "clip-7.mp4",
+   "credit": "FILE FOOTAGE: U.S. Central Command Public Affairs, 2015, Public domain (US government, DVIDS)",
+   "old": true,
+   "rel": true,
+   "page": "https://www.dvidshub.net/video/394705/coalition-strike-daish-building-kirkuk",
+   "title": "Coalition Strike on Da'ish on Building in Kirkuk",
+   "q": "Iraq drone strike",
+   "seg": 0
+  }
+ ],
+ "pronunciation_hold": [
+  "Mokhber"
+ ],
+ "speed": 1.03
+}
