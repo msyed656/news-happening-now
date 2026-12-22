@@ -1,0 +1,840 @@
+{
+ "id": "1044-long",
+ "flavor": "news",
+ "format": "long",
+ "style": "editorial",
+ "tone": "serious",
+ "comp": "studio",
+ "voice": "ms:en-US-BrianNeural",
+ "date": "Dec 22, 2026",
+ "region": "Minnesota and Western Wisconsin",
+ "title": "Midwest Winter Storm: AI Models Disagree on Holiday Snow Track",
+ "story": "Winter storm: Snow still on track, impacts pick up Wednesday",
+ "sources": [
+  "newsbreak.com: https://www.newsbreak.com/news/5083944677136-winter-storm-snow-still-on-track-impacts-pick-up-wednesday",
+  "bringmethenews.com: https://bringmethenews.com/minnesota-weather/winter-storm-warning-5-8-inches-of-snow-possible-in-minnesota-but-where-will-the-heaviest-fall",
+  "fergusnow.com: https://fergusnow.com/2026/12/21/grant-county-sheriff-warns-of-thin-ice/",
+  "mprnews.org: https://www.mprnews.org/story/2026/12/21/winter-storm-still-on-track-impacts-pick-up-wednesday",
+  "weather.gov: https://www.weather.gov/mpx/weatherstory",
+  "kare11.com: https://www.kare11.com/article/weather/weather-impact/weather-impact-alert-heavy-snow-could-make-travel-difficult-wednesday-mn/89-1b241023-aaa0-4432-af06-aacdd1c70aac",
+  "mpr.org: https://www.mpr.org/",
+  "fox9.com: https://www.fox9.com/weather/upper-midwest-winter-storm-timeline-christmas-week-2026"
+ ],
+ "image_queries": [
+  "Twin Cities snow winter",
+  "Rochester Minnesota winter",
+  "Minneapolis Saint Paul International Airport snow",
+  "Lake Superior winter storm shore"
+ ],
+ "footage_queries": [
+  "Twin Cities snowstorm",
+  "Minneapolis snow plow",
+  "Saint Paul winter traffic",
+  "Minnesota highway snowstorm",
+  "Duluth winter snowstorm",
+  "Lake Superior winter waves",
+  "Rochester Minnesota snow",
+  "Red Wing Minnesota winter",
+  "Faribault Minnesota winter",
+  "Austin Minnesota snow",
+  "Grant County Minnesota winter",
+  "Delta Air Lines Minneapolis airport",
+  "Minneapolis airport winter operations",
+  "Minnesota State Patrol snow",
+  "I-35 Minnesota winter traffic",
+  "Blowing snow Minnesota highway",
+  "Winter storm warning Minnesota",
+  "Minnesota weather radar station",
+  "National Weather Service Twin Cities office",
+  "Southeastern Minnesota snowstorm"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "Even 24 hours before a major winter storm hits during peak holiday travel, weather models and AI still disagree on where the heaviest snow will fall. The National Weather Service reports that confidence remains low across Minnesota and western Wisconsin.",
+   "src": "weather.gov",
+   "vis": {
+    "type": "headline",
+    "kicker": "WINTER STORM",
+    "big": "AI AND MODELS|DISAGREE ON TRACK",
+    "sub": "Confidence remains low ahead of storm",
+    "subAt": "confidence",
+    "photo": "img-5.jpg",
+    "see": "National Weather Service Twin Cities",
+    "credit": "File photo: Tony Webster from Minneapolis, Minnesota, United States, CC BY 2.0"
+   }
+  },
+  {
+   "id": "01-photo",
+   "text": "A winter storm system is currently tracking toward the region. The National Weather Service reports it is bringing incoming snow, a potential wintry mix, and gusty winds that will cause impacts to pick up significantly heading into Wednesday.",
+   "src": "weather.gov",
+   "vis": {
+    "type": "photo",
+    "photo": "img-0.jpg",
+    "caption": "Winter storm system tracking toward region",
+    "see": "Winter storm Minnesota",
+    "at": "snow",
+    "credit": "File photo: Wikimedia Commons, Public domain"
+   }
+  },
+  {
+   "id": "02-list",
+   "text": "Official winter storm watches and winter storm warnings have been posted ahead of the weather system. The National Weather Service expects the storm to arrive on Tuesday night, December 22, and last through early Thursday morning, December 24.",
+   "src": "weather.gov",
+   "vis": {
+    "type": "list",
+    "title": "Storm Warnings Posted",
+    "items": [
+     {
+      "label": "Arrives Tuesday night Dec 22",
+      "at": "Tuesday"
+     },
+     {
+      "label": "Lasts through Thursday morning",
+      "at": "Thursday"
+     }
+    ],
+    "photo": "img-0.jpg",
+    "see": "National Weather Service warning map",
+    "credit": "File photo: Wikimedia Commons, Public domain"
+   }
+  },
+  {
+   "id": "03-headline",
+   "text": "National Weather Service meteorologists state that the warning phase becomes officially active starting Wednesday morning, December 23. Impacts will intensify throughout the day as heavy snow moves into the region.",
+   "src": "weather.gov",
+   "vis": {
+    "type": "headline",
+    "kicker": "WARNING PHASE",
+    "big": "ACTIVE WEDNESDAY|MORNING DEC 23",
+    "sub": "Heavy snow and gusty winds expected",
+    "subAt": "heavy",
+    "photo": "clip-0.mp4",
+    "see": "National Weather Service building",
+    "credit": "FILE FOOTAGE: 175th Wing, Maryland Air National Guard, 2026, Public domain (US government, DVIDS)"
+   }
+  },
+  {
+   "id": "04-photo",
+   "text": "The arrival of this winter storm system coincides with one of the busiest travel weeks of the entire year. Forecasting agencies warn that hazardous road conditions and travel disruptions will affect holiday travel across the upper Midwest.",
+   "src": "weather.gov",
+   "vis": {
+    "type": "photo",
+    "photo": "img-1.jpg",
+    "caption": "Holiday travel disruptions expected",
+    "see": "Minneapolis-Saint Paul International Airport",
+    "at": "travel",
+    "credit": "File photo: Cory W. Watts from Madison, Wisconsin, United States of Amer, CC BY-SA 2.0"
+   }
+  },
+  {
+   "id": "05-number",
+   "text": "An official eastward shift in the storm's tracking models has been observed by the National Weather Service. This adjustment alters predicted snowfall totals across several communities in eastern Minnesota and western Wisconsin.",
+   "src": "weather.gov",
+   "vis": {
+    "type": "photo",
+    "photo": "img-1.jpg",
+    "caption": "Model Tracking Shift",
+    "see": "Minnesota weather radar",
+    "credit": "File photo: Cory W. Watts from Madison, Wisconsin, United States of Amer, CC BY-SA 2.0"
+   }
+  },
+  {
+   "id": "06-photo",
+   "text": "Major transportation providers are already taking precautionary steps to assist passengers. Airlines are preparing for significant disruptions as weather conditions deteriorate rapidly across upper Midwest transit hubs.",
+   "src": "newsbreak.com",
+   "vis": {
+    "type": "photo",
+    "photo": "img-2.jpg",
+    "caption": "Airlines prepare for Midwest disruptions",
+    "see": "Delta Air Lines aircraft",
+    "at": "Airlines",
+    "credit": "File photo: Farragutful, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "07-list",
+   "text": "On December 21, Delta Air Lines officially announced travel waivers for passengers impacted by the impending winter storm. The policy allows travelers to alter their flight plans.",
+   "src": "bringmethenews.com",
+   "vis": {
+    "type": "list",
+    "title": "Airline Travel Waiver",
+    "items": [
+     {
+      "label": "Delta Air Lines waiver",
+      "at": "Delta"
+     },
+     {
+      "label": "Issued December 21 2026",
+      "at": "December"
+     }
+    ],
+    "photo": "img-3.jpg",
+    "see": "Delta Air Lines airliner",
+    "credit": "File photo: Mr. Moment from Minnesota, CC BY 2.0"
+   }
+  },
+  {
+   "id": "08-photo",
+   "text": "Multiple local weather outlets and official forecasting agencies are closely tracking the storm's progression. These tracking bodies include the National Weather Service, MPR News, and KARE 11.",
+   "src": "mprnews.org",
+   "vis": {
+    "type": "photo",
+    "photo": "img-4.jpg",
+    "caption": "Weather agencies tracking the storm",
+    "see": "KARE 11 studio",
+    "at": "forecasting",
+    "credit": "File photo: Famartin, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "09-list",
+   "text": "Residents across multiple affected zones in Minnesota are monitoring updating forecasts. Impacted regions include the Twin Cities metro, southeastern Minnesota, Red Wing, Faribault, Austin, Rochester, Duluth, and Cook and Lake counties.",
+   "src": "kare11.com",
+   "vis": {
+    "type": "list",
+    "title": "Impacted Regions",
+    "items": [
+     {
+      "label": "Twin Cities metro area",
+      "at": "Twin"
+     },
+     {
+      "label": "Rochester and Red Wing",
+      "at": "Rochester"
+     },
+     {
+      "label": "Cook and Lake counties",
+      "at": "Cook"
+     }
+    ],
+    "photo": "img-5.jpg",
+    "see": "Duluth Minnesota snow",
+    "credit": "File photo: Tony Webster from Minneapolis, Minnesota, United States, CC BY 2.0"
+   }
+  },
+  {
+   "id": "10-photo",
+   "text": "Local authorities are also issuing safety warnings ahead of changing conditions. The Grant County Sheriff's Office is warning residents about safety hazards on local lakes.",
+   "src": "fergusnow.com",
+   "vis": {
+    "type": "photo",
+    "photo": "img-0.jpg",
+    "caption": "Law enforcement issues safety warnings",
+    "see": "Sheriff patrol car Minnesota",
+    "credit": "File photo: Wikimedia Commons, Public domain"
+   }
+  },
+  {
+   "id": "11-quote",
+   "text": "In Grant County, Sheriff Jennifer Vipond issued a public warning regarding dangerous lake conditions. She stated that her office received multiple calls reporting very thin ice and open water on local lakes.",
+   "src": "fergusnow.com",
+   "vis": {
+    "type": "quote",
+    "quote": "They've had multiple calls of very thin ice and open water on lakes in Grant County.",
+    "who": "Jennifer Vipond, Grant County Sheriff",
+    "see": "Grant County Minnesota lake",
+    "at": "thin",
+    "photo": "img-2.jpg",
+    "credit": "File photo: Farragutful, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "12-quote",
+   "text": "Sheriff Vipond urged local residents to stay completely clear of the frozen lakes for their safety, noting that the fish will still be there in the weeks to come.",
+   "src": "fergusnow.com",
+   "vis": {
+    "type": "quote",
+    "quote": "the fish will still be there in the weeks to come.",
+    "who": "Jennifer Vipond, Grant County Sheriff",
+    "see": "Grant County Sheriff Office",
+    "at": "fish",
+    "photo": "img-1.jpg",
+    "credit": "File photo: Cory W. Watts from Madison, Wisconsin, United States of Amer, CC BY-SA 2.0"
+   }
+  },
+  {
+   "id": "13-headline",
+   "text": "How should local authorities balance early travel warnings when forecast totals vary so widely across short distances? Tell us in the comments what you think.",
+   "src": "kare11.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "VIEWER QUESTION",
+    "big": "BALANCING EARLY|TRAVEL WARNINGS",
+    "sub": "Tell us in the comments what you think",
+    "subAt": "comments",
+    "photo": "img-2.jpg",
+    "see": "Minnesota highway snow plow",
+    "credit": "File photo: Farragutful, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "14-photo",
+   "text": "Let's examine the key numbers issued by the National Weather Service and MPR News for total snow accumulation across Minnesota and western Wisconsin.",
+   "src": "weather.gov",
+   "vis": {
+    "type": "photo",
+    "photo": "img-3.jpg",
+    "caption": "Forecasted snow accumulation numbers",
+    "see": "Minnesota snowfall map",
+    "at": "accumulation",
+    "credit": "File photo: Mr. Moment from Minnesota, CC BY 2.0"
+   }
+  },
+  {
+   "id": "15-number",
+   "text": "The National Weather Service expects storm totals to range from 5 to 8 inches east of Interstate 35. MPR News and the National Weather Service report that localized bands could yield higher totals.",
+   "src": "mprnews.org",
+   "vis": {
+    "type": "photo",
+    "photo": "img-4.jpg",
+    "caption": "East of I-35 Accumulation",
+    "see": "Interstate 35 Minnesota snow",
+    "credit": "File photo: Famartin, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "16-number",
+   "text": "For the Twin Cities metro area, current National Weather Service estimates project around 4 inches of snow, though meteorologists note a narrow band could push totals up to 5 inches.",
+   "src": "weather.gov",
+   "vis": {
+    "type": "number",
+    "title": "Twin Cities Metro Forecast",
+    "items": [
+     {
+      "value": "4 inches",
+      "label": "projected metro snowfall",
+      "at": "4"
+     },
+     {
+      "value": "5 inches",
+      "label": "narrow band potential",
+      "at": "5"
+     }
+    ],
+    "photo": "img-3.jpg",
+    "see": "Minneapolis skyline winter",
+    "credit": "File photo: Mr. Moment from Minnesota, CC BY 2.0"
+   }
+  },
+  {
+   "id": "17-photo",
+   "text": "Further to the southeast, MPR News reports that communities like Rochester and Red Wing are expected to see snowfall totals between 5 and 8 inches as the main band moves through.",
+   "src": "mprnews.org",
+   "vis": {
+    "type": "photo",
+    "photo": "img-5.jpg",
+    "caption": "Rochester and Red Wing forecast totals",
+    "see": "Rochester Minnesota snow",
+    "at": "Rochester",
+    "credit": "File photo: Tony Webster from Minneapolis, Minnesota, United States, CC BY 2.0"
+   }
+  },
+  {
+   "id": "18-list",
+   "text": "Along the shores of Lake Superior in Cook and Lake counties, lake-effect snow is expected to push accumulation totals between 6 and 8 inches, while Duluth expects roughly 5 inches.",
+   "src": "mpr.org",
+   "vis": {
+    "type": "list",
+    "title": "Lake Superior Coast Totals",
+    "items": [
+     {
+      "label": "6 to 8 inches Cook and Lake",
+      "at": "Lake"
+     },
+     {
+      "label": "Roughly 5 inches in Duluth",
+      "at": "Duluth"
+     }
+    ],
+    "photo": "img-0.jpg",
+    "see": "Lake Superior shore winter",
+    "credit": "File photo: Wikimedia Commons, Public domain"
+   }
+  },
+  {
+   "id": "19-number",
+   "text": "Heavier snowfall bands in far eastern Minnesota and far western Wisconsin could deliver accumulation totals of 6 to 10 inches or even more, according to MPR News forecasts.",
+   "src": "mprnews.org",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-1.mp4",
+    "caption": "Far Eastern MN & Western WI",
+    "see": "Western Wisconsin snow",
+    "credit": "FILE FOOTAGE: Fort McCoy Public Affairs Office, 2022, Public domain (US government, DVIDS)"
+   }
+  },
+  {
+   "id": "20-photo",
+   "text": "In sharp contrast to eastern counties, far western Minnesota is projected to receive just a dusting of snow as the main storm system tracks further to the east.",
+   "src": "mprnews.org",
+   "vis": {
+    "type": "photo",
+    "photo": "img-1.jpg",
+    "caption": "Far western Minnesota dusting forecast",
+    "see": "Western Minnesota prairie snow",
+    "at": "dusting",
+    "credit": "File photo: Cory W. Watts from Madison, Wisconsin, United States of Amer, CC BY-SA 2.0"
+   }
+  },
+  {
+   "id": "21-headline",
+   "text": "The timeline of the storm indicates a gradual ramping up of impacts over a 36-hour period. Snow is expected to begin arriving late Tuesday evening, December 22.",
+   "src": "mprnews.org",
+   "vis": {
+    "type": "headline",
+    "kicker": "STORM TIMELINE",
+    "big": "SNOW ARRIVES|TUESDAY EVENING",
+    "sub": "December 22 arrival marked",
+    "subAt": "arriving",
+    "photo": "img-2.jpg",
+    "see": "Twin Cities traffic snow",
+    "credit": "File photo: Farragutful, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "22-photo",
+   "text": "The storm system may initially begin as a messy wintry mix in some areas before transitioning fully into steady snowfall by Wednesday afternoon, according to MPR News meteorologists.",
+   "src": "mprnews.org",
+   "vis": {
+    "type": "photo",
+    "photo": "img-4.jpg",
+    "caption": "Wintry mix transitioning to snow",
+    "see": "Sleet and snow road",
+    "at": "wintry",
+    "credit": "File photo: Famartin, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "23-photo",
+   "text": "MPR meteorologists report that the storm will start pouring snow over southeastern Minnesota on Wednesday morning, with the heaviest snow and blowing snow impacts intensifying by Wednesday evening.",
+   "src": "mprnews.org",
+   "vis": {
+    "type": "photo",
+    "photo": "img-3.jpg",
+    "caption": "Heavy snow over southeastern Minnesota",
+    "see": "Southeastern Minnesota highway",
+    "at": "southeastern",
+    "credit": "File photo: Mr. Moment from Minnesota, CC BY 2.0"
+   }
+  },
+  {
+   "id": "24-headline",
+   "text": "The National Weather Service and local meteorologists emphasize that Wednesday is typically one of the busiest travel days of the year. Deteriorating conditions, heavy snow, and gusty winds will create severe road hazards.",
+   "src": "weather.gov",
+   "vis": {
+    "type": "headline",
+    "kicker": "TRAVEL ADVISORY",
+    "big": "BUSIEST TRAVEL DAY|HAZARDOUS ROADS",
+    "sub": "Wednesday impacts peak sharply",
+    "subAt": "Wednesday",
+    "photo": "img-4.jpg",
+    "see": "Minnesota Department of Transportation snowplow",
+    "credit": "File photo: Famartin, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "25-photo",
+   "text": "The heaviest blowing snow and accumulation will persist overnight through early Thursday morning, before conditions gradually begin tapering off by midday on Thursday, December 24.",
+   "src": "weather.gov",
+   "vis": {
+    "type": "photo",
+    "photo": "img-5.jpg",
+    "caption": "Conditions taper by Thursday midday",
+    "see": "Saint Paul Minnesota winter night",
+    "at": "Thursday",
+    "credit": "File photo: Tony Webster from Minneapolis, Minnesota, United States, CC BY 2.0"
+   }
+  },
+  {
+   "id": "26-list",
+   "text": "Official positions and statements from leading forecasting agencies highlight both the expected regional impacts and the technical uncertainties that remain in computer modeling.",
+   "src": "weather.gov",
+   "vis": {
+    "type": "list",
+    "title": "Agency Positions",
+    "items": [
+     {
+      "label": "Regional impacts highlighted",
+      "at": "impacts"
+     },
+     {
+      "label": "Technical model uncertainty noted",
+      "at": "modeling"
+     }
+    ],
+    "photo": "img-0.jpg",
+    "see": "NOAA National Weather Service office",
+    "credit": "File photo: Wikimedia Commons, Public domain"
+   }
+  },
+  {
+   "id": "27-quote",
+   "text": "The National Weather Service Twin Cities office noted regarding model shifts: \"The trend has pushed the highest amounts eastwards compared to the last update, favoring far eastern MN and western WI.\"",
+   "src": "weather.gov",
+   "vis": {
+    "type": "quote",
+    "quote": "The trend has pushed the highest amounts eastwards compared to the last update, favoring far eastern MN and western WI.",
+    "who": "National Weather Service Twin Cities",
+    "see": "National Weather Service Twin Cities",
+    "at": "trend",
+    "photo": "img-1.jpg",
+    "credit": "File photo: Cory W. Watts from Madison, Wisconsin, United States of Amer, CC BY-SA 2.0"
+   }
+  },
+  {
+   "id": "28-photo",
+   "text": "Weather service meteorologists added that the highest chance for significant regional impacts stems from snow accumulation combined with gusty winds that will cause widespread blowing snow.",
+   "src": "weather.gov",
+   "vis": {
+    "type": "photo",
+    "photo": "img-2.jpg",
+    "caption": "Snow accumulation and blowing snow",
+    "see": "Blowing snow Minnesota road",
+    "at": "blowing",
+    "credit": "File photo: Farragutful, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "29-quote",
+   "text": "Addressing model discrepancies, the National Weather Service Twin Cities explicitly stated: \"there remains some disagreement among the models and AI about the final track of the heaviest band of snow.\"",
+   "src": "weather.gov",
+   "vis": {
+    "type": "quote",
+    "quote": "there remains some disagreement among the models and AI about the final track of the heaviest band of snow",
+    "who": "National Weather Service Twin Cities",
+    "see": "National Weather Service Twin Cities",
+    "at": "disagreement",
+    "photo": "img-3.jpg",
+    "credit": "File photo: Mr. Moment from Minnesota, CC BY 2.0"
+   }
+  },
+  {
+   "id": "30-photo",
+   "text": "The National Weather Service further explained that even 24 hours out from the snow, the range of possibilities remains large, stating officially that confidence remains low.",
+   "src": "weather.gov",
+   "vis": {
+    "type": "photo",
+    "photo": "img-4.jpg",
+    "caption": "Range of possibilities remains large",
+    "see": "Weather forecast computer screen",
+    "at": "possibilities",
+    "credit": "File photo: Famartin, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "31-headline",
+   "text": "Outlets like KARE 11 issued a Weather Impact Alert for Wednesday, December 23, warning that hazardous roads and travel disruptions could affect Minneapolis-St. Paul International Airport.",
+   "src": "kare11.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "WEATHER ALERT",
+    "big": "KARE 11 ISSUES|WEATHER IMPACT ALERT",
+    "sub": "Travel disruptions at MSP Airport expected",
+    "subAt": "Airport",
+    "photo": "img-5.jpg",
+    "see": "KARE 11 Weather Alert",
+    "credit": "File photo: Tony Webster from Minneapolis, Minnesota, United States, CC BY 2.0"
+   }
+  },
+  {
+   "id": "32-quote",
+   "text": "KARE 11 meteorologists emphasized that meteorologists expect a narrow band of heavier snow, meaning even small changes in the storm's track could significantly affect where the most snow falls.",
+   "src": "kare11.com",
+   "vis": {
+    "type": "quote",
+    "quote": "Meteorologists expect a narrow band of heavier snow, meaning even small changes in the storm's track could significantly affect where the most snow falls.",
+    "who": "KARE 11 Meteorology Team",
+    "see": "KARE 11 newsroom",
+    "at": "track",
+    "photo": "img-0.jpg",
+    "credit": "File photo: Wikimedia Commons, Public domain"
+   }
+  },
+  {
+   "id": "33-photo",
+   "text": "MPR News reported on December 21 that MPR meteorologists were still fine-tuning the exact snow band expected to pour heavy snow over southeastern Minnesota starting Wednesday morning.",
+   "src": "mprnews.org",
+   "vis": {
+    "type": "photo",
+    "photo": "img-1.jpg",
+    "caption": "MPR fine-tuning expected snow band",
+    "see": "Minnesota Public Radio studio",
+    "at": "fine-tuning",
+    "credit": "File photo: Cory W. Watts from Madison, Wisconsin, United States of Amer, CC BY-SA 2.0"
+   }
+  },
+  {
+   "id": "34-headline",
+   "text": "What do you think about how weather outlets communicate model uncertainty to the public before major holiday travel? Tell us in the comments below.",
+   "src": "kare11.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "VIEWER QUESTION",
+    "big": "COMMUNICATING|FORECAST UNCERTAINTY",
+    "sub": "Tell us in the comments below",
+    "subAt": "comments",
+    "photo": "img-2.jpg",
+    "see": "Meteorologist reporting on TV",
+    "credit": "File photo: Farragutful, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "35-versus",
+   "text": "Let me break down what is officially confirmed by forecasters versus what remains disputed or unconfirmed as the storm approaches the region.",
+   "src": "weather.gov",
+   "vis": {
+    "type": "versus",
+    "left": {
+     "label": "Confirmed",
+     "value": "Watches & travel waivers active",
+     "at": "confirmed"
+    },
+    "right": {
+     "label": "Unconfirmed",
+     "value": "Final track of heaviest snow band",
+     "at": "unconfirmed"
+    },
+    "photo": "img-3.jpg",
+    "see": "Minnesota storm forecast map",
+    "credit": "File photo: Mr. Moment from Minnesota, CC BY 2.0"
+   }
+  },
+  {
+   "id": "36-list",
+   "text": "Confirmed facts include the official posting of winter storm watches and warnings, an observed eastward shift in tracking models, and Delta Air Lines offering travel waivers to affected passengers.",
+   "src": "bringmethenews.com",
+   "vis": {
+    "type": "list",
+    "title": "Confirmed Storm Facts",
+    "items": [
+     {
+      "label": "Watches and warnings posted",
+      "at": "warnings"
+     },
+     {
+      "label": "Eastward shift in models",
+      "at": "eastward"
+     },
+     {
+      "label": "Delta travel waivers active",
+      "at": "waivers"
+     }
+    ],
+    "photo": "img-4.jpg",
+    "see": "Delta Air Lines counter MSP",
+    "credit": "File photo: Famartin, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "37-photo",
+   "text": "What remains unconfirmed is the exact final track of the heaviest snow band, leaving hyper-local accumulation totals and maximum snowfall caps uncertain until the system moves in.",
+   "src": "fox9.com",
+   "vis": {
+    "type": "photo",
+    "photo": "img-5.jpg",
+    "caption": "Exact heavy snow track unconfirmed",
+    "see": "Radar map Midwest storm",
+    "at": "unconfirmed",
+    "credit": "File photo: Tony Webster from Minneapolis, Minnesota, United States, CC BY 2.0"
+   }
+  },
+  {
+   "id": "38-photo",
+   "text": "The National Weather Service Twin Cities pointed out that lower snowfall totals remain possible on the western side of the storm system if dry air wins out.",
+   "src": "weather.gov",
+   "vis": {
+    "type": "photo",
+    "photo": "img-0.jpg",
+    "caption": "Dry air potential on western flank",
+    "see": "Western Minnesota skies winter",
+    "at": "western",
+    "credit": "File photo: Wikimedia Commons, Public domain"
+   }
+  },
+  {
+   "id": "39-headline",
+   "text": "Forecast confidence regarding the exact placement of heavy snowfall bands was categorized by the National Weather Service as very low days prior, with model adjustments continuing into December 22.",
+   "src": "fox9.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "CONFIDENCE LEVEL",
+    "big": "EXACT PLACEMENT|CONFIDENCE VERY LOW",
+    "sub": "Model adjustments continue into Dec 22",
+    "subAt": "adjustments",
+    "photo": "img-1.jpg",
+    "see": "Weather forecasting radar display",
+    "credit": "File photo: Cory W. Watts from Madison, Wisconsin, United States of Amer, CC BY-SA 2.0"
+   }
+  },
+  {
+   "id": "40-list",
+   "text": "The National Weather Service and MPR News outline specific scenarios for what could happen next as this winter storm system moves across Minnesota and Wisconsin.",
+   "src": "mprnews.org",
+   "vis": {
+    "type": "list",
+    "title": "Potential Storm Scenarios",
+    "items": [
+     {
+      "label": "Primary heavy snow band"
+     },
+     {
+      "label": "Dry air scenario on west",
+      "at": "Minnesota"
+     },
+     {
+      "label": "Lake-effect totals up north",
+      "at": "Wisconsin"
+     }
+    ],
+    "photo": "img-2.jpg",
+    "see": "Upper Midwest satellite map winter",
+    "credit": "File photo: Farragutful, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "41-photo",
+   "text": "In the primary scenario detailed by MPR News and the NWS, steady snow pours over southeastern Minnesota and western Wisconsin, dropping 5 to 8 inches east of I-35.",
+   "src": "mprnews.org",
+   "vis": {
+    "type": "photo",
+    "photo": "img-3.jpg",
+    "caption": "Primary scenario: 5 to 8 inches east",
+    "see": "Rochester Minnesota snowfall",
+    "at": "southeastern",
+    "credit": "File photo: Mr. Moment from Minnesota, CC BY 2.0"
+   }
+  },
+  {
+   "id": "42-headline",
+   "text": "In a secondary scenario noted by the NWS, if dry air wins out on the western flank, snow totals will remain limited to a light dusting for western Minnesota.",
+   "src": "weather.gov",
+   "vis": {
+    "type": "headline",
+    "kicker": "SCENARIO TWO",
+    "big": "DRY AIR COULD|LIMIT WESTERN TOTALS",
+    "sub": "Dusting possible in western Minnesota",
+    "subAt": "Minnesota",
+    "photo": "img-4.jpg",
+    "see": "Western Minnesota snow field",
+    "credit": "File photo: Famartin, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "43-photo",
+   "text": "In another scenario described by MPR News, lake-effect snow along Lake Superior could push totals to 6 to 8 inches, while heavier bands in far eastern areas could reach 6 to 10 inches or more.",
+   "src": "mprnews.org",
+   "vis": {
+    "type": "photo",
+    "photo": "img-5.jpg",
+    "caption": "Lake-effect totals up to 10 inches",
+    "see": "Lake Superior snow storm",
+    "at": "Superior",
+    "credit": "File photo: Tony Webster from Minneapolis, Minnesota, United States, CC BY 2.0"
+   }
+  },
+  {
+   "id": "44-list",
+   "text": "The broader significance of this storm lies in its timing during one of the busiest holiday travel periods, threatening major highway and airport disruptions across the Midwest.",
+   "src": "kare11.com",
+   "vis": {
+    "type": "list",
+    "title": "Why It Matters",
+    "items": [
+     {
+      "label": "Peak holiday travel week",
+      "at": "holiday"
+     },
+     {
+      "label": "Airport and highway risk",
+      "at": "airport"
+     }
+    ],
+    "photo": "img-0.jpg",
+    "see": "Minneapolis airport winter traffic",
+    "credit": "File photo: Wikimedia Commons, Public domain"
+   }
+  },
+  {
+   "id": "45-outro",
+   "text": "How should travelers adjust plans when forecasters report low confidence in a major storm track? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How should travelers navigate low confidence weather warnings?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Wikimedia Commons, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Winter_storm,_Mankato,_Minnesota_-_DPLA_-_93a12f5e8daba74105abff79bd502117.jpg",
+   "title": "Winter storm, Mankato, Minnesota - DPLA - 93a12f5e8daba74105abff79bd502117.jpg",
+   "q": "Winter storm Minnesota"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: Cory W. Watts from Madison, Wisconsin, United States of Amer, CC BY-SA 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Minneapolis-Saint_Paul_International_Airport_(423656489).jpg",
+   "title": "Minneapolis-Saint Paul International Airport (423656489).jpg",
+   "q": "Minneapolis-Saint Paul International Airport"
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: Farragutful, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Grant_County_Courthouse_-_Elbow_Lake,_Minnesota_01.jpg",
+   "title": "Grant County Courthouse - Elbow Lake, Minnesota 01.jpg",
+   "q": "Grant County Minnesota lake"
+  },
+  {
+   "file": "img-3.jpg",
+   "credit": "File photo: Mr. Moment from Minnesota, CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Minneapolis_Winter_Skyline_Panoramic_(6821991244).jpg",
+   "title": "Minneapolis Winter Skyline Panoramic (6821991244).jpg",
+   "q": "Minneapolis skyline winter"
+  },
+  {
+   "file": "img-4.jpg",
+   "credit": "File photo: Famartin, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:2018-11-15_08_04_27_View_northeast_along_a_snow_and_sleet_covered_Old_Dairy_Road_at_Lees_Corner_Road_in_the_Franklin_Farm_section_of_Oak_Hill,_Fairfax_County,_Virginia.jpg",
+   "title": "2018-11-15 08 04 27 View northeast along a snow and sleet covered Old Dairy Road at Lees Corner Road in the Franklin Farm section of Oak Hill, Fairfax County, Virginia.jpg",
+   "q": "Sleet and snow road"
+  },
+  {
+   "file": "img-5.jpg",
+   "credit": "File photo: Tony Webster from Minneapolis, Minnesota, United States, CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Twin_Cities_Traffic_-_Winter_Snow_Storm_(27911090589).jpg",
+   "title": "Twin Cities Traffic - Winter Snow Storm (27911090589).jpg",
+   "q": "Twin Cities snow winter"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: 175th Wing, Maryland Air National Guard, 2026, Public domain (US government, DVIDS)",
+   "old": true,
+   "rel": true,
+   "page": "https://www.dvidshub.net/video/993755/harford-county-operation-blur-broll",
+   "title": "Harford County Operation Blur BROLL",
+   "q": "National Weather Service building",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: Fort McCoy Public Affairs Office, 2022, Public domain (US government, DVIDS)",
+   "old": true,
+   "rel": true,
+   "page": "https://www.dvidshub.net/video/869592/december-2022-snow-scenes-trout-falls-fort-mccoys-pine-view-recreation-area-part-iii",
+   "title": "December 2022 Snow Scenes at Trout Falls at Fort McCoy's Pine View Recreation Area, Part III",
+   "q": "Western Wisconsin snow",
+   "seg": 0
+  }
+ ],
+ "ms_voice": "en-US-BrianNeural",
+ "ms_rate": "+12%",
+ "ms_pitch": "+5Hz",
+ "ms_volume": "+8%",
+ "ms_punch": "soft"
+}
