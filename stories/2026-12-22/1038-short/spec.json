@@ -1,0 +1,228 @@
+{
+ "id": "1038-short",
+ "flavor": "news",
+ "format": "short",
+ "style": "journalism",
+ "tone": "conflict",
+ "comp": "studio",
+ "voice": "af_heart",
+ "date": "Dec 22, 2026",
+ "region": "Florida",
+ "title": "Trump And Israel's Eisenkot Meet At Mar-a-Lago #shorts",
+ "story": "Trump, Israel's Eisenkot to meet for first time, with Iran and Gaza on agenda",
+ "sources": [
+  "al-monitor.com: https://www.al-monitor.com/originals/2026/12/trump-israels-eisenkot-meet-first-time-iran-and-gaza-agenda",
+  "whdh.com: https://whdh.com/news/trump-and-israels-eisenkot-to-discuss-iran-gaza-and-syria-in-their-first-face-to-face-talks/",
+  "theguardian.com: https://www.theguardian.com/world/2026/dec/22/gadi-eisenkot-donald-trump-first-meeting",
+  "arabnews.com: https://www.arabnews.com/middle-east/trump-to-size-up-israels-new-leader-eisenkot-in-first-face-to-face-talks-3017364"
+ ],
+ "image_queries": [
+  "Mar-a-Lago exterior",
+  "Gadi Eisenkot"
+ ],
+ "footage_queries": [
+  "Mar-a-Lago Florida",
+  "Donald Trump meeting",
+  "Gadi Eisenkot Israel",
+  "Gaza Strip rubble",
+  "Iran nuclear facility",
+  "Washington DC White House",
+  "Israel Jerusalem",
+  "Palm Beach Florida",
+  "Middle East map",
+  "US Capitol building"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "U.S. President Donald Trump is set to host Israel's newly installed Prime Minister, Gadi Eisenkot, for their first face-to-face meeting.",
+   "src": "Reuters",
+   "vis": {
+    "type": "headline",
+    "kicker": "FIRST MEETING",
+    "big": "Trump Hosts | Eisenkot",
+    "sub": "High-stakes summit at Mar-a-Lago",
+    "subAt": "Mar-a-Lago",
+    "see": "Mar-a-Lago exterior"
+   }
+  },
+  {
+   "id": "01-photo",
+   "text": "The summit is scheduled to take place at Trump's Mar-a-Lago estate in Florida, and The Guardian reports it is expected to be closed to the media.",
+   "src": "The Guardian",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-3.mp4",
+    "caption": "Palm Beach estate",
+    "at": "Florida",
+    "see": "Mar-a-Lago Palm Beach",
+    "credit": "FILE FOOTAGE: Natochannel, 2019, Public domain (US government, DVIDS)"
+   },
+   "say": "The summit is scheduled to take place at Trump's Mahrahlahgo estate in Florida, and The Guardian reports it is expected to be closed to the media."
+  },
+  {
+   "id": "02-headline",
+   "text": "Eisenkot took office after defeating longtime Prime Minister Benjamin Netanyahu in an October election.",
+   "src": "The Associated Press",
+   "vis": {
+    "type": "headline",
+    "kicker": "NEW LEADERSHIP",
+    "big": "Eisenkot Takes | Office",
+    "sub": "Succeeding Netanyahu",
+    "subAt": "Netanyahu",
+    "see": "Benjamin Netanyahu",
+    "bg": "clip-3.mp4",
+    "credit": "FILE FOOTAGE: Natochannel, 2019, Public domain (US government, DVIDS)"
+   },
+   "say": "Eisenkot took office after defeating longtime Prime Minister Benjamin Net-an-yahhoo in an October election."
+  },
+  {
+   "id": "03-list",
+   "text": "The agenda includes ongoing discussions on regional security, with reports confirming talks on Iran, Gaza, Syria, and Lebanon.",
+   "src": "The Associated Press",
+   "vis": {
+    "type": "list",
+    "title": "Summit Agenda",
+    "items": [
+     {
+      "label": "Iran nuclear program",
+      "at": "Iran"
+     },
+     {
+      "label": "Gaza peace plan",
+      "at": "Gaza"
+     },
+     {
+      "label": "Syria operations",
+      "at": "Syria"
+     }
+    ]
+   }
+  },
+  {
+   "id": "04-quote",
+   "text": "Eisenkot previously stated he will do everything in our power to prevent Iran from obtaining nuclear weapons.",
+   "src": "The Associated Press",
+   "vis": {
+    "type": "quote",
+    "quote": "Everything in our power",
+    "who": "Gadi Eisenkot, Prime Minister",
+    "at": "power"
+   }
+  },
+  {
+   "id": "05-outro",
+   "text": "What does this new leadership change mean for the future of the Middle East conflict? Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "What does this change for the region?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: NYC Mayor's Office, 2026, CC BY 4.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:2026-07-21_Benjamin_Netanyahu_is_a_war_criminal._(20260722).webm",
+   "title": "2026-07-21 Benjamin Netanyahu is a war criminal. (20260722).webm",
+   "q": "Benjamin Netanyahu",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: NYC Mayor's Office, 2026, CC BY 4.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:2026-07-21_Benjamin_Netanyahu_is_a_war_criminal._(20260722).webm",
+   "title": "2026-07-21 Benjamin Netanyahu is a war criminal. (20260722).webm",
+   "q": "Benjamin Netanyahu",
+   "seg": 1
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "FILE FOOTAGE: NYC Mayor's Office, 2026, CC BY 4.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:2026-07-21_Benjamin_Netanyahu_is_a_war_criminal._(20260722).webm",
+   "title": "2026-07-21 Benjamin Netanyahu is a war criminal. (20260722).webm",
+   "q": "Benjamin Netanyahu",
+   "seg": 2
+  },
+  {
+   "file": "clip-3.mp4",
+   "credit": "FILE FOOTAGE: Natochannel, 2019, Public domain (US government, DVIDS)",
+   "old": true,
+   "rel": true,
+   "page": "https://www.dvidshub.net/video/726274/leaders-meeting-helicopter-arrival-president-united-states",
+   "title": "Leaders Meeting: Helicopter Arrival of the President of the United States",
+   "q": "Donald Trump meeting",
+   "seg": 0
+  },
+  {
+   "file": "clip-4.mp4",
+   "credit": "FILE FOOTAGE: G. Edward Johnson, 2025, CC BY 4.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:2025-12-17_White_House_ballroom_construction_Washington_DC_11-23-28_1.webm",
+   "title": "2025-12-17 White House ballroom construction Washington DC 11-23-28 1.webm",
+   "q": "Washington DC White House",
+   "seg": 0
+  },
+  {
+   "file": "clip-5.mp4",
+   "credit": "FILE FOOTAGE: Dudva, Take, CC BY-SA 3.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Jerusalem_Light_Rail,_Israel.ogv",
+   "title": "Jerusalem Light Rail, Israel.ogv",
+   "q": "Israel Jerusalem",
+   "seg": 0
+  },
+  {
+   "file": "clip-6.mp4",
+   "credit": "FILE FOOTAGE: Dudva, Take, CC BY-SA 3.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Jerusalem_Light_Rail,_Israel.ogv",
+   "title": "Jerusalem Light Rail, Israel.ogv",
+   "q": "Israel Jerusalem",
+   "seg": 1
+  },
+  {
+   "file": "clip-7.mp4",
+   "credit": "FILE FOOTAGE: Florida State Body Cam, 2023, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Busted_for_Stealing_at_Walgreens_-_Palm_Beach_Gardens,_Florida.webm",
+   "title": "Busted for Stealing at Walgreens - Palm Beach Gardens, Florida.webm",
+   "q": "Palm Beach Florida",
+   "seg": 0
+  },
+  {
+   "file": "clip-8.mp4",
+   "credit": "FILE FOOTAGE: Florida State Body Cam, 2023, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Busted_for_Stealing_at_Walgreens_-_Palm_Beach_Gardens,_Florida.webm",
+   "title": "Busted for Stealing at Walgreens - Palm Beach Gardens, Florida.webm",
+   "q": "Palm Beach Florida",
+   "seg": 1
+  },
+  {
+   "file": "clip-9.mp4",
+   "credit": "FILE FOOTAGE: Florida State Body Cam, 2023, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Busted_for_Stealing_at_Walgreens_-_Palm_Beach_Gardens,_Florida.webm",
+   "title": "Busted for Stealing at Walgreens - Palm Beach Gardens, Florida.webm",
+   "q": "Palm Beach Florida",
+   "seg": 2
+  }
+ ],
+ "speed": 1.03
+}
