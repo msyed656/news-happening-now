@@ -1,0 +1,195 @@
+{
+ "id": "1938-short",
+ "flavor": "news",
+ "format": "short",
+ "style": "journalism",
+ "tone": "serious",
+ "comp": "studio",
+ "voice": "af_heart",
+ "date": "Dec 22, 2026",
+ "region": "Washington D.C.",
+ "title": "Trump Foundation Signs Agreement to Buy Red Cross Headquarters #shorts",
+ "story": "Trump says his library foundation is buying Red Cross HQ for White House expansion project",
+ "sources": [
+  "cbsnews.com: https://www.cbsnews.com/news/red-cross-dc-headquaters-trump-administration/",
+  "apnews.com: https://apnews.com/article/trump-library-red-cross-headquarters-sale-27a6939aa3258be9dc492d9846bba645",
+  "latimes.com: https://www.latimes.com/world-nation/story/2026-12-22/u-s-government-agrees-to-sell-century-old-d-c-headquarters-of-red-cross-to-trumps-library-foundation"
+ ],
+ "image_queries": [
+  "White House Washington DC",
+  "American Red Cross National Headquarters"
+ ],
+ "footage_queries": [
+  "White House Washington DC",
+  "American Red Cross headquarters Washington",
+  "US General Services Administration",
+  "Washington D.C. street"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "The federal government has signed an agreement to sell the century-old Red Cross headquarters in Washington to the Trump library foundation for $25 million.",
+   "src": "cbsnews.com, apnews.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "WASHINGTON D.C.",
+    "big": "Red Cross HQ | Sold to Trump Foundation",
+    "sub": "25 million dollars",
+    "subAt": "million",
+    "see": "American Red Cross National Headquarters"
+   }
+  },
+  {
+   "id": "01-photo",
+   "text": "President Trump stated that the main purpose of the purchase is to make the property part of the adjoining White House complex.",
+   "src": "apnews.com, cbsnews.com",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-0.mp4",
+    "caption": "White House expansion project",
+    "at": "White",
+    "see": "White House Washington DC",
+    "credit": "FILE FOOTAGE: G. Edward Johnson, 2025, CC BY 4.0"
+   }
+  },
+  {
+   "id": "02-number",
+   "text": "Real estate experts and assessments by the District of Columbia noted the price tag is less than a quarter of the property's estimated value of up to $200 million.",
+   "src": "latimes.com, cbsnews.com",
+   "vis": {
+    "type": "number",
+    "title": "Property Valuation",
+    "items": [
+     {
+      "value": "$25 million",
+      "label": "Purchase price",
+      "at": "tag"
+     },
+     {
+      "value": "$200 million",
+      "label": "Estimated value",
+      "at": "value"
+     }
+    ],
+    "bg": "clip-0.mp4",
+    "credit": "FILE FOOTAGE: G. Edward Johnson, 2025, CC BY 4.0"
+   }
+  },
+  {
+   "id": "03-quote",
+   "text": "The General Services Administration stated the transaction followed all applicable laws governing federal property disposal.",
+   "src": "cbsnews.com",
+   "vis": {
+    "type": "headline",
+    "big": "Michael Tammero, GSA Spokesperson",
+    "sub": "",
+    "see": "Michael Tammero"
+   }
+  },
+  {
+   "id": "04-versus",
+   "text": "Democratic leaders immediately decried the transaction as corrupt, while how a private foundation legally acquires federal space for the West Wing remains unclear.",
+   "src": "apnews.com, cbsnews.com",
+   "vis": {
+    "type": "versus",
+    "left": {
+     "label": "Democrats",
+     "value": "Decried as corrupt",
+     "at": "corrupt"
+    },
+    "right": {
+     "label": "GSA",
+     "value": "Followed all laws",
+     "at": "unclear"
+    }
+   }
+  },
+  {
+   "id": "05-headline",
+   "text": "Congress originally designated the land in 1913 to serve as the permanent headquarters for the American Red Cross.",
+   "src": "apnews.com, cbsnews.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "HISTORY",
+    "big": "Designated in 1913 | As Red Cross HQ",
+    "sub": "Permanent headquarters",
+    "subAt": "permanent",
+    "see": "American Red Cross National Headquarters"
+   }
+  },
+  {
+   "id": "06-outro",
+   "text": "How should Congress handle federal property sales to private foundations? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How should Congress handle federal property sales?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: G. Edward Johnson, 2025, CC BY 4.0",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:2025-12-17_White_House_ballroom_construction_Washington_DC_11-23-28_1.webm",
+   "title": "2025-12-17 White House ballroom construction Washington DC 11-23-28 1.webm",
+   "q": "White House Washington DC",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: The Trump White House, 2025, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:2025_White_House_Easter_Egg_Roll.webm",
+   "title": "2025 White House Easter Egg Roll.webm",
+   "q": "White House Washington DC",
+   "seg": 0
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "FILE FOOTAGE: The Trump White House, 2025, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:2025_White_House_Easter_Egg_Roll.webm",
+   "title": "2025 White House Easter Egg Roll.webm",
+   "q": "White House Washington DC",
+   "seg": 1
+  },
+  {
+   "file": "clip-3.mp4",
+   "credit": "FILE FOOTAGE: The White House, Take, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Inside_the_White_House-_Solar_Panels.webm",
+   "title": "Inside the White House- Solar Panels.webm",
+   "q": "White House Washington DC",
+   "seg": 0
+  },
+  {
+   "file": "clip-4.mp4",
+   "credit": "FILE FOOTAGE: The White House, Take, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Inside_the_White_House-_Solar_Panels.webm",
+   "title": "Inside the White House- Solar Panels.webm",
+   "q": "White House Washington DC",
+   "seg": 1
+  },
+  {
+   "file": "clip-5.mp4",
+   "credit": "FILE FOOTAGE: The White House, Take, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Inside_the_White_House-_Solar_Panels.webm",
+   "title": "Inside the White House- Solar Panels.webm",
+   "q": "White House Washington DC",
+   "seg": 2
+  }
+ ],
+ "speed": 1.03
+}
