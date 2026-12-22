@@ -1,0 +1,133 @@
+{
+ "id": "2138-short",
+ "flavor": "mystery",
+ "format": "short",
+ "style": "collage",
+ "tone": "science",
+ "comp": "studio",
+ "voice": "af_heart",
+ "date": "Dec 22, 2026",
+ "region": "Lead South Dakota",
+ "title": "Dark Matter Detector Picks Up Mysterious Unexplained Signal #shorts",
+ "story": "A Dark Matter Detector Has Picked Up a Mysterious Signal Physicists Can't Explain",
+ "sources": [
+  "sciencealert.com: https://www.sciencealert.com/a-dark-matter-detector-has-picked-up-a-mysterious-signal-physicists-cant-explain",
+  "northwestern.edu: https://news.northwestern.edu/stories/2026/09/dark-matter-detector-picks-up-a-mysterious-signal",
+  "gizmodo.com: https://gizmodo.com/physicists-detected-a-signal-that-defies-explanation-it-could-be-dark-matter-or-something-stranger-2000806148",
+  "cbsnews.com: https://www.cbsnews.com/chicago/news/scientists-northwestern-other-institutions-mysterious-signal-dark-matter-detector/",
+  "mashable.com: https://sea.mashable.com/space/54368/what-one-tiny-signal-can-and-cant-tell-us-about-dark-matter",
+  "sciencedaily.com: https://www.sciencedaily.com/releases/2026/09/260904000313.htm"
+ ],
+ "image_queries": [
+  "Sanford Underground Research Facility",
+  "liquid xenon detector"
+ ],
+ "footage_queries": [
+  "Sanford Underground Research Facility",
+  "Black Hills South Dakota",
+  "liquid xenon chamber",
+  "dark matter detector",
+  "Lawrence Berkeley National Laboratory",
+  "University of Bristol physics lab",
+  "Northwestern University physics",
+  "Brown University laboratory",
+  "underground mine laboratory",
+  "xenon dark matter experiment"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "A dark matter detector deep underground recorded a mysterious signal scientists cannot explain.",
+   "src": "sciencealert.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "UNEXPLAINED SIGNAL",
+    "big": "Dark Matter | Detector Mystery",
+    "sub": "Recorded underground",
+    "subAt": "underground",
+    "see": "Sanford Underground Research Facility"
+   }
+  },
+  {
+   "id": "01-number",
+   "text": "The LUX-ZEPLIN collaboration captured a single particle interaction inside its 7-ton liquid xenon chamber.",
+   "src": "sciencealert.com, cbsnews.com",
+   "vis": {
+    "type": "number",
+    "title": "Detector Capacity",
+    "items": [
+     {
+      "value": "7",
+      "label": "tons of liquid xenon",
+      "at": "7-ton"
+     }
+    ]
+   },
+   "say": "The lux-zeplin collaboration captured a single particle in-ter-ak-shun inside its 7-ton liquid xenon chamber."
+  },
+  {
+   "id": "02-headline",
+   "text": "ScienceAlert reports the event occurred 1.5 kilometers underground inside a former gold mine in South Dakota.",
+   "src": "sciencealert.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "DEEP UNDERGROUND",
+    "big": "1.5 Kilometers | Beneath South Dakota",
+    "sub": "Former gold mine",
+    "subAt": "kilometers",
+    "see": "Sanford Underground Research Facility"
+   }
+  },
+  {
+   "id": "03-number",
+   "text": "Sam Eriksen from the University of Bristol notes the flash of light and charge looked like a nuclear recoil with an estimated energy of 248 keV.",
+   "src": "sciencealert.com",
+   "vis": {
+    "type": "number",
+    "title": "Energy Level",
+    "items": [
+     {
+      "value": "248",
+      "label": "keV estimated energy",
+      "at": "248"
+     }
+    ]
+   }
+  },
+  {
+   "id": "04-quote",
+   "text": "Eric Dahl from Northwestern University says it is the most interesting single event he has seen in twenty years.",
+   "src": "northwestern.edu, sciencealert.com",
+   "vis": {
+    "type": "quote",
+    "quote": "In the 20 years that I've been involved in the search for dark matter, this is the most interesting single event that I've seen.",
+    "who": "Eric Dahl, Northwestern University",
+    "at": "Northwestern"
+   }
+  },
+  {
+   "id": "05-photo",
+   "text": "Scientists emphasize they are not claiming to have discovered dark matter based on just one event.",
+   "src": "mashable.com, sciencealert.com",
+   "vis": {
+    "type": "photo",
+    "caption": "Further analysis required",
+    "see": "Lawrence Berkeley National Laboratory",
+    "at": "discovered"
+   }
+  },
+  {
+   "id": "06-outro",
+   "text": "What do you think caused this mysterious signal? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "What caused this mysterious signal?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [],
+ "clips": [],
+ "speed": 1.03
+}
