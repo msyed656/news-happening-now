@@ -1,0 +1,157 @@
+{
+ "id": "0408-short",
+ "flavor": "care",
+ "format": "short",
+ "style": "journalism",
+ "tone": "conflict",
+ "comp": "studio",
+ "voice": "af_heart",
+ "date": "Dec 22, 2026",
+ "region": "Saxony-Anhalt",
+ "title": "Far-Right AfD Seizes Power in Saxony-Anhalt State #shorts",
+ "story": "Germany's far-right AfD has seized power in Saxony-Anhalt, but civil society is already fighting back",
+ "sources": [
+  "engelsbergideas.com: https://engelsbergideas.com/essays/the-afd-and-the-spectre-of-the-street-in-german-politics/",
+  "albeu.com: https://albeu.com/english/in-saxony-anhalt-civil-society-confronts-afd-policies/1148778/",
+  "bssnews.net: https://www.bssnews.net/international/457909",
+  "turkiyetoday.com: https://www.turkiyetoday.com/region/germans-fear-for-democracy-after-afd-takes-power-in-saxony-anhalt-3234677",
+  "civicus.org: https://lens.civicus.org/interview/germany-the-firewall-has-failed-to-curb-the-far-rights-rise-and-won-it-protest-votes/",
+  "jacobin.com: https://jacobin.com/2026/12/bsw-wagenknecht-conference-right-populism-afd"
+ ],
+ "image_queries": [
+  "Saxony-Anhalt state parliament",
+  "Ulrich Siegmund"
+ ],
+ "footage_queries": [
+  "Magdeburg state parliament",
+  "Saxony-Anhalt government",
+  "Ulrich Siegmund speech",
+  "Germany political protest",
+  "Magdeburg Saxony-Anhalt",
+  "German state parliament building",
+  "Saxony-Anhalt flag",
+  "Germany news footage",
+  "Magdeburg city hall",
+  "Germany politics"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "Germany just saw a far-right AfD candidate take power in the state of Saxony-Anhalt, breaking a post-World War II political firewall.",
+   "src": "Deutsche Welle",
+   "vis": {
+    "type": "headline",
+    "kicker": "POLITICAL SHOCK",
+    "big": "AfD Seizes Power | In Saxony-Anhalt",
+    "sub": "Post-war firewall broken",
+    "subAt": "firewall",
+    "photo": "img-0.jpg",
+    "see": "Saxony-Anhalt state parliament",
+    "credit": "File photo: Roy Zuo, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "01-number",
+   "text": "Deutsche Welle reports that 36-year-old AfD state leader Ulrich Siegmund secured 44 votes in a second-round secret ballot on December 8 to become premier.",
+   "src": "Deutsche Welle",
+   "vis": {
+    "type": "number",
+    "title": "Secret Ballot Votes",
+    "items": [
+     {
+      "value": "44",
+      "label": "votes secured",
+      "at": "44"
+     }
+    ]
+   },
+   "say": "Deutsche Velluh reports that 36-year-old AfD state leader Oolrik Seegmunt secured 44 votes in a second-round secret ballot on December 8 to become premier."
+  },
+  {
+   "id": "02-number",
+   "text": "The party holds 39 out of 83 seats in the state parliament, with lawmakers from outside the AfD crossing party lines to back him.",
+   "src": "Deutsche Welle",
+   "vis": {
+    "type": "number",
+    "title": "Parliament Seats",
+    "items": [
+     {
+      "value": "39",
+      "label": "AfD seats",
+      "at": "39"
+     },
+     {
+      "value": "83",
+      "label": "total seats",
+      "at": "83"
+     }
+    ]
+   }
+  },
+  {
+   "id": "03-quote",
+   "text": "State premier Ulrich Siegmund stated that funds should not go to what he called far-left funding structures, arguing the state needs tough action.",
+   "src": "Deutsche Welle",
+   "vis": {
+    "type": "quote",
+    "quote": "Funds should not go to what he called far-left funding structures.",
+    "who": "Ulrich Siegmund, State Premier",
+    "at": "stated"
+   },
+   "say": "State premier Oolrik Seegmunt stated that funds should not go to what he called far-left funding structures, arguing the state needs tough action."
+  },
+  {
+   "id": "04-photo",
+   "text": "Confirming a temporary 2027 budget freeze, the new government halted public funding to charities, foundations, and counseling centers.",
+   "src": "Deutsche Welle",
+   "vis": {
+    "type": "photo",
+    "photo": "img-0.jpg",
+    "caption": "Budget freeze halts public funds",
+    "at": "freeze",
+    "see": "Ulrich Siegmund",
+    "credit": "File photo: Roy Zuo, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "05-list",
+   "text": "Social organizations and educational institutions are pushing back, warning that migrants, queer people, and youth work are under threat.",
+   "src": "Jacobin",
+   "vis": {
+    "type": "list",
+    "title": "Groups at Risk",
+    "items": [
+     {
+      "label": "Migrants and youth work",
+      "at": "migrants"
+     },
+     {
+      "label": "Queer people and charities",
+      "at": "queer"
+     }
+    ]
+   }
+  },
+  {
+   "id": "06-outro",
+   "text": "How should civil society respond to far-right budget cuts? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How should civil society respond to budget cuts?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Roy Zuo, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:(2026)_AfD_Ulrich_Siegmund_160831044.jpg",
+   "title": "(2026) AfD Ulrich Siegmund 160831044.jpg",
+   "q": "Ulrich Siegmund"
+  }
+ ],
+ "clips": [],
+ "speed": 1.03
+}
