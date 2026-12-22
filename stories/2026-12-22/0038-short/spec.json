@@ -1,0 +1,234 @@
+{
+ "id": "0038-short",
+ "flavor": "mystery",
+ "format": "short",
+ "style": "journalism",
+ "tone": "conflict",
+ "comp": "studio",
+ "voice": "af_heart",
+ "date": "Dec 22, 2026",
+ "region": "United States",
+ "title": "Lawsuits Challenge DOJ Over Remaining Epstein Files #shorts",
+ "story": "The lawsuits are starting. When could we see more Epstein files?",
+ "sources": [
+  "cbsnews.com: https://www.cbsnews.com/news/epstein-files-law-trump-veto-lawsuits/",
+  "ctpublic.org: https://www.ctpublic.org/2026-12-19/will-more-epstein-files-be-released",
+  "cnn.com: https://www.cnn.com/2026/12/18/politics/epstein-bill-trump-what-happens-next"
+ ],
+ "image_queries": [
+  "U.S. Department of Justice building",
+  "United States Capitol"
+ ],
+ "footage_queries": [
+  "US Department of Justice",
+  "United States Capitol",
+  "Washington DC federal court",
+  "New York federal court",
+  "Tulsa federal court"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "Just days after a congressional veto override, at least 3 lawsuits hit the U.S. Department of Justice over Epstein records.",
+   "src": "cbsnews.com; cnn.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "EPSTEIN FILES",
+    "big": "Lawsuits Hit | The DOJ",
+    "sub": "New legal battles begin",
+    "subAt": "lawsuits",
+    "photo": "img-0.jpg",
+    "see": "U.S. Department of Justice building",
+    "credit": "File photo: Harris &amp; Ewing, photographer, Public domain"
+   },
+   "say": "Just days after a congressional veto override, at least 3 lawsuits hit the U.S. Department of Justice over Epsteen records."
+  },
+  {
+   "id": "01-headline",
+   "text": "Survivors and Oklahoma Attorney General Gentner Drummond filed the actions in Washington, New York, and Tulsa.",
+   "src": "ctpublic.org; cnn.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "FILINGS",
+    "big": "States And Survivors | Take Action",
+    "sub": "Courts review new law",
+    "subAt": "actions",
+    "photo": "img-1.jpg",
+    "see": "United States Capitol",
+    "credit": "File photo: United_States_Capitol_-_west_front.jpg: Architect of the Cap, Public domain"
+   },
+   "say": "Survivors and Oklahoma Attorney General Ghentner Drummond filed the actions in Washington, New York, and Tulsa."
+  },
+  {
+   "id": "02-number",
+   "text": "Only 6 members of Congress voted to sustain the presidential veto on the transparency legislation.",
+   "src": "cbsnews.com",
+   "vis": {
+    "type": "number",
+    "title": "Veto Votes",
+    "items": [
+     {
+      "value": "6",
+      "label": "members of Congress",
+      "at": "6"
+     }
+    ]
+   }
+  },
+  {
+   "id": "03-quote",
+   "text": "Attorney General Todd Blanche and White House counsel Will Scharf stated in a letter that the law is blatantly unconstitutional.",
+   "src": "cbsnews.com; cnn.com",
+   "vis": {
+    "type": "quote",
+    "quote": "blatantly unconstitutional, several times over",
+    "who": "Todd Blanche and Will Scharf, officials",
+    "at": "unconstitutional"
+   }
+  },
+  {
+   "id": "04-versus",
+   "text": "Officials say the measure will be heavily litigated, leaving the release timeline and outcome undetermined.",
+   "src": "cbsnews.com; ctpublic.org",
+   "vis": {
+    "type": "versus",
+    "left": {
+     "label": "Plaintiffs",
+     "value": "Compel file release",
+     "at": "litigated"
+    },
+    "right": {
+     "label": "DOJ",
+     "value": "Challenge new law",
+     "at": "undetermined"
+    }
+   }
+  },
+  {
+   "id": "05-outro",
+   "text": "Will these court battles successfully force the release of the remaining documents? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "Will these court battles force document releases?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Harris &amp; Ewing, photographer, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:U.S._Department_of_Justice_building_under_construction._Washington,_D.C._LCCN2016890116.jpg",
+   "title": "U.S. Department of Justice building under construction. Washington, D.C. LCCN2016890116.jpg",
+   "q": "U.S. Department of Justice building"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: United_States_Capitol_-_west_front.jpg: Architect of the Cap, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:United_States_Capitol_west_front_edit2.jpg",
+   "title": "United States Capitol west front edit2.jpg",
+   "q": "United States Capitol"
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: Kurt Kaiser, CC0",
+   "page": "https://commons.wikimedia.org/wiki/File:United_States_Capitol_11.jpg",
+   "title": "United States Capitol 11.jpg",
+   "q": "United States Capitol"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: U.S. Capitol, 2013, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:United_States_Capitol_Dome_Restoration.webm",
+   "title": "United States Capitol Dome Restoration.webm",
+   "q": "United States Capitol",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: U.S. Capitol, 2013, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:United_States_Capitol_Dome_Restoration.webm",
+   "title": "United States Capitol Dome Restoration.webm",
+   "q": "United States Capitol",
+   "seg": 1
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "FILE FOOTAGE: U.S. Capitol, 2013, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:United_States_Capitol_Dome_Restoration.webm",
+   "title": "United States Capitol Dome Restoration.webm",
+   "q": "United States Capitol",
+   "seg": 2
+  },
+  {
+   "file": "clip-3.mp4",
+   "credit": "FILE FOOTAGE: Patrick Leahy, 2020, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Patrick_Leahy_-_William_Barr_And_The_Future_Of_The_Department_Of_Justice.ogv",
+   "title": "Patrick Leahy - William Barr And The Future Of The Department Of Justice.ogv",
+   "q": "US Department of Justice",
+   "seg": 0
+  },
+  {
+   "file": "clip-4.mp4",
+   "credit": "FILE FOOTAGE: Patrick Leahy, 2020, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Patrick_Leahy_-_William_Barr_And_The_Future_Of_The_Department_Of_Justice.ogv",
+   "title": "Patrick Leahy - William Barr And The Future Of The Department Of Justice.ogv",
+   "q": "US Department of Justice",
+   "seg": 1
+  },
+  {
+   "file": "clip-5.mp4",
+   "credit": "FILE FOOTAGE: Patrick Leahy, 2020, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Patrick_Leahy_-_William_Barr_And_The_Future_Of_The_Department_Of_Justice.ogv",
+   "title": "Patrick Leahy - William Barr And The Future Of The Department Of Justice.ogv",
+   "q": "US Department of Justice",
+   "seg": 2
+  },
+  {
+   "file": "clip-6.mp4",
+   "credit": "FILE FOOTAGE: U.S. Capitol Police, 2023, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Join_the_United_States_Capitol_Police_-_Protective_Services_Bureau.webm",
+   "title": "Join the United States Capitol Police - Protective Services Bureau.webm",
+   "q": "United States Capitol",
+   "seg": 0
+  },
+  {
+   "file": "clip-7.mp4",
+   "credit": "FILE FOOTAGE: U.S. Capitol Police, 2023, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Join_the_United_States_Capitol_Police_-_Protective_Services_Bureau.webm",
+   "title": "Join the United States Capitol Police - Protective Services Bureau.webm",
+   "q": "United States Capitol",
+   "seg": 1
+  },
+  {
+   "file": "clip-8.mp4",
+   "credit": "FILE FOOTAGE: U.S. Capitol Police, 2023, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Join_the_United_States_Capitol_Police_-_Protective_Services_Bureau.webm",
+   "title": "Join the United States Capitol Police - Protective Services Bureau.webm",
+   "q": "United States Capitol",
+   "seg": 2
+  }
+ ],
+ "speed": 1.03
+}
