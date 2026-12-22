@@ -1,0 +1,245 @@
+{
+ "id": "1438-short",
+ "flavor": "care",
+ "format": "short",
+ "style": "journalism",
+ "tone": "tragedy",
+ "comp": "studio",
+ "voice": "ms:en-US-BrianNeural",
+ "date": "Dec 22, 2026",
+ "region": "Iran",
+ "title": "Iranian Scientist Killed in Car Blast #shorts",
+ "story": "Assassinated scientist led Iran's chemical weapons effort, sources say",
+ "sources": [
+  "iranintl.com: https://www.iranintl.com/en/202612220585",
+  "timesofisrael.com: https://www.timesofisrael.com/liveblog_entry/assassinated-iranian-scientist-was-leading-tehrans-chemical-weapons-program-report/",
+  "axios.com: https://www.axios.com/2026/12/22/assassinated-scientist-iran-chemical-weapons",
+  "israelhayom.com: https://www.israelhayom.com/2026/12/22/report-eliminated-iranian-scientist-led-tehrans-chemical-weapons-program/"
+ ],
+ "image_queries": [
+  "Tehran skyline",
+  "Safadasht"
+ ],
+ "footage_queries": [
+  "Iran chemical facility",
+  "Tehran street",
+  "Safadasht town",
+  "car bomb wreckage",
+  "Iran industrial site",
+  "Tehran suburb",
+  "Middle East map",
+  "Iran flag",
+  "Tehran traffic",
+  "Iran news"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "An Iranian chemistry researcher was killed in a car explosion west of Tehran alongside his driver.",
+   "src": "Axios",
+   "vis": {
+    "type": "headline",
+    "kicker": "IRAN BLAST",
+    "big": "Scientist Killed | In Car Bomb",
+    "sub": "Safadasht suburb",
+    "subAt": "Safadasht",
+    "see": "Tehran"
+   }
+  },
+  {
+   "id": "01-number",
+   "text": "According to 3 sources cited by Axios, Reza Shahrabi Farahani led Iran's chemical weapons project.",
+   "src": "Axios",
+   "vis": {
+    "type": "number",
+    "title": "Sources reporting",
+    "items": [
+     {
+      "value": "3",
+      "label": "sources cited by Axios",
+      "at": "3"
+     }
+    ]
+   },
+   "say": "According to 3 sources cited by ak see ose, Reh-zuh Shahrabi Farahani led Iran's chemical weapons project."
+  },
+  {
+   "id": "02-photo",
+   "text": "The company he ran advertised itself as a manufacturer of thionyl chloride, a chemical used to make nerve agents.",
+   "src": "iranintl.com",
+   "vis": {
+    "type": "photo",
+    "caption": "Chemical industries executive",
+    "at": "company",
+    "see": "Iran industrial area"
+   }
+  },
+  {
+   "id": "03-versus",
+   "text": "No country has claimed responsibility, and the Israeli government declined to comment.",
+   "src": "Axios",
+   "vis": {
+    "type": "versus",
+    "left": {
+     "label": "Israel",
+     "value": "Declined to comment",
+     "at": "government"
+    },
+    "right": {
+     "label": "Responsibility",
+     "value": "Not claimed",
+     "at": "responsibility"
+    }
+   }
+  },
+  {
+   "id": "04-photo",
+   "text": "Iranian commentators pointed to Israel as the prime suspect behind the assassination.",
+   "src": "Axios",
+   "vis": {
+    "type": "photo",
+    "caption": "Commentators point to Israel",
+    "at": "Israel",
+    "see": "Tehran street"
+   }
+  },
+  {
+   "id": "05-outro",
+   "text": "What does this escalation mean for regional stability? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "What does this escalation change?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: Glimpse of Tehran, 2023, CC BY 3.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Tehran_Morning_Drive_in_Nowrooz,_Seoul_Street,_Chamran_%26_Sadr_Highway.webm",
+   "title": "Tehran Morning Drive in Nowrooz, Seoul Street, Chamran & Sadr Highway.webm",
+   "q": "Tehran street",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: Glimpse of Tehran, 2023, CC BY 3.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Tehran_Morning_Drive_in_Nowrooz,_Seoul_Street,_Chamran_%26_Sadr_Highway.webm",
+   "title": "Tehran Morning Drive in Nowrooz, Seoul Street, Chamran & Sadr Highway.webm",
+   "q": "Tehran street",
+   "seg": 1
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "FILE FOOTAGE: Glimpse of Tehran, 2023, CC BY 3.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Tehran_Morning_Drive_in_Nowrooz,_Seoul_Street,_Chamran_%26_Sadr_Highway.webm",
+   "title": "Tehran Morning Drive in Nowrooz, Seoul Street, Chamran & Sadr Highway.webm",
+   "q": "Tehran street",
+   "seg": 2
+  },
+  {
+   "file": "clip-3.mp4",
+   "credit": "FILE FOOTAGE: Street Food Tourists, 2024, CC BY 3.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Amazing_Falafel_Shop_in_Tehran_-_IRAN_Street_Food_-_%D9%81%D9%84%D8%A7%D9%81%D9%84.webm",
+   "title": "Amazing Falafel Shop in Tehran - IRAN Street Food - فلافل.webm",
+   "q": "Tehran street",
+   "seg": 0
+  },
+  {
+   "file": "clip-4.mp4",
+   "credit": "FILE FOOTAGE: Street Food Tourists, 2024, CC BY 3.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Amazing_Falafel_Shop_in_Tehran_-_IRAN_Street_Food_-_%D9%81%D9%84%D8%A7%D9%81%D9%84.webm",
+   "title": "Amazing Falafel Shop in Tehran - IRAN Street Food - فلافل.webm",
+   "q": "Tehran street",
+   "seg": 1
+  },
+  {
+   "file": "clip-5.mp4",
+   "credit": "FILE FOOTAGE: Street Food Tourists, 2024, CC BY 3.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Amazing_Falafel_Shop_in_Tehran_-_IRAN_Street_Food_-_%D9%81%D9%84%D8%A7%D9%81%D9%84.webm",
+   "title": "Amazing Falafel Shop in Tehran - IRAN Street Food - فلافل.webm",
+   "q": "Tehran street",
+   "seg": 2
+  },
+  {
+   "file": "clip-6.mp4",
+   "credit": "FILE FOOTAGE: Fars News Agency, 2020, CC BY 4.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Iran_Red_Flag_of_Revenge_for_Soleimani_Hoisted_on_Jamkaran_Mosque_13981015000844.webm",
+   "title": "Iran Red Flag of Revenge for Soleimani Hoisted on Jamkaran Mosque 13981015000844.webm",
+   "q": "Iran flag",
+   "seg": 0
+  },
+  {
+   "file": "clip-7.mp4",
+   "credit": "FILE FOOTAGE: Fars News Agency, 2020, CC BY 4.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Iran_Red_Flag_of_Revenge_for_Soleimani_Hoisted_on_Jamkaran_Mosque_13981015000844.webm",
+   "title": "Iran Red Flag of Revenge for Soleimani Hoisted on Jamkaran Mosque 13981015000844.webm",
+   "q": "Iran flag",
+   "seg": 1
+  },
+  {
+   "file": "clip-8.mp4",
+   "credit": "FILE FOOTAGE: Fars News Agency, 2020, CC BY 4.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Iran_Red_Flag_of_Revenge_for_Soleimani_Hoisted_on_Jamkaran_Mosque_13981015000844.webm",
+   "title": "Iran Red Flag of Revenge for Soleimani Hoisted on Jamkaran Mosque 13981015000844.webm",
+   "q": "Iran flag",
+   "seg": 2
+  },
+  {
+   "file": "clip-9.mp4",
+   "credit": "FILE FOOTAGE: United States Information Agency, circ, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Newsreel_-_News_of_Iran_-_045.webm",
+   "title": "Newsreel - News of Iran - 045.webm",
+   "q": "Iran news",
+   "seg": 0
+  },
+  {
+   "file": "clip-10.mp4",
+   "credit": "FILE FOOTAGE: United States Information Agency, circ, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Newsreel_-_News_of_Iran_-_045.webm",
+   "title": "Newsreel - News of Iran - 045.webm",
+   "q": "Iran news",
+   "seg": 1
+  },
+  {
+   "file": "clip-11.mp4",
+   "credit": "FILE FOOTAGE: United States Information Agency, circ, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Newsreel_-_News_of_Iran_-_045.webm",
+   "title": "Newsreel - News of Iran - 045.webm",
+   "q": "Iran news",
+   "seg": 2
+  }
+ ],
+ "ms_voice": "en-US-BrianNeural",
+ "ms_rate": "+12%",
+ "ms_pitch": "+5Hz",
+ "ms_volume": "+8%",
+ "ms_punch": "soft"
+}
