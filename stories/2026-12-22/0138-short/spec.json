@@ -1,0 +1,203 @@
+{
+ "id": "0138-short",
+ "flavor": "news",
+ "format": "short",
+ "style": "journalism",
+ "tone": "conflict",
+ "comp": "studio",
+ "voice": "ms:en-US-BrianNeural",
+ "date": "Dec 22, 2026",
+ "region": "Washington D.C.",
+ "title": "Lauren Boebert Resigns House Seat And Launches Cameo #shorts",
+ "story": "Lauren Boebert Launches Cameo Within Minutes Of Resigning House Seat",
+ "sources": [
+  "forbes.com: https://www.forbes.com/sites/conormurray/2026/12/21/lauren-boebert-abruptly-resigns-from-congress-and-launches-cameo-account/",
+  "wfmynews2.com: https://www.wfmynews2.com/article/news/nation-world/lauren-boebert-resigns-house-congress/507-cd28dc2e-380d-4e7f-b9a1-4d113adc8b23",
+  "kunc.org: https://www.kunc.org/politics/2026-12-21/rep-lauren-boebert-resigns-her-seat-in-congress-immediately",
+  "newsbreak.com: https://www.newsbreak.com/mediaite-520570/5083937972310-lauren-boebert-launches-138-cameo-shortly-after-resigning-from-congress",
+  "rawstory.com: https://www.rawstory.com/lauren-boebert-congress-cameo/",
+  "tickernews.co: https://tickernews.co/boebert-quits-congress-then-cashes-in-on-cameo/"
+ ],
+ "image_queries": [
+  "Lauren Boebert",
+  "US Capitol Washington DC"
+ ],
+ "footage_queries": [
+  "US House of Representatives chamber",
+  "Washington US Capitol building",
+  "Lauren Boebert",
+  "US Capitol exterior",
+  "Washington DC street"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "Within minutes of resigning from Congress, outgoing Representative Lauren Boebert launched a Cameo account selling personalized videos.",
+   "src": "forbes.com; wfmynews2.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "ABRUPT EXIT",
+    "big": "Boebert Resigns | And Joins Cameo",
+    "sub": "Effective immediately",
+    "subAt": "immediately",
+    "photo": "img-0.jpg",
+    "see": "Lauren Boebert",
+    "credit": "File photo: House Creative Services, Public domain"
+   }
+  },
+  {
+   "id": "01-photo",
+   "text": "Boebert abruptly resigned her House seat on Monday afternoon, leaving office roughly two weeks before her term was scheduled to end.",
+   "src": "kunc.org; newsbreak.com",
+   "vis": {
+    "type": "photo",
+    "photo": "img-2.jpg",
+    "caption": "Leaving Congress early",
+    "subAt": "Monday",
+    "at": "Monday",
+    "see": "US Capitol Washington DC",
+    "credit": "File photo: Gage Skidmore from Surprise, AZ, United States of America, CC BY-SA 2.0"
+   }
+  },
+  {
+   "id": "02-quote",
+   "text": "On the House floor, she stated that after much prayer and reflection, she was announcing her immediate resignation from Congress.",
+   "src": "rawstory.com",
+   "vis": {
+    "type": "quote",
+    "quote": "Today, after much prayer and reflection and with a grateful heart, I am announcing, immediately, my resignation from the United States Congress.",
+    "who": "Lauren Boebert, U.S. Representative",
+    "at": "reflection"
+   }
+  },
+  {
+   "id": "03-number",
+   "text": "Outside the Capitol, she explained to reporters that she wanted to save taxpayers about $5,000 rather than collecting a check.",
+   "src": "tickernews.co; forbes.com",
+   "vis": {
+    "type": "number",
+    "title": "Estimated taxpayer savings",
+    "items": [
+     {
+      "value": "$5,000",
+      "label": "Saved by early exit",
+      "at": "$5,000"
+     }
+    ]
+   }
+  },
+  {
+   "id": "04-number",
+   "text": "Forbes and 9News note starting prices for her personalized video requests on Cameo range from $125 to $138, with business videos listed higher.",
+   "src": "forbes.com",
+   "vis": {
+    "type": "number",
+    "title": "Cameo video prices",
+    "items": [
+     {
+      "value": "$138",
+      "label": "Personal request",
+      "at": "$138"
+     },
+     {
+      "value": "$1,546.88",
+      "label": "Business license",
+      "at": "higher"
+     }
+    ]
+   }
+  },
+  {
+   "id": "05-headline",
+   "text": "Boebert lost her November reelection bid in Colorado and stated she has no intent of running for political office again.",
+   "src": "wfmynews2.com; kunc.org",
+   "vis": {
+    "type": "headline",
+    "kicker": "PRIVATE SECTOR",
+    "big": "No Intent To Run | For Office Again",
+    "sub": "Colorado's 4th District",
+    "subAt": "Colorado",
+    "photo": "img-1.jpg",
+    "see": "Lauren Boebert",
+    "credit": "File photo: Gage Skidmore, CC BY-SA 2.0"
+   }
+  },
+  {
+   "id": "06-outro",
+   "text": "How will early resignations change modern political careers? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How will early resignations change modern political careers?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: House Creative Services, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Lauren_Boebert_117th_U.S_Congress.jpg",
+   "title": "Lauren Boebert 117th U.S Congress.jpg",
+   "q": "Lauren Boebert"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: Gage Skidmore, CC BY-SA 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Lauren_Boebert_-_53069359580.jpg",
+   "title": "Lauren Boebert - 53069359580.jpg",
+   "q": "Lauren Boebert"
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: Gage Skidmore from Surprise, AZ, United States of America, CC BY-SA 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Lauren_Boebert_-_53068384572.jpg",
+   "title": "Lauren Boebert - 53068384572.jpg",
+   "q": "Lauren Boebert"
+  },
+  {
+   "file": "img-3.jpg",
+   "credit": "File photo: Alvesgaspar, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Capitol_Washington_October_2016-1.jpg",
+   "title": "Capitol Washington October 2016-1.jpg",
+   "q": "US Capitol Washington DC"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: USDAgov, Take, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:World_War_II_aircraft_fly_above_the_skies_of_Washington,_D_C_on_Friday,_May_8,_2015_on_the_70th_anniversary_of_Victory_in_Europe_(VE)_Day,_as_part_of_the_Arsenal_of_Democracy_World_War_II_Victory_Capitol_Flyove_(20150508-OC-LSC-0105).webm",
+   "title": "World War II aircraft fly above the skies of Washington, D C on Friday, May 8, 2015 on the 70th anniversary of Victory in Europe (VE) Day, as part of the Arsenal of Democracy World War II Victory Capitol Flyove (20150508-OC-LSC-0105).webm",
+   "q": "US Capitol Washington DC",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: USDAgov, Take, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:World_War_II_aircraft_fly_above_the_skies_of_Washington,_D_C_on_Friday,_May_8,_2015_on_the_70th_anniversary_of_Victory_in_Europe_(VE)_Day,_as_part_of_the_Arsenal_of_Democracy_World_War_II_Victory_Capitol_Flyove_(20150508-OC-LSC-0105).webm",
+   "title": "World War II aircraft fly above the skies of Washington, D C on Friday, May 8, 2015 on the 70th anniversary of Victory in Europe (VE) Day, as part of the Arsenal of Democracy World War II Victory Capitol Flyove (20150508-OC-LSC-0105).webm",
+   "q": "US Capitol Washington DC",
+   "seg": 1
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "FILE FOOTAGE: USDAgov, Take, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:World_War_II_aircraft_fly_above_the_skies_of_Washington,_D_C_on_Friday,_May_8,_2015_on_the_70th_anniversary_of_Victory_in_Europe_(VE)_Day,_as_part_of_the_Arsenal_of_Democracy_World_War_II_Victory_Capitol_Flyove_(20150508-OC-LSC-0105).webm",
+   "title": "World War II aircraft fly above the skies of Washington, D C on Friday, May 8, 2015 on the 70th anniversary of Victory in Europe (VE) Day, as part of the Arsenal of Democracy World War II Victory Capitol Flyove (20150508-OC-LSC-0105).webm",
+   "q": "US Capitol Washington DC",
+   "seg": 2
+  }
+ ],
+ "ms_voice": "en-US-BrianNeural",
+ "ms_rate": "+12%",
+ "ms_pitch": "+5Hz",
+ "ms_volume": "+8%",
+ "ms_punch": "soft"
+}
