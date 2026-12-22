@@ -1,0 +1,237 @@
+{
+ "id": "1338-short",
+ "flavor": "news",
+ "format": "short",
+ "style": "editorial",
+ "tone": "conflict",
+ "comp": "studio",
+ "voice": "af_heart",
+ "date": "Dec 22, 2026",
+ "region": "Washington, D.C.",
+ "title": "Republicans Relinquish Majorities in Congress #shorts",
+ "story": "Republicans bid farewell to their majorities in Congress — possibly for a very long time",
+ "sources": [
+  "kiro7.com: https://www.kiro7.com/news/politics/tearful-farewells/RY5GQR6NEI2N3HZ4ZTHWSNT534/",
+  "memeorandum.com: https://www.memeorandum.com/261222/p6",
+  "politicalwire.com: https://politicalwire.com/2026/12/22/republicans-bid-farewell-to-their-majorities-in-congress/",
+  "pbs.org: https://www.pbs.org/newshour/politics/watch-live-speaker-mike-johnson-gives-farewell-speech-on-the-house-floor",
+  "washingtonsun.com: https://www.washingtonsun.com/congress/house-republicans-mostly-dysfunctional-majority-ends-on-brand"
+ ],
+ "image_queries": [
+  "US Capitol Washington DC",
+  "Mike Johnson US Capitol"
+ ],
+ "footage_queries": [
+  "US House of Representatives chamber",
+  "US Capitol building Washington",
+  "US Senate chamber Washington",
+  "US Capitol floor"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "Republicans are officially losing their majorities in Congress as the 119th session comes to a close.",
+   "src": "pbs.org",
+   "vis": {
+    "type": "headline",
+    "kicker": "POWER SHIFT",
+    "big": "Republicans Lose | Congress Majorities",
+    "sub": "Majorities in Congress",
+    "subAt": "majorities",
+    "photo": "img-0.jpg",
+    "see": "US Capitol building Washington",
+    "credit": "File photo: Unknown authorUnknown author, Public domain"
+   }
+  },
+  {
+   "id": "01-photo",
+   "text": "On Capitol Hill, lawmakers wrapped up remaining agenda items, judgeships, and efforts to keep the government open.",
+   "src": "apnews.com",
+   "vis": {
+    "type": "photo",
+    "photo": "img-1.jpg",
+    "caption": "Capitol Hill final days",
+    "at": "Hill",
+    "see": "US Capitol Washington DC",
+    "credit": "File photo: U.S. Secretary of Defense, Public domain"
+   }
+  },
+  {
+   "id": "02-number",
+   "text": "Senate Republicans are being relegated to their thinnest ranks since 2011, shrinking from 52 members down to 44.",
+   "src": "politico.com",
+   "vis": {
+    "type": "number",
+    "title": "Senate Ranks",
+    "items": [
+     {
+      "value": "44",
+      "label": "new member count",
+      "at": "44"
+     }
+    ]
+   }
+  },
+  {
+   "id": "03-quote",
+   "text": "House Speaker Mike Johnson reflected on his tenure, stating that he lives without regrets despite daily mistakes.",
+   "src": "pbs.org",
+   "vis": {
+    "type": "quote",
+    "quote": "Did I make mistakes? Of course, every day... You live without regrets when that's your worldview.",
+    "who": "Mike Johnson, House Speaker",
+    "at": "regrets"
+   }
+  },
+  {
+   "id": "04-number",
+   "text": "Nearly a quarter of the House body was absent during the final session on Monday in Washington, D.C.",
+   "src": "kiro7.com",
+   "vis": {
+    "type": "number",
+    "title": "House Attendance",
+    "items": [
+     {
+      "value": "25",
+      "label": "percent absent",
+      "at": "quarter"
+     }
+    ]
+   }
+  },
+  {
+   "id": "05-headline",
+   "text": "A new balance of power takes effect in January, bringing Democrats into control of Washington.",
+   "src": "politicalwire.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "JANUARY SHIFT",
+    "big": "Democrats Take | Control in DC",
+    "sub": "Power shift in Washington",
+    "subAt": "Washington",
+    "photo": "img-0.jpg",
+    "see": "US Capitol Washington DC",
+    "credit": "File photo: Unknown authorUnknown author, Public domain"
+   }
+  },
+  {
+   "id": "06-outro",
+   "text": "What does this major shift mean for the future of legislation? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "What does this shift mean for legislation?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Unknown authorUnknown author, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Insurance_Building_on_Olympia,_Washington_Capitol_Campus,_1921.jpg",
+   "title": "Insurance Building on Olympia, Washington Capitol Campus, 1921.jpg",
+   "q": "US Capitol building Washington"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: U.S. Secretary of Defense, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Secretary_of_Defense_Lloyd_Austin_meets_with_the_Speaker_of_the_House_Mike_Johnson_at_the_Capitol_Building,_Washington,_D.C._on_November_1,_2023_(1).jpg",
+   "title": "Secretary of Defense Lloyd Austin meets with the Speaker of the House Mike Johnson at the Capitol Building, Washington, D.C. on November 1, 2023 (1).jpg",
+   "q": "Mike Johnson US Capitol"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: USDAgov, Take, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:World_War_II_aircraft_fly_above_the_skies_of_Washington,_D_C_on_Friday,_May_8,_2015_on_the_70th_anniversary_of_Victory_in_Europe_(VE)_Day,_as_part_of_the_Arsenal_of_Democracy_World_War_II_Victory_Capitol_Flyove_(20150508-OC-LSC-0105).webm",
+   "title": "World War II aircraft fly above the skies of Washington, D C on Friday, May 8, 2015 on the 70th anniversary of Victory in Europe (VE) Day, as part of the Arsenal of Democracy World War II Victory Capitol Flyove (20150508-OC-LSC-0105).webm",
+   "q": "US Capitol Washington DC",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: USDAgov, Take, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:World_War_II_aircraft_fly_above_the_skies_of_Washington,_D_C_on_Friday,_May_8,_2015_on_the_70th_anniversary_of_Victory_in_Europe_(VE)_Day,_as_part_of_the_Arsenal_of_Democracy_World_War_II_Victory_Capitol_Flyove_(20150508-OC-LSC-0105).webm",
+   "title": "World War II aircraft fly above the skies of Washington, D C on Friday, May 8, 2015 on the 70th anniversary of Victory in Europe (VE) Day, as part of the Arsenal of Democracy World War II Victory Capitol Flyove (20150508-OC-LSC-0105).webm",
+   "q": "US Capitol Washington DC",
+   "seg": 1
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "FILE FOOTAGE: USDAgov, Take, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:World_War_II_aircraft_fly_above_the_skies_of_Washington,_D_C_on_Friday,_May_8,_2015_on_the_70th_anniversary_of_Victory_in_Europe_(VE)_Day,_as_part_of_the_Arsenal_of_Democracy_World_War_II_Victory_Capitol_Flyove_(20150508-OC-LSC-0105).webm",
+   "title": "World War II aircraft fly above the skies of Washington, D C on Friday, May 8, 2015 on the 70th anniversary of Victory in Europe (VE) Day, as part of the Arsenal of Democracy World War II Victory Capitol Flyove (20150508-OC-LSC-0105).webm",
+   "q": "US Capitol Washington DC",
+   "seg": 2
+  },
+  {
+   "file": "clip-3.mp4",
+   "credit": "FILE FOOTAGE: U.S. House of Representatives, 2025, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Thomas_Massie_on_Epstein_Files_Transparency_Act,_U.S._House_of_Representatives,_November_18,_2025.ogg",
+   "title": "Thomas Massie on Epstein Files Transparency Act, U.S. House of Representatives, November 18, 2025.ogg",
+   "q": "US House of Representatives chamber",
+   "seg": 0
+  },
+  {
+   "file": "clip-4.mp4",
+   "credit": "FILE FOOTAGE: U.S. House of Representatives, 2025, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Thomas_Massie_on_Epstein_Files_Transparency_Act,_U.S._House_of_Representatives,_November_18,_2025.ogg",
+   "title": "Thomas Massie on Epstein Files Transparency Act, U.S. House of Representatives, November 18, 2025.ogg",
+   "q": "US House of Representatives chamber",
+   "seg": 1
+  },
+  {
+   "file": "clip-5.mp4",
+   "credit": "FILE FOOTAGE: U.S. House of Representatives, 2025, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Thomas_Massie_on_Epstein_Files_Transparency_Act,_U.S._House_of_Representatives,_November_18,_2025.ogg",
+   "title": "Thomas Massie on Epstein Files Transparency Act, U.S. House of Representatives, November 18, 2025.ogg",
+   "q": "US House of Representatives chamber",
+   "seg": 2
+  },
+  {
+   "file": "clip-6.mp4",
+   "credit": "FILE FOOTAGE: Chief National Guard Bureau, 2021, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:210112-Z-DZ751-0001_B-roll_of_Army_Gen._Daniel_Hokanson_visiting_National_Guard_members_preparing_to_support_the_upcoming_inauguration,_U.S._Capitol,_Washington,_D.C.,_Jan._12,_2021.webm",
+   "title": "210112-Z-DZ751-0001 B-roll of Army Gen. Daniel Hokanson visiting National Guard members preparing to support the upcoming inauguration, U.S. Capitol, Washington, D.C., Jan. 12, 2021.webm",
+   "q": "US Capitol Washington DC",
+   "seg": 0
+  },
+  {
+   "file": "clip-7.mp4",
+   "credit": "FILE FOOTAGE: Chief National Guard Bureau, 2021, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:210112-Z-DZ751-0001_B-roll_of_Army_Gen._Daniel_Hokanson_visiting_National_Guard_members_preparing_to_support_the_upcoming_inauguration,_U.S._Capitol,_Washington,_D.C.,_Jan._12,_2021.webm",
+   "title": "210112-Z-DZ751-0001 B-roll of Army Gen. Daniel Hokanson visiting National Guard members preparing to support the upcoming inauguration, U.S. Capitol, Washington, D.C., Jan. 12, 2021.webm",
+   "q": "US Capitol Washington DC",
+   "seg": 1
+  },
+  {
+   "file": "clip-8.mp4",
+   "credit": "FILE FOOTAGE: Chief National Guard Bureau, 2021, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:210112-Z-DZ751-0001_B-roll_of_Army_Gen._Daniel_Hokanson_visiting_National_Guard_members_preparing_to_support_the_upcoming_inauguration,_U.S._Capitol,_Washington,_D.C.,_Jan._12,_2021.webm",
+   "title": "210112-Z-DZ751-0001 B-roll of Army Gen. Daniel Hokanson visiting National Guard members preparing to support the upcoming inauguration, U.S. Capitol, Washington, D.C., Jan. 12, 2021.webm",
+   "q": "US Capitol Washington DC",
+   "seg": 2
+  }
+ ],
+ "speed": 1.03
+}
