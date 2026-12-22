@@ -1,0 +1,197 @@
+{
+ "id": "1008-short",
+ "flavor": "care",
+ "format": "short",
+ "style": "editorial",
+ "tone": "conflict",
+ "comp": "studio",
+ "voice": "ms:en-US-BrianNeural",
+ "date": "Dec 22, 2026",
+ "region": "Nigeria",
+ "title": "Thousands Of Mahamid Arabs Flee Niger For Nigeria #shorts",
+ "story": "Why Mahamid Arabs are fleeing Niger for Nigeria",
+ "sources": [
+  "arabnews.com: https://www.arabnews.com/world/nigeria-closes-border-crossings-with-niger-after-an-influx-of-arab-nomads-3017337",
+  "punchng.com: https://punchng.com/mahamids-expulsion-and-implications-for-nigeria/",
+  "newsday.com: https://www.newsday.com/news/nation/nigeria-niger-border-closure-nomads-sahel-security-a00961",
+  "aljazeera.com: https://www.aljazeera.com/news/2026/12/21/why-mahamid-arabs-are-fleeing-niger-for-nigeria"
+ ],
+ "image_queries": [
+  "Niger Nigeria border",
+  "Yobe State Nigeria"
+ ],
+ "footage_queries": [
+  "Niger military",
+  "Nigeria border",
+  "Yobe State Nigeria",
+  "refugee camp",
+  "Nigeria immigration",
+  "Niger flag",
+  "Nigeria flag",
+  "Nguru Yobe",
+  "Lake Chad basin",
+  "West Africa border"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "Thousands of Mahamid Arabs are fleeing Niger after an expulsion order.",
+   "src": "Arab News",
+   "vis": {
+    "type": "headline",
+    "kicker": "MASS EXPULSION",
+    "big": "Mahamid Arabs | Flee Niger",
+    "sub": "Crossing into Nigeria",
+    "subAt": "Niger",
+    "see": "Niger military"
+   }
+  },
+  {
+   "id": "01-number",
+   "text": "Nearly 13000 people crossed into Nigeria's Yobe State last week.",
+   "src": "Arab News",
+   "vis": {
+    "type": "number",
+    "title": "Refugee Arrivals",
+    "items": [
+     {
+      "value": "13,000",
+      "label": "Arabs fleeing",
+      "at": "13000"
+     }
+    ]
+   }
+  },
+  {
+   "id": "02-photo",
+   "text": "Niger authorities ordered the minority group to leave by December 31.",
+   "src": "Africanews",
+   "vis": {
+    "type": "photo",
+    "caption": "Deadline set for December 31",
+    "at": "December",
+    "see": "Niger military"
+   }
+  },
+  {
+   "id": "03-versus",
+   "text": "Niger accuses them of supporting jihadis, but community leaders strongly deny this, calling it ethnic discrimination.",
+   "src": "Punch Newspapers",
+   "vis": {
+    "type": "versus",
+    "left": {
+     "label": "Niger",
+     "value": "Accuses of supporting jihadis",
+     "at": "Niger"
+    },
+    "right": {
+     "label": "Community",
+     "value": "Denies allegations",
+     "at": "community"
+    }
+   }
+  },
+  {
+   "id": "04-headline",
+   "text": "Nigerian President Bola Tinubu ordered selective border closures and security task forces.",
+   "src": "Arab News",
+   "vis": {
+    "type": "headline",
+    "kicker": "BORDER ACTION",
+    "big": "Nigeria Closes | Border Crossings",
+    "sub": "Security task force formed",
+    "subAt": "Nigeria",
+    "see": "Nigeria border"
+   }
+  },
+  {
+   "id": "05-photo",
+   "text": "Displaced individuals are currently placed in secured holding centers while diplomatic talks continue.",
+   "src": "Arab News",
+   "vis": {
+    "type": "photo",
+    "caption": "Secured holding centers",
+    "at": "holding",
+    "see": "refugee camp"
+   }
+  },
+  {
+   "id": "06-outro",
+   "text": "How can regional diplomacy resolve this mass displacement? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How can regional diplomacy resolve this displacement?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: Tasnim, 2026, CC BY 4.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Forced_displacement_in_Jenin_refugee_camp_after_the_destruction_of_more_than_600_homes.webm",
+   "title": "Forced displacement in Jenin refugee camp after the destruction of more than 600 homes.webm",
+   "q": "refugee camp",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: Tasnim, 2026, CC BY 4.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Forced_displacement_in_Jenin_refugee_camp_after_the_destruction_of_more_than_600_homes.webm",
+   "title": "Forced displacement in Jenin refugee camp after the destruction of more than 600 homes.webm",
+   "q": "refugee camp",
+   "seg": 1
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "FILE FOOTAGE: Tasnim, 2026, CC BY 4.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Forced_displacement_in_Jenin_refugee_camp_after_the_destruction_of_more_than_600_homes.webm",
+   "title": "Forced displacement in Jenin refugee camp after the destruction of more than 600 homes.webm",
+   "q": "refugee camp",
+   "seg": 2
+  },
+  {
+   "file": "clip-3.mp4",
+   "credit": "FILE FOOTAGE: Tasnim News, 2026, CC BY 4.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:%D8%A7%D9%84%D9%85%D8%B9%D8%A7%D9%86%D8%A7%D8%A9_%D9%85%D8%B3%D8%AA%D9%85%D8%B1%D8%A9.._%D8%BA%D8%B2%D8%A9_%D8%AA%D9%81%D8%AA%D9%82%D8%AF_%D9%84%D9%84%D8%A3%D9%85%D8%A7%D9%86_%D9%88%D9%85%D9%82%D9%88%D9%85%D8%A7%D8%AA_%D8%A7%D9%84%D8%AD%D9%8A%D8%A7%D8%A9_-_Jabalia_Refugee_Camp_-_Yousef_al-Firi_disappeared.webm",
+   "title": "المعاناة مستمرة.. غزة تفتقد للأمان ومقومات الحياة - Jabalia Refugee Camp - Yousef al-Firi disappeared.webm",
+   "q": "refugee camp",
+   "seg": 0
+  },
+  {
+   "file": "clip-4.mp4",
+   "credit": "FILE FOOTAGE: Tasnim News, 2026, CC BY 4.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:%D8%A7%D9%84%D9%85%D8%B9%D8%A7%D9%86%D8%A7%D8%A9_%D9%85%D8%B3%D8%AA%D9%85%D8%B1%D8%A9.._%D8%BA%D8%B2%D8%A9_%D8%AA%D9%81%D8%AA%D9%82%D8%AF_%D9%84%D9%84%D8%A3%D9%85%D8%A7%D9%86_%D9%88%D9%85%D9%82%D9%88%D9%85%D8%A7%D8%AA_%D8%A7%D9%84%D8%AD%D9%8A%D8%A7%D8%A9_-_Jabalia_Refugee_Camp_-_Yousef_al-Firi_disappeared.webm",
+   "title": "المعاناة مستمرة.. غزة تفتقد للأمان ومقومات الحياة - Jabalia Refugee Camp - Yousef al-Firi disappeared.webm",
+   "q": "refugee camp",
+   "seg": 1
+  },
+  {
+   "file": "clip-5.mp4",
+   "credit": "FILE FOOTAGE: Tasnim News, 2026, CC BY 4.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:%D8%A7%D9%84%D9%85%D8%B9%D8%A7%D9%86%D8%A7%D8%A9_%D9%85%D8%B3%D8%AA%D9%85%D8%B1%D8%A9.._%D8%BA%D8%B2%D8%A9_%D8%AA%D9%81%D8%AA%D9%82%D8%AF_%D9%84%D9%84%D8%A3%D9%85%D8%A7%D9%86_%D9%88%D9%85%D9%82%D9%88%D9%85%D8%A7%D8%AA_%D8%A7%D9%84%D8%AD%D9%8A%D8%A7%D8%A9_-_Jabalia_Refugee_Camp_-_Yousef_al-Firi_disappeared.webm",
+   "title": "المعاناة مستمرة.. غزة تفتقد للأمان ومقومات الحياة - Jabalia Refugee Camp - Yousef al-Firi disappeared.webm",
+   "q": "refugee camp",
+   "seg": 2
+  }
+ ],
+ "ms_voice": "en-US-BrianNeural",
+ "ms_rate": "+12%",
+ "ms_pitch": "+5Hz",
+ "ms_volume": "+8%",
+ "ms_punch": "soft"
+}
