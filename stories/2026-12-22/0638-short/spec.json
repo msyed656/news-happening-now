@@ -1,0 +1,137 @@
+{
+ "id": "0638-short",
+ "flavor": "mystery",
+ "format": "short",
+ "style": "journalism",
+ "tone": "serious",
+ "comp": "studio",
+ "voice": "af_heart",
+ "date": "Dec 22, 2026",
+ "region": "Singapore",
+ "title": "Mystery Firm Behind Record $6.3B Binance Crypto Heist #shorts",
+ "story": "The Mystery Firm Behind a Record $6.3 Billion Heist at Binance",
+ "sources": [
+  "claimsjournal.com: https://www.claimsjournal.com/news/national/2026/12/22/341949.htm",
+  "shielditnetworks.com: https://www.shielditnetworks.com/post/binance-hack",
+  "dealroom.co: https://dealroom.co/news/183460-fbi-ties-fake-startup-cita-lab-to-record-6-3b-binance-crypto-heist/",
+  "aviatrix.ai: https://aviatrix.ai/threat-research-center/fbi-north-korea-tradertraitor-cita-lab-binance-6-billion-heist-2026/",
+  "briefs.co: https://www.briefs.co/news/binance-links-6-3b-heist-to-north-korea-s-cita-lab/",
+  "pbs.org: https://www.pbs.org/newshour/world/what-to-know-about-the-6-3b-hack-on-binance-likely-the-biggest-ever-crypto-theft"
+ ],
+ "image_queries": [
+  "Binance headquarters",
+  "Singapore skyline"
+ ],
+ "footage_queries": [
+  "Singapore public housing",
+  "Binance office",
+  "Cryptocurrency exchange",
+  "computer code",
+  "cyber security",
+  "FBI seal",
+  "blockchain network",
+  "digital currency",
+  "server room",
+  "cyber attack"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "A fake blockchain startup called CITA Lab tricked a Binance engineer, leading to a record $6.3 billion crypto heist.",
+   "src": "claimsjournal.com; dealroom.co",
+   "vis": {
+    "type": "headline",
+    "kicker": "CRYPTO HEIST",
+    "big": "$6.3 Billion | Binance Stolen",
+    "sub": "Fake startup used in breach",
+    "subAt": "startup",
+    "photo": "img-1.jpg",
+    "see": "Binance headquarters",
+    "credit": "File photo: Basile Morin, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "01-photo",
+   "text": "Claims Journal and Dealroom News report that the firm posed as a Singapore entity, but its address mapped to a public housing complex.",
+   "src": "Claims Journal, Dealroom News",
+   "vis": {
+    "type": "photo",
+    "photo": "img-0.jpg",
+    "caption": "Fake Singapore address",
+    "at": "Singapore",
+    "see": "Singapore public housing",
+    "credit": "File photo: Rainer Halama, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "02-photo",
+   "text": "Officials say the hackers used a malware-laden coding assignment from a fake job interview to access internal tools.",
+   "src": "claimsjournal.com",
+   "vis": {
+    "type": "photo",
+    "photo": "img-0.jpg",
+    "caption": "Malware coding assignment",
+    "at": "coding",
+    "see": "computer code",
+    "credit": "File photo: Rainer Halama, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "03-quote",
+   "text": "The FBI states that the actors stole credentials, escalated privileges, and exfiltrated cryptocurrency from ten blockchains.",
+   "src": "claimsjournal.com; pbs.org",
+   "vis": {
+    "type": "quote",
+    "quote": "Once on the device, the actors stole credentials, escalated privileges, and exfiltrated the victim company's cryptocurrency holdings.",
+    "who": "FBI",
+    "at": "states"
+   }
+  },
+  {
+   "id": "04-versus",
+   "text": "Investigators and reporters confirmed that CITA Lab was created by TraderTraitor, a North Korean hacking group. North Korea has officially denied responsibility.",
+   "src": "claimsjournal.com; dealroom.co",
+   "vis": {
+    "type": "versus",
+    "left": {
+     "label": "FBI",
+     "value": "North Korea hackers",
+     "at": "TraderTraitor"
+    },
+    "right": {
+     "label": "North Korea",
+     "value": "Denied responsibility",
+     "at": "denied"
+    }
+   }
+  },
+  {
+   "id": "05-outro",
+   "text": "How do we stop basic job application scams from breaching major financial systems? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How do we stop basic job application scams?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Rainer Halama, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Singapore-Public_Housing-1973-74-WUS08215.jpg",
+   "title": "Singapore-Public Housing-1973-74-WUS08215.jpg",
+   "q": "Singapore public housing"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: Basile Morin, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Skylines_of_the_Central_Business_District,_Singapore_at_dusk.jpg",
+   "title": "Skylines of the Central Business District, Singapore at dusk.jpg",
+   "q": "Singapore skyline"
+  }
+ ],
+ "clips": [],
+ "speed": 1.03
+}
