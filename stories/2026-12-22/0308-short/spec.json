@@ -1,0 +1,165 @@
+{
+ "id": "0308-short",
+ "flavor": "news",
+ "format": "short",
+ "style": "editorial",
+ "tone": "conflict",
+ "comp": "studio",
+ "voice": "ms:en-US-BrianNeural",
+ "date": "Dec 22, 2026",
+ "region": "Washington D.C.",
+ "title": "Lauren Boebert Resigns From Congress Early #shorts",
+ "story": "Lauren Boebert, who lost her re-election bid, resigns from Congress before end of term",
+ "sources": [
+  "washingtonsun.com: https://www.washingtonsun.com/congress/lauren-boebert-resigns-congress",
+  "cbsnews.com: https://www.cbsnews.com/colorado/news/lauren-boebert-announces-resignation-house-floor-washington-d-c/",
+  "justjared.com: https://www.justjared.com/2026/12/21/colorado-representative-lauren-boebert-resigns-from-congress-2-weeks-before-term-ends/",
+  "hindustantimes.com: https://www.hindustantimes.com/world-news/us-news/lauren-boebert-resigns-from-us-congress-13-days-before-term-ends-saying-no-american-taxpayer-dollar-should-go-to-waste-101797892053514.html"
+ ],
+ "image_queries": [
+  "Lauren Boebert",
+  "United States Capitol"
+ ],
+ "footage_queries": [
+  "US House of Representatives chamber",
+  "United States Capitol Washington DC",
+  "Lauren Boebert"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "Lauren Boebert just resigned from Congress early, cutting her final term short by 13 days.",
+   "src": "cbsnews.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "CONGRESS RESIGNATION",
+    "big": "BOEBERT LEAVES | EARLY",
+    "sub": "Term cut short",
+    "subAt": "early,",
+    "photo": "img-1.jpg",
+    "see": "Lauren Boebert",
+    "credit": "File photo: Kurt Kaiser, CC0"
+   }
+  },
+  {
+   "id": "01-photo",
+   "text": "The Republican representative announced her immediate departure on the House floor following the final votes of the year.",
+   "src": "washingtonsun.com",
+   "vis": {
+    "type": "photo",
+    "photo": "img-0.jpg",
+    "see": "United States Capitol",
+    "caption": "House floor announcement",
+    "at": "floor",
+    "credit": "File photo: United_States_Capitol_-_west_front.jpg: Architect of the Cap, Public domain"
+   }
+  },
+  {
+   "id": "02-number",
+   "text": "Boebert stated she wanted to save about $5,000 in taxpayer money by declining a salary for the remainder of her term.",
+   "src": "hindustantimes.com",
+   "vis": {
+    "type": "number",
+    "title": "Salary saved",
+    "items": [
+     {
+      "value": "$5,000",
+      "label": "taxpayer money saved",
+      "at": "$5,000"
+     }
+    ]
+   }
+  },
+  {
+   "id": "03-headline",
+   "text": "She previously lost her November election for Colorado's 4th Congressional District to Democrat Eileen Laubacher by over 3,500 votes.",
+   "src": "justjared.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "ELECTION RESULT",
+    "big": "LOST SEAT | IN NOVEMBER",
+    "sub": "Colorado 4th District",
+    "subAt": "November",
+    "photo": "img-0.jpg",
+    "see": "Colorado map",
+    "credit": "File photo: United_States_Capitol_-_west_front.jpg: Architect of the Cap, Public domain"
+   }
+  },
+  {
+   "id": "04-photo",
+   "text": "According to Scripps News, her congressional staff will remain at work under the House clerk to continue serving constituents.",
+   "src": "cbsnews.com",
+   "vis": {
+    "type": "photo",
+    "photo": "img-1.jpg",
+    "see": "US House of Representatives chamber",
+    "caption": "Staff stays to serve",
+    "at": "staff",
+    "credit": "File photo: Kurt Kaiser, CC0"
+   }
+  },
+  {
+   "id": "05-outro",
+   "text": "What does an early resignation change for her district? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "What does an early resignation change?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: United_States_Capitol_-_west_front.jpg: Architect of the Cap, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:United_States_Capitol_west_front_edit2.jpg",
+   "title": "United States Capitol west front edit2.jpg",
+   "q": "United States Capitol"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: Kurt Kaiser, CC0",
+   "page": "https://commons.wikimedia.org/wiki/File:United_States_Capitol_11.jpg",
+   "title": "United States Capitol 11.jpg",
+   "q": "United States Capitol"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: U.S. Capitol, 2013, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:United_States_Capitol_Dome_Restoration.webm",
+   "title": "United States Capitol Dome Restoration.webm",
+   "q": "United States Capitol",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: U.S. Capitol, 2013, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:United_States_Capitol_Dome_Restoration.webm",
+   "title": "United States Capitol Dome Restoration.webm",
+   "q": "United States Capitol",
+   "seg": 1
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "FILE FOOTAGE: U.S. Capitol, 2013, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:United_States_Capitol_Dome_Restoration.webm",
+   "title": "United States Capitol Dome Restoration.webm",
+   "q": "United States Capitol",
+   "seg": 2
+  }
+ ],
+ "ms_voice": "en-US-BrianNeural",
+ "ms_rate": "+12%",
+ "ms_pitch": "+5Hz",
+ "ms_volume": "+8%",
+ "ms_punch": "soft"
+}
