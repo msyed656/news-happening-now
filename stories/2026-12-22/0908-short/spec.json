@@ -1,0 +1,188 @@
+{
+ "id": "0908-short",
+ "flavor": "news",
+ "format": "short",
+ "style": "editorial",
+ "tone": "conflict",
+ "comp": "studio",
+ "voice": "ms:en-US-BrianNeural",
+ "date": "Dec 22, 2026",
+ "region": "New York City",
+ "title": "UN Security Council Backs Caretaker Chief After Deadlock #shorts",
+ "story": "UN Security Council backs caretaker secretary general after deadlock to pick new leader",
+ "sources": [
+  "israel.com: https://www.israel.com/news/un-security-council-backs-catherine-pollard-as-caretaker-secretary-general",
+  "brusselssignal.eu: https://brusselssignal.eu/2026/12/un-security-council-backs-caretaker-chief-after-deadlock-over-guterres-successor/",
+  "jpost.com: https://www.jpost.com/international/article-918938",
+  "ghanaweb.com: https://www.ghanaweb.com/GhanaHomePage/NewsArchive/Deadlock-over-UN-leadership-Security-Council-backs-caretaker-secretary-general-2067070",
+  "clashreport.com: https://clashreport.com/world/articles/un-security-council-backs-interim-chief-after-leadership-deadlock-3yyd3glxfk6",
+  "securitycouncilreport.org: https://www.securitycouncilreport.org/whatsinblue/2026/12/secretary-general-selection-process-consultations-and-vote-on-a-draft-resolution-recommending-a-caretaker-secretary-general.php"
+ ],
+ "image_queries": [
+  "United Nations Headquarters",
+  "Catherine Pollard"
+ ],
+ "footage_queries": [
+  "United Nations headquarters",
+  "UN Security Council chamber",
+  "United Nations New York",
+  "UN General Assembly hall",
+  "United Nations flag",
+  "UN Security Council meeting",
+  "United Nations building exterior",
+  "UN delegates conference",
+  "United Nations podium",
+  "UN Secretariat building"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "For the first time since 1961, the UN Security Council is unable to pick a new head.",
+   "src": "securitycouncilreport.org",
+   "vis": {
+    "type": "headline",
+    "kicker": "HISTORIC DEADLOCK",
+    "big": "UN FAILS TO PICK | A NEW HEAD",
+    "sub": "First time since 1961",
+    "subAt": "since",
+    "photo": "img-1.jpg",
+    "see": "United Nations Headquarters",
+    "credit": "File photo: Dean Calma / IAEA, CC BY 4.0"
+   }
+  },
+  {
+   "id": "01-number",
+   "text": "After eleven informal straw polls, the council unanimously recommended Catherine Pollard as caretaker secretary-general.",
+   "src": "brusselssignal.eu",
+   "vis": {
+    "type": "number",
+    "title": "Deadlock votes",
+    "items": [
+     {
+      "value": "11",
+      "label": "informal straw polls",
+      "at": "eleven"
+     }
+    ]
+   }
+  },
+  {
+   "id": "02-quote",
+   "text": "China’s UN Ambassador Fu Cong stated Madame Pollard is well respected among the international community.",
+   "src": "israel.com",
+   "vis": {
+    "type": "quote",
+    "quote": "Madame Pollard is well respected among the international community",
+    "who": "Fu Cong, China UN Ambassador",
+    "at": "Madame"
+   }
+  },
+  {
+   "id": "03-headline",
+   "text": "Pollard is a sixty-six year old Guyanese national and long-serving UN insider who joined the organization in 1989.",
+   "src": "reuters.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "CARETAKER CHIEF",
+    "big": "CATHERINE POLLARD | TO LEAD INTERIM",
+    "sub": "Joined UN in 1989",
+    "subAt": "1989",
+    "photo": "img-0.jpg",
+    "see": "Catherine Pollard",
+    "credit": "File photo: Ministry of Foreign Affairs of Poland, CC BY 3.0 pl"
+   }
+  },
+  {
+   "id": "04-number",
+   "text": "Her proposed interim mandate runs for two months, from January 1 to February 28, 2027.",
+   "src": "securitycouncilreport.org",
+   "vis": {
+    "type": "number",
+    "title": "Interim mandate",
+    "items": [
+     {
+      "value": "2",
+      "label": "months duration",
+      "at": "two"
+     }
+    ]
+   }
+  },
+  {
+   "id": "05-photo",
+   "text": "The UN General Assembly is expected to vote on and finalize her appointment next.",
+   "src": "israel.com",
+   "vis": {
+    "type": "photo",
+    "photo": "img-0.jpg",
+    "caption": "General Assembly vote next",
+    "see": "United Nations General Assembly Hall",
+    "at": "General",
+    "credit": "File photo: Ministry of Foreign Affairs of Poland, CC BY 3.0 pl"
+   }
+  },
+  {
+   "id": "06-outro",
+   "text": "How can the UN fix its leadership deadlock? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How can the UN fix its leadership deadlock?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Ministry of Foreign Affairs of Poland, CC BY 3.0 pl",
+   "page": "https://commons.wikimedia.org/wiki/File:Catherine_Pollard,_Arkady_Rzegocki.jpg",
+   "title": "Catherine Pollard, Arkady Rzegocki.jpg",
+   "q": "Catherine Pollard"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: Dean Calma / IAEA, CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Catherine_Pollard,_2025.jpg",
+   "title": "Catherine Pollard, 2025.jpg",
+   "q": "Catherine Pollard"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: SDSN, 2023, CC BY 3.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Jeffrey_Sachs_Testimony_at_the_UN_Security_Council_Meeting.webm",
+   "title": "Jeffrey Sachs Testimony at the UN Security Council Meeting.webm",
+   "q": "UN Security Council meeting",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: SDSN, 2023, CC BY 3.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Jeffrey_Sachs_Testimony_at_the_UN_Security_Council_Meeting.webm",
+   "title": "Jeffrey Sachs Testimony at the UN Security Council Meeting.webm",
+   "q": "UN Security Council meeting",
+   "seg": 1
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "FILE FOOTAGE: SDSN, 2023, CC BY 3.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Jeffrey_Sachs_Testimony_at_the_UN_Security_Council_Meeting.webm",
+   "title": "Jeffrey Sachs Testimony at the UN Security Council Meeting.webm",
+   "q": "UN Security Council meeting",
+   "seg": 2
+  }
+ ],
+ "ms_voice": "en-US-BrianNeural",
+ "ms_rate": "+12%",
+ "ms_pitch": "+5Hz",
+ "ms_volume": "+8%",
+ "ms_punch": "soft"
+}
