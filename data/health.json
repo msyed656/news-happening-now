@@ -1,19 +1,6 @@
 {
  "checks": [
   {
-   "at": "2026-12-17T07:09:12.739Z",
-   "ok": false,
-   "problems": [
-    {
-     "what": "Run 49993493604 failed",
-     "detail": "Azure voice failed: check AZURE_SPEECH_KEY / region, or the free monthly limit.",
-     "fix": "human",
-     "log": "make\tMake the video\t2026-12-17T07:08:03.6597232Z     throw new Error(`Gemini ${r.status}: ${j.error?.message}`);\nmake\tMake the video\t2026-12-17T07:08:03.6600168Z Error: Gemini 402: Your prepayment credits are depleted. Please go to AI Studio at https://aistudio.google.com/projects to manage your project and billing. Adding funds can also move you to a higher tier with higher rate limits. See your progress at https://aistudio.google.com/billing. For billing questions, contact Cloud Billing support. Learn more at https://aistudio.google.com/docs/billing#prepay. \nmake\tMake the video\t2026-12-17T07:08:03.6687230Z ##[error]Process completed with exit code 1."
-    }
-   ],
-   "actions": []
-  },
-  {
    "at": "2026-12-17T07:23:13.320Z",
    "ok": false,
    "problems": [
@@ -6667,7 +6654,26 @@
     }
    ],
    "actions": []
+  },
+  {
+   "at": "2026-12-22T18:04:53.511Z",
+   "ok": false,
+   "problems": [
+    {
+     "what": "Hourly Short is late",
+     "detail": "last one uploaded 2.3 h ago: https://youtube.com/shorts/k-FSxoS1RVs"
+    },
+    {
+     "what": "Run 51111724199 failed",
+     "detail": "Render crashed (browser/memory).",
+     "fix": "retry",
+     "log": "make\tMake the video\t2026-12-22T17:14:57.3360086Z if (spec.pronunciation_hold?.length) throw new Error(`pronunciation still wrong for: ${spec.pronunciation_hold.join(', ')} (add a respelling to kit/qa/news-terms.tsv); not uploaded`);\nmake\tMake the video\t2026-12-22T17:14:57.3362069Z Error: pronunciation still wrong for: Urumqi (add a respelling to kit/qa/news-terms.tsv); not uploaded\nmake\tMake the video\t2026-12-22T17:14:57.3405908Z UPLOAD FAILED: \nmake\tMake the video\t2026-12-22T17:14:57.3682160Z ##[error]Process completed with exit code 1."
+    }
+   ],
+   "actions": [
+    "restarted the hourly Short chain"
+   ]
   }
  ],
- "status": "Run 51111724199 failed"
+ "status": "Hourly Short is late; Run 51111724199 failed"
 }
