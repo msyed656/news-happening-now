@@ -1,0 +1,152 @@
+{
+ "id": "1709-short",
+ "flavor": "mystery",
+ "format": "short",
+ "style": "journalism",
+ "tone": "tragedy",
+ "comp": "studio",
+ "voice": "af_heart",
+ "date": "Dec 22, 2026",
+ "region": "China",
+ "title": "China Reports First MERS Coronavirus Cases Since 2015 #shorts",
+ "story": "What to Know About the Mysterious New Coronavirus Cases in China",
+ "sources": [
+  "umn.edu: https://www.cidrap.umn.edu/mers-cov/china-reports-3-mers-cases-people-no-travel-history",
+  "express.co.uk: https://www.express.co.uk/news/world/2276235/mystery-virus-outbreak-china-sparks-mers",
+  "unn.ua: https://unn.ua/en/news/the-who-has-launched-an-investigation-into-mysterious-cases-of-a-deadly-coronavirus-in-china-what-scientists-are-concerned-about"
+ ],
+ "image_queries": [
+  "Urumqi skyline",
+  "World Health Organization headquarters"
+ ],
+ "footage_queries": [
+  "Urumqi street",
+  "Xinjiang hospital",
+  "World Health Organization building",
+  "dromedary camel",
+  "medical laboratory research",
+  "hospital interior",
+  "disease surveillance",
+  "health clinic China",
+  "pharmaceutical testing",
+  "public health sign"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "China reported three cases of MERS coronavirus.",
+   "src": "umn.edu",
+   "vis": {
+    "type": "headline",
+    "kicker": "MERS CASES",
+    "big": "Cases in China | Puzzle Experts",
+    "sub": "First since 2015",
+    "subAt": "MERS",
+    "photo": "img-0.jpg",
+    "see": "Urumqi",
+    "credit": "File photo: Wikiwakhan, CC0"
+   }
+  },
+  {
+   "id": "01-number",
+   "text": "Patients aged fifty or older were admitted to hospitals in Urumqi between November 17 and November 21.",
+   "src": "express.co.uk",
+   "vis": {
+    "type": "number",
+    "title": "Hospitalized Patients",
+    "items": [
+     {
+      "value": "3",
+      "label": "confirmed cases"
+     }
+    ]
+   }
+  },
+  {
+   "id": "02-headline",
+   "text": "Authorities confirm one patient has died from multiple organ failure.",
+   "src": "unn.ua",
+   "vis": {
+    "type": "headline",
+    "kicker": "TRAGIC UPDATE",
+    "big": "One Patient | Has Died",
+    "sub": "Multiple organ failure",
+    "subAt": "died",
+    "photo": "img-0.jpg",
+    "see": "hospital",
+    "credit": "File photo: Wikiwakhan, CC0"
+   }
+  },
+  {
+   "id": "03-quote",
+   "text": "The World Health Organization stated, \"China has reported that none of the three cases had a history of international travel or travel outside Urumqi during the 14 days preceding symptom onset, and none reported contact with MERS cases, camels or camel-derived products.\"",
+   "src": "umn.edu",
+   "vis": {
+    "type": "quote",
+    "quote": "none of the three cases had a history of international travel",
+    "who": "World Health Organization",
+    "at": "stated"
+   }
+  },
+  {
+   "id": "04-number",
+   "text": "Officials traced 367 contacts for observation, finding no secondary infections.",
+   "src": "unn.ua",
+   "vis": {
+    "type": "number",
+    "title": "Contact Tracing",
+    "items": [
+     {
+      "value": "367",
+      "label": "contacts traced",
+      "at": "367"
+     }
+    ]
+   }
+  },
+  {
+   "id": "05-photo",
+   "text": "The exact source remains a mystery because no epidemiological link connects the cases.",
+   "src": "express.co.uk",
+   "vis": {
+    "type": "photo",
+    "photo": "img-1.jpg",
+    "caption": "Investigation ongoing in Urumqi",
+    "at": "mystery",
+    "see": "Urumqi",
+    "credit": "File photo: Wikiwakhan, CC0"
+   }
+  },
+  {
+   "id": "06-outro",
+   "text": "How do we trace unknown virus sources before they spread? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How do we trace unknown virus sources?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Wikiwakhan, CC0",
+   "page": "https://commons.wikimedia.org/wiki/File:%22Welcome_to_Urumqi%22_sign.jpg",
+   "title": "\"Welcome to Urumqi\" sign.jpg",
+   "q": "Urumqi"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: Wikiwakhan, CC0",
+   "page": "https://commons.wikimedia.org/wiki/File:Inside_of_Urumqi_catholic_church.jpg",
+   "title": "Inside of Urumqi catholic church.jpg",
+   "q": "Urumqi"
+  }
+ ],
+ "clips": [],
+ "pronunciation_hold": [
+  "Urumqi"
+ ],
+ "speed": 1.03
+}
