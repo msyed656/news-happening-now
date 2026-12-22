@@ -1,0 +1,205 @@
+{
+ "id": "0939-short",
+ "flavor": "mystery",
+ "format": "short",
+ "style": "collage",
+ "tone": "science",
+ "comp": "studio",
+ "voice": "af_heart",
+ "date": "Dec 22, 2026",
+ "region": "Urumqi",
+ "title": "Mystery MERS Cases Emerge in China After Decade #shorts",
+ "story": "Mystery MERS cases in China prompt concern over how it is spreading",
+ "sources": [
+  "newsnationnow.com: https://www.newsnationnow.com/health/new-mers-china-world-health-organization/",
+  "bestdocsnetwork.com: https://bestdocsnetwork.com/education/mers-virus-china-cases-symptoms/",
+  "straitstimes.com: https://www.straitstimes.com/asia/east-asia/mers-cases-in-china-unusual-but-not-alarming-say-experts"
+ ],
+ "image_queries": [
+  "Urumqi skyline",
+  "World Health Organization headquarters"
+ ],
+ "footage_queries": [
+  "Urumqi street",
+  "hospital building China",
+  "medical laboratory",
+  "World Health Organization",
+  "camel desert",
+  "hospital interior",
+  "Urumqi architecture",
+  "medical testing",
+  "health workers",
+  "Xinjiang city"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "Three laboratory-confirmed MERS cases have emerged in China, marking the country's first cases since 2015.",
+   "src": "bestdocsnetwork.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "MERS IN CHINA",
+    "big": "First Cases | In Decade",
+    "sub": "Three confirmed infections",
+    "subAt": "Three",
+    "photo": "img-0.jpg",
+    "see": "Urumqi skyline",
+    "credit": "File photo: Caitriana Nicholson from 北京 ~ Beijing, 中国 ~ China, CC BY-SA 2.0"
+   }
+  },
+  {
+   "id": "01-photo",
+   "text": "China's National Disease Control and Prevention Administration says hospital admissions in Urumqi occurred on November 17, 19, and 21, resulting in one fatality from multiple organ failure.",
+   "src": "newsnationnow.com",
+   "vis": {
+    "type": "photo",
+    "photo": "img-1.jpg",
+    "caption": "Hospital admissions in Urumqi",
+    "sub": "November admissions",
+    "at": "Urumqi",
+    "see": "hospital building China",
+    "credit": "File photo: Radosław Botev, CC BY 3.0 pl"
+   }
+  },
+  {
+   "id": "02-number",
+   "text": "Chinese authorities have traced 367 contacts, while genomic sequencing shows over 99% genetic similarity to camel virus sequences from Kazakhstan.",
+   "src": "straitstimes.com",
+   "vis": {
+    "type": "number",
+    "title": "Contact Tracing",
+    "items": [
+     {
+      "value": "367",
+      "label": "contacts traced",
+      "at": "367"
+     },
+     {
+      "value": "99%",
+      "label": "genetic similarity",
+      "at": "99%"
+     }
+    ]
+   },
+   "say": "Chinese authorities have traced 367 contacts, while genomic sequencing shows over 99% genetic similarity to camel virus sequences from Kazakh-stan."
+  },
+  {
+   "id": "03-quote",
+   "text": "The World Health Organization states that the source of the infections remains unknown as health authorities continue to investigate.",
+   "src": "bestdocsnetwork.com",
+   "vis": {
+    "type": "quote",
+    "quote": "remains unknown as health authorities continue to investigate",
+    "who": "World Health Organization",
+    "at": "unknown"
+   }
+  },
+  {
+   "id": "04-headline",
+   "text": "Chinese authorities confirm that none of the three patients had traveled abroad or had known direct exposure to camels.",
+   "src": "newsnationnow.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "UNCONFIRMED SOURCE",
+    "big": "No Travel | Or Camel Link",
+    "sub": "Exact transmission unknown",
+    "subAt": "travel",
+    "photo": "img-0.jpg",
+    "see": "camel desert",
+    "credit": "File photo: Caitriana Nicholson from 北京 ~ Beijing, 中国 ~ China, CC BY-SA 2.0"
+   }
+  },
+  {
+   "id": "05-outro",
+   "text": "How should health authorities prevent future outbreaks when the source of a virus remains completely unknown? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How do we prevent outbreaks with unknown sources?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Caitriana Nicholson from 北京 ~ Beijing, 中国 ~ China, CC BY-SA 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Urumqi_skyline_(8062737951).jpg",
+   "title": "Urumqi skyline (8062737951).jpg",
+   "q": "Urumqi skyline"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: Radosław Botev, CC BY 3.0 pl",
+   "page": "https://commons.wikimedia.org/wiki/File:Urumqi_skyline_(2).jpg",
+   "title": "Urumqi skyline (2).jpg",
+   "q": "Urumqi skyline"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: National Institute for Occupational Safety and Health, Cente, 2017, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:NIOSH_Health_Hazard_Evaluation_Program_-_Medical_Testing_at_a_Workplace.webm",
+   "title": "NIOSH Health Hazard Evaluation Program - Medical Testing at a Workplace.webm",
+   "q": "medical testing",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: National Institute for Occupational Safety and Health, Cente, 2017, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:NIOSH_Health_Hazard_Evaluation_Program_-_Medical_Testing_at_a_Workplace.webm",
+   "title": "NIOSH Health Hazard Evaluation Program - Medical Testing at a Workplace.webm",
+   "q": "medical testing",
+   "seg": 1
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "FILE FOOTAGE: National Institute for Occupational Safety and Health, Cente, 2017, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:NIOSH_Health_Hazard_Evaluation_Program_-_Medical_Testing_at_a_Workplace.webm",
+   "title": "NIOSH Health Hazard Evaluation Program - Medical Testing at a Workplace.webm",
+   "q": "medical testing",
+   "seg": 2
+  },
+  {
+   "file": "clip-3.mp4",
+   "credit": "FILE FOOTAGE: Centers for Disease Control and Prevention, 2016, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Making_the_Business_Case-_Community_Health_Workers_Bridge_Health_Care_Gap.webm",
+   "title": "Making the Business Case- Community Health Workers Bridge Health Care Gap.webm",
+   "q": "health workers",
+   "seg": 0
+  },
+  {
+   "file": "clip-4.mp4",
+   "credit": "FILE FOOTAGE: Centers for Disease Control and Prevention, 2016, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Making_the_Business_Case-_Community_Health_Workers_Bridge_Health_Care_Gap.webm",
+   "title": "Making the Business Case- Community Health Workers Bridge Health Care Gap.webm",
+   "q": "health workers",
+   "seg": 1
+  },
+  {
+   "file": "clip-5.mp4",
+   "credit": "FILE FOOTAGE: Centers for Disease Control and Prevention, 2016, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Making_the_Business_Case-_Community_Health_Workers_Bridge_Health_Care_Gap.webm",
+   "title": "Making the Business Case- Community Health Workers Bridge Health Care Gap.webm",
+   "q": "health workers",
+   "seg": 2
+  }
+ ],
+ "pronunciation_hold": [
+  "Urumqi"
+ ],
+ "speed": 1.03
+}
