@@ -1,0 +1,313 @@
+{
+ "id": "0008-short",
+ "flavor": "news",
+ "format": "short",
+ "style": "editorial",
+ "tone": "conflict",
+ "comp": "studio",
+ "voice": "ms:en-US-BrianNeural",
+ "date": "Dec 22, 2026",
+ "region": "Washington",
+ "title": "Lauren Boebert Resigns From House And Launches Cameo #shorts",
+ "story": "Lauren Boebert Launches Cameo Within Minutes Of Resigning House Seat",
+ "sources": [
+  "mediaite.com: https://www.mediaite.com/politics/lauren-boebert-launches-138-cameo-shortly-after-resigning-from-congress/",
+  "forbes.com: https://www.forbes.com/sites/conormurray/2026/12/21/lauren-boebert-abruptly-resigns-from-congress-and-launches-cameo-account/",
+  "wfmynews2.com: https://www.wfmynews2.com/article/news/nation-world/lauren-boebert-resigns-house-congress/507-cd28dc2e-380d-4e7f-b9a1-4d113adc8b23",
+  "cbsnews.com: https://www.cbsnews.com/colorado/news/lauren-boebert-announces-resignation-house-floor-washington-d-c/",
+  "kunc.org: https://www.kunc.org/politics/2026-12-21/rep-lauren-boebert-resigns-her-seat-in-congress-immediately",
+  "rawstory.com: https://www.rawstory.com/lauren-boebert-congress-cameo/"
+ ],
+ "image_queries": [
+  "Lauren Boebert",
+  "US Capitol Washington DC"
+ ],
+ "footage_queries": [
+  "US House of Representatives chamber",
+  "US Capitol steps Washington",
+  "Lauren Boebert",
+  "US Capitol Washington DC",
+  "US Capitol exterior",
+  "US House floor",
+  "Washington DC Capitol",
+  "US Capitol dome",
+  "US Capitol building",
+  "Lauren Boebert Congress"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "Minutes after resigning from Congress, outgoing Representative Lauren Boebert launched an active account on Cameo.",
+   "src": "mediaite.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "CAMEO LAUNCH",
+    "big": "Boebert Joins | Cameo Minutes | After Resigning",
+    "sub": "Outgoing House member",
+    "subAt": "Minutes",
+    "photo": "img-0.jpg",
+    "see": "Lauren Boebert",
+    "credit": "File photo: House Creative Services, Public domain"
+   }
+  },
+  {
+   "id": "01-number",
+   "text": "Boebert announced her immediate resignation on the House floor on Monday afternoon, trimming 13 days off her term.",
+   "src": "cbsnews.com",
+   "vis": {
+    "type": "number",
+    "title": "Term Trimming",
+    "items": [
+     {
+      "value": "13 days",
+      "label": "trimmed off term",
+      "at": "13"
+     }
+    ]
+   }
+  },
+  {
+   "id": "02-number",
+   "text": "Outside the Capitol, she explained she wanted to avoid siphoning $5,000 of taxpayer salary before starting private life.",
+   "src": "forbes.com",
+   "vis": {
+    "type": "number",
+    "title": "Taxpayer Savings",
+    "items": [
+     {
+      "value": "$5,000",
+      "label": "salary saved",
+      "at": "$5,000"
+     }
+    ]
+   }
+  },
+  {
+   "id": "03-quote",
+   "text": "Boebert stated on the House floor, \"Today, after much prayer and reflection and with a grateful heart, I am announcing, immediately, my resignation from the United States Congress.\"",
+   "src": "wfmynews2.com",
+   "vis": {
+    "type": "quote",
+    "quote": "Today, after much prayer and reflection and with a grateful heart, I am announcing, immediately, my resignation from the United States Congress.",
+    "who": "Lauren Boebert, U.S. Representative",
+    "at": "Today"
+   }
+  },
+  {
+   "id": "04-number",
+   "text": "Her Cameo profile offered personalized video messages with prices ranging from $125 to $1,546 for business requests.",
+   "src": "rawstory.com",
+   "vis": {
+    "type": "number",
+    "title": "Cameo Pricing",
+    "items": [
+     {
+      "value": "$125",
+      "label": "standard message",
+      "at": "$125"
+     },
+     {
+      "value": "$1,546",
+      "label": "business request",
+      "at": "$1,546"
+     }
+    ]
+   }
+  },
+  {
+   "id": "05-headline",
+   "text": "Incoming Democratic Representative Eileen Laubacher will take office after the 120th Congress is sworn in.",
+   "src": "kunc.org",
+   "vis": {
+    "type": "headline",
+    "kicker": "SUCCESSION",
+    "big": "Laubacher Set | To Take Office | In January",
+    "sub": "Colorado 4th District",
+    "subAt": "Laubacher",
+    "photo": "img-1.jpg",
+    "see": "Eileen Laubacher",
+    "credit": "File photo: U.S. Navy, Public domain"
+   }
+  },
+  {
+   "id": "06-outro",
+   "text": "How should ethics rules handle politicians immediately transitioning to digital platforms? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How should ethics rules handle digital platform transitions?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: House Creative Services, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Lauren_Boebert_117th_U.S_Congress.jpg",
+   "title": "Lauren Boebert 117th U.S Congress.jpg",
+   "q": "Lauren Boebert"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: U.S. Navy, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Eileen_H._Laubacher_(3).jpg",
+   "title": "Eileen H. Laubacher (3).jpg",
+   "q": "Eileen Laubacher"
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: Gage Skidmore, CC BY-SA 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Lauren_Boebert_-_53069359580.jpg",
+   "title": "Lauren Boebert - 53069359580.jpg",
+   "q": "Lauren Boebert"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: U.S. House of Representatives, 2025, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Thomas_Massie_on_Epstein_Files_Transparency_Act,_U.S._House_of_Representatives,_November_18,_2025.ogg",
+   "title": "Thomas Massie on Epstein Files Transparency Act, U.S. House of Representatives, November 18, 2025.ogg",
+   "q": "US House of Representatives chamber",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: U.S. House of Representatives, 2025, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Thomas_Massie_on_Epstein_Files_Transparency_Act,_U.S._House_of_Representatives,_November_18,_2025.ogg",
+   "title": "Thomas Massie on Epstein Files Transparency Act, U.S. House of Representatives, November 18, 2025.ogg",
+   "q": "US House of Representatives chamber",
+   "seg": 1
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "FILE FOOTAGE: U.S. House of Representatives, 2025, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Thomas_Massie_on_Epstein_Files_Transparency_Act,_U.S._House_of_Representatives,_November_18,_2025.ogg",
+   "title": "Thomas Massie on Epstein Files Transparency Act, U.S. House of Representatives, November 18, 2025.ogg",
+   "q": "US House of Representatives chamber",
+   "seg": 2
+  },
+  {
+   "file": "clip-3.mp4",
+   "credit": "FILE FOOTAGE: USDAgov, Take, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:World_War_II_aircraft_fly_above_the_skies_of_Washington,_D_C_on_Friday,_May_8,_2015_on_the_70th_anniversary_of_Victory_in_Europe_(VE)_Day,_as_part_of_the_Arsenal_of_Democracy_World_War_II_Victory_Capitol_Flyove_(20150508-OC-LSC-0105).webm",
+   "title": "World War II aircraft fly above the skies of Washington, D C on Friday, May 8, 2015 on the 70th anniversary of Victory in Europe (VE) Day, as part of the Arsenal of Democracy World War II Victory Capitol Flyove (20150508-OC-LSC-0105).webm",
+   "q": "US Capitol Washington DC",
+   "seg": 0
+  },
+  {
+   "file": "clip-4.mp4",
+   "credit": "FILE FOOTAGE: USDAgov, Take, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:World_War_II_aircraft_fly_above_the_skies_of_Washington,_D_C_on_Friday,_May_8,_2015_on_the_70th_anniversary_of_Victory_in_Europe_(VE)_Day,_as_part_of_the_Arsenal_of_Democracy_World_War_II_Victory_Capitol_Flyove_(20150508-OC-LSC-0105).webm",
+   "title": "World War II aircraft fly above the skies of Washington, D C on Friday, May 8, 2015 on the 70th anniversary of Victory in Europe (VE) Day, as part of the Arsenal of Democracy World War II Victory Capitol Flyove (20150508-OC-LSC-0105).webm",
+   "q": "US Capitol Washington DC",
+   "seg": 1
+  },
+  {
+   "file": "clip-5.mp4",
+   "credit": "FILE FOOTAGE: USDAgov, Take, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:World_War_II_aircraft_fly_above_the_skies_of_Washington,_D_C_on_Friday,_May_8,_2015_on_the_70th_anniversary_of_Victory_in_Europe_(VE)_Day,_as_part_of_the_Arsenal_of_Democracy_World_War_II_Victory_Capitol_Flyove_(20150508-OC-LSC-0105).webm",
+   "title": "World War II aircraft fly above the skies of Washington, D C on Friday, May 8, 2015 on the 70th anniversary of Victory in Europe (VE) Day, as part of the Arsenal of Democracy World War II Victory Capitol Flyove (20150508-OC-LSC-0105).webm",
+   "q": "US Capitol Washington DC",
+   "seg": 2
+  },
+  {
+   "file": "clip-6.mp4",
+   "credit": "FILE FOOTAGE: U.S. Capitol, 2015, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:New_U.S._Capitol_Dome_Cupola_Windows.webm",
+   "title": "New U.S. Capitol Dome Cupola Windows.webm",
+   "q": "US Capitol dome",
+   "seg": 0
+  },
+  {
+   "file": "clip-7.mp4",
+   "credit": "FILE FOOTAGE: U.S. Capitol, 2015, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:New_U.S._Capitol_Dome_Cupola_Windows.webm",
+   "title": "New U.S. Capitol Dome Cupola Windows.webm",
+   "q": "US Capitol dome",
+   "seg": 1
+  },
+  {
+   "file": "clip-8.mp4",
+   "credit": "FILE FOOTAGE: U.S. Capitol, 2015, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:New_U.S._Capitol_Dome_Cupola_Windows.webm",
+   "title": "New U.S. Capitol Dome Cupola Windows.webm",
+   "q": "US Capitol dome",
+   "seg": 2
+  },
+  {
+   "file": "clip-9.mp4",
+   "credit": "FILE FOOTAGE: The White House, 2026, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:President_Trump_Gaggles_with_Press_upon_Arrival_at_the_Capitol_Building,_Jun._24,_2026.webm",
+   "title": "President Trump Gaggles with Press upon Arrival at the Capitol Building, Jun. 24, 2026.webm",
+   "q": "US Capitol building",
+   "seg": 0
+  },
+  {
+   "file": "clip-10.mp4",
+   "credit": "FILE FOOTAGE: The White House, 2026, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:President_Trump_Gaggles_with_Press_upon_Arrival_at_the_Capitol_Building,_Jun._24,_2026.webm",
+   "title": "President Trump Gaggles with Press upon Arrival at the Capitol Building, Jun. 24, 2026.webm",
+   "q": "US Capitol building",
+   "seg": 1
+  },
+  {
+   "file": "clip-11.mp4",
+   "credit": "FILE FOOTAGE: The White House, 2026, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:President_Trump_Gaggles_with_Press_upon_Arrival_at_the_Capitol_Building,_Jun._24,_2026.webm",
+   "title": "President Trump Gaggles with Press upon Arrival at the Capitol Building, Jun. 24, 2026.webm",
+   "q": "US Capitol building",
+   "seg": 2
+  },
+  {
+   "file": "clip-12.mp4",
+   "credit": "FILE FOOTAGE: Chief National Guard Bureau, 2021, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:210112-Z-DZ751-0001_B-roll_of_Army_Gen._Daniel_Hokanson_visiting_National_Guard_members_preparing_to_support_the_upcoming_inauguration,_U.S._Capitol,_Washington,_D.C.,_Jan._12,_2021.webm",
+   "title": "210112-Z-DZ751-0001 B-roll of Army Gen. Daniel Hokanson visiting National Guard members preparing to support the upcoming inauguration, U.S. Capitol, Washington, D.C., Jan. 12, 2021.webm",
+   "q": "US Capitol Washington DC",
+   "seg": 0
+  },
+  {
+   "file": "clip-13.mp4",
+   "credit": "FILE FOOTAGE: Chief National Guard Bureau, 2021, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:210112-Z-DZ751-0001_B-roll_of_Army_Gen._Daniel_Hokanson_visiting_National_Guard_members_preparing_to_support_the_upcoming_inauguration,_U.S._Capitol,_Washington,_D.C.,_Jan._12,_2021.webm",
+   "title": "210112-Z-DZ751-0001 B-roll of Army Gen. Daniel Hokanson visiting National Guard members preparing to support the upcoming inauguration, U.S. Capitol, Washington, D.C., Jan. 12, 2021.webm",
+   "q": "US Capitol Washington DC",
+   "seg": 1
+  }
+ ],
+ "ms_voice": "en-US-BrianNeural",
+ "ms_rate": "+12%",
+ "ms_pitch": "+5Hz",
+ "ms_volume": "+8%",
+ "ms_punch": "soft"
+}
