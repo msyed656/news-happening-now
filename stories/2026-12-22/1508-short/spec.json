@@ -1,0 +1,196 @@
+{
+ "id": "1508-short",
+ "flavor": "news",
+ "format": "short",
+ "style": "editorial",
+ "tone": "tragedy",
+ "comp": "studio",
+ "voice": "af_heart",
+ "date": "Dec 22, 2026",
+ "region": "Southern Iraq",
+ "title": "US Strike Kills Three Iranians In Iraq As Tehran Vows Revenge #shorts",
+ "story": "Tehran vows ‘painful revenge’ after US strike kills three Iranians inside Iraq",
+ "sources": [
+  "bssnews.net: https://www.bssnews.net/international/459390",
+  "al-monitor.com: https://www.al-monitor.com/originals/2026/12/iran-condemns-us-attack-iraq-killed-three-iranians",
+  "cbsnews.com: https://www.cbsnews.com/news/iran-iraq-tehran-security-chief-painful-revenge-hasty-assassinations/",
+  "theguardian.com: https://www.theguardian.com/world/2026/dec/22/iran-vows-painful-revenge-us-attack-iraq",
+  "thenewregion.com: https://thenewregion.com/posts/7482",
+  "indiatimes.com: https://timesofindia.indiatimes.com/world/middle-east/iran-blames-us-for-hasty-assassinations-in-iraq-vows-painful-revenge/articleshow/136955237.cms"
+ ],
+ "image_queries": [
+  "Basra Iraq",
+  "Baghdad highway"
+ ],
+ "footage_queries": [
+  "Iraq highway",
+  "Basra Baghdad highway",
+  "Dhi Qar province Iraq",
+  "Southern Iraq",
+  "US drone strike Iraq",
+  "Kataeb Hezbollah",
+  "Iranian Foreign Ministry",
+  "Baghdad Iraq",
+  "Basra Iraq",
+  "Iraq protests"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "A vehicle strike on a highway in southern Iraq left four charred bodies inside.",
+   "src": "theguardian.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "FATAL STRIKE",
+    "big": "Four Killed | In Southern Iraq",
+    "sub": "Vehicle hit on highway",
+    "subAt": "strike",
+    "see": "Basra Iraq"
+   }
+  },
+  {
+   "id": "01-number",
+   "text": "Reports say three Iranian nationals and one Iraqi commander from the pro-Iran Kataeb Hezbollah group died.",
+   "src": "cbsnews.com",
+   "vis": {
+    "type": "number",
+    "title": "Casualties",
+    "items": [
+     {
+      "value": "4",
+      "label": "Total killed"
+     }
+    ],
+    "bg": "clip-4.mp4",
+    "credit": "FILE FOOTAGE: U.S. Central Command Public Affairs, 2019, Public domain (US government, DVIDS)"
+   },
+   "say": "Reports say three Iranian nationals and one Iraqi commander from the pro-Iran Kuh-tah-eb Hez-buh-lah group died."
+  },
+  {
+   "id": "02-quote",
+   "text": "Iran's security chief Mohsen Rezaei warned of painful revenge, calling the incident a hasty assassination.",
+   "src": "theguardian.com",
+   "vis": {
+    "type": "quote",
+    "quote": "A painful revenge awaits them.",
+    "who": "Mohsen Rezaei, Iran's security chief",
+    "at": "revenge",
+    "bg": "clip-3.mp4",
+    "credit": "FILE FOOTAGE: Combined Joint Task Force - Operation Inherent Resolve, 2015, Public domain (US government, DVIDS)"
+   },
+   "say": "Iran's security chief Mo-sen Rez-ah-ee warned of painful revenge, calling the incident a hasty assassination."
+  },
+  {
+   "id": "03-headline",
+   "text": "Iran's Foreign Ministry condemned the attack as a terrorist act by criminal Americans.",
+   "src": "al-monitor.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "TEHRAN REACTION",
+    "big": "Iran Condemns | US Attack",
+    "sub": "Foreign ministry statement",
+    "subAt": "attack",
+    "photo": "clip-3.mp4",
+    "see": "Iranian Foreign Ministry",
+    "credit": "FILE FOOTAGE: Combined Joint Task Force - Operation Inherent Resolve, 2015, Public domain (US government, DVIDS)"
+   }
+  },
+  {
+   "id": "04-headline",
+   "text": "Iraqi Prime Minister Ali al-Zaidi called the strike a blatant violation of international law and ordered an inquiry.",
+   "src": "theguardian.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "IRAQ INQUIRY",
+    "big": "Sovereignty | Violated",
+    "sub": "Official investigation ordered",
+    "subAt": "inquiry",
+    "photo": "clip-4.mp4",
+    "see": "Baghdad Iraq",
+    "credit": "FILE FOOTAGE: U.S. Central Command Public Affairs, 2019, Public domain (US government, DVIDS)"
+   }
+  },
+  {
+   "id": "05-versus",
+   "text": "The United States has not officially claimed responsibility for the attack.",
+   "src": "cbsnews.com",
+   "vis": {
+    "type": "versus",
+    "left": {
+     "label": "Accusation",
+     "value": "Blamed on US",
+     "at": "States"
+    },
+    "right": {
+     "label": "Official",
+     "value": "No claim made",
+     "at": "officially"
+    }
+   }
+  },
+  {
+   "id": "06-outro",
+   "text": "How can regional authorities prevent further escalation from this strike? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How can authorities prevent escalation from this strike?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: Fars News Agency, 2022, CC BY 4.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Iranian_foreign_ministry_spokesman_speaking_about_Hamid_Noury%27s_%22show_trial%22.webm",
+   "title": "Iranian foreign ministry spokesman speaking about Hamid Noury's \"show trial\".webm",
+   "q": "Iranian Foreign Ministry",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: Fars News Agency, 2022, CC BY 4.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Iranian_foreign_ministry_spokesman_speaking_about_Hamid_Noury%27s_%22show_trial%22.webm",
+   "title": "Iranian foreign ministry spokesman speaking about Hamid Noury's \"show trial\".webm",
+   "q": "Iranian Foreign Ministry",
+   "seg": 1
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "FILE FOOTAGE: Fars News Agency, 2022, CC BY 4.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Iranian_foreign_ministry_spokesman_speaking_about_Hamid_Noury%27s_%22show_trial%22.webm",
+   "title": "Iranian foreign ministry spokesman speaking about Hamid Noury's \"show trial\".webm",
+   "q": "Iranian Foreign Ministry",
+   "seg": 2
+  },
+  {
+   "file": "clip-3.mp4",
+   "credit": "FILE FOOTAGE: Combined Joint Task Force - Operation Inherent Resolve, 2015, Public domain (US government, DVIDS)",
+   "old": true,
+   "rel": true,
+   "page": "https://www.dvidshub.net/video/435307/nov-11-cjtf-oir-strikes-isil-ied-near-sinjar",
+   "title": "Nov. 11: CJTF-OIR Strikes ISIL IED Near Sinjar",
+   "q": "Iraq highway",
+   "seg": 0
+  },
+  {
+   "file": "clip-4.mp4",
+   "credit": "FILE FOOTAGE: U.S. Central Command Public Affairs, 2019, Public domain (US government, DVIDS)",
+   "old": true,
+   "rel": true,
+   "page": "https://www.dvidshub.net/video/732972/marines-landing-baghdad-embassy-compound",
+   "title": "Marines landing at Baghdad Embassy Compound",
+   "q": "Iraq protests",
+   "seg": 0
+  }
+ ],
+ "speed": 1.03
+}
