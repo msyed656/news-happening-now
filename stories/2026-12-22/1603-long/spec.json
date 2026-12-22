@@ -1,0 +1,1081 @@
+{
+ "id": "1603-long",
+ "flavor": "mystery",
+ "format": "long",
+ "style": "poster",
+ "tone": "science",
+ "comp": "studio",
+ "voice": "af_heart",
+ "date": "Dec 22, 2026",
+ "region": "Solar System",
+ "title": "NASA IMAP Mission Discovers Unexplained Solar System Structures",
+ "story": "NASA Has Discovered Some Strange New Structures at the Edges of Our Solar System",
+ "sources": [
+  "nautil.us: https://nautil.us/nasa-has-discovered-some-strange-new-structures-at-the-edges-of-our-solar-system-1287816",
+  "space.com: https://www.space.com/astronomy/solar-system/nasa-maps-previously-unknown-structures-at-the-most-distant-edges-of-our-solar-system",
+  "boredpanda.com: https://www.boredpanda.com/hidden-structures-solar-system-edge-nasa/",
+  "nasa.gov: https://science.nasa.gov/science-research/heliophysics/nasas-imap-reveals-new-structures-at-solar-systems-edge/",
+  "unian.info: https://www.unian.info/en/science/for-the-first-time-astronomers-have-observed-a-strange-struc-6506",
+  "smithsonianmag.com: https://www.smithsonianmag.com/smart-news/nasa-probe-detects-a-never-before-seen-structure-at-the-edge-of-the-suns-protective-bubble-along-with-other-odd-features-180990057/"
+ ],
+ "image_queries": [
+  "NASA IMAP spacecraft",
+  "Heliosphere solar wind boundary",
+  "Sun solar flares particles",
+  "Lagrange point 1 satellite"
+ ],
+ "footage_queries": [
+  "NASA IMAP animation",
+  "heliosphere boundary graphic",
+  "Sun solar wind plasma",
+  "Lagrange point spacecraft orbit",
+  "interstellar cloud space visualization",
+  "American Geophysical Union conference",
+  "Princeton University astrophysics lab",
+  "University of Utah space physics",
+  "Johns Hopkins Applied Physics Laboratory",
+  "Los Alamos National Laboratory astrophysics",
+  "Sun solar cycle high activity",
+  "cosmic radiation shielding space",
+  "Voyager spacecraft interstellar space",
+  "solar wind magnetic field animation",
+  "San Francisco science conference AGU",
+  "NASA Heliophysics Division presentation",
+  "outer solar system graphics",
+  "Milky Way galaxy magnetic fields",
+  "G cloud interstellar space",
+  "Local Interstellar Cloud map"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "NASA spacecraft data reveals a strange, thread-like structure dubbed the filament at the boundary of our solar system, 11 billion miles from the Sun. Images also show the solar system sits right where two massive interstellar gas clouds overlap.",
+   "src": "nasa.gov",
+   "vis": {
+    "type": "headline",
+    "kicker": "SOLAR BOUNDARY",
+    "big": "NASA Discovers | Edge Structures",
+    "sub": "IMAP reveals unexpected solar system boundary features",
+    "subAt": "filament",
+    "photo": "clip-16.mp4",
+    "see": "Heliosphere solar wind boundary",
+    "credit": "Footage: NASA Johnson Space Center, 2026, Public domain"
+   }
+  },
+  {
+   "id": "01-photo",
+   "text": "News outlets reported that NASA's Interstellar Mapping and Acceleration Probe, or IMAP, uncovered detailed features at the boundaries and tail of the heliosphere. The heliosphere is a giant bubble created by solar wind that shields planets from cosmic radiation.",
+   "src": "smithsonianmag.com",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-17.mp4",
+    "caption": "The protective heliosphere bubble",
+    "at": "heliosphere",
+    "see": "Heliosphere solar wind boundary",
+    "credit": "Footage: NASA Johnson Space Center, 2026, Public domain"
+   }
+  },
+  {
+   "id": "02-list",
+   "text": "The new observations include a wispy feature called the filament, along with a complex heliotail split into four distinct lobes. Scientists also detected a previously unmapped fifth feature sitting right between those tail lobes near the center.",
+   "src": "smithsonianmag.com",
+   "vis": {
+    "type": "list",
+    "title": "Newly Mapped Features",
+    "items": [
+     {
+      "label": "The Filament structure",
+      "at": "filament"
+     },
+     {
+      "label": "Four distinct lobes",
+      "at": "lobes"
+     },
+     {
+      "label": "Central fifth feature",
+      "at": "fifth"
+     }
+    ],
+    "photo": "clip-1.mp4",
+    "see": "NASA IMAP spacecraft",
+    "credit": "FILE FOOTAGE: NASA Kennedy Space Center, 2025, Public domain"
+   }
+  },
+  {
+   "id": "03-photo",
+   "text": "IMAP also revealed that a structure known as the ribbon is much narrower than previously thought. Furthermore, data completely ruled out the past theory that a structure near the boundary formed a continuous belt, showing it is actually a collection of smaller structures.",
+   "src": "nasa.gov",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-2.mp4",
+    "caption": "Refined view of the ribbon",
+    "at": "ribbon",
+    "see": "Heliosphere solar wind boundary",
+    "credit": "FILE FOOTAGE: NASA Kennedy Space Center, 2025, Public domain"
+   }
+  },
+  {
+   "id": "04-photo",
+   "text": "The spacecraft pinpointed the exact cosmic address of our solar system. Interstellar particle measurements showed the solar system sits directly where the Local Interstellar Cloud converges and overlaps with the G-Cloud, whereas scientists previously thought we resided only inside the local cloud.",
+   "src": "smithsonianmag.com",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-4.mp4",
+    "caption": "Overlapping interstellar clouds",
+    "at": "Local",
+    "see": "Local Interstellar Cloud map",
+    "credit": "FILE FOOTAGE: NASA's Scientific Visualization Studio - eMITS/Lacey Young, , 11 A, Public domain"
+   }
+  },
+  {
+   "id": "05-list",
+   "text": "The findings involve key NASA officials and research teams. NASA Heliophysics Division director Joe Westlake and IMAP principal investigator David McComas of Princeton University presented the results in San Francisco, alongside researchers from the University of Utah, Johns Hopkins, and Los Alamos.",
+   "src": "nasa.gov",
+   "vis": {
+    "type": "list",
+    "title": "Mission Leadership",
+    "items": [
+     {
+      "label": "Joe Westlake NASA",
+      "at": "Westlake"
+     },
+     {
+      "label": "David McComas Princeton",
+      "at": "McComas"
+     },
+     {
+      "label": "Eric Zirnstein Utah"
+     }
+    ],
+    "photo": "clip-5.mp4",
+    "see": "David McComas",
+    "credit": "FILE FOOTAGE: NASA's Scientific Visualization Studio - eMITS/Lacey Young, , 11 A, Public domain"
+   }
+  },
+  {
+   "id": "06-number",
+   "text": "Observations took place at the outer boundary of the solar system, roughly 11 billion miles from the Sun, where solar wind loses its push against interstellar material. IMAP gathers this data while orbiting at Lagrange point 1, one million miles from Earth.",
+   "src": "nasa.gov",
+   "vis": {
+    "type": "number",
+    "title": "Mission Distances",
+    "items": [
+     {
+      "value": "11 billion miles",
+      "label": "Distance to boundary",
+      "at": "11"
+     },
+     {
+      "value": "1 million miles",
+      "label": "IMAP distance from Earth",
+      "at": "million"
+     }
+    ],
+    "photo": "clip-7.mp4",
+    "see": "Lagrange point 1 satellite",
+    "credit": "FILE FOOTAGE: NASA's Scientific Visualization Studio - eMITS/Lacey Young, , 11 A, Public domain"
+   }
+  },
+  {
+   "id": "07-photo",
+   "text": "The findings were presented and discussed widely in news reports and at the American Geophysical Union's Annual Meeting in San Francisco on December 7 and 8, 2026. Additional coverage published through December 22, 2026, as outlets detailed the discovery.",
+   "src": "nasa.gov",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-8.mp4",
+    "caption": "AGU meeting in San Francisco",
+    "at": "San",
+    "see": "San Francisco science conference AGU",
+    "credit": "FILE FOOTAGE: NASA's Scientific Visualization Studio - eMITS/Lacey Young, , 11 A, Public domain"
+   }
+  },
+  {
+   "id": "08-number",
+   "text": "Let's break down the key numbers behind this discovery. The spacecraft yielded these detailed results from just its first six months of initial observations, following its launch in September 2025.",
+   "src": "nasa.gov",
+   "vis": {
+    "type": "number",
+    "title": "Timeline and Mission Stats",
+    "items": [
+     {
+      "value": "2025",
+      "label": "IMAP launch year",
+      "at": "2025"
+     },
+     {
+      "value": "6 months",
+      "label": "Observation period",
+      "at": "six"
+     }
+    ],
+    "photo": "clip-0.mp4",
+    "see": "NASA IMAP spacecraft",
+    "credit": "FILE FOOTAGE: NASA Kennedy Space Center, 2025, Public domain"
+   }
+  },
+  {
+   "id": "09-number",
+   "text": "Four distinct lobes make up the tail of the heliosphere, which is being shaped by magnetic fields and interstellar winds. The heliosphere boundary itself lies roughly 11 billion miles away, protecting Earth from deep space particles.",
+   "src": "smithsonianmag.com",
+   "vis": {
+    "type": "number",
+    "title": "Heliosphere Metrics",
+    "items": [
+     {
+      "value": "4",
+      "label": "Tail lobes mapped",
+      "at": "Four"
+     },
+     {
+      "value": "11 billion miles",
+      "label": "Heliosphere boundary",
+      "at": "11"
+     }
+    ],
+    "photo": "clip-10.mp4",
+    "see": "Heliosphere solar wind boundary",
+    "credit": "FILE FOOTAGE: NASA's Scientific Visualization Studio - eMITS/Joy Ng, 9 Ap, Public domain"
+   }
+  },
+  {
+   "id": "10-photo",
+   "text": "To understand how we got here, we should look at the timeline. IMAP launched in September 2025 to map the heliosphere with far higher resolution than previous spacecraft could achieve.",
+   "src": "nasa.gov",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-3.mp4",
+    "caption": "IMAP spacecraft launch context",
+    "at": "launched",
+    "see": "NASA IMAP spacecraft",
+    "credit": "FILE FOOTAGE: NASA's Scientific Visualization Studio - eMITS/Lacey Young, , 11 A, Public domain"
+   }
+  },
+  {
+   "id": "11-photo",
+   "text": "After traveling to Lagrange point 1, one million miles toward the Sun, IMAP spent six months collecting initial data. On December 8, 2026, NASA released the first comprehensive maps at the AGU meeting.",
+   "src": "nasa.gov",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-11.mp4",
+    "caption": "Data released December 2026",
+    "at": "December",
+    "see": "American Geophysical Union conference",
+    "credit": "FILE FOOTAGE: NASA's Scientific Visualization Studio - eMITS/Joy Ng, 9 Ap, Public domain"
+   }
+  },
+  {
+   "id": "12-quote",
+   "text": "Official statements from NASA highlight the technological jump provided by the spacecraft. Joe Westlake, director of NASA's Heliophysics Division, compared the dramatic increase in imaging detail to seeing mountain ranges and rivers where before we could only see continents.",
+   "src": "nasa.gov",
+   "vis": {
+    "type": "quote",
+    "quote": "mountain ranges and rivers where before we could only see continents.",
+    "who": "Joe Westlake, NASA Heliophysics Director",
+    "at": "Westlake",
+    "photo": "clip-13.mp4",
+    "see": "NASA Heliophysics Division presentation",
+    "credit": "FILE FOOTAGE: NASA's Scientific Visualization Studio - eMITS/Lacey Young, , 11 A, Public domain"
+   }
+  },
+  {
+   "id": "13-photo",
+   "text": "Scientists explain that the wispy filament forms from dynamic interactions. Swirling vortices build up where fast and slow solar wind streams collide as the Sun transitions between low and high activity during its 11 year cycle.",
+   "src": "nasa.gov",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-14.mp4",
+    "caption": "Solar cycle activity dynamics",
+    "at": "cycle",
+    "see": "Sun solar cycle high activity",
+    "credit": "FILE FOOTAGE: NASA's Scientific Visualization Studio - eMITS/Lacey Young, , 11 A, Public domain"
+   }
+  },
+  {
+   "id": "14-quote",
+   "text": "David McComas, IMAP principal investigator at Princeton University, described how vortices build up sort of like waves crashing on the beach from the ocean as fast and slow solar winds collide.",
+   "src": "nasa.gov",
+   "vis": {
+    "type": "quote",
+    "quote": "Vortices probably build up, sort of like waves crashing on the beach from the ocean.",
+    "who": "David McComas, Princeton University",
+    "at": "McComas",
+    "photo": "clip-18.mp4",
+    "see": "David McComas",
+    "credit": "FILE FOOTAGE: NASA's Scientific Visualization Studio - NASA Goddard/CILJon, 29 A, Public domain"
+   }
+  },
+  {
+   "id": "15-quote",
+   "text": "McComas further detailed how these plasma waves behave as they move along the outer edge of our heliosphere.",
+   "src": "nasa.gov",
+   "vis": {
+    "type": "quote",
+    "quote": "They curl up like that, and they run out ahead, and then they fall over.",
+    "who": "David McComas, IMAP Principal Investigator",
+    "at": "McComas",
+    "photo": "clip-19.mp4",
+    "see": "David McComas",
+    "credit": "FILE FOOTAGE: NASA's Scientific Visualization Studio - NASA Goddard/CILJon, 29 A, Public domain"
+   }
+  },
+  {
+   "id": "16-photo",
+   "text": "He noted that IMAP can now observe these vertical structures directly at the boundary between fast and slow solar wind streams.",
+   "src": "nasa.gov",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-6.mp4",
+    "caption": "IMAP observing boundary plasma",
+    "at": "IMAP",
+    "see": "NASA IMAP spacecraft",
+    "credit": "FILE FOOTAGE: NASA's Scientific Visualization Studio - eMITS/Lacey Young, , 11 A, Public domain"
+   }
+  },
+  {
+   "id": "17-quote",
+   "text": "Matina Gkioulidou of Johns Hopkins University described the visual clarity: It's as if we've put on a pair of glasses: everything used to be blurry, but now we see clearly.",
+   "src": "smithsonianmag.com",
+   "vis": {
+    "type": "quote",
+    "quote": "It's as if we've put on a pair of glasses: everything used to be blurry, but now we see clearly.",
+    "who": "Matina Gkioulidou, Johns Hopkins University",
+    "at": "Gkioulidou",
+    "photo": "clip-9.mp4",
+    "see": "Johns Hopkins Applied Physics Laboratory",
+    "credit": "FILE FOOTAGE: NASA's Scientific Visualization Studio - eMITS/Joy Ng, 9 Ap, Public domain"
+   }
+  },
+  {
+   "id": "18-photo",
+   "text": "What does learning about our cosmic neighborhood change about how we prepare for long term space exploration? Tell us what you think in the comments.",
+   "src": "nasa.gov",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-23.mp4",
+    "caption": "Cosmic neighborhood mapping",
+    "at": "exploration",
+    "see": "Heliosphere solar wind boundary",
+    "credit": "FILE FOOTAGE: NASA's Scientific Visualization Studio - eMITS/Joy Ng, 9 Ap, Public domain"
+   }
+  },
+  {
+   "id": "19-quote",
+   "text": "Astrophysicist Nathan Schwadron of Los Alamos, deputy principal investigator for IMAP, stated: Understanding our location is really important because the conditions that we're in are like the weather outside of our heliosphere.",
+   "src": "smithsonianmag.com",
+   "vis": {
+    "type": "quote",
+    "quote": "Understanding our location is really important because the conditions that we're in are like the weather outside of our heliosphere.",
+    "who": "Nathan Schwadron, Los Alamos Astrophysicist",
+    "at": "Schwadron",
+    "photo": "clip-24.mp4",
+    "see": "Los Alamos National Laboratory astrophysics",
+    "credit": "FILE FOOTAGE: NASA's Scientific Visualization Studio - eMITS/Joy Ng, 9 Ap, Public domain"
+   }
+  },
+  {
+   "id": "20-photo",
+   "text": "Eric Zirnstein, an IMAP scientist at the University of Utah, stated: These findings could help us better understand how this region of space filters away cosmic rays.",
+   "src": "nasa.gov",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-25.mp4",
+    "caption": "University of Utah research",
+    "at": "Zirnstein",
+    "see": "Eric Zirnstein",
+    "credit": "FILE FOOTAGE: NASA's Scientific Visualization Studio - eMITS/Joy Ng, 9 Ap, Public domain"
+   }
+  },
+  {
+   "id": "21-quote",
+   "text": "NASA stated in its official December 8 release: These findings could help us better understand how this region of the heliosphere is complex.",
+   "src": "nasa.gov",
+   "vis": {
+    "type": "quote",
+    "quote": "These findings could help us better understand how this region of [the heliosphere] is complex.",
+    "who": "NASA Official Statement",
+    "at": "NASA",
+    "photo": "clip-12.mp4",
+    "see": "NASA IMAP spacecraft",
+    "credit": "FILE FOOTAGE: NASA's Scientific Visualization Studio - eMITS/Lacey Young, , 11 A, Public domain"
+   }
+  },
+  {
+   "id": "22-versus",
+   "text": "While many structures are now confirmed, several features remain unexplained. Researchers confirm high resolution details of the multi-lobed tail and narrower ribbon, but the precise mechanics of the filament remain under study.",
+   "src": "space.com",
+   "vis": {
+    "type": "versus",
+    "left": {
+     "label": "Confirmed Data",
+     "value": "Four lobes and narrower ribbon",
+     "at": "confirmed"
+    },
+    "right": {
+     "label": "Unconfirmed Details",
+     "value": "Exact mechanism of filament",
+     "at": "filament"
+    },
+    "photo": "clip-26.mp4",
+    "see": "Heliosphere solar wind boundary",
+    "credit": "FILE FOOTAGE: NASA Jet Propulsion Laboratory, 2013, Public domain"
+   }
+  },
+  {
+   "id": "23-number",
+   "text": "Scientists have built a specific test to determine the nature of the filament. If it shifts about 6 degrees toward the tail every year, it matches current models of traveling waves.",
+   "src": "nasa.gov",
+   "vis": {
+    "type": "number",
+    "title": "Filament Drift Test",
+    "items": [
+     {
+      "value": "6 degrees",
+      "label": "Expected shift per year",
+      "at": "6"
+     }
+    ],
+    "photo": "clip-27.mp4",
+    "see": "Heliosphere solar wind boundary",
+    "credit": "FILE FOOTAGE: NASA Jet Propulsion Laboratory, 2013, Public domain"
+   }
+  },
+  {
+   "id": "24-quote",
+   "text": "However, David McComas noted that if the filament stays stationary rather than moving as a wave, that would be an even bigger discovery pointing to an entirely new phenomenon that requires further validation.",
+   "src": "nasa.gov",
+   "vis": {
+    "type": "quote",
+    "quote": "an even bigger discovery.",
+    "who": "David McComas, IMAP Principal Investigator",
+    "at": "McComas",
+    "photo": "clip-28.mp4",
+    "see": "David McComas",
+    "credit": "FILE FOOTAGE: NASA Jet Propulsion Laboratory, 2013, Public domain"
+   }
+  },
+  {
+   "id": "25-photo",
+   "text": "Another major mystery is the fifth feature detected near the center of the heliotail. Researchers do not yet know why this central structure exists between the four lobes.",
+   "src": "smithsonianmag.com",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-29.mp4",
+    "caption": "Unexplained fifth central feature",
+    "at": "heliotail",
+    "see": "Heliosphere solar wind boundary",
+    "credit": "FILE FOOTAGE: NASA's Scientific Visualization Studio - eMITS/Lacey Young, , 11 A, Public domain"
+   }
+  },
+  {
+   "id": "26-number",
+   "text": "Space.com reports that researchers still need another six to 12 months of extended observations to confirm how these structures evolve across the solar cycle.",
+   "src": "space.com",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-0.mp4",
+    "caption": "Required Observation Time",
+    "see": "NASA IMAP spacecraft",
+    "credit": "FILE FOOTAGE: NASA Kennedy Space Center, 2025, Public domain"
+   }
+  },
+  {
+   "id": "27-photo",
+   "text": "All news outlets reporting on the American Geophysical Union meeting presented aligned details from NASA, with no disagreements noted among major reporting channels.",
+   "src": "boredpanda.com",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-30.mp4",
+    "caption": "Aligned reporting across outlets",
+    "at": "reporting",
+    "see": "San Francisco science conference AGU",
+    "credit": "FILE FOOTAGE: NASA's Scientific Visualization Studio - eMITS/Lacey Young, , 11 A, Public domain"
+   }
+  },
+  {
+   "id": "28-photo",
+   "text": "How should space agencies prioritize long term research when unexpected structures appear at our solar system's edge? Let us know your perspective below.",
+   "src": "nasa.gov",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-0.mp4",
+    "caption": "Prioritizing space research",
+    "at": "agencies",
+    "see": "NASA IMAP spacecraft",
+    "credit": "FILE FOOTAGE: NASA Kennedy Space Center, 2025, Public domain"
+   }
+  },
+  {
+   "id": "29-photo",
+   "text": "Looking ahead, named sources describe several distinct scenarios for what could happen next as IMAP continues gathering observational data.",
+   "src": "nasa.gov",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-0.mp4",
+    "caption": "Future data gathering scenarios",
+    "at": "scenarios",
+    "see": "NASA IMAP spacecraft",
+    "credit": "FILE FOOTAGE: NASA Kennedy Space Center, 2025, Public domain"
+   }
+  },
+  {
+   "id": "30-photo",
+   "text": "In the first scenario described by mission scientists, ongoing tracking over the coming months will show the filament creeping roughly 6 degrees toward the tail each year.",
+   "src": "nasa.gov",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-31.mp4",
+    "caption": "Scenario 1: Expected wave drift",
+    "at": "tracking",
+    "see": "Heliosphere solar wind boundary",
+    "credit": "FILE FOOTAGE: NASA's Scientific Visualization Studio - eMITS/Lacey Young, , 11 A, Public domain"
+   }
+  },
+  {
+   "id": "31-list",
+   "text": "If this annual 6 degree drift occurs, it will validate current theoretical models that attribute the filament to traveling plasma vortices formed by solar wind collisions.",
+   "src": "nasa.gov",
+   "vis": {
+    "type": "list",
+    "title": "Scenario 1 Validation",
+    "items": [
+     {
+      "label": "6 degree annual shift",
+      "at": "6"
+     },
+     {
+      "label": "Validates plasma models",
+      "at": "models"
+     }
+    ],
+    "see": "Sun solar wind plasma",
+    "bg": "clip-1.mp4",
+    "credit": "FILE FOOTAGE: NASA Kennedy Space Center, 2025, Public domain"
+   }
+  },
+  {
+   "id": "32-photo",
+   "text": "In a second scenario highlighted by principal investigator David McComas, the filament might stay put rather than moving along the boundary.",
+   "src": "nasa.gov",
+   "vis": {
+    "type": "photo",
+    "caption": "Scenario 2: Stationary structure",
+    "at": "stay",
+    "see": "David McComas"
+   }
+  },
+  {
+   "id": "33-photo",
+   "text": "If the filament stays stationary, McComas states it points to an entirely new phenomenon that requires further validation.",
+   "src": "nasa.gov",
+   "vis": {
+    "type": "photo",
+    "caption": "New physical phenomenon",
+    "at": "McComas",
+    "see": "David McComas"
+   }
+  },
+  {
+   "id": "34-photo",
+   "text": "In a third scenario, extended tracking over six to 12 months could help clarify the production mechanism behind the mysterious fifth feature in the central heliotail.",
+   "src": "space.com",
+   "vis": {
+    "type": "photo",
+    "caption": "Scenario 3: Resolving central mystery",
+    "at": "feature",
+    "see": "Heliosphere solar wind boundary"
+   }
+  },
+  {
+   "id": "35-photo",
+   "text": "Scientists emphasize that what produces this fifth feature between the lobes is currently not clear, making long term data collection vital.",
+   "src": "unian.info",
+   "vis": {
+    "type": "photo",
+    "caption": "Origin of fifth feature unclear",
+    "at": "clear",
+    "see": "Heliosphere solar wind boundary"
+   }
+  },
+  {
+   "id": "36-list",
+   "text": "In a fourth scenario, extended mapping of interstellar helium and hydrogen will clarify the exact atmospheric interaction where the G-Cloud and Local Interstellar Cloud overlap.",
+   "src": "smithsonianmag.com",
+   "vis": {
+    "type": "list",
+    "title": "Cloud Mapping Focus",
+    "items": [
+     {
+      "label": "Helium measurements",
+      "at": "helium"
+     },
+     {
+      "label": "G-Cloud and Local overlap",
+      "at": "overlap"
+     }
+    ],
+    "see": "G cloud interstellar space",
+    "bg": "clip-3.mp4",
+    "credit": "FILE FOOTAGE: NASA's Scientific Visualization Studio - eMITS/Lacey Young, , 11 A, Public domain"
+   }
+  },
+  {
+   "id": "37-photo",
+   "text": "No named sources have assigned specific numerical odds or percentages to these potential outcomes, as ongoing observations remain required to confirm the findings.",
+   "src": "space.com",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-0.mp4",
+    "caption": "Data collection ongoing",
+    "at": "odds",
+    "see": "NASA IMAP spacecraft",
+    "credit": "FILE FOOTAGE: NASA Kennedy Space Center, 2025, Public domain"
+   }
+  },
+  {
+   "id": "38-list",
+   "text": "Understanding these structures matters directly for life on Earth and future space travel. The heliosphere serves as our planet's primary defense against deep space radiation.",
+   "src": "nasa.gov",
+   "vis": {
+    "type": "list",
+    "title": "Heliosphere Shielding",
+    "items": [
+     {
+      "label": "Defends planet from radiation",
+      "at": "defense"
+     },
+     {
+      "label": "Filters interstellar particles",
+      "at": "radiation"
+     }
+    ],
+    "see": "cosmic radiation shielding space",
+    "bg": "clip-5.mp4",
+    "credit": "FILE FOOTAGE: NASA's Scientific Visualization Studio - eMITS/Lacey Young, , 11 A, Public domain"
+   }
+  },
+  {
+   "id": "39-photo",
+   "text": "Charged solar particles streaming outward create a massive bubble that filters away harmful interstellar cosmic rays before they can reach the inner solar system.",
+   "src": "nasa.gov",
+   "vis": {
+    "type": "photo",
+    "caption": "Filtering interstellar cosmic rays",
+    "at": "rays",
+    "see": "Sun solar wind plasma"
+   }
+  },
+  {
+   "id": "40-photo",
+   "text": "By learning how the heliosphere boundary changes and scallops over time, researchers can better predict how cosmic radiation varies across the 11 year solar cycle.",
+   "src": "nasa.gov",
+   "vis": {
+    "type": "photo",
+    "caption": "Predicting cosmic radiation cycles",
+    "at": "cycle",
+    "see": "Sun solar cycle high activity"
+   }
+  },
+  {
+   "id": "41-versus",
+   "text": "Discovering that our solar system sits in an overlapping cloud region helps astrophysicists understand the interstellar weather environment surrounding our heliosphere.",
+   "src": "smithsonianmag.com",
+   "vis": {
+    "type": "versus",
+    "left": {
+     "label": "G-Cloud",
+     "value": "Interstellar gas cloud",
+     "at": "cloud"
+    },
+    "right": {
+     "label": "Local Cloud",
+     "value": "Overlapping stellar cloud",
+     "at": "heliosphere"
+    },
+    "see": "Local Interstellar Cloud map",
+    "bg": "clip-7.mp4",
+    "credit": "FILE FOOTAGE: NASA's Scientific Visualization Studio - eMITS/Lacey Young, , 11 A, Public domain"
+   }
+  },
+  {
+   "id": "42-photo",
+   "text": "Refining the shape of the tail lobes and ribbon gives scientists a precise baseline for future deep space probes venturing into interstellar territory.",
+   "src": "nasa.gov",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-15.mp4",
+    "caption": "Baseline for deep space probes",
+    "at": "probes",
+    "see": "Voyager spacecraft interstellar space",
+    "credit": "Footage: NASA Johnson Space Center, 2026, Public domain"
+   }
+  },
+  {
+   "id": "43-photo",
+   "text": "As IMAP continues its mission at Lagrange point 1, every new dataset helps refine our map of the outer boundary 11 billion miles away.",
+   "src": "nasa.gov",
+   "vis": {
+    "type": "photo",
+    "caption": "IMAP mapping outer boundary",
+    "at": "Lagrange",
+    "see": "Lagrange point 1 satellite"
+   }
+  },
+  {
+   "id": "44-number",
+   "text": "The upcoming six to 12 months of observations will test existing plasma theories against real world measurements from the solar system's edge.",
+   "src": "space.com",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-0.mp4",
+    "caption": "Testing Phase",
+    "see": "NASA IMAP spacecraft",
+    "credit": "FILE FOOTAGE: NASA Kennedy Space Center, 2025, Public domain"
+   }
+  },
+  {
+   "id": "45-photo",
+   "text": "Whether the filament creeps along the boundary or remains still, the IMAP probe has already changed our view of the heliosphere from blurry outlines to clear details.",
+   "src": "smithsonianmag.com",
+   "vis": {
+    "type": "photo",
+    "caption": "High resolution view of heliosphere",
+    "at": "outlines",
+    "see": "Heliosphere solar wind boundary"
+   }
+  },
+  {
+   "id": "46-outro",
+   "text": "What does discovering these heliosphere structures change about our understanding of space weather? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "What does this change about space weather?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: NASA Kennedy Space Center, 2025, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:NASAs_IMAP_Media_Day_Imagery_(KSC-20250828-RV-FMB01-IMAP_Media_Day_Imagery-WON_M16432).webm",
+   "title": "NASAs IMAP Media Day Imagery (KSC-20250828-RV-FMB01-IMAP Media Day Imagery-WON M16432).webm",
+   "q": "NASA IMAP spacecraft",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: NASA Kennedy Space Center, 2025, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:NASAs_IMAP_Media_Day_Imagery_(KSC-20250828-RV-FMB01-IMAP_Media_Day_Imagery-WON_M16432).webm",
+   "title": "NASAs IMAP Media Day Imagery (KSC-20250828-RV-FMB01-IMAP Media Day Imagery-WON M16432).webm",
+   "q": "NASA IMAP spacecraft",
+   "seg": 1
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "FILE FOOTAGE: NASA Kennedy Space Center, 2025, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:NASAs_IMAP_Media_Day_Imagery_(KSC-20250828-RV-FMB01-IMAP_Media_Day_Imagery-WON_M16432).webm",
+   "title": "NASAs IMAP Media Day Imagery (KSC-20250828-RV-FMB01-IMAP Media Day Imagery-WON M16432).webm",
+   "q": "NASA IMAP spacecraft",
+   "seg": 2
+  },
+  {
+   "file": "clip-3.mp4",
+   "credit": "FILE FOOTAGE: NASA's Scientific Visualization Studio - eMITS/Lacey Young, , 11 A, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:IMAP_Testing_and_Integration_at_NASA%27s_Marshall_Space_Flight_Center_(SVS14816_IMAP_TVACtesting_Part2_1080_ProRes).webm",
+   "title": "IMAP Testing and Integration at NASA's Marshall Space Flight Center (SVS14816 IMAP TVACtesting Part2 1080 ProRes).webm",
+   "q": "NASA IMAP spacecraft",
+   "seg": 0
+  },
+  {
+   "file": "clip-4.mp4",
+   "credit": "FILE FOOTAGE: NASA's Scientific Visualization Studio - eMITS/Lacey Young, , 11 A, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:IMAP_Testing_and_Integration_at_NASA%27s_Marshall_Space_Flight_Center_(SVS14816_IMAP_TVACtesting_Part2_1080_ProRes).webm",
+   "title": "IMAP Testing and Integration at NASA's Marshall Space Flight Center (SVS14816 IMAP TVACtesting Part2 1080 ProRes).webm",
+   "q": "NASA IMAP spacecraft",
+   "seg": 1
+  },
+  {
+   "file": "clip-5.mp4",
+   "credit": "FILE FOOTAGE: NASA's Scientific Visualization Studio - eMITS/Lacey Young, , 11 A, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:IMAP_Testing_and_Integration_at_NASA%27s_Marshall_Space_Flight_Center_(SVS14816_IMAP_TVACtesting_Part2_1080_ProRes).webm",
+   "title": "IMAP Testing and Integration at NASA's Marshall Space Flight Center (SVS14816 IMAP TVACtesting Part2 1080 ProRes).webm",
+   "q": "NASA IMAP spacecraft",
+   "seg": 2
+  },
+  {
+   "file": "clip-6.mp4",
+   "credit": "FILE FOOTAGE: NASA's Scientific Visualization Studio - eMITS/Lacey Young, , 11 A, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:IMAP_Testing_and_Integration_at_NASA%27s_Marshall_Space_Flight_Center_(SVS14816_IMAP_TVACtesting_Part1_1080_ProRes).webm",
+   "title": "IMAP Testing and Integration at NASA's Marshall Space Flight Center (SVS14816 IMAP TVACtesting Part1 1080 ProRes).webm",
+   "q": "NASA IMAP spacecraft",
+   "seg": 0
+  },
+  {
+   "file": "clip-7.mp4",
+   "credit": "FILE FOOTAGE: NASA's Scientific Visualization Studio - eMITS/Lacey Young, , 11 A, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:IMAP_Testing_and_Integration_at_NASA%27s_Marshall_Space_Flight_Center_(SVS14816_IMAP_TVACtesting_Part1_1080_ProRes).webm",
+   "title": "IMAP Testing and Integration at NASA's Marshall Space Flight Center (SVS14816 IMAP TVACtesting Part1 1080 ProRes).webm",
+   "q": "NASA IMAP spacecraft",
+   "seg": 1
+  },
+  {
+   "file": "clip-8.mp4",
+   "credit": "FILE FOOTAGE: NASA's Scientific Visualization Studio - eMITS/Lacey Young, , 11 A, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:IMAP_Testing_and_Integration_at_NASA%27s_Marshall_Space_Flight_Center_(SVS14816_IMAP_TVACtesting_Part1_1080_ProRes).webm",
+   "title": "IMAP Testing and Integration at NASA's Marshall Space Flight Center (SVS14816 IMAP TVACtesting Part1 1080 ProRes).webm",
+   "q": "NASA IMAP spacecraft",
+   "seg": 2
+  },
+  {
+   "file": "clip-9.mp4",
+   "credit": "FILE FOOTAGE: NASA's Scientific Visualization Studio - eMITS/Joy Ng, 9 Ap, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:IMAP_Testing_and_Integration_at_Johns_Hopkins_Applied_Physics_Lab_(SVS14814_-_EBOX_INTEGRATION_clip).webm",
+   "title": "IMAP Testing and Integration at Johns Hopkins Applied Physics Lab (SVS14814 - EBOX INTEGRATION clip).webm",
+   "q": "Johns Hopkins Applied Physics Laboratory",
+   "seg": 0
+  },
+  {
+   "file": "clip-10.mp4",
+   "credit": "FILE FOOTAGE: NASA's Scientific Visualization Studio - eMITS/Joy Ng, 9 Ap, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:IMAP_Testing_and_Integration_at_Johns_Hopkins_Applied_Physics_Lab_(SVS14814_-_EBOX_INTEGRATION_clip).webm",
+   "title": "IMAP Testing and Integration at Johns Hopkins Applied Physics Lab (SVS14814 - EBOX INTEGRATION clip).webm",
+   "q": "Johns Hopkins Applied Physics Laboratory",
+   "seg": 1
+  },
+  {
+   "file": "clip-11.mp4",
+   "credit": "FILE FOOTAGE: NASA's Scientific Visualization Studio - eMITS/Joy Ng, 9 Ap, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:IMAP_Testing_and_Integration_at_Johns_Hopkins_Applied_Physics_Lab_(SVS14814_-_EBOX_INTEGRATION_clip).webm",
+   "title": "IMAP Testing and Integration at Johns Hopkins Applied Physics Lab (SVS14814 - EBOX INTEGRATION clip).webm",
+   "q": "Johns Hopkins Applied Physics Laboratory",
+   "seg": 2
+  },
+  {
+   "file": "clip-12.mp4",
+   "credit": "FILE FOOTAGE: NASA's Scientific Visualization Studio - eMITS/Lacey Young, , 11 A, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:IMAP_Testing_and_Integration_at_NASA%27s_Marshall_Space_Flight_Center_(SVS14816_IMAP_TVACtesting_Part2_4K_ProRes).webm",
+   "title": "IMAP Testing and Integration at NASA's Marshall Space Flight Center (SVS14816 IMAP TVACtesting Part2 4K ProRes).webm",
+   "q": "NASA IMAP spacecraft",
+   "seg": 0
+  },
+  {
+   "file": "clip-13.mp4",
+   "credit": "FILE FOOTAGE: NASA's Scientific Visualization Studio - eMITS/Lacey Young, , 11 A, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:IMAP_Testing_and_Integration_at_NASA%27s_Marshall_Space_Flight_Center_(SVS14816_IMAP_TVACtesting_Part2_4K_ProRes).webm",
+   "title": "IMAP Testing and Integration at NASA's Marshall Space Flight Center (SVS14816 IMAP TVACtesting Part2 4K ProRes).webm",
+   "q": "NASA IMAP spacecraft",
+   "seg": 1
+  },
+  {
+   "file": "clip-14.mp4",
+   "credit": "FILE FOOTAGE: NASA's Scientific Visualization Studio - eMITS/Lacey Young, , 11 A, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:IMAP_Testing_and_Integration_at_NASA%27s_Marshall_Space_Flight_Center_(SVS14816_IMAP_TVACtesting_Part2_4K_ProRes).webm",
+   "title": "IMAP Testing and Integration at NASA's Marshall Space Flight Center (SVS14816 IMAP TVACtesting Part2 4K ProRes).webm",
+   "q": "NASA IMAP spacecraft",
+   "seg": 2
+  },
+  {
+   "file": "clip-15.mp4",
+   "credit": "Footage: NASA Johnson Space Center, 2026, Public domain",
+   "old": false,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:From_the_International_Space_Station_to_Interstellar_Space-_A_Message_for_Voyager_1_(jsc2026m000957).webm",
+   "title": "From the International Space Station to Interstellar Space- A Message for Voyager 1 (jsc2026m000957).webm",
+   "q": "Voyager spacecraft interstellar space",
+   "seg": 0
+  },
+  {
+   "file": "clip-16.mp4",
+   "credit": "Footage: NASA Johnson Space Center, 2026, Public domain",
+   "old": false,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:From_the_International_Space_Station_to_Interstellar_Space-_A_Message_for_Voyager_1_(jsc2026m000957).webm",
+   "title": "From the International Space Station to Interstellar Space- A Message for Voyager 1 (jsc2026m000957).webm",
+   "q": "Voyager spacecraft interstellar space",
+   "seg": 1
+  },
+  {
+   "file": "clip-17.mp4",
+   "credit": "Footage: NASA Johnson Space Center, 2026, Public domain",
+   "old": false,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:From_the_International_Space_Station_to_Interstellar_Space-_A_Message_for_Voyager_1_(jsc2026m000957).webm",
+   "title": "From the International Space Station to Interstellar Space- A Message for Voyager 1 (jsc2026m000957).webm",
+   "q": "Voyager spacecraft interstellar space",
+   "seg": 2
+  },
+  {
+   "file": "clip-18.mp4",
+   "credit": "FILE FOOTAGE: NASA's Scientific Visualization Studio - NASA Goddard/CILJon, 29 A, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Solar_Wind_Animations_(SVS14892_009_PSP_EarthSunHelioPause_4K_ProRes).webm",
+   "title": "Solar Wind Animations (SVS14892 009 PSP EarthSunHelioPause 4K ProRes).webm",
+   "q": "Sun solar wind plasma",
+   "seg": 0
+  },
+  {
+   "file": "clip-19.mp4",
+   "credit": "FILE FOOTAGE: NASA's Scientific Visualization Studio - NASA Goddard/CILJon, 29 A, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Solar_Wind_Animations_(SVS14892_009_PSP_EarthSunHelioPause_4K_ProRes).webm",
+   "title": "Solar Wind Animations (SVS14892 009 PSP EarthSunHelioPause 4K ProRes).webm",
+   "q": "Sun solar wind plasma",
+   "seg": 1
+  },
+  {
+   "file": "clip-20.mp4",
+   "credit": "FILE FOOTAGE: European Space Agency, 12 J, CC BY-SA 3.0 igo",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Euclid%E2%80%99s_orbit-_from_launch_to_Lagrange_point_2_ESA480874.webm",
+   "title": "Euclid’s orbit- from launch to Lagrange point 2 ESA480874.webm",
+   "q": "Lagrange point spacecraft orbit",
+   "seg": 0
+  },
+  {
+   "file": "clip-21.mp4",
+   "credit": "FILE FOOTAGE: European Space Agency, 12 J, CC BY-SA 3.0 igo",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Euclid%E2%80%99s_orbit-_from_launch_to_Lagrange_point_2_ESA480874.webm",
+   "title": "Euclid’s orbit- from launch to Lagrange point 2 ESA480874.webm",
+   "q": "Lagrange point spacecraft orbit",
+   "seg": 1
+  },
+  {
+   "file": "clip-22.mp4",
+   "credit": "FILE FOOTAGE: European Space Agency, 12 J, CC BY-SA 3.0 igo",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Euclid%E2%80%99s_orbit-_from_launch_to_Lagrange_point_2_ESA480874.webm",
+   "title": "Euclid’s orbit- from launch to Lagrange point 2 ESA480874.webm",
+   "q": "Lagrange point spacecraft orbit",
+   "seg": 2
+  },
+  {
+   "file": "clip-23.mp4",
+   "credit": "FILE FOOTAGE: NASA's Scientific Visualization Studio - eMITS/Joy Ng, 9 Ap, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:IMAP_Testing_and_Integration_at_Johns_Hopkins_Applied_Physics_Lab_(SVS14814_-_IMAP-spin-testing).webm",
+   "title": "IMAP Testing and Integration at Johns Hopkins Applied Physics Lab (SVS14814 - IMAP-spin-testing).webm",
+   "q": "Johns Hopkins Applied Physics Laboratory",
+   "seg": 0
+  },
+  {
+   "file": "clip-24.mp4",
+   "credit": "FILE FOOTAGE: NASA's Scientific Visualization Studio - eMITS/Joy Ng, 9 Ap, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:IMAP_Testing_and_Integration_at_Johns_Hopkins_Applied_Physics_Lab_(SVS14814_-_IMAP-spin-testing).webm",
+   "title": "IMAP Testing and Integration at Johns Hopkins Applied Physics Lab (SVS14814 - IMAP-spin-testing).webm",
+   "q": "Johns Hopkins Applied Physics Laboratory",
+   "seg": 1
+  },
+  {
+   "file": "clip-25.mp4",
+   "credit": "FILE FOOTAGE: NASA's Scientific Visualization Studio - eMITS/Joy Ng, 9 Ap, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:IMAP_Testing_and_Integration_at_Johns_Hopkins_Applied_Physics_Lab_(SVS14814_-_IMAP-spin-testing).webm",
+   "title": "IMAP Testing and Integration at Johns Hopkins Applied Physics Lab (SVS14814 - IMAP-spin-testing).webm",
+   "q": "Johns Hopkins Applied Physics Laboratory",
+   "seg": 2
+  },
+  {
+   "file": "clip-26.mp4",
+   "credit": "FILE FOOTAGE: NASA Jet Propulsion Laboratory, 2013, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Voyager_Captures_Sounds_of_Interstellar_Space.webm",
+   "title": "Voyager Captures Sounds of Interstellar Space.webm",
+   "q": "Voyager spacecraft interstellar space",
+   "seg": 0
+  },
+  {
+   "file": "clip-27.mp4",
+   "credit": "FILE FOOTAGE: NASA Jet Propulsion Laboratory, 2013, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Voyager_Captures_Sounds_of_Interstellar_Space.webm",
+   "title": "Voyager Captures Sounds of Interstellar Space.webm",
+   "q": "Voyager spacecraft interstellar space",
+   "seg": 1
+  },
+  {
+   "file": "clip-28.mp4",
+   "credit": "FILE FOOTAGE: NASA Jet Propulsion Laboratory, 2013, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Voyager_Captures_Sounds_of_Interstellar_Space.webm",
+   "title": "Voyager Captures Sounds of Interstellar Space.webm",
+   "q": "Voyager spacecraft interstellar space",
+   "seg": 2
+  },
+  {
+   "file": "clip-29.mp4",
+   "credit": "FILE FOOTAGE: NASA's Scientific Visualization Studio - eMITS/Lacey Young, , 11 A, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:IMAP_Testing_and_Integration_at_NASA%27s_Marshall_Space_Flight_Center_(SVS14816_IMAP_TVACtesting_Part1_4K_ProRes).webm",
+   "title": "IMAP Testing and Integration at NASA's Marshall Space Flight Center (SVS14816 IMAP TVACtesting Part1 4K ProRes).webm",
+   "q": "NASA IMAP spacecraft",
+   "seg": 0
+  },
+  {
+   "file": "clip-30.mp4",
+   "credit": "FILE FOOTAGE: NASA's Scientific Visualization Studio - eMITS/Lacey Young, , 11 A, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:IMAP_Testing_and_Integration_at_NASA%27s_Marshall_Space_Flight_Center_(SVS14816_IMAP_TVACtesting_Part1_4K_ProRes).webm",
+   "title": "IMAP Testing and Integration at NASA's Marshall Space Flight Center (SVS14816 IMAP TVACtesting Part1 4K ProRes).webm",
+   "q": "NASA IMAP spacecraft",
+   "seg": 1
+  },
+  {
+   "file": "clip-31.mp4",
+   "credit": "FILE FOOTAGE: NASA's Scientific Visualization Studio - eMITS/Lacey Young, , 11 A, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:IMAP_Testing_and_Integration_at_NASA%27s_Marshall_Space_Flight_Center_(SVS14816_IMAP_TVACtesting_Part1_4K_ProRes).webm",
+   "title": "IMAP Testing and Integration at NASA's Marshall Space Flight Center (SVS14816 IMAP TVACtesting Part1 4K ProRes).webm",
+   "q": "NASA IMAP spacecraft",
+   "seg": 2
+  }
+ ],
+ "speed": 1.03
+}
