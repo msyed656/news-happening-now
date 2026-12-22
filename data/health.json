@@ -1,17 +1,6 @@
 {
  "checks": [
   {
-   "at": "2026-12-17T05:44:46.099Z",
-   "ok": false,
-   "problems": [
-    {
-     "what": "4-hourly long-form is late",
-     "detail": "last one uploaded 12.9 h ago: https://youtube.com/shorts/MmNRIDlVgpE"
-    }
-   ],
-   "actions": []
-  },
-  {
    "at": "2026-12-17T05:58:52.729Z",
    "ok": false,
    "problems": [
@@ -6655,7 +6644,20 @@
     }
    ],
    "actions": []
+  },
+  {
+   "at": "2026-12-22T16:25:43.615Z",
+   "ok": false,
+   "problems": [
+    {
+     "what": "Run 51071353839 failed",
+     "detail": "The script did not pass the format gate.",
+     "fix": "retry",
+     "log": "make\tUNKNOWN STEP\t2026-12-22T14:08:45.2497638Z (node:4269) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.\nmake\tUNKNOWN STEP\t2026-12-22T14:09:14.1853137Z if (long ? spoken < 1100 : spoken < 80 || spoken > 160) throw new Error(`bad length ${spoken} words`);\nmake\tUNKNOWN STEP\t2026-12-22T14:09:14.1853809Z Error: bad length 171 words\nmake\tUNKNOWN STEP\t2026-12-22T14:09:14.1899845Z ##[error]Process completed with exit code 1.\nmake\tUNKNOWN STEP\t2026-12-22T14:09:14.6189829Z ^[[36;1mgit commit -qm \"story: $(cat .last-story 2>/dev/null || echo failed run)\"^[[0m\nmake\tUNKNOWN STEP\t2026-12-22T14:09:14.6190548Z ^[[36;1m# several runs can finish together: retry, and on a clash keep this run's records (never fails the run)^[[0m"
+    }
+   ],
+   "actions": []
   }
  ],
- "status": "Run 51071353839 failed; Run 51068220619 failed"
+ "status": "Run 51071353839 failed"
 }
