@@ -1,35 +1,6 @@
 {
  "checks": [
   {
-   "at": "2026-12-17T17:43:22.445Z",
-   "ok": false,
-   "problems": [
-    {
-     "what": "4-hourly long-form is late",
-     "detail": "last one uploaded 10.4 h ago: https://youtube.com/shorts/9Bt3ydBHwOU"
-    },
-    {
-     "what": "Run 50103180890 failed",
-     "detail": "Azure voice failed: check AZURE_SPEECH_KEY / region, or the free monthly limit.",
-     "fix": "human",
-     "log": "make\tMake the video\t2026-12-17T17:07:55.4524324Z     throw new Error(`Gemini ${r.status}: ${j.error?.message}`);\nmake\tMake the video\t2026-12-17T17:07:55.4526293Z Error: Gemini 402: Your prepayment credits are depleted. Please go to AI Studio at https://aistudio.google.com/projects to manage your project and billing. Adding funds can also move you to a higher tier with higher rate limits. See your progress at https://aistudio.google.com/billing. For billing questions, contact Cloud Billing support. Learn more at https://aistudio.google.com/docs/billing#prepay. \nmake\tMake the video\t2026-12-17T17:07:55.4606925Z ##[error]Process completed with exit code 1."
-    },
-    {
-     "what": "Run 50096425284 failed",
-     "detail": "Azure voice failed: check AZURE_SPEECH_KEY / region, or the free monthly limit.",
-     "fix": "human",
-     "log": "make\tUNKNOWN STEP\t2026-12-17T16:37:42.3264168Z (node:3653) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.\nmake\tUNKNOWN STEP\t2026-12-17T16:37:53.4856822Z     throw new Error(`Gemini ${r.status}: ${j.error?.message}`);\nmake\tUNKNOWN STEP\t2026-12-17T16:37:53.4858373Z Error: Gemini 402: Your prepayment credits are depleted. Please go to AI Studio at https://aistudio.google.com/projects to manage your project and billing. Adding funds can also move you to a higher tier with higher rate limits. See your progress at https://aistudio.google.com/billing. For billing questions, contact Cloud Billing support. Learn more at https://aistudio.google.com/docs/billing#prepay. \nmake\tUNKNOWN STEP\t2026-12-17T16:37:53.4913555Z ##[error]Process completed with exit code 1.\nmake\tUNKNOWN STEP\t2026-12-17T16:37:53.7993324Z ^[[36;1mgit commit -qm \"story: $(cat .last-story 2>/dev/null || echo failed run)\"^[[0m\nmake\tUNKNOWN STEP\t2026-12-17T16:37:53.7993873Z ^[[36;1m# several runs can finish together: retry, and on a clash keep this run's records (never fails the run)^[[0m"
-    },
-    {
-     "what": "Run 50095628423 failed",
-     "detail": "Azure voice failed: check AZURE_SPEECH_KEY / region, or the free monthly limit.",
-     "fix": "human",
-     "log": "make\tMake the video\t2026-12-17T17:23:10.1500970Z     throw new Error(`Gemini ${r.status}: ${j.error?.message}`);\nmake\tMake the video\t2026-12-17T17:23:10.1503328Z Error: Gemini 402: Your prepayment credits are depleted. Please go to AI Studio at https://aistudio.google.com/projects to manage your project and billing. Adding funds can also move you to a higher tier with higher rate limits. See your progress at https://aistudio.google.com/billing. For billing questions, contact Cloud Billing support. Learn more at https://aistudio.google.com/docs/billing#prepay. \nmake\tMake the video\t2026-12-17T17:23:10.1585157Z ##[error]Process completed with exit code 1."
-    }
-   ],
-   "actions": []
-  },
-  {
    "at": "2026-12-17T18:06:36.614Z",
    "ok": false,
    "problems": [
@@ -5899,7 +5870,30 @@
     }
    ],
    "actions": []
+  },
+  {
+   "at": "2026-12-23T05:14:48.097Z",
+   "ok": false,
+   "problems": [
+    {
+     "what": "Hourly Short is late",
+     "detail": "last one uploaded 4.0 h ago: https://youtube.com/shorts/mUYq8dqCjQw"
+    },
+    {
+     "what": "Run 51248557715 failed",
+     "detail": "Azure voice failed: check AZURE_SPEECH_KEY / region, or the free monthly limit.",
+     "fix": "human",
+     "log": "make\tMake the video\t2026-12-23T05:13:08.3841154Z if (spec.pronunciation_hold?.length) throw new Error(`pronunciation still wrong for: ${spec.pronunciation_hold.join(', ')} (add a respelling to kit/qa/news-terms.tsv); not uploaded`);\nmake\tMake the video\t2026-12-23T05:13:08.3843248Z Error: pronunciation still wrong for: Urumqi (add a respelling to kit/qa/news-terms.tsv); not uploaded\nmake\tMake the video\t2026-12-23T05:13:08.3900808Z UPLOAD FAILED: \nmake\tMake the video\t2026-12-23T05:13:08.4276201Z ##[error]Process completed with exit code 1."
+    },
+    {
+     "what": "Run 51234517264 failed",
+     "detail": "Azure voice failed: check AZURE_SPEECH_KEY / region, or the free monthly limit.",
+     "fix": "human",
+     "log": "make\tUNKNOWN STEP\t2026-12-23T03:44:40.3435255Z Error: pronunciation still wrong for: Sergio-Jes (add a respelling to kit/qa/news-terms.tsv); not uploaded\nmake\tUNKNOWN STEP\t2026-12-23T03:44:40.3487217Z UPLOAD FAILED: \nmake\tUNKNOWN STEP\t2026-12-23T03:44:40.3867521Z ##[error]Process completed with exit code 1.\nmake\tUNKNOWN STEP\t2026-12-23T03:44:41.3622739Z (node:4793) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.\nmake\tUNKNOWN STEP\t2026-12-23T03:44:43.7374790Z ^[[36;1mgit commit -qm \"story: $(cat .last-story 2>/dev/null || echo failed run)\"^[[0m\nmake\tUNKNOWN STEP\t2026-12-23T03:44:43.7375726Z ^[[36;1m# several runs can finish together: retry, and on a clash keep this run's records (never fails the run)^[[0m"
+    }
+   ],
+   "actions": []
   }
  ],
- "status": "Hourly Short is late; Run 51234517264 failed"
+ "status": "Hourly Short is late; Run 51248557715 failed; Run 51234517264 failed"
 }
