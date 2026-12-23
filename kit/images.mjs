@@ -99,17 +99,28 @@ async function relevant(items, subj) {
   } catch (e) { console.log(`relevance ${model}: ${e.message}`); }
   return new Set(); // no answer -> the clip is not used (never guess relevance)
 }
+// ONE relevance call for all clips of a video (23 Dec, free AI allowance): every planned search runs first, and all its
+// hits are judged together (60 at a time). A search not planned here is judged on its own, at most 3 times.
+const dvHits = async (q) => { const j = await (await fetch(`https://api.dvidshub.net/search?api_key=${encodeURIComponent(DVK)}&q=${encodeURIComponent(q)}&type[]=video&max_results=15&sort=date`, { headers: UA })).json();
+  return (j.results || []).filter((x) => x.category === 'B-Roll' && x.duration >= CLIP + 2 && x.duration <= 1800 && !TALK.test(x.title) && !GORE.test(x.title)).slice(0, 8); };
+const dvLabel = (x) => `${x.title}: ${String(x.short_description || '').slice(0, 300)}`;
+const verdict = new Map(); let extraJudge = 3; let oldChecks = LONG ? 8 : 3; // unchecked old clips are never shown
+async function judgeAll(queries) {
+  if (!DVK) return; const all = new Map();
+  for (const q of new Set(queries.filter(Boolean))) for (const h of await dvHits(q).catch(() => [])) all.set(h.id, h);
+  const list = [...all.values()]; for (let i = 0; i < list.length; i += 60) { const part = list.slice(i, i + 60); const keep = await relevant(part.map(dvLabel)); part.forEach((h, k) => verdict.set(h.id, keep.has(k))); }
+  console.log(`dvids: ${list.length} clips judged together, ${[...verdict.values()].filter(Boolean).length} on topic`);
+}
 async function searchDVIDS(q) {
   if (!DVK) return [];
   try {
-    const j = await (await fetch(`https://api.dvidshub.net/search?api_key=${encodeURIComponent(DVK)}&q=${encodeURIComponent(q)}&type[]=video&max_results=15&sort=date`, { headers: UA })).json();
     const out = [];
     // raw B-roll only (features and packages carry their own story and narration), then Gemini keeps only clips that
     // show the story's own people, place, objects or event (17 Dec test: a Marine band retirement and a base boxing
     // feature matched "Minot Air Force Base" for a UFO-email Short)
-    const hits = (j.results || []).filter((x) => x.category === 'B-Roll' && x.duration >= CLIP + 2 && x.duration <= 1800 && !TALK.test(x.title) && !GORE.test(x.title)).slice(0, 8);
-    const keep = await relevant(hits.map((x) => `${x.title}: ${String(x.short_description || '').slice(0, 300)}`));
-    for (const h of hits.filter((_, i) => keep.has(i))) {
+    const hits = await dvHits(q); const fresh = hits.filter((h) => !verdict.has(h.id));
+    if (fresh.length && extraJudge-- > 0) { const keep = await relevant(fresh.map(dvLabel)); fresh.forEach((h, i) => verdict.set(h.id, keep.has(i))); }
+    for (const h of hits.filter((x) => verdict.get(x.id))) {
       const a = (await (await fetch(`https://api.dvidshub.net/asset?api_key=${encodeURIComponent(DVK)}&id=${encodeURIComponent(h.id)}`, { headers: UA })).json()).results; if (!a || DVNO.test(a.description || '')) continue;
       const f = (a.files || []).filter((x) => /mp4/.test(x.type) && x.height >= 480).sort((x, y) => Math.abs(x.height - 720) - Math.abs(y.height - 720))[0]; if (!f) continue;
       out.push({ dv: true, title: a.title, url: f.src, h: f.height, dur: +a.duration || 0, lic: 'Public domain (US government, DVIDS)', artist: (a.unit_name || 'DVIDS').slice(0, 60), page: a.url, date: String(a.date || '').slice(0, 10) });
@@ -130,7 +141,7 @@ async function getClip(q, subj = false) {
     const dv = r ? [] : await searchDVIDS(q); if (!r) r = dv.find((x) => !usedV.has(x.title) && fits(x.title)) || found.find(near); // DVIDS clips are already AI-checked for relevance
     if (!r) { console.log(`no free footage for "${q}"`); return null; }
     // older Commons/YouTube footage may fill scenes only once the same strict editor check says it shows this story
-    if (!r.dv && old(r.date)) r.relOK = (await relevant([`${r.title.replace(/^File:/, '').replace(/\.\w+$/, '')}${r.desc ? `: ${r.desc}` : ''}`], subj ? q : null)).has(0);
+    if (!r.dv && old(r.date)) r.relOK = oldChecks-- > 0 && (await relevant([`${r.title.replace(/^File:/, '').replace(/\.\w+$/, '')}${r.desc ? `: ${r.desc}` : ''}`], subj ? q : null)).has(0);
     if (r.relOK !== undefined) console.log(`relevance ${r.relOK ? "YES" : "NO "} (old) ${r.title}`);
     usedV.add(r.title); const n0 = clips.length, raw = `${D}/.raw-${n0}${r.yt || r.dv ? '.mp4' : '.webm'}`;
     if (r.yt) execFileSync('yt-dlp', ['-q', '--no-warnings', '--js-runtimes', 'node', '-f', 'bv*[height<=720][ext=mp4]/bv*[height<=720]/b[height<=720]/b', '--download-sections', `*0-${Math.min(r.dur, 240)}`, '--force-keyframes-at-cuts', '-o', raw, r.page], { stdio: 'ignore', timeout: 300000 });
@@ -164,6 +175,7 @@ const use = (f) => uses.set(f, (uses.get(f) || 0) + 1);
 // 1) operator 11 Dec: "show images or video of the person or thing you are talking about". A scene that names its
 // subject ("see") gets that subject: footage of it first, else a photo of it. One subject keeps one picture across
 // scenes only after its other finds are used up, so a person named in five scenes is shown five ways where possible.
+await judgeAll([...spec.scenes.map((x) => x.vis?.photo === 'auto' && x.vis.see && String(x.vis.see).trim()), ...(spec.footage_queries || []), ...(spec.image_queries || [])].slice(0, LONG ? 80 : 20));
 const bySee = new Map();
 for (const sc of spec.scenes) { const v = sc.vis || {}; if (v.photo !== 'auto' || !v.see) continue;
   const q = String(v.see).trim(); const first = sc === spec.scenes[0]; const have = bySee.get(q) || []; bySee.set(q, have);

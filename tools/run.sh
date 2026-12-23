@@ -19,7 +19,9 @@ if [ -z "${FLAVOR:-}" ]; then
   FLAVOR=$(echo "news mystery care" | cut -d' ' -f$((k + 1)))
 fi
 export FLAVOR; echo "flavor: $FLAVOR"
-node kit/write.mjs "$KIND" "$D"
+# exit 75 = today's free AI allowance is used up: no video this slot, but not a failure
+rc=0; node kit/write.mjs "$KIND" "$D" || rc=$?
+if [ $rc -eq 75 ]; then echo "no video this slot: free AI allowance used up"; echo "none (free AI allowance used up)" > .last-story; exit 0; elif [ $rc -ne 0 ]; then exit $rc; fi
 node kit/images.mjs "$D"
 bash kit/make.sh "$D"
 node tools/describe.mjs "$D"
