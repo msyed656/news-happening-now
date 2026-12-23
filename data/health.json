@@ -1,25 +1,6 @@
 {
  "checks": [
   {
-   "at": "2026-12-17T19:16:00.818Z",
-   "ok": false,
-   "problems": [
-    {
-     "what": "Run 50122010787 failed",
-     "detail": "Azure voice failed: check AZURE_SPEECH_KEY / region, or the free monthly limit.",
-     "fix": "human",
-     "log": "make\tMake the video\t2026-12-17T18:42:51.1191818Z if (spec.pronunciation_hold?.length) throw new Error(`pronunciation still wrong for: ${spec.pronunciation_hold.join(', ')} (add a respelling to kit/qa/news-terms.tsv); not uploaded`);\nmake\tMake the video\t2026-12-17T18:42:51.1192641Z Error: pronunciation still wrong for: Berlin (add a respelling to kit/qa/news-terms.tsv); not uploaded\nmake\tMake the video\t2026-12-17T18:42:51.1249535Z UPLOAD FAILED: \nmake\tMake the video\t2026-12-17T18:42:51.1590926Z ##[error]Process completed with exit code 1."
-    },
-    {
-     "what": "Run 50103180890 failed",
-     "detail": "Azure voice failed: check AZURE_SPEECH_KEY / region, or the free monthly limit.",
-     "fix": "human",
-     "log": "make\tUNKNOWN STEP\t2026-12-17T17:07:44.6303862Z (node:3648) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.\nmake\tUNKNOWN STEP\t2026-12-17T17:07:55.4524374Z     throw new Error(`Gemini ${r.status}: ${j.error?.message}`);\nmake\tUNKNOWN STEP\t2026-12-17T17:07:55.4526296Z Error: Gemini 402: Your prepayment credits are depleted. Please go to AI Studio at https://aistudio.google.com/projects to manage your project and billing. Adding funds can also move you to a higher tier with higher rate limits. See your progress at https://aistudio.google.com/billing. For billing questions, contact Cloud Billing support. Learn more at https://aistudio.google.com/docs/billing#prepay. \nmake\tUNKNOWN STEP\t2026-12-17T17:07:55.4607284Z ##[error]Process completed with exit code 1.\nmake\tUNKNOWN STEP\t2026-12-17T17:07:55.6935362Z ^[[36;1mgit commit -qm \"story: $(cat .last-story 2>/dev/null || echo failed run)\"^[[0m\nmake\tUNKNOWN STEP\t2026-12-17T17:07:55.6935702Z ^[[36;1m# several runs can finish together: retry, and on a clash keep this run's records (never fails the run)^[[0m"
-    }
-   ],
-   "actions": []
-  },
-  {
    "at": "2026-12-17T19:43:53.041Z",
    "ok": false,
    "problems": [
@@ -5849,6 +5830,25 @@
   },
   {
    "at": "2026-12-23T06:16:44.865Z",
+   "ok": false,
+   "problems": [
+    {
+     "what": "Run 51248557715 failed",
+     "detail": "Azure voice failed: check AZURE_SPEECH_KEY / region, or the free monthly limit.",
+     "fix": "human",
+     "log": "make\tUNKNOWN STEP\t2026-12-23T05:13:08.3843252Z Error: pronunciation still wrong for: Urumqi (add a respelling to kit/qa/news-terms.tsv); not uploaded\nmake\tUNKNOWN STEP\t2026-12-23T05:13:08.3900825Z UPLOAD FAILED: \nmake\tUNKNOWN STEP\t2026-12-23T05:13:08.4276228Z ##[error]Process completed with exit code 1.\nmake\tUNKNOWN STEP\t2026-12-23T05:13:09.3792683Z (node:4783) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.\nmake\tUNKNOWN STEP\t2026-12-23T05:13:10.0062617Z ^[[36;1mgit commit -qm \"story: $(cat .last-story 2>/dev/null || echo failed run)\"^[[0m\nmake\tUNKNOWN STEP\t2026-12-23T05:13:10.0063134Z ^[[36;1m# several runs can finish together: retry, and on a clash keep this run's records (never fails the run)^[[0m"
+    },
+    {
+     "what": "Run 51243104784 failed",
+     "detail": "Unknown error, see the run log",
+     "fix": "human",
+     "log": "make\tMake the video\t2026-12-23T06:02:24.6432390Z if (spec.pronunciation_hold?.length) throw new Error(`pronunciation still wrong for: ${spec.pronunciation_hold.join(', ')} (add a respelling to kit/qa/news-terms.tsv); not uploaded`);\nmake\tMake the video\t2026-12-23T06:02:24.6434066Z Error: pronunciation still wrong for: Duongs (add a respelling to kit/qa/news-terms.tsv); not uploaded\nmake\tMake the video\t2026-12-23T06:02:24.6486189Z UPLOAD FAILED: \nmake\tMake the video\t2026-12-23T06:02:24.7632255Z ##[error]Process completed with exit code 1."
+    }
+   ],
+   "actions": []
+  },
+  {
+   "at": "2026-12-23T06:46:42.508Z",
    "ok": false,
    "problems": [
     {
