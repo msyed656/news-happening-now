@@ -1,0 +1,193 @@
+{
+ "id": "1225-short",
+ "flavor": "news",
+ "format": "short",
+ "style": "journalism",
+ "tone": "conflict",
+ "comp": "studio",
+ "voice": "ms:en-US-BrianNeural",
+ "date": "Dec 23, 2026",
+ "region": "Ukraine",
+ "title": "Ukraine Strikes Bridges Linking Crimea and Occupied Kherson #shorts",
+ "story": "Ukraine Hits Bridge Between Annexed Crimea and Occupied Ukraine, Official Says",
+ "sources": [
+  "oilprice.com: https://oilprice.com/Geopolitics/Europe/Ukraine-Hits-Crimea-Bridge-as-Russia-Pounds-Power-Grid-Ahead-of-Holiday-Truce.html",
+  "ukrinform.net: https://www.ukrinform.net/rubric-ato/4197942-russian-occupation-forces-report-damage-to-another-bridge-leading-to-crimea.html",
+  "newsweek.com: https://www.newsweek.com/how-ukraine-is-besieging-putins-bridges-12852061",
+  "aawsat.com: https://english.aawsat.com/world/5355492-russia-hits-bridge-ukraine%E2%80%99s-zaporizhzhia-cargo-ships-defense-ministry-says"
+ ],
+ "image_queries": [
+  "Crimean Bridge",
+  "Henichesk"
+ ],
+ "footage_queries": [
+  "Crimean Bridge",
+  "Kerch Strait",
+  "Henichesk bridge",
+  "Arabat Spit",
+  "Ukrainian military",
+  "Russian military",
+  "Kyiv air raid",
+  " Kherson region",
+  "rail transport",
+  "ferry crossing"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "Ukraine launched over 20 direct strikes targeting the railway section of the Crimean Bridge.",
+   "src": "oilprice.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "CRIMEAN BRIDGE",
+    "big": "20+ Direct Strikes | Halts Rail Transport",
+    "sub": "Ukraine targets railway section",
+    "subAt": "Railway",
+    "see": "Crimean Bridge"
+   }
+  },
+  {
+   "id": "01-quote",
+   "text": "Russian-appointed administrator Sergei Aksyonov says 200 drones and missiles were fired at the crossing.",
+   "src": "oilprice.com",
+   "vis": {
+    "type": "quote",
+    "quote": "200 drones and missiles were fired at the Crimea Bridge",
+    "who": "Sergei Aksyonov, Administrator",
+    "at": "drones",
+    "see": "Sergei Aksyonov"
+   }
+  },
+  {
+   "id": "02-photo",
+   "text": "Separately, Russian-installed officials report a drone strike hitting a bridge in Henichesk connecting Crimea.",
+   "src": "ukrinform.net",
+   "vis": {
+    "type": "photo",
+    "caption": "Bridge in Henichesk",
+    "see": "Henichesk"
+   }
+  },
+  {
+   "id": "03-quote",
+   "text": "Vladimir Saldo states the bridge has been temporarily put out of action with traffic suspended.",
+   "src": "ukrinform.net",
+   "vis": {
+    "type": "headline",
+    "big": "Vladimir Saldo, Governor",
+    "sub": "",
+    "see": "Vladimir Saldo"
+   }
+  },
+  {
+   "id": "04-headline",
+   "text": "The Ukrainian military states the operation targeted a key Russian military supply route.",
+   "src": "oilprice.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "MILITARY SUPPLY",
+    "big": "Targeting Key | Russian Supply Route",
+    "sub": "Ukraine military statement",
+    "subAt": "Military",
+    "see": "Ukrainian military"
+   }
+  },
+  {
+   "id": "05-list",
+   "text": "Russian railway services confirm trains across the Kerch Bridge remain halted until a full inspection is completed.",
+   "src": "france24.com",
+   "vis": {
+    "type": "list",
+    "title": "Confirmed Status",
+    "items": [
+     {
+      "label": "Trains halted",
+      "at": "halted"
+     },
+     {
+      "label": "Ferry rerouting",
+      "at": "inspection"
+     }
+    ]
+   }
+  },
+  {
+   "id": "06-outro",
+   "text": "What changes for regional logistics now that these supply routes are disrupted? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "What changes for regional logistics now?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: Administration of the President of Russia, 2019, CC BY 4.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Train_Crimean_Bridge_2019.webm",
+   "title": "Train Crimean Bridge 2019.webm",
+   "q": "Crimean Bridge",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: Administration of the President of Russia, 2019, CC BY 4.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Train_Crimean_Bridge_2019.webm",
+   "title": "Train Crimean Bridge 2019.webm",
+   "q": "Crimean Bridge",
+   "seg": 1
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "FILE FOOTAGE: Administration of the President of Russia, 2019, CC BY 4.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Train_Crimean_Bridge_2019.webm",
+   "title": "Train Crimean Bridge 2019.webm",
+   "q": "Crimean Bridge",
+   "seg": 2
+  },
+  {
+   "file": "clip-3.mp4",
+   "credit": "FILE FOOTAGE: Flykit production, 2021, CC BY 3.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Crimean_Bridge_in_2021_as_viewed_by_a_FPV_drone.webm",
+   "title": "Crimean Bridge in 2021 as viewed by a FPV drone.webm",
+   "q": "Crimean Bridge",
+   "seg": 0
+  },
+  {
+   "file": "clip-4.mp4",
+   "credit": "FILE FOOTAGE: Flykit production, 2021, CC BY 3.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Crimean_Bridge_in_2021_as_viewed_by_a_FPV_drone.webm",
+   "title": "Crimean Bridge in 2021 as viewed by a FPV drone.webm",
+   "q": "Crimean Bridge",
+   "seg": 1
+  },
+  {
+   "file": "clip-5.mp4",
+   "credit": "FILE FOOTAGE: Flykit production, 2021, CC BY 3.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Crimean_Bridge_in_2021_as_viewed_by_a_FPV_drone.webm",
+   "title": "Crimean Bridge in 2021 as viewed by a FPV drone.webm",
+   "q": "Crimean Bridge",
+   "seg": 2
+  }
+ ],
+ "ms_voice": "en-US-BrianNeural",
+ "ms_rate": "+12%",
+ "ms_pitch": "+5Hz",
+ "ms_volume": "+8%",
+ "ms_punch": "soft"
+}
