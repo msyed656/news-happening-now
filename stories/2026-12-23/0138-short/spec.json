@@ -1,0 +1,157 @@
+{
+ "id": "0138-short",
+ "flavor": "news",
+ "format": "short",
+ "style": "editorial",
+ "tone": "conflict",
+ "comp": "studio",
+ "voice": "af_heart",
+ "date": "Dec 23, 2026",
+ "region": "Ukraine",
+ "title": "Ukraine Claims First Successful Strike With FP-7 Ballistic Missile #shorts",
+ "story": "Ukraine claims first successful use of its own ballistic missile",
+ "sources": [
+  "cbsnews.com: https://www.cbsnews.com/news/ukraine-russia-domestically-produced-ballistic-missile-strike-first-time/",
+  "kyivindependent.com: https://kyivindependent.com/ukraine-successfully-uses-domestically-produced-ballistic-missile-against-russia-for-1st-time-zelensky-says/",
+  "2news.com: https://www.2news.com/news/national/zelenskyy-claims-first-successful-strike-on-a-russian-target-using-a-ukrainian-ballistic-missile/article_5ae5abf7-acf2-5dc1-b779-82f5e45010ea.html"
+ ],
+ "image_queries": [
+  "Volodymyr Zelenskyy",
+  "Kherson Oblast"
+ ],
+ "footage_queries": [
+  "Ukraine ballistic missile",
+  "Volodymyr Zelenskyy Kyiv",
+  "Kherson Oblast landscape",
+  "Ukraine military strike",
+  "Ukraine defense tech",
+  "Russian military target",
+  "Zelenskyy speech Ukraine",
+  "Ukraine front line",
+  "Kherson region map",
+  "Ukraine conflict footage"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "Ukrainian President Volodymyr Zelenskyy announced the first successful combat use of a domestic ballistic missile, according to CBS News and The Kyiv Independent.",
+   "src": "cbsnews.com, kyivindependent.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "FIRST STRIKE",
+    "big": "Ukraine Uses | New Missile",
+    "sub": "Zelenskyy announces milestone",
+    "subAt": "Zelenskyy",
+    "photo": "img-0.jpg",
+    "see": "Volodymyr Zelenskyy",
+    "credit": "File photo: ERCC - Emergency Response Coordination Centre, Public domain"
+   }
+  },
+  {
+   "id": "01-photo",
+   "text": "The FP-7 missile struck a Russian troop deployment and command post in occupied Kherson Oblast.",
+   "src": "kyivindependent.com",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-0.mp4",
+    "caption": "Strike in occupied Kherson",
+    "at": "Kherson",
+    "see": "Kherson Oblast",
+    "credit": "FILE FOOTAGE: Army Multimedia and Visual Information Division, 2024, Public domain (US government, DVIDS)"
+   },
+   "say": "The FP-7 missile struck a Russian troop deployment and command post in occupied Hair-sone Ahblahst."
+  },
+  {
+   "id": "02-number",
+   "text": "Open-source intelligence groups confirmed the hit about 50 kilometers from the front line.",
+   "src": "kyivindependent.com",
+   "vis": {
+    "type": "number",
+    "title": "Distance from front line",
+    "items": [
+     {
+      "value": "50",
+      "label": "Kilometers to target",
+      "at": "kilometers"
+     }
+    ],
+    "bg": "clip-0.mp4",
+    "credit": "FILE FOOTAGE: Army Multimedia and Visual Information Division, 2024, Public domain (US government, DVIDS)"
+   }
+  },
+  {
+   "id": "03-number",
+   "text": "Manufacturer Fire Point designed the missile to fly up to 155 miles at speeds over 3000 mph.",
+   "src": "cbsnews.com",
+   "vis": {
+    "type": "number",
+    "title": "FP-7 Missile Specs",
+    "items": [
+     {
+      "value": "3,000",
+      "label": "Top speed in mph",
+      "at": "3000"
+     }
+    ]
+   }
+  },
+  {
+   "id": "04-quote",
+   "text": "President Zelenskyy said it was the first 100% effective strike with their own ballistic missile.",
+   "src": "cbsnews.com, kyivindependent.com",
+   "vis": {
+    "type": "quote",
+    "quote": "The first 100% effective strike with our own ballistic missile",
+    "who": "Volodymyr Zelenskyy, Ukrainian President",
+    "at": "Zelenskyy"
+   }
+  },
+  {
+   "id": "05-headline",
+   "text": "National News noted that the overall claim has not yet been independently verified.",
+   "src": "2news.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "VERIFICATION PENDING",
+    "big": "Independent Check | Still Pending",
+    "sub": "Reports note unverified status",
+    "subAt": "pending",
+    "photo": "img-0.jpg",
+    "see": "Ukraine conflict",
+    "credit": "File photo: ERCC - Emergency Response Coordination Centre, Public domain"
+   }
+  },
+  {
+   "id": "06-outro",
+   "text": "How will domestic weapons change the conflict? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How will domestic weapons change the conflict?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: ERCC - Emergency Response Coordination Centre, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:20170420_ECHO_Ukraine_Conflict.png",
+   "title": "20170420 ECHO Ukraine Conflict.png",
+   "q": "Ukraine conflict"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: Army Multimedia and Visual Information Division, 2024, Public domain (US government, DVIDS)",
+   "old": true,
+   "rel": true,
+   "page": "https://www.dvidshub.net/video/937599/ukrainian-president-visits-scranton-army-ammunition-plant",
+   "title": "Ukrainian President visits Scranton Army Ammunition Plant",
+   "q": "Volodymyr Zelenskyy",
+   "seg": 0
+  }
+ ],
+ "speed": 1.03
+}
