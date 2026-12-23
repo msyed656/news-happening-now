@@ -1,0 +1,166 @@
+{
+ "id": "0039-short",
+ "flavor": "mystery",
+ "format": "short",
+ "style": "collage",
+ "tone": "science",
+ "comp": "studio",
+ "voice": "af_heart",
+ "date": "Dec 23, 2026",
+ "region": "South Dakota",
+ "title": "Dark Matter Detector Picks Up Mysterious Signal #shorts",
+ "story": "A Dark Matter Detector Has Picked Up a Mysterious Signal Physicists Can't Explain",
+ "sources": [
+  "sciencealert.com: https://www.sciencealert.com/a-dark-matter-detector-has-picked-up-a-mysterious-signal-physicists-cant-explain",
+  "northwestern.edu: https://news.northwestern.edu/stories/2026/09/dark-matter-detector-picks-up-a-mysterious-signal",
+  "gizmodo.com: https://gizmodo.com/physicists-detected-a-signal-that-defies-explanation-it-could-be-dark-matter-or-something-stranger-2000806148",
+  "nationalgeographic.com: https://www.nationalgeographic.com/science/article/dark-matter-particle-detection-wimps",
+  "sciencedaily.com: https://www.sciencedaily.com/releases/2026/09/260904000313.htm",
+  "qz.com: https://qz.com/dark-matter-lz-detector-signal-wimp-south-dakota-091426"
+ ],
+ "image_queries": [
+  "Sanford Underground Research Facility",
+  "liquid xenon detector"
+ ],
+ "footage_queries": [
+  "Sanford Underground Research Facility",
+  "underground laboratory",
+  "liquid xenon",
+  "particle detector",
+  "South Dakota gold mine",
+  "scientific laboratory",
+  "physics laboratory",
+  "research facility",
+  "xenon chamber",
+  "underground facility"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "A deep underground dark matter detector has recorded a single, highly unusual particle interaction.",
+   "src": "sciencealert.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "MYSTERIOUS SIGNAL",
+    "big": "Dark Matter | Detector Hit",
+    "sub": "Unexplained particle interaction recorded",
+    "subAt": "recorded",
+    "see": "Sanford Underground Research Facility"
+   }
+  },
+  {
+   "id": "01-number",
+   "text": "The event happened inside the seven tons of liquid xenon in the LUX-ZEPLIN experiment, located nearly a mile underground in South Dakota.",
+   "src": "northwestern.edu",
+   "vis": {
+    "type": "number",
+    "title": "Detector Capacity",
+    "items": [
+     {
+      "value": "7 tons",
+      "label": "liquid xenon",
+      "at": "tons"
+     }
+    ]
+   },
+   "say": "The event happened inside the seven tons of liquid xenon in the Lux-zeplin experiment, located nearly a mile underground in South Dakota."
+  },
+  {
+   "id": "02-number",
+   "text": "Researchers calculated the energy of the particle event at 248 keV, noting they expected about 0.01 background events across the whole dataset.",
+   "src": "sciencealert.com",
+   "vis": {
+    "type": "number",
+    "title": "Energy Level",
+    "items": [
+     {
+      "value": "248 keV",
+      "label": "particle energy",
+      "at": "248"
+     }
+    ]
+   }
+  },
+  {
+   "id": "03-quote",
+   "text": "Northwestern University physicist Eric Dahl stated, \"After doing the math, we haven't found anything with even a 1% chance of creating something like this signal.\"",
+   "src": "northwestern.edu",
+   "vis": {
+    "type": "quote",
+    "quote": "After doing the math, we haven't found anything with even a 1% chance of creating something like this signal.",
+    "who": "Eric Dahl, Physicist",
+    "at": "math"
+   }
+  },
+  {
+   "id": "04-headline",
+   "text": "Scientists emphasize that it is not yet confirmed whether this signal is actual dark matter or a rare ordinary background event.",
+   "src": "nationalgeographic.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "STATUS UPDATE",
+    "big": "Not Yet | Confirmed",
+    "sub": "Too early to claim discovery",
+    "subAt": "confirmed",
+    "see": "particle detector"
+   }
+  },
+  {
+   "id": "05-headline",
+   "text": "Researchers have submitted their findings to Physical Review Letters to seek input from the broader scientific community while gathering more data.",
+   "src": "gizmodo.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "NEXT STEPS",
+    "big": "Seeking | Community Input",
+    "sub": "Findings submitted for review",
+    "subAt": "submitted",
+    "see": "Sanford Underground Research Facility"
+   }
+  },
+  {
+   "id": "06-outro",
+   "text": "Could this anomaly be our first real glimpse of dark matter? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "Is this anomaly actual dark matter?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: NASA Headquarters, Take, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Flight_Dynamics_Research_Facility_(FDRF)_Ribbon_Cutting_Ceremony_(NHQ20260731FDRFBROLL).webm",
+   "title": "Flight Dynamics Research Facility (FDRF) Ribbon Cutting Ceremony (NHQ20260731FDRFBROLL).webm",
+   "q": "research facility",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: NASA Headquarters, Take, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Flight_Dynamics_Research_Facility_(FDRF)_Ribbon_Cutting_Ceremony_(NHQ20260731FDRFBROLL).webm",
+   "title": "Flight Dynamics Research Facility (FDRF) Ribbon Cutting Ceremony (NHQ20260731FDRFBROLL).webm",
+   "q": "research facility",
+   "seg": 1
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "FILE FOOTAGE: NASA Headquarters, Take, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Flight_Dynamics_Research_Facility_(FDRF)_Ribbon_Cutting_Ceremony_(NHQ20260731FDRFBROLL).webm",
+   "title": "Flight Dynamics Research Facility (FDRF) Ribbon Cutting Ceremony (NHQ20260731FDRFBROLL).webm",
+   "q": "research facility",
+   "seg": 2
+  }
+ ],
+ "speed": 1.03
+}
