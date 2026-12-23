@@ -1,0 +1,315 @@
+{
+ "id": "1739-short",
+ "flavor": "care",
+ "format": "short",
+ "style": "editorial",
+ "tone": "conflict",
+ "comp": "studio",
+ "voice": "af_heart",
+ "date": "Dec 23, 2026",
+ "region": "Washington",
+ "title": "Mike Waltz Warns Cuba Ahead of White House Move #shorts",
+ "story": "Waltz fires parting shots at UN, warns Cuba’s communist rulers ahead of White House move",
+ "sources": [
+  "whmi.com: https://www.whmi.com/news/fox/waltz-fires-parting-shots-un-warns-cubas-communist-rulers-ahead-white-house-move",
+  "washingtonexaminer.com: https://www.washingtonexaminer.com/news/world/4841086/mike-waltz-defends-military-action-cuba/"
+ ],
+ "image_queries": [
+  "Mike Waltz",
+  "Havana skyline"
+ ],
+ "footage_queries": [
+  "United Nations headquarters",
+  "Havana Cuba",
+  "Florida coast",
+  "White House",
+  "Guantanamo Bay",
+  "US Capitol",
+  "Havana streets",
+  "UN General Assembly",
+  "Washington DC",
+  "US flag"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "Outgoing U.S. Ambassador Mike Waltz defended possible U.S. military action against Cuba just days before moving to the White House.",
+   "src": "whmi.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "UN AMBASSADOR",
+    "big": "Waltz Defends | Cuba Action",
+    "sub": "Before White House move",
+    "subAt": "White",
+    "photo": "img-0.jpg",
+    "see": "Mike Waltz",
+    "credit": "File photo: Congressman Waltz Press, Public domain"
+   }
+  },
+  {
+   "id": "01-number",
+   "text": "Waltz pointed to Chinese and Russian intelligence sites having power while Cuban citizens sit in the dark, just 90 miles off Florida's coast.",
+   "src": "whmi.com",
+   "vis": {
+    "type": "number",
+    "title": "Distance to Florida",
+    "items": [
+     {
+      "value": "90",
+      "label": "miles off Florida",
+      "at": "miles"
+     }
+    ],
+    "bg": "clip-2.mp4",
+    "credit": "FILE FOOTAGE: TeleSUR English, 2026, Public domain"
+   }
+  },
+  {
+   "id": "02-quote",
+   "text": "Waltz stated that the Cuban government has used the UN for propaganda to the detriment of the Cuban people.",
+   "src": "whmi.com",
+   "vis": {
+    "type": "quote",
+    "quote": "They have used the UN as a global platform for their propaganda",
+    "who": "Mike Waltz, UN Ambassador",
+    "at": "propaganda",
+    "bg": "clip-0.mp4",
+    "credit": "FILE FOOTAGE: TeleSUR English, 2026, Public domain"
+   }
+  },
+  {
+   "id": "03-number",
+   "text": "Fox News Digital noted that the number of countries supporting Cuba's annual UN resolution dropped from 165 down to 130 after an American diplomatic campaign.",
+   "src": "Fox News Digital",
+   "vis": {
+    "type": "number",
+    "title": "UN Resolution Support",
+    "items": [
+     {
+      "value": "165",
+      "label": "previous support",
+      "at": "165"
+     },
+     {
+      "value": "130",
+      "label": "current support",
+      "at": "130"
+     }
+    ],
+    "bg": "clip-2.mp4",
+    "credit": "FILE FOOTAGE: TeleSUR English, 2026, Public domain"
+   }
+  },
+  {
+   "id": "04-photo",
+   "text": "Waltz noted that potential intervention is completely within international law and depends on what the president decides.",
+   "src": "whmi.com",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-0.mp4",
+    "caption": "Potential intervention depends on president",
+    "see": "Havana Cuba",
+    "at": "president",
+    "credit": "FILE FOOTAGE: TeleSUR English, 2026, Public domain"
+   }
+  },
+  {
+   "id": "05-headline",
+   "text": "President Donald Trump previously stated in early December that he wasn't considering military intervention quite yet.",
+   "src": "washingtonexaminer.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "U.S. POLICY",
+    "big": "Trump Weighs | Cuba Options",
+    "sub": "No military move yet",
+    "subAt": "yet",
+    "photo": "clip-1.mp4",
+    "see": "Donald Trump",
+    "credit": "FILE FOOTAGE: TeleSUR English, 2026, Public domain"
+   }
+  },
+  {
+   "id": "06-outro",
+   "text": "How will U.S. policy toward Cuba change under the new administration? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How will U.S. policy toward Cuba change?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Congressman Waltz Press, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Mike_Waltz_retiring_from_the_U.S._Army.jpg",
+   "title": "Mike Waltz retiring from the U.S. Army.jpg",
+   "q": "Mike Waltz"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: Shealeah Craighead, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Donald_Trump_official_portrait.jpg",
+   "title": "Donald Trump official portrait.jpg",
+   "q": "Donald Trump"
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: Rep. María Elvira Salazar Press Office, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:U.S._Rep._Mar%C3%ADa_Elvira_Salazar_with_Mike_Waltz,_2025.jpg",
+   "title": "U.S. Rep. María Elvira Salazar with Mike Waltz, 2025.jpg",
+   "q": "Mike Waltz"
+  },
+  {
+   "file": "img-3.jpg",
+   "credit": "File photo: Flickr User: Kuhnmi, CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Skyline_of_Vedado_Neighborhood_in_Havana,_Cuba.jpg",
+   "title": "Skyline of Vedado Neighborhood in Havana, Cuba.jpg",
+   "q": "Havana skyline"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: TeleSUR English, 2026, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Cuba_on_Washington-Havana_tensions.webm",
+   "title": "Cuba on Washington-Havana tensions.webm",
+   "q": "Havana Cuba",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: TeleSUR English, 2026, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Cuba_on_Washington-Havana_tensions.webm",
+   "title": "Cuba on Washington-Havana tensions.webm",
+   "q": "Havana Cuba",
+   "seg": 1
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "FILE FOOTAGE: TeleSUR English, 2026, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Cuba_on_Washington-Havana_tensions.webm",
+   "title": "Cuba on Washington-Havana tensions.webm",
+   "q": "Havana Cuba",
+   "seg": 2
+  },
+  {
+   "file": "clip-3.mp4",
+   "credit": "FILE FOOTAGE: The White House, 2025, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Donald_Trump_signs_executive_orders_on_January_30,_2025.webm",
+   "title": "Donald Trump signs executive orders on January 30, 2025.webm",
+   "q": "Donald Trump",
+   "seg": 0
+  },
+  {
+   "file": "clip-4.mp4",
+   "credit": "FILE FOOTAGE: The White House, 2025, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Donald_Trump_signs_executive_orders_on_January_30,_2025.webm",
+   "title": "Donald Trump signs executive orders on January 30, 2025.webm",
+   "q": "Donald Trump",
+   "seg": 1
+  },
+  {
+   "file": "clip-5.mp4",
+   "credit": "FILE FOOTAGE: The White House, 2025, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Donald_Trump_signs_executive_orders_on_January_30,_2025.webm",
+   "title": "Donald Trump signs executive orders on January 30, 2025.webm",
+   "q": "Donald Trump",
+   "seg": 2
+  },
+  {
+   "file": "clip-6.mp4",
+   "credit": "FILE FOOTAGE: The White House, 2016, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:The_First_Family_Takes_in_a_Baseball_Game_in_Havana,_Cuba.webm",
+   "title": "The First Family Takes in a Baseball Game in Havana, Cuba.webm",
+   "q": "Havana Cuba",
+   "seg": 0
+  },
+  {
+   "file": "clip-7.mp4",
+   "credit": "FILE FOOTAGE: The White House, 2016, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:The_First_Family_Takes_in_a_Baseball_Game_in_Havana,_Cuba.webm",
+   "title": "The First Family Takes in a Baseball Game in Havana, Cuba.webm",
+   "q": "Havana Cuba",
+   "seg": 1
+  },
+  {
+   "file": "clip-8.mp4",
+   "credit": "FILE FOOTAGE: The White House, 2016, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:The_First_Family_Takes_in_a_Baseball_Game_in_Havana,_Cuba.webm",
+   "title": "The First Family Takes in a Baseball Game in Havana, Cuba.webm",
+   "q": "Havana Cuba",
+   "seg": 2
+  },
+  {
+   "file": "clip-9.mp4",
+   "credit": "FILE FOOTAGE: Flagler County Sheriff's Office, 2024, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Floridian_deputy_jumps_into_canal_to_rescue_stranded_dog_in_Palm_Coast,_Florida.webm",
+   "title": "Floridian deputy jumps into canal to rescue stranded dog in Palm Coast, Florida.webm",
+   "q": "Florida coast",
+   "seg": 0
+  },
+  {
+   "file": "clip-10.mp4",
+   "credit": "FILE FOOTAGE: Flagler County Sheriff's Office, 2024, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Floridian_deputy_jumps_into_canal_to_rescue_stranded_dog_in_Palm_Coast,_Florida.webm",
+   "title": "Floridian deputy jumps into canal to rescue stranded dog in Palm Coast, Florida.webm",
+   "q": "Florida coast",
+   "seg": 1
+  },
+  {
+   "file": "clip-11.mp4",
+   "credit": "FILE FOOTAGE: Flagler County Sheriff's Office, 2024, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Floridian_deputy_jumps_into_canal_to_rescue_stranded_dog_in_Palm_Coast,_Florida.webm",
+   "title": "Floridian deputy jumps into canal to rescue stranded dog in Palm Coast, Florida.webm",
+   "q": "Florida coast",
+   "seg": 2
+  },
+  {
+   "file": "clip-12.mp4",
+   "credit": "FILE FOOTAGE: Whitehouse.gov, 2009, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:20090512_James_Earl_Jones_-_Othello_(I._iii)_at_the_White_House_(trimmed).ogv",
+   "title": "20090512 James Earl Jones - Othello (I. iii) at the White House (trimmed).ogv",
+   "q": "White House",
+   "seg": 0
+  },
+  {
+   "file": "clip-13.mp4",
+   "credit": "FILE FOOTAGE: Whitehouse.gov, 2009, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:20090512_James_Earl_Jones_-_Othello_(I._iii)_at_the_White_House_(trimmed).ogv",
+   "title": "20090512 James Earl Jones - Othello (I. iii) at the White House (trimmed).ogv",
+   "q": "White House",
+   "seg": 1
+  }
+ ],
+ "speed": 1.03
+}
