@@ -1,12 +1,6 @@
 {
  "checks": [
   {
-   "at": "2026-12-17T21:58:12.002Z",
-   "ok": true,
-   "problems": [],
-   "actions": []
-  },
-  {
    "at": "2026-12-17T22:09:02.310Z",
    "ok": false,
    "problems": [
@@ -5868,7 +5862,20 @@
     }
    ],
    "actions": []
+  },
+  {
+   "at": "2026-12-23T09:45:58.254Z",
+   "ok": false,
+   "problems": [
+    {
+     "what": "Run 51288361638 failed",
+     "detail": "No story passed the fact check this hour (fewer than 2 independent outlets). Nothing was published, on purpose.",
+     "fix": "retry",
+     "log": "make\tMake the video\t2026-12-23T09:09:47.6550200Z if (!cands.length && !process.env.BRIEF) throw new Error('no new trending world story found');\nmake\tMake the video\t2026-12-23T09:09:47.6551005Z Error: no new trending world story found\nmake\tMake the video\t2026-12-23T09:09:47.6606437Z ##[error]Process completed with exit code 1."
+    }
+   ],
+   "actions": []
   }
  ],
- "status": "Hourly Short is late; Run 51288361638 failed"
+ "status": "Run 51288361638 failed"
 }
