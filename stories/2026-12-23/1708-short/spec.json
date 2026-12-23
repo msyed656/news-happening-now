@@ -1,0 +1,161 @@
+{
+ "id": "1708-short",
+ "flavor": "mystery",
+ "format": "short",
+ "style": "journalism",
+ "tone": "conflict",
+ "comp": "studio",
+ "voice": "af_heart",
+ "date": "Dec 23, 2026",
+ "region": "Finland",
+ "title": "Finnish Jets Shoot Down Drone In Airspace #shorts",
+ "story": "Finnish fighter jets shoot down suspected drone in country’s airspace",
+ "sources": [
+  "apnews.com: https://apnews.com/article/finland-drone-shot-down-603278f644684531da03dd1a8e61dfe6",
+  "ctvnews.ca: https://www.ctvnews.ca/world/article/finnish-fighter-jets-shoot-down-suspected-drone-flying-over-finlands-airspace/",
+  "tvpworld.com: https://tvpworld.com/97195467/finland-air-force-shoots-down-suspected-drone-near-pihtipudas",
+  "scmp.com: https://www.scmp.com/news/world/europe/article/3379170/finlands-air-force-shoots-down-suspected-drone-latest-security-incident",
+  "newscord.org: https://newscord.org/article/finlands-air-force-shoots-down-suspected-drone-over-central-finland--Story_20261223_FinnlandAlarmimfinni929747b8",
+  "arabnews.com: https://www.arabnews.com/world/finnish-fighter-jets-shoot-down-suspected-drone-flying-over-finlands-airspace-3017548"
+ ],
+ "image_queries": [
+  "Finnish Air Force F-18 Hornet",
+  "Finland border guard"
+ ],
+ "footage_queries": [
+  "Finnish Air Force F-18 Hornet",
+  "Finland border guard",
+  "Havukkamaki Finland",
+  "Finnish Defence Forces",
+  "Pihtipudas Finland",
+  "Finland Russia border",
+  "Finnish flag",
+  "Helsinki military",
+  "NATO Finland",
+  "European airspace"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "Finnish fighter jets shot down a suspected drone inside the country's airspace in what is believed to be the first hostile fire since World War Two.",
+   "src": "apnews.com; ctvnews.ca",
+   "vis": {
+    "type": "headline",
+    "kicker": "AIRSPACE VIOLATION",
+    "big": "Jets Shoot Down | Suspected Drone",
+    "sub": "First firing since WWII",
+    "subAt": "fire",
+    "see": "Finnish Air Force F-18 Hornet"
+   }
+  },
+  {
+   "id": "01-number",
+   "text": "The Finnish Air Force tracked the object using F-18 Hornet fighter jets before executing the shoot-down at 11:55 a.m. over central Finland.",
+   "src": "apnews.com; tvpworld.com",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-0.mp4",
+    "caption": "Time of Intercept",
+    "credit": "FILE FOOTAGE: 2nd Marine Aircraft Wing, 2026, Public domain (US government, DVIDS)"
+   }
+  },
+  {
+   "id": "02-number",
+   "text": "CTV News reported the object flew in from Russia across the 1,340 kilometer border, though officials have not confirmed the exact national origin or payload.",
+   "src": "ctvnews.ca; apnews.com",
+   "vis": {
+    "type": "number",
+    "title": "Border Length",
+    "items": [
+     {
+      "value": "1,340",
+      "label": "kilometers with Russia",
+      "at": "1,340"
+     }
+    ],
+    "bg": "clip-2.mp4",
+    "credit": "FILE FOOTAGE: 48th Fighter Wing, 2026, Public domain (US government, DVIDS)"
+   }
+  },
+  {
+   "id": "03-quote",
+   "text": "President Alexander Stubb stated that war is being waged close to their borders and this serves as a demonstration that they remain alert.",
+   "src": "apnews.com",
+   "vis": {
+    "type": "quote",
+    "quote": "War is being waged close to our borders",
+    "who": "Alexander Stubb, Finnish President",
+    "at": "Stubb",
+    "bg": "clip-3.mp4",
+    "credit": "FILE FOOTAGE: 2nd Marine Aircraft Wing, 2026, Public domain (US government, DVIDS)"
+   }
+  },
+  {
+   "id": "04-photo",
+   "text": "The air force initially stated it was a suspected drone, but later noted it could also potentially be a missile while the border guard investigates.",
+   "src": "apnews.com; ctvnews.ca",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-1.mp4",
+    "caption": "Investigation underway in forest",
+    "at": "investigates",
+    "see": "Finland border guard",
+    "credit": "FILE FOOTAGE: 31st Fighter Wing, 2026, Public domain (US government, DVIDS)"
+   }
+  },
+  {
+   "id": "05-outro",
+   "text": "How should NATO nations handle unidentified aerial objects near their borders? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How should NATO handle unidentified aerial objects?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: 2nd Marine Aircraft Wing, 2026, Public domain (US government, DVIDS)",
+   "old": true,
+   "rel": true,
+   "page": "https://www.dvidshub.net/video/1000143/core26-air-air-us-marine-refuel-finnish-f-18-hornets-over-arctic-circle-vertical-b-roll",
+   "title": "CORE26 | Air-to-air U.S. Marine Refuel Finnish F/A-18 Hornets over Arctic Circle Vertical B-Roll",
+   "q": "Finnish Air Force F-18 Hornet",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: 31st Fighter Wing, 2026, Public domain (US government, DVIDS)",
+   "old": true,
+   "rel": true,
+   "page": "https://www.dvidshub.net/video/1000638/23rd-wing-refuels-finnish-flights-during-cold-response-26",
+   "title": "23rd Wing refuels Finnish flights during Cold Response 26",
+   "q": "Finnish Air Force F-18 Hornet",
+   "seg": 0
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "FILE FOOTAGE: 48th Fighter Wing, 2026, Public domain (US government, DVIDS)",
+   "old": true,
+   "rel": true,
+   "page": "https://www.dvidshub.net/video/1010711/finnish-air-force-give-493rd-fgs-airmen-tour-f-18-hornet-b-roll",
+   "title": "Finnish Air Force give 493rd FGS Airmen tour of F/A-18 Hornet B-Roll",
+   "q": "Finnish flag",
+   "seg": 0
+  },
+  {
+   "file": "clip-3.mp4",
+   "credit": "FILE FOOTAGE: 2nd Marine Aircraft Wing, 2026, Public domain (US government, DVIDS)",
+   "old": true,
+   "rel": true,
+   "page": "https://www.dvidshub.net/video/999877/core26-air-air-us-marine-refuel-finnish-f-18-hornets-over-arctic-circle-b-roll",
+   "title": "CORE26 | Air-to-air U.S. Marine Refuel Finnish F/A-18 Hornets over Arctic Circle B-Roll",
+   "q": "Finnish Air Force F-18 Hornet",
+   "seg": 0
+  }
+ ],
+ "speed": 1.03
+}
