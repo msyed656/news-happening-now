@@ -1,0 +1,166 @@
+{
+ "id": "1508-short",
+ "flavor": "news",
+ "format": "short",
+ "style": "editorial",
+ "tone": "conflict",
+ "comp": "studio",
+ "voice": "af_heart",
+ "date": "Dec 23, 2026",
+ "region": "Florida",
+ "title": "Trump And Eisenkot Meet Over Iran Nuclear And Chemical Threats #shorts",
+ "story": "Eisenkot says Trump meet focused on Iranian nukes, threatens ‘unbearable price’ over chemical arms",
+ "sources": [
+  "i24news.tv: https://www.i24news.tv/en/news/israel/diplomacy/artc-eisenkot-to-trump-i-would-be-happy-to-see-the-iranian-regime-collapse-but-that-is-not-a-military-objective",
+  "jpost.com: https://www.jpost.com/israel-news/article-919071",
+  "timesofisrael.com: https://www.timesofisrael.com/eisenkot-says-trump-meet-focused-on-iran-nukes-warns-use-of-chemical-arms-will-exact-unbearable-price/",
+  "arabnews.com: https://www.arabnews.com/middle-east/eisenkot-warns-iran-of-heavy-price-over-chemical-weapons-after-trump-talks-3017469",
+  "jns.org: https://www.jns.org/news/u-s-news/eisenkot-warns-of-irans-chemical-weapons-ambitions-after-trump-meeting",
+  "israelhayom.com: https://www.israelhayom.com/2026/12/23/eisenkot-trump-joint-strategic-team-iran-chemical-weapons/"
+ ],
+ "image_queries": [
+  "Mar-a-Lago resort",
+  "Gadi Eisenkot"
+ ],
+ "footage_queries": [
+  "Mar-a-Lago resort",
+  "Donald Trump",
+  "Gadi Eisenkot",
+  "Palm Beach Florida",
+  "White House Oval Office",
+  "US Capitol building",
+  "Israeli Prime Minister office",
+  "Tehran Iran skyline",
+  "United Nations headquarters",
+  "US State Department"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "Israeli Prime Minister Gadi Eisenkot and U.S. President Donald Trump met in Florida to focus on Iran and new chemical weapons concerns.",
+   "src": "timesofisrael.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "IRAN TALKS",
+    "big": "Eisenkot And Trump | Meet In Florida",
+    "sub": "Focus on nuclear and chemical threats",
+    "subAt": "chemical",
+    "see": "Mar-a-Lago resort"
+   }
+  },
+  {
+   "id": "01-number",
+   "text": "Talks lasted over an hour at Mar-a-Lago, including a private twenty-minute conversation and an extended working session.",
+   "src": "jpost.com",
+   "vis": {
+    "type": "number",
+    "title": "Meeting Duration",
+    "items": [
+     {
+      "value": "20",
+      "label": "minute private talk",
+      "at": "twenty-minute"
+     }
+    ]
+   },
+   "say": "Talks lasted over an hour at Mar-uh-lahgo, including a private twenty-minute conversation and an extended working session."
+  },
+  {
+   "id": "02-quote",
+   "text": "Officials say the two leaders added a new objective, stating Iran must not acquire unconventional weapons.",
+   "src": "arabnews.com",
+   "vis": {
+    "type": "quote",
+    "quote": "Iran must not be able to acquire unconventional weapons.",
+    "who": "Gadi Eisenkot, Prime Minister of Israel",
+    "at": "weapons"
+   }
+  },
+  {
+   "id": "03-headline",
+   "text": "Eisenkot warned that anyone who uses chemical weapons will pay an unbearable price.",
+   "src": "i24news.tv",
+   "vis": {
+    "type": "headline",
+    "kicker": "UNCONVENTIONAL ARMS",
+    "big": "Unbearable Price | For Chemical Arms",
+    "sub": "Eisenkot issues sharp warning",
+    "subAt": "price",
+    "see": "Gadi Eisenkot"
+   }
+  },
+  {
+   "id": "04-versus",
+   "text": "Trump stated there are no immediate plans for new military action against Iran, noting Iran is doing very poorly.",
+   "src": "jns.org",
+   "vis": {
+    "type": "versus",
+    "left": {
+     "label": "Eisenkot",
+     "value": "New objectives added",
+     "at": "action"
+    },
+    "right": {
+     "label": "Trump",
+     "value": "No immediate plans",
+     "at": "poorly"
+    }
+   }
+  },
+  {
+   "id": "05-photo",
+   "text": "Reports note differing accounts from former Prime Minister Benjamin Netanyahu, who urged forceful action against Iran.",
+   "src": "israelhayom.com",
+   "vis": {
+    "type": "photo",
+    "caption": "Netanyahu urges forceful action",
+    "at": "Netanyahu",
+    "see": "Benjamin Netanyahu"
+   }
+  },
+  {
+   "id": "06-outro",
+   "text": "What should the US and Israel do next about Iran? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "What should the US and Israel do next about Iran?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: U.S. Department of State, 2022, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Secretary_Blinken_visits_the_office_where_he_began_his_career_at_the_State_Department_in_1993..webm",
+   "title": "Secretary Blinken visits the office where he began his career at the State Department in 1993..webm",
+   "q": "US State Department",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: U.S. Department of State, 2022, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Secretary_Blinken_visits_the_office_where_he_began_his_career_at_the_State_Department_in_1993..webm",
+   "title": "Secretary Blinken visits the office where he began his career at the State Department in 1993..webm",
+   "q": "US State Department",
+   "seg": 1
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "FILE FOOTAGE: U.S. Department of State, 2022, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Secretary_Blinken_visits_the_office_where_he_began_his_career_at_the_State_Department_in_1993..webm",
+   "title": "Secretary Blinken visits the office where he began his career at the State Department in 1993..webm",
+   "q": "US State Department",
+   "seg": 2
+  }
+ ],
+ "speed": 1.03
+}
