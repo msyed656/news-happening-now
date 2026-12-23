@@ -1,0 +1,158 @@
+{
+ "id": "0439-short",
+ "flavor": "news",
+ "format": "short",
+ "style": "editorial",
+ "tone": "tragedy",
+ "comp": "studio",
+ "voice": "ms:en-US-BrianNeural",
+ "date": "Dec 23, 2026",
+ "region": "Serbia",
+ "title": "Deadly Serbian Factory Blast Kills 20 As Sabotage Suspected #shorts",
+ "story": "Deadly blast at Serbian explosives factory raises fears of Russian sabotage",
+ "sources": [
+  "newsbreak.com: https://local.newsbreak.com/live/e/ev_1I5ApAv7",
+  "cnn.com: https://www.cnn.com/2026/12/22/europe/death-toll-serbias-explosives-factory-intl",
+  "theguardian.com: https://www.theguardian.com/world/2026/dec/21/eu-experts-serbia-investigate-explosives-factory-blasts",
+  "westpoint.edu: https://mwi.westpoint.edu/what-the-serbian-munitions-factory-explosion-reveals-about-the-fragility-of-europes-arsenal/",
+  "wets.org: https://www.wets.org/npr-news/2026-12-12/death-toll-after-huge-blast-at-serbian-explosives-factory-rises-to-at-least-13",
+  "apnews.com: https://apnews.com/article/serbia-explosions-europe-defense-incidents-6e781ec22341cf89205b27059c907f9e"
+ ],
+ "image_queries": [
+  "Prva Iskra Baric",
+  "Obrenovac Serbia"
+ ],
+ "footage_queries": [
+  "Serbia factory blast",
+  "Baric explosion damage",
+  "Prva Iskra plant",
+  "Obrenovac municipality",
+  "Serbian emergency services",
+  "Belgrade outskirts",
+  "factory ruins Serbia",
+  "explosives factory Serbia",
+  "Serbian rescue workers",
+  "investigation Serbia"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "A catastrophic series of explosions at a Serbian explosives plant has left 20 people confirmed dead.",
+   "src": "cnn.com, apnews.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "DEADLY BLAST",
+    "big": "20 Confirmed Dead | In Serbia",
+    "sub": "Explosions destroy plant",
+    "subAt": "explosions",
+    "photo": "img-0.jpg",
+    "see": "Prva Iskra Baric",
+    "credit": "File photo: Unknown photographer, Public domain"
+   }
+  },
+  {
+   "id": "01-number",
+   "text": "The disaster at the Prva Iskra plant in Barič injured nearly 1,800 people and displaced roughly 6,000 residents.",
+   "src": "newsbreak.com, apnews.com",
+   "vis": {
+    "type": "number",
+    "title": "Casualties & Displaced",
+    "items": [
+     {
+      "value": "1,772",
+      "label": "injured",
+      "at": "1,800"
+     },
+     {
+      "value": "6,000",
+      "label": "displaced",
+      "at": "6,000"
+     }
+    ]
+   },
+   "say": "The disaster at the Purva Iskra plant in Barič injured nearly 1,800 people and displaced roughly 6,000 residents."
+  },
+  {
+   "id": "02-quote",
+   "text": "U.S. intelligence officials and House Foreign Affairs Chair Brian Mast state they believe Russia was involved.",
+   "src": "newsbreak.com",
+   "vis": {
+    "type": "quote",
+    "quote": "I believe Russia was involved",
+    "who": "Brian Mast, House Chair",
+    "at": "Mast"
+   }
+  },
+  {
+   "id": "03-versus",
+   "text": "However, Kremlin Spokesman Dmitry Peskov reports that claims of a Russian role are completely baseless.",
+   "src": "apnews.com, newsbreak.com",
+   "vis": {
+    "type": "versus",
+    "left": {
+     "label": "U.S. Officials",
+     "value": "Russia involved"
+    },
+    "right": {
+     "label": "Kremlin",
+     "value": "Baseless claims",
+     "at": "Peskov"
+    }
+   }
+  },
+  {
+   "id": "04-photo",
+   "text": "Serbian organized crime prosecutors state that all scenarios regarding the cause of the explosions remain open.",
+   "src": "theguardian.com",
+   "vis": {
+    "type": "photo",
+    "photo": "img-0.jpg",
+    "caption": "Investigation underway in Barič",
+    "see": "Obrenovac municipality",
+    "at": "prosecutors",
+    "credit": "File photo: Unknown photographer, Public domain"
+   }
+  },
+  {
+   "id": "05-headline",
+   "text": "Experts from Eurojust have arrived to assist local authorities.",
+   "src": "apnews.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "EU ASSISTANCE",
+    "big": "Eurojust Experts | Join Probe",
+    "sub": "Helping local authorities",
+    "subAt": "assist",
+    "photo": "img-0.jpg",
+    "see": "Eurojust",
+    "credit": "File photo: Unknown photographer, Public domain"
+   },
+   "say": "Experts from Youruh-just have arrived to assist local authorities."
+  },
+  {
+   "id": "06-outro",
+   "text": "How can high risk industrial sites be better protected from sabotage? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How can industrial sites be protected from sabotage?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Unknown photographer, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:The_former_tunnel_of_the_narrow-gauge_railroad_Belgrade_(%C4%8Cukarica%E2%80%93Obrenovac)_in_%C4%8Cukarica,_Serbia.jpg",
+   "title": "The former tunnel of the narrow-gauge railroad Belgrade (Čukarica–Obrenovac) in Čukarica, Serbia.jpg",
+   "q": "Obrenovac Serbia"
+  }
+ ],
+ "clips": [],
+ "ms_voice": "en-US-BrianNeural",
+ "ms_rate": "+12%",
+ "ms_pitch": "+5Hz",
+ "ms_volume": "+8%",
+ "ms_punch": "soft"
+}
