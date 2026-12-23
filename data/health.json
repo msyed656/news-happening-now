@@ -1,12 +1,6 @@
 {
  "checks": [
   {
-   "at": "2026-12-18T06:13:09.826Z",
-   "ok": true,
-   "problems": [],
-   "actions": []
-  },
-  {
    "at": "2026-12-18T06:44:17.780Z",
    "ok": true,
    "problems": [],
@@ -5829,6 +5823,19 @@
   },
   {
    "at": "2026-12-23T17:31:33.108Z",
+   "ok": false,
+   "problems": [
+    {
+     "what": "Run 51364357489 failed",
+     "detail": "Azure voice failed: check AZURE_SPEECH_KEY / region, or the free monthly limit.",
+     "fix": "human",
+     "log": "make\tUNKNOWN STEP\t2026-12-23T15:44:49.5415459Z Error: a video with this title is already on the channel\nmake\tUNKNOWN STEP\t2026-12-23T15:44:49.5510680Z UPLOAD FAILED: \nmake\tUNKNOWN STEP\t2026-12-23T15:44:49.5868613Z ##[error]Process completed with exit code 1.\nmake\tUNKNOWN STEP\t2026-12-23T15:44:50.5513365Z (node:10619) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.\nmake\tUNKNOWN STEP\t2026-12-23T15:44:52.7575150Z ^[[36;1mgit commit -qm \"story: $(cat .last-story 2>/dev/null || echo failed run)\"^[[0m\nmake\tUNKNOWN STEP\t2026-12-23T15:44:52.7575687Z ^[[36;1m# several runs can finish together: retry, and on a clash keep this run's records (never fails the run)^[[0m"
+    }
+   ],
+   "actions": []
+  },
+  {
+   "at": "2026-12-23T17:48:58.147Z",
    "ok": false,
    "problems": [
     {
