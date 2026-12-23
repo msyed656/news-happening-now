@@ -1,0 +1,166 @@
+{
+ "id": "2009-short",
+ "flavor": "mystery",
+ "format": "short",
+ "style": "journalism",
+ "tone": "tragedy",
+ "comp": "studio",
+ "voice": "af_heart",
+ "date": "Dec 23, 2026",
+ "region": "Afghanistan",
+ "title": "US Citizen Mahmood Shah Habibi Dies After Years Missing In Afghanistan #shorts",
+ "story": "US Citizen Mahmood Shah Habibi Dies In Afghanistan In Unexplained Circumstances",
+ "sources": [
+  "amu.tv: https://amu.tv/259425/",
+  "ctvnews.ca: https://www.ctvnews.ca/world/article/mahmood-habibi-american-detained-in-afghanistan-for-years-declared-dead-by-us-government/",
+  "rferl.org: https://www.rferl.org/a/mahmood-shah-habibi-dead-afghanistan-taliban-us-citizen/33926657.html",
+  "thekabultribune.com: https://thekabultribune.com/en/0012353",
+  "aljazeera.com: https://www.aljazeera.com/news/2026/12/23/us-confirms-death-of-mahmood-habibi-after-more-than-four-years-missing",
+  "whmi.com: https://www.whmi.com/news/fox/taliban-provides-proof-american-death-years-denying-knowledge-fate"
+ ],
+ "image_queries": [
+  "Kabul Afghanistan",
+  "US State Department Washington"
+ ],
+ "footage_queries": [
+  "Kabul Afghanistan street",
+  "Afghanistan civil aviation",
+  "US State Department building",
+  "Kabul cityscape",
+  "Afghanistan capital"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "DNA testing confirmed that missing US citizen Mahmood Shah Habibi has died in Afghanistan.",
+   "src": "amu.tv; ctvnews.ca",
+   "vis": {
+    "type": "headline",
+    "kicker": "MISSING US CITIZEN",
+    "big": "Mahmood Shah Habibi | Confirmed Dead",
+    "sub": "DNA tests confirm death",
+    "subAt": "DNA",
+    "photo": "img-0.jpg",
+    "see": "Kabul Afghanistan",
+    "credit": "File photo: U.S. Department of State, Public domain"
+   },
+   "say": "DNA testing confirmed that missing US citizen Mahmood Shah huh-bee-bee has died in Afghanistan."
+  },
+  {
+   "id": "01-number",
+   "text": "Habibi, a telecommunications consultant and former aviation official, was detained by the Taliban in Kabul over 4 years ago.",
+   "src": "rferl.org; aljazeera.com",
+   "vis": {
+    "type": "number",
+    "title": "Time Detained",
+    "items": [
+     {
+      "value": "4",
+      "label": "years missing",
+      "at": "years"
+     }
+    ]
+   },
+   "say": "huh-bee-bee, a telecommunications consultant and former aviation official, was detained by the Taliban in kuh-bool over 4 years ago."
+  },
+  {
+   "id": "02-headline",
+   "text": "Family representatives say the Habibi family was notified after samples provided by the Taliban matched his identity.",
+   "src": "ctvnews.ca; thekabultribune.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "DNA MATCH",
+    "big": "Taliban Provided | Genetic Samples",
+    "sub": "Family notified of results",
+    "subAt": "Taliban",
+    "photo": "img-0.jpg",
+    "see": "Afghanistan",
+    "credit": "File photo: U.S. Department of State, Public domain"
+   },
+   "say": "Family representatives say the huh-bee-bee family was notified after samples provided by the Taliban matched his identity."
+  },
+  {
+   "id": "03-quote",
+   "text": "US State Department Spokesperson Tommy Pigott stated that the United States is working to bring Mahmood's remains home.",
+   "src": "whmi.com; ctvnews.ca",
+   "vis": {
+    "type": "quote",
+    "quote": "We are deeply saddened to learn about Mahmood Habibi's death.",
+    "who": "Tommy Pigott, US State Department Spokesperson",
+    "at": "stated"
+   }
+  },
+  {
+   "id": "04-list",
+   "text": "The precise cause, date, and exact circumstances of Habibi's death remain undisclosed and unclear.",
+   "src": "amu.tv; aljazeera.com",
+   "vis": {
+    "type": "list",
+    "title": "Unconfirmed Details",
+    "items": [
+     {
+      "label": "Cause of death unknown",
+      "at": "cause"
+     },
+     {
+      "label": "Exact date unclear",
+      "at": "date"
+     }
+    ]
+   },
+   "say": "The precise cause, date, and exact circumstances of huh-bee-bee's death remain undisclosed and unclear."
+  },
+  {
+   "id": "05-outro",
+   "text": "How can families secure accountability when detainees vanish overseas? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How can families secure accountability when detainees vanish overseas?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: U.S. Department of State, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Antony_Blinken_farewell_at_the_U.S._State_Department_in_Washington,_D.C._on_January_17_2025_-_408.jpg",
+   "title": "Antony Blinken farewell at the U.S. State Department in Washington, D.C. on January 17 2025 - 408.jpg",
+   "q": "US State Department Washington"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: Виктор Пинчук, 2023, CC BY-SA 4.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Afghanistan,_2008,_photo_exhibition_(prehistory_of_the_event).webm",
+   "title": "Afghanistan, 2008, photo exhibition (prehistory of the event).webm",
+   "q": "Afghanistan",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: Виктор Пинчук, 2023, CC BY-SA 4.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Afghanistan,_2008,_photo_exhibition_(prehistory_of_the_event).webm",
+   "title": "Afghanistan, 2008, photo exhibition (prehistory of the event).webm",
+   "q": "Afghanistan",
+   "seg": 1
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "FILE FOOTAGE: Виктор Пинчук, 2023, CC BY-SA 4.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Afghanistan,_2008,_photo_exhibition_(prehistory_of_the_event).webm",
+   "title": "Afghanistan, 2008, photo exhibition (prehistory of the event).webm",
+   "q": "Afghanistan",
+   "seg": 2
+  }
+ ],
+ "speed": 1.03
+}
