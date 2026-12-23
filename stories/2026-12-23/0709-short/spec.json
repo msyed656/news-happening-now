@@ -1,0 +1,175 @@
+{
+ "id": "0709-short",
+ "flavor": "care",
+ "format": "short",
+ "style": "journalism",
+ "tone": "tragedy",
+ "comp": "studio",
+ "voice": "af_heart",
+ "date": "Dec 23, 2026",
+ "region": "Haverhill, Massachusetts",
+ "title": "Remains Found in Search for Missing 3-Year-Old Isla Walsh #shorts",
+ "story": "DA says human remains found in car believed to be missing Haverhill toddler",
+ "sources": [
+  "boston25news.com: https://www.boston25news.com/news/local/remains-believed-be-missing-3-year-old-haverhill-girl-found-after-police-search-8000-cars/64CDSGHT55AK7JUJIOXNS7AE74/",
+  "cbsnews.com: https://www.cbsnews.com/boston/news/isla-walsh-remains-found-haverhill-massachusetts/",
+  "whdh.com: https://whdh.com/news/haverhill-mother-charged-in-connection-with-disappearance-of-3-year-old-daughter/"
+ ],
+ "image_queries": [
+  "Haverhill Massachusetts",
+  "Essex County District Attorney Paul Tucker"
+ ],
+ "footage_queries": [
+  "Haverhill Massachusetts",
+  "Massachusetts police",
+  "tow lot vehicle",
+  "police investigation",
+  "Haverhill Massachusetts street",
+  "New Hampshire tow yard",
+  "crime scene tape",
+  "law enforcement vehicle",
+  "search and rescue dogs",
+  "Massachusetts courthouse"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "Authorities recovered human remains inside a trash bag located inside a vehicle during the search for three-year-old Isla Walsh.",
+   "src": "cbsnews.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "TRAGIC DISCOVERY",
+    "big": "Human Remains | Found in Vehicle",
+    "sub": "Search for missing toddler",
+    "subAt": "search",
+    "photo": "img-0.jpg",
+    "see": "Haverhill Massachusetts",
+    "credit": "File photo: Quintin Soloviev, CC BY 4.0"
+   }
+  },
+  {
+   "id": "01-number",
+   "text": "Essex County District Attorney Paul Tucker says investigators searched roughly 8,000 cars spread across multiple tow and auction lots.",
+   "src": "boston25news.com",
+   "vis": {
+    "type": "number",
+    "title": "Vehicles Searched",
+    "items": [
+     {
+      "value": "8,000",
+      "label": "cars searched across multiple lots",
+      "at": "8,000"
+     }
+    ]
+   }
+  },
+  {
+   "id": "02-photo",
+   "text": "Officials state that bags from the mother's originally towed SUV had been transferred into other vehicles sent to different lots.",
+   "src": "whdh.com",
+   "vis": {
+    "type": "photo",
+    "photo": "img-0.jpg",
+    "caption": "Tow lot vehicle search",
+    "at": "vehicles",
+    "see": "tow yard",
+    "credit": "File photo: Quintin Soloviev, CC BY 4.0"
+   }
+  },
+  {
+   "id": "03-number",
+   "text": "Using cadaver dogs, law enforcement narrowed down the search to three vehicles on Tuesday, ultimately finding the remains in one of them.",
+   "src": "cbsnews.com",
+   "vis": {
+    "type": "number",
+    "title": "Final Target",
+    "items": [
+     {
+      "value": "3",
+      "label": "vehicles targeted by cadaver dogs",
+      "at": "three"
+     }
+    ]
+   }
+  },
+  {
+   "id": "04-quote",
+   "text": "Essex County District Attorney Paul Tucker described the discovery as extraordinary.",
+   "src": "boston25news.com",
+   "vis": {
+    "type": "quote",
+    "quote": "This is a bit of a miracle that these remains were found. It's extraordinary.",
+    "who": "Paul Tucker, Essex County District Attorney",
+    "at": "extraordinary"
+   }
+  },
+  {
+   "id": "05-number",
+   "text": "Vanessa Monteiro was arraigned on charges including improper disposition of a human body and is held on $50,000 bail while the investigation continues.",
+   "src": "cbsnews.com",
+   "vis": {
+    "type": "number",
+    "title": "Bail Amount",
+    "items": [
+     {
+      "value": "$50,000",
+      "label": "bail set for Vanessa Monteiro",
+      "at": "$50,000"
+     }
+    ]
+   }
+  },
+  {
+   "id": "06-outro",
+   "text": "How do we improve tracking of evidence in towed vehicles? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How do we improve tracking of evidence in towed vehicles?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Quintin Soloviev, CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Haverhill,_Massachusetts.jpg",
+   "title": "Haverhill, Massachusetts.jpg",
+   "q": "Haverhill Massachusetts"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: Detectives of the Community Action &amp; Suppression Team, 2024, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Man_gets_stuck_in_chimney_trying_to_elude_policemen_in_Fall_River,_Massachusetts_(December_2024).webm",
+   "title": "Man gets stuck in chimney trying to elude policemen in Fall River, Massachusetts (December 2024).webm",
+   "q": "Massachusetts police",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: Detectives of the Community Action &amp; Suppression Team, 2024, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Man_gets_stuck_in_chimney_trying_to_elude_policemen_in_Fall_River,_Massachusetts_(December_2024).webm",
+   "title": "Man gets stuck in chimney trying to elude policemen in Fall River, Massachusetts (December 2024).webm",
+   "q": "Massachusetts police",
+   "seg": 1
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "FILE FOOTAGE: Detectives of the Community Action &amp; Suppression Team, 2024, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Man_gets_stuck_in_chimney_trying_to_elude_policemen_in_Fall_River,_Massachusetts_(December_2024).webm",
+   "title": "Man gets stuck in chimney trying to elude policemen in Fall River, Massachusetts (December 2024).webm",
+   "q": "Massachusetts police",
+   "seg": 2
+  }
+ ],
+ "speed": 1.03
+}
