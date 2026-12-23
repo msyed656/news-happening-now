@@ -1,0 +1,244 @@
+{
+ "id": "1138-short",
+ "flavor": "care",
+ "format": "short",
+ "style": "editorial",
+ "tone": "serious",
+ "comp": "studio",
+ "voice": "af_heart",
+ "date": "Dec 23, 2026",
+ "region": "United States",
+ "title": "US Orders Thousands of Somali Refugees to Leave by February #shorts",
+ "story": "US says all Somali refugees must leave by February 15 or face deportation",
+ "sources": [
+  "garoweonline.com: https://www.garoweonline.com/en/news/world/north-america/us-gives-somali-refugees-until-feb-15-to-self-deport",
+  "horseedmedia.net: https://horseedmedia.net/en/us-orders-thousands-of-somali-refugees-to-leave-by-february-15-or-face-deportation/429171/",
+  "straitstimes.com: https://www.straitstimes.com/world/united-states/us-homeland-security-gives-somali-refugees-two-months-to-leave",
+  "thewhistler.ng: https://thewhistler.ng/us-gives-4400-somali-refugees-deadline-to-leave-threatens-deportation/",
+  "theguardian.com: https://www.theguardian.com/us-news/2026/dec/22/homeland-security-somali-refugees-leave-or-be-deported",
+  "addisstandard.com: https://addisstandard.com/brief/n-62366/"
+ ],
+ "image_queries": [
+  "US Department of Homeland Security headquarters",
+  "Boston federal courthouse"
+ ],
+ "footage_queries": [
+  "US Department of Homeland Security",
+  "US Capitol building Washington DC",
+  "Boston federal courthouse",
+  "Somalian flag",
+  "US State Department",
+  "White House Washington DC",
+  "CBP Home app",
+  "immigration protest Boston",
+  "US immigration court",
+  "Somali refugees"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "Thousands of Somali refugees in the United States have been ordered to leave the country by February 15.",
+   "src": "garoweonline.com; theguardian.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "REFUGEE DIRECTIVE",
+    "big": "Leave By | February 15",
+    "sub": "US orders thousands to depart",
+    "subAt": "February",
+    "photo": "img-0.jpg",
+    "see": "US Department of Homeland Security",
+    "credit": "File photo: DHSgov, Public domain"
+   }
+  },
+  {
+   "id": "01-number",
+   "text": "The Department of Homeland Security says more than 4,400 Somali nationals with refugee status who lack green cards must self-deport or face removal proceedings.",
+   "src": "straitstimes.com; thewhistler.ng",
+   "vis": {
+    "type": "number",
+    "title": "Affected Refugees",
+    "items": [
+     {
+      "value": "4,400",
+      "label": "Somali nationals",
+      "at": "4,400"
+     }
+    ]
+   }
+  },
+  {
+   "id": "02-number",
+   "text": "The Department of Homeland Security says those who choose to self-deport are offered a $3,000 stipend and a free flight home arranged through the government's CBP Home app.",
+   "src": "garoweonline.com; horseedmedia.net",
+   "vis": {
+    "type": "number",
+    "title": "Departure Incentive",
+    "items": [
+     {
+      "value": "$3,000",
+      "label": "Stipend offered",
+      "at": "$3,000"
+     }
+    ]
+   }
+  },
+  {
+   "id": "03-quote",
+   "text": "Secretary of State Marco Rubio determined that Somali refugees without green cards present serious adverse foreign policy consequences for the United States.",
+   "src": "garoweonline.com; theguardian.com",
+   "vis": {
+    "type": "quote",
+    "quote": "present serious adverse foreign policy consequences for the United States.",
+    "who": "Marco Rubio, Secretary of State",
+    "at": "foreign"
+   }
+  },
+  {
+   "id": "04-headline",
+   "text": "The White House stated that Somali nationals cannot be screened properly because Somalia's government has lost control of large parts of its country.",
+   "src": "thewhistler.ng; straitstimes.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "VETTING CONCERNS",
+    "big": "Screening | Challenges",
+    "sub": "Infrastructure limits checks",
+    "subAt": "screened",
+    "photo": "img-1.jpg",
+    "see": "White House Washington DC",
+    "credit": "File photo: Ad Meskens, CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "05-photo",
+   "text": "In response to the directive, three advocacy groups including African Communities Together filed a federal lawsuit in Boston to block the order.",
+   "src": "garoweonline.com; addisstandard.com",
+   "vis": {
+    "type": "photo",
+    "photo": "img-0.jpg",
+    "caption": "Federal lawsuit filed in Boston",
+    "at": "lawsuit",
+    "see": "Boston federal courthouse",
+    "credit": "File photo: DHSgov, Public domain"
+   }
+  },
+  {
+   "id": "06-outro",
+   "text": "How should courts balance national security concerns with refugee rights? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How should courts balance security and rights?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: DHSgov, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:U.S._Department_of_Homeland_Security_(DHS)_Kristie_Canegallo,_Gives_Remarks_at_a_NOBLE_Conference_in_New_Orleans_on_August_12,_2024_-_13.jpg",
+   "title": "U.S. Department of Homeland Security (DHS) Kristie Canegallo, Gives Remarks at a NOBLE Conference in New Orleans on August 12, 2024 - 13.jpg",
+   "q": "US Department of Homeland Security"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: Ad Meskens, CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:South_facade_of_the_White_House,_Washington_DC,_as_seen_from_the_Washington_Monument.jpg",
+   "title": "South facade of the White House, Washington DC, as seen from the Washington Monument.jpg",
+   "q": "White House Washington DC"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: G. Edward Johnson, 2025, CC BY 4.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:2025-12-17_White_House_ballroom_construction_Washington_DC_11-23-28_1.webm",
+   "title": "2025-12-17 White House ballroom construction Washington DC 11-23-28 1.webm",
+   "q": "White House Washington DC",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: The White House, 2026, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:President_Trump_Gaggles_with_Press_upon_Arrival_at_the_Capitol_Building,_Jun._24,_2026.webm",
+   "title": "President Trump Gaggles with Press upon Arrival at the Capitol Building, Jun. 24, 2026.webm",
+   "q": "US Capitol building Washington DC",
+   "seg": 0
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "FILE FOOTAGE: The White House, 2026, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:President_Trump_Gaggles_with_Press_upon_Arrival_at_the_Capitol_Building,_Jun._24,_2026.webm",
+   "title": "President Trump Gaggles with Press upon Arrival at the Capitol Building, Jun. 24, 2026.webm",
+   "q": "US Capitol building Washington DC",
+   "seg": 1
+  },
+  {
+   "file": "clip-3.mp4",
+   "credit": "FILE FOOTAGE: The White House, 2026, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:President_Trump_Gaggles_with_Press_upon_Arrival_at_the_Capitol_Building,_Jun._24,_2026.webm",
+   "title": "President Trump Gaggles with Press upon Arrival at the Capitol Building, Jun. 24, 2026.webm",
+   "q": "US Capitol building Washington DC",
+   "seg": 2
+  },
+  {
+   "file": "clip-4.mp4",
+   "credit": "FILE FOOTAGE: U.S. Department of State, 2022, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Secretary_Blinken_visits_the_office_where_he_began_his_career_at_the_State_Department_in_1993..webm",
+   "title": "Secretary Blinken visits the office where he began his career at the State Department in 1993..webm",
+   "q": "US State Department",
+   "seg": 0
+  },
+  {
+   "file": "clip-5.mp4",
+   "credit": "FILE FOOTAGE: U.S. Department of State, 2022, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Secretary_Blinken_visits_the_office_where_he_began_his_career_at_the_State_Department_in_1993..webm",
+   "title": "Secretary Blinken visits the office where he began his career at the State Department in 1993..webm",
+   "q": "US State Department",
+   "seg": 1
+  },
+  {
+   "file": "clip-6.mp4",
+   "credit": "FILE FOOTAGE: U.S. Department of State, 2022, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Secretary_Blinken_visits_the_office_where_he_began_his_career_at_the_State_Department_in_1993..webm",
+   "title": "Secretary Blinken visits the office where he began his career at the State Department in 1993..webm",
+   "q": "US State Department",
+   "seg": 2
+  },
+  {
+   "file": "clip-7.mp4",
+   "credit": "FILE FOOTAGE: The Trump White House, 2025, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:2025_White_House_Easter_Egg_Roll.webm",
+   "title": "2025 White House Easter Egg Roll.webm",
+   "q": "White House Washington DC",
+   "seg": 0
+  },
+  {
+   "file": "clip-8.mp4",
+   "credit": "FILE FOOTAGE: The Trump White House, 2025, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:2025_White_House_Easter_Egg_Roll.webm",
+   "title": "2025 White House Easter Egg Roll.webm",
+   "q": "White House Washington DC",
+   "seg": 1
+  }
+ ],
+ "speed": 1.03
+}
