@@ -1,12 +1,6 @@
 {
  "checks": [
   {
-   "at": "2026-12-18T11:26:35.150Z",
-   "ok": true,
-   "problems": [],
-   "actions": []
-  },
-  {
    "at": "2026-12-18T11:45:51.359Z",
    "ok": true,
    "problems": [],
@@ -6021,7 +6015,36 @@
    "actions": [
     "restarted the hourly Short chain"
    ]
+  },
+  {
+   "at": "2026-12-23T23:10:56.078Z",
+   "ok": false,
+   "problems": [
+    {
+     "what": "Hourly Short is late",
+     "detail": "last one uploaded 3.4 h ago: https://youtube.com/shorts/5CBeny6ydLs"
+    },
+    {
+     "what": "Run 51454914272 failed",
+     "detail": "Azure voice failed: check AZURE_SPEECH_KEY / region, or the free monthly limit.",
+     "fix": "human",
+     "log": "make\tMake the video\t2026-12-23T23:09:41.3605697Z     throw new Error(`Gemini ${r.status}: ${j.error?.message}`);\nmake\tMake the video\t2026-12-23T23:09:41.3607327Z Error: Gemini 402: Your prepayment credits are depleted. Please go to AI Studio at https://aistudio.google.com/projects to manage your project and billing. Adding funds can also move you to a higher tier with higher rate limits. See your progress at https://aistudio.google.com/billing. For billing questions, contact Cloud Billing support. Learn more at https://aistudio.google.com/docs/billing#prepay. \nmake\tMake the video\t2026-12-23T23:09:41.3662671Z ##[error]Process completed with exit code 1."
+    },
+    {
+     "what": "Run 51449434002 failed",
+     "detail": "Azure voice failed: check AZURE_SPEECH_KEY / region, or the free monthly limit.",
+     "fix": "human",
+     "log": "make\tMake the video\t2026-12-23T22:38:54.5163399Z     throw new Error(`Gemini ${r.status}: ${j.error?.message}`);\nmake\tMake the video\t2026-12-23T22:38:54.5167551Z Error: Gemini 402: Your prepayment credits are depleted. Please go to AI Studio at https://aistudio.google.com/projects to manage your project and billing. Adding funds can also move you to a higher tier with higher rate limits. See your progress at https://aistudio.google.com/billing. For billing questions, contact Cloud Billing support. Learn more at https://aistudio.google.com/docs/billing#prepay. \nmake\tMake the video\t2026-12-23T22:38:54.5275181Z ##[error]Process completed with exit code 1."
+    },
+    {
+     "what": "Run 51443896148 failed",
+     "detail": "Azure voice failed: check AZURE_SPEECH_KEY / region, or the free monthly limit.",
+     "fix": "human",
+     "log": "make\tUNKNOWN STEP\t2026-12-23T22:08:56.6090333Z (node:3859) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.\nmake\tUNKNOWN STEP\t2026-12-23T22:09:10.6908927Z     throw new Error(`Gemini ${r.status}: ${j.error?.message}`);\nmake\tUNKNOWN STEP\t2026-12-23T22:09:10.6910976Z Error: Gemini 402: Your prepayment credits are depleted. Please go to AI Studio at https://aistudio.google.com/projects to manage your project and billing. Adding funds can also move you to a higher tier with higher rate limits. See your progress at https://aistudio.google.com/billing. For billing questions, contact Cloud Billing support. Learn more at https://aistudio.google.com/docs/billing#prepay. \nmake\tUNKNOWN STEP\t2026-12-23T22:09:10.6983742Z ##[error]Process completed with exit code 1.\nmake\tUNKNOWN STEP\t2026-12-23T22:09:11.3118923Z ^[[36;1mgit commit -qm \"story: $(cat .last-story 2>/dev/null || echo failed run)\"^[[0m\nmake\tUNKNOWN STEP\t2026-12-23T22:09:11.3119512Z ^[[36;1m# several runs can finish together: retry, and on a clash keep this run's records (never fails the run)^[[0m"
+    }
+   ],
+   "actions": []
   }
  ],
- "status": "Hourly Short is late; Run 51449434002 failed; Run 51443896148 failed; Run 51441085920 failed"
+ "status": "Hourly Short is late; Run 51454914272 failed; Run 51449434002 failed; Run 51443896148 failed"
 }
