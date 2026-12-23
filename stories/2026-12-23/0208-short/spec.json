@@ -1,0 +1,218 @@
+{
+ "id": "0208-short",
+ "flavor": "mystery",
+ "format": "short",
+ "style": "collage",
+ "tone": "science",
+ "comp": "studio",
+ "voice": "af_heart",
+ "date": "Dec 23, 2026",
+ "region": "South Texas",
+ "title": "SpaceX Completes First Ever Starship Double Catch #shorts",
+ "story": "SpaceX achieves ‘Holy Grail’ landing as massive Starship spectacularly caught after returning to Earth",
+ "sources": [
+  "space.com: https://www.space.com/space-exploration/launches-spacecraft/spacex-starship-flight-16-ship-landing-holy-grail-of-rocketry-success",
+  "starlust.org: https://starlust.org/spacex-starship-flight-16-the-holy-grail-of-rocketry-is-finally-achieved/"
+ ],
+ "image_queries": [
+  "SpaceX Starbase Texas",
+  "Elon Musk SpaceX"
+ ],
+ "footage_queries": [
+  "SpaceX Starship launch",
+  "SpaceX Starbase South Texas",
+  "SpaceX launch tower",
+  "SpaceX Super Heavy booster",
+  "SpaceX Starship catch",
+  "SpaceX Starlink satellites",
+  "SpaceX orbital rocket",
+  "SpaceX launch pad",
+  "SpaceX Texas facility",
+  "SpaceX test flight"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "SpaceX has just successfully executed the first ever double catch of an orbital class rocket in South Texas.",
+   "src": "space.com; starlust.org",
+   "vis": {
+    "type": "headline",
+    "kicker": "DOUBLE CATCH",
+    "big": "SPACEX CATCHES | BOTH STAGES",
+    "sub": "First ever orbital recovery",
+    "subAt": "double",
+    "photo": "img-2.jpg",
+    "see": "SpaceX Starbase Texas",
+    "credit": "File photo: Ministério Das Comunicações, CC BY 2.0"
+   }
+  },
+  {
+   "id": "01-photo",
+   "text": "On Monday, the Super Heavy booster was caught by the launch tower arms roughly 6 minutes after liftoff.",
+   "src": "space.com",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-1.mp4",
+    "caption": "Booster caught by tower arms",
+    "at": "booster",
+    "see": "SpaceX Super Heavy booster",
+    "credit": "FILE FOOTAGE: Anne Toal, 2024, CC BY 3.0"
+   }
+  },
+  {
+   "id": "02-number",
+   "text": "The Starship upper stage returned on Tuesday after more than 22 hours in orbit and was also caught.",
+   "src": "starlust.org",
+   "vis": {
+    "type": "number",
+    "title": "Orbit Duration",
+    "items": [
+     {
+      "value": "22",
+      "label": "Hours in orbit",
+      "at": "22"
+     }
+    ],
+    "bg": "clip-0.mp4",
+    "credit": "FILE FOOTAGE: Anne Toal, 2024, CC BY 3.0"
+   }
+  },
+  {
+   "id": "03-quote",
+   "text": "SpaceX commentator Kate Tice declared they had completed the holy grail of rocketry.",
+   "src": "space.com",
+   "vis": {
+    "type": "quote",
+    "quote": "We have completed the Holy Grail of rocketry",
+    "who": "Kate Tice, SpaceX",
+    "at": "holy",
+    "bg": "clip-2.mp4",
+    "credit": "FILE FOOTAGE: Anne Toal, 2024, CC BY 3.0"
+   }
+  },
+  {
+   "id": "04-headline",
+   "text": "CEO Elon Musk posted that both ship and booster are in good shape and will be reflown.",
+   "src": "starlust.org",
+   "vis": {
+    "type": "headline",
+    "kicker": "REFLOWN",
+    "big": "GOOD SHAPE | FOR REFLIGHT",
+    "sub": "Both stages recovered",
+    "subAt": "shape",
+    "photo": "clip-2.mp4",
+    "see": "Elon Musk SpaceX",
+    "credit": "FILE FOOTAGE: Anne Toal, 2024, CC BY 3.0"
+   }
+  },
+  {
+   "id": "05-photo",
+   "text": "Reports note that a planned debut launch from Florida could happen as early as January.",
+   "src": "space.com",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-0.mp4",
+    "caption": "Florida launch planned",
+    "at": "Florida",
+    "see": "Kennedy Space Center",
+    "credit": "FILE FOOTAGE: Anne Toal, 2024, CC BY 3.0"
+   }
+  },
+  {
+   "id": "06-outro",
+   "text": "How will rapid reusability change the future of spaceflight? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How will rapid reusability change spaceflight?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: NASA, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:SpaceX_workers_looking_at_Super_Heavy_booster.jpg",
+   "title": "SpaceX workers looking at Super Heavy booster.jpg",
+   "q": "SpaceX Super Heavy booster"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: Wikimedia Commons, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:SpaceX_CEO_Elon_Musk_visits_N%26NC_and_AFSPC_(190416-F-ZZ999-006)_(cropped).jpg",
+   "title": "SpaceX CEO Elon Musk visits N&NC and AFSPC (190416-F-ZZ999-006) (cropped).jpg",
+   "q": "Elon Musk SpaceX"
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: Ministério Das Comunicações, CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:15_11_2021_-_Reuni%C3%A3o_com_Elon_Musk,_CEO_da_SpaceX_(51857308257).jpg",
+   "title": "15 11 2021 - Reunião com Elon Musk, CEO da SpaceX (51857308257).jpg",
+   "q": "Elon Musk SpaceX"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: Anne Toal, 2024, CC BY 3.0",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:SpaceX_Starship_integrated_flight_test_-5_-_launch_and_catch_-_13_October_2024.webm",
+   "title": "SpaceX Starship integrated flight test -5 - launch and catch - 13 October 2024.webm",
+   "q": "SpaceX Starship catch",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: Anne Toal, 2024, CC BY 3.0",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:SpaceX_Starship_integrated_flight_test_-5_-_launch_and_catch_-_13_October_2024.webm",
+   "title": "SpaceX Starship integrated flight test -5 - launch and catch - 13 October 2024.webm",
+   "q": "SpaceX Starship catch",
+   "seg": 1
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "FILE FOOTAGE: Anne Toal, 2024, CC BY 3.0",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:SpaceX_Starship_integrated_flight_test_-5_-_launch_and_catch_-_13_October_2024.webm",
+   "title": "SpaceX Starship integrated flight test -5 - launch and catch - 13 October 2024.webm",
+   "q": "SpaceX Starship catch",
+   "seg": 2
+  },
+  {
+   "file": "clip-3.mp4",
+   "credit": "FILE FOOTAGE: NASA's Kennedy Space Center, 2020, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:SpaceX_In-Flight_Abort_Test_4z4-OLSfdSc.webm",
+   "title": "SpaceX In-Flight Abort Test 4z4-OLSfdSc.webm",
+   "q": "SpaceX test flight",
+   "seg": 0
+  },
+  {
+   "file": "clip-4.mp4",
+   "credit": "FILE FOOTAGE: NASA's Kennedy Space Center, 2020, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:SpaceX_In-Flight_Abort_Test_4z4-OLSfdSc.webm",
+   "title": "SpaceX In-Flight Abort Test 4z4-OLSfdSc.webm",
+   "q": "SpaceX test flight",
+   "seg": 1
+  },
+  {
+   "file": "clip-5.mp4",
+   "credit": "FILE FOOTAGE: NASA's Kennedy Space Center, 2020, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:SpaceX_In-Flight_Abort_Test_4z4-OLSfdSc.webm",
+   "title": "SpaceX In-Flight Abort Test 4z4-OLSfdSc.webm",
+   "q": "SpaceX test flight",
+   "seg": 2
+  }
+ ],
+ "speed": 1.03
+}
