@@ -1,19 +1,6 @@
 {
  "checks": [
   {
-   "at": "2026-12-18T04:16:28.593Z",
-   "ok": false,
-   "problems": [
-    {
-     "what": "Run 50211431009 failed",
-     "detail": "The script did not pass the format gate.",
-     "fix": "retry",
-     "log": "make\tMake the video\t2026-12-18T04:06:28.5949061Z if (long ? spoken < 1100 : spoken < 80 || spoken > 160) throw new Error(`bad length ${spoken} words`);\nmake\tMake the video\t2026-12-18T04:06:28.5950006Z Error: bad length 1046 words\nmake\tMake the video\t2026-12-18T04:06:28.6033470Z ##[error]Process completed with exit code 1."
-    }
-   ],
-   "actions": []
-  },
-  {
    "at": "2026-12-18T04:20:21.766Z",
    "ok": false,
    "problems": [
@@ -5813,7 +5800,26 @@
     }
    ],
    "actions": []
+  },
+  {
+   "at": "2026-12-23T15:46:39.974Z",
+   "ok": false,
+   "problems": [
+    {
+     "what": "Hourly Short is late",
+     "detail": "last one uploaded 1.5 h ago: https://youtube.com/shorts/Esc1EfOiTCo"
+    },
+    {
+     "what": "Run 51364357489 failed",
+     "detail": "Azure voice failed: check AZURE_SPEECH_KEY / region, or the free monthly limit.",
+     "fix": "human",
+     "log": "make\tMake the video\t2026-12-23T15:40:29.0803028Z ERROR: [youtube] g7we6gecwnc: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies\nmake\tMake the video\t2026-12-23T15:40:30.0589729Z ERROR: [youtube] E9gze-St83g: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies\nmake\tMake the video\t2026-12-23T15:44:49.5413759Z if (recent.items.some((x) => x.snippet.title === pkg.title && x.snippet.resourceId?.videoId !== process.env.REPLACES)) throw new Error('a video with this title is already on the channel');\nmake\tMake the video\t2026-12-23T15:44:49.5415457Z Error: a video with this title is already on the channel\nmake\tMake the video\t2026-12-23T15:44:49.5510647Z UPLOAD FAILED: \nmake\tMake the video\t2026-12-23T15:44:49.5868582Z ##[error]Process completed with exit code 1."
+    }
+   ],
+   "actions": [
+    "restarted the hourly Short chain"
+   ]
   }
  ],
- "status": "Hourly Short is late"
+ "status": "Hourly Short is late; Run 51364357489 failed"
 }
