@@ -1,25 +1,6 @@
 {
  "checks": [
   {
-   "at": "2026-12-17T23:15:32.948Z",
-   "ok": false,
-   "problems": [
-    {
-     "what": "Run 50163550284 failed",
-     "detail": "Azure voice failed: check AZURE_SPEECH_KEY / region, or the free monthly limit.",
-     "fix": "human",
-     "log": "make\tUNKNOWN STEP\t2026-12-17T22:07:52.5097185Z (node:3873) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.\nmake\tUNKNOWN STEP\t2026-12-17T22:08:24.4035622Z if (!out) throw new Error('script failed the format gate');\nmake\tUNKNOWN STEP\t2026-12-17T22:08:24.4039285Z Error: script failed the format gate\nmake\tUNKNOWN STEP\t2026-12-17T22:08:24.4141311Z ##[error]Process completed with exit code 1.\nmake\tUNKNOWN STEP\t2026-12-17T22:08:24.8634184Z ^[[36;1mgit commit -qm \"story: $(cat .last-story 2>/dev/null || echo failed run)\"^[[0m\nmake\tUNKNOWN STEP\t2026-12-17T22:08:24.8634826Z ^[[36;1m# several runs can finish together: retry, and on a clash keep this run's records (never fails the run)^[[0m"
-    },
-    {
-     "what": "Run 50160680712 failed",
-     "detail": "The script did not pass the format gate.",
-     "fix": "retry",
-     "log": "make\tMake the video\t2026-12-17T22:45:28.3232694Z if (long ? spoken < 1100 : spoken < 80 || spoken > 160) throw new Error(`bad length ${spoken} words`);\nmake\tMake the video\t2026-12-17T22:45:28.3235111Z Error: bad length 1097 words\nmake\tMake the video\t2026-12-17T22:45:28.3301248Z ##[error]Process completed with exit code 1."
-    }
-   ],
-   "actions": []
-  },
-  {
    "at": "2026-12-17T23:41:23.032Z",
    "ok": false,
    "problems": [
@@ -5857,6 +5838,19 @@
   },
   {
    "at": "2026-12-23T10:15:17.198Z",
+   "ok": false,
+   "problems": [
+    {
+     "what": "Run 51288361638 failed",
+     "detail": "No story passed the fact check this hour (fewer than 2 independent outlets). Nothing was published, on purpose.",
+     "fix": "retry",
+     "log": "make\tUNKNOWN STEP\t2026-12-23T09:08:52.0077953Z (node:3698) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.\nmake\tUNKNOWN STEP\t2026-12-23T09:09:47.6550202Z if (!cands.length && !process.env.BRIEF) throw new Error('no new trending world story found');\nmake\tUNKNOWN STEP\t2026-12-23T09:09:47.6551007Z Error: no new trending world story found\nmake\tUNKNOWN STEP\t2026-12-23T09:09:47.6606456Z ##[error]Process completed with exit code 1.\nmake\tUNKNOWN STEP\t2026-12-23T09:09:48.0459572Z ^[[36;1mgit commit -qm \"story: $(cat .last-story 2>/dev/null || echo failed run)\"^[[0m\nmake\tUNKNOWN STEP\t2026-12-23T09:09:48.0460026Z ^[[36;1m# several runs can finish together: retry, and on a clash keep this run's records (never fails the run)^[[0m"
+    }
+   ],
+   "actions": []
+  },
+  {
+   "at": "2026-12-23T10:46:23.648Z",
    "ok": false,
    "problems": [
     {
