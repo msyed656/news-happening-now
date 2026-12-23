@@ -1,0 +1,860 @@
+{
+ "id": "0523-long",
+ "flavor": "care",
+ "format": "long",
+ "style": "poster",
+ "tone": "serious",
+ "comp": "studio",
+ "voice": "af_heart",
+ "date": "Dec 23, 2026",
+ "region": "Oakland, California",
+ "title": "Former Oakland Mayor Sheng Thao Convicted In Federal Corruption Trial",
+ "story": "Former Oakland Mayor Sheng Thao Is Found Guilty of Corruption",
+ "sources": [
+  "cbsnews.com: https://www.cbsnews.com/sanfrancisco/news/sheng-thao-verdict-oakland-mayor-corruption-trial/",
+  "justice.gov: https://www.justice.gov/usao-ndca/pr/former-oakland-mayor-sheng-thao-thaos-longtime-partner-and-two-local-businessmen-0",
+  "newsfusion.com: https://www.newsfusion.com/news/86396190/ex-oakland-mayor-sheng-thao-found-guilty-in-bombshell-bribery-trial",
+  "kalw.org: https://www.kalw.org/bay-area-news/2026-12-22/former-oakland-mayor-three-others-convicted-in-federal-corruption-trial",
+  "courthousenews.com: https://www.courthousenews.com/jury-convicts-former-oakland-mayor-and-others-in-bribery-scheme/",
+  "sfist.com: https://sfist.com/2026/12/22/verdict-reached-in-corruption-trial-of-former-oakland-mayor-sheng-thao-three-co-defendants/",
+  "theguardian.com: https://www.theguardian.com/us-news/2026/dec/22/former-oakland-mayor-sheng-thao-bribery-verdict",
+  "kqed.org: https://www.kqed.org/news/12113430/jury-finds-former-oakland-mayor-sheng-thao-guilty-of-bribery-conspiracy",
+  "sfgate.com: https://www.sfgate.com/news/bayarea/article/oakland-update-former-oakland-mayor-sheng-thao-22594426.php"
+ ],
+ "image_queries": [
+  "Sheng Thao",
+  "Oakland City Hall",
+  "Yvonne Gonzalez Rogers",
+  "California Waste Solutions"
+ ],
+ "footage_queries": [
+  "Oakland City Hall building",
+  "Sheng Thao press conference",
+  "US District Court Oakland",
+  "FBI search warrant raid Oakland",
+  "California Waste Solutions trucks",
+  "Oakland California skyline",
+  "Federal courthouse Oakland California",
+  "Sheng Thao mayoral election",
+  "Oakland election ballot counting",
+  "Oakland city council chamber",
+  "DOJ press briefing federal court",
+  "Oakland community street view",
+  "US Department of Justice seal",
+  "FBI federal agents warrant",
+  "US Postal Inspection Service agents",
+  "IRS Criminal Investigation building",
+  "Oakland residential street",
+  "California state court building",
+  "Oakland civic center square",
+  "Federal grand jury court building"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "Former Oakland Mayor Sheng Thao has been found guilty on all six federal corruption counts by a federal jury. The verdict follows a long federal investigation into a pay-to-play scheme involving bribery, conspiracy, and fraud.",
+   "src": "justice.gov",
+   "vis": {
+    "type": "headline",
+    "kicker": "OAKLAND CORRUPTION",
+    "big": "Former Mayor Sheng Thao | Found Guilty On All Counts",
+    "sub": "Convicted in federal pay-to-play corruption trial",
+    "subAt": "guilty",
+    "photo": "img-11.jpg",
+    "see": "Sheng Thao",
+    "credit": "File photo: Almonroth, CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "01-number",
+   "text": "According to the U.S. Department of Justice and news reports from KTVU, the jury delivered its guilty verdict on Tuesday, December 22, 2026. Thao now faces a maximum potential statutory sentence of up to 95 years in prison.",
+   "src": "justice.gov, ktvu.com",
+   "vis": {
+    "type": "number",
+    "title": "STATUTORY SENTENCE",
+    "items": [
+     {
+      "value": "95 years",
+      "label": "maximum statutory prison sentence facing Thao",
+      "at": "years"
+     }
+    ],
+    "photo": "img-0.jpg",
+    "see": "Sheng Thao",
+    "credit": "File photo: Sanfranman59, CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "02-list",
+   "text": "According to the U.S. Department of Justice, Thao promised official city actions in exchange for financial benefits. These promised actions included extending a city recycling contract, purchasing housing units from a private company, and appointing preferred city officials.",
+   "src": "justice.gov, livenowfox.com",
+   "vis": {
+    "type": "list",
+    "title": "PROMISED CITY ACTIONS",
+    "items": [
+     {
+      "label": "Recycling contract extension",
+      "at": "recycling"
+     },
+     {
+      "label": "Purchasing housing units",
+      "at": "housing"
+     },
+     {
+      "label": "Appointing preferred officials",
+      "at": "officials"
+     }
+    ],
+    "photo": "img-0.jpg",
+    "see": "Oakland City Hall",
+    "credit": "File photo: Sanfranman59, CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "03-headline",
+   "text": "The federal corruption trial lasted two months in Oakland before Chief U.S. District Judge Yvonne Gonzalez Rogers. The federal jury deliberated for 12 days after deliberations began on December 3, 2026, before reaching their final verdicts.",
+   "src": "justice.gov, ktvu.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "FEDERAL TRIAL",
+    "big": "Two Months Of Trial | 12 Days Of Deliberations",
+    "sub": "Federal jury returns guilty verdicts in Oakland",
+    "subAt": "verdicts",
+    "photo": "img-1.jpg",
+    "see": "Yvonne Gonzalez Rogers",
+    "credit": "File photo: Office of Mayor Sheng Thao, Public domain"
+   }
+  },
+  {
+   "id": "04-photo",
+   "text": "Sheng Thao, age 41, served as mayor of Oakland until voters removed her from office. The federal jury found her guilty on all six counts she faced in court.",
+   "src": "justice.gov, livenowfox.com",
+   "vis": {
+    "type": "photo",
+    "photo": "img-1.jpg",
+    "caption": "Former Oakland Mayor Sheng Thao convicted",
+    "at": "Mayor",
+    "see": "Sheng Thao",
+    "credit": "File photo: Office of Mayor Sheng Thao, Public domain"
+   }
+  },
+  {
+   "id": "05-headline",
+   "text": "Her longtime romantic partner and former boyfriend, Andre Jones, was also convicted on multiple federal felony charges. Federal prosecutors charged Jones alongside Thao for accepting financial benefits and no-show employment payments as part of the scheme.",
+   "src": "justice.gov, ktvu.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "CO-DEFENDANT",
+    "big": "Andre Jones Convicted | Longtime Romantic Partner",
+    "sub": "Found guilty on multiple felony counts",
+    "subAt": "partner",
+    "photo": "img-2.jpg",
+    "see": "Oakland City Hall",
+    "credit": "File photo: Oakland Chamber of Commerce, Publicity Bureau, Public domain"
+   }
+  },
+  {
+   "id": "06-photo",
+   "text": "Also convicted was local Oakland businessman David Trung Duong, who serves as the president and chief executive officer of California Waste Solutions. His company serves as Oakland's primary residential recycling provider.",
+   "src": "justice.gov, ktvu.com",
+   "vis": {
+    "type": "photo",
+    "photo": "img-2.jpg",
+    "caption": "David Trung Duong CEO California Waste Solutions",
+    "at": "Waste",
+    "see": "California Waste Solutions",
+    "credit": "File photo: Oakland Chamber of Commerce, Publicity Bureau, Public domain"
+   },
+   "say": "Also convicted was local Oakland businessman David Trung Duh-wahng, who serves as the president and chief executive officer of California Waste Solutions. His company serves as Oakland's primary residential recycling provider."
+  },
+  {
+   "id": "07-list",
+   "text": "David's son, Andy Hung Duong, was convicted on all federal charges he faced, plus an additional felony count of making false statements. Andy works for the recycling company and co-owns a modular housing firm called Evolutionary Homes.",
+   "src": "justice.gov, ktvu.com",
+   "vis": {
+    "type": "list",
+    "title": "CO-DEFENDANTS CONVICTED",
+    "items": [
+     {
+      "label": "Sheng Thao"
+     },
+     {
+      "label": "Andre Jones"
+     },
+     {
+      "label": "David Trung Duong"
+     },
+     {
+      "label": "Andy Hung Duong",
+      "at": "Andy"
+     }
+    ],
+    "photo": "img-3.jpg",
+    "see": "California Waste Solutions",
+    "credit": "File photo: Office of Sheng Thao, Public domain"
+   },
+   "say": "David's son, Andy Hung Duh-wahng, was convicted on all federal charges he faced, plus an additional felony count of making false statements. Andy works for the recycling company and co-owns a modular housing firm called Evolutionary Homes."
+  },
+  {
+   "id": "08-number",
+   "text": "The federal jury convicted Thao on six total federal charges. These include conspiracy to commit bribery, bribery involving federal funds, conspiracy to commit honest services fraud, honest services mail fraud, and two counts of honest services wire fraud.",
+   "src": "justice.gov, livenowfox.com",
+   "vis": {
+    "type": "number",
+    "title": "CONVICTION COUNTS",
+    "items": [
+     {
+      "value": "6 counts",
+      "label": "total federal felony counts Thao was convicted of",
+      "at": "counts"
+     }
+    ],
+    "photo": "img-3.jpg",
+    "see": "Sheng Thao",
+    "credit": "File photo: Office of Sheng Thao, Public domain"
+   }
+  },
+  {
+   "id": "09-number",
+   "text": "According to official court records from the Department of Justice, the Duongs funded a $75,000 negative mailer campaign during the November 2022 mayoral election. That smear campaign specifically targeted political opponents who were running against Sheng Thao.",
+   "src": "justice.gov, newsfusion.com",
+   "vis": {
+    "type": "number",
+    "title": "CAMPAIGN FUNDING",
+    "items": [
+     {
+      "value": "$75,000",
+      "label": "funded by Duongs for negative smear campaign",
+      "at": "mailer"
+     }
+    ],
+    "photo": "img-4.jpg",
+    "see": "Oakland City Hall",
+    "credit": "File photo: Sanfranman59, CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "10-number",
+   "text": "The Department of Justice also revealed that $95,000 in direct payments went to Thao's romantic partner, Andre Jones. Federal prosecutors documented that these payments were provided for a no-show job with the Duongs' housing company.",
+   "src": "justice.gov",
+   "vis": {
+    "type": "number",
+    "title": "PAYMENTS TO PARTNER",
+    "items": [
+     {
+      "value": "$95,000",
+      "label": "paid to Andre Jones for no-show job",
+      "at": "payments"
+     }
+    ],
+    "photo": "img-5.jpg",
+    "see": "Sheng Thao",
+    "credit": "File photo: Office of City Councilor Sheng Thao, Public domain"
+   }
+  },
+  {
+   "id": "11-headline",
+   "text": "The federal jury that evaluated the evidence consisted of 12 local citizens. Reporting from LiveNOW from FOX notes that seven women and five men sat on the panel.",
+   "src": "livenowfox.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "JURY COMPOSITION",
+    "big": "7 Women And 5 Men | Reached Unanimous Verdict",
+    "sub": "Federal jury deliberated for 12 days in Oakland",
+    "subAt": "panel",
+    "photo": "img-6.jpg",
+    "see": "Oakland City Hall",
+    "credit": "File photo: Almonroth, CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "12-photo",
+   "text": "How can cities design stricter oversight to prevent local campaign donations from influencing public contract decisions? Tell us your thoughts in the comments as we examine how this case developed.",
+   "src": "justice.gov",
+   "vis": {
+    "type": "photo",
+    "photo": "img-0.jpg",
+    "caption": "How should cities prevent pay to play corruption?",
+    "at": "oversight",
+    "see": "Oakland City Hall",
+    "credit": "File photo: Sanfranman59, CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "13-headline",
+   "text": "This federal corruption investigation erupted into public view back in June 2024. Federal agents from the FBI, IRS Criminal Investigation, and the U.S. Postal Inspection Service executed synchronized search warrants on the homes and businesses of Thao and the Duongs.",
+   "src": "justice.gov, ktvu.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "JUNE 2024",
+    "big": "Synchronized Federal Raids | Homes And Businesses Searched",
+    "sub": "FBI, IRS, and Postal Inspectors execute warrants",
+    "subAt": "warrants",
+    "photo": "img-7.jpg",
+    "see": "Sheng Thao",
+    "credit": "File photo: Office of Mayor Sheng Thao, Public domain"
+   }
+  },
+  {
+   "id": "14-photo",
+   "text": "In November 2024, Oakland voters went to the ballot box in a recall election. Voters chose to remove Sheng Thao from her official position as mayor of Oakland.",
+   "src": "ktvu.com, sfgate.com",
+   "vis": {
+    "type": "photo",
+    "photo": "img-1.jpg",
+    "caption": "Oakland voters recalled Sheng Thao in Nov 2024",
+    "at": "recall",
+    "see": "Sheng Thao",
+    "credit": "File photo: Office of Mayor Sheng Thao, Public domain"
+   }
+  },
+  {
+   "id": "15-list",
+   "text": "A federal grand jury formally indicted Thao, Jones, David Duong, and Andy Duong in January 2025. The indictment officially charged them with bribery, conspiracy, and honest services fraud.",
+   "src": "justice.gov",
+   "vis": {
+    "type": "list",
+    "title": "JANUARY 2025 INDICTMENT",
+    "items": [
+     {
+      "label": "Bribery conspiracy",
+      "at": "bribery"
+     },
+     {
+      "label": "Honest services fraud",
+      "at": "fraud"
+     },
+     {
+      "label": "Federal funds bribery",
+      "at": "indicted"
+     }
+    ],
+    "photo": "img-1.jpg",
+    "see": "Sheng Thao",
+    "credit": "File photo: Office of Mayor Sheng Thao, Public domain"
+   },
+   "say": "A federal grand jury formally indicted Thao, Jones, David Duh-wahng, and Andy Duh-wahng in January 2025. The indictment officially charged them with bribery, conspiracy, and honest services fraud."
+  },
+  {
+   "id": "16-headline",
+   "text": "The federal corruption trial formally commenced in mid-October 2026 in federal court. Chief U.S. District Judge Yvonne Gonzalez Rogers presided over the courtroom as two full months of detailed evidence and witness testimony unfolded.",
+   "src": "justice.gov, ktvu.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "OCTOBER 2026",
+    "big": "Two-Month Federal Trial | Under Judge Yvonne Gonzalez Rogers",
+    "sub": "Federal prosecutors present pay-to-play evidence",
+    "subAt": "testimony",
+    "photo": "img-8.jpg",
+    "see": "Yvonne Gonzalez Rogers",
+    "credit": "File photo: United States District Court for the Northern District of Ca, Public domain"
+   }
+  },
+  {
+   "id": "17-headline",
+   "text": "Jury deliberations began on December 3, 2026, lasting nearly three weeks. The jury announced its unanimous guilty verdict on Tuesday, December 22, 2026.",
+   "src": "justice.gov, livenowfox.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "VERDICT DELIVERED",
+    "big": "Unanimous Guilty Verdict | Delivered December 22 2026",
+    "sub": "Jury deliberated for 12 days following trial",
+    "subAt": "verdict",
+    "photo": "img-1.jpg",
+    "see": "Sheng Thao",
+    "credit": "File photo: Office of Mayor Sheng Thao, Public domain"
+   }
+  },
+  {
+   "id": "18-quote",
+   "text": "Following the verdict, U.S. Attorney Craig Missakian spoke about the standard expected of public leaders. He stated that the residents of Oakland have a right to expect public officials to make decisions based on the public interest, not their own.",
+   "src": "justice.gov",
+   "vis": {
+    "type": "quote",
+    "quote": "The residents of Oakland … have a right to expect that their public officials will make decisions based on what is in the public interest.",
+    "who": "Craig Missakian, U.S. Attorney",
+    "at": "interest",
+    "photo": "img-4.jpg",
+    "see": "Craig Missakian",
+    "credit": "File photo: Sanfranman59, CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "19-headline",
+   "text": "The U.S. Attorney's Office and the FBI released an official joint statement on government integrity. They stated that corruption erodes confidence in government institutions and undermines the communities those institutions are meant to serve.",
+   "src": "justice.gov",
+   "vis": {
+    "type": "headline",
+    "kicker": "INTEGRITY STATEMENT",
+    "big": "Corruption Erodes Confidence | In Government Institutions",
+    "sub": "FBI and U.S. Attorney issue joint statement",
+    "subAt": "institutions",
+    "photo": "img-5.jpg",
+    "see": "Federal Bureau of Investigation",
+    "credit": "File photo: Office of City Councilor Sheng Thao, Public domain"
+   }
+  },
+  {
+   "id": "20-quote",
+   "text": "Federal authorities emphasized that position and influence do not offer immunity from federal law. They stated that today's verdict demonstrates that no one is above the law, regardless of their position or influence.",
+   "src": "justice.gov",
+   "vis": {
+    "type": "quote",
+    "quote": "Today's verdict demonstrates that no one is above the law, regardless of their position or influence.",
+    "who": "Federal Law Enforcement Statement",
+    "at": "influence",
+    "photo": "img-9.jpg",
+    "see": "Federal Bureau of Investigation",
+    "credit": "File photo: Tony Webster from Minneapolis, Minnesota, United States, CC BY-SA 2.0"
+   }
+  },
+  {
+   "id": "21-photo",
+   "text": "Stephen Sherwood, Inspector in Charge of the U.S. Postal Inspection Service's San Francisco Division, stressed public trust. He stated postal inspectors will not allow the U.S. Mail to be exploited in corrupt schemes that undermine public trust.",
+   "src": "justice.gov",
+   "vis": {
+    "type": "photo",
+    "photo": "img-10.jpg",
+    "caption": "U.S. Postal Inspection Service investigated scheme",
+    "at": "inspectors",
+    "see": "United States Postal Inspection Service",
+    "credit": "File photo: cliff1066, CC BY 2.0"
+   }
+  },
+  {
+   "id": "22-quote",
+   "text": "John Abram, Acting Special Agent in Charge of IRS Criminal Investigation's San Francisco Field Office, focused on financial accountability. He stated that the people of Oakland deserve better and that financial investigations hold power accountable.",
+   "src": "justice.gov",
+   "vis": {
+    "type": "quote",
+    "quote": "The people of Oakland deserve better. This verdict demonstrates the power of financial investigations to expose corruption",
+    "who": "John Abram, IRS-CI Acting Special Agent in Charge",
+    "at": "investigations",
+    "photo": "img-6.jpg",
+    "see": "Internal Revenue Service",
+    "credit": "File photo: Almonroth, CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "23-quote",
+   "text": "A central element of the prosecution's case was testimony from star witness Mario Juarez, a co-conspirator who pleaded guilty. Juarez testified about a text message sent during the scheme reading: so we may go to jail, but we're 100 million richer.",
+   "src": "justice.gov, kqed.org",
+   "vis": {
+    "type": "quote",
+    "quote": "so we may go to jail … but we're 100 million richer",
+    "who": "Mario Juarez, Prosecution Witness",
+    "at": "jail",
+    "photo": "img-0.jpg",
+    "see": "Oakland City Hall",
+    "credit": "File photo: Sanfranman59, CC BY-SA 3.0"
+   },
+   "say": "A central element of the prosecution's case was testimony from star witness Mario Wahrez, a co-conspirator who pleaded guilty. Wahrez testified about a text message sent during the scheme reading: so we may go to jail, but we're 100 million richer."
+  },
+  {
+   "id": "24-headline",
+   "text": "Juarez explained the text message directly to the federal jury during his testimony. He stated he was making light that they just committed a crime by funding an election and might go to jail, but would have $100 million in their bank account.",
+   "src": "justice.gov, kqed.org",
+   "vis": {
+    "type": "headline",
+    "kicker": "STAR WITNESS",
+    "big": "Prosecution Star Witness | Testifies On Election Text",
+    "sub": "Mario Juarez explains prison and wealth text",
+    "subAt": "Juarez",
+    "photo": "img-0.jpg",
+    "see": "Oakland City Hall",
+    "credit": "File photo: Sanfranman59, CC BY-SA 3.0"
+   },
+   "say": "Wahrez explained the text message directly to the federal jury during his testimony. He stated he was making light that they just committed a crime by funding an election and might go to jail, but would have $100 million in their bank account."
+  },
+  {
+   "id": "25-quote",
+   "text": "The length and scope of the trial drew notable commentary from the bench. Chief U.S. District Judge Yvonne Gonzalez Rogers described the complex legal proceedings to the courtroom by remarking: This has been a trial of trials.",
+   "src": "justice.gov, ktvu.com",
+   "vis": {
+    "type": "quote",
+    "quote": "This has been a trial of trials.",
+    "who": "Yvonne Gonzalez Rogers, Chief U.S. District Judge",
+    "at": "trials",
+    "photo": "img-8.jpg",
+    "see": "Yvonne Gonzalez Rogers",
+    "credit": "File photo: United States District Court for the Northern District of Ca, Public domain"
+   }
+  },
+  {
+   "id": "26-photo",
+   "text": "What steps can local communities take to hold public officials accountable when financial conflicts of interest arise? Leave your thoughts in the comments as we examine the defense position.",
+   "src": "justice.gov",
+   "vis": {
+    "type": "photo",
+    "photo": "img-0.jpg",
+    "caption": "How should communities enforce ethical standards?",
+    "at": "conflicts",
+    "see": "Oakland City Hall",
+    "credit": "File photo: Sanfranman59, CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "27-quote",
+   "text": "Sheng Thao's legal team immediately pushed back against the jury's verdict. Defense attorney Jeffrey Tsai stated that they have said from the very get-go that the evidence would not prove Sheng Thao's guilt.",
+   "src": "ktvu.com, sfgate.com",
+   "vis": {
+    "type": "quote",
+    "quote": "We have said from the very get-go that the evidence would not prove Sheng Thao's guilt.",
+    "who": "Jeffrey Tsai, Defense Attorney",
+    "at": "evidence",
+    "photo": "img-1.jpg",
+    "see": "Sheng Thao",
+    "credit": "File photo: Office of Mayor Sheng Thao, Public domain"
+   }
+  },
+  {
+   "id": "28-quote",
+   "text": "Tsai acknowledged the jury's lengthy deliberations while firmly rejecting the final outcome. He stated that the jury spent a considerable amount of time evaluating the evidence, adding that two things can be true: the jury worked hard and it was not the right result.",
+   "src": "ktvu.com, sfgate.com",
+   "vis": {
+    "type": "quote",
+    "quote": "Two things, in our opinion, can be true that the jury worked hard and that it was not the right result",
+    "who": "Jeffrey Tsai, Defense Attorney",
+    "at": "result",
+    "photo": "img-1.jpg",
+    "see": "Sheng Thao",
+    "credit": "File photo: Office of Mayor Sheng Thao, Public domain"
+   }
+  },
+  {
+   "id": "29-photo",
+   "text": "Tsai emphasized that the defense team will thoroughly review the trial record and evaluate their legal options. He added that what Sheng deserves right now is the opportunity to process the jury's verdict.",
+   "src": "ktvu.com, sfgate.com",
+   "vis": {
+    "type": "photo",
+    "photo": "img-1.jpg",
+    "caption": "Defense attorney Jeffrey Tsai evaluates options",
+    "at": "Tsai",
+    "see": "Sheng Thao",
+    "credit": "File photo: Office of Mayor Sheng Thao, Public domain"
+   }
+  },
+  {
+   "id": "30-quote",
+   "text": "Defense attorneys for California Waste Solutions CEO David Duong expressed deep frustration with the conviction. They stated they appreciate the jury's work, but are very frustrated with the result, calling it a wrongful conviction.",
+   "src": "ktvu.com, sfgate.com",
+   "vis": {
+    "type": "quote",
+    "quote": "We appreciate the jury's work, but we are very frustrated with the result. We believe this is a wrongful conviction",
+    "who": "David Duong Defense Team",
+    "at": "frustrated",
+    "photo": "img-7.jpg",
+    "see": "California Waste Solutions",
+    "credit": "File photo: Office of Mayor Sheng Thao, Public domain"
+   },
+   "say": "Defense attorneys for California Waste Solutions CEO David Duh-wahng expressed deep frustration with the conviction. They stated they appreciate the jury's work, but are very frustrated with the result, calling it a wrongful conviction."
+  },
+  {
+   "id": "31-quote",
+   "text": "David Duong's legal team promised to continue challenging the federal jury's decision. They stated that they will pursue this case until they obtain justice for Mr. Duong, who founded California Waste Solutions in Oakland more than 30 years ago.",
+   "src": "ktvu.com, sfgate.com",
+   "vis": {
+    "type": "quote",
+    "quote": "We believe this is a wrongful conviction, and we will pursue this case until we obtain justice for Mr. Duong",
+    "who": "David Duong Defense Team",
+    "at": "justice",
+    "photo": "img-8.jpg",
+    "see": "California Waste Solutions",
+    "credit": "File photo: United States District Court for the Northern District of Ca, Public domain"
+   },
+   "say": "David Duh-wahng's legal team promised to continue challenging the federal jury's decision. They stated that they will pursue this case until they obtain justice for Mr. Duh-wahng, who founded California Waste Solutions in Oakland more than 30 years ago."
+  },
+  {
+   "id": "32-headline",
+   "text": "The Duong defense team affirmed that the waste management company will keep operating in Oakland. They stated CWS and its employees will continue to provide essential services to Oakland residents while fighting to overturn the conviction.",
+   "src": "ktvu.com, sfgate.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "CWS OPERATIONS",
+    "big": "Essential Services Continue | CWS Fights Conviction",
+    "sub": "California Waste Solutions maintains Oakland recycling",
+    "subAt": "services",
+    "photo": "img-9.jpg",
+    "see": "California Waste Solutions",
+    "credit": "File photo: Tony Webster from Minneapolis, Minnesota, United States, CC BY-SA 2.0"
+   },
+   "say": "The Duh-wahng defense team affirmed that the waste management company will keep operating in Oakland. They stated CWS and its employees will continue to provide essential services to Oakland residents while fighting to overturn the conviction."
+  },
+  {
+   "id": "33-photo",
+   "text": "David Duong's defense statement closed with a message of appreciation to those supporting him throughout the trial. His attorneys noted that Mr. Duong thanks his family and everyone who has stood by him.",
+   "src": "ktvu.com, sfgate.com",
+   "vis": {
+    "type": "photo",
+    "photo": "img-10.jpg",
+    "caption": "David Duong thanks family and supporters",
+    "at": "family",
+    "see": "California Waste Solutions",
+    "credit": "File photo: cliff1066, CC BY 2.0"
+   },
+   "say": "David Duh-wahng's defense statement closed with a message of appreciation to those supporting him throughout the trial. His attorneys noted that Mr. Duh-wahng thanks his family and everyone who has stood by him."
+  },
+  {
+   "id": "34-photo",
+   "text": "What safeguards should city councils put in place to ensure municipal waste and housing contracts remain free from political influence? Tell us what you think in the comments below.",
+   "src": "justice.gov",
+   "vis": {
+    "type": "photo",
+    "photo": "img-0.jpg",
+    "caption": "How can cities protect public contracts?",
+    "at": "housing",
+    "see": "Oakland City Hall",
+    "credit": "File photo: Sanfranman59, CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "35-list",
+   "text": "What is confirmed is that federal jury verdicts convicted Sheng Thao, Andy Duong, David Duong, and Andre Jones on various felony counts. Thao was convicted on all six counts against her, while Andy Duong was convicted on all charges he faced plus false statements.",
+   "src": "justice.gov, ktvu.com",
+   "vis": {
+    "type": "list",
+    "title": "CONFIRMED FELONY VERDICTS",
+    "items": [
+     {
+      "label": "Sheng Thao (6 counts)",
+      "at": "Thao"
+     },
+     {
+      "label": "Andy Duong (All counts)",
+      "at": "Andy"
+     },
+     {
+      "label": "David Duong (Convicted)",
+      "at": "David"
+     },
+     {
+      "label": "Andre Jones (Convicted)",
+      "at": "Jones"
+     }
+    ],
+    "photo": "img-1.jpg",
+    "see": "Sheng Thao",
+    "credit": "File photo: Office of Mayor Sheng Thao, Public domain"
+   },
+   "say": "What is confirmed is that federal jury verdicts convicted Sheng Thao, Andy Duh-wahng, David Duh-wahng, and Andre Jones on various felony counts. Thao was convicted on all six counts against her, while Andy Duh-wahng was convicted on all charges he faced plus false statements."
+  },
+  {
+   "id": "36-headline",
+   "text": "Court documents and reporting from KTVU confirm minor split verdicts for two co-defendants. While found guilty on other counts, Andre Jones and David Duong were acquitted of specific mail fraud charges.",
+   "src": "ktvu.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "SPLIT VERDICTS",
+    "big": "Acquittals On Specific Mail Fraud Charges",
+    "sub": "Jones and David Duong acquitted on mail fraud",
+    "subAt": "acquitted",
+    "photo": "img-11.jpg",
+    "see": "California Waste Solutions",
+    "credit": "File photo: Almonroth, CC BY-SA 3.0"
+   },
+   "say": "Court documents and reporting from KTVU confirm minor split verdicts for two co-defendants. While found guilty on other counts, Andre Jones and David Duh-wahng were acquitted of specific mail fraud charges."
+  },
+  {
+   "id": "37-headline",
+   "text": "What is not yet confirmed are the exact prison sentences and final terms for each convicted defendant. Chief U.S. District Judge Yvonne Gonzalez Rogers has not yet determined or handed down final sentencing decisions.",
+   "src": "justice.gov, ktvu.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "NOT YET CONFIRMED",
+    "big": "Final Prison Sentences Pending | Judge Rogers To Sentence",
+    "sub": "Sentencing terms have not yet been determined",
+    "subAt": "sentencing",
+    "photo": "img-8.jpg",
+    "see": "Yvonne Gonzalez Rogers",
+    "credit": "File photo: United States District Court for the Northern District of Ca, Public domain"
+   }
+  },
+  {
+   "id": "38-list",
+   "text": "What happens next is that defense attorneys for Thao and the Duongs will evaluate legal issues to challenge the verdicts. Formal sentencing proceedings in federal court will follow as attorneys prepare their post-trial motions.",
+   "src": "justice.gov, ktvu.com",
+   "vis": {
+    "type": "list",
+    "title": "WHAT HAPPENS NEXT",
+    "items": [
+     {
+      "label": "Evaluate legal options",
+      "at": "evaluate"
+     },
+     {
+      "label": "File post-trial motions",
+      "at": "motions"
+     },
+     {
+      "label": "Federal sentencing proceedings",
+      "at": "sentencing"
+     }
+    ],
+    "photo": "img-0.jpg",
+    "see": "Oakland City Hall",
+    "credit": "File photo: Sanfranman59, CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "39-photo",
+   "text": "Federal officials emphasized that corruption erodes confidence in government institutions. According to the FBI, corrupt schemes undermine the communities those institutions are meant to serve.",
+   "src": "justice.gov",
+   "vis": {
+    "type": "photo",
+    "photo": "img-0.jpg",
+    "caption": "Pay-to-play conviction impacts public trust",
+    "see": "Oakland City Hall",
+    "credit": "File photo: Sanfranman59, CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "40-headline",
+   "text": "According to federal sources and KTVU, the case stemmed from a pay-to-play scheme tied to Oakland's residential recycling provider. The case involved multi-agency federal raids, a mayoral recall, and felony convictions.",
+   "src": "justice.gov, ktvu.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "HISTORIC CASE",
+    "big": "Mayor Recalled | Business Executives Convicted",
+    "sub": "Federal corruption case reshapes Oakland",
+    "subAt": "Oakland",
+    "photo": "img-1.jpg",
+    "see": "Sheng Thao",
+    "credit": "File photo: Office of Mayor Sheng Thao, Public domain"
+   }
+  },
+  {
+   "id": "41-photo",
+   "text": "As court proceedings move forward, sentencing proceedings will follow in federal court while defense attorneys evaluate their legal options.",
+   "src": "justice.gov, ktvu.com",
+   "vis": {
+    "type": "photo",
+    "photo": "img-0.jpg",
+    "caption": "Oakland faces rebuilding public trust",
+    "see": "Oakland City Hall",
+    "credit": "File photo: Sanfranman59, CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "42-outro",
+   "text": "How can cities prevent campaign contributions from corrupting public contracts? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How can cities prevent campaign contributions corrupting public contracts?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Sanfranman59, CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Oakland_City_Hall_(Oakland,_CA)_2.JPG",
+   "title": "Oakland City Hall (Oakland, CA) 2.JPG",
+   "q": "Oakland City Hall"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: Office of Mayor Sheng Thao, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Sheng_Thao_official_portrait.jpg",
+   "title": "Sheng Thao official portrait.jpg",
+   "q": "Sheng Thao"
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: Oakland Chamber of Commerce, Publicity Bureau, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Oakland_City_Hall_1917.jpg",
+   "title": "Oakland City Hall 1917.jpg",
+   "q": "Oakland City Hall"
+  },
+  {
+   "file": "img-3.jpg",
+   "credit": "File photo: Office of Sheng Thao, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Sheng_Thao_headshot.jpg",
+   "title": "Sheng Thao headshot.jpg",
+   "q": "Sheng Thao"
+  },
+  {
+   "file": "img-4.jpg",
+   "credit": "File photo: Sanfranman59, CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Oakland_City_Hall_(Oakland,_CA).JPG",
+   "title": "Oakland City Hall (Oakland, CA).JPG",
+   "q": "Oakland City Hall"
+  },
+  {
+   "file": "img-5.jpg",
+   "credit": "File photo: Office of City Councilor Sheng Thao, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Sheng_Thao_Untitled-design-11.png",
+   "title": "Sheng Thao Untitled-design-11.png",
+   "q": "Sheng Thao"
+  },
+  {
+   "file": "img-6.jpg",
+   "credit": "File photo: Almonroth, CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Oakland_City_Hall-3.jpg",
+   "title": "Oakland City Hall-3.jpg",
+   "q": "Oakland City Hall"
+  },
+  {
+   "file": "img-7.jpg",
+   "credit": "File photo: Office of Mayor Sheng Thao, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Sheng_Thao_official_portrait_(cropped).jpg",
+   "title": "Sheng Thao official portrait (cropped).jpg",
+   "q": "Sheng Thao"
+  },
+  {
+   "file": "img-8.jpg",
+   "credit": "File photo: United States District Court for the Northern District of Ca, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Judge-Yvonne-Gonzalez-Rogers.jpg",
+   "title": "Judge-Yvonne-Gonzalez-Rogers.jpg",
+   "q": "Yvonne Gonzalez Rogers"
+  },
+  {
+   "file": "img-9.jpg",
+   "credit": "File photo: Tony Webster from Minneapolis, Minnesota, United States, CC BY-SA 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Federal_Bureau_of_Investigation_(FBI)_Minneapolis_Division_Field_Office_(48343597171).jpg",
+   "title": "Federal Bureau of Investigation (FBI) Minneapolis Division Field Office (48343597171).jpg",
+   "q": "Federal Bureau of Investigation"
+  },
+  {
+   "file": "img-10.jpg",
+   "credit": "File photo: cliff1066, CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:United_States_Postal_Inspection_Service_car.jpg",
+   "title": "United States Postal Inspection Service car.jpg",
+   "q": "United States Postal Inspection Service"
+  },
+  {
+   "file": "img-11.jpg",
+   "credit": "File photo: Almonroth, CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Oakland_City_Hall-13.jpg",
+   "title": "Oakland City Hall-13.jpg",
+   "q": "Oakland City Hall"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: FBI, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Unabomber_Cabin_-_Federal_Bureau_of_Investigation_(1).webm",
+   "title": "Unabomber Cabin - Federal Bureau of Investigation (1).webm",
+   "q": "Federal Bureau of Investigation",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: FBI, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Unabomber_Cabin_-_Federal_Bureau_of_Investigation_(1).webm",
+   "title": "Unabomber Cabin - Federal Bureau of Investigation (1).webm",
+   "q": "Federal Bureau of Investigation",
+   "seg": 1
+  }
+ ],
+ "pronunciation_hold": [
+  "Duongs"
+ ],
+ "speed": 1.03
+}
