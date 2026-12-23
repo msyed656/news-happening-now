@@ -19,7 +19,7 @@ node "$K/qa/pronounce-ai.mjs" "$D" || echo "pronounce-ai check failed to run"   
 V=${VOICE:-$($PY -c "import json,sys;v=json.load(open(sys.argv[1]+'/spec.json',encoding='utf-8')).get('voice','');print('female' if v=='af_heart' else 'brian' if v.startswith('ms:') else '')" "$D")}
 [ -n "$V" ] || V=$( [ $(( 10#$(date -u +%H) % 2 )) -eq 0 ] && echo female || echo brian )
 $PY -c "import json,sys;p=sys.argv[1]+'/spec.json';j=json.load(open(p,encoding='utf-8'))
-j.update(voice='af_heart',speed=1.03) if sys.argv[2]=='female' else j.update(voice='ms:en-US-BrianNeural',ms_voice='en-US-BrianNeural',ms_rate='+12%',ms_pitch='+5Hz',ms_volume='+8%',ms_punch='soft')
+j.update(voice='af_heart',speed=1.03) if sys.argv[2]=='female' else j.update(voice='ms:en-US-BrianNeural',ms_voice='en-US-Brian:DragonHDLatestNeural',ms_fallback='en-US-BrianNeural',ms_rate='+0%',ms_pitch='+0Hz',ms_volume='+0%',ms_punch='soft')
 json.dump(j,open(p,'w',encoding='utf-8'),ensure_ascii=False,indent=1)" "$D" "$V"
 echo "voice: $V"
 if [ "$V" = female ]; then node "$K/tts_kokoro.mjs" "$D"

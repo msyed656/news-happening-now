@@ -111,6 +111,7 @@ story.sources = story.sources.slice(0, kind === 'long' ? 14 : 6);
 
 // ---------- 3. write the script + visuals (style rotates; tragedies never get a playful style) ----------
 const long = kind === 'long';
+const stripSheet = (t) => t.replace(/,?\s*(according to|as stated in|per) the (provided )?fact ?sheet( summary)?(?=[.,;?!]|$)/gi, '').trim();
 const prompt = `You write for "News Happening Now", a neutral, fact-checked world news channel on YouTube. Write ONE ${long ? 'long-form investigative video (8 to 10 minutes, 1300 to 1550 spoken words, 40 to 60 scenes, landscape 16:9)' : 'YouTube Short (35 to 50 seconds, 95 to 135 spoken words, exactly 6 or 7 scenes, vertical 9:16)'} about this story.
 
 STORY: ${story.title}
@@ -123,7 +124,11 @@ RULES
 - Killings, attacks and accusations are ALWAYS attributed in the same sentence ("witnesses say", "officials say", "the army says"); if one side has responded, include its response.
 - Every factual sentence must come from the fact sheet. Keep its certainty: "police say", "reports say", "not confirmed". No guesses, no opinions, no invented numbers or quotes. Neutral on politics: give each side's position in its own words.
 - Private or sexual conduct: use the words the outlets' headlines use ("affair", "relationship", "misconduct", "assault" when charged or alleged), never explicit wording like "having sex".
-- Spoken like a person, for the ear: short sentences, contractions, plain words. No "not X, but Y" constructions, no dashes, no rhetorical triads, no hype words (shocking, game-changer), no "In a world". Write "AI" as AI. Write numbers the way they are said is NOT needed; use digits and $ normally.
+- Spoken like a person, for the ear: short sentences, contractions, plain words. No "not X, but Y" constructions, no dashes, no rhetorical triads, no hype words (shocking, game-changer), no "In a world". Write "AI" as AI.
+- SOUND HUMAN (the narration is read aloud by a voice, so stiff writing sounds robotic): write it the way a person would tell a friend who asked "what happened?". Vary the rhythm: follow a longer sentence with a short one, never three sentences in a row of the same length or shape. One idea per sentence, under 20 words. Put the source where a speaker would ("Police say two people were hurt"), not in a trailing clause. Use everyday verbs (said, not stated; used, not utilized; about, not regarding; after, not following). Start some sentences with And, But or So when the story turns. Use commas and full stops where a speaker would breathe. No stacked titles before a name, no brackets, semicolons or colons.
+- CUT AI TELLS: no staged run-up ("Here's the thing", "Let's break it down", "What we know so far"), no closing moral or summary ("This highlights", "It remains to be seen", "a stark reminder", "raises questions"), no "amid", "underscores", "landscape", "pivotal", "marks a significant", no trailing "-ing" clause that only adds comment. Leave quotes, names, numbers and attributions exactly as sourced. Never add a joke, a reaction or an aside to a story where people were hurt.
+- Viewers never see the FACT SHEET: never say "fact sheet" or "summary" as a source, name the outlet or official instead. Never tell the same fact in two scenes.
+- Write numbers the way they are said is NOT needed; use digits and $ normally.
 ${FLAVOR === 'mystery' ? `- This is a MYSTERY video: a strange, unexplained or astonishing real event. Open on the strangest confirmed detail. Say clearly what is confirmed, what is still unexplained, and which explanations NAMED experts or officials give. Never present a rumour, theory or speculation as fact: say who suggests it and that it is unproven.
 ` : FLAVOR === 'care' ? `- This story was picked because ordinary people care about it: put the human stakes first (who is affected and how, in plain words).
 ` : ''}- Scene 1 is the hook: the single most surprising confirmed fact, said in the first sentence.${long ? `
@@ -186,6 +191,8 @@ Return ONLY JSON: {"changes":[{"i":scene index,"text":"new full narration","src"
   console.log(`editor: ${ch.length} fix(es)`);
 } catch (e) { console.log(`editor pass skipped: ${e.message}`); }
 
+// the writer sometimes credits its own instructions ("according to the fact sheet summary", Omar Short 18 Dec): cut that phrase
+for (const sc of out.scenes) sc.text = stripSheet(sc.text);
 // ---------- 4. gates ----------
 const norm = (w) => w.toLowerCase().replace(/[^\p{L}\p{N}]/gu, '');
 const spokenWords = () => out.scenes.map((s) => s.text).join(' ').split(/\s+/).length;

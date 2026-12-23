@@ -9,7 +9,9 @@ voice = spec.get('ms_voice', 'en-US-GuyNeural'); rate = spec.get('ms_rate', '+6%
 key, region = os.environ.get('AZURE_SPEECH_KEY'), os.environ.get('AZURE_SPEECH_REGION')
 engine = 'azure' if key and region else 'edge-preview'
 def azure(text, mp3):
-    body = f"<prosody rate='{rate}' pitch='{pitch}' volume='{vol}'>{escape(text)}</prosody>"
+    # natural delivery (23 Dec): no prosody wrapper unless a spec really changes something; HD voices set their own pace and tone
+    plain = all(float(x.rstrip('%Hz')) == 0 for x in (rate, pitch, vol))
+    body = escape(text) if plain else f"<prosody rate='{rate}' pitch='{pitch}' volume='{vol}'>{escape(text)}</prosody>"
     if style: body = f"<mstts:express-as style='{style}'>{body}</mstts:express-as>"
     ssml = f"<speak version='1.0' xmlns='http://www.w3.org/2001/10/synthesis' xmlns:mstts='https://www.w3.org/2001/mstts' xml:lang='en-US'><voice name='{voice}'>{body}</voice></speak>"
     req = urllib.request.Request(f'https://{region}.tts.speech.microsoft.com/cognitiveservices/v1', data=ssml.encode(), method='POST',
@@ -28,9 +30,18 @@ async def edge(text, mp3):
             if n == 4: raise
             print('retry', n + 1, type(e).__name__); await asyncio.sleep(4 * (n + 1))
 out = []
+if engine != 'azure' and ':' in voice: voice = spec.get('ms_fallback', 'en-US-BrianNeural')  # edge preview has no HD voices
+def say_all():
+    for i, s in enumerate(spec['scenes']): azure(s.get('say') or s['text'], f'{d}/vo/scene-{i}.mp3')
+if engine == 'azure':  # whole video in one voice: if the HD voice is refused, redo every scene with the standard one
+    try: say_all()
+    except urllib.error.HTTPError as e:
+        if not spec.get('ms_fallback') or voice == spec['ms_fallback']: raise
+        print(f'HD voice refused ({e.code}): using', spec['ms_fallback']); voice = spec['ms_fallback']; say_all()
+print('ms voice', voice)
 for i, s in enumerate(spec['scenes']):
     t = s.get('say') or s['text']; mp3 = f'{d}/vo/scene-{i}.mp3'; wav = f'{d}/vo/scene-{i}.wav'
-    azure(t, mp3) if engine == 'azure' else asyncio.run(edge(t, mp3))
+    if engine != 'azure': asyncio.run(edge(t, mp3))
     # trim leading/trailing silence like the Kokoro path
     subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-i', mp3, '-af', 'silenceremove=start_periods=1:start_threshold=-45dB,areverse,silenceremove=start_periods=1:start_threshold=-45dB,areverse', '-ar', '24000', '-ac', '1', wav] if not spec.get('ms_punch') else ['ffmpeg', '-y', '-loglevel', 'error', '-i', mp3, '-af', 'silenceremove=start_periods=1:start_threshold=-45dB,areverse,silenceremove=start_periods=1:start_threshold=-45dB,areverse,highpass=f=80,equalizer=f=3000:t=q:w=1.4:g=2,acompressor=threshold=-20dB:ratio=3:attack=8:release=120:makeup=3,alimiter=limit=0.97', '-ar', '24000', '-ac', '1', wav] if spec.get('ms_punch') == 'soft' else ['ffmpeg', '-y', '-loglevel', 'error', '-i', mp3, '-af', 'silenceremove=start_periods=1:start_threshold=-45dB,areverse,silenceremove=start_periods=1:start_threshold=-45dB,areverse,highpass=f=90,equalizer=f=2800:t=q:w=1.2:g=4,equalizer=f=5500:t=q:w=1.5:g=2,acompressor=threshold=-24dB:ratio=6:attack=3:release=80:makeup=6,alimiter=limit=0.97', '-ar', '24000', '-ac', '1', wav], check=True)
     dur = float(subprocess.run(['ffprobe', '-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', wav], capture_output=True, text=True).stdout)
