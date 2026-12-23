@@ -1,0 +1,295 @@
+{
+ "id": "0238-short",
+ "flavor": "care",
+ "format": "short",
+ "style": "journalism",
+ "tone": "conflict",
+ "comp": "studio",
+ "voice": "ms:en-US-BrianNeural",
+ "date": "Dec 23, 2026",
+ "region": "Ukraine",
+ "title": "Ukraine Successfully Uses Its Own FP-7 Ballistic Missile #shorts",
+ "story": "Ukraine claims first successful use of its own ballistic missile",
+ "sources": [
+  "kyivindependent.com: https://kyivindependent.com/ukraine-successfully-uses-domestically-produced-ballistic-missile-against-russia-for-1st-time-zelensky-says/",
+  "2news.com: https://www.2news.com/news/national/zelenskyy-claims-first-successful-strike-on-a-russian-target-using-a-ukrainian-ballistic-missile/article_5ae5abf7-acf2-5dc1-b779-82f5e45010ea.html",
+  "sabcnews.com: https://www.sabcnews.com/sabcnews/1191367-2/",
+  "cbsnews.com: https://www.cbsnews.com/news/ukraine-russia-domestically-produced-ballistic-missile-strike-first-time/",
+  "scmp.com: https://www.scmp.com/news/world/europe/article/3379040/zelensky-claims-first-successful-strike-russia-using-ukrainian-made-missile"
+ ],
+ "image_queries": [
+  "Volodymyr Zelenskyy",
+  "Kherson Oblast map"
+ ],
+ "footage_queries": [
+  "Ukraine military missile",
+  "Volodymyr Zelenskyy speech",
+  "Kherson region",
+  "military command post",
+  "missile launch test",
+  "Ukraine defense industry",
+  "military drone unit",
+  "front line Ukraine",
+  "missile crater",
+  "Ukrainian flag"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "Ukraine says it successfully used a domestically produced ballistic missile to hit a Russian target for the first time.",
+   "src": "kyivindependent.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "DOMESTIC MISSILE",
+    "big": "Ukraine Hits | Russian Target",
+    "sub": "First combat use reported",
+    "subAt": "first",
+    "photo": "img-0.jpg",
+    "see": "Volodymyr Zelenskyy",
+    "credit": "File photo: President of Ukraine from Україна, Public domain"
+   }
+  },
+  {
+   "id": "01-photo",
+   "text": "President Volodymyr Zelenskyy announced the FP-7 missile struck a Russian command post and troop deployment in occupied Kherson Oblast.",
+   "src": "cbsnews.com",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-0.mp4",
+    "caption": "FP-7 strikes Russian target",
+    "at": "Kherson",
+    "see": "Kherson Oblast",
+    "credit": "FILE FOOTAGE: Ukrinform TV, 2023, CC BY 3.0"
+   },
+   "say": "President vaw-LAHD-ih-mir zelenski announced the FP-7 missile struck a Russian command post and troop deployment in occupied hair-sohn ahblahst."
+  },
+  {
+   "id": "02-number",
+   "text": "Open source intelligence projects mapped the strike between Lazurne and Prymorske, about 50 kilometers from the front line.",
+   "src": "kyivindependent.com",
+   "vis": {
+    "type": "number",
+    "title": "Strike Distance",
+    "items": [
+     {
+      "value": "50",
+      "label": "kilometers from front line",
+      "at": "50"
+     }
+    ],
+    "bg": "clip-2.mp4",
+    "credit": "FILE FOOTAGE: Ukrinform TV, 2023, CC BY 3.0"
+   },
+   "say": "Open source intelligence projects mapped the strike between lah-zoor-nuh and pri-morskuh, about 50 kilometers from the front line."
+  },
+  {
+   "id": "03-quote",
+   "text": "Zelenskyy described the strike as the first 100% effective deployment of their own ballistic missile system.",
+   "src": "kyivindependent.com",
+   "vis": {
+    "type": "quote",
+    "quote": "The first 100% effective strike with our own ballistic missile",
+    "who": "Volodymyr Zelenskyy, President of Ukraine",
+    "at": "effective",
+    "bg": "clip-0.mp4",
+    "credit": "FILE FOOTAGE: Ukrinform TV, 2023, CC BY 3.0"
+   },
+   "say": "zelenski described the strike as the first 100% effective deployment of their own ballistic missile system."
+  },
+  {
+   "id": "04-headline",
+   "text": "Manufacturer Fire Point is already working on a larger FP-9 missile designed to reach Moscow, as Ukraine scales up domestic defense production.",
+   "src": "sabcnews.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "NEXT GENERATION",
+    "big": "FP-9 Missile | In Development",
+    "sub": "Longer range planned",
+    "subAt": "range",
+    "photo": "clip-1.mp4",
+    "see": "Ukraine military",
+    "credit": "FILE FOOTAGE: Ukrinform TV, 2023, CC BY 3.0"
+   }
+  },
+  {
+   "id": "05-outro",
+   "text": "What does domestic missile production change for the war? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "What does domestic missile production change?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: President of Ukraine from Україна, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Volodymyr_Zelenskyy_in_2022.jpg",
+   "title": "Volodymyr Zelenskyy in 2022.jpg",
+   "q": "Volodymyr Zelenskyy"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: Ministry of Foreign Affairs Republic of Poland, CC BY 3.0 pl",
+   "page": "https://commons.wikimedia.org/wiki/File:Volodymyr_Zelenskyy,_Rados%C5%82aw_Sikorski.jpg",
+   "title": "Volodymyr Zelenskyy, Radosław Sikorski.jpg",
+   "q": "Volodymyr Zelenskyy"
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: Ministry of Territorial Development, Ukraine, CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Kherson_Oblast_2020_subdivisions.jpg",
+   "title": "Kherson Oblast 2020 subdivisions.jpg",
+   "q": "Kherson Oblast map"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: Ukrinform TV, 2023, CC BY 3.0",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Volodymyr_Zelenskyy_met_with_Justin_Trudeau_-_%D0%92%D0%BE%D0%BB%D0%BE%D0%B4%D0%B8%D0%BC%D0%B8%D1%80_%D0%97%D0%B5%D0%BB%D0%B5%D0%BD%D1%81%D1%8C%D0%BA%D0%B8%D0%B9_%D0%B7%D1%83%D1%81%D1%82%D1%80%D1%96%D0%B2%D1%81%D1%8F_%D0%B7_%D0%94%D0%B6%D0%B0%D1%81%D1%82%D1%96%D0%BD%D0%BE%D0%BC_%D0%A2%D1%80%D1%8E%D0%B4%D0%BE.webm",
+   "title": "Volodymyr Zelenskyy met with Justin Trudeau - Володимир Зеленський зустрівся з Джастіном Трюдо.webm",
+   "q": "Volodymyr Zelenskyy",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: Ukrinform TV, 2023, CC BY 3.0",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Volodymyr_Zelenskyy_met_with_Justin_Trudeau_-_%D0%92%D0%BE%D0%BB%D0%BE%D0%B4%D0%B8%D0%BC%D0%B8%D1%80_%D0%97%D0%B5%D0%BB%D0%B5%D0%BD%D1%81%D1%8C%D0%BA%D0%B8%D0%B9_%D0%B7%D1%83%D1%81%D1%82%D1%80%D1%96%D0%B2%D1%81%D1%8F_%D0%B7_%D0%94%D0%B6%D0%B0%D1%81%D1%82%D1%96%D0%BD%D0%BE%D0%BC_%D0%A2%D1%80%D1%8E%D0%B4%D0%BE.webm",
+   "title": "Volodymyr Zelenskyy met with Justin Trudeau - Володимир Зеленський зустрівся з Джастіном Трюдо.webm",
+   "q": "Volodymyr Zelenskyy",
+   "seg": 1
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "FILE FOOTAGE: Ukrinform TV, 2023, CC BY 3.0",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Volodymyr_Zelenskyy_met_with_Justin_Trudeau_-_%D0%92%D0%BE%D0%BB%D0%BE%D0%B4%D0%B8%D0%BC%D0%B8%D1%80_%D0%97%D0%B5%D0%BB%D0%B5%D0%BD%D1%81%D1%8C%D0%BA%D0%B8%D0%B9_%D0%B7%D1%83%D1%81%D1%82%D1%80%D1%96%D0%B2%D1%81%D1%8F_%D0%B7_%D0%94%D0%B6%D0%B0%D1%81%D1%82%D1%96%D0%BD%D0%BE%D0%BC_%D0%A2%D1%80%D1%8E%D0%B4%D0%BE.webm",
+   "title": "Volodymyr Zelenskyy met with Justin Trudeau - Володимир Зеленський зустрівся з Джастіном Трюдо.webm",
+   "q": "Volodymyr Zelenskyy",
+   "seg": 2
+  },
+  {
+   "file": "clip-3.mp4",
+   "credit": "FILE FOOTAGE: EleNte, 2022, CC BY-SA 4.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Exhibition_Of_Destroyed_Russian_Military_Equipment_For_Independence_Day_Of_Ukraine_2022-08-21_By_Elente.webm",
+   "title": "Exhibition Of Destroyed Russian Military Equipment For Independence Day Of Ukraine 2022-08-21 By Elente.webm",
+   "q": "Ukraine military",
+   "seg": 0
+  },
+  {
+   "file": "clip-4.mp4",
+   "credit": "FILE FOOTAGE: EleNte, 2022, CC BY-SA 4.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Exhibition_Of_Destroyed_Russian_Military_Equipment_For_Independence_Day_Of_Ukraine_2022-08-21_By_Elente.webm",
+   "title": "Exhibition Of Destroyed Russian Military Equipment For Independence Day Of Ukraine 2022-08-21 By Elente.webm",
+   "q": "Ukraine military",
+   "seg": 1
+  },
+  {
+   "file": "clip-5.mp4",
+   "credit": "FILE FOOTAGE: EleNte, 2022, CC BY-SA 4.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Exhibition_Of_Destroyed_Russian_Military_Equipment_For_Independence_Day_Of_Ukraine_2022-08-21_By_Elente.webm",
+   "title": "Exhibition Of Destroyed Russian Military Equipment For Independence Day Of Ukraine 2022-08-21 By Elente.webm",
+   "q": "Ukraine military",
+   "seg": 2
+  },
+  {
+   "file": "clip-6.mp4",
+   "credit": "FILE FOOTAGE: U.S. Army video by Staff Sgt. Brandon White, Take, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:522d_Military_Intelligence_Battalion_Change_of_Command_Ceremony_(964825).webm",
+   "title": "522d Military Intelligence Battalion Change of Command Ceremony (964825).webm",
+   "q": "military command post",
+   "seg": 0
+  },
+  {
+   "file": "clip-7.mp4",
+   "credit": "FILE FOOTAGE: U.S. Army video by Staff Sgt. Brandon White, Take, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:522d_Military_Intelligence_Battalion_Change_of_Command_Ceremony_(964825).webm",
+   "title": "522d Military Intelligence Battalion Change of Command Ceremony (964825).webm",
+   "q": "military command post",
+   "seg": 1
+  },
+  {
+   "file": "clip-8.mp4",
+   "credit": "FILE FOOTAGE: U.S. Army video by Staff Sgt. Brandon White, Take, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:522d_Military_Intelligence_Battalion_Change_of_Command_Ceremony_(964825).webm",
+   "title": "522d Military Intelligence Battalion Change of Command Ceremony (964825).webm",
+   "q": "military command post",
+   "seg": 2
+  },
+  {
+   "file": "clip-9.mp4",
+   "credit": "FILE FOOTAGE: U.S. Department of Defense/Scott Howe, 2019, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:DOD_Conducts_Ground-launched_Cruise_Missile_Test_(190818-O-PZ834-724).webm",
+   "title": "DOD Conducts Ground-launched Cruise Missile Test (190818-O-PZ834-724).webm",
+   "q": "missile launch test",
+   "seg": 0
+  },
+  {
+   "file": "clip-10.mp4",
+   "credit": "FILE FOOTAGE: U.S. Department of Defense/Scott Howe, 2019, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:DOD_Conducts_Ground-launched_Cruise_Missile_Test_(190818-O-PZ834-724).webm",
+   "title": "DOD Conducts Ground-launched Cruise Missile Test (190818-O-PZ834-724).webm",
+   "q": "missile launch test",
+   "seg": 1
+  },
+  {
+   "file": "clip-11.mp4",
+   "credit": "FILE FOOTAGE: U.S. Department of Defense/Scott Howe, 2019, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:DOD_Conducts_Ground-launched_Cruise_Missile_Test_(190818-O-PZ834-724).webm",
+   "title": "DOD Conducts Ground-launched Cruise Missile Test (190818-O-PZ834-724).webm",
+   "q": "missile launch test",
+   "seg": 2
+  },
+  {
+   "file": "clip-12.mp4",
+   "credit": "FILE FOOTAGE: The White House, 2022, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:President_Biden_Holds_a_Bilateral_Meeting_with_President_Volodymyr_Zelenskyy_of_Ukraine.webm",
+   "title": "President Biden Holds a Bilateral Meeting with President Volodymyr Zelenskyy of Ukraine.webm",
+   "q": "Volodymyr Zelenskyy",
+   "seg": 0
+  },
+  {
+   "file": "clip-13.mp4",
+   "credit": "FILE FOOTAGE: The White House, 2022, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:President_Biden_Holds_a_Bilateral_Meeting_with_President_Volodymyr_Zelenskyy_of_Ukraine.webm",
+   "title": "President Biden Holds a Bilateral Meeting with President Volodymyr Zelenskyy of Ukraine.webm",
+   "q": "Volodymyr Zelenskyy",
+   "seg": 1
+  }
+ ],
+ "ms_voice": "en-US-BrianNeural",
+ "ms_rate": "+12%",
+ "ms_pitch": "+5Hz",
+ "ms_volume": "+8%",
+ "ms_punch": "soft"
+}
