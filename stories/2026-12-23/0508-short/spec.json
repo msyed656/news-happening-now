@@ -1,0 +1,133 @@
+{
+ "id": "0508-short",
+ "flavor": "mystery",
+ "format": "short",
+ "style": "editorial",
+ "tone": "tragedy",
+ "comp": "studio",
+ "voice": "af_heart",
+ "date": "Dec 23, 2026",
+ "region": "China",
+ "title": "China Reports First MERS Cases in Decade With Unknown Source #shorts",
+ "story": "Source of Mers virus cases in China remains unexplained",
+ "sources": [
+  "emjreviews.com: https://www.emjreviews.com/microbiology-infectious-diseases/news/unexplained-mers-cases-in-china-prompt-urgent-global-investigation/",
+  "iflscience.com: https://www.iflscience.com/china-confirms-3-cases-of-mers-including-1-death-with-the-source-of-the-infection-as-yet-unknown-85513",
+  "who.int: https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON638"
+ ],
+ "image_queries": [
+  "Urumqi skyline",
+  "World Health Organization headquarters"
+ ],
+ "footage_queries": [
+  "Urumqi Xinjiang",
+  "World Health Organization Geneva",
+  "hospital building China",
+  "Camel dromedary",
+  "medical laboratory microscope",
+  "health authority meeting",
+  "medical science research",
+  "disease surveillance",
+  "epidemiology lab",
+  "camel Bactrian"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "China just reported its first MERS cases in over a decade/since 2015, and the source remains unexplained.",
+   "src": "iflscience.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "MERS IN CHINA",
+    "big": "First Cases In | Over A Decade",
+    "sub": "Source remains unexplained",
+    "subAt": "source",
+    "see": "Urumqi Xinjiang"
+   }
+  },
+  {
+   "id": "01-number",
+   "text": "Three adults over 50 with underlying conditions in Urumqi were hospitalized, and one has died.",
+   "src": "emjreviews.com",
+   "vis": {
+    "type": "number",
+    "title": "Reported Cases",
+    "items": [
+     {
+      "value": "3",
+      "label": "Total cases",
+      "at": "Three"
+     },
+     {
+      "value": "1",
+      "label": "Fatality",
+      "at": "died"
+     }
+    ]
+   }
+  },
+  {
+   "id": "02-photo",
+   "text": "Genetic sequencing shows the virus is nearly identical to strains found in camels in Kazakhstan in 2025.",
+   "src": "iflscience.com",
+   "vis": {
+    "type": "photo",
+    "caption": "99.87% genetic match with camels",
+    "see": "Camel dromedary",
+    "at": "identical"
+   },
+   "say": "Genetic sequencing shows the virus is nearly identical to strains found in camels in Kozahkstan in 2025."
+  },
+  {
+   "id": "03-headline",
+   "text": "Yet none of the patients had a history of travel outside Urumqi or contact with camels.",
+   "src": "who.int",
+   "vis": {
+    "type": "headline",
+    "kicker": "NO KNOWN EXPOSURE",
+    "big": "No Travel | Or Camel Contact",
+    "sub": "Mystery remains for officials",
+    "subAt": "contact",
+    "see": "Urumqi Xinjiang"
+   }
+  },
+  {
+   "id": "04-quote",
+   "text": "The World Health Organization states more information is needed urgently to understand the infection source.",
+   "src": "who.int",
+   "vis": {
+    "type": "quote",
+    "quote": "more information is needed urgently to understand the current situation",
+    "who": "WHO report via IFLScience",
+    "at": "urgently"
+   }
+  },
+  {
+   "id": "05-photo",
+   "text": "IFLScience reports that officials stress there is no need for widespread alarm while active surveillance is underway.",
+   "src": "iflscience.com",
+   "vis": {
+    "type": "photo",
+    "caption": "Active health surveillance underway",
+    "see": "World Health Organization Geneva",
+    "at": "surveillance"
+   }
+  },
+  {
+   "id": "06-outro",
+   "text": "How do health authorities trace a virus when patients have no known contact with the source? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How do authorities trace a virus without known exposure?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [],
+ "clips": [],
+ "pronunciation_hold": [
+  "Urumqi"
+ ],
+ "speed": 1.03
+}
