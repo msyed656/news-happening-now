@@ -1,0 +1,222 @@
+{
+ "id": "1838-short",
+ "flavor": "mystery",
+ "format": "short",
+ "style": "journalism",
+ "tone": "conflict",
+ "comp": "studio",
+ "voice": "af_heart",
+ "date": "Dec 23, 2026",
+ "region": "Palm Beach",
+ "title": "Eisenkot Stuns White House With Silence Then Speaks #shorts",
+ "story": "Mute beside Trump, voluble in Hebrew soon after: Eisenkot’s baffling, costly misjudgment",
+ "sources": [
+  "timesofisrael.com: https://www.timesofisrael.com/liveblog_entry/eisenkot-tells-reporters-awkward-silence-was-due-to-unfamiliarity-with-some-subjects-not-english-proficiency/",
+  "matzav.com: https://matzav.com/caught-with-a-cheat-sheet-eisenkots-awkward-moment-at-mar-a-lago-draws-mockery-and-comparisons-to-netanyahu/",
+  "newarab.com: https://www.newarab.com/news/netanyahus-last-stand-israels-eisenkot-woos-trump"
+ ],
+ "image_queries": [
+  "Mar-a-Lago estate Palm Beach",
+  "Gadi Eisenkot"
+ ],
+ "footage_queries": [
+  "Mar-a-Lago estate Palm Beach",
+  "Donald Trump press conference",
+  "Gadi Eisenkot Israel",
+  "Palm Beach Florida",
+  "White House meeting",
+  "US President Donald Trump",
+  "Israeli Prime Minister",
+  "Florida press briefing",
+  "Mar-a-Lago Florida",
+  "Trump meeting"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "Israeli Prime Minister Gadi Eisenkot stood entirely mute beside Donald Trump during a joint press conference in Florida.",
+   "src": "timesofisrael.com; matzav.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "MUTE BESIDE TRUMP",
+    "big": "Eisenkot Stays Silent | At Press Event",
+    "sub": "First meeting at Mar-a-Lago",
+    "subAt": "meeting",
+    "photo": "img-1.jpg",
+    "see": "Mar-a-Lago estate Palm Beach",
+    "credit": "File photo: יהב טרודלר (Yahav Trudler - Yahav Studio‬‏), CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "01-photo",
+   "text": "Reports say Eisenkot read a brief statement in English and checked a small note card while Trump answered roughly a dozen questions.",
+   "src": "timesofisrael.com",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-3.mp4",
+    "caption": "Checked small note card",
+    "at": "card",
+    "see": "Donald Trump press conference",
+    "credit": "FILE FOOTAGE: 48th Fighter Wing, 2025, Public domain (US government, DVIDS)"
+   }
+  },
+  {
+   "id": "02-headline",
+   "text": "This dynamic led to widespread public assumptions and media mockery that the new premier lacked English fluency.",
+   "src": "timesofisrael.com; newarab.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "MEDIA MOCKERY",
+    "big": "Assumptions On | English Fluency",
+    "sub": "In office less than two weeks",
+    "subAt": "weeks",
+    "photo": "img-0.jpg",
+    "see": "Gadi Eisenkot",
+    "credit": "File photo: tommietheturtle from Palm Beach, United States, CC BY 2.0"
+   }
+  },
+  {
+   "id": "03-quote",
+   "text": "However, officials confirm Eisenkot notified the White House in advance that he did not intend to answer questions at this stage.",
+   "src": "timesofisrael.com",
+   "vis": {
+    "type": "quote",
+    "quote": "We informed them in advance that I did not intend to answer questions at this stage",
+    "who": "Gadi Eisenkot, Prime Minister",
+    "at": "advance",
+    "bg": "clip-3.mp4",
+    "credit": "FILE FOOTAGE: 48th Fighter Wing, 2025, Public domain (US government, DVIDS)"
+   }
+  },
+  {
+   "id": "04-number",
+   "text": "Shortly afterward, Eisenkot held a fully on-the-record Hebrew briefing lasting an hour with nearly two dozen reporters.",
+   "src": "timesofisrael.com; matzav.com",
+   "vis": {
+    "type": "number",
+    "title": "Hebrew Briefing Details",
+    "items": [
+     {
+      "value": "2",
+      "label": "dozen reporters",
+      "at": "dozen"
+     }
+    ]
+   }
+  },
+  {
+   "id": "05-headline",
+   "text": "Officials say the exact contents of the small card Eisenkot pulled from his pocket remain not yet confirmed.",
+   "src": "timesofisrael.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "UNCONFIRMED DETAILS",
+    "big": "Contents Of Note | Remain Unclear",
+    "sub": "Eisenkot returned to governance issues",
+    "subAt": "governance",
+    "photo": "img-0.jpg",
+    "see": "Mar-a-Lago estate Palm Beach",
+    "credit": "File photo: tommietheturtle from Palm Beach, United States, CC BY 2.0"
+   }
+  },
+  {
+   "id": "06-outro",
+   "text": "How do leaders best manage public optics during high stakes debut visits? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How to manage public optics during visits?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: tommietheturtle from Palm Beach, United States, CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Mar-a-Lago_estate_gate_in_Palm_Beach,_Forida_(14606506904).jpg",
+   "title": "Mar-a-Lago estate gate in Palm Beach, Forida (14606506904).jpg",
+   "q": "Mar-a-Lago estate Palm Beach"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: יהב טרודלר (Yahav Trudler - Yahav Studio‬‏), CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Gadi_Eisenkot_2_(cropped2).jpg",
+   "title": "Gadi Eisenkot 2 (cropped2).jpg",
+   "q": "Gadi Eisenkot"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: The Trump White House, 2025, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:First_Lady_Melania_Trump_Hosts_a_Meeting_of_the_White_House_Task_Force_on_AI_Education.webm",
+   "title": "First Lady Melania Trump Hosts a Meeting of the White House Task Force on AI Education.webm",
+   "q": "White House meeting",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: The Trump White House, 2025, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:First_Lady_Melania_Trump_Hosts_a_Meeting_of_the_White_House_Task_Force_on_AI_Education.webm",
+   "title": "First Lady Melania Trump Hosts a Meeting of the White House Task Force on AI Education.webm",
+   "q": "White House meeting",
+   "seg": 1
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "FILE FOOTAGE: The Trump White House, 2025, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:First_Lady_Melania_Trump_Hosts_a_Meeting_of_the_White_House_Task_Force_on_AI_Education.webm",
+   "title": "First Lady Melania Trump Hosts a Meeting of the White House Task Force on AI Education.webm",
+   "q": "White House meeting",
+   "seg": 2
+  },
+  {
+   "file": "clip-3.mp4",
+   "credit": "FILE FOOTAGE: 48th Fighter Wing, 2025, Public domain (US government, DVIDS)",
+   "old": true,
+   "rel": true,
+   "page": "https://www.dvidshub.net/video/977262/potus-conducts-second-state-visit-uk",
+   "title": "POTUS conducts second state visit to U.K.",
+   "q": "US President Donald Trump",
+   "seg": 0
+  },
+  {
+   "file": "clip-4.mp4",
+   "credit": "FILE FOOTAGE: Ziv Sokolov, Take, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:VPOTUS,_U.S._Ambassador,_Israeli_Prime_Minister_Netanyahu_Hold_Meeting_in_Jerusalem.webm",
+   "title": "VPOTUS, U.S. Ambassador, Israeli Prime Minister Netanyahu Hold Meeting in Jerusalem.webm",
+   "q": "Israeli Prime Minister",
+   "seg": 0
+  },
+  {
+   "file": "clip-5.mp4",
+   "credit": "FILE FOOTAGE: Ziv Sokolov, Take, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:VPOTUS,_U.S._Ambassador,_Israeli_Prime_Minister_Netanyahu_Hold_Meeting_in_Jerusalem.webm",
+   "title": "VPOTUS, U.S. Ambassador, Israeli Prime Minister Netanyahu Hold Meeting in Jerusalem.webm",
+   "q": "Israeli Prime Minister",
+   "seg": 1
+  },
+  {
+   "file": "clip-6.mp4",
+   "credit": "FILE FOOTAGE: Ziv Sokolov, Take, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:VPOTUS,_U.S._Ambassador,_Israeli_Prime_Minister_Netanyahu_Hold_Meeting_in_Jerusalem.webm",
+   "title": "VPOTUS, U.S. Ambassador, Israeli Prime Minister Netanyahu Hold Meeting in Jerusalem.webm",
+   "q": "Israeli Prime Minister",
+   "seg": 2
+  }
+ ],
+ "speed": 1.03
+}
