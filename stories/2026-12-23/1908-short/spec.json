@@ -1,0 +1,158 @@
+{
+ "id": "1908-short",
+ "flavor": "care",
+ "format": "short",
+ "style": "editorial",
+ "tone": "tragedy",
+ "comp": "studio",
+ "voice": "ms:en-US-BrianNeural",
+ "date": "Dec 23, 2026",
+ "region": "Texas",
+ "title": "East Texas Tornado Destroys Homes and Leaves One Dead #shorts",
+ "story": "Tornado Rips Through East Texas, Killing One and Causing Injuries",
+ "sources": [
+  "wusa9.com: https://www.wusa9.com/article/news/nation-world/severe-weather-us-ahead-of-christmas/507-155893e6-bf6c-474e-bdf9-1fcaf78b08de",
+  "salisburymass.com: https://www.salisburymass.com/forums/"
+ ],
+ "image_queries": [
+  "Jasper County Texas",
+  "tornado damage aftermath"
+ ],
+ "footage_queries": [
+  "Texas tornado damage",
+  "Jasper County storm",
+  "Buna Texas damage",
+  "Evadale Texas storm",
+  "downed power lines",
+  "damaged homes Texas",
+  "emergency crews Texas",
+  "overturned trucks tornado",
+  "East Texas storm",
+  "rural Texas storm"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "Preliminary estimates indicate one hundred to one hundred fifty homes were damaged when a tornado ripped through East Texas on Tuesday night.",
+   "src": "wusa9.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "TEXAS TORNADO",
+    "big": "150 HOMES | DAMAGED",
+    "sub": "Tuesday night storm",
+    "subAt": "night",
+    "photo": "img-0.jpg",
+    "see": "Jasper County Texas",
+    "credit": "File photo: Larry D. Moore, CC BY 4.0"
+   }
+  },
+  {
+   "id": "01-photo",
+   "text": "Associated Press reports confirm at least one person was killed at a paper mill, with multiple others injured across the region.",
+   "src": "wusa9.com",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-0.mp4",
+    "caption": "Major structural damage",
+    "at": "killed",
+    "see": "tornado damage aftermath",
+    "credit": "FILE FOOTAGE: 502d Air Base Wing, 2023, Public domain (US government, DVIDS)"
+   }
+  },
+  {
+   "id": "02-headline",
+   "text": "Communities including Buna and Evadale suffered major impacts as the storm overturned trucks and railcars.",
+   "src": "salisburymass.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "BUNA AND EVADALE",
+    "big": "CARS AND | TRUCKS OVERTURNED",
+    "sub": "Severe storm impact",
+    "subAt": "storm",
+    "photo": "clip-1.mp4",
+    "see": "Buna Texas",
+    "credit": "FILE FOOTAGE: 118th Wing, Tennessee Air National Guard, 2020, Public domain (US government, DVIDS)"
+   }
+  },
+  {
+   "id": "03-quote",
+   "text": "Jasper County Judge Mark Allen says tons of trees are all over power lines and blocking several roads that are impassable right now.",
+   "src": "wusa9.com",
+   "vis": {
+    "type": "quote",
+    "quote": "Tons of trees are all over our power lines and blocking several roads",
+    "who": "Mark Allen, Jasper County Judge",
+    "at": "trees",
+    "see": "Jasper County Texas",
+    "bg": "clip-0.mp4",
+    "credit": "FILE FOOTAGE: 502d Air Base Wing, 2023, Public domain (US government, DVIDS)"
+   }
+  },
+  {
+   "id": "04-photo",
+   "text": "The Jasper County Sheriff’s Office states that another injured resident is in critical but stable condition as emergency crews go door to door.",
+   "src": "wusa9.com",
+   "vis": {
+    "type": "photo",
+    "photo": "img-1.jpg",
+    "caption": "Emergency crews respond",
+    "at": "condition",
+    "see": "Emergency service",
+    "credit": "File photo: Larry D. Moore, CC BY 4.0"
+   }
+  },
+  {
+   "id": "05-outro",
+   "text": "How do communities prepare for sudden severe weather in rural areas? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How do rural areas prepare for sudden severe weather?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Larry D. Moore, CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Jasper_County_Texas_Historical_Museum_2018.jpg",
+   "title": "Jasper County Texas Historical Museum 2018.jpg",
+   "q": "Jasper County Texas"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: Larry D. Moore, CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Jasper_County_Texas_Former_Jail_2018.jpg",
+   "title": "Jasper County Texas Former Jail 2018.jpg",
+   "q": "Jasper County Texas"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: 502d Air Base Wing, 2023, Public domain (US government, DVIDS)",
+   "old": true,
+   "rel": true,
+   "page": "https://www.dvidshub.net/video/901660/aftermath-tornado-jbsa-fort-sam-houston",
+   "title": "Aftermath of Tornado at JBSA Fort Sam Houston",
+   "q": "tornado damage aftermath",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: 118th Wing, Tennessee Air National Guard, 2020, Public domain (US government, DVIDS)",
+   "old": true,
+   "rel": true,
+   "page": "https://www.dvidshub.net/video/748082/b-roll-package-118th-isrg-helping-chattanooga-tornado-recovery",
+   "title": "B-Roll package of 118th ISRG helping Chattanooga tornado recovery",
+   "q": "tornado damage aftermath",
+   "seg": 0
+  }
+ ],
+ "ms_voice": "en-US-BrianNeural",
+ "ms_rate": "+12%",
+ "ms_pitch": "+5Hz",
+ "ms_volume": "+8%",
+ "ms_punch": "soft"
+}
