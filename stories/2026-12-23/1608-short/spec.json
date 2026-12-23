@@ -1,0 +1,150 @@
+{
+ "id": "1608-short",
+ "flavor": "care",
+ "format": "short",
+ "style": "journalism",
+ "tone": "tragedy",
+ "comp": "studio",
+ "voice": "af_heart",
+ "date": "Dec 23, 2026",
+ "region": "Serbia",
+ "title": "Deadly Serbia Explosion Caused By Russian Drones, Officials Say #shorts",
+ "story": "Deadly Serbia explosion caused by Russian drones, officials say",
+ "sources": [
+  "timesofisrael.com: https://www.timesofisrael.com/russian-ordered-drone-attack-likely-cause-of-deadly-serbia-factory-blast-nyt/",
+  "rferl.org: https://www.rferl.org/a/serbia-baric-explosion-russia-student-list/33926468.html",
+  "kyivindependent.com: https://kyivindependent.com/russia-suspected-of-directing-drones-at-serbian-defense-plant-ahead-of-deadly-blast-nyt-reports/",
+  "apnews.com: https://apnews.com/article/serbia-explosions-europe-defense-incidents-6e781ec22341cf89205b27059c907f9e",
+  "rtl.lu: https://today.rtl.lu/news/world/deadly-blast-puts-spotlight-on-problematic-serbia-russia-relations-488191260"
+ ],
+ "image_queries": [
+  "Prva Iskra Barič",
+  "Belgrade Serbia"
+ ],
+ "footage_queries": [
+  "Prva Iskra factory",
+  "Barič Serbia",
+  "Belgrade explosion",
+  "Serbia defense plant",
+  "Serbia emergency services",
+  "Prva Iskra plant",
+  "Serbia investigators",
+  "Belgrade suburb Barič",
+  "Serbia rescue operation",
+  "Prva Iskra ruins"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "A massive explosion at a Serbian explosives plant destroyed the facility and left 20 people dead.",
+   "src": "The New York Times",
+   "vis": {
+    "type": "headline",
+    "kicker": "DEADLY BLAST",
+    "big": "Explosion Destroys | Serbian Plant",
+    "sub": "20 people killed in Barič",
+    "subAt": "dead",
+    "photo": "img-0.jpg",
+    "see": "Prva Iskra Barič",
+    "credit": "File photo: Petar Milošević, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "01-headline",
+   "text": "The New York Times reported that preliminary intelligence from the U.S. and its allies indicates the blast was caused by armed drones launched on Russia's orders.",
+   "src": "The New York Times",
+   "vis": {
+    "type": "headline",
+    "kicker": "INTELLIGENCE",
+    "big": "Western Officials | Blame Drones",
+    "sub": "Linked to Russian GRU",
+    "subAt": "blast",
+    "photo": "img-0.jpg",
+    "see": "Barič Serbia",
+    "credit": "File photo: Petar Milošević, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "02-photo",
+   "text": "Radio Free Europe reported that it has been unable to independently verify the reports regarding the alleged use of drones.",
+   "src": "Radio Free Europe / Radio Liberty",
+   "vis": {
+    "type": "photo",
+    "photo": "img-0.jpg",
+    "see": "Belgrade Serbia",
+    "caption": "Investigation ongoing",
+    "at": "drones",
+    "credit": "File photo: Petar Milošević, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "03-number",
+   "text": "Over 1,700 people were treated for injuries and more than 6,000 residents were displaced or forced to evacuate.",
+   "src": "Wikipedia",
+   "vis": {
+    "type": "number",
+    "title": "Casualties and Evacuations",
+    "items": [
+     {
+      "value": "1,772",
+      "label": "injured",
+      "at": "injuries"
+     },
+     {
+      "value": "6,000",
+      "label": "displaced",
+      "at": "residents"
+     }
+    ]
+   }
+  },
+  {
+   "id": "04-quote",
+   "text": "Kremlin Spokesman Dmitry Peskov denied that Russia was to blame for the incident.",
+   "src": "The New York Times",
+   "vis": {
+    "type": "quote",
+    "quote": "Denied that Russia was to blame",
+    "who": "Dmitry Peskov, Kremlin Spokesman",
+    "at": "blame"
+   },
+   "say": "Kremlin Spokesman Dmeetree Peskov denied that Russia was to blame for the incident."
+  },
+  {
+   "id": "05-headline",
+   "text": "Serbia organized crime prosecutors and Eurojust experts are leading the ongoing formal investigation.",
+   "src": "The New York Times",
+   "vis": {
+    "type": "headline",
+    "kicker": "PROBE",
+    "big": "Prosecutors Lead | Formal Inquiry",
+    "sub": "Eurojust assists in Serbia",
+    "subAt": "investigation",
+    "photo": "img-0.jpg",
+    "see": "Belgrade Serbia",
+    "credit": "File photo: Petar Milošević, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "06-outro",
+   "text": "How can international investigators determine the true cause of this disaster? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How can investigators determine the cause?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Petar Milošević, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Church_of_Saint_Sava_(Belgrade,_Serbia).jpg",
+   "title": "Church of Saint Sava (Belgrade, Serbia).jpg",
+   "q": "Belgrade Serbia"
+  }
+ ],
+ "clips": [],
+ "speed": 1.03
+}
