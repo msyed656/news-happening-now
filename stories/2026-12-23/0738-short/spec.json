@@ -1,0 +1,120 @@
+{
+ "id": "0738-short",
+ "flavor": "news",
+ "format": "short",
+ "style": "editorial",
+ "tone": "tragedy",
+ "comp": "studio",
+ "voice": "ms:en-US-BrianNeural",
+ "date": "Dec 23, 2026",
+ "region": "Afghanistan",
+ "title": "Pakistani Airstrikes Kill 12 in Afghanistan, Taliban Government Says #shorts",
+ "story": "Pakistani airstrike in Afghanistan kills 12, Taliban government says",
+ "sources": [
+  "amu.tv: https://amu.tv/259380/",
+  "arabnews.pk: https://www.arabnews.pk/world/pakistan-says-it-struck-two-sites-in-eastern-afghanistan-3010836",
+  "ratopati.com: https://english.ratopati.com/story/91890/pakistan-airstrike-in-afghanistan-12-people-including-women-and-children-killed",
+  "indianexpress.com: https://indianexpress.com/article/world/pakistan-airstrike-afghanistan-many-killed-injured-taliban-11017661/",
+  "internazionale.it: https://www.internazionale.it/ultime-notizie-reuters/2026/12/23/pakistani-airstrike-in-afghanistan-kills-12-taliban-government-says",
+  "dailymirror.lk: https://www.dailymirror.lk/breaking-news/Pakistani-airstrike-in-Afghanistan-kills-12-Taliban-government-says/108-357957"
+ ],
+ "image_queries": [
+  "Paktika Province landscape",
+  "Durand Line border region"
+ ],
+ "footage_queries": [
+  "Afghanistan border region",
+  "Paktika province mountains",
+  "Barmal district Afghanistan",
+  "Pakistan Afghanistan border",
+  "Kabul government office",
+  "Afghanistan mountainous terrain",
+  "Pakistani military checkpoint",
+  "Afghanistan village homes",
+  "Khyber Pakhtunkhwa border",
+  "Islamabad government buildings"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "Overnight Pakistani airstrikes in eastern Afghanistan have killed twelve people, according to the Afghan Taliban government.",
+   "src": "amu.tv; arabnews.pk",
+   "vis": {
+    "type": "headline",
+    "kicker": "BORDER STRIKES",
+    "big": "Airstrikes Kill 12 | In Afghanistan",
+    "sub": "Taliban reports casualties",
+    "subAt": "Taliban",
+    "see": "Afghanistan border region"
+   },
+   "say": "Overnight Pahkistahnee airstrikes in eastern Afghanistan have killed twelve people, according to the Afghan Taliban government."
+  },
+  {
+   "id": "01-photo",
+   "text": "The Afghan Taliban government says three civilian homes were bombed in the Dangar Lagad area of Paktika province.",
+   "src": "ratopati.com; indianexpress.com",
+   "vis": {
+    "type": "photo",
+    "see": "Paktika Province landscape",
+    "caption": "Paktika province homes hit",
+    "at": "Paktika"
+   },
+   "say": "The Afghan Taliban government says three civilian homes were bombed in the dan-GAHR Lah-gahd area of Pak-tee-kuh province."
+  },
+  {
+   "id": "02-headline",
+   "text": "Pakistan's Information Minister stated that precision strikes hit two sites used by the Pakistani Taliban, with initial reports suggesting nineteen deaths.",
+   "src": "internazionale.it; dailymirror.lk",
+   "vis": {
+    "type": "headline",
+    "kicker": "PAKISTAN STATEMENT",
+    "big": "Precision Strikes | Target Militants",
+    "sub": "Different death toll reported",
+    "subAt": "death",
+    "see": "Islamabad government buildings"
+   },
+   "say": "Pahkistahn's Information Minister stated that precision strikes hit two sites used by the Pahkistahnee Taliban, with initial reports suggesting nineteen deaths."
+  },
+  {
+   "id": "03-quote",
+   "text": "Hamdullah Fitrat, deputy spokesperson for the Afghan Taliban, said the perpetrators will be held accountable for this cowardly act.",
+   "src": "amu.tv; arabnews.pk",
+   "vis": {
+    "type": "quote",
+    "quote": "The perpetrators will be held accountable for this cowardly act.",
+    "who": "Hamdullah Fitrat, Taliban Deputy Spokesperson",
+    "at": "perpetrators"
+   },
+   "say": "Hamdullah Fit-raht, deputy spokesperson for the Afghan Taliban, said the perpetrators will be held accountable for this cowardly act."
+  },
+  {
+   "id": "04-photo",
+   "text": "The exact final death toll remains disputed and unconfirmed, as cross-border hostility continues to escalate between both sides.",
+   "src": "ratopati.com; indianexpress.com",
+   "vis": {
+    "type": "photo",
+    "see": "Durand Line border region",
+    "caption": "Cross-border tensions escalate",
+    "at": "disputed"
+   }
+  },
+  {
+   "id": "05-outro",
+   "text": "How can Pakistan and Afghanistan resolve these deadly border clashes? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How can border clashes be resolved?",
+    "cta": "Follow for news every hour"
+   },
+   "say": "How can Pahkistahn and Afghanistan resolve these deadly border clashes? Tell us in the comments. Follow for news every hour."
+  }
+ ],
+ "photos": [],
+ "clips": [],
+ "ms_voice": "en-US-BrianNeural",
+ "ms_rate": "+12%",
+ "ms_pitch": "+5Hz",
+ "ms_volume": "+8%",
+ "ms_punch": "soft"
+}
