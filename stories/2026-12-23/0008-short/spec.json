@@ -1,0 +1,218 @@
+{
+ "id": "0008-short",
+ "flavor": "news",
+ "format": "short",
+ "style": "editorial",
+ "tone": "conflict",
+ "comp": "studio",
+ "voice": "af_heart",
+ "date": "Dec 23, 2026",
+ "region": "Florida",
+ "title": "Eisenkot Meets Trump 12 Days After Becoming Prime Minister #shorts",
+ "story": "Eisenkot to Meet Trump Just 12 Days After Becoming Israeli Prime Minister",
+ "sources": [
+  "cbsnews.com: https://www.cbsnews.com/news/gadi-eisenkot-president-trump-iran-regime-change-funding-first-meeting/",
+  "cnn.com: https://www.cnn.com/2026/12/21/middleeast/eisenkot-trump-meeting-intl",
+  "timesofisrael.com: https://www.timesofisrael.com/liveblog_entry/watch-eisenkot-set-to-arrive-at-trumps-mar-a-lago-resort-for-first-meeting-with-us-president/",
+  "israel.com: https://www.israel.com/news/eisenkot-meets-trump-at-mar-a-lago-12-days-after-taking-office",
+  "theguardian.com: https://www.theguardian.com/world/2026/dec/22/gadi-eisenkot-donald-trump-first-meeting"
+ ],
+ "image_queries": [
+  "Mar-a-Lago",
+  "Gadi Eisenkot"
+ ],
+ "footage_queries": [
+  "Mar-a-Lago resort Palm Beach",
+  "Donald Trump Florida estate",
+  "White House press briefing room",
+  "US Capitol building exterior",
+  "Tel Aviv city street",
+  "Jerusalem Old City",
+  "Gaza border fence",
+  "Iran nuclear facility",
+  "Palm Beach Florida aerial",
+  "US military aid trucks"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "Just 12 days after taking office, Israeli Prime Minister Gadi Eisenkot met U.S. President Donald Trump at Mar-a-Lago.",
+   "src": "timesofisrael.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "FIRST MEETING",
+    "big": "Eisenkot Meets|Trump In Florida",
+    "sub": "Just 12 days after taking office",
+    "subAt": "office",
+    "photo": "clip-0.mp4",
+    "see": "Mar-a-Lago",
+    "credit": "Footage: The White House, 2026, Public domain"
+   }
+  },
+  {
+   "id": "01-quote",
+   "text": "Trump told reporters at the entrance that Eisenkot looks like a nice man and is plenty tough too.",
+   "src": "cbsnews.com",
+   "vis": {
+    "type": "quote",
+    "quote": "He looks like a nice man to me. I hear he's plenty tough too.",
+    "who": "Donald Trump, U.S. President",
+    "at": "reporters",
+    "bg": "clip-0.mp4",
+    "credit": "Footage: The White House, 2026, Public domain"
+   }
+  },
+  {
+   "id": "02-number",
+   "text": "The leaders held a 30 minute private session before senior aides joined for broader talks.",
+   "src": "timesofisrael.com",
+   "vis": {
+    "type": "number",
+    "title": "Meeting Duration",
+    "items": [
+     {
+      "value": "30 Minutes",
+      "label": "Private session",
+      "at": "private"
+     }
+    ],
+    "bg": "clip-2.mp4",
+    "credit": "Footage: The White House, 2026, Public domain"
+   }
+  },
+  {
+   "id": "03-headline",
+   "text": "Reports say Eisenkot planned to ask Trump not to halt annual U.S. military aid and to extend assistance for five more years.",
+   "src": "cbsnews.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "MILITARY AID",
+    "big": "Eisenkot Seeks|Aid Extension",
+    "sub": "Asking for five more years",
+    "subAt": "aid",
+    "photo": "clip-1.mp4",
+    "see": "Gadi Eisenkot",
+    "credit": "Footage: The White House, 2026, Public domain"
+   }
+  },
+  {
+   "id": "04-headline",
+   "text": "Officials say they also discussed the ongoing war in Iran and the future of Gaza.",
+   "src": "cnn.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "REGIONAL CRISES",
+    "big": "Iran And Gaza|On The Agenda",
+    "sub": "Discussing regional security",
+    "subAt": "Iran",
+    "photo": "clip-2.mp4",
+    "see": "Donald Trump",
+    "credit": "Footage: The White House, 2026, Public domain"
+   }
+  },
+  {
+   "id": "05-headline",
+   "text": "Following his meetings in the U.S., N12 reported that Eisenkot was scheduled to meet Defense Secretary Pete Hegseth.",
+   "src": "timesofisrael.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "NEXT STEPS",
+    "big": "Meeting With|Pete Hegseth",
+    "sub": "Scheduled after Trump talks",
+    "subAt": "scheduled",
+    "photo": "img-0.jpg",
+    "see": "Pete Hegseth",
+    "credit": "File photo: U.S. Department of Defense, Public domain"
+   }
+  },
+  {
+   "id": "06-outro",
+   "text": "What does this high-stakes reset mean for future US-Israel relations? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "What does this reset change for US-Israel relations?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: U.S. Department of Defense, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Pete_Hegseth_Official_Portrait.jpg",
+   "title": "Pete Hegseth Official Portrait.jpg",
+   "q": "Pete Hegseth"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: Jud McCranie, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Mar-a-Lago,_Palm_Beach._FL,_US.jpg",
+   "title": "Mar-a-Lago, Palm Beach. FL, US.jpg",
+   "q": "Mar-a-Lago"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "Footage: The White House, 2026, Public domain",
+   "old": false,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:President_Trump_Gaggles_with_Press_at_a_Halloween_Party_at_Mar-a-Lago,_Oct._31,_2026.webm",
+   "title": "President Trump Gaggles with Press at a Halloween Party at Mar-a-Lago, Oct. 31, 2026.webm",
+   "q": "Mar-a-Lago",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "Footage: The White House, 2026, Public domain",
+   "old": false,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:President_Trump_Gaggles_with_Press_at_a_Halloween_Party_at_Mar-a-Lago,_Oct._31,_2026.webm",
+   "title": "President Trump Gaggles with Press at a Halloween Party at Mar-a-Lago, Oct. 31, 2026.webm",
+   "q": "Mar-a-Lago",
+   "seg": 1
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "Footage: The White House, 2026, Public domain",
+   "old": false,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:President_Trump_Gaggles_with_Press_at_a_Halloween_Party_at_Mar-a-Lago,_Oct._31,_2026.webm",
+   "title": "President Trump Gaggles with Press at a Halloween Party at Mar-a-Lago, Oct. 31, 2026.webm",
+   "q": "Mar-a-Lago",
+   "seg": 2
+  },
+  {
+   "file": "clip-3.mp4",
+   "credit": "FILE FOOTAGE: The White House, 2026, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Sec._War_Pete_Hegseth_on_AMERICAN_GREATNESS.webm",
+   "title": "Sec. War Pete Hegseth on AMERICAN GREATNESS.webm",
+   "q": "Pete Hegseth",
+   "seg": 0
+  },
+  {
+   "file": "clip-4.mp4",
+   "credit": "FILE FOOTAGE: The White House, 2026, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Sec._War_Pete_Hegseth_on_AMERICAN_GREATNESS.webm",
+   "title": "Sec. War Pete Hegseth on AMERICAN GREATNESS.webm",
+   "q": "Pete Hegseth",
+   "seg": 1
+  },
+  {
+   "file": "clip-5.mp4",
+   "credit": "FILE FOOTAGE: Margo Martin, 2025, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:President_@realDonaldTrump_and_@elonmusk_stop_by_an_event_at_Mar-a-Lago.webm",
+   "title": "President @realDonaldTrump and @elonmusk stop by an event at Mar-a-Lago.webm",
+   "q": "Mar-a-Lago",
+   "seg": 0
+  }
+ ],
+ "speed": 1.03
+}
