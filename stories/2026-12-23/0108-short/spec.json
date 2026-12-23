@@ -1,0 +1,238 @@
+{
+ "id": "0108-short",
+ "flavor": "care",
+ "format": "short",
+ "style": "journalism",
+ "tone": "conflict",
+ "comp": "studio",
+ "voice": "ms:en-US-BrianNeural",
+ "date": "Dec 23, 2026",
+ "region": "Washington",
+ "title": "Trump Downplays Immediate Cuba Operation Plan #shorts",
+ "story": "Trump downplays immediate Cuba operation",
+ "sources": [
+  "newsquawk.com: https://www.newsquawk.com/headlines/us-president-trump-downplays-an-immediate-cuba-operation-and-says-diplomatic-efforts-with-cuba-are-ongoing-while-he-has-to-see-if-cuba-is-making-weapons-according-to-politico",
+  "arabnews.com: https://www.arabnews.com/world/trump-downplays-reports-of-cuba-attack-planning-as-havana-bolsters-defenses-3016287"
+ ],
+ "image_queries": [
+  "Donald Trump",
+  "Guantanamo Bay Naval Base"
+ ],
+ "footage_queries": [
+  "White House Washington DC",
+  "Guantanamo Bay naval base",
+  "US military Caribbean",
+  "Pentagon building Washington",
+  "Havana Cuba street",
+  "US Navy ship Caribbean",
+  "Guantanamo Bay fence",
+  "White House briefing room",
+  "US flag Washington",
+  "Caribbean sea aerial"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "President Trump is downplaying any immediate military operation against Cuba right now.",
+   "src": "newsquawk.com; arabnews.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "CUBA OPERATION",
+    "big": "Trump Downplays | Military Action",
+    "sub": "Diplomatic efforts are ongoing",
+    "subAt": "Diplomatic",
+    "photo": "img-1.jpg",
+    "see": "Donald Trump",
+    "credit": "File photo: Shealeah Craighead, Public domain"
+   }
+  },
+  {
+   "id": "01-photo",
+   "text": "Reports detail accelerated Pentagon planning and troop reinforcements near Guantanamo Bay.",
+   "src": "newsquawk.com",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-0.mp4",
+    "caption": "Guantanamo Bay reinforcements",
+    "sees": "Guantanamo Bay Naval Base",
+    "at": "Guantanamo",
+    "credit": "FILE FOOTAGE: The White House, 2025, Public domain"
+   },
+   "say": "Reports detail accelerated Pentagahn planning and troop reinforcements near Guantanamo Bay."
+  },
+  {
+   "id": "02-headline",
+   "text": "The administration is evaluating whether Cuba is manufacturing weapons on the island.",
+   "src": "arabnews.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "WEAPONS REVIEW",
+    "big": "Evaluating Weapons | On The Island",
+    "sub": "Intelligence is being weighed",
+    "subAt": "Intelligence",
+    "photo": "clip-2.mp4",
+    "see": "Havana skyline",
+    "credit": "FILE FOOTAGE: The White House, 2025, Public domain"
+   }
+  },
+  {
+   "id": "03-quote",
+   "text": "President Trump stated that the U.S. would probably do something if weapons production is confirmed.",
+   "src": "newsquawk.com",
+   "vis": {
+    "type": "quote",
+    "quote": "probably do something",
+    "who": "Donald Trump, U.S. President",
+    "at": "something",
+    "bg": "clip-3.mp4",
+    "credit": "FILE FOOTAGE: Navy Public Affairs Support Element East, Detachment Southea, 2020, Public domain (US government, DVIDS)"
+   }
+  },
+  {
+   "id": "04-versus",
+   "text": "Officials confirm that diplomatic talks are active and there is no necessity for force right now.",
+   "src": "newsquawk.com; arabnews.com",
+   "vis": {
+    "type": "versus",
+    "left": {
+     "label": "Diplomacy",
+     "value": "Talks are ongoing",
+     "at": "diplomatic"
+    },
+    "right": {
+     "label": "Force",
+     "value": "Not necessary right now",
+     "at": "necessity"
+    },
+    "bg": "clip-4.mp4",
+    "credit": "FILE FOOTAGE: 24th Marine Expeditionary Unit, 2026, Public domain (US government, DVIDS)"
+   }
+  },
+  {
+   "id": "05-photo",
+   "text": "It remains unconfirmed whether Cuba is actually producing threatening weapons or if this is pressure.",
+   "src": "arabnews.com",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-1.mp4",
+    "caption": "Unconfirmed weapons production reports",
+    "sees": "White House Washington DC",
+    "at": "unconfirmed",
+    "credit": "FILE FOOTAGE: The White House, 2025, Public domain"
+   }
+  },
+  {
+   "id": "06-outro",
+   "text": "Will military planning lead to kinetic actions? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "Will military planning lead to kinetic actions?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Flickr User: Kuhnmi, CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Skyline_of_Vedado_Neighborhood_in_Havana,_Cuba.jpg",
+   "title": "Skyline of Vedado Neighborhood in Havana, Cuba.jpg",
+   "q": "Havana skyline"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: Shealeah Craighead, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Donald_Trump_official_portrait.jpg",
+   "title": "Donald Trump official portrait.jpg",
+   "q": "Donald Trump"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: The White House, 2025, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Donald_Trump_signs_executive_orders_on_January_30,_2025.webm",
+   "title": "Donald Trump signs executive orders on January 30, 2025.webm",
+   "q": "Donald Trump",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: The White House, 2025, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Donald_Trump_signs_executive_orders_on_January_30,_2025.webm",
+   "title": "Donald Trump signs executive orders on January 30, 2025.webm",
+   "q": "Donald Trump",
+   "seg": 1
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "FILE FOOTAGE: The White House, 2025, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Donald_Trump_signs_executive_orders_on_January_30,_2025.webm",
+   "title": "Donald Trump signs executive orders on January 30, 2025.webm",
+   "q": "Donald Trump",
+   "seg": 2
+  },
+  {
+   "file": "clip-3.mp4",
+   "credit": "FILE FOOTAGE: Navy Public Affairs Support Element East, Detachment Southea, 2020, Public domain (US government, DVIDS)",
+   "old": true,
+   "rel": true,
+   "page": "https://www.dvidshub.net/video/752459/200513-n-rl695-1001",
+   "title": "200513-N-RL695-1001",
+   "q": "US Navy ship Caribbean",
+   "seg": 0
+  },
+  {
+   "file": "clip-4.mp4",
+   "credit": "FILE FOOTAGE: 24th Marine Expeditionary Unit, 2026, Public domain (US government, DVIDS)",
+   "old": true,
+   "rel": true,
+   "page": "https://www.dvidshub.net/video/1011512/lcf-24-aerial-gun-range",
+   "title": "LCF-24: Aerial Gun Range",
+   "q": "Caribbean sea aerial",
+   "seg": 0
+  },
+  {
+   "file": "clip-5.mp4",
+   "credit": "FILE FOOTAGE: Trump White House Archived, Take, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:President_Donald_J._Trump_Departure_Ceremony.webm",
+   "title": "President Donald J. Trump Departure Ceremony.webm",
+   "q": "Donald Trump",
+   "seg": 0
+  },
+  {
+   "file": "clip-6.mp4",
+   "credit": "FILE FOOTAGE: Trump White House Archived, Take, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:President_Donald_J._Trump_Departure_Ceremony.webm",
+   "title": "President Donald J. Trump Departure Ceremony.webm",
+   "q": "Donald Trump",
+   "seg": 1
+  },
+  {
+   "file": "clip-7.mp4",
+   "credit": "FILE FOOTAGE: Trump White House Archived, Take, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:President_Donald_J._Trump_Departure_Ceremony.webm",
+   "title": "President Donald J. Trump Departure Ceremony.webm",
+   "q": "Donald Trump",
+   "seg": 2
+  }
+ ],
+ "ms_voice": "en-US-BrianNeural",
+ "ms_rate": "+12%",
+ "ms_pitch": "+5Hz",
+ "ms_volume": "+8%",
+ "ms_punch": "soft"
+}
