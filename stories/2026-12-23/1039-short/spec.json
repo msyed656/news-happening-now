@@ -1,0 +1,164 @@
+{
+ "id": "1039-short",
+ "flavor": "news",
+ "format": "short",
+ "style": "editorial",
+ "tone": "tragedy",
+ "comp": "studio",
+ "voice": "af_heart",
+ "date": "Dec 23, 2026",
+ "region": "Afghanistan",
+ "title": "Pakistan Launches Airstrikes in Afghanistan as Casualties Reported #shorts",
+ "story": "Pakistan launches deadly air raids on Afghanistan",
+ "sources": [
+  "ksat.com: https://www.ksat.com/news/world/2026/12/23/afghan-officials-say-new-pakistani-airstrikes-have-killed-12-people-mostly-women-and-children/",
+  "hirunews.lk: https://hirunews.lk/goldfmnews/509072/pakistan-launches-deadly-air-raids-on-afghanistan",
+  "mlq.ai: https://mlq.ai/news/pakistani-air-strikes-in-afghanistans-paktika-kill-12-taliban-says/",
+  "thehindu.com: https://www.thehindu.com/news/international/new-pakistani-airstrikes-in-afghanistan-many-killed-scores-injured/article71847749.ece",
+  "asianews.it: https://www.asianews.it/en/news/press-review/pakistan-launches-fresh-air-strikes-on-afghanistan-12-dead"
+ ],
+ "image_queries": [
+  "Paktika Province mountains",
+  "Pakistani military"
+ ],
+ "footage_queries": [
+  "Afghanistan mountains",
+  "Paktika province landscape",
+  "Pakistani flag",
+  "Taliban fighters",
+  "Afghanistan border",
+  "Pakistani military",
+  "Barmal district",
+  "Khyber Pakhtunkhwa",
+  "Islamabad city",
+  "Kabul cityscape"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "Pakistani military airstrikes hit eastern Afghanistan early Wednesday morning, leaving competing death tolls.",
+   "src": "ksat.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "DEADLY RAIDS",
+    "big": "Pakistan Strikes | Afghanistan",
+    "sub": "Overnight airstrikes in Paktika",
+    "subAt": "early",
+    "photo": "img-0.jpg",
+    "see": "Paktika Province",
+    "credit": "File photo: Spc. George Hunt, Public domain"
+   }
+  },
+  {
+   "id": "01-x",
+   "text": "Afghan officials report the strikes hit civilian homes in Paktika province, killing 12 people, mostly women and children.",
+   "src": "thehindu.com",
+   "vis": {
+    "number": "Casualty Report",
+    "items": [
+     {
+      "value": "12",
+      "label": "deaths reported by Afghan officials",
+      "at": "12"
+     },
+     {
+      "value": "20",
+      "label": "injuries reported"
+     }
+    ],
+    "bg": "clip-1.mp4",
+    "credit": "FILE FOOTAGE: U.S. Department of State, 2014, Public domain (US government, DVIDS)"
+   },
+   "say": "Afghan officials report the strikes hit civilian homes in Pak-tee-kuh province, killing 12 people, mostly women and children."
+  },
+  {
+   "id": "02-quote",
+   "text": "Afghan Deputy Spokesperson Hamdullah Fitrat stated on X that \"This heinous and inhumane crime killed 12 people, most of them women and children.\"",
+   "src": "hirunews.lk",
+   "vis": {
+    "type": "quote",
+    "quote": "This heinous and inhumane crime killed 12 people, most of them women and children,",
+    "who": "Hamdullah Fitrat, Afghan Deputy Spokesperson",
+    "at": "heinous",
+    "bg": "clip-0.mp4",
+    "credit": "FILE FOOTAGE: Nellis Air Force Base, 2010, Public domain (US government, DVIDS)"
+   },
+   "say": "Afghan Deputy Spokesperson Hahm-doo-lah Fit-raht stated on X that \"This heinous and inhumane crime killed 12 people, most of them women and children.\""
+  },
+  {
+   "id": "03-headline",
+   "text": "Meanwhile, Pakistan's Information Minister Attaullah Tarar stated that the strikes were precise and focused exclusively on militant hideouts.",
+   "src": "mlq.ai",
+   "vis": {
+    "type": "headline",
+    "kicker": "PAKISTANI RESPONSE",
+    "big": "Targeted Strikes | On Hideouts",
+    "sub": "Zero collateral damage intended",
+    "subAt": "precise",
+    "photo": "clip-0.mp4",
+    "see": "Attaullah Tarar",
+    "credit": "FILE FOOTAGE: Nellis Air Force Base, 2010, Public domain (US government, DVIDS)"
+   },
+   "say": "Meanwhile, Pakistan's Information Minister Ah-tuh-oo-lah Tuh-rahr stated that the strikes were precise and focused exclusively on militant hideouts."
+  },
+  {
+   "id": "04-x",
+   "text": "Pakistan reported that 19 fighters were killed to address cross-border terrorism threats from Afghan soil.",
+   "src": "asianews.it",
+   "vis": {
+    "number": "Militant Casualties",
+    "items": [
+     {
+      "value": "19",
+      "label": "fighters killed per Pakistan",
+      "at": "19"
+     }
+    ],
+    "bg": "clip-1.mp4",
+    "credit": "FILE FOOTAGE: U.S. Department of State, 2014, Public domain (US government, DVIDS)"
+   }
+  },
+  {
+   "id": "05-outro",
+   "text": "How can neighboring countries stop cross-border tensions without civilian casualties? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How can neighbors stop border tensions?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Spc. George Hunt, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:The_Afghan_national_flag_overlooks_a_valley_from_an_observation_post_at_Paktika_province_-_110904-A-AR883-007.jpg",
+   "title": "The Afghan national flag overlooks a valley from an observation post at Paktika province - 110904-A-AR883-007.jpg",
+   "q": "Paktika Province"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: Nellis Air Force Base, 2010, Public domain (US government, DVIDS)",
+   "old": true,
+   "rel": true,
+   "page": "https://www.dvidshub.net/video/146713/pakistani-red-flag-footage-july-2010",
+   "title": "Pakistani Red Flag Footage July 2010",
+   "q": "Pakistani flag",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: U.S. Department of State, 2014, Public domain (US government, DVIDS)",
+   "old": true,
+   "rel": true,
+   "page": "https://www.dvidshub.net/video/336666/special-representative-afghanistan-and-pakistan-dobbins-emphasizes-importance-cooperation-secure-border-against-taliban-extremists",
+   "title": "Special Representative for Afghanistan and Pakistan Dobbins Emphasizes on Importance of Cooperation to Secure Border against Taliban Extremists",
+   "q": "Afghanistan border",
+   "seg": 0
+  }
+ ],
+ "speed": 1.03
+}
