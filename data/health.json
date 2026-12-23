@@ -1,12 +1,6 @@
 {
  "checks": [
   {
-   "at": "2026-12-18T07:37:12.131Z",
-   "ok": true,
-   "problems": [],
-   "actions": []
-  },
-  {
    "at": "2026-12-18T07:42:26.975Z",
    "ok": true,
    "problems": [],
@@ -5846,7 +5840,20 @@
    "ok": true,
    "problems": [],
    "actions": []
+  },
+  {
+   "at": "2026-12-23T19:22:36.196Z",
+   "ok": false,
+   "problems": [
+    {
+     "what": "Hourly Short is late",
+     "detail": "last one uploaded 2.1 h ago: https://youtube.com/shorts/jh-fPjs4LNM"
+    }
+   ],
+   "actions": [
+    "restarted the hourly Short chain"
+   ]
   }
  ],
- "status": "healthy"
+ "status": "Hourly Short is late"
 }
