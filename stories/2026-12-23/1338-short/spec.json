@@ -1,0 +1,149 @@
+{
+ "id": "1338-short",
+ "flavor": "news",
+ "format": "short",
+ "style": "journalism",
+ "tone": "conflict",
+ "comp": "studio",
+ "voice": "af_heart",
+ "date": "Dec 23, 2026",
+ "region": "Washington D.C.",
+ "title": "Legal Groups Demand Eric Trump Red Cross HQ Sale Messages #shorts",
+ "story": "Legal Groups Demand Eric Trump’s Messages Over Controversial Red Cross Headquarters Sale",
+ "sources": [
+  "forbes.com: https://www.forbes.com/sites/siladityaray/2026/12/23/legal-groups-demand-eric-trumps-messages-over-controversial-red-cross-headquarters-sale/",
+  "alexandriabrief.com: https://www.alexandriabrief.com/beyer-says-only-congress-can-authorize-the-red-cross-headquarters-sale/",
+  "gpb.org: https://www.gpb.org/news/2026/12/22/watchdogs-democrats-slam-trumps-plan-sell-red-cross-dc-hq-his-foundation",
+  "rawstory.com: https://www.rawstory.com/trump-red-cross-2678819025/"
+ ],
+ "image_queries": [
+  "American Red Cross National Headquarters",
+  "Eric Trump"
+ ],
+ "footage_queries": [
+  "American Red Cross headquarters Washington D.C.",
+  "White House Washington D.C.",
+  "General Services Administration building Washington D.C.",
+  "Eric Trump",
+  "Donald Trump"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "Two legal groups filed an emergency FOIA request targeting communications involving Eric Trump and federal officials over the sale of the American Red Cross headquarters.",
+   "src": "forbes.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "RED CROSS HQ",
+    "big": "FOIA Request | Filed Over Sale",
+    "sub": "Legal groups target communications",
+    "subAt": "groups",
+    "photo": "img-1.jpg",
+    "see": "American Red Cross National Headquarters",
+    "credit": "File photo: Euthman, CC BY 4.0"
+   }
+  },
+  {
+   "id": "01-number",
+   "text": "The GSA entered into an agreement to sell the Washington D.C. property to the Donald J. Trump Presidential Library Foundation for $25 million.",
+   "src": "forbes.com; alexandriabrief.com",
+   "vis": {
+    "type": "number",
+    "title": "Deal Details",
+    "items": [
+     {
+      "value": "$25 million",
+      "label": "purchase price",
+      "at": "million"
+     }
+    ]
+   }
+  },
+  {
+   "id": "02-quote",
+   "text": "Democracy Defenders Fund and Washington Litigation Group stated: \"We strongly condemn Trump's corrupt attempt to seize this historic property for his own vanity.\"",
+   "src": "Forbes",
+   "vis": {
+    "type": "quote",
+    "quote": "We strongly condemn Trump's corrupt attempt to seize this historic property for his own vanity.",
+    "who": "Norm Eisen and Kyle Freeny"
+   }
+  },
+  {
+   "id": "03-photo",
+   "text": "A GSA spokesperson defended the agreement, stating the unsolicited offer turns a revenue free property into funds for the American people.",
+   "src": "gpb.org",
+   "vis": {
+    "type": "photo",
+    "photo": "img-0.jpg",
+    "caption": "GSA defended the agreement",
+    "see": "General Services Administration building Washington D.C.",
+    "at": "agreement",
+    "credit": "File photo: APK, CC BY 4.0"
+   }
+  },
+  {
+   "id": "04-photo",
+   "text": "The American Red Cross stated they were not consulted or informed prior to the agreement about how the sale would impact their mission.",
+   "src": "gpb.org",
+   "vis": {
+    "type": "photo",
+    "photo": "img-2.jpg",
+    "caption": "Red Cross not consulted",
+    "see": "American Red Cross National Headquarters",
+    "at": "consulted",
+    "credit": "File photo: Gage Skidmore, CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "05-headline",
+   "text": "Representative Don Beyer stated he is reviewing legal and legislative options to stop the sale, noting Congress granted permanent use of the property.",
+   "src": "alexandriabrief.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "CONGRESSIONAL REVIEW",
+    "big": "Lawmaker Reviews | Options To Stop",
+    "sub": "Permanent use granted",
+    "subAt": "reviewing",
+    "photo": "img-0.jpg",
+    "see": "US House of Representatives chamber",
+    "credit": "File photo: APK, CC BY 4.0"
+   }
+  },
+  {
+   "id": "06-outro",
+   "text": "How should Congress handle federal property transfers to presidential foundations? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How should Congress handle federal property transfers?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: APK, CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:United_States_General_Services_Administration_Building_-_Washington,_D.C.jpg",
+   "title": "United States General Services Administration Building - Washington, D.C.jpg",
+   "q": "General Services Administration building Washington D.C."
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: Euthman, CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:American_Red_Cross_national_headquarters_1984.jpg",
+   "title": "American Red Cross national headquarters 1984.jpg",
+   "q": "American Red Cross National Headquarters"
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: Gage Skidmore, CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Eric_Trump_by_Gage_Skidmore.jpg",
+   "title": "Eric Trump by Gage Skidmore.jpg",
+   "q": "Eric Trump"
+  }
+ ],
+ "clips": [],
+ "speed": 1.03
+}
