@@ -1,0 +1,148 @@
+{
+ "id": "0538-short",
+ "flavor": "care",
+ "format": "short",
+ "style": "journalism",
+ "tone": "tragedy",
+ "comp": "studio",
+ "voice": "af_heart",
+ "date": "Dec 23, 2026",
+ "region": "Serbia",
+ "title": "Deadly Serbian Factory Blast Sparks Sabotage Fears #shorts",
+ "story": "Deadly blast at Serbian explosives factory raises fears of Russian sabotage",
+ "sources": [
+  "atlanticcouncil.org: https://www.atlanticcouncil.org/dispatches/experts-react-why-officials-arent-ruling-out-sabotage-after-serbias-explosion/",
+  "rferl.org: https://www.rferl.org/a/serbia-explosives-russia-involvement-gru-intelligence/33924187.html",
+  "theguardian.com: https://www.theguardian.com/world/2026/dec/21/eu-experts-serbia-investigate-explosives-factory-blasts"
+ ],
+ "image_queries": [
+  "Baric Serbia",
+  "Belgrade Serbia"
+ ],
+ "footage_queries": [
+  "Serbia explosives factory",
+  "Baric Serbia",
+  "Obrenovac municipality",
+  "Prva Iskra plant",
+  "Serbian defense industry",
+  "Belgrade factory smoke",
+  "European Union flags",
+  "Russian Foreign Ministry",
+  "US intelligence agency",
+  "Eurojust prosecutors"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "A massive early morning explosion destroyed the state-owned Prva Iskra explosives plant in Serbia, killing up to 20 people.",
+   "src": "theguardian.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "DEADLY BLAST",
+    "big": "Plant Destroyed | Up To 20 Dead",
+    "sub": "Explosions hit Serbian factory",
+    "subAt": "explosion",
+    "photo": "img-0.jpg",
+    "see": "Prva Iskra Baric",
+    "credit": "File photo: Matija, CC BY 2.5"
+   },
+   "say": "A massive early morning explosion destroyed the state-owned Purva Iskra explosives plant in Serbia, killing up to 20 people."
+  },
+  {
+   "id": "01-number",
+   "text": "Reports say over 1,700 people were treated for injuries and thousands were displaced from their homes in Barič.",
+   "src": "rferl.org",
+   "vis": {
+    "type": "number",
+    "title": "Casualties & Displaced",
+    "items": [
+     {
+      "value": "1,700",
+      "label": "people treated for injuries",
+      "at": "1,700"
+     },
+     {
+      "value": "6,000",
+      "label": "residents of Barič village",
+      "at": "thousands"
+     }
+    ]
+   }
+  },
+  {
+   "id": "02-headline",
+   "text": "U.S. and allied intelligence officials reportedly suspect that Russia's military intelligence agency, the GRU, was behind the blasts.",
+   "src": "atlanticcouncil.org",
+   "vis": {
+    "type": "headline",
+    "kicker": "INTELLIGENCE",
+    "big": "Sabotage Suspected | GRU Link Examined",
+    "sub": "Officials suspect foreign actors",
+    "subAt": "suspect",
+    "photo": "img-0.jpg",
+    "see": "Russian military intelligence",
+    "credit": "File photo: Matija, CC BY 2.5"
+   }
+  },
+  {
+   "id": "03-quote",
+   "text": "Russian Foreign Ministry spokeswoman Maria Zakharova stated that they are outraged by malicious insinuations seeking to suggest a Russian connection.",
+   "src": "rferl.org",
+   "vis": {
+    "type": "quote",
+    "quote": "We are outraged by the malicious insinuations seeking to suggest a Russian connection",
+    "who": "Maria Zakharova, Spokeswoman",
+    "at": "Zakharova"
+   }
+  },
+  {
+   "id": "04-photo",
+   "text": "Serbian authorities have not yet established an official cause, but stated they were not ruling out sabotage.",
+   "src": "theguardian.com",
+   "vis": {
+    "type": "photo",
+    "photo": "img-0.jpg",
+    "caption": "Serbian authorities investigate cause",
+    "at": "authorities",
+    "see": "Government of Serbia",
+    "credit": "File photo: Matija, CC BY 2.5"
+   }
+  },
+  {
+   "id": "05-headline",
+   "text": "European investigators from the agency Eurojust arrived in Serbia to join organized crime prosecutors on-site.",
+   "src": "atlanticcouncil.org",
+   "vis": {
+    "type": "headline",
+    "kicker": "INVESTIGATION",
+    "big": "EU Prosecutors | Arrive In Serbia",
+    "sub": "Eurojust assists local authorities",
+    "subAt": "Eurojust",
+    "photo": "img-0.jpg",
+    "see": "Eurojust headquarters",
+    "credit": "File photo: Matija, CC BY 2.5"
+   }
+  },
+  {
+   "id": "06-outro",
+   "text": "How can European investigators ensure transparency in high-stakes sabotage probes? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How can investigators ensure transparency in sabotage probes?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Matija, CC BY 2.5",
+   "page": "https://commons.wikimedia.org/wiki/File:Serbian_Government_building.jpg",
+   "title": "Serbian Government building.jpg",
+   "q": "Government of Serbia"
+  }
+ ],
+ "clips": [],
+ "speed": 1.03
+}
