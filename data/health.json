@@ -1,19 +1,6 @@
 {
  "checks": [
   {
-   "at": "2026-12-17T20:43:47.713Z",
-   "ok": false,
-   "problems": [
-    {
-     "what": "Run 50122010787 failed",
-     "detail": "Azure voice failed: check AZURE_SPEECH_KEY / region, or the free monthly limit.",
-     "fix": "human",
-     "log": "make\tUNKNOWN STEP\t2026-12-17T18:42:51.1192682Z Error: pronunciation still wrong for: Berlin (add a respelling to kit/qa/news-terms.tsv); not uploaded\nmake\tUNKNOWN STEP\t2026-12-17T18:42:51.1249563Z UPLOAD FAILED: \nmake\tUNKNOWN STEP\t2026-12-17T18:42:51.1590950Z ##[error]Process completed with exit code 1.\nmake\tUNKNOWN STEP\t2026-12-17T18:42:51.8905402Z (node:4904) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.\nmake\tUNKNOWN STEP\t2026-12-17T18:42:53.5128073Z ^[[36;1mgit commit -qm \"story: $(cat .last-story 2>/dev/null || echo failed run)\"^[[0m\nmake\tUNKNOWN STEP\t2026-12-17T18:42:53.5128448Z ^[[36;1m# several runs can finish together: retry, and on a clash keep this run's records (never fails the run)^[[0m"
-    }
-   ],
-   "actions": []
-  },
-  {
    "at": "2026-12-17T20:54:02.553Z",
    "ok": false,
    "problems": [
@@ -5849,6 +5836,19 @@
     {
      "what": "Hourly Short is late",
      "detail": "last one uploaded 1.6 h ago: https://youtube.com/shorts/kVSeX6ZUPv8"
+    }
+   ],
+   "actions": [
+    "restarted the hourly Short chain"
+   ]
+  },
+  {
+   "at": "2026-12-23T07:57:40.879Z",
+   "ok": false,
+   "problems": [
+    {
+     "what": "Hourly Short is late",
+     "detail": "last one uploaded 1.7 h ago: https://youtube.com/shorts/kVSeX6ZUPv8"
     }
    ],
    "actions": [
