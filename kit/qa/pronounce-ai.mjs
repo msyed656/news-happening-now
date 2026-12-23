@@ -4,7 +4,7 @@
 // wrong for American English and gives the correct IPA + a respelling. A respelling is kept only if the voice then
 // reads it closer to the correct IPA. Screen captions keep `text`; the voice reads `say`.
 // usage: node kit/qa/pronounce-ai.mjs <storyDir>   env GEMINI_API_KEY (skips quietly without it)
-import fs from 'node:fs'; import path from 'node:path'; import { phonemize } from 'phonemizer';
+import fs from 'node:fs'; import path from 'node:path'; import { phonemize } from 'phonemizer'; import '../ai-fallback.mjs';
 const D = process.argv[2]; const P = path.join(D, 'spec.json'); const spec = JSON.parse(fs.readFileSync(P, 'utf8'));
 const KEY = process.env.GEMINI_API_KEY; if (!KEY) { console.log('pronounce-ai: no GEMINI_API_KEY, skipped'); process.exit(0); }
 const read = async (w) => { const t = (await phonemize(`the ${w} said it`, 'en-us')).join(' ').trim().split(/\s+/); return t.slice(1, -2).join(' '); };

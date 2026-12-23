@@ -1,7 +1,7 @@
 // Story desk: finds what is trending in WORLD news right now, reads real articles about it (kit/research.mjs, free), and writes
 // spec.json + package.json for one video. Facts come only from the sources found; 2+ independent outlets or no video.
 // usage: node kit/write.mjs <short|long> <outDir>   env: GEMINI_API_KEY [GEMINI_MODEL]   state: data/state.json
-import fs from 'node:fs'; import path from 'node:path'; import { findArticles } from './research.mjs';
+import fs from 'node:fs'; import path from 'node:path'; import './ai-fallback.mjs'; import { findArticles } from './research.mjs';
 const [kind = 'short', OUT] = process.argv.slice(2);
 // optional TOPIC (regex), e.g. TOPIC='Gaza|West Bank|Palestin': only stories about it, from its own Google News search
 // FLAVOR (16 Dec, operator): every 30 min the Shorts cycle care -> news -> mystery (long-forms the same, every 80 min):
