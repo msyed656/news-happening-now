@@ -1,0 +1,154 @@
+{
+ "id": "0838-short",
+ "flavor": "care",
+ "format": "short",
+ "style": "journalism",
+ "tone": "tragedy",
+ "comp": "studio",
+ "voice": "ms:en-US-BrianNeural",
+ "date": "Dec 23, 2026",
+ "region": "Paktika province",
+ "title": "Pakistan Airstrikes Kill 12 Civilians In Afghanistan #shorts",
+ "story": "Afghan officials say new Pakistani airstrikes killed 12 civilians; Pakistan says 19 militants killed",
+ "sources": [
+  "apnews.com: https://apnews.com/article/afghanistan-pakistan-kabul-airstrikes-dd9fcdd4d49f620ac556dcf2e74ca467",
+  "clashreport.com: https://clashreport.com/world/articles/taliban-says-pakistani-strikes-kill-12-civilians-islamabad-claims-19-militants-5xpwdfzp9s3",
+  "jpost.com: https://www.jpost.com/middle-east/article-919092",
+  "thekabultribune.com: https://thekabultribune.com/en/0012348",
+  "wsls.com: https://www.wsls.com/news/world/2026/12/23/afghan-officials-say-new-pakistani-airstrikes-have-killed-12-people-mostly-women-and-children/",
+  "arabnews.pk: https://www.arabnews.pk/pakistan/pakistan-says-19-militants-killed-in-afghanistan-strikes-denies-civilian-casualties-3010837"
+ ],
+ "image_queries": [
+  "Paktika province Afghanistan",
+  "Pakistan Afghanistan border map"
+ ],
+ "footage_queries": [
+  "Paktika province Barmal district",
+  "Barmal district Afghanistan",
+  "Paktika province mountains",
+  "Afghanistan border region",
+  "Pakistan Afghanistan border",
+  "Balochistan Reko Diq mine",
+  "Islamabad government building",
+  "Kabul government office",
+  "Barmal district houses",
+  "Paktika province damage"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "Overnight Pakistani airstrikes targeting eastern Afghanistan killed twelve people, according to Afghan officials.",
+   "src": "apnews.com; thekabultribune.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "BORDER AIRSTRIKES",
+    "big": "Pakistan Strikes | Kill 12 Civilians",
+    "sub": "Afghan officials report residential hits",
+    "subAt": "Airstrikes",
+    "photo": "img-0.jpg",
+    "see": "Paktika province Afghanistan",
+    "credit": "File photo: Spc. Candace Foster, Public domain"
+   },
+   "say": "Overnight Pahkistahni airstrikes targeting eastern Afghanistan killed twelve people, according to Afghan officials."
+  },
+  {
+   "id": "01-photo",
+   "text": "The strikes hit three civilian homes in the Barmal district of Paktika province, leaving about twenty people wounded.",
+   "src": "apnews.com; clashreport.com",
+   "vis": {
+    "type": "photo",
+    "photo": "img-0.jpg",
+    "caption": "Barmal district damage",
+    "at": "homes",
+    "see": "Barmal district Afghanistan",
+    "credit": "File photo: Spc. Candace Foster, Public domain"
+   },
+   "say": "The strikes hit three civilian homes in the Bar-mahl district of Pahk-tee-kuh province, leaving about twenty people wounded."
+  },
+  {
+   "id": "02-quote",
+   "text": "Afghan Taliban deputy spokesperson Hamdullah Fitrat called the operation a crime that violated all humanitarian principles.",
+   "src": "apnews.com; arabnews.pk",
+   "vis": {
+    "type": "quote",
+    "quote": "This heinous and inhumane crime killed 12 people, most of them women and children.",
+    "who": "Hamdullah Fitrat, Deputy Spokesperson",
+    "at": "crime"
+   },
+   "say": "Afghan Taliban deputy spokesperson Hahm-doo-lah Fit-raht called the operation a crime that violated all humanitarian principles."
+  },
+  {
+   "id": "03-versus",
+   "text": "In contrast, Pakistani Information Minister Attaullah Tarar stated the operation precisely hit militant hideouts, killing nineteen khawarij.",
+   "src": "apnews.com; wsls.com",
+   "vis": {
+    "type": "versus",
+    "left": {
+     "label": "Afghanistan",
+     "value": "12 civilians killed",
+     "at": "nineteen"
+    },
+    "right": {
+     "label": "Pakistan",
+     "value": "19 militants killed",
+     "at": "hideouts"
+    }
+   },
+   "say": "In contrast, Pahkistahni Information Minister Ah-tah-lah Tuh-rahr stated the operation precisely hit militant hideouts, killing nineteen khawarij."
+  },
+  {
+   "id": "04-photo",
+   "text": "Pakistan stated the strikes followed an investigation into a deadly December attack on the Reko Diq mining project in Balochistan.",
+   "src": "apnews.com; jpost.com",
+   "vis": {
+    "type": "photo",
+    "photo": "img-0.jpg",
+    "caption": "Reko Diq project region",
+    "at": "project",
+    "see": "Reko Diq Balochistan",
+    "credit": "File photo: Spc. Candace Foster, Public domain"
+   },
+   "say": "Pakistan stated the strikes followed an investigation into a deadly December attack on the Reh-ko Diq mining project in Balochistan."
+  },
+  {
+   "id": "05-headline",
+   "text": "The Associated Press, The Jerusalem Post, and Firstpost note this incident is expected to further strain already tense relations between Pakistan and Afghanistan as military operations continue.",
+   "src": "apnews.com; jpost.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "TENSIONS RISE",
+    "big": "Relations Strain | Amid Border Strikes",
+    "sub": "Operations continue at full pace",
+    "subAt": "relations",
+    "photo": "img-0.jpg",
+    "see": "Pakistan Afghanistan border map",
+    "credit": "File photo: Spc. Candace Foster, Public domain"
+   }
+  },
+  {
+   "id": "06-outro",
+   "text": "How can cross-border security disputes be resolved without civilian casualties? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How can cross-border security disputes be resolved without civilian casualties?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Spc. Candace Foster, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Security_shura_in_Bermal_district,_Paktika_province,_Afghanistan_130703-A-XX999-002.jpg",
+   "title": "Security shura in Bermal district, Paktika province, Afghanistan 130703-A-XX999-002.jpg",
+   "q": "Paktika province Afghanistan"
+  }
+ ],
+ "clips": [],
+ "ms_voice": "en-US-BrianNeural",
+ "ms_rate": "+12%",
+ "ms_pitch": "+5Hz",
+ "ms_volume": "+8%",
+ "ms_punch": "soft"
+}
