@@ -1,0 +1,166 @@
+{
+ "id": "1939-short",
+ "flavor": "news",
+ "format": "short",
+ "style": "editorial",
+ "tone": "tragedy",
+ "comp": "studio",
+ "voice": "af_heart",
+ "date": "Dec 23, 2026",
+ "region": "United States",
+ "title": "US Winter Storm Disrupts Christmas Holiday Travel #shorts",
+ "story": "Snow and heavy rains are making a mess of Christmas holiday travel",
+ "sources": [
+  "pbs.org: https://www.pbs.org/newshour/nation/blizzard-conditions-disrupt-holiday-travel-in-midwest-while-a-tornado-leaves-1-person-dead-in-texas",
+  "gpb.org: https://www.gpb.org/news/2026/12/23/snow-and-heavy-rains-are-making-mess-of-christmas-holiday-travel",
+  "bozemandailychronicle.com: https://www.bozemandailychronicle.com/wire/news/snow-and-heavy-rains-are-making-a-mess-of-christmas-holiday-travel/article_5e53b787-4f6b-55f6-a627-fe84fc0ae0c7.html",
+  "ctvnews.ca: https://www.ctvnews.ca/climate-and-environment/article/blizzard-conditions-snarl-us-holiday-travel-while-a-texas-tornado-leaves-1-person-dead/",
+  "beloitdailynews.com: http://www.beloitdailynews.com/news/national-news/snow-and-heavy-rains-are-making-a-mess-of-christmas-holiday-travel/article_59ae1421-500b-5c77-bfc1-7dec6af845e5.html",
+  "caledonianrecord.com: https://www.caledonianrecord.com/news/national/snow-and-heavy-rains-are-making-a-mess-of-christmas-holiday-travel/article_7c09c962-d719-5f76-be35-80071e2dfdb7.html"
+ ],
+ "image_queries": [
+  "Des Moines snow",
+  "O'Hare International Airport"
+ ],
+ "footage_queries": [
+  "Des Moines snow",
+  "Chicago O'Hare airport",
+  "Iowa winter storm",
+  "Jasper County Texas tornado",
+  "Atlanta airport delays",
+  "Minnesota snow plow",
+  "New York rain flood",
+  "Wisconsin winter highway",
+  "Kansas City airport",
+  "Texas damaged homes"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "A cross-country winter storm brought blizzard warnings to the Midwest just as holiday travel peaked.",
+   "src": "pbs.org",
+   "vis": {
+    "type": "headline",
+    "kicker": "TRAVEL DISRUPTION",
+    "big": "Winter Storm Hits | Holiday Travel",
+    "sub": "Blizzard warnings issued",
+    "subAt": "blizzard",
+    "photo": "img-0.jpg",
+    "see": "Des Moines snow",
+    "credit": "File photo: DimiTalen, CC0"
+   }
+  },
+  {
+   "id": "01-headline",
+   "text": "In southeast Texas, a tornado damaged over 100 homes and killed at least one person.",
+   "src": "abc30.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "TEXAS TORNADO",
+    "big": "Deadly Tornado | Damages Homes",
+    "sub": "At least one person killed",
+    "subAt": "tornado",
+    "photo": "img-0.jpg",
+    "see": "Jasper County Texas",
+    "credit": "File photo: DimiTalen, CC0"
+   }
+  },
+  {
+   "id": "02-number",
+   "text": "By early Wednesday afternoon, nationwide flight delays piled up past 4,700 according to the Associated Press citing FlightAware.",
+   "src": "gpb.org",
+   "vis": {
+    "type": "number",
+    "title": "Flight Delays",
+    "items": [
+     {
+      "value": "4,700",
+      "label": "delays nationwide",
+      "at": "4,700"
+     }
+    ]
+   }
+  },
+  {
+   "id": "03-quote",
+   "text": "The Iowa Department of Transportation posted online early Wednesday that our plows are rolling.",
+   "src": "ctvnews.ca",
+   "vis": {
+    "type": "quote",
+    "quote": "Our plows are rolling",
+    "who": "Iowa Department of Transportation",
+    "at": "rolling"
+   }
+  },
+  {
+   "id": "04-photo",
+   "text": "Major stretches of two Iowa interstates were shut down after snow accumulation topped 6 inches.",
+   "src": "beloitdailynews.com",
+   "vis": {
+    "type": "photo",
+    "photo": "img-0.jpg",
+    "caption": "Interstates shut down by heavy snow",
+    "at": "inches",
+    "see": "Iowa winter storm",
+    "credit": "File photo: DimiTalen, CC0"
+   }
+  },
+  {
+   "id": "05-headline",
+   "text": "Rainy and windy conditions will continue, bringing flooding risks from New York to Maine.",
+   "src": "caledonianrecord.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "EAST COAST",
+    "big": "Severe Weather | Reaches Coast",
+    "sub": "Flooding risks expected",
+    "subAt": "flooding",
+    "photo": "img-0.jpg",
+    "see": "New York City",
+    "credit": "File photo: DimiTalen, CC0"
+   }
+  },
+  {
+   "id": "06-outro",
+   "text": "How can travelers best prepare for sudden severe holiday storms? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How can travelers prepare for sudden storms?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: DimiTalen, CC0",
+   "page": "https://commons.wikimedia.org/wiki/File:Underground_pedestrian_walkway,_O%27Hare_International_Airport,_Chicago,_2025.jpg",
+   "title": "Underground pedestrian walkway, O'Hare International Airport, Chicago, 2025.jpg",
+   "q": "O'Hare International Airport"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: GK tramrunner RU, 2021, CC BY-SA 4.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:New_York_City_Subway_-_Train_of_R46_cars.webm",
+   "title": "New York City Subway - Train of R46 cars.webm",
+   "q": "New York City",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: Google Earth, 2016, CC BY 3.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Google_Timelapse-_Chicago_O%27Hare_Airport,_IL.webm",
+   "title": "Google Timelapse- Chicago O'Hare Airport, IL.webm",
+   "q": "Chicago O'Hare airport",
+   "seg": 0
+  }
+ ],
+ "speed": 1.03
+}
