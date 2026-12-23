@@ -1,0 +1,154 @@
+{
+ "id": "1459-short",
+ "flavor": "care",
+ "format": "short",
+ "style": "journalism",
+ "tone": "tragedy",
+ "comp": "studio",
+ "voice": "ms:en-US-BrianNeural",
+ "date": "Dec 23, 2026",
+ "region": "United States",
+ "title": "Midwest Blizzard And Texas Tornado Leave Destruction #shorts",
+ "story": "Blizzard conditions snarl Midwest holiday travel while a Texas tornado leaves 1 person dead",
+ "sources": [
+  "wsls.com: https://www.wsls.com/news/national/2026/12/23/blizzard-conditions-snarl-midwest-holiday-travel-while-a-texas-tornado-leaves-1-person-dead/",
+  "idahostatejournal.com: http://www.idahostatejournal.com/news/national/blizzard-conditions-snarl-midwest-holiday-travel-while-a-texas-tornado-leaves-1-person-dead/article_57b159da-669e-5985-a743-f63c9c90260f.html",
+  "wboc.com: https://www.wboc.com/news/national/blizzard-conditions-snarl-midwest-holiday-travel-while-a-texas-tornado-leaves-1-person-dead/article_f5aa7732-461e-538d-846e-a3214b8713af.html",
+  "clickondetroit.com: https://www.clickondetroit.com/news/national/2026/12/23/blizzard-conditions-snarl-midwest-holiday-travel-while-a-texas-tornado-leaves-1-person-dead/"
+ ],
+ "image_queries": [
+  "Evadale Texas",
+  "Iowa interstate snow"
+ ],
+ "footage_queries": [
+  "Jasper County tornado damage",
+  "Iowa winter storm snow",
+  "Evadale Texas paper mill",
+  "Midwest highway blizzard",
+  "Texas severe weather damage",
+  "National Weather Service map",
+  "snow plows Iowa",
+  "storm debris Texas",
+  "winter travel snow",
+  "emergency crews Texas"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "A severe winter storm brought blizzard conditions to the Midwest while a deadly tornado struck Texas on Tuesday night.",
+   "src": "wsls.com; clickondetroit.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "SEVERE WEATHER",
+    "big": "Blizzard And Tornado|Strike US",
+    "sub": "Holiday travel disrupted",
+    "subAt": "storm",
+    "photo": "img-0.jpg",
+    "see": "Jasper County Texas",
+    "credit": "File photo: Larry D. Moore, CC BY 4.0"
+   }
+  },
+  {
+   "id": "01-number",
+   "text": "One person was killed after being critically injured at a paper mill in Evadale, Texas, with about a half-dozen others injured.",
+   "src": "idahostatejournal.com",
+   "vis": {
+    "type": "number",
+    "title": "Texas Casualties",
+    "items": [
+     {
+      "value": "1",
+      "label": "person dead",
+      "at": "one"
+     }
+    ],
+    "bg": "clip-0.mp4",
+    "credit": "FILE FOOTAGE: 185th Air Refueling Wing, Iowa Air National Guard, 2024, Public domain (US government, DVIDS)"
+   },
+   "say": "One person was killed after being critically injured at a paper mill in Eevuhdayl, Texas, with about a half-dozen others injured."
+  },
+  {
+   "id": "02-quote",
+   "text": "The Jasper County Sheriff's Office described the damage as catastrophic after more than 100 homes were damaged and roughly 3,200 customers lost power.",
+   "src": "wboc.com",
+   "vis": {
+    "type": "quote",
+    "quote": "catastrophic",
+    "who": "Jasper County Sheriff's Office",
+    "at": "catastrophic"
+   }
+  },
+  {
+   "id": "03-number",
+   "text": "Meanwhile in the Midwest, rain quickly changed to snow, with at least 8 inches predicted from northern Iowa to parts of Minnesota and Wisconsin.",
+   "src": "wsls.com",
+   "vis": {
+    "type": "number",
+    "title": "Snow Accumulation",
+    "items": [
+     {
+      "value": "8",
+      "label": "inches predicted",
+      "at": "8"
+     }
+    ]
+   }
+  },
+  {
+   "id": "04-photo",
+   "text": "The Iowa Department of Transportation posted online that their plows are rolling as major stretches of two interstates were forced to close.",
+   "src": "clickondetroit.com",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-0.mp4",
+    "caption": "Major highway closures in Iowa",
+    "at": "rolling",
+    "see": "Iowa Department of Transportation",
+    "credit": "FILE FOOTAGE: 185th Air Refueling Wing, Iowa Air National Guard, 2024, Public domain (US government, DVIDS)"
+   }
+  },
+  {
+   "id": "05-outro",
+   "text": "How can communities better prepare for sudden severe winter storms and tornadoes during peak travel? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How can communities better prepare for severe storms?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Larry D. Moore, CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Jasper_County_Texas_Historical_Museum_2018.jpg",
+   "title": "Jasper County Texas Historical Museum 2018.jpg",
+   "q": "Jasper County Texas"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: Patrick Feller from Humble, Texas, USA, CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Evadale_High_School,_Evadale,_Texas.jpg",
+   "title": "Evadale High School, Evadale, Texas.jpg",
+   "q": "Evadale Texas"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: 185th Air Refueling Wing, Iowa Air National Guard, 2024, Public domain (US government, DVIDS)",
+   "old": true,
+   "rel": true,
+   "page": "https://www.dvidshub.net/video/910793/multiple-january-snow-events-keeps-iowa-air-guard-up-night",
+   "title": "Multiple January snow events keeps Iowa Air Guard up at night",
+   "q": "snow plows Iowa",
+   "seg": 0
+  }
+ ],
+ "ms_voice": "en-US-BrianNeural",
+ "ms_rate": "+12%",
+ "ms_pitch": "+5Hz",
+ "ms_volume": "+8%",
+ "ms_punch": "soft"
+}
