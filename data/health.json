@@ -1,12 +1,6 @@
 {
  "checks": [
   {
-   "at": "2026-12-18T08:59:53.547Z",
-   "ok": true,
-   "problems": [],
-   "actions": []
-  },
-  {
    "at": "2026-12-18T09:07:46.953Z",
    "ok": false,
    "problems": [
@@ -5860,7 +5854,20 @@
    "ok": true,
    "problems": [],
    "actions": []
+  },
+  {
+   "at": "2026-12-23T20:40:42.376Z",
+   "ok": false,
+   "problems": [
+    {
+     "what": "Run 51426708851 failed",
+     "detail": "Azure voice failed: check AZURE_SPEECH_KEY / region, or the free monthly limit.",
+     "fix": "human",
+     "log": "make\tMake the video\t2026-12-23T20:39:10.4738832Z     throw new Error(`Gemini ${r.status}: ${j.error?.message}`);\nmake\tMake the video\t2026-12-23T20:39:10.4740946Z Error: Gemini 402: Your prepayment credits are depleted. Please go to AI Studio at https://aistudio.google.com/projects to manage your project and billing. Adding funds can also move you to a higher tier with higher rate limits. See your progress at https://aistudio.google.com/billing. For billing questions, contact Cloud Billing support. Learn more at https://aistudio.google.com/docs/billing#prepay. \nmake\tMake the video\t2026-12-23T20:39:10.4828484Z ##[error]Process completed with exit code 1."
+    }
+   ],
+   "actions": []
   }
  ],
- "status": "healthy"
+ "status": "Run 51426708851 failed"
 }
