@@ -1,0 +1,183 @@
+{
+ "id": "1649-short",
+ "flavor": "news",
+ "format": "short",
+ "style": "editorial",
+ "tone": "tragedy",
+ "comp": "studio",
+ "voice": "ms:en-US-BrianNeural",
+ "date": "Dec 23, 2026",
+ "region": "Ukraine",
+ "title": "Russia Barrage Kills 17 In Ukraine On Eve Of Ceasefire #shorts",
+ "story": "An hourslong Russian barrage on the eve of a Christmas ceasefire kills 17 in Ukraine",
+ "sources": [
+  "tricityrecordnm.com: https://www.tricityrecordnm.com/articles/associated-press/briefs-an-hourslong-russian-barrage-on-the-eve-of-a-christmas-ceasefire-kills-17-in-ukraine/",
+  "dailyadvance.com: https://www.dailyadvance.com/news/world/an-hourslong-russian-barrage-on-the-eve-of-a-christmas-ceasefire-kills-17-in-ukraine/article_57c6b703-a08a-5850-8db4-cdd8f28448ad.html"
+ ],
+ "image_queries": [
+  "Kyiv bridge damage",
+  "Zaporizhzhia Ukraine"
+ ],
+ "footage_queries": [
+  "Kyiv air raid",
+  "Ukraine missile strike",
+  "Kyiv bridge",
+  "Zaporizhzhia street",
+  "Kyiv damage",
+  "Ukraine war rubble",
+  "Kyiv hydroelectric dam",
+  "Ukraine winter snow",
+  "Kyiv smoke",
+  "Ukraine city street"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "A sustained Russian missile and drone barrage killed 17 people across Ukraine right before a scheduled Christmas ceasefire, according to AP News.",
+   "src": "AP News",
+   "vis": {
+    "type": "headline",
+    "kicker": "RUSSIA BARRAGE",
+    "big": "17 Killed | In Ukraine",
+    "sub": "AP News reports",
+    "subAt": "AP",
+    "photo": "img-0.jpg",
+    "see": "Kyiv air raid",
+    "credit": "File photo: Kyiv City State Administration, CC BY 4.0"
+   }
+  },
+  {
+   "id": "01-photo",
+   "text": "AP News and BBC News report that the attack forced authorities to close a key bridge in Kyiv that was damaged by a strike.",
+   "src": "AP News, BBC News",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-0.mp4",
+    "caption": "Kyiv bridge closed",
+    "at": "bridge",
+    "see": "Kyiv bridge",
+    "credit": "FILE FOOTAGE: No author (video from surveillance cameras), 2022, Public domain"
+   },
+   "say": "AP News and BBC News report that the attack forced authorities to close a key bridge in Keev that was damaged by a strike."
+  },
+  {
+   "id": "02-number",
+   "text": "AP News reports that Russian strikes also hit the southeastern city of Zaporizhzhia, where 7 people were killed.",
+   "src": "AP News",
+   "vis": {
+    "type": "number",
+    "title": "Casualties in Zaporizhzhia",
+    "items": [
+     {
+      "value": "7",
+      "label": "people killed",
+      "at": "7"
+     }
+    ],
+    "bg": "clip-0.mp4",
+    "credit": "FILE FOOTAGE: No author (video from surveillance cameras), 2022, Public domain"
+   },
+   "say": "AP News reports that Russian strikes also hit the southeastern city of Zah-puh-rih-zhuh, where 7 people were killed."
+  },
+  {
+   "id": "03-quote",
+   "text": "Ukrainian President Volodymyr Zelenskyy posted on X that Russian President Vladimir Putin cannot celebrate Christmas without destruction and deaths.",
+   "src": "AP News",
+   "vis": {
+    "type": "quote",
+    "quote": "cannot celebrate Christmas without destruction and deaths",
+    "who": "Volodymyr Zelenskyy, President",
+    "at": "Zelenskyy",
+    "bg": "clip-2.mp4",
+    "credit": "FILE FOOTAGE: No author (video from surveillance cameras), 2022, Public domain"
+   },
+   "say": "Ukrainian President Volodimir Zelensky posted on X that Russian President Vladimir Putin cannot celebrate Christmas without destruction and deaths."
+  },
+  {
+   "id": "04-headline",
+   "text": "Moscow stated it struck military targets as it showed no sign of easing its relentless bombardments.",
+   "src": "AP News",
+   "vis": {
+    "type": "headline",
+    "kicker": "MOSCOW SAYS",
+    "big": "Military | Targets Hit",
+    "sub": "AP News update",
+    "subAt": "AP",
+    "photo": "clip-1.mp4",
+    "see": "Ukraine missile strike",
+    "credit": "FILE FOOTAGE: No author (video from surveillance cameras), 2022, Public domain"
+   }
+  },
+  {
+   "id": "05-headline",
+   "text": "AP News reports that a 48-hour Christmas ceasefire was scheduled to begin late Wednesday night.",
+   "src": "AP News",
+   "vis": {
+    "type": "headline",
+    "kicker": "CEASEFIRE",
+    "big": "48-Hour | Holiday Halt",
+    "sub": "AP News",
+    "subAt": "AP",
+    "photo": "clip-2.mp4",
+    "see": "Ukraine winter snow",
+    "credit": "FILE FOOTAGE: No author (video from surveillance cameras), 2022, Public domain"
+   }
+  },
+  {
+   "id": "06-outro",
+   "text": "How can ceasefires hold during active holiday periods? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How can ceasefires hold during active holiday periods?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Kyiv City State Administration, CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Air_raid_shelter_in_Kyiv,_2026-11-13.jpg",
+   "title": "Air raid shelter in Kyiv, 2026-11-13.jpg",
+   "q": "Kyiv air raid"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: No author (video from surveillance cameras), 2022, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Missile_strike_near_the_bridge_over_Saint_Volodymyr_Descent,_Kyiv.webm",
+   "title": "Missile strike near the bridge over Saint Volodymyr Descent, Kyiv.webm",
+   "q": "Kyiv bridge damage",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: No author (video from surveillance cameras), 2022, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Missile_strike_near_the_bridge_over_Saint_Volodymyr_Descent,_Kyiv.webm",
+   "title": "Missile strike near the bridge over Saint Volodymyr Descent, Kyiv.webm",
+   "q": "Kyiv bridge damage",
+   "seg": 1
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "FILE FOOTAGE: No author (video from surveillance cameras), 2022, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Missile_strike_near_the_bridge_over_Saint_Volodymyr_Descent,_Kyiv.webm",
+   "title": "Missile strike near the bridge over Saint Volodymyr Descent, Kyiv.webm",
+   "q": "Kyiv bridge damage",
+   "seg": 2
+  }
+ ],
+ "ms_voice": "en-US-BrianNeural",
+ "ms_rate": "+12%",
+ "ms_pitch": "+5Hz",
+ "ms_volume": "+8%",
+ "ms_punch": "soft"
+}
