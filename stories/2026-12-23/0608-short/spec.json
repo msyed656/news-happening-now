@@ -1,0 +1,156 @@
+{
+ "id": "0608-short",
+ "flavor": "news",
+ "format": "short",
+ "style": "journalism",
+ "tone": "tragedy",
+ "comp": "studio",
+ "voice": "ms:en-US-BrianNeural",
+ "date": "Dec 23, 2026",
+ "region": "Palm Beach",
+ "title": "Trump And Israel PM Eisenkot Hold Talks On Iran At Mar-a-Lago #shorts",
+ "story": "Trump says he and Israel's Eisenkot have ‘no immediate plan’ for new military action against Iran",
+ "sources": [
+  "axios.com: https://www.axios.com/2026/12/23/eisenkot-trump-meeting-iran-strikes",
+  "thv11.com: https://www.thv11.com/article/news/nation-world/israel-gadi-eisenkot-president-donald-trump-iran-meeting/507-ab888658-1b65-41ed-bead-bfda3a093b81"
+ ],
+ "image_queries": [
+  "Mar-a-Lago Palm Beach",
+  "Gadi Eisenkot portrait"
+ ],
+ "footage_queries": [
+  "Donald Trump Palm Beach",
+  "Mar-a-Lago estate",
+  "Gadi Eisenkot Israel",
+  "US military Iraq",
+  "Iran military forces",
+  "White House exterior",
+  "Jerusalem cityscape",
+  "Middle East map",
+  "Baghdad drone strike",
+  "US flag Washington"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "US President Donald Trump and Israeli Prime Minister Gadi Eisenkot held talks at Mar-a-Lago and agreed on no immediate plans for Iran military action.",
+   "src": "axios.com; thv11.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "IRAN TALKS",
+    "big": "No Immediate | Strike Plans",
+    "sub": "Trump and Eisenkot meet",
+    "subAt": "talks",
+    "photo": "img-0.jpg",
+    "see": "Mar-a-Lago estate",
+    "credit": "File photo: tommietheturtle from Palm Beach, United States, CC BY 2.0"
+   },
+   "say": "US President Donald Trump and Israeli Prime Minister Gadi Eisenkot held talks at Mahralahgo and agreed on no immediate plans for Iran military action."
+  },
+  {
+   "id": "01-number",
+   "text": "The Associated Press and Axios report the face to face meeting in Palm Beach lasted over an hour. Eisenkot took office earlier in December after an October election.",
+   "src": "axios.com",
+   "vis": {
+    "type": "number",
+    "title": "Meeting Duration",
+    "items": [
+     {
+      "value": "1",
+      "label": "hour of talks",
+      "at": "hour"
+     }
+    ],
+    "bg": "clip-0.mp4",
+    "credit": "Footage: U.S. Central Command Public Affairs, 2026, Public domain (US government, DVIDS)"
+   },
+   "say": "The uh-soh-shee-ay-tid Press and ak see ose report the face to face meeting in Palm Beach lasted over an hour. Eisenkot took office earlier in December after an October election."
+  },
+  {
+   "id": "02-photo",
+   "text": "ABC News notes a recent US drone strike in Iraq killed three Iranians. Officials say the two leaders also discussed Gaza, Lebanon, and Syria.",
+   "src": "axios.com; thv11.com",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-0.mp4",
+    "caption": "Recent regional tensions",
+    "at": "drone",
+    "see": "Baghdad skyline",
+    "credit": "Footage: U.S. Central Command Public Affairs, 2026, Public domain (US government, DVIDS)"
+   }
+  },
+  {
+   "id": "03-quote",
+   "text": "Trump stated that Iran is doing very poorly and warned that Iran better behave. Eisenkot thanked Washington for standing with Israel during war and peacetime.",
+   "src": "axios.com; thv11.com",
+   "vis": {
+    "type": "quote",
+    "quote": "We're not looking for anything immediate",
+    "who": "Donald Trump, US President"
+   }
+  },
+  {
+   "id": "04-headline",
+   "text": "Reports show Eisenkot did not take questions during a brief public appearance. Future military actions against Iran remain not yet confirmed. What do you think? Tell us in the comments. Follow for news every hour.",
+   "src": "axios.com",
+   "vis": {
+    "type": "outro",
+    "kicker": "FUTURE ACTIONS",
+    "big": "Strikes Remain | Unconfirmed",
+    "sub": "Leaders discuss Tehran",
+    "subAt": "unconfirmed",
+    "photo": "img-0.jpg",
+    "see": "Gadi Eisenkot",
+    "q": "What do you think?",
+    "cta": "Follow for news every hour",
+    "credit": "File photo: tommietheturtle from Palm Beach, United States, CC BY 2.0"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: tommietheturtle from Palm Beach, United States, CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Mar-a-Lago_estate_gate_in_Palm_Beach,_Forida_(14606506904).jpg",
+   "title": "Mar-a-Lago estate gate in Palm Beach, Forida (14606506904).jpg",
+   "q": "Mar-a-Lago estate"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "Footage: U.S. Central Command Public Affairs, 2026, Public domain (US government, DVIDS)",
+   "old": false,
+   "rel": true,
+   "page": "https://www.dvidshub.net/video/1031919/us-disables-commercial-tanker-attempting-violate-blockade-against-iran",
+   "title": "U.S. Disables Commercial Tanker Attempting to Violate Blockade Against Iran",
+   "q": "Iran military forces",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: Unknown authorUnknown author, 1909, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Washington_under_the_American_Flag_(3Jul09,_J129522,_copy_A).webm",
+   "title": "Washington under the American Flag (3Jul09, J129522, copy A).webm",
+   "q": "US flag Washington",
+   "seg": 0
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "FILE FOOTAGE: Unknown authorUnknown author, 1909, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Washington_under_the_American_Flag_(3Jul09,_J129522,_copy_A).webm",
+   "title": "Washington under the American Flag (3Jul09, J129522, copy A).webm",
+   "q": "US flag Washington",
+   "seg": 1
+  }
+ ],
+ "ms_voice": "en-US-BrianNeural",
+ "ms_rate": "+12%",
+ "ms_pitch": "+5Hz",
+ "ms_volume": "+8%",
+ "ms_punch": "soft"
+}
