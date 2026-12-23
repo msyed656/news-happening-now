@@ -1,19 +1,6 @@
 {
  "checks": [
   {
-   "at": "2026-12-17T22:09:02.310Z",
-   "ok": false,
-   "problems": [
-    {
-     "what": "Run 50163550284 failed",
-     "detail": "Azure voice failed: check AZURE_SPEECH_KEY / region, or the free monthly limit.",
-     "fix": "human",
-     "log": "make\tMake the video\t2026-12-17T22:08:24.4035584Z if (!out) throw new Error('script failed the format gate');\nmake\tMake the video\t2026-12-17T22:08:24.4039278Z Error: script failed the format gate\nmake\tMake the video\t2026-12-17T22:08:24.4141297Z ##[error]Process completed with exit code 1."
-    }
-   ],
-   "actions": []
-  },
-  {
    "at": "2026-12-17T22:45:40.684Z",
    "ok": false,
    "problems": [
@@ -5865,6 +5852,19 @@
   },
   {
    "at": "2026-12-23T09:45:58.254Z",
+   "ok": false,
+   "problems": [
+    {
+     "what": "Run 51288361638 failed",
+     "detail": "No story passed the fact check this hour (fewer than 2 independent outlets). Nothing was published, on purpose.",
+     "fix": "retry",
+     "log": "make\tMake the video\t2026-12-23T09:09:47.6550200Z if (!cands.length && !process.env.BRIEF) throw new Error('no new trending world story found');\nmake\tMake the video\t2026-12-23T09:09:47.6551005Z Error: no new trending world story found\nmake\tMake the video\t2026-12-23T09:09:47.6606437Z ##[error]Process completed with exit code 1."
+    }
+   ],
+   "actions": []
+  },
+  {
+   "at": "2026-12-23T09:57:46.505Z",
    "ok": false,
    "problems": [
     {
