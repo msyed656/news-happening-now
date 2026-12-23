@@ -1,0 +1,174 @@
+{
+ "id": "1008-short",
+ "flavor": "care",
+ "format": "short",
+ "style": "journalism",
+ "tone": "conflict",
+ "comp": "studio",
+ "voice": "ms:en-US-BrianNeural",
+ "date": "Dec 23, 2026",
+ "region": "Florida",
+ "title": "Eisenkot And Trump Agree To Thwart Iran's Chemical Weapons #shorts",
+ "story": "Eisenkot says he and Trump agreed to thwart Iran's chemical weapons program",
+ "sources": [
+  "axios.com: https://www.axios.com/2026/12/23/eisenkot-trump-iran-chemical-weapons",
+  "azernews.az: https://www.azernews.az/region/269734.html",
+  "israel.com: https://www.israel.com/news/eisenkot-says-he-and-trump-agreed-to-stop-iran-developing-chemical-weapons",
+  "timesofisrael.com: https://www.timesofisrael.com/liveblog_entry/pm-says-he-and-trump-agreed-to-work-together-on-thwarting-iranian-wmds/",
+  "israelhayom.com: https://www.israelhayom.com/2026/12/23/eisenkot-trump-joint-strategic-team-iran-chemical-weapons/",
+  "i24news.tv: https://www.i24news.tv/en/news/israel/diplomacy/artc-eisenkot-to-trump-i-would-be-happy-to-see-the-iranian-regime-collapse-but-that-is-not-a-military-objective"
+ ],
+ "image_queries": [
+  "Mar-a-Lago resort",
+  "Gadi Eisenkot"
+ ],
+ "footage_queries": [
+  "Mar-a-Lago estate",
+  "Donald Trump Florida",
+  "Gadi Eisenkot Israel",
+  "White House flags",
+  "US Capitol building",
+  "Jerusalem streets",
+  "Tel Aviv skyline",
+  "Iran nuclear facility",
+  "Middle East map",
+  "Florida coastline"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "Israeli Prime Minister Gadi Eisenkot and U.S. President Donald Trump agreed to thwart Iran's chemical weapons program during their first meeting.",
+   "src": "axios.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "IRAN WEAPONS",
+    "big": "Eisenkot And Trump | Agree On Iran",
+    "sub": "First meeting",
+    "subAt": "meeting",
+    "see": "Donald Trump Mar-a-Lago"
+   }
+  },
+  {
+   "id": "01-number",
+   "text": "The two leaders talked one-on-one for 20 minutes before a 75 minute working meeting with top advisers.",
+   "src": "timesofisrael.com",
+   "vis": {
+    "type": "number",
+    "title": "Meeting Duration",
+    "items": [
+     {
+      "value": "20",
+      "label": "minutes one-on-one",
+      "at": "20"
+     },
+     {
+      "value": "75",
+      "label": "minutes working meeting",
+      "at": "75"
+     }
+    ],
+    "bg": "clip-2.mp4",
+    "credit": "FILE FOOTAGE: The White House, 2026, Public domain"
+   }
+  },
+  {
+   "id": "02-quote",
+   "text": "Eisenkot stated to reporters that anyone who uses chemical weapons will pay an unbearable price.",
+   "src": "i24news.tv",
+   "vis": {
+    "type": "quote",
+    "quote": "Anyone who uses chemical weapons will pay an unbearable price.",
+    "who": "Gadi Eisenkot, Israeli Prime Minister",
+    "at": "price",
+    "bg": "clip-3.mp4",
+    "credit": "FILE FOOTAGE: U.S. Embassy Tel Aviv, 2016, Public domain (US government, DVIDS)"
+   }
+  },
+  {
+   "id": "03-photo",
+   "text": "National Security Council chairman Nitzan Alon is designated to head the Israeli side of the new joint working group.",
+   "src": "israelhayom.com",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-0.mp4",
+    "caption": "New joint working group",
+    "subAt": "group",
+    "see": "Nitzan Alon",
+    "credit": "FILE FOOTAGE: The White House, 2026, Public domain"
+   }
+  },
+  {
+   "id": "04-headline",
+   "text": "The White House has not yet issued any official statement or confirmation regarding the specifics of this chemical weapons agreement.",
+   "src": "timesofisrael.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "WHITE HOUSE",
+    "big": "No Official | White House Word",
+    "sub": "Not confirmed",
+    "subAt": "confirmed",
+    "photo": "clip-1.mp4",
+    "see": "The White House",
+    "credit": "FILE FOOTAGE: The White House, 2026, Public domain"
+   }
+  },
+  {
+   "id": "05-outro",
+   "text": "How will this new joint task force change regional security? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How will this new task force change regional security?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: The White House, 2026, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:President_Trump_Gaggles_with_Press_upon_Departure_at_the_Capitol_Building,_Jun._24,_2026.webm",
+   "title": "President Trump Gaggles with Press upon Departure at the Capitol Building, Jun. 24, 2026.webm",
+   "q": "US Capitol building",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: The White House, 2026, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:President_Trump_Gaggles_with_Press_upon_Departure_at_the_Capitol_Building,_Jun._24,_2026.webm",
+   "title": "President Trump Gaggles with Press upon Departure at the Capitol Building, Jun. 24, 2026.webm",
+   "q": "US Capitol building",
+   "seg": 1
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "FILE FOOTAGE: The White House, 2026, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:President_Trump_Gaggles_with_Press_upon_Departure_at_the_Capitol_Building,_Jun._24,_2026.webm",
+   "title": "President Trump Gaggles with Press upon Departure at the Capitol Building, Jun. 24, 2026.webm",
+   "q": "US Capitol building",
+   "seg": 2
+  },
+  {
+   "file": "clip-3.mp4",
+   "credit": "FILE FOOTAGE: U.S. Embassy Tel Aviv, 2016, Public domain (US government, DVIDS)",
+   "old": true,
+   "rel": true,
+   "page": "https://www.dvidshub.net/video/479541/eucom-commander-scaparrotti-meets-idf-chief-staff",
+   "title": "EUCOM Commander Scaparrotti meets IDF Chief of Staff",
+   "q": "Tel Aviv skyline",
+   "seg": 0
+  }
+ ],
+ "ms_voice": "en-US-BrianNeural",
+ "ms_rate": "+12%",
+ "ms_pitch": "+5Hz",
+ "ms_volume": "+8%",
+ "ms_punch": "soft"
+}
