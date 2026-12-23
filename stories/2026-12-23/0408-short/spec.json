@@ -1,0 +1,204 @@
+{
+ "id": "0408-short",
+ "flavor": "care",
+ "format": "short",
+ "style": "journalism",
+ "tone": "conflict",
+ "comp": "studio",
+ "voice": "af_heart",
+ "date": "Dec 23, 2026",
+ "region": "Florida",
+ "title": "Trump Backs Israel And Expects Syria Pullback #shorts",
+ "story": "Trump backs Israel against Hamas, expects Israeli pullback from Syria",
+ "sources": [
+  "internazionale.it: https://www.internazionale.it/ultime-notizie-reuters/2026/12/23/trump-israel-s-eisenkot-to-meet-for-first-time-with-iran-and-gaza-on-agenda",
+  "timesofisrael.com: https://www.timesofisrael.com/trump-answers-questions-on-iran-syria-us-aid-and-netanyahus-street-protests-eisenkot-silent-after-brief-statement/",
+  "ukrmedia.news: https://ukrmedia.news/en/world/trump-expects-israel-pullback-from-syria/",
+  "newsbreak.com: https://www.newsbreak.com/marietta-daily-journal-561232/5086171345689-trump-meets-with-israel-s-new-prime-minister-in-florida-and-other-mideast-news",
+  "economictimes.com: https://m.economictimes.com/news/international/world-news/trump-says-he-and-israels-eisenkot-have-no-immediate-plan-for-new-military-action-against-iran/articleshow/136966162.cms",
+  "shafaq.com: https://shafaq.com/en/World/Trump-urges-Israel-to-ease-pressure-on-Syria"
+ ],
+ "image_queries": [
+  "Donald Trump Mar-a-Lago",
+  "Gadi Eisenkot"
+ ],
+ "footage_queries": [
+  "Mar-a-Lago Florida",
+  "Gaza Strip",
+  "Golan Heights",
+  "White House press briefing",
+  "Israel Prime Minister office",
+  "Syria landscape",
+  "Tel Aviv street",
+  "Jerusalem old city",
+  "Palm Beach Florida",
+  "Middle East map"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "U.S. President Donald Trump stated he expects Israel to return occupied territory to Syria during a meeting with Israel's new Prime Minister Gadi Eisenkot.",
+   "src": "timesofisrael.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "TRUMP MEETS EISENKOT",
+    "big": "Trump Expects | Syrian Pullback",
+    "sub": "First meeting at Mar-a-Lago",
+    "subAt": "Mar-a-Lago",
+    "photo": "img-0.jpg",
+    "see": "Donald Trump",
+    "credit": "File photo: The White House from Washington, DC, Public domain"
+   }
+  },
+  {
+   "id": "01-number",
+   "text": "The Economic Times says the two leaders held closed-door talks lasting over 1 hour at Trump's Florida estate before a joint media appearance.",
+   "src": "economictimes.com",
+   "vis": {
+    "type": "number",
+    "title": "Closed Door Talks",
+    "items": [
+     {
+      "value": "1",
+      "label": "Hour plus of talks",
+      "at": "hour"
+     }
+    ],
+    "bg": "clip-2.mp4",
+    "credit": "FILE FOOTAGE: U.S. Embassy Tel Aviv, 2019, Public domain (US government, DVIDS)"
+   }
+  },
+  {
+   "id": "02-quote",
+   "text": "Trump stated he would support renewed Israeli military action in Gaza if Hamas refuses to disarm.",
+   "src": "internazionale.it",
+   "vis": {
+    "type": "quote",
+    "quote": "I would support them going in and taking care of Hamas if that did happen.",
+    "who": "Donald Trump, U.S. President",
+    "at": "Trump",
+    "bg": "clip-3.mp4",
+    "credit": "FILE FOOTAGE: U.S. Embassy Tel Aviv, 2025, Public domain (US government, DVIDS)"
+   }
+  },
+  {
+   "id": "03-quote",
+   "text": "Prime Minister Gadi Eisenkot addressed Trump during the press appearance, thanking him for standing with Israel during war and peacetime.",
+   "src": "shafaq.com",
+   "vis": {
+    "type": "quote",
+    "quote": "I would like to say thank you on behalf of all the Israelis, with standing with us during war and peacetime.",
+    "who": "Gadi Eisenkot, Israeli Prime Minister",
+    "at": "Eisenkot",
+    "bg": "clip-0.mp4",
+    "credit": "FILE FOOTAGE: U.S. Embassy Tel Aviv, 2020, Public domain (US government, DVIDS)"
+   }
+  },
+  {
+   "id": "04-headline",
+   "text": "Trump stated that both leaders agreed there is no immediate plan for fresh military action against Iran, noting Iran is doing very poorly.",
+   "src": "ukrmedia.news",
+   "vis": {
+    "type": "headline",
+    "kicker": "IRAN STANCE",
+    "big": "No Immediate | Action On Iran",
+    "sub": "Leaders discuss regional dynamics",
+    "subAt": "Iran",
+    "photo": "clip-1.mp4",
+    "see": "Gadi Eisenkot",
+    "credit": "FILE FOOTAGE: U.S. Embassy Tel Aviv, 2018, Public domain (US government, DVIDS)"
+   }
+  },
+  {
+   "id": "05-photo",
+   "text": "Specific timelines and formal Israeli commitments regarding a troop withdrawal from Syrian territory have not yet been established or announced.",
+   "src": "newsbreak.com",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-0.mp4",
+    "caption": "Syrian territory pullback unconfirmed",
+    "see": "Golan Heights",
+    "credit": "FILE FOOTAGE: U.S. Embassy Tel Aviv, 2020, Public domain (US government, DVIDS)"
+   }
+  },
+  {
+   "id": "06-outro",
+   "text": "How will regional talks handle the Syrian pullback? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How will regional talks handle the Syrian pullback?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: The White House from Washington, DC, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Peng_Liyuan,_Xi_Jingping,_Donald_Trump_and_Melania_Trump_at_the_entrance_of_Mar-a-Lago,_April_2017.jpg",
+   "title": "Peng Liyuan, Xi Jingping, Donald Trump and Melania Trump at the entrance of Mar-a-Lago, April 2017.jpg",
+   "q": "Donald Trump Mar-a-Lago"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: יהב טרודלר (Yahav Trudler - Yahav Studio‬‏), CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Gadi_Eisenkot_2_(cropped2).jpg",
+   "title": "Gadi Eisenkot 2 (cropped2).jpg",
+   "q": "Gadi Eisenkot"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: U.S. Embassy Tel Aviv, 2020, Public domain (US government, DVIDS)",
+   "old": true,
+   "rel": true,
+   "page": "https://www.dvidshub.net/video/773320/us-secretary-state-israeli-foreign-minister-gabi-ashkenazi-tour-golan-heights",
+   "title": "US Secretary of State, Israeli Foreign Minister Gabi Ashkenazi Tour Golan Heights",
+   "q": "Golan Heights",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: U.S. Embassy Tel Aviv, 2018, Public domain (US government, DVIDS)",
+   "old": true,
+   "rel": true,
+   "page": "https://www.dvidshub.net/video/609266/jared-kushner-jason-greenblatt-meet-israeli-pm-netanyahu",
+   "title": "Jared Kushner, Jason Greenblatt Meet Israeli PM Netanyahu",
+   "q": "Gaza Strip",
+   "seg": 0
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "FILE FOOTAGE: U.S. Embassy Tel Aviv, 2019, Public domain (US government, DVIDS)",
+   "old": true,
+   "rel": true,
+   "page": "https://www.dvidshub.net/video/664695/b-roll-us-senator-graham-ambassador-friedman-tour-golan-heights-with-israeli-prime-minister-netanyahu",
+   "title": "B-Roll of U.S. Senator Graham, Ambassador Friedman Tour Golan Heights With Israeli Prime Minister Netanyahu",
+   "q": "Golan Heights",
+   "seg": 0
+  },
+  {
+   "file": "clip-3.mp4",
+   "credit": "FILE FOOTAGE: U.S. Embassy Tel Aviv, 2025, Public domain (US government, DVIDS)",
+   "old": true,
+   "rel": true,
+   "page": "https://www.dvidshub.net/video/952591/us-secretary-state-marco-rubio-arrives-israeli-prime-ministers-office-jerusalem-february-16-2025",
+   "title": "U.S. Secretary of State Marco Rubio arrives to the Israeli Prime Minister’s Office in Jerusalem on February 16, 2025",
+   "q": "Israel Prime Minister office",
+   "seg": 0
+  },
+  {
+   "file": "clip-4.mp4",
+   "credit": "FILE FOOTAGE: Margo Martin, 2025, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:President_@realDonaldTrump_and_@elonmusk_stop_by_an_event_at_Mar-a-Lago.webm",
+   "title": "President @realDonaldTrump and @elonmusk stop by an event at Mar-a-Lago.webm",
+   "q": "Donald Trump Mar-a-Lago",
+   "seg": 0
+  }
+ ],
+ "speed": 1.03
+}
