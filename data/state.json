@@ -1,13 +1,6 @@
 {
  "covered": [
   {
-   "title": "Congress passes long-awaited farm bill, with 2-year delay to federal SNAP cuts",
-   "topic": "farm bill food stamps",
-   "kind": "short",
-   "flavor": "news",
-   "at": "2026-12-18T18:14:06.026Z"
-  },
-  {
    "title": "Magnitude 7.2 earthquake strikes off northern Japan",
    "topic": "",
    "kind": "short",
@@ -1399,21 +1392,19 @@
    "kind": "short",
    "flavor": "news",
    "at": "2026-12-24T06:17:04.635Z"
+  },
+  {
+   "title": "Pentagon deliberates Cuba military options as signs of action multiply",
+   "topic": "us cuba tensions",
+   "kind": "short",
+   "flavor": "mystery",
+   "at": "2026-12-24T06:48:30.111Z"
   }
  ],
- "styleIdx": 0,
- "lastStyle": "journalism",
+ "styleIdx": 2,
+ "lastStyle": "editorial",
  "voice": "serena",
  "log": [
-  {
-   "at": "2026-12-15T11:28:24.095Z",
-   "kind": "long",
-   "dir": "stories/2026-12-15/1042-long",
-   "style": "journalism",
-   "voice": "female",
-   "youtube": "https://youtube.com/shorts/oTigTXAuL0s",
-   "upload_error": null
-  },
   {
    "at": "2026-12-15T12:10:56.765Z",
    "kind": "short",
@@ -4379,6 +4370,16 @@
    "flavor": "news",
    "dir": "stories/2026-12-24/0609-short",
    "style": "journalism",
+   "voice": "serena",
+   "youtube": null,
+   "upload_error": "' + (tok.error || 'no token'));\n                             ^\n\nError: YouTube auth failed: invalid_grant\n    at file:///home/runner/work/news-happening-now/news-happening-now/tools/upload.mjs:14:30\n    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)\n\nNode.js v24.24.0\n"
+  },
+  {
+   "at": "2026-12-24T06:48:30.111Z",
+   "kind": "short",
+   "flavor": "mystery",
+   "dir": "stories/2026-12-24/0639-short",
+   "style": "editorial",
    "voice": "serena",
    "youtube": null,
    "upload_error": "' + (tok.error || 'no token'));\n                             ^\n\nError: YouTube auth failed: invalid_grant\n    at file:///home/runner/work/news-happening-now/news-happening-now/tools/upload.mjs:14:30\n    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)\n\nNode.js v24.24.0\n"

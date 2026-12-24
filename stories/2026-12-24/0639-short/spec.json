@@ -1,0 +1,270 @@
+{
+ "id": "0639-short",
+ "flavor": "mystery",
+ "format": "short",
+ "style": "editorial",
+ "tone": "conflict",
+ "comp": "studio",
+ "voice": "ms:en-US-SerenaMultilingualNeural",
+ "date": "Dec 24, 2026",
+ "region": "Cuba",
+ "title": "Pentagon Deliberates Cuba Military Options #shorts",
+ "story": "Pentagon deliberates Cuba military options as signs of action multiply",
+ "sources": [
+  "Yahoo News Singapore: https://sg.news.yahoo.com/pentagon-deliberates-cuba-military-options-232105384.html",
+  "CBS News: https://www.cbsnews.com/news/mexico-claudia-sheinbaum-warns-military-intervention-cuba-us-pressure/"
+ ],
+ "image_queries": [
+  "Naval Station Guantanamo Bay",
+  "Havana Cuba"
+ ],
+ "footage_queries": [
+  "Guantanamo Bay naval base",
+  "Pentagon building Washington DC",
+  "US Marines training",
+  "Havana street view",
+  "Caribbean sea",
+  "Mar a Lago Palm Beach",
+  "US Capitol Washington DC",
+  "White House Washington DC",
+  "Mexico City press conference",
+  "Cuban flag Havana"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "The Pentagon is deliberating military options against Cuba and dispatching hundreds of Marines to Guantanamo Bay.",
+   "src": "Yahoo News Singapore",
+   "vis": {
+    "type": "headline",
+    "kicker": "CUBA OPTIONS",
+    "big": "Pentagon Considers | Military Actions",
+    "sub": "Hundreds of Marines sent",
+    "subAt": "hundreds",
+    "photo": "img-0.jpg",
+    "see": "Naval Station Guantanamo Bay",
+    "credit": "File photo: Unknown author, Public domain"
+   },
+   "say": "The Pentagahn is deliberating military options against Cuba and dispatching hundreds of Marines to Guantanamo Bay."
+  },
+  {
+   "id": "01-photo",
+   "text": "Southcom states it is conducting maritime and amphibious training exercises in the Caribbean.",
+   "src": "CBS News",
+   "vis": {
+    "type": "photo",
+    "photo": "img-1.jpg",
+    "caption": "Training in the Caribbean",
+    "at": "Caribbean",
+    "see": "United States Southern Command",
+    "credit": "File photo: Wikimedia Commons, Public domain"
+   }
+  },
+  {
+   "id": "02-headline",
+   "text": "Mexican President Claudia Sheinbaum warned against military action and said interventions never lead to anything good.",
+   "src": "CBS News",
+   "vis": {
+    "type": "headline",
+    "kicker": "REGIONAL REACTION",
+    "big": "Mexico Warns | Against Action",
+    "sub": "No military intervention",
+    "subAt": "action",
+    "photo": "img-2.jpg",
+    "see": "Claudia Sheinbaum",
+    "credit": "File photo: Juan Carlos Fonseca Mata, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "03-photo",
+   "text": "Cuban President Miguel Diaz-Canel vowed that attackers would encounter hell on Earth.",
+   "src": "CBS News",
+   "vis": {
+    "type": "photo",
+    "photo": "img-3.jpg",
+    "caption": "Cuban President responds",
+    "at": "Earth",
+    "see": "Miguel Diaz-Canel",
+    "credit": "File photo: El divo de placetas, CC BY-SA 4.0"
+   },
+   "say": "Cuban President Miguel dee-az-kuh-nel vowed that attackers would encounter hell on Earth."
+  },
+  {
+   "id": "04-list",
+   "text": "Officials confirm the troop movement supports training exercises while broader plans remain unconfirmed.",
+   "src": "Yahoo News Singapore",
+   "vis": {
+    "type": "list",
+    "title": "Status Report",
+    "items": [
+     {
+      "label": "Troops dispatched",
+      "at": "movement"
+     },
+     {
+      "label": "Invasion unconfirmed",
+      "at": "unconfirmed"
+     }
+    ]
+   }
+  },
+  {
+   "text": "According to Yahoo News Singapore, President Trump will spend the rest of 2026 at Mar-a-Lago, located a little less than 300 miles from Cuba.",
+   "src": "Yahoo News Singapore",
+   "vis": {
+    "type": "photo",
+    "photo": "img-4.jpg",
+    "caption": "Mar-a-Lago Residence",
+    "see": "Mar-a-Lago resort",
+    "credit": "File photo: USMC Archives from Quantico, USA, CC BY 2.0"
+   },
+   "id": "05-photo"
+  },
+  {
+   "id": "06-outro",
+   "text": "How can regional tensions be resolved without military conflict? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How can regional tensions be resolved without military conflict?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Unknown author, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Guantanamo_Bay_-_Target_Range,_Naval_Station_2.jpg",
+   "title": "Guantanamo Bay - Target Range, Naval Station 2.jpg",
+   "q": "Naval Station Guantanamo Bay"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: Wikimedia Commons, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Insignia_United_States_Southern_Command_Air_Forces.jpg",
+   "title": "Insignia United States Southern Command Air Forces.jpg",
+   "q": "United States Southern Command"
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: Juan Carlos Fonseca Mata, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Claudia_Sheinbaum_(PVEM),_elecciones_2024_GTO.jpg",
+   "title": "Claudia Sheinbaum (PVEM), elecciones 2024 GTO.jpg",
+   "q": "Claudia Sheinbaum"
+  },
+  {
+   "file": "img-3.jpg",
+   "credit": "File photo: El divo de placetas, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Miguel_Diaz-Canel_on_July_7,_2025_(cropped).jpg",
+   "title": "Miguel Diaz-Canel on July 7, 2025 (cropped).jpg",
+   "q": "Miguel Diaz-Canel"
+  },
+  {
+   "file": "img-4.jpg",
+   "credit": "File photo: USMC Archives from Quantico, USA, CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Postcard,_Administration_Building,_U.S._Naval_Station,_Guantanamo_Bay,_Cuba,_circa_1915_(8200417936).jpg",
+   "title": "Postcard, Administration Building, U.S. Naval Station, Guantanamo Bay, Cuba, circa 1915 (8200417936).jpg",
+   "q": "Naval Station Guantanamo Bay"
+  },
+  {
+   "file": "img-5.jpg",
+   "credit": "File photo: Jorge Royan, CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Lady_hanging_laundry,_Havana,_Cuba_2011.jpg",
+   "title": "Lady hanging laundry, Havana, Cuba 2011.jpg",
+   "q": "Havana Cuba"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: USDAgov, Take, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:World_War_II_aircraft_fly_above_the_skies_of_Washington,_D_C_on_Friday,_May_8,_2015_on_the_70th_anniversary_of_Victory_in_Europe_(VE)_Day,_as_part_of_the_Arsenal_of_Democracy_World_War_II_Victory_Capitol_Flyove_(20150508-OC-LSC-0105).webm",
+   "title": "World War II aircraft fly above the skies of Washington, D C on Friday, May 8, 2015 on the 70th anniversary of Victory in Europe (VE) Day, as part of the Arsenal of Democracy World War II Victory Capitol Flyove (20150508-OC-LSC-0105).webm",
+   "q": "US Capitol Washington DC",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: USDAgov, Take, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:World_War_II_aircraft_fly_above_the_skies_of_Washington,_D_C_on_Friday,_May_8,_2015_on_the_70th_anniversary_of_Victory_in_Europe_(VE)_Day,_as_part_of_the_Arsenal_of_Democracy_World_War_II_Victory_Capitol_Flyove_(20150508-OC-LSC-0105).webm",
+   "title": "World War II aircraft fly above the skies of Washington, D C on Friday, May 8, 2015 on the 70th anniversary of Victory in Europe (VE) Day, as part of the Arsenal of Democracy World War II Victory Capitol Flyove (20150508-OC-LSC-0105).webm",
+   "q": "US Capitol Washington DC",
+   "seg": 1
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "FILE FOOTAGE: USDAgov, Take, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:World_War_II_aircraft_fly_above_the_skies_of_Washington,_D_C_on_Friday,_May_8,_2015_on_the_70th_anniversary_of_Victory_in_Europe_(VE)_Day,_as_part_of_the_Arsenal_of_Democracy_World_War_II_Victory_Capitol_Flyove_(20150508-OC-LSC-0105).webm",
+   "title": "World War II aircraft fly above the skies of Washington, D C on Friday, May 8, 2015 on the 70th anniversary of Victory in Europe (VE) Day, as part of the Arsenal of Democracy World War II Victory Capitol Flyove (20150508-OC-LSC-0105).webm",
+   "q": "US Capitol Washington DC",
+   "seg": 2
+  },
+  {
+   "file": "clip-3.mp4",
+   "credit": "FILE FOOTAGE: The Trump White House, 2025, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:2025_White_House_Easter_Egg_Roll.webm",
+   "title": "2025 White House Easter Egg Roll.webm",
+   "q": "White House Washington DC",
+   "seg": 0
+  },
+  {
+   "file": "clip-4.mp4",
+   "credit": "FILE FOOTAGE: The Trump White House, 2025, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:2025_White_House_Easter_Egg_Roll.webm",
+   "title": "2025 White House Easter Egg Roll.webm",
+   "q": "White House Washington DC",
+   "seg": 1
+  },
+  {
+   "file": "clip-5.mp4",
+   "credit": "FILE FOOTAGE: The White House, 2016, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:The_First_Family_Takes_in_a_Baseball_Game_in_Havana,_Cuba.webm",
+   "title": "The First Family Takes in a Baseball Game in Havana, Cuba.webm",
+   "q": "Havana Cuba",
+   "seg": 0
+  },
+  {
+   "file": "clip-6.mp4",
+   "credit": "FILE FOOTAGE: The White House, 2016, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:The_First_Family_Takes_in_a_Baseball_Game_in_Havana,_Cuba.webm",
+   "title": "The First Family Takes in a Baseball Game in Havana, Cuba.webm",
+   "q": "Havana Cuba",
+   "seg": 1
+  },
+  {
+   "file": "clip-7.mp4",
+   "credit": "FILE FOOTAGE: The White House, 2016, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:The_First_Family_Takes_in_a_Baseball_Game_in_Havana,_Cuba.webm",
+   "title": "The First Family Takes in a Baseball Game in Havana, Cuba.webm",
+   "q": "Havana Cuba",
+   "seg": 2
+  }
+ ],
+ "ipa": {
+  "Pentagahn": "ˈpɛntəˌɡɑn",
+  "dee-az-kuh-nel": "ˌdiːæzkəˈnɛl"
+ },
+ "ms_voice": "en-US-Serena:DragonHDLatestNeural",
+ "ms_fallback": "en-US-SerenaMultilingualNeural",
+ "ms_rate": "+0%",
+ "ms_pitch": "+0Hz",
+ "ms_volume": "+0%",
+ "ms_punch": "soft"
+}
