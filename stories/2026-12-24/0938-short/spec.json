@@ -1,0 +1,182 @@
+{
+ "id": "0938-short",
+ "flavor": "mystery",
+ "format": "short",
+ "style": "journalism",
+ "tone": "conflict",
+ "comp": "studio",
+ "voice": "ms:en-US-SerenaMultilingualNeural",
+ "date": "Dec 24, 2026",
+ "region": "Lebanon",
+ "title": "Tens Of Thousands Block Beirut In Hezbollah Standoff #shorts",
+ "story": "Protests Bring Beirut to Near Standstill as Hezbollah Supporters Escalate Government Standoff",
+ "sources": [
+  "Israel National News: https://www.israelnationalnews.com/news/439410",
+  "BBC: https://www.bbc.co.uk/news/articles/cme33zrnk2ero?at_medium=RSS&at_campaign=rss",
+  "ABC News: https://abcnews.com/International/wireStory/beirut-christmas-tree-torched-hezbollah-supporters-block-roads-139142802",
+  "Al-Monitor: https://www.al-monitor.com/originals/2026/12/hezbollah-protests-escalate-lebanon-pm-vows-tougher-response-what-know",
+  "Yahoo: https://www.yahoo.com/news/world/articles/hezbollah-supporters-block-many-roads-060712346.html"
+ ],
+ "image_queries": [
+  "Beirut street",
+  "Hezbollah protest"
+ ],
+ "footage_queries": [
+  "Beirut street",
+  "Beirut International Airport",
+  "Lebanon protests",
+  "Hezbollah supporters",
+  "Martyrs Square Beirut",
+  "Lebanese Army",
+  "Bekaa Valley",
+  "Matn district",
+  "Beirut Corniche",
+  "Lebanon government"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "Tens of thousands of Hezbollah supporters blocked major roads in Beirut with burning tires and rubble.",
+   "src": "BBC, Israel National News, Yahoo",
+   "vis": {
+    "type": "headline",
+    "kicker": "BEIRUT STANDOFF",
+    "big": "Tens Of Thousands | Block Roads",
+    "sub": "Mass anti-government protests bring city to a standstill",
+    "subAt": "protests",
+    "photo": "img-0.jpg",
+    "see": "Beirut street",
+    "credit": "File photo: Vyacheslav Argenberg, CC BY 4.0"
+   }
+  },
+  {
+   "id": "01-photo",
+   "text": "Access to Beirut International Airport was blocked for hours, forcing travelers to walk down the highway carrying luggage.",
+   "src": "ABC News, Yahoo",
+   "vis": {
+    "type": "photo",
+    "photo": "img-1.jpg",
+    "caption": "Travelers walk to airport",
+    "at": "airport",
+    "see": "Beirut International Airport",
+    "credit": "File photo: Unknown photographer, Public domain"
+   }
+  },
+  {
+   "id": "02-photo",
+   "text": "A large Christmas tree in Martyrs' Square was set ablaze, though protest organizers denied involvement.",
+   "src": "BBC, ABC News, Yahoo",
+   "vis": {
+    "type": "photo",
+    "photo": "img-2.jpg",
+    "caption": "Christmas tree set ablaze",
+    "at": "tree",
+    "see": "Martyrs Square Beirut",
+    "credit": "File photo: Unknown photographer, Public domain"
+   }
+  },
+  {
+   "id": "03-quote",
+   "text": "Prime Minister Nawaf Salam said blocking roads and burning trees sows and fuels discord.",
+   "src": "Israel National News, BBC, Yahoo",
+   "vis": {
+    "type": "quote",
+    "quote": "Blocking roads and burning trees in Beirut sows and fuels discord.",
+    "who": "Nawaf Salam, Prime Minister",
+    "at": "Salam",
+    "photo": "img-3.jpg",
+    "see": "Nawaf Salam",
+    "credit": "File photo: Ali.chawki.akil, CC0"
+   },
+   "say": "Prime Minister Nuh-wahf Suh-lahm said blocking roads and burning trees sows and fuels discord."
+  },
+  {
+   "id": "04-quote",
+   "text": "Hezbollah member of parliament Hassan Ezzeddine stated that the government's failure to stop Israeli attacks has \"exhausted the patience\" of supporters, adding that the resistance's weapons cannot be confiscated as long as there is an occupation.",
+   "src": "Yahoo",
+   "vis": {
+    "type": "quote",
+    "quote": "The Resistance's weapons cannot be confiscated as long as there is an occupation.",
+    "who": "Hassan Ezzeddine, MP",
+    "at": "patience",
+    "photo": "img-4.jpg",
+    "see": "Hassan Ezzeddine",
+    "credit": "File photo: Unknown authorUnknown author, Public domain"
+   },
+   "say": "Hezbollah member of parliament Huh-sahn Ezzeddine stated that the government's failure to stop Israeli attacks has \"exhausted the patience\" of supporters, adding that the resistance's weapons cannot be confiscated as long as there is an occupation."
+  },
+  {
+   "id": "05-photo",
+   "text": "The army intervened and cleared the roads by eleven in the morning.",
+   "src": "Yahoo",
+   "vis": {
+    "type": "photo",
+    "photo": "img-0.jpg",
+    "caption": "Army restores control",
+    "at": "intervened",
+    "see": "Lebanese Army",
+    "credit": "File photo: Vyacheslav Argenberg, CC BY 4.0"
+   }
+  },
+  {
+   "id": "06-outro",
+   "text": "How can Lebanon resolve this deep political standoff without further conflict? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How can Lebanon resolve this deep political standoff?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Vyacheslav Argenberg, CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Streets_of_Beirut,_Lebanon.jpg",
+   "title": "Streets of Beirut, Lebanon.jpg",
+   "q": "Beirut street"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: Unknown photographer, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Beirut_International_Airport_1955.jpg",
+   "title": "Beirut International Airport 1955.jpg",
+   "q": "Beirut International Airport"
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: Unknown photographer, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Beirut_Martyrs_Square.jpg",
+   "title": "Beirut Martyrs Square.jpg",
+   "q": "Martyrs Square Beirut"
+  },
+  {
+   "file": "img-3.jpg",
+   "credit": "File photo: Ali.chawki.akil, CC0",
+   "page": "https://commons.wikimedia.org/wiki/File:Nawaf_Salam_phoenicia.jpg",
+   "title": "Nawaf Salam phoenicia.jpg",
+   "q": "Nawaf Salam"
+  },
+  {
+   "file": "img-4.jpg",
+   "credit": "File photo: Unknown authorUnknown author, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Emir_Bashir_Street,_Beirut_1910.jpg",
+   "title": "Emir Bashir Street, Beirut 1910.jpg",
+   "q": "Beirut street"
+  }
+ ],
+ "clips": [],
+ "ipa": {
+  "Hezbollah": "ˌhɛzbəˈlɑː",
+  "Nuh-wahf": "nəˈwɑːf",
+  "Suh-lahm": "səˈlɑːm",
+  "Huh-sahn": "həˈsɑːn"
+ },
+ "ms_voice": "en-US-Serena:DragonHDLatestNeural",
+ "ms_fallback": "en-US-SerenaMultilingualNeural",
+ "ms_rate": "+0%",
+ "ms_pitch": "+0Hz",
+ "ms_volume": "+0%",
+ "ms_punch": "soft"
+}
