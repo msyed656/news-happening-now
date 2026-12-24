@@ -1,12 +1,6 @@
 {
  "checks": [
   {
-   "at": "2026-12-18T23:09:47.928Z",
-   "ok": true,
-   "problems": [],
-   "actions": []
-  },
-  {
    "at": "2026-12-18T23:17:44.946Z",
    "ok": true,
    "problems": [],
@@ -7012,6 +7006,44 @@
    "actions": [
     "restarted the hourly Short chain"
    ]
+  },
+  {
+   "at": "2026-12-24T11:15:52.739Z",
+   "ok": false,
+   "problems": [
+    {
+     "what": "Hourly Short is late",
+     "detail": "last one uploaded 8.9 h ago: https://youtube.com/shorts/BZA5AwG-Nak"
+    },
+    {
+     "what": "4-hourly long-form is late",
+     "detail": "last one uploaded 14.2 h ago: https://youtube.com/shorts/cmysh5SR18U"
+    },
+    {
+     "what": "Run 51562148379 failed",
+     "detail": "Network or Gemini rate-limit hiccup.",
+     "fix": "retry",
+     "log": "make\tMake the video\t2026-12-24T10:40:45.3934372Z topic scoring skipped: Gemini kept failing\nmake\tMake the video\t2026-12-24T10:42:24.6603869Z   throw new Error('Gemini kept failing');\nmake\tMake the video\t2026-12-24T10:42:24.6605969Z Error: Gemini kept failing\nmake\tMake the video\t2026-12-24T10:42:24.6667069Z ##[error]Process completed with exit code 1."
+    },
+    {
+     "what": "Run 51557146807 failed",
+     "detail": "YouTube login no longer works: the refresh token or client secret changed. Re-authorize and update the YT_* secrets.",
+     "fix": "human",
+     "log": "make\tMake the video\t2026-12-24T10:15:38.9097281Z 0 5.129 The UN just failed to pick a leader for the first \nmake\tMake the video\t2026-12-24T10:19:42.6734784Z UN Approves Caretaker Chief After Security Council Fails For First Time #shorts\nmake\tMake the video\t2026-12-24T10:19:42.8554878Z if (!tok.access_token) throw new Error('YouTube auth failed: ' + (tok.error || 'no token'));\nmake\tMake the video\t2026-12-24T10:19:42.8559308Z Error: YouTube auth failed: invalid_grant\nmake\tMake the video\t2026-12-24T10:19:42.9076125Z UPLOAD FAILED: \nmake\tMake the video\t2026-12-24T10:19:42.9488386Z ##[error]Process completed with exit code 1."
+    },
+    {
+     "what": "Run 51552029002 failed",
+     "detail": "YouTube login no longer works: the refresh token or client secret changed. Re-authorize and update the YT_* secrets.",
+     "fix": "human",
+     "log": "make\tUNKNOWN STEP\t2026-12-24T09:48:24.5158827Z Error: YouTube auth failed: invalid_grant\nmake\tUNKNOWN STEP\t2026-12-24T09:48:24.5471281Z UPLOAD FAILED: \nmake\tUNKNOWN STEP\t2026-12-24T09:48:24.5877100Z ##[error]Process completed with exit code 1.\nmake\tUNKNOWN STEP\t2026-12-24T09:48:25.5941759Z (node:4824) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.\nmake\tUNKNOWN STEP\t2026-12-24T09:48:27.6068535Z ^[[36;1mgit commit -qm \"story: $(cat .last-story 2>/dev/null || echo failed run)\"^[[0m\nmake\tUNKNOWN STEP\t2026-12-24T09:48:27.6068955Z ^[[36;1m# several runs can finish together: retry, and on a clash keep this run's records (never fails the run)^[[0m"
+    },
+    {
+     "what": "YouTube login check failed",
+     "detail": "invalid_grant: re-authorize the channel and update YT_REFRESH_TOKEN",
+     "fix": "human"
+    }
+   ],
+   "actions": []
   }
  ],
  "status": "Hourly Short is late; 4-hourly long-form is late; Run 51562148379 failed; Run 51557146807 failed; Run 51552029002 failed; YouTube login check failed"
