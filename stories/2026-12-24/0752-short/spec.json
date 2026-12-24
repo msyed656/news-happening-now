@@ -1,0 +1,230 @@
+{
+ "id": "0752-short",
+ "flavor": "mystery",
+ "format": "short",
+ "style": "journalism",
+ "tone": "tragedy",
+ "comp": "studio",
+ "voice": "ms:en-US-SerenaMultilingualNeural",
+ "date": "Dec 24, 2026",
+ "region": "Austin, Texas",
+ "title": "ICE Officer Shoots Venezuelan Driver In Austin #shorts",
+ "story": "Venezuelan man shot by ICE in Texas released from federal custody",
+ "sources": [
+  "The Guardian: https://www.theguardian.com/us-news/2026/dec/23/venezuelan-man-shot-by-ice-in-texas-released",
+  "Yahoo: https://www.yahoo.com/news/articles/venezuelan-man-shot-us-immigration-045631138.html",
+  "The Rio Times: https://www.riotimesonline.com/venezuelan-shot-by-ice-officer-freed-austin/",
+  "Newsweek: https://www.newsweek.com/man-shot-ice-texas-key-witness-after-release-federal-custody-12865106",
+  "ms: https://www.ms.now/news/wilber-rafael-garces-perez-doordash-driver-shot-by-ice-released-texas"
+ ],
+ "image_queries": [
+  "Austin Texas skyline",
+  "Travis County Courthouse"
+ ],
+ "footage_queries": [
+  "Austin Texas police car",
+  "Austin Texas street",
+  "Austin Texas downtown",
+  "ICE processing center Texas",
+  "US immigration enforcement",
+  "Texas courtroom judge",
+  "Austin Texas Capitol",
+  "Travis County building",
+  "Texas highway traffic stop",
+  "Austin Texas neighborhood"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "A 28-year-old Venezuelan delivery driver shot in the back by an ICE officer is finally free, according to Newsweek and ms.",
+   "src": "Newsweek, ms",
+   "vis": {
+    "type": "headline",
+    "kicker": "ICE SHOOTING",
+    "big": "Driver Shot | By ICE Freed",
+    "sub": "Released from federal custody in Austin",
+    "subAt": "Austin",
+    "photo": "img-0.jpg",
+    "see": "Austin Texas",
+    "credit": "File photo: 3steph14, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "01-photo",
+   "text": "The Guardian reports 28-year-old Wilber Rafael Garces Perez was shot during a September traffic stop in Austin.",
+   "src": "The Guardian",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-0.mp4",
+    "caption": "Traffic stop shooting in Austin",
+    "at": "Austin",
+    "see": "Austin Texas street",
+    "credit": "FILE FOOTAGE: Lars Plougmann, 2013, CC BY-SA 2.0"
+   },
+   "say": "The Guardian reports 28-year-old Wilber Rah-fee-el Gar-sez Perrez was shot during a September traffic stop in Austin."
+  },
+  {
+   "id": "02-number",
+   "text": "Yahoo says he pleaded guilty to a misdemeanor assault charge and received time served.",
+   "src": "Yahoo",
+   "vis": {
+    "type": "number",
+    "title": "Plea and Detention",
+    "items": [
+     {
+      "value": "28",
+      "label": "Age of driver"
+     },
+     {
+      "value": "3",
+      "label": "Months detained"
+     }
+    ],
+    "bg": "clip-2.mp4",
+    "credit": "FILE FOOTAGE: Lars Plougmann, 2013, CC BY-SA 2.0"
+   }
+  },
+  {
+   "id": "03-photo",
+   "text": "The Rio Times reports he was handed over to the Travis County District Attorney rather than being deported.",
+   "src": "The Rio Times",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-1.mp4",
+    "caption": "Handed to local prosecutors",
+    "at": "deported",
+    "see": "Travis County Courthouse",
+    "credit": "FILE FOOTAGE: Lars Plougmann, 2013, CC BY-SA 2.0"
+   }
+  },
+  {
+   "id": "04-versus",
+   "text": "But ms notes his next immigration steps and removal order status remain unconfirmed.",
+   "src": "ms",
+   "vis": {
+    "type": "versus",
+    "left": {
+     "label": "State",
+     "value": "Cooperating as witness",
+     "at": "notes"
+    },
+    "right": {
+     "label": "Immigration",
+     "value": "Status is pending",
+     "at": "unconfirmed"
+    },
+    "bg": "clip-6.mp4",
+    "credit": "FILE FOOTAGE: U.S. Immigration and Customs Enforcement, 2011, Public domain (US government, DVIDS)"
+   }
+  },
+  {
+   "id": "05-outro",
+   "text": "How do we prevent routine traffic stops from turning into shootings? Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How do we prevent routine traffic stops?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: 3steph14, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Austin_texas.jpg",
+   "title": "Austin texas.jpg",
+   "q": "Austin Texas"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: Matthew Rutledge from Austin, TX, CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Travis_County_Courthouse.jpg",
+   "title": "Travis County Courthouse.jpg",
+   "q": "Travis County Courthouse"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: Lars Plougmann, 2013, CC BY-SA 2.0",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Austin,_Texas_filmed_with_a_drone.webm",
+   "title": "Austin, Texas filmed with a drone.webm",
+   "q": "Austin Texas street",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: Lars Plougmann, 2013, CC BY-SA 2.0",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Austin,_Texas_filmed_with_a_drone.webm",
+   "title": "Austin, Texas filmed with a drone.webm",
+   "q": "Austin Texas street",
+   "seg": 1
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "FILE FOOTAGE: Lars Plougmann, 2013, CC BY-SA 2.0",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Austin,_Texas_filmed_with_a_drone.webm",
+   "title": "Austin, Texas filmed with a drone.webm",
+   "q": "Austin Texas street",
+   "seg": 2
+  },
+  {
+   "file": "clip-3.mp4",
+   "credit": "FILE FOOTAGE: U.S. Immigration and Customs Enforcement, 2025, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:United_States_Immigration_and_Customs_Enforcement_(ICE)_Houston_arrests_1,500%2B_criminal_aliens,_gang_members,_foreign_fugitives_%26_immigration_offenders.webm",
+   "title": "United States Immigration and Customs Enforcement (ICE) Houston arrests 1,500+ criminal aliens, gang members, foreign fugitives & immigration offenders.webm",
+   "q": "US immigration enforcement",
+   "seg": 0
+  },
+  {
+   "file": "clip-4.mp4",
+   "credit": "FILE FOOTAGE: U.S. Immigration and Customs Enforcement, 2025, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:United_States_Immigration_and_Customs_Enforcement_(ICE)_Houston_arrests_1,500%2B_criminal_aliens,_gang_members,_foreign_fugitives_%26_immigration_offenders.webm",
+   "title": "United States Immigration and Customs Enforcement (ICE) Houston arrests 1,500+ criminal aliens, gang members, foreign fugitives & immigration offenders.webm",
+   "q": "US immigration enforcement",
+   "seg": 1
+  },
+  {
+   "file": "clip-5.mp4",
+   "credit": "FILE FOOTAGE: U.S. Immigration and Customs Enforcement, 2025, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:United_States_Immigration_and_Customs_Enforcement_(ICE)_Houston_arrests_1,500%2B_criminal_aliens,_gang_members,_foreign_fugitives_%26_immigration_offenders.webm",
+   "title": "United States Immigration and Customs Enforcement (ICE) Houston arrests 1,500+ criminal aliens, gang members, foreign fugitives & immigration offenders.webm",
+   "q": "US immigration enforcement",
+   "seg": 2
+  },
+  {
+   "file": "clip-6.mp4",
+   "credit": "FILE FOOTAGE: U.S. Immigration and Customs Enforcement, 2011, Public domain (US government, DVIDS)",
+   "old": true,
+   "rel": true,
+   "page": "https://www.dvidshub.net/video/139097/operation-cross-check-san-jose",
+   "title": "Operation Cross Check San Jose",
+   "q": "Austin Texas neighborhood",
+   "seg": 0
+  }
+ ],
+ "ipa": {
+  "Rah-fee-el": "ɹˈɑːfiɛl",
+  "Gar-sez": "ɡɑːɹsˈɛz",
+  "Perrez": "pˈɛɹɛz"
+ },
+ "ms_voice": "en-US-Serena:DragonHDLatestNeural",
+ "ms_fallback": "en-US-SerenaMultilingualNeural",
+ "ms_rate": "+0%",
+ "ms_pitch": "+0Hz",
+ "ms_volume": "+0%",
+ "ms_punch": "soft"
+}

@@ -1,13 +1,6 @@
 {
  "covered": [
   {
-   "title": "16 migrants dead after boat sinks off Italian island: \"Small children lying lifeless on the beach\"",
-   "topic": "",
-   "kind": "short",
-   "flavor": "news",
-   "at": "2026-12-18T19:42:07.415Z"
-  },
-  {
    "title": "Astronomers Baffled by 13-Billion-Year-Old Star That Seems to Have Gotten Ahead of Cosmic Evolution",
    "topic": "ancient star mystery",
    "kind": "long",
@@ -1399,21 +1392,19 @@
    "kind": "short",
    "flavor": "news",
    "at": "2026-12-24T07:49:54.344Z"
+  },
+  {
+   "title": "Venezuelan man shot by ICE in Texas released from federal custody",
+   "topic": "",
+   "kind": "short",
+   "flavor": "mystery",
+   "at": "2026-12-24T08:02:09.776Z"
   }
  ],
- "styleIdx": 2,
- "lastStyle": "editorial",
+ "styleIdx": 0,
+ "lastStyle": "journalism",
  "voice": "serena",
  "log": [
-  {
-   "at": "2026-12-15T14:11:47.738Z",
-   "kind": "short",
-   "dir": "stories/2026-12-15/1408-short",
-   "style": "editorial",
-   "voice": "brian",
-   "youtube": "https://youtube.com/shorts/5MalKTNV4v8",
-   "upload_error": null
-  },
   {
    "at": "2026-12-15T15:20:19.070Z",
    "kind": "long",
@@ -4382,6 +4373,16 @@
    "flavor": "news",
    "dir": "stories/2026-12-24/0738-short",
    "style": "editorial",
+   "voice": "serena",
+   "youtube": null,
+   "upload_error": "' + (tok.error || 'no token'));\n                             ^\n\nError: YouTube auth failed: invalid_grant\n    at file:///home/runner/work/news-happening-now/news-happening-now/tools/upload.mjs:14:30\n    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)\n\nNode.js v24.24.0\n"
+  },
+  {
+   "at": "2026-12-24T08:02:09.776Z",
+   "kind": "short",
+   "flavor": "mystery",
+   "dir": "stories/2026-12-24/0752-short",
+   "style": "journalism",
    "voice": "serena",
    "youtube": null,
    "upload_error": "' + (tok.error || 'no token'));\n                             ^\n\nError: YouTube auth failed: invalid_grant\n    at file:///home/runner/work/news-happening-now/news-happening-now/tools/upload.mjs:14:30\n    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)\n\nNode.js v24.24.0\n"
