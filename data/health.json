@@ -1,19 +1,6 @@
 {
  "checks": [
   {
-   "at": "2026-12-19T06:44:35.329Z",
-   "ok": false,
-   "problems": [
-    {
-     "what": "Run 50447014176 failed",
-     "detail": "Azure voice failed: check AZURE_SPEECH_KEY / region, or the free monthly limit.",
-     "fix": "human",
-     "log": "make\tUNKNOWN STEP\t2026-12-19T05:42:43.9961707Z Error: a video with this title is already on the channel\nmake\tUNKNOWN STEP\t2026-12-19T05:42:44.0021735Z UPLOAD FAILED: \nmake\tUNKNOWN STEP\t2026-12-19T05:42:44.0292783Z ##[error]Process completed with exit code 1.\nmake\tUNKNOWN STEP\t2026-12-19T05:42:44.9471361Z (node:4723) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.\nmake\tUNKNOWN STEP\t2026-12-19T05:42:47.3762238Z ^[[36;1mgit commit -qm \"story: $(cat .last-story 2>/dev/null || echo failed run)\"^[[0m\nmake\tUNKNOWN STEP\t2026-12-19T05:42:47.3762707Z ^[[36;1m# several runs can finish together: retry, and on a clash keep this run's records (never fails the run)^[[0m"
-    }
-   ],
-   "actions": []
-  },
-  {
    "at": "2026-12-19T07:16:00.573Z",
    "ok": false,
    "problems": [
@@ -7367,6 +7354,19 @@
   },
   {
    "at": "2026-12-24T18:07:09.750Z",
+   "ok": false,
+   "problems": [
+    {
+     "what": "Run 51620503277 failed",
+     "detail": "Azure voice failed: check AZURE_SPEECH_KEY / region, or the free monthly limit.",
+     "fix": "human",
+     "log": "make\tMake the video\t2026-12-24T17:27:05.8943162Z if (!out) throw new Error('script failed the format gate');\nmake\tMake the video\t2026-12-24T17:27:05.8943758Z Error: script failed the format gate\nmake\tMake the video\t2026-12-24T17:27:05.9047023Z ##[error]Process completed with exit code 1."
+    }
+   ],
+   "actions": []
+  },
+  {
+   "at": "2026-12-24T18:22:38.161Z",
    "ok": false,
    "problems": [
     {
