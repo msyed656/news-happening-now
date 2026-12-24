@@ -1,0 +1,259 @@
+{
+ "id": "0338-short",
+ "flavor": "mystery",
+ "format": "short",
+ "style": "journalism",
+ "tone": "conflict",
+ "comp": "studio",
+ "voice": "ms:en-US-SerenaMultilingualNeural",
+ "date": "Dec 24, 2026",
+ "region": "United States and China",
+ "title": "US and China Extend Trade Truce Until July 2027 #shorts",
+ "story": "US, China to extend trade truce for six months despite chip tensions",
+ "sources": [
+  "DW: https://www.dw.com/en/us-china-extend-trade-truce-by-six-months-amid-ai-chip-tensions/a-80290366?maca=en-rss-en-all-1573-rdf",
+  "BBC: https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
+  "CNBC: https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html",
+  "The Guardian: https://www.theguardian.com/us-news/2026/dec/23/us-china-extend-trade-truce",
+  "The Columbian: https://www.columbian.com/news/2026/dec/23/u-s-and-china-agree-to-extend-trade-truce-by-another-6-months/"
+ ],
+ "image_queries": [
+  "Scott Bessent",
+  "Donald Trump"
+ ],
+ "footage_queries": [
+  "US Treasury Department",
+  "White House Washington DC",
+  "Beijing Tiananmen Square",
+  "Busan South Korea skyline",
+  "US Capitol Washington DC",
+  "Florida resort Doral",
+  "shipping containers port",
+  "microchip manufacturing",
+  "stocks trading floor",
+  "G20 summit"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "Tariffs climbed as high as 145% before the US and China signed a trade truce in Busan.",
+   "src": "DW, The Guardian",
+   "vis": {
+    "type": "headline",
+    "kicker": "TRADE TRUCE",
+    "big": "Tariffs Hit | 145 Percent",
+    "sub": "Prior trade war",
+    "subAt": "Tariffs",
+    "photo": "clip-6.mp4",
+    "see": "Busan South Korea",
+    "credit": "Footage: The White House, 2026, Public domain"
+   },
+   "say": "Tariffs climbed as high as 145% before the US and China signed a trade truce in Pooss-ahn."
+  },
+  {
+   "id": "01-photo",
+   "text": "Scott Bessent and Jamieson Greer announced a six month extension keeping the pact in effect until July 10, 2027.",
+   "src": "DW, BBC, CNBC, The Guardian, The Columbian",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-7.mp4",
+    "caption": "Scott Bessent announcement",
+    "at": "Scott",
+    "see": "Scott Bessent",
+    "credit": "Footage: The White House, 2026, Public domain"
+   },
+   "say": "Scott Bessunt and Jamieson Greer announced a six month extension keeping the pact in effect until July 10, 2027."
+  },
+  {
+   "id": "02-quote",
+   "text": "Donald Trump said both sides will avoid further escalation and keep tariffs steady.",
+   "src": "DW, CNBC",
+   "vis": {
+    "type": "quote",
+    "quote": "Both sides will avoid further escalation. That means tariffs",
+    "who": "Donald Trump, US President",
+    "at": "Trump",
+    "see": "Donald Trump",
+    "bg": "clip-6.mp4",
+    "credit": "Footage: The White House, 2026, Public domain"
+   }
+  },
+  {
+   "id": "03-headline",
+   "text": "Congress passed legislation tightening export controls on advanced chips this week.",
+   "src": "DW, CNBC, The Guardian, The Columbian",
+   "vis": {
+    "type": "headline",
+    "kicker": "CHIP CONTROLS",
+    "big": "New Rules | On Chips",
+    "sub": "Passed by Congress",
+    "subAt": "Congress",
+    "photo": "clip-8.mp4",
+    "see": "US Capitol Washington DC",
+    "credit": "Footage: The White House, 2026, Public domain"
+   }
+  },
+  {
+   "id": "04-photo",
+   "text": "Donald Trump has not yet confirmed if he will sign the export control curbs into law.",
+   "src": "DW, BBC, CNBC, The Guardian, The Columbian",
+   "vis": {
+    "type": "photo",
+    "photo": "img-2.jpg",
+    "caption": "Pending signature",
+    "at": "confirmed",
+    "see": "White House Washington DC",
+    "credit": "File photo: G. Edward Johnson, CC BY 4.0"
+   }
+  },
+  {
+   "id": "05-outro",
+   "text": "How will these chip controls impact future trade talks? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How will these chip controls impact future trade talks?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Congressman Byron Donalds Press Office, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Secretary_of_the_Treasury_Scott_Bessent_with_Congressman_Byron_Donalds_in_May_2025.jpg",
+   "title": "Secretary of the Treasury Scott Bessent with Congressman Byron Donalds in May 2025.jpg",
+   "q": "Scott Bessent"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: Babu595, CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:The_US_Capitol_in_Washington_DC.jpg",
+   "title": "The US Capitol in Washington DC.jpg",
+   "q": "US Capitol Washington DC"
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: G. Edward Johnson, CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:2026-07-10_helipad_construction_White_House_Washington_DC_11-41-39.jpg",
+   "title": "2026-07-10 helipad construction White House Washington DC 11-41-39.jpg",
+   "q": "White House Washington DC"
+  },
+  {
+   "file": "img-3.jpg",
+   "credit": "File photo: Department of Treasury, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Scott_Bessent_meets_Ho_Duc_Phoc_(2025).jpg",
+   "title": "Scott Bessent meets Ho Duc Phoc (2025).jpg",
+   "q": "Scott Bessent"
+  },
+  {
+   "file": "img-4.jpg",
+   "credit": "File photo: The White House from Washington, DC, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:President_Trump_Visits_St._John%27s_Episcopal_Church_(49963649028).jpg",
+   "title": "President Trump Visits St. John's Episcopal Church (49963649028).jpg",
+   "q": "Donald Trump"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: Chief National Guard Bureau, 2021, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:210112-Z-DZ751-0001_B-roll_of_Army_Gen._Daniel_Hokanson_visiting_National_Guard_members_preparing_to_support_the_upcoming_inauguration,_U.S._Capitol,_Washington,_D.C.,_Jan._12,_2021.webm",
+   "title": "210112-Z-DZ751-0001 B-roll of Army Gen. Daniel Hokanson visiting National Guard members preparing to support the upcoming inauguration, U.S. Capitol, Washington, D.C., Jan. 12, 2021.webm",
+   "q": "US Capitol Washington DC",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: Chief National Guard Bureau, 2021, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:210112-Z-DZ751-0001_B-roll_of_Army_Gen._Daniel_Hokanson_visiting_National_Guard_members_preparing_to_support_the_upcoming_inauguration,_U.S._Capitol,_Washington,_D.C.,_Jan._12,_2021.webm",
+   "title": "210112-Z-DZ751-0001 B-roll of Army Gen. Daniel Hokanson visiting National Guard members preparing to support the upcoming inauguration, U.S. Capitol, Washington, D.C., Jan. 12, 2021.webm",
+   "q": "US Capitol Washington DC",
+   "seg": 1
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "FILE FOOTAGE: Chief National Guard Bureau, 2021, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:210112-Z-DZ751-0001_B-roll_of_Army_Gen._Daniel_Hokanson_visiting_National_Guard_members_preparing_to_support_the_upcoming_inauguration,_U.S._Capitol,_Washington,_D.C.,_Jan._12,_2021.webm",
+   "title": "210112-Z-DZ751-0001 B-roll of Army Gen. Daniel Hokanson visiting National Guard members preparing to support the upcoming inauguration, U.S. Capitol, Washington, D.C., Jan. 12, 2021.webm",
+   "q": "US Capitol Washington DC",
+   "seg": 2
+  },
+  {
+   "file": "clip-3.mp4",
+   "credit": "FILE FOOTAGE: Palazzo Chigi, 2021, CC BY 3.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:-G20RomeSummit_-_L%E2%80%99arrivo_del_Presidente_della_Corea_del_Sud_Moon_Jae-in.webm",
+   "title": "-G20RomeSummit - L’arrivo del Presidente della Corea del Sud Moon Jae-in.webm",
+   "q": "G20 summit",
+   "seg": 0
+  },
+  {
+   "file": "clip-4.mp4",
+   "credit": "FILE FOOTAGE: Palazzo Chigi, 2021, CC BY 3.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:-G20RomeSummit_-_L%E2%80%99arrivo_del_Presidente_della_Corea_del_Sud_Moon_Jae-in.webm",
+   "title": "-G20RomeSummit - L’arrivo del Presidente della Corea del Sud Moon Jae-in.webm",
+   "q": "G20 summit",
+   "seg": 1
+  },
+  {
+   "file": "clip-5.mp4",
+   "credit": "FILE FOOTAGE: Palazzo Chigi, 2021, CC BY 3.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:-G20RomeSummit_-_L%E2%80%99arrivo_del_Presidente_della_Corea_del_Sud_Moon_Jae-in.webm",
+   "title": "-G20RomeSummit - L’arrivo del Presidente della Corea del Sud Moon Jae-in.webm",
+   "q": "G20 summit",
+   "seg": 2
+  },
+  {
+   "file": "clip-6.mp4",
+   "credit": "Footage: The White House, 2026, Public domain",
+   "old": false,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:President_Trump_Greets_the_President_of_the_People%27s_Republic_of_China,_Dec._16,_2026.webm",
+   "title": "President Trump Greets the President of the People's Republic of China, Dec. 16, 2026.webm",
+   "q": "Donald Trump",
+   "seg": 0
+  },
+  {
+   "file": "clip-7.mp4",
+   "credit": "Footage: The White House, 2026, Public domain",
+   "old": false,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:President_Trump_Greets_the_President_of_the_People%27s_Republic_of_China,_Dec._16,_2026.webm",
+   "title": "President Trump Greets the President of the People's Republic of China, Dec. 16, 2026.webm",
+   "q": "Donald Trump",
+   "seg": 1
+  },
+  {
+   "file": "clip-8.mp4",
+   "credit": "Footage: The White House, 2026, Public domain",
+   "old": false,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:President_Trump_Greets_the_President_of_the_People%27s_Republic_of_China,_Dec._16,_2026.webm",
+   "title": "President Trump Greets the President of the People's Republic of China, Dec. 16, 2026.webm",
+   "q": "Donald Trump",
+   "seg": 2
+  }
+ ],
+ "ipa": {
+  "Pooss-ahn": "pʊsˈɑːn",
+  "Bessunt": "ˈbɛsənt"
+ },
+ "ms_voice": "en-US-Serena:DragonHDLatestNeural",
+ "ms_fallback": "en-US-SerenaMultilingualNeural",
+ "ms_rate": "+0%",
+ "ms_pitch": "+0Hz",
+ "ms_volume": "+0%",
+ "ms_punch": "soft"
+}
