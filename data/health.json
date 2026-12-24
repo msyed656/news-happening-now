@@ -1,12 +1,6 @@
 {
  "checks": [
   {
-   "at": "2026-12-18T17:13:02.156Z",
-   "ok": true,
-   "problems": [],
-   "actions": []
-  },
-  {
    "at": "2026-12-18T17:23:54.836Z",
    "ok": true,
    "problems": [],
@@ -6448,7 +6442,45 @@
     }
    ],
    "actions": []
+  },
+  {
+   "at": "2026-12-24T05:25:18.899Z",
+   "ok": false,
+   "problems": [
+    {
+     "what": "Hourly Short is late",
+     "detail": "last one uploaded 3.1 h ago: https://youtube.com/shorts/BZA5AwG-Nak"
+    },
+    {
+     "what": "4-hourly long-form is late",
+     "detail": "last one uploaded 8.3 h ago: https://youtube.com/shorts/cmysh5SR18U"
+    },
+    {
+     "what": "Run 51510572605 failed",
+     "detail": "YouTube login no longer works: the refresh token or client secret changed. Re-authorize and update the YT_* secrets.",
+     "fix": "human",
+     "log": "make\tMake the video\t2026-12-24T05:17:40.9483568Z footage failed for \"construction collapse\": Commons busy (cirrussearch-too-busy-error)\nmake\tMake the video\t2026-12-24T05:18:53.5684580Z image search failed for \"U.S. Highway 83\": Commons busy (cirrussearch-too-busy-error)\nmake\tMake the video\t2026-12-24T05:23:03.6539710Z if (!tok.access_token) throw new Error('YouTube auth failed: ' + (tok.error || 'no token'));\nmake\tMake the video\t2026-12-24T05:23:03.6540979Z Error: YouTube auth failed: invalid_grant\nmake\tMake the video\t2026-12-24T05:23:03.6947303Z UPLOAD FAILED: \nmake\tMake the video\t2026-12-24T05:23:03.7353790Z ##[error]Process completed with exit code 1."
+    },
+    {
+     "what": "Run 51508058529 failed",
+     "detail": "YouTube login no longer works: the refresh token or client secret changed. Re-authorize and update the YT_* secrets.",
+     "fix": "human",
+     "log": "make\tMake the video\t2026-12-24T04:41:45.5838378Z ERROR: [youtube] xDX7FLe2e9o: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies\nmake\tMake the video\t2026-12-24T04:43:53.6172421Z footage failed for \"Palm Beach Florida\": Commons busy (cirrussearch-too-busy-error)\nmake\tMake the video\t2026-12-24T04:48:54.3928818Z if (!tok.access_token) throw new Error('YouTube auth failed: ' + (tok.error || 'no token'));\nmake\tMake the video\t2026-12-24T04:48:54.3930340Z Error: YouTube auth failed: invalid_grant\nmake\tMake the video\t2026-12-24T04:48:54.4448167Z UPLOAD FAILED: \nmake\tMake the video\t2026-12-24T04:48:54.4861726Z ##[error]Process completed with exit code 1."
+    },
+    {
+     "what": "Run 51506657131 failed",
+     "detail": "YouTube login no longer works: the refresh token or client secret changed. Re-authorize and update the YT_* secrets.",
+     "fix": "human",
+     "log": "make\tMake the video\t2026-12-24T04:24:17.5868572Z footage failed for \"Baric Serbia town\": Commons busy (cirrussearch-too-busy-error)\nmake\tMake the video\t2026-12-24T04:30:19.6220174Z if (!tok.access_token) throw new Error('YouTube auth failed: ' + (tok.error || 'no token'));\nmake\tMake the video\t2026-12-24T04:30:19.6221567Z Error: YouTube auth failed: invalid_grant\nmake\tMake the video\t2026-12-24T04:30:19.6530759Z UPLOAD FAILED: \nmake\tMake the video\t2026-12-24T04:30:19.6814930Z ##[error]Process completed with exit code 1."
+    },
+    {
+     "what": "YouTube login check failed",
+     "detail": "invalid_grant: re-authorize the channel and update YT_REFRESH_TOKEN",
+     "fix": "human"
+    }
+   ],
+   "actions": []
   }
  ],
- "status": "Hourly Short is late; 4-hourly long-form is late; Run 51508058529 failed; Run 51506657131 failed; Run 51501933546 failed; YouTube login check failed"
+ "status": "Hourly Short is late; 4-hourly long-form is late; Run 51510572605 failed; Run 51508058529 failed; Run 51506657131 failed; YouTube login check failed"
 }
