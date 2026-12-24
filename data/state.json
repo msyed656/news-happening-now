@@ -1,6 +1,20 @@
 {
  "covered": [
   {
+   "title": "Ahead of Luigi Mangione's sentencing, Brian Thompson's family voices sorrow and loss",
+   "topic": "",
+   "kind": "short",
+   "flavor": "care",
+   "at": "2026-12-18T22:12:12.798Z"
+  },
+  {
+   "title": "Federal judge sentences Luigi Mangione to 35 years in prison",
+   "topic": "luigi mangione trial",
+   "kind": "long",
+   "flavor": "news",
+   "at": "2026-12-18T23:28:50.498Z"
+  },
+  {
    "title": "A NATO Country's Defense Minister Says Moscow Has 'Begun Preparations For a Possible Attack Against NATO'",
    "topic": "russia nato tensions",
    "kind": "short",
@@ -1377,34 +1391,38 @@
    "topic": "apple iphone security attack",
    "kind": "long",
    "flavor": "care",
-   "at": "2026-12-24T10:19:42.929Z"
+   "at": "2026-12-24T11:13:37.315Z"
   },
   {
    "title": "Ukrainians skeptical as U.S.-brokered Christmas ceasefire takes effect",
    "topic": "",
-   "kind": "short",
-   "flavor": "mystery",
-   "at": "2026-12-24T11:20:58.167Z"
-  },
-  {
-   "title": "Christmas Eve travelers can expect heavy rain and snow across the eastern US",
-   "topic": "christmas winter storm",
-   "kind": "short",
-   "flavor": "care",
-   "at": "2026-12-24T11:53:25.790Z"
-  },
-  {
-   "title": "Bombing at funeral in northwest Pakistan kills at least 19, police say",
-   "topic": "pakistan funeral bombing",
-   "kind": "short",
+   "kind": "long",
    "flavor": "news",
-   "at": "2026-12-24T12:19:08.678Z"
+   "at": "2026-12-24T12:43:55.102Z"
   }
  ],
- "styleIdx": 0,
- "lastStyle": "journalism",
- "voice": "brian",
+ "styleIdx": 2,
+ "lastStyle": "editorial",
+ "voice": "serena",
  "log": [
+  {
+   "at": "2026-12-15T18:11:31.586Z",
+   "kind": "short",
+   "dir": "stories/2026-12-15/1808-short",
+   "style": "editorial",
+   "voice": "brian",
+   "youtube": "https://youtube.com/shorts/PTwlc1_WRyk",
+   "upload_error": null
+  },
+  {
+   "at": "2026-12-15T19:40:46.711Z",
+   "kind": "long",
+   "dir": "stories/2026-12-15/1842-long",
+   "style": "journalism",
+   "voice": "female",
+   "youtube": "https://youtube.com/shorts/19OWDa76fEw",
+   "upload_error": null
+  },
   {
    "at": "2026-12-15T20:10:17.079Z",
    "kind": "short",
@@ -4363,34 +4381,14 @@
    "upload_error": "' + (tok.error || 'no token'));\n                             ^\n\nError: YouTube auth failed: invalid_grant\n    at file:///home/runner/work/news-happening-now/news-happening-now/tools/upload.mjs:14:30\n    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)\n\nNode.js v24.24.0\n"
   },
   {
-   "at": "2026-12-24T11:20:58.168Z",
-   "kind": "short",
-   "flavor": "mystery",
-   "dir": "stories/2026-12-24/1108-short",
-   "style": "journalism",
-   "voice": "serena",
+   "at": "2026-12-24T12:43:55.103Z",
+   "kind": "long",
+   "flavor": "news",
+   "dir": "stories/2026-12-24/1117-long",
+   "style": "editorial",
+   "voice": "puck",
    "youtube": null,
    "upload_error": "' + (tok.error || 'no token'));\n                             ^\n\nError: YouTube auth failed: invalid_grant\n    at file:///home/runner/work/news-happening-now/news-happening-now/tools/upload.mjs:14:30\n    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)\n\nNode.js v24.24.0\n"
-  },
-  {
-   "at": "2026-12-24T11:53:25.790Z",
-   "kind": "short",
-   "flavor": "care",
-   "dir": "stories/2026-12-24/1138-short",
-   "style": "poster",
-   "voice": "serena",
-   "youtube": "https://youtube.com/shorts/4ySdoV4-rew",
-   "upload_error": null
-  },
-  {
-   "at": "2026-12-24T12:19:08.678Z",
-   "kind": "short",
-   "flavor": "news",
-   "dir": "stories/2026-12-24/1209-short",
-   "style": "journalism",
-   "voice": "brian",
-   "youtube": "https://youtube.com/shorts/uAVY3gHdpj8",
-   "upload_error": null
   }
  ]
 }
