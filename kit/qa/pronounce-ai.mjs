@@ -21,7 +21,7 @@ const MONTHS = /^(january|february|march|april|may|june|july|august|september|oc
 const words = new Map();
 for (const sc of spec.scenes) for (const sent of (sc.say ?? sc.text).split(/(?<=[.?!])\s+/)) for (const [n, w] of (sent.match(/[A-Za-z][A-Za-z'\-]*[A-Za-z]/g) || []).entries()) { if (n === 0 && !/^[A-Z][a-z]+[A-Z]/.test(w)) continue; // a sentence's first word is capitalised anyway
   const c = w.replace(/'s$/, ''); if (c.length < 4 || /^[A-Z]{2,}$/.test(c)) continue; // acronyms: pronounce-qa.mjs
-  if ((/^[A-Z]/.test(c) || c.length >= 9) && !known.has(c.toLowerCase())) words.set(c, null);
+  if ((/^[A-Z]/.test(c) || c.length >= 9) && !known.has(c.toLowerCase()) && !(spec.ipa || {})[c]) words.set(c, null); // already given exact sounds: leave it
 }
 delete spec.pronunciation_hold;
 if (!words.size) { fs.writeFileSync(P, JSON.stringify(spec, null, 1)); process.exit(0); }
@@ -48,13 +48,16 @@ for (const f of fixes) {
       for (const o of [].concat(more).map(String).filter(Boolean).slice(0, 3)) { const after = await read(o); const sc = score(after, f.ipa); if (sc < bs) { bs = sc; best = { o, after }; } }
     } catch { /* keep round 1 */ } }
   const ok = bs <= 1 && bs < score(before, f.ipa);
+  // EXACT SOUNDS (23 Dec, from eins78/agent-skills text-to-speech): the voices obey IPA directly, so a name no respelling
+  // could fix is now sent as IPA instead of holding the upload. Only clean IPA counts.
+  const ipa = String(f.ipa).replace(/[\/\[\]\s.]/g, '').replace(/r/g, 'ɹ').replace(/g/g, 'ɡ'); const clean = /^[a-zæðŋɐɑɒɔəɚɛɜɝɡɪɫɹɾʃʊʌʒʔθᵻˈˌː]{2,40}$/.test(ipa) && /[ˈˌ]/.test(ipa);
   // a lowercase word is ordinary vocabulary the voice reads from its dictionary ("currently", "structural",
   // "unconfirmed" were held on 16 Dec only because two IPA spellings differed): improve it when a respelling reads
   // closer, never hold the upload for it. Names (capitalised) still hold, per the operator's rule.
   // stress alone differs but every sound is right (Maureen: MAW-reen vs maw-REEN, both American): improve, never hold
   const common = /^[a-z]/.test(w) || MONTHS.test(w) || f.proper === false || dist(norm(before), norm(f.ipa)) <= 1;
   console.log(`${ok ? 'FIXED' : common ? 'OK   ' : 'KEPT '} ${w}: voice /${before}/  correct ${f.ipa}  best "${best.o}" -> /${best.after}/`);
-  if (!ok) { if (!common) bad.push(w); continue; } n++;
+  if (!ok) { if (!common) { if (clean) { (spec.ipa ||= {})[w] = ipa; n++; console.log(`      ${w}: sent as exact sounds /${ipa}/`); } else bad.push(w); } continue; } n++; if (clean) (spec.ipa ||= {})[best.o] = ipa;
   for (const sc of spec.scenes) { const s = sc.say ?? sc.text; if (new RegExp(`\\b${esc(w)}\\b`).test(s)) sc.say = s.replace(new RegExp(`\\b${esc(w)}\\b`, 'g'), best.o); }
 }
 // operator 16 Dec: "has to have correct pronunciation before posting": a word that is still wrong holds the upload

@@ -260,12 +260,12 @@ const fit = ['tragedy', 'conflict'].includes(out.tone) ? ['journalism', 'editori
 const style = fit.find((x) => x !== state.lastStyle) || fit[0]; const si = STYLES.indexOf(style);
 // long videos use the free unlimited voice (Azure's free characters go to Shorts); mystery Shorts are Serena's, news and
 // care Shorts alternate Serena / Brian. Long and mystery videos leave that alternation alone.
-const voice = long ? 'michael' : FLAVOR === 'mystery' ? 'serena' : state.voice === 'brian' ? 'serena' : 'brian';
+const voice = long ? 'puck' : FLAVOR === 'mystery' ? 'serena' : state.voice === 'brian' ? 'serena' : 'brian';
 const voiceState = long || FLAVOR === 'mystery' ? (state.voice || 'brian') : voice;
 
 // ---------- 5. write the story folder ----------
 const date = new Date().toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric', timeZone: 'UTC' });
-const spec = { id: path.basename(OUT), flavor: FLAVOR, format: long ? 'long' : 'short', style, tone: out.tone, comp: 'studio', voice: { michael: 'am_michael', serena: 'ms:en-US-SerenaMultilingualNeural', brian: 'ms:en-US-BrianNeural' }[voice], date, region: out.region, title: out.title, story: story.title,
+const spec = { id: path.basename(OUT), flavor: FLAVOR, format: long ? 'long' : 'short', style, tone: out.tone, comp: 'studio', voice: { puck: 'am_puck', serena: 'ms:en-US-SerenaMultilingualNeural', brian: 'ms:en-US-BrianNeural' }[voice], date, region: out.region, title: out.title, story: story.title,
   sources: story.sources.map((s) => `${s.outlet}: ${s.url}`), image_queries: out.image_queries, footage_queries: out.footage_queries || [], scenes: out.scenes };
 fs.mkdirSync(OUT, { recursive: true });
 fs.writeFileSync(`${OUT}/spec.json`, JSON.stringify(spec, null, 1));

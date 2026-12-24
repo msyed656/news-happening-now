@@ -32,7 +32,8 @@ for (const sc of spec.scenes) {
       const soft = !ok && d.conf === 'community-consensus';
       rows.push(`${ok ? 'ok  ' : soft ? 'WARN' : 'FAIL'} ${sc.id}: ${clean} -> /${got}/  dictionary /${d.ipa.replace(/\//g, '')}/ (${d.conf})${ok ? '' : `  fix: say "${d.say}"`}`);
       if (!ok && !soft) {
-        if (d.say) { sc.say = (sc.say ?? sc.text).replace(new RegExp(`\\b${esc(clean)}\\b`, 'g'), d.say); fixed++; rows[rows.length - 1] = rows[rows.length - 1].replace(/^FAIL/, 'FIXED'); }
+        if (d.say) { if (!/\s/.test(d.say)) (spec.ipa ||= {})[d.say] = d.ipa.replace(/[\/\s]/g, ''); // exact sounds for the voice, see tts_ms.py / tts_kokoro.mjs
+          sc.say = (sc.say ?? sc.text).replace(new RegExp(`\\b${esc(clean)}\\b`, 'g'), d.say); fixed++; rows[rows.length - 1] = rows[rows.length - 1].replace(/^FAIL/, 'FIXED'); }
         else fail++;
       }
     } else if (/^[A-Z]{2,}$/.test(clean)) {

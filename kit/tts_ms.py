@@ -2,16 +2,28 @@
 # PRODUCTION = Azure Speech (free F0 tier, 0.5M chars/month) when AZURE_SPEECH_KEY + AZURE_SPEECH_REGION are set.
 # Without them it falls back to edge-tts (Edge read-aloud) and marks the audio PREVIEW ONLY: never upload that.
 # usage: python newsnow/kit/tts_ms.py <storyDir>   writes vo/scene-N.wav, vo/timing.json, vo/engine.txt (same shape as tts.ts)
-import asyncio, json, os, subprocess, sys, time, urllib.error, urllib.request
+import asyncio, json, os, re, subprocess, sys, time, urllib.error, urllib.request
 from xml.sax.saxutils import escape
 d = sys.argv[1]; spec = json.load(open(f'{d}/spec.json', encoding='utf-8')); os.makedirs(f'{d}/vo', exist_ok=True)
 voice = spec.get('ms_voice', 'en-US-GuyNeural'); rate = spec.get('ms_rate', '+6%'); pitch = spec.get('ms_pitch', '+0Hz'); vol = spec.get('ms_volume', '+0%'); style = spec.get('ms_style')
 key, region = os.environ.get('AZURE_SPEECH_KEY'), os.environ.get('AZURE_SPEECH_REGION')
 engine = 'azure' if key and region else 'edge-preview'
-def azure(text, mp3):
+# EXACT SOUNDS: spec['ipa'] maps a word in the narration to its IPA (set by the pronunciation checks); Serena and Brian obey it
+IPA = {k: v for k, v in (spec.get('ipa') or {}).items() if k and v}
+def possessive(p): return p + ('ɪz' if re.search(r'[szʃʒ]$', p) else 's' if re.search(r'[ptkfθ]$', p) else 'z')
+def sounds(text):
+    if not IPA: return escape(text)
+    rx = re.compile(r"(?<!\w)(" + '|'.join(re.escape(k) for k in sorted(IPA, key=len, reverse=True)) + r")(['\u2019]s)?(?!\w)")
+    out, at = '', 0
+    for m in rx.finditer(text):
+        p = IPA[m[1]]; p = possessive(p) if m[2] else p
+        out += escape(text[at:m.start()]) + f'<phoneme alphabet="ipa" ph="{escape(p)}">{escape(m[0])}</phoneme>'; at = m.end()
+    return out + escape(text[at:])
+def azure(text, mp3, exact=True):
     # natural delivery (23 Dec): no prosody wrapper unless a spec really changes something; HD voices set their own pace and tone
     plain = all(float(x.rstrip('%Hz')) == 0 for x in (rate, pitch, vol))
-    body = escape(text) if plain else f"<prosody rate='{rate}' pitch='{pitch}' volume='{vol}'>{escape(text)}</prosody>"
+    said = sounds(text) if exact else escape(text)
+    body = said if plain else f"<prosody rate='{rate}' pitch='{pitch}' volume='{vol}'>{said}</prosody>"
     if style: body = f"<mstts:express-as style='{style}'>{body}</mstts:express-as>"
     ssml = f"<speak version='1.0' xmlns='http://www.w3.org/2001/10/synthesis' xmlns:mstts='https://www.w3.org/2001/mstts' xml:lang='en-US'><voice name='{voice}'>{body}</voice></speak>"
     req = urllib.request.Request(f'https://{region}.tts.speech.microsoft.com/cognitiveservices/v1', data=ssml.encode(), method='POST',
@@ -20,6 +32,7 @@ def azure(text, mp3):
     for n in range(8):
         try: return open(mp3, 'wb').write(urllib.request.urlopen(req).read())
         except urllib.error.HTTPError as e:
+            if e.code == 400 and exact and said != escape(text): print('exact sounds refused, using the respelling'); return azure(text, mp3, False)
             if e.code not in (429, 503) or n == 7: raise
             w = int(e.headers.get('Retry-After') or 0) or 10 * (n + 1); print(f'azure {e.code}: waiting {w}s'); time.sleep(w)
 async def edge(text, mp3):
