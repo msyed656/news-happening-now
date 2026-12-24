@@ -1,12 +1,6 @@
 {
  "checks": [
   {
-   "at": "2026-12-18T18:15:05.319Z",
-   "ok": true,
-   "problems": [],
-   "actions": []
-  },
-  {
    "at": "2026-12-18T18:19:53.947Z",
    "ok": true,
    "problems": [],
@@ -6576,7 +6570,45 @@
     }
    ],
    "actions": []
+  },
+  {
+   "at": "2026-12-24T06:47:10.487Z",
+   "ok": false,
+   "problems": [
+    {
+     "what": "Hourly Short is late",
+     "detail": "last one uploaded 4.5 h ago: https://youtube.com/shorts/BZA5AwG-Nak"
+    },
+    {
+     "what": "4-hourly long-form is late",
+     "detail": "last one uploaded 9.7 h ago: https://youtube.com/shorts/cmysh5SR18U"
+    },
+    {
+     "what": "Run 51519210838 failed",
+     "detail": "YouTube login no longer works: the refresh token or client secret changed. Re-authorize and update the YT_* secrets.",
+     "fix": "human",
+     "log": "make\tMake the video\t2026-12-24T06:11:37.3409958Z footage failed for \"Singapore street view\": Commons busy (cirrussearch-too-busy-error)\nmake\tMake the video\t2026-12-24T06:17:04.5680457Z if (!tok.access_token) throw new Error('YouTube auth failed: ' + (tok.error || 'no token'));\nmake\tMake the video\t2026-12-24T06:17:04.5683363Z Error: YouTube auth failed: invalid_grant\nmake\tMake the video\t2026-12-24T06:17:04.6135605Z UPLOAD FAILED: \nmake\tMake the video\t2026-12-24T06:17:04.6561978Z ##[error]Process completed with exit code 1."
+    },
+    {
+     "what": "Run 51517029979 failed",
+     "detail": "Azure voice failed: check AZURE_SPEECH_KEY / region, or the free monthly limit.",
+     "fix": "human",
+     "log": "make\tMake the video\t2026-12-24T06:45:08.5843780Z if (!out) throw new Error('script failed the format gate');\nmake\tMake the video\t2026-12-24T06:45:08.5845068Z Error: script failed the format gate\nmake\tMake the video\t2026-12-24T06:45:08.5925560Z ##[error]Process completed with exit code 1."
+    },
+    {
+     "what": "Run 51514804592 failed",
+     "detail": "YouTube login no longer works: the refresh token or client secret changed. Re-authorize and update the YT_* secrets.",
+     "fix": "human",
+     "log": "make\tUNKNOWN STEP\t2026-12-24T05:46:40.5708804Z Error: YouTube auth failed: invalid_grant\nmake\tUNKNOWN STEP\t2026-12-24T05:46:40.6071120Z UPLOAD FAILED: \nmake\tUNKNOWN STEP\t2026-12-24T05:46:40.6454095Z ##[error]Process completed with exit code 1.\nmake\tUNKNOWN STEP\t2026-12-24T05:46:41.5477139Z (node:8361) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.\nmake\tUNKNOWN STEP\t2026-12-24T05:46:42.9548409Z ^[[36;1mgit commit -qm \"story: $(cat .last-story 2>/dev/null || echo failed run)\"^[[0m\nmake\tUNKNOWN STEP\t2026-12-24T05:46:42.9548854Z ^[[36;1m# several runs can finish together: retry, and on a clash keep this run's records (never fails the run)^[[0m"
+    },
+    {
+     "what": "YouTube login check failed",
+     "detail": "invalid_grant: re-authorize the channel and update YT_REFRESH_TOKEN",
+     "fix": "human"
+    }
+   ],
+   "actions": []
   }
  ],
- "status": "Hourly Short is late; 4-hourly long-form is late; Run 51519210838 failed; Run 51514804592 failed; Run 51510572605 failed; YouTube login check failed"
+ "status": "Hourly Short is late; 4-hourly long-form is late; Run 51519210838 failed; Run 51517029979 failed; Run 51514804592 failed; YouTube login check failed"
 }
