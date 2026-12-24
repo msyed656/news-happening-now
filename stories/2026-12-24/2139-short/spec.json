@@ -1,0 +1,202 @@
+{
+ "id": "2139-short",
+ "flavor": "mystery",
+ "format": "short",
+ "style": "journalism",
+ "tone": "tragedy",
+ "comp": "studio",
+ "voice": "ms:en-US-SerenaMultilingualNeural",
+ "date": "Dec 24, 2026",
+ "region": "Pakistan",
+ "title": "Afghan Forces Carry Out Strikes in Pakistan After Cross-Border Raid #shorts",
+ "story": "Afghan forces carry out strikes in Pakistan, ministry says",
+ "sources": [
+  "Yahoo: https://www.yahoo.com/news/world/articles/afghanistan-says-carried-airstrikes-northern-200147187.html",
+  "Arkansas Democrat-Gazette: https://www.arkansasonline.com/news/2026/dec/24/pakistan-carries-out-strikes-in-afghanistan/",
+  "DW: https://www.dw.com/en/afghanistan-claims-retaliatory-strikes-on-pakistan/a-80290910?maca=en-rss-en-all-1573-rdf"
+ ],
+ "image_queries": [
+  "Khyber Pakhtunkhwa landscape",
+  "Paktika province Afghanistan"
+ ],
+ "footage_queries": [
+  "Pakistan military",
+  "North Waziristan",
+  "Paktika province",
+  "Khyber Pakhtunkhwa",
+  "Afghanistan border",
+  "Islamabad government",
+  "Kabul defense ministry",
+  "UNAMA Afghanistan",
+  "Reko Diq mine",
+  "Pakistani airstrikes"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "Afghan forces carried out strikes on a facility in Pakistan in retaliation for earlier raids.",
+   "src": "Yahoo; DW",
+   "vis": {
+    "type": "headline",
+    "kicker": "BORDER STRIKES",
+    "big": "Afghan Forces Hit | Pakistan Facility",
+    "sub": "Retaliation for earlier raids",
+    "subAt": "retaliation",
+    "photo": "img-0.jpg",
+    "see": "North Waziristan",
+    "credit": "File photo: User:Abbasi786786, CC BY-SA 4.0"
+   },
+   "say": "Afghan forces carried out strikes on a facility in Pahkistahn in retaliation for earlier raids."
+  },
+  {
+   "id": "01-number",
+   "text": "The Afghan ministry says around 60 people were present at the targeted Pakistani base.",
+   "src": "Yahoo",
+   "vis": {
+    "type": "number",
+    "title": "People present at base",
+    "items": [
+     {
+      "value": "60",
+      "label": "people at facility",
+      "at": "60"
+     }
+    ],
+    "bg": "clip-0.mp4",
+    "credit": "FILE FOOTAGE: AFN Afghanistan, 2013, Public domain (US government, DVIDS)"
+   },
+   "say": "The Afghan ministry says around 60 people were present at the targeted Pahkistahni base."
+  },
+  {
+   "id": "02-headline",
+   "text": "Earlier Pakistani strikes hit three homes in eastern Afghanistan.",
+   "src": "Arkansas Democrat-Gazette",
+   "vis": {
+    "type": "headline",
+    "kicker": "AIRSTRIKES",
+    "big": "Pakistani Strikes | Hit Afghanistan",
+    "sub": "Three homes targeted",
+    "subAt": "three",
+    "photo": "img-1.jpg",
+    "see": "Paktika province",
+    "credit": "File photo: DoD photo by Spc. Raymond Schaeffer, U.S. Army. (Released), Public domain"
+   },
+   "say": "Earlier Pahkistahni strikes hit three homes in eastern Af-ganistahn."
+  },
+  {
+   "id": "03-number",
+   "text": "The United Nations confirmed at least eight civilians were killed and 19 others injured.",
+   "src": "Yahoo; Arkansas Democrat-Gazette",
+   "vis": {
+    "type": "number",
+    "title": "UN confirmed casualties",
+    "items": [
+     {
+      "value": "19",
+      "label": "injured",
+      "at": "19"
+     }
+    ]
+   }
+  },
+  {
+   "id": "04-headline",
+   "text": "Islamabad dismissed Afghanistan's claim of the retaliatory strikes as baseless.",
+   "src": "DW",
+   "vis": {
+    "type": "headline",
+    "kicker": "OFFICIAL RESPONSE",
+    "big": "Pakistan Dismisses | Retaliation Claims",
+    "sub": "Government calls claims baseless",
+    "subAt": "baseless",
+    "photo": "img-2.jpg",
+    "see": "Islamabad",
+    "credit": "File photo: Kamranmangrio, CC BY-SA 4.0"
+   },
+   "say": "Islamabad dismissed Af-ganistahn's claim of the retaliatory strikes as baseless."
+  },
+  {
+   "id": "05-photo",
+   "text": "Reuters could not independently verify the Afghan claims regarding the strikes.",
+   "src": "Yahoo",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-0.mp4",
+    "caption": "Unverified claims from border region",
+    "at": "verify",
+    "see": "Afghanistan Pakistan border",
+    "credit": "FILE FOOTAGE: AFN Afghanistan, 2013, Public domain (US government, DVIDS)"
+   }
+  },
+  {
+   "id": "06-outro",
+   "text": "How can both nations prevent further border escalation? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How can both nations prevent further escalation?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: User:Abbasi786786, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:North_Waziristan_District,_Khyber_Pakhtunkhwa.png",
+   "title": "North Waziristan District, Khyber Pakhtunkhwa.png",
+   "q": "North Waziristan"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: DoD photo by Spc. Raymond Schaeffer, U.S. Army. (Released), Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Villagers_talk_with_U.S._soldiers_as_they_have_tea_outside_Forward_Operating_Base_Sharana_in_the_Paktika_province_of_Afghanistan_on_Aug_120823-A-MR490-016.jpg",
+   "title": "Villagers talk with U.S. soldiers as they have tea outside Forward Operating Base Sharana in the Paktika province of Afghanistan on Aug 120823-A-MR490-016.jpg",
+   "q": "Paktika province"
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: Kamranmangrio, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Islamabad_skyline.jpg",
+   "title": "Islamabad skyline.jpg",
+   "q": "Islamabad"
+  },
+  {
+   "file": "img-3.jpg",
+   "credit": "File photo: Noumanahmad797, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Beautiful_landscapes_of_lands_between_the_mountains_in_Khyber_Pakhtunkhwa.jpg",
+   "title": "Beautiful landscapes of lands between the mountains in Khyber Pakhtunkhwa.jpg",
+   "q": "Khyber Pakhtunkhwa landscape"
+  },
+  {
+   "file": "img-4.jpg",
+   "credit": "File photo: Sgt. Mark A Moore II, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Security_Shura_in_Bermal_district,_Paktika_province_Afghanistan_130703-A-XX999-004.jpg",
+   "title": "Security Shura in Bermal district, Paktika province Afghanistan 130703-A-XX999-004.jpg",
+   "q": "Paktika province Afghanistan"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: AFN Afghanistan, 2013, Public domain (US government, DVIDS)",
+   "old": true,
+   "rel": true,
+   "page": "https://www.dvidshub.net/video/297565/khyber-karma-joint-cooperation-pass",
+   "title": "Khyber Karma: Joint Cooperation In The Pass",
+   "q": "Afghanistan Pakistan border",
+   "seg": 0
+  }
+ ],
+ "ipa": {
+  "Pahkistahn": "ˌpɑːkɪˈstɑːn",
+  "Pahkistahni": "ˌpɑːkɪˈstɑːni",
+  "Af-ganistahn": "æfɡˈænɪstɑːn"
+ },
+ "ms_voice": "en-US-Serena:DragonHDLatestNeural",
+ "ms_fallback": "en-US-SerenaMultilingualNeural",
+ "ms_rate": "+0%",
+ "ms_pitch": "+0Hz",
+ "ms_volume": "+0%",
+ "ms_punch": "soft"
+}
