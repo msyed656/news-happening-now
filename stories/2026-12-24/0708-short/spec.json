@@ -1,0 +1,154 @@
+{
+ "id": "0708-short",
+ "flavor": "care",
+ "format": "short",
+ "style": "journalism",
+ "tone": "tragedy",
+ "comp": "studio",
+ "voice": "ms:en-US-BrianNeural",
+ "date": "Dec 24, 2026",
+ "region": "Texas",
+ "title": "3 Workers Killed in Texas Warehouse Collapse #shorts",
+ "story": "3 Workers Are Killed, as Warehouse Under Construction Collapses in Texas",
+ "sources": [
+  "The Guardian: https://www.theguardian.com/us-news/2026/dec/23/texas-warehouse-collapses",
+  "BNO News: https://bnonews.com/index.php/2026/12/3-workers-killed-2-injured-in-warehouse-collapse-near-laredo-texas/",
+  "ABC7 News: https://abc7news.com/story/texas-news-3-killed-laredo-warehouse-construction-collapse-authorities-say/20191448/",
+  "NTD News: https://www.ntd.com/warehouse-collapse-near-laredo-texas-killing-3-workers_1192982.html",
+  "Times Now: https://www.timesnownews.com/world/us/us-news/watch-warehouse-collapse-near-laredo-texas-kills-three-workers-article-156718134"
+ ],
+ "image_queries": [
+  "Webb County Texas landscape",
+  "Laredo Texas highway"
+ ],
+ "footage_queries": [
+  "Texas warehouse collapse",
+  "Laredo construction site",
+  "Webb County emergency responders",
+  "heavy machinery debris",
+  "drone survey debris"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "Three workers were killed when a warehouse under construction collapsed in Texas.",
+   "src": "The Guardian",
+   "vis": {
+    "type": "headline",
+    "kicker": "BREAKING NEWS",
+    "big": "3 Workers Killed | In Texas Collapse",
+    "sub": "Warehouse under construction falls",
+    "subAt": "collapsed",
+    "photo": "img-0.jpg",
+    "see": "Laredo Texas",
+    "credit": "File photo: Robert DeDeaux (USACE PAO), Public domain"
+   }
+  },
+  {
+   "id": "01-photo",
+   "text": "BNO News says the structure fell in a matter of seconds on Wednesday morning.",
+   "src": "BNO News",
+   "vis": {
+    "type": "photo",
+    "photo": "img-0.jpg",
+    "caption": "Structure fell in seconds",
+    "at": "seconds",
+    "see": "construction site debris",
+    "credit": "File photo: Robert DeDeaux (USACE PAO), Public domain"
+   }
+  },
+  {
+   "id": "02-photo",
+   "text": "Drones and searchers on foot found victims while heavy machinery cleared the scene.",
+   "src": "The Guardian",
+   "vis": {
+    "type": "photo",
+    "photo": "img-1.jpg",
+    "caption": "Drones and heavy machinery deployed",
+    "at": "drones",
+    "see": "heavy machinery construction",
+    "credit": "File photo: Bernardobenzecry, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "03-headline",
+   "text": "Laredo Mayor Victor Treviño issued an emergency declaration to mobilize rescue personnel.",
+   "src": "BNO News",
+   "vis": {
+    "type": "headline",
+    "kicker": "EMERGENCY DECLARED",
+    "big": "Mayor Mobilizes | Rescue Resources",
+    "sub": "Specialized search teams deployed",
+    "subAt": "declaration",
+    "photo": "img-1.jpg",
+    "see": "Laredo City Hall",
+    "credit": "File photo: Bernardobenzecry, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "04-photo",
+   "text": "The Guardian says the Webb County Sheriff's Office is investigating the cause of the collapse.",
+   "src": "The Guardian",
+   "vis": {
+    "type": "photo",
+    "photo": "img-2.jpg",
+    "caption": "Investigation underway",
+    "at": "investigating",
+    "see": "police tape investigation",
+    "credit": "File photo: Billy Hathorn at en.wikipedia, CC BY-SA 3.0"
+   }
+  },
+  {
+   "text": "ABC7 News reports the construction site is located at 16360 U.S. Highway 83 North outside Laredo city limits in Webb County.",
+   "src": "ABC7 News",
+   "vis": {
+    "type": "photo",
+    "photo": "img-2.jpg",
+    "caption": "Highway 83 Site",
+    "see": "U.S. Highway 83",
+    "credit": "File photo: Billy Hathorn at en.wikipedia, CC BY-SA 3.0"
+   },
+   "id": "05-photo"
+  },
+  {
+   "id": "06-outro",
+   "text": "How do we stop simple mistakes like this costing lives? Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How can construction site collapses be prevented?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Robert DeDeaux (USACE PAO), Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:A_U.S._Army_Corps_of_Engineers_South_Pacific_Border_District_contractor_removes_construction_debris_at_the_Yuma_10_27_former_wall_construction_site_near_Yuma,_Arizona_(July_19,_2021).png",
+   "title": "A U.S. Army Corps of Engineers South Pacific Border District contractor removes construction debris at the Yuma 10 27 former wall construction site near Yuma, Arizona (July 19, 2021).png",
+   "q": "construction site debris"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: Bernardobenzecry, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Heavy_machinery_in_construction_site_in_Manaus_by_Platinum_Constru%C3%A7%C3%B5es.jpg",
+   "title": "Heavy machinery in construction site in Manaus by Platinum Construções.jpg",
+   "q": "heavy machinery construction"
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: Billy Hathorn at en.wikipedia, CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:U.S._Highway_83_in_Carrizo_Springs_IMG_1700.JPG",
+   "title": "U.S. Highway 83 in Carrizo Springs IMG 1700.JPG",
+   "q": "U.S. Highway 83"
+  }
+ ],
+ "clips": [],
+ "ms_voice": "en-US-Brian:DragonHDLatestNeural",
+ "ms_fallback": "en-US-BrianNeural",
+ "ms_rate": "+0%",
+ "ms_pitch": "+0Hz",
+ "ms_volume": "+0%",
+ "ms_punch": "soft"
+}

@@ -1,13 +1,6 @@
 {
  "covered": [
   {
-   "title": "Magnitude 7.2 earthquake strikes off northern Japan",
-   "topic": "",
-   "kind": "short",
-   "flavor": "mystery",
-   "at": "2026-12-18T18:42:54.583Z"
-  },
-  {
    "title": "Commentary: Howard Lutnick just made the chips scandal look even worse",
    "topic": "",
    "kind": "long",
@@ -1399,21 +1392,19 @@
    "kind": "short",
    "flavor": "mystery",
    "at": "2026-12-24T06:48:30.111Z"
+  },
+  {
+   "title": "3 Workers Are Killed, as Warehouse Under Construction Collapses in Texas",
+   "topic": "",
+   "kind": "short",
+   "flavor": "care",
+   "at": "2026-12-24T07:21:02.596Z"
   }
  ],
- "styleIdx": 2,
- "lastStyle": "editorial",
- "voice": "serena",
+ "styleIdx": 0,
+ "lastStyle": "journalism",
+ "voice": "brian",
  "log": [
-  {
-   "at": "2026-12-15T12:10:56.765Z",
-   "kind": "short",
-   "dir": "stories/2026-12-15/1207-short",
-   "style": "editorial",
-   "voice": "brian",
-   "youtube": "https://youtube.com/shorts/Zr8swvqrk-I",
-   "upload_error": null
-  },
   {
    "at": "2026-12-15T13:11:21.811Z",
    "kind": "short",
@@ -4381,6 +4372,16 @@
    "dir": "stories/2026-12-24/0639-short",
    "style": "editorial",
    "voice": "serena",
+   "youtube": null,
+   "upload_error": "' + (tok.error || 'no token'));\n                             ^\n\nError: YouTube auth failed: invalid_grant\n    at file:///home/runner/work/news-happening-now/news-happening-now/tools/upload.mjs:14:30\n    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)\n\nNode.js v24.24.0\n"
+  },
+  {
+   "at": "2026-12-24T07:21:02.596Z",
+   "kind": "short",
+   "flavor": "care",
+   "dir": "stories/2026-12-24/0708-short",
+   "style": "journalism",
+   "voice": "brian",
    "youtube": null,
    "upload_error": "' + (tok.error || 'no token'));\n                             ^\n\nError: YouTube auth failed: invalid_grant\n    at file:///home/runner/work/news-happening-now/news-happening-now/tools/upload.mjs:14:30\n    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)\n\nNode.js v24.24.0\n"
   }
