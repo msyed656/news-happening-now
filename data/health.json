@@ -1,12 +1,6 @@
 {
  "checks": [
   {
-   "at": "2026-12-19T04:13:45.256Z",
-   "ok": true,
-   "problems": [],
-   "actions": []
-  },
-  {
    "at": "2026-12-19T04:36:29.440Z",
    "ok": true,
    "problems": [],
@@ -7310,6 +7304,23 @@
     {
      "what": "Hourly Short is late",
      "detail": "last one uploaded 2.8 h ago: https://youtube.com/shorts/5118lmiA_Po"
+    },
+    {
+     "what": "Run 51610498037 failed",
+     "detail": "No story passed the fact check this hour (fewer than 2 independent outlets). Nothing was published, on purpose.",
+     "fix": "retry",
+     "log": "make\tMake the video\t2026-12-24T16:04:23.3239547Z if (!story) throw new Error('no candidate had 2+ independent sources; nothing made');\nmake\tMake the video\t2026-12-24T16:04:23.3240896Z Error: no candidate had 2+ independent sources; nothing made\nmake\tMake the video\t2026-12-24T16:04:23.3363433Z ##[error]Process completed with exit code 1."
+    }
+   ],
+   "actions": []
+  },
+  {
+   "at": "2026-12-24T16:13:21.772Z",
+   "ok": false,
+   "problems": [
+    {
+     "what": "Hourly Short is late",
+     "detail": "last one uploaded 2.9 h ago: https://youtube.com/shorts/5118lmiA_Po"
     },
     {
      "what": "Run 51610498037 failed",
