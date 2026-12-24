@@ -1,0 +1,259 @@
+{
+ "id": "1639-short",
+ "flavor": "news",
+ "format": "short",
+ "style": "journalism",
+ "tone": "tragedy",
+ "comp": "studio",
+ "voice": "ms:en-US-SerenaMultilingualNeural",
+ "date": "Dec 24, 2026",
+ "region": "Ukraine",
+ "title": "Ukraine and Russia Trade Blame Over Christmas Truce Violations #shorts",
+ "story": "Ukraine and Russia trade blame over violations as Christmas truce begins",
+ "sources": [
+  "The Moscow Times: https://www.themoscowtimes.com/2026/12/24/as-christmas-truce-begins-russia-and-ukraine-trade-blame-over-ceasefire-a812609",
+  "ABC News: https://abcnews.com/International/ukraine-russia-allege-christmas-ceasefire-violations-truce-begins/story?id=139166162",
+  "The Philadelphia Inquirer: https://www.inquirer.com/news/nation-world/russia-ukraine-christmas-truce-us-20261224.html",
+  "The Guardian: https://www.theguardian.com/world/2026/dec/24/zelenskyy-calls-for-two-week-christmas-ceasfire-between-ukraine-and-russia",
+  "DW: https://www.dw.com/en/could-russia-ukraine-christmas-truce-lead-to-a-longer-ceasefire/a-80281193?maca=en-rss-en-all-1573-rdf"
+ ],
+ "image_queries": [
+  "Volodymyr Zelenskyy",
+  "Kyiv street"
+ ],
+ "footage_queries": [
+  "Kyiv winter street",
+  "Ukraine frontline",
+  "Zaporizhzhia street",
+  "Kramatorsk ruins",
+  "Kherson region",
+  "Moscow Red Square",
+  "White House Washington",
+  "US Capitol building",
+  "Kyiv damaged building",
+  "Donbas line of contact"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "A U.S.-brokered Christmas truce between Russia and Ukraine began on Wednesday.",
+   "src": "The Philadelphia Inquirer",
+   "vis": {
+    "type": "headline",
+    "kicker": "CHRISTMAS TRUCE",
+    "big": "Ceasefire Begins | Between Russia",
+    "sub": "U.S. brokered truce takes effect",
+    "subAt": "Wednesday",
+    "photo": "img-0.jpg",
+    "see": "Kyiv winter street",
+    "credit": "File photo: Maksym Kozlenko, CC BY-SA 3.0"
+   },
+   "say": "AU.S.-brokered Christmas truce between Russia and Ukraine began on Wednesday."
+  },
+  {
+   "id": "01-number",
+   "text": "Moscow reported 346 violations by the Ukrainian side.",
+   "src": "The Moscow Times",
+   "vis": {
+    "type": "number",
+    "title": "Russian reports",
+    "items": [
+     {
+      "value": "346",
+      "label": "violations recorded",
+      "at": "346"
+     }
+    ],
+    "bg": "clip-0.mp4",
+    "credit": "FILE FOOTAGE: Natochannel, 2026, Public domain (US government, DVIDS)"
+   }
+  },
+  {
+   "id": "02-number",
+   "text": "Kyiv logged over 100 Russian ceasefire violations.",
+   "src": "The Moscow Times",
+   "vis": {
+    "type": "number",
+    "title": "Ukrainian reports",
+    "items": [
+     {
+      "value": "100+",
+      "label": "violations logged",
+      "at": "100+"
+     }
+    ]
+   },
+   "say": "Keev logged over 100 Russian ceasefire violations."
+  },
+  {
+   "id": "03-quote",
+   "text": "Ukrainian President Volodymyr Zelenskyy says violations happened in frontline communities.",
+   "src": "ABC News",
+   "vis": {
+    "type": "quote",
+    "quote": "Virtually all of these violations are occurring in frontline communities and along the line of contact.",
+    "who": "Volodymyr Zelenskyy, President",
+    "at": "frontline",
+    "photo": "clip-0.mp4",
+    "see": "Volodymyr Zelenskyy",
+    "credit": "FILE FOOTAGE: Natochannel, 2026, Public domain (US government, DVIDS)",
+    "bg": "clip-0.mp4"
+   },
+   "say": "Ukrainian President Volodymyr zuh-lenskee says violations happened in frontline communities."
+  },
+  {
+   "id": "04-headline",
+   "text": "Hours before the truce, deadly Russian air strikes killed civilians in Ukrainian cities.",
+   "src": "ABC News",
+   "vis": {
+    "type": "headline",
+    "kicker": "DEADLY STRIKES",
+    "big": "Attacks Before | The Truce",
+    "sub": "Civilians killed in strikes",
+    "subAt": "truce",
+    "photo": "img-2.jpg",
+    "see": "Kyiv damaged building",
+    "credit": "File photo: Kisnaak, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "05-list",
+   "text": "Two more holiday ceasefires are planned for New Year and Russian Orthodox Christmas.",
+   "src": "The Philadelphia Inquirer",
+   "vis": {
+    "type": "list",
+    "title": "Scheduled truces",
+    "items": [
+     {
+      "label": "New Year ceasefire",
+      "at": "New"
+     },
+     {
+      "label": "Russian Orthodox Christmas",
+      "at": "Russian"
+     }
+    ]
+   }
+  },
+  {
+   "text": "The Philadelphia Inquirer reported that a mid-December prisoner exchange involved each side returning 1,002 prisoners of war.",
+   "src": "The Philadelphia Inquirer",
+   "vis": {
+    "type": "photo",
+    "photo": "img-3.jpg",
+    "caption": "Prisoner Exchange",
+    "see": "Prisoners of war",
+    "credit": "File photo: Erich Benninghoven, Public domain"
+   },
+   "id": "06-photo"
+  },
+  {
+   "id": "07-outro",
+   "text": "What will it take to turn temporary holiday truces into permanent peace? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "What will it take to turn temporary holiday truces into permanent peace?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Maksym Kozlenko, CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Solomianska_Street_in_winter,_Kyiv,_Ukraine.jpg",
+   "title": "Solomianska Street in winter, Kyiv, Ukraine.jpg",
+   "q": "Kyiv winter street"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: President of Ukraine Volodymyr Zelenskyy Official website, CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Volodymyr_Zelenskyy_speaks_at_the_EU-Ukraine_summit,_6_October_2020.jpg",
+   "title": "Volodymyr Zelenskyy speaks at the EU-Ukraine summit, 6 October 2020.jpg",
+   "q": "Volodymyr Zelenskyy"
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: Kisnaak, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:A_damaged_building_in_Kyiv_oblast_after_the_invasion_of_Russian_troops_p1.jpg",
+   "title": "A damaged building in Kyiv oblast after the invasion of Russian troops p1.jpg",
+   "q": "Kyiv damaged building"
+  },
+  {
+   "file": "img-3.jpg",
+   "credit": "File photo: Erich Benninghoven, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Russian_prisoners_in_front_of_a_park_of_captured_guns_and_machine_guns_in_Sejny.png",
+   "title": "Russian prisoners in front of a park of captured guns and machine guns in Sejny.png",
+   "q": "Prisoners of war"
+  },
+  {
+   "file": "img-4.jpg",
+   "credit": "File photo: Xuthoria, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:NYCW_2026_-_Volodymyr_Zelenskyy_10.jpg",
+   "title": "NYCW 2026 - Volodymyr Zelenskyy 10.jpg",
+   "q": "Volodymyr Zelenskyy"
+  },
+  {
+   "file": "img-5.jpg",
+   "credit": "File photo: RajatonRakkaus, CC0",
+   "page": "https://commons.wikimedia.org/wiki/File:Kyiv_Zhylianska_street_sign_01.jpg",
+   "title": "Kyiv Zhylianska street sign 01.jpg",
+   "q": "Kyiv street"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: Natochannel, 2026, Public domain (US government, DVIDS)",
+   "old": true,
+   "rel": true,
+   "page": "https://www.dvidshub.net/video/1011352/inside-arx-robotics-building-future-defence",
+   "title": "Inside ARX Robotics: building the future of defence",
+   "q": "Ukraine frontline",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: Governor Earl Ray Tomblin, 2016, CC BY 3.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Gov._Tomblin_announces_Capitol_Building_Minecraft_Design-Build_Contest_winners.webm",
+   "title": "Gov. Tomblin announces Capitol Building Minecraft Design-Build Contest winners.webm",
+   "q": "US Capitol building",
+   "seg": 0
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "FILE FOOTAGE: Governor Earl Ray Tomblin, 2016, CC BY 3.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Gov._Tomblin_announces_Capitol_Building_Minecraft_Design-Build_Contest_winners.webm",
+   "title": "Gov. Tomblin announces Capitol Building Minecraft Design-Build Contest winners.webm",
+   "q": "US Capitol building",
+   "seg": 1
+  },
+  {
+   "file": "clip-3.mp4",
+   "credit": "FILE FOOTAGE: Governor Earl Ray Tomblin, 2016, CC BY 3.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Gov._Tomblin_announces_Capitol_Building_Minecraft_Design-Build_Contest_winners.webm",
+   "title": "Gov. Tomblin announces Capitol Building Minecraft Design-Build Contest winners.webm",
+   "q": "US Capitol building",
+   "seg": 2
+  }
+ ],
+ "ipa": {
+  "Keev": "ˈkiːv",
+  "Volodymyr": "vɑːˈlɑːdɪmɪɹ",
+  "zuh-lenskee": "zəˈlɛnski",
+  "Inquirer": "ɪnˈkwaɪɚ"
+ },
+ "ms_voice": "en-US-Serena:DragonHDLatestNeural",
+ "ms_fallback": "en-US-SerenaMultilingualNeural",
+ "ms_rate": "+0%",
+ "ms_pitch": "+0Hz",
+ "ms_volume": "+0%",
+ "ms_punch": "soft"
+}
