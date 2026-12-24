@@ -1,12 +1,6 @@
 {
  "checks": [
   {
-   "at": "2026-12-19T00:42:05.033Z",
-   "ok": true,
-   "problems": [],
-   "actions": []
-  },
-  {
    "at": "2026-12-19T00:45:33.834Z",
    "ok": true,
    "problems": [],
@@ -7177,7 +7171,34 @@
     }
    ],
    "actions": []
+  },
+  {
+   "at": "2026-12-24T12:46:28.868Z",
+   "ok": false,
+   "problems": [
+    {
+     "what": "Hourly Short is late",
+     "detail": "last one uploaded 10.4 h ago: https://youtube.com/shorts/BZA5AwG-Nak"
+    },
+    {
+     "what": "4-hourly long-form is late",
+     "detail": "last one uploaded 15.7 h ago: https://youtube.com/shorts/cmysh5SR18U"
+    },
+    {
+     "what": "Run 51567131435 failed",
+     "detail": "YouTube login no longer works: the refresh token or client secret changed. Re-authorize and update the YT_* secrets.",
+     "fix": "human",
+     "log": "make\tUNKNOWN STEP\t2026-12-24T11:20:58.1176937Z Error: YouTube auth failed: invalid_grant\nmake\tUNKNOWN STEP\t2026-12-24T11:20:58.1491074Z UPLOAD FAILED: \nmake\tUNKNOWN STEP\t2026-12-24T11:20:58.1794328Z ##[error]Process completed with exit code 1.\nmake\tUNKNOWN STEP\t2026-12-24T11:20:59.0766284Z (node:4697) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.\nmake\tUNKNOWN STEP\t2026-12-24T11:21:01.1961546Z ^[[36;1mgit commit -qm \"story: $(cat .last-story 2>/dev/null || echo failed run)\"^[[0m\nmake\tUNKNOWN STEP\t2026-12-24T11:21:01.1962006Z ^[[36;1m# several runs can finish together: retry, and on a clash keep this run's records (never fails the run)^[[0m"
+    },
+    {
+     "what": "Run 51562148379 failed",
+     "detail": "Network or Gemini rate-limit hiccup.",
+     "fix": "retry",
+     "log": "make\tUNKNOWN STEP\t2026-12-24T10:40:45.3934428Z topic scoring skipped: Gemini kept failing\nmake\tUNKNOWN STEP\t2026-12-24T10:42:24.6603902Z   throw new Error('Gemini kept failing');\nmake\tUNKNOWN STEP\t2026-12-24T10:42:24.6606022Z Error: Gemini kept failing\nmake\tUNKNOWN STEP\t2026-12-24T10:42:24.6667090Z ##[error]Process completed with exit code 1.\nmake\tUNKNOWN STEP\t2026-12-24T10:42:25.1082027Z ^[[36;1mgit commit -qm \"story: $(cat .last-story 2>/dev/null || echo failed run)\"^[[0m\nmake\tUNKNOWN STEP\t2026-12-24T10:42:25.1082738Z ^[[36;1m# several runs can finish together: retry, and on a clash keep this run's records (never fails the run)^[[0m"
+    }
+   ],
+   "actions": []
   }
  ],
- "status": "4-hourly long-form is late; Run 51567131435 failed; Run 51562148379 failed; Run 51557146807 failed"
+ "status": "Hourly Short is late; 4-hourly long-form is late; Run 51567131435 failed; Run 51562148379 failed"
 }
