@@ -1,0 +1,213 @@
+{
+ "id": "0609-short",
+ "flavor": "news",
+ "format": "short",
+ "style": "journalism",
+ "tone": "tragedy",
+ "comp": "studio",
+ "voice": "ms:en-US-SerenaMultilingualNeural",
+ "date": "Dec 24, 2026",
+ "region": "Singapore",
+ "title": "Singapore Police Shoot Driver After Bus Damages 45 Vehicles #shorts",
+ "story": "Singapore police shoot dead bus driver after 21 injured by dangerous driving",
+ "sources": [
+  "Malay Mail: https://www.malaymail.com/news/singapore/2026/12/24/singapore-police-shoot-dead-bus-driver-driving-dangerously-along-expressways-damaging-45-vehicles-and-injuring-21-people/248304",
+  "Free Press Journal: https://www.freepressjournal.in/world/indian-bus-driver-shot-dead-by-singapore-police-after-highway-rampage-leaves-21-injured-45-vehicles-damaged-videos",
+  "Hindustan Times: https://www.hindustantimes.com/world-news/indian-bus-driver-shot-dead-by-singapore-police-after-21-injured-in-highway-rampage-101798081658534.html",
+  "The Guardian: https://www.theguardian.com/world/2026/dec/24/singapore-police-fatally-shoot-bus-driver-after-expressway-rampage",
+  "The New Indian Express: https://www.newindianexpress.com/world/2026/Dec/24/indian-bus-driver-shot-dead-by-singapore-police-after-injuring-21-in-road-rampage"
+ ],
+ "image_queries": [
+  "Singapore expressway",
+  "Singapore Police Force officers"
+ ],
+ "footage_queries": [
+  "Singapore expressway traffic",
+  "Bukit Timah Expressway",
+  "Singapore police officers",
+  "Singapore bus",
+  "Singapore road traffic",
+  "Singapore police car",
+  "Singapore highway",
+  "Singapore transport",
+  "Singapore patrol car",
+  "Singapore street view"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "Singapore police shot dead a bus driver after he rammed into 45 vehicles during a chase.",
+   "src": "Malay Mail, Free Press Journal, Hindustan Times, The Guardian, The New Indian Express",
+   "vis": {
+    "type": "headline",
+    "kicker": "SINGAPORE CHASE",
+    "big": "BUS DRIVER | SHOT DEAD",
+    "sub": "45 vehicles rammed",
+    "subAt": "rammed",
+    "photo": "img-0.jpg",
+    "see": "Singapore expressway",
+    "credit": "File photo: ZKang123, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "01-number",
+   "text": "Malay Mail, Free Press Journal, Hindustan Times, The Guardian, and The New Indian Express report 21 people were injured as the 40-year-old Indian bus driver drove dangerously across expressways.",
+   "src": "Malay Mail, Free Press Journal, Hindustan Times, The Guardian, The New Indian Express",
+   "vis": {
+    "type": "number",
+    "title": "Injured People",
+    "items": [
+     {
+      "value": "21",
+      "label": "people hurt",
+      "at": "21"
+     }
+    ],
+    "bg": "clip-2.mp4",
+    "credit": "FILE FOOTAGE: Jacklee., 2014, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "02-photo",
+   "text": "Police say he refused to stop, leading officers to discharge their firearms on the Bukit Timah Expressway.",
+   "src": "Malay Mail, Free Press Journal, Hindustan Times, The Guardian, The New Indian Express",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-1.mp4",
+    "caption": "Bukit Timah Expressway incident",
+    "at": "Expressway",
+    "see": "Bukit Timah Expressway",
+    "credit": "FILE FOOTAGE: Jacklee., 2014, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "03-quote",
+   "text": "Senior Minister K Shanmugam says police must use lethal force if anyone threatens public safety.",
+   "src": "Free Press Journal, Hindustan Times, The Guardian, The New Indian Express",
+   "vis": {
+    "type": "quote",
+    "quote": "public safety comes first",
+    "who": "K Shanmugam, Senior Minister",
+    "at": "says",
+    "bg": "clip-0.mp4",
+    "credit": "FILE FOOTAGE: Jacklee., 2014, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "04-headline",
+   "text": "The Singapore Police Force states there is currently no evidence to suggest the incident was terror related.",
+   "src": "Malay Mail, The Guardian",
+   "vis": {
+    "type": "headline",
+    "kicker": "INVESTIGATION",
+    "big": "NOT TERROR | RELATED",
+    "sub": "Driver acted alone",
+    "subAt": "alone",
+    "photo": "clip-0.mp4",
+    "see": "Singapore Police Force officers",
+    "credit": "FILE FOOTAGE: Jacklee., 2014, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "05-outro",
+   "text": "How can authorities better spot driver mental health crises? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How can authorities spot driver mental health crises?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: ZKang123, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Central_Expressway,_Singapore_20230701_160210.jpg",
+   "title": "Central Expressway, Singapore 20230701 160210.jpg",
+   "q": "Singapore expressway"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: Terence Ong, CC BY 2.5",
+   "page": "https://commons.wikimedia.org/wiki/File:Bukit_Timah_Expressway.JPG",
+   "title": "Bukit Timah Expressway.JPG",
+   "q": "Bukit Timah Expressway"
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: ZKang123, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Central_Expressway,_Singapore_20230701_160309.jpg",
+   "title": "Central Expressway, Singapore 20230701 160309.jpg",
+   "q": "Singapore expressway"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: Jacklee., 2014, CC BY-SA 4.0",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Marina_Coastal_Expressway,_Singapore_-_20141231.webm",
+   "title": "Marina Coastal Expressway, Singapore - 20141231.webm",
+   "q": "Singapore expressway",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: Jacklee., 2014, CC BY-SA 4.0",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Marina_Coastal_Expressway,_Singapore_-_20141231.webm",
+   "title": "Marina Coastal Expressway, Singapore - 20141231.webm",
+   "q": "Singapore expressway",
+   "seg": 1
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "FILE FOOTAGE: Jacklee., 2014, CC BY-SA 4.0",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Marina_Coastal_Expressway,_Singapore_-_20141231.webm",
+   "title": "Marina Coastal Expressway, Singapore - 20141231.webm",
+   "q": "Singapore expressway",
+   "seg": 2
+  },
+  {
+   "file": "clip-3.mp4",
+   "credit": "FILE FOOTAGE: Jacklee., 2014, CC BY-SA 4.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Marina_Coastal_Expressway,_Singapore_-_20141231_(full_version).webm",
+   "title": "Marina Coastal Expressway, Singapore - 20141231 (full version).webm",
+   "q": "Singapore expressway",
+   "seg": 0
+  },
+  {
+   "file": "clip-4.mp4",
+   "credit": "FILE FOOTAGE: Jacklee., 2014, CC BY-SA 4.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Marina_Coastal_Expressway,_Singapore_-_20141231_(full_version).webm",
+   "title": "Marina Coastal Expressway, Singapore - 20141231 (full version).webm",
+   "q": "Singapore expressway",
+   "seg": 1
+  },
+  {
+   "file": "clip-5.mp4",
+   "credit": "FILE FOOTAGE: Jacklee., 2014, CC BY-SA 4.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Marina_Coastal_Expressway,_Singapore_-_20141231_(full_version).webm",
+   "title": "Marina Coastal Expressway, Singapore - 20141231 (full version).webm",
+   "q": "Singapore expressway",
+   "seg": 2
+  }
+ ],
+ "ms_voice": "en-US-Serena:DragonHDLatestNeural",
+ "ms_fallback": "en-US-SerenaMultilingualNeural",
+ "ms_rate": "+0%",
+ "ms_pitch": "+0Hz",
+ "ms_volume": "+0%",
+ "ms_punch": "soft"
+}

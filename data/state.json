@@ -1,13 +1,6 @@
 {
  "covered": [
   {
-   "title": "Mourners gather for funeral of Liang ‘Jacky’ Jie Cai, Chinese immigrant chef fatally beaten on NYC subway platform",
-   "topic": "jacky liang subway murder",
-   "kind": "long",
-   "flavor": "care",
-   "at": "2026-12-18T18:02:14.417Z"
-  },
-  {
    "title": "Congress passes long-awaited farm bill, with 2-year delay to federal SNAP cuts",
    "topic": "farm bill food stamps",
    "kind": "short",
@@ -1399,21 +1392,19 @@
    "kind": "short",
    "flavor": "care",
    "at": "2026-12-24T05:46:40.625Z"
+  },
+  {
+   "title": "Singapore police shoot dead bus driver after 21 injured by dangerous driving",
+   "topic": "",
+   "kind": "short",
+   "flavor": "news",
+   "at": "2026-12-24T06:17:04.635Z"
   }
  ],
- "styleIdx": 2,
- "lastStyle": "editorial",
- "voice": "brian",
+ "styleIdx": 0,
+ "lastStyle": "journalism",
+ "voice": "serena",
  "log": [
-  {
-   "at": "2026-12-15T10:35:22.150Z",
-   "kind": "short",
-   "dir": "stories/2026-12-15/1032-short",
-   "style": "editorial",
-   "voice": "brian",
-   "youtube": "https://youtube.com/shorts/MP6Hm7lQCR0",
-   "upload_error": null
-  },
   {
    "at": "2026-12-15T11:28:24.095Z",
    "kind": "long",
@@ -4379,6 +4370,16 @@
    "dir": "stories/2026-12-24/0538-short",
    "style": "editorial",
    "voice": "brian",
+   "youtube": null,
+   "upload_error": "' + (tok.error || 'no token'));\n                             ^\n\nError: YouTube auth failed: invalid_grant\n    at file:///home/runner/work/news-happening-now/news-happening-now/tools/upload.mjs:14:30\n    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)\n\nNode.js v24.24.0\n"
+  },
+  {
+   "at": "2026-12-24T06:17:04.635Z",
+   "kind": "short",
+   "flavor": "news",
+   "dir": "stories/2026-12-24/0609-short",
+   "style": "journalism",
+   "voice": "serena",
    "youtube": null,
    "upload_error": "' + (tok.error || 'no token'));\n                             ^\n\nError: YouTube auth failed: invalid_grant\n    at file:///home/runner/work/news-happening-now/news-happening-now/tools/upload.mjs:14:30\n    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)\n\nNode.js v24.24.0\n"
   }
