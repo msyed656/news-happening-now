@@ -1,0 +1,142 @@
+{
+ "id": "1108-short",
+ "flavor": "mystery",
+ "format": "short",
+ "style": "journalism",
+ "tone": "tragedy",
+ "comp": "studio",
+ "voice": "ms:en-US-SerenaMultilingualNeural",
+ "date": "Dec 24, 2026",
+ "region": "Ukraine",
+ "title": "Christmas Ceasefire Begins in Ukraine After Deadly Strikes #shorts",
+ "story": "Ukrainians skeptical as U.S.-brokered Christmas ceasefire takes effect",
+ "sources": [
+  "The Guardian: https://www.theguardian.com/world/live/2026/dec/24/europe-ukraine-russia-christmas-ceasefire-zelenskyy-putin-latest-news-updates",
+  "Fox News: https://www.foxnews.com/world/trump-says-russia-ukraine-christmas-ceasefire-in-effect-now-calls-step-forward-toward-peace",
+  "Radio Free Europe/Radio Liberty: https://www.rferl.org/a/russia-ukraine-christmas-ceasefire-russian-missile-attack/33926992.html"
+ ],
+ "image_queries": [
+  "Kyiv winter snow",
+  "Black Sea coast"
+ ],
+ "footage_queries": [
+  "Kyiv damaged building",
+  "Ukraine winter snow",
+  "Black Sea water",
+  "Kyiv street view",
+  "Ukraine snow landscape",
+  "Kyiv cityscape winter",
+  "Ukraine damaged street",
+  "Kyiv central square",
+  "Ukraine winter weather",
+  "Kyiv winter skyline"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "A 48-hour Christmas ceasefire between Russia and Ukraine just took effect.",
+   "src": "The Guardian",
+   "vis": {
+    "type": "headline",
+    "kicker": "TRUCE BEGINS",
+    "big": "Christmas Ceasefire | Now In Effect",
+    "sub": "Fighter jets and artillery paused",
+    "subAt": "ceasefire",
+    "photo": "img-1.jpg",
+    "see": "Kyiv winter snow",
+    "credit": "File photo: FingerWiki, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "01-photo",
+   "text": "Radio Free Europe reports that heavy Russian missile and drone attacks preceded the truce.",
+   "src": "Radio Free Europe/Radio Liberty",
+   "vis": {
+    "type": "photo",
+    "photo": "img-0.jpg",
+    "caption": "Pre-truce strikes hit cities",
+    "see": "Kyiv damaged building",
+    "at": "preceded",
+    "credit": "File photo: National Museum of the U.S. Navy, Public domain"
+   }
+  },
+  {
+   "id": "02-number",
+   "text": "Ukrainian officials say at least 19 to 20 people died in those strikes.",
+   "src": "The Guardian",
+   "vis": {
+    "type": "number",
+    "title": "Casualties reported",
+    "items": [
+     {
+      "value": "20",
+      "label": "people killed",
+      "at": "people"
+     }
+    ]
+   }
+  },
+  {
+   "id": "03-versus",
+   "text": "The Guardian reports the Kremlin stated Russia was not aware of a monitoring mechanism launched by the United States.",
+   "src": "The Guardian",
+   "vis": {
+    "type": "versus",
+    "left": {
+     "label": "U.S.",
+     "value": "Monitoring launched"
+    },
+    "right": {
+     "label": "Kremlin",
+     "value": "Not aware",
+     "at": "aware"
+    }
+   }
+  },
+  {
+   "text": "Fox News reports that Jared Kushner mentioned 1,400 prisoners of war involved in an upcoming prisoner exchange.",
+   "src": "Fox News",
+   "vis": {
+    "type": "photo",
+    "photo": "img-0.jpg",
+    "caption": "Prisoner Exchange",
+    "see": "Prisoners of war",
+    "credit": "File photo: National Museum of the U.S. Navy, Public domain"
+   },
+   "id": "04-photo"
+  },
+  {
+   "id": "05-outro",
+   "text": "How will these holiday pauses shape the broader peace talks? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How will these holiday pauses shape broader peace talks?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: National Museum of the U.S. Navy, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Serbian_troops,_now_prisoners-of-war_in_Belgrade_of_Austro-Hungarian_forces,_1915_(21780846970).jpg",
+   "title": "Serbian troops, now prisoners-of-war in Belgrade of Austro-Hungarian forces, 1915 (21780846970).jpg",
+   "q": "Prisoners of war"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: FingerWiki, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:View_of_the_Black_Sea_coast_from_Batumi_Botanical_Garden.jpg",
+   "title": "View of the Black Sea coast from Batumi Botanical Garden.jpg",
+   "q": "Black Sea coast"
+  }
+ ],
+ "clips": [],
+ "ms_voice": "en-US-Serena:DragonHDLatestNeural",
+ "ms_fallback": "en-US-SerenaMultilingualNeural",
+ "ms_rate": "+0%",
+ "ms_pitch": "+0Hz",
+ "ms_volume": "+0%",
+ "ms_punch": "soft"
+}

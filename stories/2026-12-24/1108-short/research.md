@@ -1,0 +1,30 @@
+# Ukrainians skeptical as U.S.-brokered Christmas ceasefire takes effect
+
+**Fact Sheet**
+
+* **What Happened:** A 48-hour U.S.-brokered Christmas ceasefire between Russia and Ukraine took effect, preceded by a heavy barrage of Russian missile and drone attacks. 
+* **Who:** Russia and Ukraine (belligerents); U.S. President Donald Trump, Secretary of State Marco Rubio, and U.S. special envoy Jared Kushner (brokers/officials); Ukrainian President Volodymyr Zelenskyy; Ukrainian negotiator David Arakhamia; Kremlin spokesperson Dmitry Peskov; European powers (UK, France, Italy, Germany, Poland) and the EU. *(Sources: The Guardian, Fox News, Radio Free Europe/Radio Liberty)*
+* **Where:** Ukraine (including Kyiv, Zaporizhzhya, and Dnipro) and the waters of the Black Sea. *(Sources: The Guardian, Radio Free Europe/Radio Liberty)*
+* **When:** The Christmas ceasefire began on Wednesday, December 23, 2026, at 11:00 p.m. / 11:01 p.m. Kyiv time (6:33 p.m. ET) and runs through December 25 / December 26, 2026. *(Sources: The Guardian, Fox News, Radio Free Europe/Radio Liberty)*
+* **Key Numbers:** 
+  * At least 19 to 20 people killed in the pre-ceasefire Russian strikes according to authorities / Ukrainian officials. *(Sources: The Guardian, Radio Free Europe/Radio Liberty)*
+  * 10 people died and at least 40 were wounded in the capital alone, per a Ukrainian police official. *(Source: Radio Free Europe/Radio Liberty)*
+  * Over 80 missiles (including at least 36 ballistic missiles and 40 cruise missiles) and 240 drones launched by Russia in waves ahead of the truce, according to Zelenskyy. *(Sources: The Guardian, Radio Free Europe/Radio Liberty)*
+  * 1,400 prisoners of war involved in an upcoming prisoner exchange mentioned by Jared Kushner. *(Source: Fox News)*
+* **What Officials Said:**
+  * Donald Trump: *"The Christmas Ceasefire between Russia and Ukraine (which both sides agreed to upon my request!) is in effect NOW, and will continue through December 26th,"* and *"This will be the FIRST Christmas Ceasefire, and the longest Holiday Pause in fighting, since this terrible War began nearly 5 years ago."* *(Source: Fox News)*
+  * Marco Rubio: *"Thanks to President Trump’s leadership, a Christmas ceasefire between Russia and Ukraine is now in effect bringing much-needed relief to millions of people whose lives have been upended by this deadly and terrible war,"* and *"The United States will continue working with both sides to work towards a negotiated solution that delivers a just and lasting peace."* *(Source: Fox News)*
+  * Jared Kushner: *"Coming on the heels of last week’s historic prisoner exchange, these ceasefires are another important demonstration of what can be achieved through diplomacy."* *(Source: Fox News)*
+  * Volodymyr Zelenskyy: *"We proposed that it remain uninterrupted at least from Christmas through these two weeks until Christmas according to the old calendar, which is celebrated in January,"* and *"It would be even better not to return to war after these ceasefires."* He also stated: *"48 hours of silence for Christmas,"* and *"Ukraine is ready to do everything necessary on its part to ensure this silence."* *(Sources: The Guardian, Radio Free Europe/Radio Liberty)*
+  * David Arakhamia: *"The American side will monitor the situation and prepare relevant reports several times a day,"* and *"The group also includes representatives of our GUR and the Russian GRU."* *(Source: The Guardian)*
+  * European powers and the EU (joint statement): *"We therefore call for the establishment of a full and continuous ceasefire, on land, in the sky and at sea, spanning the whole holiday period from December 24th to January 8th. This ceasefire could be further extended."* *(Source: The Guardian)*
+* **Confirmed vs. Not Yet Confirmed:** 
+  * *Confirmed:* The 48-hour Christmas ceasefire has taken effect, covering the entire territory of Ukraine, the Black Sea, and all weapon types; three 48-hour festive pauses total are planned (Christmas, New Year from Dec 31 to Jan 2, and Orthodox Christmas from Jan 6 to Jan 8). *(Sources: The Guardian, Fox News, Radio Free Europe/Radio Liberty)*
+  * *Disagreed / Not Confirmed:* Ukrainian negotiator David Arakhamia stated that the U.S. launched a monitoring mechanism within its European command involving Russian and Ukrainian military intelligence, but Kremlin spokesperson Dmitry Peskov told reporters that Russia was *“not aware of a ceasefire monitoring mechanism launched by the US.”* Additionally, the Kremlin stated no other agreements or decisions have been made regarding Ukraine's call to extend the truce. *(Source: The Guardian)*
+* **What Happens Next:** The current 48-hour ceasefire runs through the end of December 25 / December 26, 2026. Future planned holiday pauses are scheduled for New Year's (December 31 to January 2) and Orthodox Christmas (January 6 to January 8), while negotiators work to finalize the last phase of a major prisoner exchange and broader peace talks continue. *(Sources: The Guardian, Fox News, Radio Free Europe/Radio Liberty)*
+* **Brief Background:** The conflict has been ongoing for nearly five years, marked by escalating strikes on infrastructure by both sides, including Ukrainian hits on Russian oil refineries and Russian strikes on Ukrainian cities and energy infrastructure. A historic prisoner exchange occurred the week prior, and Starlink satellite use by the Ukrainian military has sparked a separate recent dispute involving SpaceX, Zelenskyy, and the White House. *(Sources: The Guardian, Fox News, Radio Free Europe/Radio Liberty)*
+
+## Sources
+- The Guardian: https://www.theguardian.com/world/live/2026/dec/24/europe-ukraine-russia-christmas-ceasefire-zelenskyy-putin-latest-news-updates
+- Fox News: https://www.foxnews.com/world/trump-says-russia-ukraine-christmas-ceasefire-in-effect-now-calls-step-forward-toward-peace
+- Radio Free Europe/Radio Liberty: https://www.rferl.org/a/russia-ukraine-christmas-ceasefire-russian-missile-attack/33926992.html
