@@ -5,9 +5,14 @@ const D = path.resolve(process.argv[2]); const spec = JSON.parse(fs.readFileSync
 const UA = { 'User-Agent': 'NewsHappeningNowBot/1.0 (https://github.com/msyed656/news-happening-now)' };
 const OK = /^(public domain|pd|cc0|cc by(-sa)? ?[1-4]\.0|cc by(-sa)?)/i;
 const strip = (s) => String(s || '').replace(/<[^>]+>/g, '').replace(/\s+/g, ' ').trim();
+// Wikimedia answers "busy" with status 200 and no results: wait and ask again instead of reading it as "nothing found"
+async function commons(u) {
+  for (let i = 0; ; i++) { const r = await fetch(u + '&maxlag=10', { headers: UA }); let j = {}; try { j = await r.json(); } catch { /* html error page */ }
+    if (r.ok && !j.error) return j; if (i >= 4) throw new Error(`Commons busy (${j.error?.code || r.status})`); await new Promise((s) => setTimeout(s, 4000 * (i + 1))); }
+}
 async function search(q) {
   const u = `https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=30&gsrsearch=${encodeURIComponent(q + ' filetype:bitmap')}&prop=imageinfo&iiprop=url|extmetadata|size|mime&iiurlwidth=1600`;
-  const j = await (await fetch(u, { headers: UA })).json();
+  const j = await commons(u);
   return Object.values(j.query?.pages || {}).sort((a, b) => a.index - b.index).map((p) => { const ii = p.imageinfo?.[0] || {}; const m = ii.extmetadata || {};
     return { title: p.title, url: ii.thumburl || ii.url, w: ii.width, h: ii.height, mime: ii.mime, lic: strip(m.LicenseShortName?.value), artist: strip(m.Artist?.value).slice(0, 60), page: ii.descriptionurl }; })
     .filter((x) => x.url && /jpeg|png/.test(x.mime) && x.w >= 900 && OK.test(x.lic) && !/logo|flag of|coat of arms|emblem|seal of|map|diagram|signature/i.test(x.title));
@@ -21,9 +26,9 @@ async function search(q) {
 const CLIP = spec.format === 'long' ? 16 : 10;
 const TALK = /\b(speaks?|speech|remarks|address(es)?|statement|live|livestream|session|interview|lecture|talks?|conference|summit|podcast|debate|panel|press briefing|press conference|q&a|discusses|explains|on the war|genocide is)\b|\bcornel|finkelstein|pappe|maté\b/i;
 const GORE = /\b(bodies|body of|corpse|killing|killed|martyrs?|dead|massacre|beheading|execution|graphic)\b/i;
-async function searchVideo(q) {
-  const u = `https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=40&gsrsearch=${encodeURIComponent(q + ' filetype:video')}&prop=videoinfo&viprop=url|extmetadata|size|mime|derivatives`;
-  const j = await (await fetch(u, { headers: UA })).json();
+async function searchVideoPage(gsr) {
+  const u = `https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=50&${gsr}&prop=videoinfo&viprop=url|extmetadata|size|mime|derivatives`;
+  const j = await commons(u);
   return Object.values(j.query?.pages || {}).sort((a, b) => a.index - b.index).map((p) => { const v = p.videoinfo?.[0] || {}; const m = v.extmetadata || {};
     // smallest derivative that is still >= 720 high (or the original), so a runner downloads megabytes, not gigabytes
     const der = (v.derivatives || []).filter((d) => /webm/.test(d.type) && d.height >= 480).sort((a, b) => a.height - b.height);
@@ -31,6 +36,24 @@ async function searchVideo(q) {
       lic: strip(m.LicenseShortName?.value), artist: strip(m.Artist?.value).slice(0, 60), page: v.descriptionurl, date: strip(m.DateTimeOriginal?.value).slice(0, 10), desc: strip(m.ImageDescription?.value).slice(0, 400) }; })
     .filter((x) => x.url && x.h >= 480 && x.dur >= CLIP + 2 && x.dur <= 900 && OK.test(x.lic) && !TALK.test(x.title) && !GORE.test(x.title));
 }
+// best match first, then the NEWEST clips naming the same words (24 Dec: only the top 40 matches were ever seen, so the same
+// 2025 Trump clip came back every time while this week's clips were never found). Stops at the first page with a fit.
+async function searchVideo(q, fit = () => true) {
+  const all = []; const seen = new Set(); const names = isTrump(q) ? ['trump'] : keysOf(q); const title = names.map((k) => `intitle:"${k.replace(/"/g, '')}"`).join(' ');
+  const newest = (n) => `gsrsort=create_timestamp_desc&gsroffset=${n}&gsrsearch=${encodeURIComponent(`${title} filetype:video`)}`; const best = `gsrsearch=${encodeURIComponent(q + ' filetype:video')}`;
+  for (const g of isTrump(q) ? [newest(0), newest(50), newest(100), best] : [best, newest(0), newest(50)]) { const page = await searchVideoPage(g); for (const x of page) if (!seen.has(x.title)) { seen.add(x.title); all.push(x); } if (page.some(fit)) break; }
+  return all;
+}
+// White House clips are titled "President Trump ...", never "Donald Trump": a clip OF him starts with his name
+// of several fitting clips, take the one closest to the story: shared words first, the same action (a signing for a
+// signing), then plain shots of him; promos and round tables, which mostly show other people, last (24 Dec test)
+const stem = (t) => new Set(String(t).toLowerCase().replace(/[^a-z ]/g, ' ').split(/\s+/).filter((w) => w.length > 3 && !/^(president|trump|donald|webm|with|from|after|that|this|says|shorts)$/.test(w)).map((w) => w.replace(/(ing|ed|s)$/, '')));
+const closeness = (title) => { const t = stem(title.replace(/^File:/, '')); const st = stem(`${spec.title} ${spec.story || ''}`); let n = 0; for (const w of t) if (st.has(w)) n += 3;
+  if (/\b(signs?|greets?|departs?|departure|arriv\w+|gaggles?|welcomes?|meets?|walks?|boards?)\b/i.test(title)) n += 2; if (/accounts|round ?table|message|launch|announce\w* video|promo|\bad\b|testimon|highlights|tribute/i.test(title)) n -= 4; return n; };
+const closest = (list) => list.map((x, i) => ({ x, i, n: closeness(x.title) })).sort((a, b) => b.n - a.n || a.i - b.i)[0]?.x;
+const isTrump = (q) => /^(president )?(donald (j\.? )?)?trump$/i.test(String(q).trim());
+const TRUMP = /^(File:)?(President )?(Donald (J\.? )?)?Trump\b(?!'s)/i;
+const names = (q, x) => isTrump(q) ? TRUMP.test(x.title) : keysOf(q).every((k) => x.title.toLowerCase().includes(k));
 // footage older than 60 days is labelled FILE FOOTAGE with its year, so a 2018 clip never reads as today's event;
 // file footage only goes on background scenes, the hook gets current footage or a still (Netanyahu-Duterte 2018 clip, 11 Dec)
 const old = (d) => !d || Date.now() - Date.parse(d) > 60 * 86400e3;
@@ -44,6 +67,15 @@ const usable = (x, first) => !x.old || (!first && x.rel);
 // unused current footage first, then unused older footage this scene may show
 const freshest = (list, ok) => list.find((x) => ok(x) && !x.old) || list.find(ok);
 const clips = []; const usedV = new Set(); const got = []; const used = new Set();
+// NO REPEATS ACROSS VIDEOS (operator 24 Dec: "you keep using the same video of trump, use a different one next time":
+// one 2025 signing clip was in 9 of 60 videos). A clip shown in any video of the last 7 days is not used again; when
+// nothing else fits, the scene gets a photo. Photos prefer one not shown lately, but may repeat (few portraits exist).
+const recentV = new Set(), recentP = new Set(); const plain = (t) => { let x = String(t || ''); try { x = decodeURIComponent(x); } catch { /* keep */ } return x.replace(/^File:/, '').replace(/_/g, ' ').trim().toLowerCase(); };
+{ const root = process.env.STORIES_DIR || path.resolve(import.meta.dirname, '..', 'stories'); const since = new Date(Date.now() - 7 * 86400e3).toISOString().slice(0, 10);
+  for (const day of fs.existsSync(root) ? fs.readdirSync(root) : []) { if (!/^\d{4}-\d\d-\d\d$/.test(day) || day < since) continue;
+    for (const v of fs.readdirSync(path.join(root, day))) { const dir = path.join(root, day, v); if (path.resolve(dir) === D) continue;
+      try { const j = JSON.parse(fs.readFileSync(path.join(dir, 'spec.json'), 'utf8')); const shown = JSON.stringify(j.scenes || []); for (const c of j.clips || []) if (shown.includes(`"${c.file}"`)) recentV.add(plain(c.title)); for (const c of j.photos || []) if (shown.includes(`"${c.file}"`)) recentP.add(plain(c.title)); } catch { /* no spec */ } } }
+  console.log(`shown in the last 7 days: ${recentV.size} clips (not used again), ${recentP.size} photos`); }
 const LONG = spec.format === 'long'; const MAXCLIPS = LONG ? 48 : 14;
 // a Short shows several different moments of one find (operator 15 Dec: "more videos related to the topic than images")
 const SEGS = 3;
@@ -131,18 +163,20 @@ async function searchDVIDS(q) {
 // the file title must contain every key word searched for, so a search for one person never returns another
 async function getClip(q, subj = false) {
   if (clips.length >= MAXCLIPS) return null; const keys = keysOf(q); if (!keys.length) return null;
-  const match = (x) => !usedV.has(x.title) && keys.every((k) => x.title.toLowerCase().includes(k)) && fits(x.title);
+  const match = (x) => !usedV.has(x.title) && !recentV.has(plain(x.title)) && names(q, x) && fits(x.title);
   // MORE ON-TOPIC FOOTAGE (operator 17 Dec: "more relevant videos ... if they are related to the topic"): when no title
   // names every key word, a 3+ word query may drop ONE word, but never its first (the place or subject, write.mjs puts
   // it first), and the clip must still pass fits(). "Gaza aid trucks" can return "Gaza aid convoy", never "aid trucks Sudan".
-  const near = (x) => keys.length >= 3 && !usedV.has(x.title) && fits(x.title) && x.title.toLowerCase().includes(keys[0])
+  const near = (x) => keys.length >= 3 && !usedV.has(x.title) && !recentV.has(plain(x.title)) && fits(x.title) && x.title.toLowerCase().includes(keys[0])
     && keys.filter((k) => x.title.toLowerCase().includes(k)).length >= keys.length - 1;
-  try { const found = await searchVideo(q); let r = found.find(match); if (!r) r = (await searchYouTube(q)).find(match);
-    const dv = r ? [] : await searchDVIDS(q); if (!r) r = dv.find((x) => !usedV.has(x.title) && fits(x.title)) || found.find(near); // DVIDS clips are already AI-checked for relevance
+  try { const found = await searchVideo(q, match); let r = isTrump(q) ? closest(found.filter(match)) : found.find(match); if (!r) r = (await searchYouTube(q)).find(match);
+    const dv = r ? [] : await searchDVIDS(q); if (!r) r = dv.find((x) => !usedV.has(x.title) && !recentV.has(plain(x.title)) && fits(x.title)) || found.find(near); // DVIDS clips are already AI-checked for relevance
     if (!r) { console.log(`no free footage for "${q}"`); return null; }
     // older Commons/YouTube footage may fill scenes only once the same strict editor check says it shows this story
     if (!r.dv && old(r.date)) r.relOK = oldChecks-- > 0 && (await relevant([`${r.title.replace(/^File:/, '').replace(/\.\w+$/, '')}${r.desc ? `: ${r.desc}` : ''}`], subj ? q : null)).has(0);
-    if (r.relOK !== undefined) console.log(`relevance ${r.relOK ? "YES" : "NO "} (old) ${r.title}`);
+    const judged = r.relOK !== undefined && oldChecks >= 0; if (r.relOK !== undefined) console.log(`relevance ${r.relOK ? "YES" : "NO "} (old) ${r.title}`);
+    // a clip the check turned down is never shown: do not download it or let it fill the clip limit (24 Dec)
+    if (judged && !r.relOK) { usedV.add(r.title); return null; }
     usedV.add(r.title); const n0 = clips.length, raw = `${D}/.raw-${n0}${r.yt || r.dv ? '.mp4' : '.webm'}`;
     if (r.yt) execFileSync('yt-dlp', ['-q', '--no-warnings', '--js-runtimes', 'node', '-f', 'bv*[height<=720][ext=mp4]/bv*[height<=720]/b[height<=720]/b', '--download-sections', `*0-${Math.min(r.dur, 240)}`, '--force-keyframes-at-cuts', '-o', raw, r.page], { stdio: 'ignore', timeout: 300000 });
     else fs.writeFileSync(raw, Buffer.from(await (await fetch(r.url, { headers: UA })).arrayBuffer()));
@@ -163,7 +197,7 @@ async function getClip(q, subj = false) {
 }
 async function getPhoto(q) {
   const keys = keysOf(q); if (!keys.length) return null;
-  try { const r = (await search(q)).find((x) => !used.has(x.title) && keys.every((k) => x.title.toLowerCase().includes(k)) && fits(x.title)); if (!r) { console.log(`no free image for "${q}"`); return null; }
+  try { const fit = (await search(q)).filter((x) => !used.has(x.title) && (isTrump(q) ? /\b(donald (j\.? )?|president )trump\b(?!,? jr)/i.test(x.title) : names(q, x)) && fits(x.title)); const r = fit.find((x) => !recentP.has(plain(x.title))) || fit[0]; if (!r) { console.log(`no free image for "${q}"`); return null; }
     used.add(r.title); const file = `img-${got.length}.jpg`; fs.writeFileSync(`${D}/${file}`, Buffer.from(await (await fetch(r.url, { headers: UA })).arrayBuffer()));
     const g = { file, credit: `File photo: ${r.artist || 'Wikimedia Commons'}, ${r.lic}`, page: r.page, title: r.title.replace(/^File:/, ''), q }; got.push(g); console.log(file, r.lic, r.title); return g;
   } catch (e) { console.log(`image search failed for "${q}": ${e.message}`); return null; }
