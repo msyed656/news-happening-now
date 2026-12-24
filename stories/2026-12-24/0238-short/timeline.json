@@ -1,0 +1,699 @@
+{
+ "fps": 30,
+ "total": 29.061,
+ "width": 1080,
+ "height": 1920,
+ "style": "journalism",
+ "tone": "serious",
+ "backdrop": "img-0.jpg",
+ "scenes": [
+  {
+   "id": "00-headline",
+   "start": 0,
+   "voStart": 0.55,
+   "dur": 6.312,
+   "text": "A powerful storm brings heavy rain and winds to the Philadelphia region starting Wednesday night.",
+   "src": "NBC10 Philadelphia",
+   "file": "stories/2026-12-24/0238-short/vo/scene-0.wav",
+   "sentences": [
+    {
+     "text": "A powerful storm brings heavy rain and winds to the Philadelphia region starting Wednesday night.",
+     "start": 0.55,
+     "end": 6.092
+    }
+   ],
+   "words": [
+    {
+     "w": "A",
+     "k": "a",
+     "start": 0.55,
+     "end": 0.664
+    },
+    {
+     "w": "powerful",
+     "k": "powerful",
+     "start": 0.664,
+     "end": 1.178
+    },
+    {
+     "w": "storm",
+     "k": "storm",
+     "start": 1.178,
+     "end": 1.521
+    },
+    {
+     "w": "brings",
+     "k": "brings",
+     "start": 1.521,
+     "end": 1.921
+    },
+    {
+     "w": "heavy",
+     "k": "heavy",
+     "start": 1.921,
+     "end": 2.264
+    },
+    {
+     "w": "rain",
+     "k": "rain",
+     "start": 2.264,
+     "end": 2.55
+    },
+    {
+     "w": "and",
+     "k": "and",
+     "start": 2.55,
+     "end": 2.778
+    },
+    {
+     "w": "winds",
+     "k": "winds",
+     "start": 2.778,
+     "end": 3.121
+    },
+    {
+     "w": "to",
+     "k": "to",
+     "start": 3.121,
+     "end": 3.292
+    },
+    {
+     "w": "the",
+     "k": "the",
+     "start": 3.292,
+     "end": 3.521
+    },
+    {
+     "w": "Philadelphia",
+     "k": "philadelphia",
+     "start": 3.521,
+     "end": 4.264
+    },
+    {
+     "w": "region",
+     "k": "region",
+     "start": 4.264,
+     "end": 4.664
+    },
+    {
+     "w": "starting",
+     "k": "starting",
+     "start": 4.664,
+     "end": 5.178
+    },
+    {
+     "w": "Wednesday",
+     "k": "wednesday",
+     "start": 5.178,
+     "end": 5.749
+    },
+    {
+     "w": "night.",
+     "k": "night",
+     "start": 5.749,
+     "end": 6.092
+    }
+   ],
+   "vis": {
+    "type": "headline",
+    "kicker": "FIRST ALERT",
+    "big": "Christmas Eve | Storm Braces",
+    "sub": "Heavy rain and winds arrive",
+    "subAt": "storm",
+    "photo": "img-0.jpg",
+    "see": "Philadelphia skyline",
+    "credit": "File photo: TECHNICALINTERFACE, CC0"
+   }
+  },
+  {
+   "id": "01-photo",
+   "start": 6.312,
+   "voStart": 6.412,
+   "dur": 3.636,
+   "text": "Travelers and shoppers are rushing to get ahead of the severe weather.",
+   "src": "6abc Action News",
+   "file": "stories/2026-12-24/0238-short/vo/scene-1.wav",
+   "sentences": [
+    {
+     "text": "Travelers and shoppers are rushing to get ahead of the severe weather.",
+     "start": 6.412,
+     "end": 9.728
+    }
+   ],
+   "words": [
+    {
+     "w": "Travelers",
+     "k": "travelers",
+     "start": 6.412,
+     "end": 6.886
+    },
+    {
+     "w": "and",
+     "k": "and",
+     "start": 6.886,
+     "end": 7.075
+    },
+    {
+     "w": "shoppers",
+     "k": "shoppers",
+     "start": 7.075,
+     "end": 7.502
+    },
+    {
+     "w": "are",
+     "k": "are",
+     "start": 7.502,
+     "end": 7.691
+    },
+    {
+     "w": "rushing",
+     "k": "rushing",
+     "start": 7.691,
+     "end": 8.07
+    },
+    {
+     "w": "to",
+     "k": "to",
+     "start": 8.07,
+     "end": 8.212
+    },
+    {
+     "w": "get",
+     "k": "get",
+     "start": 8.212,
+     "end": 8.402
+    },
+    {
+     "w": "ahead",
+     "k": "ahead",
+     "start": 8.402,
+     "end": 8.686
+    },
+    {
+     "w": "of",
+     "k": "of",
+     "start": 8.686,
+     "end": 8.828
+    },
+    {
+     "w": "the",
+     "k": "the",
+     "start": 8.828,
+     "end": 9.017
+    },
+    {
+     "w": "severe",
+     "k": "severe",
+     "start": 9.017,
+     "end": 9.349
+    },
+    {
+     "w": "weather.",
+     "k": "weather",
+     "start": 9.349,
+     "end": 9.728
+    }
+   ],
+   "vis": {
+    "type": "photo",
+    "photo": "img-1.jpg",
+    "caption": "Travelers and shoppers rush",
+    "at": "shoppers",
+    "see": "Philadelphia International Airport",
+    "credit": "File photo: Photo: Andreas Praefcke, Public domain"
+   }
+  },
+  {
+   "id": "02-number",
+   "start": 9.948,
+   "voStart": 10.048,
+   "dur": 6.59,
+   "text": "Forecasters expect 2 to 4 inches of rain and wind gusts up to 55 m.p.h. at the coast.",
+   "src": "NBC10 Philadelphia",
+   "file": "stories/2026-12-24/0238-short/vo/scene-2.wav",
+   "sentences": [
+    {
+     "text": "Forecasters expect 2 to 4 inches of rain and wind gusts up to 55 m.p.h. at the coast.",
+     "start": 10.048,
+     "end": 16.318
+    }
+   ],
+   "words": [
+    {
+     "w": "Forecasters",
+     "k": "forecasters",
+     "start": 10.048,
+     "end": 10.933
+    },
+    {
+     "w": "expect",
+     "k": "expect",
+     "start": 10.933,
+     "end": 11.45
+    },
+    {
+     "w": "2",
+     "k": "2",
+     "start": 11.45,
+     "end": 11.597
+    },
+    {
+     "w": "to",
+     "k": "to",
+     "start": 11.597,
+     "end": 11.818
+    },
+    {
+     "w": "4",
+     "k": "4",
+     "start": 11.818,
+     "end": 11.966
+    },
+    {
+     "w": "inches",
+     "k": "inches",
+     "start": 11.966,
+     "end": 12.482
+    },
+    {
+     "w": "of",
+     "k": "of",
+     "start": 12.482,
+     "end": 12.704
+    },
+    {
+     "w": "rain",
+     "k": "rain",
+     "start": 12.704,
+     "end": 13.072
+    },
+    {
+     "w": "and",
+     "k": "and",
+     "start": 13.072,
+     "end": 13.367
+    },
+    {
+     "w": "wind",
+     "k": "wind",
+     "start": 13.367,
+     "end": 13.736
+    },
+    {
+     "w": "gusts",
+     "k": "gusts",
+     "start": 13.736,
+     "end": 14.179
+    },
+    {
+     "w": "up",
+     "k": "up",
+     "start": 14.179,
+     "end": 14.4
+    },
+    {
+     "w": "to",
+     "k": "to",
+     "start": 14.4,
+     "end": 14.621
+    },
+    {
+     "w": "55",
+     "k": "55",
+     "start": 14.621,
+     "end": 14.843
+    },
+    {
+     "w": "m.p.h.",
+     "k": "mph",
+     "start": 14.843,
+     "end": 15.359
+    },
+    {
+     "w": "at",
+     "k": "at",
+     "start": 15.359,
+     "end": 15.58
+    },
+    {
+     "w": "the",
+     "k": "the",
+     "start": 15.58,
+     "end": 15.875
+    },
+    {
+     "w": "coast.",
+     "k": "coast",
+     "start": 15.875,
+     "end": 16.318
+    }
+   ],
+   "vis": {
+    "type": "number",
+    "title": "Storm Totals",
+    "items": [
+     {
+      "value": "4",
+      "label": "inches of rain",
+      "at": "inches"
+     },
+     {
+      "value": "55",
+      "label": "mph coastal gusts",
+      "at": "55"
+     }
+    ]
+   }
+  },
+  {
+   "id": "03-headline",
+   "start": 16.538,
+   "voStart": 16.638,
+   "dur": 5.363,
+   "text": "Colder air rushes in on Christmas Day with snow flurries and wind chills in the 20s.",
+   "src": "NBC10 Philadelphia",
+   "file": "stories/2026-12-24/0238-short/vo/scene-3.wav",
+   "sentences": [
+    {
+     "text": "Colder air rushes in on Christmas Day with snow flurries and wind chills in the 20s.",
+     "start": 16.638,
+     "end": 21.681
+    }
+   ],
+   "words": [
+    {
+     "w": "Colder",
+     "k": "colder",
+     "start": 16.638,
+     "end": 17.058
+    },
+    {
+     "w": "air",
+     "k": "air",
+     "start": 17.058,
+     "end": 17.298
+    },
+    {
+     "w": "rushes",
+     "k": "rushes",
+     "start": 17.298,
+     "end": 17.719
+    },
+    {
+     "w": "in",
+     "k": "in",
+     "start": 17.719,
+     "end": 17.899
+    },
+    {
+     "w": "on",
+     "k": "on",
+     "start": 17.899,
+     "end": 18.079
+    },
+    {
+     "w": "Christmas",
+     "k": "christmas",
+     "start": 18.079,
+     "end": 18.679
+    },
+    {
+     "w": "Day",
+     "k": "day",
+     "start": 18.679,
+     "end": 18.919
+    },
+    {
+     "w": "with",
+     "k": "with",
+     "start": 18.919,
+     "end": 19.22
+    },
+    {
+     "w": "snow",
+     "k": "snow",
+     "start": 19.22,
+     "end": 19.52
+    },
+    {
+     "w": "flurries",
+     "k": "flurries",
+     "start": 19.52,
+     "end": 20.06
+    },
+    {
+     "w": "and",
+     "k": "and",
+     "start": 20.06,
+     "end": 20.3
+    },
+    {
+     "w": "wind",
+     "k": "wind",
+     "start": 20.3,
+     "end": 20.6
+    },
+    {
+     "w": "chills",
+     "k": "chills",
+     "start": 20.6,
+     "end": 21.021
+    },
+    {
+     "w": "in",
+     "k": "in",
+     "start": 21.021,
+     "end": 21.201
+    },
+    {
+     "w": "the",
+     "k": "the",
+     "start": 21.201,
+     "end": 21.441
+    },
+    {
+     "w": "20s.",
+     "k": "20s",
+     "start": 21.441,
+     "end": 21.681
+    }
+   ],
+   "vis": {
+    "type": "headline",
+    "kicker": "CHRISTMAS DAY",
+    "big": "Snow Flurries | Colder Air",
+    "sub": "Wind chills drop",
+    "subAt": "flurries",
+    "photo": "img-2.jpg",
+    "see": "Philadelphia snow",
+    "credit": "File photo: GabboT, CC BY-SA 2.0"
+   }
+  },
+  {
+   "id": "04-outro",
+   "start": 21.901,
+   "voStart": 22.001,
+   "dur": 7.16,
+   "text": "How do we best prepare for severe weather during the holidays? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "file": "stories/2026-12-24/0238-short/vo/scene-4.wav",
+   "sentences": [
+    {
+     "text": "How do we best prepare for severe weather during the holidays? Tell us in the comments. Follow for news every hour.",
+     "start": 22.001,
+     "end": 27.961
+    }
+   ],
+   "words": [
+    {
+     "w": "How",
+     "k": "how",
+     "start": 22.001,
+     "end": 22.208
+    },
+    {
+     "w": "do",
+     "k": "do",
+     "start": 22.208,
+     "end": 22.364
+    },
+    {
+     "w": "we",
+     "k": "we",
+     "start": 22.364,
+     "end": 22.519
+    },
+    {
+     "w": "best",
+     "k": "best",
+     "start": 22.519,
+     "end": 22.778
+    },
+    {
+     "w": "prepare",
+     "k": "prepare",
+     "start": 22.778,
+     "end": 23.193
+    },
+    {
+     "w": "for",
+     "k": "for",
+     "start": 23.193,
+     "end": 23.4
+    },
+    {
+     "w": "severe",
+     "k": "severe",
+     "start": 23.4,
+     "end": 23.763
+    },
+    {
+     "w": "weather",
+     "k": "weather",
+     "start": 23.763,
+     "end": 24.178
+    },
+    {
+     "w": "during",
+     "k": "during",
+     "start": 24.178,
+     "end": 24.54
+    },
+    {
+     "w": "the",
+     "k": "the",
+     "start": 24.54,
+     "end": 24.748
+    },
+    {
+     "w": "holidays?",
+     "k": "holidays",
+     "start": 24.748,
+     "end": 25.266
+    },
+    {
+     "w": "Tell",
+     "k": "tell",
+     "start": 25.266,
+     "end": 25.525
+    },
+    {
+     "w": "us",
+     "k": "us",
+     "start": 25.525,
+     "end": 25.681
+    },
+    {
+     "w": "in",
+     "k": "in",
+     "start": 25.681,
+     "end": 25.836
+    },
+    {
+     "w": "the",
+     "k": "the",
+     "start": 25.836,
+     "end": 26.043
+    },
+    {
+     "w": "comments.",
+     "k": "comments",
+     "start": 26.043,
+     "end": 26.562
+    },
+    {
+     "w": "Follow",
+     "k": "follow",
+     "start": 26.562,
+     "end": 26.924
+    },
+    {
+     "w": "for",
+     "k": "for",
+     "start": 26.924,
+     "end": 27.132
+    },
+    {
+     "w": "news",
+     "k": "news",
+     "start": 27.132,
+     "end": 27.391
+    },
+    {
+     "w": "every",
+     "k": "every",
+     "start": 27.391,
+     "end": 27.702
+    },
+    {
+     "w": "hour.",
+     "k": "hour",
+     "start": 27.702,
+     "end": 27.961
+    }
+   ],
+   "vis": {
+    "type": "outro",
+    "q": "How do we prepare for holiday storms?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "cues": {
+  "boom": {
+   "t": 0,
+   "sfx": "boom"
+  },
+  "01-photo.in": {
+   "t": 6.312,
+   "sfx": "whoosh"
+  },
+  "02-number.in": {
+   "t": 9.948,
+   "sfx": "whoosh"
+  },
+  "02-number.n0": {
+   "t": 11.966,
+   "sfx": "ticks12"
+  },
+  "02-number.n0end": {
+   "t": 12.966,
+   "sfx": "stamp"
+  },
+  "02-number.n1": {
+   "t": 14.621,
+   "sfx": "ticks12"
+  },
+  "02-number.n1end": {
+   "t": 15.621,
+   "sfx": "stamp"
+  },
+  "03-headline.in": {
+   "t": 16.538,
+   "sfx": "whoosh"
+  },
+  "03-headline.big": {
+   "t": 16.588,
+   "sfx": "thud"
+  },
+  "04-outro.in": {
+   "t": 21.901,
+   "sfx": "whoosh"
+  },
+  "04-outro.q": {
+   "t": 22.001,
+   "sfx": "stamp"
+  },
+  "04-outro.cta": {
+   "t": 22.001,
+   "sfx": "pop"
+  }
+ },
+ "sources": [
+  "NBC10 Philadelphia: https://www.nbcphiladelphia.com/weather/stories-weather/first-alert-powerful-storm-to-hit-the-region-late-wednesday-into-holiday/4516596/",
+  "6abc Action News: https://6abc.com/live-updates/christmas-eve-storm-bring-heavy-rain-gusty-winds-philadelphia-region/20187987/entry/20191899/"
+ ],
+ "date": "Dec 24, 2026",
+ "region": "Philadelphia",
+ "tension": "02-number"
+}

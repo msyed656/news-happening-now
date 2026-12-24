@@ -1,0 +1,153 @@
+{
+ "id": "0238-short",
+ "flavor": "care",
+ "format": "short",
+ "style": "journalism",
+ "tone": "serious",
+ "comp": "studio",
+ "voice": "ms:en-US-BrianNeural",
+ "date": "Dec 24, 2026",
+ "region": "Philadelphia",
+ "title": "Phila Region Braces For Powerful Christmas Eve Storm #shorts",
+ "story": "First Alert: Philly region braces for powerful Christmas Eve storm",
+ "sources": [
+  "NBC10 Philadelphia: https://www.nbcphiladelphia.com/weather/stories-weather/first-alert-powerful-storm-to-hit-the-region-late-wednesday-into-holiday/4516596/",
+  "6abc Action News: https://6abc.com/live-updates/christmas-eve-storm-bring-heavy-rain-gusty-winds-philadelphia-region/20187987/entry/20191899/"
+ ],
+ "image_queries": [
+  "Philadelphia skyline",
+  "Philadelphia International Airport"
+ ],
+ "footage_queries": [
+  "Philadelphia skyline",
+  "Philadelphia International Airport",
+  "Schuylkill Expressway",
+  "South Philadelphia",
+  "Camden County New Jersey",
+  "PECO trucks",
+  "Philadelphia traffic",
+  "Philadelphia rain",
+  "Jersey Shore coast",
+  "Philadelphia snow"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "A powerful storm brings heavy rain and winds to the Philadelphia region starting Wednesday night.",
+   "src": "NBC10 Philadelphia",
+   "vis": {
+    "type": "headline",
+    "kicker": "FIRST ALERT",
+    "big": "Christmas Eve | Storm Braces",
+    "sub": "Heavy rain and winds arrive",
+    "subAt": "storm",
+    "photo": "img-0.jpg",
+    "see": "Philadelphia skyline",
+    "credit": "File photo: TECHNICALINTERFACE, CC0"
+   }
+  },
+  {
+   "id": "01-photo",
+   "text": "Travelers and shoppers are rushing to get ahead of the severe weather.",
+   "src": "6abc Action News",
+   "vis": {
+    "type": "photo",
+    "photo": "img-1.jpg",
+    "caption": "Travelers and shoppers rush",
+    "at": "shoppers",
+    "see": "Philadelphia International Airport",
+    "credit": "File photo: Photo: Andreas Praefcke, Public domain"
+   }
+  },
+  {
+   "id": "02-number",
+   "text": "Forecasters expect 2 to 4 inches of rain and wind gusts up to 55 m.p.h. at the coast.",
+   "src": "NBC10 Philadelphia",
+   "vis": {
+    "type": "number",
+    "title": "Storm Totals",
+    "items": [
+     {
+      "value": "4",
+      "label": "inches of rain",
+      "at": "inches"
+     },
+     {
+      "value": "55",
+      "label": "mph coastal gusts",
+      "at": "55"
+     }
+    ]
+   }
+  },
+  {
+   "id": "03-headline",
+   "text": "Colder air rushes in on Christmas Day with snow flurries and wind chills in the 20s.",
+   "src": "NBC10 Philadelphia",
+   "vis": {
+    "type": "headline",
+    "kicker": "CHRISTMAS DAY",
+    "big": "Snow Flurries | Colder Air",
+    "sub": "Wind chills drop",
+    "subAt": "flurries",
+    "photo": "img-2.jpg",
+    "see": "Philadelphia snow",
+    "credit": "File photo: GabboT, CC BY-SA 2.0"
+   }
+  },
+  {
+   "id": "04-outro",
+   "text": "How do we best prepare for severe weather during the holidays? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How do we prepare for holiday storms?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: TECHNICALINTERFACE, CC0",
+   "page": "https://commons.wikimedia.org/wiki/File:Philadelphia_Skyline_Amtrak.jpg",
+   "title": "Philadelphia Skyline Amtrak.jpg",
+   "q": "Philadelphia skyline"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: Photo: Andreas Praefcke, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Philadelphia_International_Airport.jpg",
+   "title": "Philadelphia International Airport.jpg",
+   "q": "Philadelphia International Airport"
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: GabboT, CC BY-SA 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:WW_Philadelphia_2013_-_Jon_Snow_(9052867892).jpg",
+   "title": "WW Philadelphia 2013 - Jon Snow (9052867892).jpg",
+   "q": "Philadelphia snow"
+  },
+  {
+   "file": "img-3.jpg",
+   "credit": "File photo: 颐园居, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Philadelphia_skyline_20240528.jpg",
+   "title": "Philadelphia skyline 20240528.jpg",
+   "q": "Philadelphia skyline"
+  },
+  {
+   "file": "img-4.jpg",
+   "credit": "File photo: Ii2nmd, CC0",
+   "page": "https://commons.wikimedia.org/wiki/File:Philadelphia_international_airport_station.jpg",
+   "title": "Philadelphia international airport station.jpg",
+   "q": "Philadelphia International Airport"
+  }
+ ],
+ "clips": [],
+ "ms_voice": "en-US-Brian:DragonHDLatestNeural",
+ "ms_fallback": "en-US-BrianNeural",
+ "ms_rate": "+0%",
+ "ms_pitch": "+0Hz",
+ "ms_volume": "+0%",
+ "ms_punch": "soft"
+}
