@@ -1,13 +1,6 @@
 {
  "covered": [
   {
-   "title": "Commentary: Howard Lutnick just made the chips scandal look even worse",
-   "topic": "",
-   "kind": "long",
-   "flavor": "news",
-   "at": "2026-12-18T19:22:40.045Z"
-  },
-  {
    "title": "16 migrants dead after boat sinks off Italian island: \"Small children lying lifeless on the beach\"",
    "topic": "",
    "kind": "short",
@@ -1399,21 +1392,19 @@
    "kind": "short",
    "flavor": "care",
    "at": "2026-12-24T07:21:02.596Z"
+  },
+  {
+   "title": "Asian Stocks to Rise on Trade Truce, Tech Rebound: Markets Wrap",
+   "topic": "",
+   "kind": "short",
+   "flavor": "news",
+   "at": "2026-12-24T07:49:54.344Z"
   }
  ],
- "styleIdx": 0,
- "lastStyle": "journalism",
- "voice": "brian",
+ "styleIdx": 2,
+ "lastStyle": "editorial",
+ "voice": "serena",
  "log": [
-  {
-   "at": "2026-12-15T13:11:21.811Z",
-   "kind": "short",
-   "dir": "stories/2026-12-15/1307-short",
-   "style": "journalism",
-   "voice": "female",
-   "youtube": "https://youtube.com/shorts/5OROKhMJTsk",
-   "upload_error": null
-  },
   {
    "at": "2026-12-15T14:11:47.738Z",
    "kind": "short",
@@ -4382,6 +4373,16 @@
    "dir": "stories/2026-12-24/0708-short",
    "style": "journalism",
    "voice": "brian",
+   "youtube": null,
+   "upload_error": "' + (tok.error || 'no token'));\n                             ^\n\nError: YouTube auth failed: invalid_grant\n    at file:///home/runner/work/news-happening-now/news-happening-now/tools/upload.mjs:14:30\n    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)\n\nNode.js v24.24.0\n"
+  },
+  {
+   "at": "2026-12-24T07:49:54.344Z",
+   "kind": "short",
+   "flavor": "news",
+   "dir": "stories/2026-12-24/0738-short",
+   "style": "editorial",
+   "voice": "serena",
    "youtube": null,
    "upload_error": "' + (tok.error || 'no token'));\n                             ^\n\nError: YouTube auth failed: invalid_grant\n    at file:///home/runner/work/news-happening-now/news-happening-now/tools/upload.mjs:14:30\n    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)\n\nNode.js v24.24.0\n"
   }

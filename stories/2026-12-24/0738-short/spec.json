@@ -1,0 +1,155 @@
+{
+ "id": "0738-short",
+ "flavor": "news",
+ "format": "short",
+ "style": "editorial",
+ "tone": "serious",
+ "comp": "studio",
+ "voice": "ms:en-US-SerenaMultilingualNeural",
+ "date": "Dec 24, 2026",
+ "region": "Asia",
+ "title": "Asian Stocks Rise On Trade Truce Extension And Tech Rally #shorts",
+ "story": "Asian Stocks to Rise on Trade Truce, Tech Rebound: Markets Wrap",
+ "sources": [
+  "CNBCTV18: https://www.cnbctv18.com/market/asian-markets-share-price-taiex-kospi-nikkei-wall-street-tech-rally-us-china-trade-truce-extension-20059909.htm",
+  "Newsday: https://www.newsday.com/business/stocks-markets-us-china-tech-oil-trade-f61731",
+  "The Economic Times: https://economictimes.indiatimes.com/markets/us-stocks/news/china-stocks-edge-lower-lag-asian-peers-despite-extension-of-us-trade-truce/articleshow/137005641.cms"
+ ],
+ "image_queries": [
+  "Tokyo Stock Exchange",
+  "Wall Street New York"
+ ],
+ "footage_queries": [
+  "Tokyo Stock Exchange",
+  "Taipei skyline",
+  "Seoul stock market",
+  "Shanghai financial district",
+  "Wall Street New York",
+  "Nvidia headquarters",
+  "US Capitol building",
+  "Beijing Ministry of Commerce",
+  "Tokyo Electron office",
+  "Samsung electronics plant"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "Asian shares mostly climbed on Thursday, December 24, driven by a Wall Street tech rally and a six-month extension of the US-China trade truce, according to CNBCTV18 and Newsday.",
+   "src": "CNBCTV18, Newsday",
+   "vis": {
+    "type": "headline",
+    "kicker": "MARKETS WRAP",
+    "big": "Asian Stocks | Climb Thursday",
+    "sub": "Trade truce extended",
+    "subAt": "truce",
+    "photo": "img-0.jpg",
+    "see": "Tokyo Stock Exchange",
+    "credit": "File photo: Syced, CC0"
+   }
+  },
+  {
+   "id": "01-number",
+   "text": "CNBCTV18 reports that the MSCI Asia Pacific Index advanced 0.5% as investors welcomed a Wall Street tech rally and a six-month US-China trade truce extension, looking past chip export curbs.",
+   "src": "CNBCTV18",
+   "vis": {
+    "type": "number",
+    "title": "MSCI Index",
+    "items": [
+     {
+      "value": "0.5%",
+      "label": "Advanced",
+      "at": "0.5%"
+     }
+    ]
+   }
+  },
+  {
+   "id": "02-headline",
+   "text": "Newsday stated that Taiwan TAIEX jumped 1.9% and TSMC surged 2.7%.",
+   "src": "Newsday",
+   "vis": {
+    "type": "headline",
+    "kicker": "TAIWAN GAINS",
+    "big": "Taiex Jumps | TSMC Surges",
+    "sub": "Regional leader",
+    "subAt": "jumps",
+    "photo": "img-1.jpg",
+    "see": "Taipei skyline",
+    "credit": "File photo: Debjyoti Bardhan, CC BY 2.0"
+   },
+   "say": "Newsday stated that Ty-wahn TAIEX jumped 1.9% and TSMC surged 2.7%."
+  },
+  {
+   "id": "03-headline",
+   "text": "The Economic Times notes Chinese stocks edged lower due to worries over fresh US AI chip export restrictions.",
+   "src": "The Economic Times",
+   "vis": {
+    "type": "headline",
+    "kicker": "CHINA LAGS",
+    "big": "Shanghai Index | Slips Slightly",
+    "sub": "Chip curbs weigh",
+    "subAt": "slightly",
+    "photo": "img-2.jpg",
+    "see": "Shanghai financial district",
+    "credit": "File photo: Syced, CC0"
+   }
+  },
+  {
+   "id": "04-headline",
+   "text": "The Trump administration announced a six-month trade truce extension until July. What do you think? Tell us in the comments. Follow for news every hour.",
+   "src": "Newsday",
+   "vis": {
+    "type": "outro",
+    "kicker": "TRADE TRUCE",
+    "big": "US And China | Extend Truce",
+    "sub": "Until July",
+    "subAt": "extension",
+    "photo": "img-3.jpg",
+    "see": "Beijing Ministry of Commerce",
+    "q": "What do you think?",
+    "cta": "Follow for news every hour",
+    "credit": "File photo: Carlos Delgado, CC BY-SA 3.0"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Syced, CC0",
+   "page": "https://commons.wikimedia.org/wiki/File:Artefacts_at_Tokyo_Stock_Exchange_(45543).jpg",
+   "title": "Artefacts at Tokyo Stock Exchange (45543).jpg",
+   "q": "Tokyo Stock Exchange"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: Debjyoti Bardhan, CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Taipei_skyline_at_dusk.jpg",
+   "title": "Taipei skyline at dusk.jpg",
+   "q": "Taipei skyline"
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: Syced, CC0",
+   "page": "https://commons.wikimedia.org/wiki/File:Artefacts_at_Tokyo_Stock_Exchange_(96849).jpg",
+   "title": "Artefacts at Tokyo Stock Exchange (96849).jpg",
+   "q": "Tokyo Stock Exchange"
+  },
+  {
+   "file": "img-3.jpg",
+   "credit": "File photo: Carlos Delgado, CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Wall_Street_-_New_York_Stock_Exchange.jpg",
+   "title": "Wall Street - New York Stock Exchange.jpg",
+   "q": "Wall Street New York"
+  }
+ ],
+ "clips": [],
+ "ipa": {
+  "Ty-wahn": "ˈtaɪwɑːn"
+ },
+ "ms_voice": "en-US-Serena:DragonHDLatestNeural",
+ "ms_fallback": "en-US-SerenaMultilingualNeural",
+ "ms_rate": "+0%",
+ "ms_pitch": "+0Hz",
+ "ms_volume": "+0%",
+ "ms_punch": "soft"
+}
