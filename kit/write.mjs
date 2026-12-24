@@ -219,6 +219,18 @@ if (!long && spokenWords() > 160 && spokenWords() <= 260) try {
   for (const c of repair(text(tj)).scenes || []) if (out.scenes[c.i] && c.i !== out.scenes.length - 1 && typeof c.text === 'string' && c.text.trim()) out.scenes[c.i].text = c.text.trim();
   console.log(`trimmed to ${spokenWords()} words`);
 } catch (e) { console.log(`trim skipped: ${e.message}`); }
+// A cut quote can leave a Short under the 80-word / 5-scene minimum, and its slot was lost ("bad length 69", 24 Dec): put
+// one or two plain scenes from the checked fact sheet in its place. No new quotes; every number must be in the fact sheet.
+if (!long && out.scenes.length >= 3 && (spokenWords() < 90 || out.scenes.length < 5)) try {
+  const want = Math.min(2, Math.max(1, 5 - out.scenes.length, spokenWords() < 65 ? 2 : 1));
+  const aj = await gemini({ contents: [{ role: 'user', parts: [{ text: `This news Short lost a scene. Write ${want} new scene(s), each 20-30 spoken words in one or two plain sentences, that add facts from the FACT SHEET not already told. Use only facts, names and numbers in the fact sheet, name the outlet naturally in the sentence, and use no quotation marks, and do not report what any person said, called or claimed: only events, numbers, places and dates. Same plain spoken style. Never mention the fact sheet.\nFACT SHEET:\n${story.facts}\n\nSCENES ALREADY THERE:\n${out.scenes.map((sc) => sc.text).join('\n')}\n\nReturn ONLY JSON: {"scenes":[{"text":"...","src":"outlet","caption":"2-5 word on-screen title","see":"the person, place or thing to show, 1-4 words"}]}` }] }], generationConfig: { responseMimeType: 'application/json', temperature: 0.2 } });
+  const facts = story.facts.replace(/,/g, '');
+  const got = repair(text(aj)); const add = Array.isArray(got) ? (got[0]?.scenes || got) : got.scenes || [got]; // the model sometimes drops the outer object
+  for (const c of add.slice(0, want)) { const t = stripSheet(String(c.text || '').trim());
+    if (t.split(/\s+/).length < 8 || /["\u201c\u201d]/.test(t) || (t.replace(/,/g, '').match(/\d+(\.\d+)?/g) || []).some((d) => !facts.includes(d))) { console.log('replacement scene refused (quote or number not in the facts)'); continue; }
+    out.scenes.splice(out.scenes.length - 1, 0, { text: t, src: c.src, vis: { type: 'photo', photo: 'auto', caption: String(c.caption || ''), see: String(c.see || '') } }); }
+  console.log(`replacement scenes: now ${out.scenes.length} scenes, ${spokenWords()} words`);
+} catch (e) { console.log(`replacement scene skipped: ${e.message}`); }
 const n = out.scenes?.length || 0; const spoken = spokenWords();
 if (long ? n < 25 : n < 5 || n > 8) throw new Error(`bad scene count ${n}`);
 if (long ? spoken < 1100 : spoken < 80 || spoken > 160) throw new Error(`bad length ${spoken} words`);
@@ -246,13 +258,14 @@ const fit = ['tragedy', 'conflict'].includes(out.tone) ? ['journalism', 'editori
   : ['science', 'light'].includes(out.tone) ? ['collage', 'poster', 'editorial']
   : nums >= 2 ? ['poster', 'editorial', 'journalism'] : ['journalism', 'editorial', 'poster'];
 const style = fit.find((x) => x !== state.lastStyle) || fit[0]; const si = STYLES.indexOf(style);
-// mystery videos always use the free Kokoro voice (no Azure characters) and leave the news/care alternation alone
-const voice = FLAVOR === 'mystery' ? 'female' : state.voice === 'brian' ? 'female' : 'brian';
-const voiceState = FLAVOR === 'mystery' ? (state.voice || 'brian') : voice;
+// long videos use the free unlimited voice (Azure's free characters go to Shorts); mystery Shorts are Serena's, news and
+// care Shorts alternate Serena / Brian. Long and mystery videos leave that alternation alone.
+const voice = long ? 'michael' : FLAVOR === 'mystery' ? 'serena' : state.voice === 'brian' ? 'serena' : 'brian';
+const voiceState = long || FLAVOR === 'mystery' ? (state.voice || 'brian') : voice;
 
 // ---------- 5. write the story folder ----------
 const date = new Date().toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric', timeZone: 'UTC' });
-const spec = { id: path.basename(OUT), flavor: FLAVOR, format: long ? 'long' : 'short', style, tone: out.tone, comp: 'studio', voice: voice === 'female' ? 'af_heart' : 'ms:en-US-BrianNeural', date, region: out.region, title: out.title, story: story.title,
+const spec = { id: path.basename(OUT), flavor: FLAVOR, format: long ? 'long' : 'short', style, tone: out.tone, comp: 'studio', voice: { michael: 'am_michael', serena: 'ms:en-US-SerenaMultilingualNeural', brian: 'ms:en-US-BrianNeural' }[voice], date, region: out.region, title: out.title, story: story.title,
   sources: story.sources.map((s) => `${s.outlet}: ${s.url}`), image_queries: out.image_queries, footage_queries: out.footage_queries || [], scenes: out.scenes };
 fs.mkdirSync(OUT, { recursive: true });
 fs.writeFileSync(`${OUT}/spec.json`, JSON.stringify(spec, null, 1));

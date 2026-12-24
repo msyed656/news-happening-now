@@ -15,18 +15,20 @@ cp "$K"/fonts/mono/*.ttf "$K"/fonts/unbounded/*.ttf "$K"/fonts/tinos/*.ttf "$K"/
 find "$D" -maxdepth 1 \( -name '*.jpg' -o -name '*.png' -o -name '*.mp4' -o -name '*.webp' \) ! -name 'final*.mp4' ! -name 'preview*.mp4' -exec cp {} "$D/public/" \;
 node "$K/qa/pronounce-qa.mjs" "$D"                                  # QA gate: pronunciation
 node "$K/qa/pronounce-ai.mjs" "$D" || echo "pronounce-ai check failed to run"   # every name/long word, read as the voice will
-# VOICE: alternate female (Kokoro af_heart) / Brian (Azure). VOICE=female|brian, else spec, else by UTC hour parity.
-V=${VOICE:-$($PY -c "import json,sys;v=json.load(open(sys.argv[1]+'/spec.json',encoding='utf-8')).get('voice','');print('female' if v=='af_heart' else 'brian' if v.startswith('ms:') else '')" "$D")}
-[ -n "$V" ] || V=$( [ $(( 10#$(date -u +%H) % 2 )) -eq 0 ] && echo female || echo brian )
-$PY -c "import json,sys;p=sys.argv[1]+'/spec.json';j=json.load(open(p,encoding='utf-8'))
-j.update(voice='af_heart',speed=1.03) if sys.argv[2]=='female' else j.update(voice='ms:en-US-BrianNeural',ms_voice='en-US-Brian:DragonHDLatestNeural',ms_fallback='en-US-BrianNeural',ms_rate='+0%',ms_pitch='+0Hz',ms_volume='+0%',ms_punch='soft')
-json.dump(j,open(p,'w',encoding='utf-8'),ensure_ascii=False,indent=1)" "$D" "$V"
-echo "voice: $V"
-if [ "$V" = female ]; then node "$K/tts_kokoro.mjs" "$D"
-# Azure refused (free monthly limit, key, outage): switch this video to the free Kokoro voice instead of failing it
-elif ! $PY "$K/tts_ms.py" "$D"; then echo "Azure voice failed: using the free female voice instead"
-  $PY -c "import json,sys;p=sys.argv[1]+'/spec.json';j=json.load(open(p,encoding='utf-8'));j.update(voice='af_heart',speed=1.03);json.dump(j,open(p,'w',encoding='utf-8'),ensure_ascii=False,indent=1)" "$D"
-  node "$K/tts_kokoro.mjs" "$D"; fi
+# VOICE: serena | brian (Azure HD, free 0.5M characters a month: Shorts only) | michael (Kokoro, free, no limit: long videos).
+# VOICE=... wins, else the spec, else long = michael and Shorts by UTC hour parity. No old female voice (operator, 23 Dec).
+V=${VOICE:-$($PY -c "import json,sys;j=json.load(open(sys.argv[1]+'/spec.json',encoding='utf-8'));v=j.get('voice','');print('michael' if j.get('format')=='long' or v=='am_michael' else 'serena' if 'Serena' in v or v=='af_heart' else 'brian' if v.startswith('ms:') else '')" "$D")}
+[ -n "$V" ] || V=$( [ $(( 10#$(date -u +%H) % 2 )) -eq 0 ] && echo serena || echo brian )
+setvoice() { $PY -c "import json,sys;p=sys.argv[1]+'/spec.json';j=json.load(open(p,encoding='utf-8'));v=sys.argv[2]
+hd={'serena':('en-US-Serena:DragonHDLatestNeural','en-US-SerenaMultilingualNeural'),'brian':('en-US-Brian:DragonHDLatestNeural','en-US-BrianNeural')}
+if v in hd: j.update(voice='ms:'+hd[v][1],ms_voice=hd[v][0],ms_fallback=hd[v][1],ms_rate='+0%',ms_pitch='+0Hz',ms_volume='+0%',ms_punch='soft')
+elif v=='michael': j.update(voice='am_michael',speed=1)
+else: sys.exit('unknown voice '+v)
+json.dump(j,open(p,'w',encoding='utf-8'),ensure_ascii=False,indent=1)" "$D" "$1"; }
+setvoice "$V"; echo "voice: $V"
+if [ "$V" = michael ]; then node "$K/tts_kokoro.mjs" "$D"
+# Azure refused (free monthly limit, key, outage): switch this video to the free voice instead of failing it
+elif ! $PY "$K/tts_ms.py" "$D"; then echo "Azure voice failed: using the free voice (michael) instead"; setvoice michael; node "$K/tts_kokoro.mjs" "$D"; fi
 node "$K/timeline.cjs" "$D"
 node "$K/prep.mjs" "$D"
 BED=${BED:-0.22} $PY -I "$K/news_score.py" "$D"
