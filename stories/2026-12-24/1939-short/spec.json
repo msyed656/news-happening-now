@@ -1,0 +1,166 @@
+{
+ "id": "1939-short",
+ "flavor": "news",
+ "format": "short",
+ "style": "poster",
+ "tone": "serious",
+ "comp": "studio",
+ "voice": "ms:en-US-SerenaMultilingualNeural",
+ "date": "Dec 24, 2026",
+ "region": "Minnesota",
+ "title": "Midwest Winter Storm Triggers 187 Crashes In Minnesota #shorts",
+ "story": "How much snow? Storm reports from Minnesota and neighboring states",
+ "sources": [
+  "MPR News: https://www.mprnews.org/story/2026/12/24/how-much-snow-storm-reports-minnesota-neighboring-states",
+  "Yahoo: https://www.yahoo.com/news/videos/minnesota-winter-storm-road-conditions-201252302.html"
+ ],
+ "image_queries": [
+  "Minnesota snow storm",
+  "Midwest winter road"
+ ],
+ "footage_queries": [
+  "Minnesota snow covered road",
+  "winter storm Midwest snow",
+  "Minnesota State Patrol car",
+  "snow covered highway Minnesota",
+  "heavy snow Midwest road",
+  "winter driving Minnesota",
+  "snow storm traffic Midwest",
+  "Wisconsin snow storm road",
+  "plowed snow Minnesota highway",
+  "winter storm road conditions"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "Yahoo reports over 187 crashes hit Minnesota during the first major winter storm of the season.",
+   "src": "Yahoo",
+   "vis": {
+    "type": "headline",
+    "kicker": "WINTER STORM",
+    "big": "187 Crashes\nIn Minnesota",
+    "sub": "First major storm of the season",
+    "subAt": "storm",
+    "photo": "img-0.jpg",
+    "see": "Minnesota snow storm",
+    "credit": "File photo: Tony Webster from Minneapolis, Minnesota, United States, CC BY 2.0"
+   }
+  },
+  {
+   "id": "01-number",
+   "text": "Yahoo reports the Minnesota State Patrol recorded one fatal crash and 13 jackknifed semis.",
+   "src": "Yahoo",
+   "vis": {
+    "type": "number",
+    "title": "State Patrol Reports",
+    "items": [
+     {
+      "value": "187",
+      "label": "crashes statewide"
+     },
+     {
+      "value": "13",
+      "label": "jackknifed semis",
+      "at": "semis"
+     }
+    ],
+    "bg": "clip-0.mp4",
+    "credit": "FILE FOOTAGE: GOES imagery: CSU/CIRA &amp; NOAA, Take, Public domain"
+   }
+  },
+  {
+   "id": "02-photo",
+   "text": "MPR News says heavy snow covered roads across Minnesota and western Wisconsin.",
+   "src": "MPR News",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-0.mp4",
+    "see": "winter driving Minnesota",
+    "caption": "Roads covered in snow",
+    "at": "snow",
+    "credit": "FILE FOOTAGE: GOES imagery: CSU/CIRA &amp; NOAA, Take, Public domain"
+   }
+  },
+  {
+   "id": "03-number",
+   "text": "National Weather Service reports show up to 12 inches of snow in McGregor and Little Falls.",
+   "src": "MPR News",
+   "vis": {
+    "type": "number",
+    "title": "Snow Totals",
+    "items": [
+     {
+      "value": "12",
+      "label": "inches in McGregor",
+      "at": "12"
+     }
+    ]
+   }
+  },
+  {
+   "id": "04-photo",
+   "text": "Wisconsin and Iowa also saw heavy totals, with Hawthorne and Luck reaching 12 inches.",
+   "src": "MPR News",
+   "vis": {
+    "type": "photo",
+    "photo": "img-0.jpg",
+    "see": "Wisconsin snow storm road",
+    "caption": "Heavy totals in neighboring states",
+    "at": "totals",
+    "credit": "File photo: Tony Webster from Minneapolis, Minnesota, United States, CC BY 2.0"
+   }
+  },
+  {
+   "id": "05-headline",
+   "text": "MPR News notes these snow reports may not be final totals and that the list would be updated as more reports are received.",
+   "src": "MPR News",
+   "vis": {
+    "type": "headline",
+    "kicker": "STORM UPDATE",
+    "big": "Totals May\nNot Be Final",
+    "sub": "National Weather Service updates",
+    "subAt": "reports",
+    "photo": "img-0.jpg",
+    "see": "Minnesota winter road",
+    "credit": "File photo: Tony Webster from Minneapolis, Minnesota, United States, CC BY 2.0"
+   }
+  },
+  {
+   "id": "06-outro",
+   "text": "How can drivers stay safe during sudden winter storms? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How can drivers stay safe during sudden winter storms?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Tony Webster from Minneapolis, Minnesota, United States, CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Freeway_Travel_Time_Sign_-_Minnesota_Snow_Storm_Traffic_(27911045329).jpg",
+   "title": "Freeway Travel Time Sign - Minnesota Snow Storm Traffic (27911045329).jpg",
+   "q": "Minnesota snow storm"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: GOES imagery: CSU/CIRA &amp; NOAA, Take, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Major_Winter_Storm_and_Blizzard_Pummel_Great_Lakes_in_Snow_(CIRA_2026-03-16_-_labels).webm",
+   "title": "Major Winter Storm and Blizzard Pummel Great Lakes in Snow (CIRA 2026-03-16 - labels).webm",
+   "q": "winter storm Midwest snow",
+   "seg": 0
+  }
+ ],
+ "ms_voice": "en-US-Serena:DragonHDLatestNeural",
+ "ms_fallback": "en-US-SerenaMultilingualNeural",
+ "ms_rate": "+0%",
+ "ms_pitch": "+0Hz",
+ "ms_volume": "+0%",
+ "ms_punch": "soft"
+}
