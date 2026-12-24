@@ -1,25 +1,6 @@
 {
  "checks": [
   {
-   "at": "2026-12-19T11:42:29.176Z",
-   "ok": false,
-   "problems": [
-    {
-     "what": "Hourly Short is late",
-     "detail": "last one uploaded 2.5 h ago: https://youtube.com/shorts/oKQ2YvuhiNc"
-    },
-    {
-     "what": "Run 50477107644 failed",
-     "detail": "Azure voice failed: check AZURE_SPEECH_KEY / region, or the free monthly limit.",
-     "fix": "human",
-     "log": "make\tMake the video\t2026-12-19T11:13:31.7627444Z if (spec.pronunciation_hold?.length) throw new Error(`pronunciation still wrong for: ${spec.pronunciation_hold.join(', ')} (add a respelling to kit/qa/news-terms.tsv); not uploaded`);\nmake\tMake the video\t2026-12-19T11:13:31.7632487Z Error: pronunciation still wrong for: Mons (add a respelling to kit/qa/news-terms.tsv); not uploaded\nmake\tMake the video\t2026-12-19T11:13:31.7692686Z UPLOAD FAILED: \nmake\tMake the video\t2026-12-19T11:13:31.8057485Z ##[error]Process completed with exit code 1."
-    }
-   ],
-   "actions": [
-    "restarted the hourly Short chain"
-   ]
-  },
-  {
    "at": "2026-12-19T11:45:51.037Z",
    "ok": false,
    "problems": [
@@ -7495,6 +7476,25 @@
   },
   {
    "at": "2026-12-24T22:46:57.885Z",
+   "ok": false,
+   "problems": [
+    {
+     "what": "Run 51669235472 failed",
+     "detail": "The script did not pass the format gate.",
+     "fix": "retry",
+     "log": "make\tMake the video\t2026-12-24T22:45:05.2730873Z if (!out) throw new Error('script failed the format gate');\nmake\tMake the video\t2026-12-24T22:45:05.2731535Z Error: script failed the format gate\nmake\tMake the video\t2026-12-24T22:45:05.2816979Z ##[error]Process completed with exit code 1."
+    },
+    {
+     "what": "Run 51658944094 failed",
+     "detail": "The script did not pass the format gate.",
+     "fix": "retry",
+     "log": "-12-24T21:23:57.1385102Z (node:4283) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.\nmake\tUNKNOWN STEP\t2026-12-24T21:25:26.7602928Z if (!out) throw new Error('script failed the format gate');\nmake\tUNKNOWN STEP\t2026-12-24T21:25:26.7603749Z Error: script failed the format gate\nmake\tUNKNOWN STEP\t2026-12-24T21:25:26.7725486Z ##[error]Process completed with exit code 1.\nmake\tUNKNOWN STEP\t2026-12-24T21:25:27.4772767Z ^[[36;1mgit commit -qm \"story: $(cat .last-story 2>/dev/null || echo failed run)\"^[[0m\nmake\tUNKNOWN STEP\t2026-12-24T21:25:27.4773813Z ^[[36;1m# several runs can finish together: retry, and on a clash keep this run's records (never fails the run)^[[0m"
+    }
+   ],
+   "actions": []
+  },
+  {
+   "at": "2026-12-24T22:50:45.972Z",
    "ok": false,
    "problems": [
     {
