@@ -1,0 +1,1435 @@
+{
+ "id": "0941-long",
+ "flavor": "care",
+ "format": "long",
+ "style": "journalism",
+ "tone": "serious",
+ "comp": "studio",
+ "voice": "am_puck",
+ "date": "Dec 24, 2026",
+ "region": "Global",
+ "title": "Apple Issues Security Warning After Cyberattack Targets iPhone Users",
+ "story": "‘Extremely Sophisticated Attack’: Apple Issues Warning as iPhone Users Targeted",
+ "sources": [
+  "The Nightly: https://thenightly.com.au/society/technology/apple-warning-to-iphone-users-over-extremely-sophisticated-attack-c-23334023",
+  "Outlook India: https://www.outlookindia.com/international/apple-iphone-security-flaw-zero-day-attack-ios-update-iphone-device-cve-2026-145459",
+  "9to5Mac: https://9to5mac.com/2026/12/22/ios-27-3-1-iphone-backup-flaw/",
+  "The News International: https://www.thenews.com.pk/latest/1428730-apple-warns-of-extremely-sophisticated-attack-as-it-patches-ios-zero-day",
+  "The Epoch Times: https://www.theepochtimes.com/tech/apple-patches-iphone-security-flaw-linked-to-extremely-sophisticated-attack-6140850",
+  "The Mirror: https://www.mirror.co.uk/news/iphone-apple-major-security-vulnerability-38005350"
+ ],
+ "image_queries": [
+  "Apple logo corporate building",
+  "iPhone smartphone hand security",
+  "OpenAI corporate office logo",
+  "Cybersecurity data server rack"
+ ],
+ "footage_queries": [
+  "Apple Park Cupertino building",
+  "iPhone 18 Pro smartphone screen",
+  "iPad Pro tablet screen",
+  "Cybersecurity server room data",
+  "OpenAI San Francisco building",
+  "University of Toronto campus",
+  "Meta Menlo Park headquarters",
+  "Microsoft Redmond headquarters",
+  "Bitdefender cyber security office",
+  "Kaspersky cyber lab office",
+  "CERT-EU Brussels building",
+  "Smartphone software update screen",
+  "Data network server blue light",
+  "Computer software code database",
+  "Mobile phone encrypted network",
+  "Press conference media cameras",
+  "Tech company software lab",
+  "Smartphone security alert notification",
+  "Cybersecurity analyst monitor screen",
+  "World digital map network"
+ ],
+ "scenes": [
+  {
+   "id": "00-photo",
+   "text": "Apple confirmed that hackers exploited a security flaw in older iPhone software during an extremely sophisticated attack targeting specific individuals. The tech giant released urgent updates following the disclosure.",
+   "src": "The Nightly; The Epoch Times; The Mirror",
+   "vis": {
+    "type": "photo",
+    "photo": "img-0.jpg",
+    "see": "Apple Inc.",
+    "credit": "File photo: Macintosh_portable.jpg: User:Fredcondo Newton-IMG_0320_clean, CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "01-headline",
+   "text": "The security warning was published globally after engineers uncovered three separate vulnerabilities across Apple operating systems. Apple urged users on older software versions to update their devices immediately.",
+   "src": "The Nightly; Outlook India; 9to5Mac",
+   "vis": {
+    "type": "headline",
+    "kicker": "SECURITY WARNING",
+    "big": "Apple Issues | Urgent Patches",
+    "sub": "Three security flaws targeted",
+    "subAt": "vulnerabilities",
+    "photo": "img-0.jpg",
+    "see": "Apple Inc.",
+    "credit": "File photo: Macintosh_portable.jpg: User:Fredcondo Newton-IMG_0320_clean, CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "02-list",
+   "text": "The primary security concern involves the MobileBackup component, which is tracked under the CVE code CVE-2026-145459. Apple confirmed this vulnerability affects older versions of iOS.",
+   "src": "Outlook India; The News International",
+   "vis": {
+    "type": "list",
+    "title": "Vulnerability Code",
+    "items": [
+     {
+      "label": "MobileBackup Flaw",
+      "at": "MobileBackup"
+     },
+     {
+      "label": "CVE-2026-145459",
+      "at": "CVE-2026-145459"
+     }
+    ],
+    "photo": "img-1.jpg",
+    "see": "iPhone",
+    "credit": "File photo: Ka Kit Pang, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "03-photo",
+   "text": "Security analysts explain that the MobileBackup flaw allows arbitrary code execution on a targeted device. This means an attacker can run unauthorized software without permission.",
+   "src": "The Nightly; Outlook India; 9to5Mac",
+   "vis": {
+    "type": "photo",
+    "photo": "img-2.jpg",
+    "see": "iPhone",
+    "credit": "File photo: CGBR, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "04-photo",
+   "text": "The exploit is triggered when a maliciously crafted SQLite database is processed by the device. Users do not need to perform complex actions for the vulnerability to be triggered.",
+   "src": "The Nightly; Outlook India; 9to5Mac; The Mirror",
+   "vis": {
+    "type": "photo",
+    "photo": "img-3.jpg",
+    "see": "SQLite",
+    "credit": "File photo: Klaas `Z4us` van B. V, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "05-list",
+   "text": "Because of how the flaw operates, malicious software can execute in the background without the device owner ever knowing. Security teams discovered the issue on unpatched hardware.",
+   "src": "The Nightly; Outlook India; 9to5Mac; The Mirror",
+   "vis": {
+    "type": "list",
+    "title": "Flaw Execution",
+    "items": [
+     {
+      "label": "Background Execution",
+      "at": "background"
+     },
+     {
+      "label": "No Owner Knowledge",
+      "at": "owner"
+     }
+    ],
+    "photo": "img-0.jpg",
+    "see": "iOS",
+    "credit": "File photo: Macintosh_portable.jpg: User:Fredcondo Newton-IMG_0320_clean, CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "06-headline",
+   "text": "Apple identified a second distinct security issue involving BoringSSL certificate validation, logged officially as CVE-2026-114015. This flaw impacts secure communications on affected devices.",
+   "src": "The Nightly; Outlook India; The News International",
+   "vis": {
+    "type": "headline",
+    "kicker": "SECOND FLAW",
+    "big": "BoringSSL Flaw | Discovered",
+    "sub": "Traffic interception risk",
+    "subAt": "BoringSSL",
+    "photo": "img-1.jpg",
+    "see": "BoringSSL",
+    "credit": "File photo: Ka Kit Pang, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "07-photo",
+   "text": "Engineers state that an attacker in a privileged network position could exploit this BoringSSL weakness. This allows the attacker to intercept network traffic between the device and servers.",
+   "src": "The Nightly; Outlook India; 9to5Mac; The Mirror",
+   "vis": {
+    "type": "photo",
+    "photo": "img-2.jpg",
+    "see": "Computer network",
+    "credit": "File photo: CGBR, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "08-list",
+   "text": "A third vulnerability was discovered inside WebKit and iCloud Private Relay, registered under the designation CVE-2026-145443. WebKit powers browsing features across Apple hardware.",
+   "src": "The Nightly; Outlook India; The News International",
+   "vis": {
+    "type": "list",
+    "title": "WebKit Vulnerability",
+    "items": [
+     {
+      "label": "WebKit Flaw",
+      "at": "WebKit"
+     },
+     {
+      "label": "iCloud Private Relay",
+      "at": "iCloud"
+     }
+    ],
+    "photo": "img-4.jpg",
+    "see": "WebKit",
+    "credit": "File photo: Still, when you think about it, CC0"
+   }
+  },
+  {
+   "id": "09-photo",
+   "text": "Technical logs show that this WebKit flaw potentially allows a website to determine a user's actual IP address. This exposure bypasses key internet privacy protections.",
+   "src": "The Nightly; Outlook India; 9to5Mac; The Mirror",
+   "vis": {
+    "type": "photo",
+    "photo": "img-5.jpg",
+    "see": "IP address",
+    "credit": "File photo: K54stoney, CC BY 4.0"
+   }
+  },
+  {
+   "id": "10-list",
+   "text": "The IP address leak can occur even when users have privacy and security services enabled on their devices. Apple engineered the new software patch to prevent this tracking.",
+   "src": "The Nightly; Outlook India; 9to5Mac; The Mirror",
+   "vis": {
+    "type": "list",
+    "title": "Privacy Risks",
+    "items": [
+     {
+      "label": "IP Address Leak",
+      "at": "Leak"
+     },
+     {
+      "label": "Privacy Bypass",
+      "at": "privacy"
+     }
+    ],
+    "photo": "img-0.jpg",
+    "see": "Apple Inc.",
+    "credit": "File photo: Macintosh_portable.jpg: User:Fredcondo Newton-IMG_0320_clean, CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "11-headline",
+   "text": "To address all three security concerns, Apple released emergency software patches. The updates include iOS 27.3.1 and iPadOS 27.3.1 for eligible mobile devices.",
+   "src": "The Nightly; Outlook India; 9to5Mac; The Epoch Times; The Mirror",
+   "vis": {
+    "type": "headline",
+    "kicker": "SECURITY FIX",
+    "big": "iOS 27.3.1 | Released",
+    "sub": "Urgent patch deployed",
+    "subAt": "emergency",
+    "photo": "img-3.jpg",
+    "see": "iOS",
+    "credit": "File photo: Klaas `Z4us` van B. V, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "12-photo",
+   "text": "Apple also deployed macOS Golden Gate 27.3.1 to safeguard desktop and laptop computers. The company urged all eligible hardware owners to install the release.",
+   "src": "The Nightly; Outlook India; 9to5Mac",
+   "vis": {
+    "type": "photo",
+    "photo": "img-6.jpg",
+    "see": "macOS",
+    "credit": "File photo: Vivaldi Technologies, CC BY 4.0"
+   }
+  },
+  {
+   "id": "13-photo",
+   "text": "Meta displayed pop-up warnings on older versions of its mobile applications, urging users to update their devices. The pop-ups directed users to install the latest system software.",
+   "src": "The Nightly; The Epoch Times",
+   "vis": {
+    "type": "photo",
+    "photo": "img-4.jpg",
+    "see": "Meta Platforms",
+    "credit": "File photo: Still, when you think about it, CC0"
+   }
+  },
+  {
+   "id": "14-quote",
+   "text": "Meta representatives clarified the nature of the pop-up alerts, stating, 'This is not a vulnerability on Meta apps.' The company emphasized its apps were not breached.",
+   "src": "The Nightly",
+   "vis": {
+    "type": "quote",
+    "quote": "This is not a vulnerability on Meta apps",
+    "who": "Meta",
+    "at": "vulnerability",
+    "photo": "img-7.jpg",
+    "see": "Meta Platforms",
+    "credit": "File photo: Ngmchdz, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "15-photo",
+   "text": "Meta explained that malicious software was being used to infect vulnerable older iPhones and iPads. The infections targeted underlying operating system flaws rather than app code.",
+   "src": "The Nightly",
+   "vis": {
+    "type": "photo",
+    "photo": "img-5.jpg",
+    "see": "iPad",
+    "credit": "File photo: K54stoney, CC BY 4.0"
+   }
+  },
+  {
+   "id": "16-list",
+   "text": "The security vulnerabilities were discovered and reported to Apple by Maddie Stone of OpenAI and Bill Marczak. Both researchers investigated how the mobile exploit functioned.",
+   "src": "Outlook India; 9to5Mac; The Epoch Times",
+   "vis": {
+    "type": "list",
+    "title": "Security Researchers",
+    "items": [
+     {
+      "label": "Maddie Stone",
+      "at": "Maddie"
+     },
+     {
+      "label": "Bill Marczak",
+      "at": "Bill"
+     }
+    ],
+    "photo": "img-8.jpg",
+    "see": "OpenAI",
+    "credit": "File photo: Wikideas1, CC0"
+   }
+  },
+  {
+   "id": "17-photo",
+   "text": "Bill Marczak conducts cyber research at The Citizen Lab, based at the University of Toronto's Munk School. The organization frequently investigates advanced targeted surveillance attacks.",
+   "src": "Outlook India; 9to5Mac; The Epoch Times",
+   "vis": {
+    "type": "photo",
+    "photo": "img-9.jpg",
+    "see": "Munk School of Global Affairs",
+    "credit": "File photo: Padaguan, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "18-quote",
+   "text": "Following Apple's advisory, Maddie Stone posted an urgent message on social media platform X. She told users, 'Patch your iPhones!'",
+   "src": "9to5Mac",
+   "vis": {
+    "type": "quote",
+    "quote": "Patch your iPhones!",
+    "who": "Maddie Stone, OpenAI",
+    "at": "Patch",
+    "photo": "img-6.jpg",
+    "see": "Maddie Stone",
+    "credit": "File photo: Vivaldi Technologies, CC BY 4.0"
+   }
+  },
+  {
+   "id": "19-quote",
+   "text": "Maddie Stone highlighted the role of artificial intelligence, stating that OpenAI's GPT-6.2 Cyber model 'was a true beast in helping us solve this puzzle.'",
+   "src": "The Epoch Times",
+   "vis": {
+    "type": "quote",
+    "quote": "was a true beast in helping us solve this puzzle",
+    "who": "Maddie Stone, OpenAI",
+    "at": "beast",
+    "photo": "img-10.jpg",
+    "see": "OpenAI",
+    "credit": "File photo: FoxTPNL, CC BY 4.0"
+   }
+  },
+  {
+   "id": "20-list",
+   "text": "Several other cyber defense organizations and tech entities were mentioned in connection with these findings. These include Reuters, Bitdefender, CERT-EU, Kaspersky, Microsoft, and ThreatBook.",
+   "src": "Outlook India; 9to5Mac; The Epoch Times; The Mirror",
+   "vis": {
+    "type": "list",
+    "title": "Mentioned Organizations",
+    "items": [
+     {
+      "label": "Reuters",
+      "at": "Reuters"
+     },
+     {
+      "label": "Bitdefender",
+      "at": "Bitdefender"
+     },
+     {
+      "label": "Kaspersky",
+      "at": "Kaspersky"
+     },
+     {
+      "label": "Microsoft",
+      "at": "Microsoft"
+     }
+    ],
+    "photo": "img-11.jpg",
+    "see": "Microsoft",
+    "credit": "File photo: Coolcaesar, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "21-photo",
+   "text": "How quickly do you update your smartphone when tech companies release emergency security patches? Tell us in the comments.",
+   "src": "The Nightly",
+   "vis": {
+    "type": "photo",
+    "photo": "img-12.jpg",
+    "see": "Smartphone",
+    "credit": "File photo: Skitterphoto, CC0"
+   }
+  },
+  {
+   "id": "22-list",
+   "text": "Apple published specific device eligibility rules for the new patches. The updates are available for the iPhone 11 and all subsequent models.",
+   "src": "The Nightly; Outlook India; The Mirror",
+   "vis": {
+    "type": "list",
+    "title": "Eligible Hardware",
+    "items": [
+     {
+      "label": "iPhone 11 and later",
+      "at": "iPhone"
+     },
+     {
+      "label": "iPhone SE Gen 2/3",
+      "at": "models"
+     }
+    ],
+    "photo": "clip-0.mp4",
+    "see": "iPhone 11",
+    "credit": "FILE FOOTAGE: ConformationXII, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "23-photo",
+   "text": "Eligible smartphones include the second and third generation iPhone SE, the iPhone 18 Pro, the iPhone 18 Pro Max, and the iPhone Duo.",
+   "src": "The Nightly; Outlook India; The Mirror",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-1.mp4",
+    "see": "iPhone",
+    "credit": "FILE FOOTAGE: Michael Kreil, crowdflow.net, 2011, CC BY 3.0"
+   }
+  },
+  {
+   "id": "24-list",
+   "text": "Tablet updates apply to the fourth-generation iPad Pro 12.9-inch and later. Owners of the second-generation iPad Pro 11-inch and later are also covered.",
+   "src": "The Nightly; Outlook India; The Mirror",
+   "vis": {
+    "type": "list",
+    "title": "iPad Pro Support",
+    "items": [
+     {
+      "label": "iPad Pro 12.9 4th Gen+",
+      "at": "12.9-inch"
+     },
+     {
+      "label": "iPad Pro 11 2nd Gen+",
+      "at": "11-inch"
+     }
+    ],
+    "photo": "img-13.jpg",
+    "see": "iPad Pro",
+    "credit": "File photo: 彭家杰, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "25-list",
+   "text": "Apple confirmed that iPad Air 4 and later, iPad 9 and later, and iPad mini 6 and later are eligible for the security fix.",
+   "src": "The Nightly; Outlook India; The Mirror",
+   "vis": {
+    "type": "list",
+    "title": "Other iPads",
+    "items": [
+     {
+      "label": "iPad Air 4+",
+      "at": "Air"
+     },
+     {
+      "label": "iPad 9+",
+      "at": "9"
+     },
+     {
+      "label": "iPad mini 6+",
+      "at": "mini"
+     }
+    ],
+    "photo": "img-14.jpg",
+    "see": "iPad Air",
+    "credit": "File photo: Zach Vega, CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "26-number",
+   "text": "Apple documentation shows the company has issued mercenary spyware warnings to users in over 150 countries since 2021. The notifications alert individuals who face targeted state-sponsored threats.",
+   "src": "The Epoch Times",
+   "vis": {
+    "type": "number",
+    "title": "Spyware Warnings",
+    "items": [
+     {
+      "value": "150+",
+      "label": "countries warned",
+      "at": "150"
+     }
+    ],
+    "photo": "img-15.jpg",
+    "see": "World map",
+    "credit": "File photo: Abraham Ortelius, Public domain"
+   }
+  },
+  {
+   "id": "27-headline",
+   "text": "On December 16, 2026, European cybersecurity agency CERT-EU issued a broader warning. CERT-EU stated that AI-driven cyberattacks were likely to increase in the coming weeks.",
+   "src": "The Epoch Times",
+   "vis": {
+    "type": "headline",
+    "kicker": "CYBER AGENCY",
+    "big": "CERT-EU Warns | Of AI Attacks",
+    "sub": "AI cyber threats increasing",
+    "subAt": "CERT-EU",
+    "photo": "img-16.jpg",
+    "see": "CERT-EU",
+    "credit": "File photo: Europäische Kommission - Audiovisueller Dienst, Jennifer Jac, CC BY 4.0"
+   }
+  },
+  {
+   "id": "28-headline",
+   "text": "On December 21, 2026, Apple officially published its security advisory and deployed iOS 27.3.1 and iPadOS 27.3.1 to users around the world.",
+   "src": "Outlook India; 9to5Mac; The Epoch Times",
+   "vis": {
+    "type": "headline",
+    "kicker": "PATCH RELEASE",
+    "big": "Advisory | Deployed",
+    "sub": "iOS 27.3.1 live",
+    "subAt": "published",
+    "photo": "img-0.jpg",
+    "see": "Apple Inc.",
+    "credit": "File photo: Macintosh_portable.jpg: User:Fredcondo Newton-IMG_0320_clean, CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "29-photo",
+   "text": "On that same day, Maddie Stone posted details on X about the security patch release and OpenAI's GPT-6.2 Cyber model.",
+   "src": "Outlook India; 9to5Mac; The Epoch Times",
+   "vis": {
+    "type": "photo",
+    "photo": "img-7.jpg",
+    "see": "X social network",
+    "credit": "File photo: Ngmchdz, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "30-list",
+   "text": "Between December 21 and December 22, 2026, Apple completed the urgent global deployment of these security patches across all supported hardware models.",
+   "src": "The News International",
+   "vis": {
+    "type": "list",
+    "title": "Patch Rollout",
+    "items": [
+     {
+      "label": "Global Deployment",
+      "at": "deployment"
+     },
+     {
+      "label": "Hardware Support",
+      "at": "hardware"
+     }
+    ],
+    "photo": "img-0.jpg",
+    "see": "Apple Inc.",
+    "credit": "File photo: Macintosh_portable.jpg: User:Fredcondo Newton-IMG_0320_clean, CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "31-photo",
+   "text": "On December 22, 2026, cybersecurity firm Bitdefender issued comments on mobile hacking tools. Bitdefender noted that mobile surveillance software continues to grow more advanced.",
+   "src": "The Epoch Times",
+   "vis": {
+    "type": "photo",
+    "photo": "img-8.jpg",
+    "see": "Bitdefender",
+    "credit": "File photo: Wikideas1, CC0"
+   }
+  },
+  {
+   "id": "32-photo",
+   "text": "This advisory follows earlier events in August, when Apple issued mercenary spyware warnings. In June, Apple modified its software update cycle due to AI security concerns.",
+   "src": "The Epoch Times",
+   "vis": {
+    "type": "photo",
+    "photo": "img-0.jpg",
+    "see": "Apple Inc.",
+    "credit": "File photo: Macintosh_portable.jpg: User:Fredcondo Newton-IMG_0320_clean, CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "33-list",
+   "text": "Apple accelerated software updates in June to shorten the gap between public disclosure and customer availability. The move aimed to protect users from rapid exploit developments.",
+   "src": "The Epoch Times",
+   "vis": {
+    "type": "list",
+    "title": "June Update Changes",
+    "items": [
+     {
+      "label": "Accelerated Updates",
+      "at": "accelerated"
+     },
+     {
+      "label": "Shorter Gap",
+      "at": "gap"
+     }
+    ],
+    "photo": "img-0.jpg",
+    "see": "Apple Inc.",
+    "credit": "File photo: Macintosh_portable.jpg: User:Fredcondo Newton-IMG_0320_clean, CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "34-list",
+   "text": "Timeline entries also include a November 25 Microsoft report on ThreatBook and ARTEX. Additionally, Kaspersky published cyber risk predictions on December 10.",
+   "src": "The Epoch Times",
+   "vis": {
+    "type": "list",
+    "title": "Security Reports",
+    "items": [
+     {
+      "label": "Microsoft Post",
+      "at": "Microsoft"
+     },
+     {
+      "label": "Kaspersky Predictions",
+      "at": "Kaspersky"
+     }
+    ],
+    "photo": "img-9.jpg",
+    "see": "Kaspersky",
+    "credit": "File photo: Padaguan, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "35-photo",
+   "text": "Apple released a formal statement acknowledging reports that older versions of its mobile operating system had been targeted by attackers in real-world incidents.",
+   "src": "The Nightly; The Epoch Times; The Mirror",
+   "vis": {
+    "type": "photo",
+    "photo": "img-0.jpg",
+    "see": "Apple Inc.",
+    "credit": "File photo: Macintosh_portable.jpg: User:Fredcondo Newton-IMG_0320_clean, CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "36-quote",
+   "text": "Addressing the economics of commercial surveillance tools, Apple noted: 'Mercenary spyware attacks cost millions of dollars and often have a short shelf life, making them much harder to detect and prevent.'",
+   "src": "The Epoch Times",
+   "vis": {
+    "type": "quote",
+    "quote": "Mercenary spyware attacks cost millions of dollars and often have a short shelf life, making them much harder to detect and prevent",
+    "who": "Apple",
+    "at": "Mercenary",
+    "photo": "img-0.jpg",
+    "see": "Apple Inc.",
+    "credit": "File photo: Macintosh_portable.jpg: User:Fredcondo Newton-IMG_0320_clean, CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "37-list",
+   "text": "Apple sought to reassure the broader public about general safety, adding: 'The vast majority of users will never be targeted by such attacks.'",
+   "src": "The Epoch Times",
+   "vis": {
+    "type": "list",
+    "title": "User Risk Level",
+    "items": [
+     {
+      "label": "Targeted Attacks",
+      "at": "targeted"
+     },
+     {
+      "label": "General Safety",
+      "at": "majority"
+     }
+    ],
+    "photo": "img-0.jpg",
+    "see": "Apple Inc.",
+    "credit": "File photo: Macintosh_portable.jpg: User:Fredcondo Newton-IMG_0320_clean, CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "38-photo",
+   "text": "Tech executives and security researchers have commented on the growing burden of defending digital infrastructure against AI-assisted threats across the technology sector.",
+   "src": "The Mirror",
+   "vis": {
+    "type": "photo",
+    "photo": "img-17.jpg",
+    "see": "Information technology",
+    "credit": "File photo: Pascal Kings, CC BY 4.0"
+   }
+  },
+  {
+   "id": "39-quote",
+   "text": "Microsoft CEO Satya Nadella commented on defensive costs, stating that efforts to defend against AI hackers could become a 'permanent tax on the world.'",
+   "src": "The Mirror",
+   "vis": {
+    "type": "quote",
+    "quote": "permanent tax on the world.",
+    "who": "Satya Nadella, Microsoft CEO",
+    "at": "permanent",
+    "photo": "img-18.jpg",
+    "see": "Satya Nadella",
+    "credit": "File photo: Brian Smale and Microsoft, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "40-photo",
+   "text": "Do you believe mobile operating systems can remain secure as artificial intelligence tools become more advanced? Tell us in the comments.",
+   "src": "The Nightly",
+   "vis": {
+    "type": "photo",
+    "photo": "img-19.jpg",
+    "see": "Artificial intelligence",
+    "credit": "File photo: Afshin Khadangi, Hanna Marxen, Amir Sartipi, Igor Tchappi, G, CC BY 4.0"
+   }
+  },
+  {
+   "id": "41-versus",
+   "text": "While Apple confirmed receiving a report about the MobileBackup exploit, several critical details surrounding this cyberattack remain unconfirmed by officials.",
+   "src": "Outlook India; 9to5Mac",
+   "vis": {
+    "type": "versus",
+    "left": {
+     "label": "Confirmed",
+     "value": "Report of exploit",
+     "at": "confirmed"
+    },
+    "right": {
+     "label": "Unconfirmed",
+     "value": "Attack details",
+     "at": "unconfirmed"
+    },
+    "photo": "img-10.jpg",
+    "see": "Cybersecurity",
+    "credit": "File photo: FoxTPNL, CC BY 4.0"
+   }
+  },
+  {
+   "id": "42-list",
+   "text": "Apple has not disclosed the total number of individuals affected by the attack. The company has also not released their identities or their geographic locations.",
+   "src": "Outlook India; 9to5Mac",
+   "vis": {
+    "type": "list",
+    "title": "Details Unclosed",
+    "items": [
+     {
+      "label": "Number of Victims",
+      "at": "number"
+     },
+     {
+      "label": "Victim Identities",
+      "at": "identities"
+     }
+    ],
+    "photo": "img-20.jpg",
+    "see": "Cybersecurity",
+    "credit": "File photo: belgium24.eu, CC BY 2.0"
+   }
+  },
+  {
+   "id": "43-list",
+   "text": "Officials have not identified the attackers, named the group behind the operation, or explained the exact method used to reach targeted devices.",
+   "src": "Outlook India; 9to5Mac",
+   "vis": {
+    "type": "list",
+    "title": "Unknown Factors",
+    "items": [
+     {
+      "label": "Attacker Identity",
+      "at": "attackers"
+     },
+     {
+      "label": "Entry Method",
+      "at": "method"
+     }
+    ],
+    "photo": "img-21.jpg",
+    "see": "Hacker",
+    "credit": "File photo: File:Hacker-Pschorr Oktoberfest Girl.jpg by Markburger83 Der, CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "44-photo",
+   "text": "Apple has not publicly established that artificial intelligence was used by the perpetrators during this specific cyber attack.",
+   "src": "The Epoch Times",
+   "vis": {
+    "type": "photo",
+    "photo": "img-22.jpg",
+    "see": "Artificial intelligence",
+    "credit": "File photo: Y. Bengio, S. Mindermann, D. Privitera, T. Besiroglu, R. Bom, CC BY 4.0"
+   }
+  },
+  {
+   "id": "45-photo",
+   "text": "Security analysts emphasize that researcher involvement does not by itself establish links to commercial spyware or any specific hacking group.",
+   "src": "Outlook India",
+   "vis": {
+    "type": "photo",
+    "photo": "img-23.jpg",
+    "see": "Citizen Lab",
+    "credit": "File photo: Citizens and Technology Lab, CC BY 4.0"
+   }
+  },
+  {
+   "id": "46-list",
+   "text": "Apple and independent security experts urge all eligible users to install iOS 27.3.1 and iPadOS 27.3.1 immediately to protect their hardware against known flaws.",
+   "src": "Outlook India; 9to5Mac",
+   "vis": {
+    "type": "list",
+    "title": "Recommended Actions",
+    "items": [
+     {
+      "label": "Install iOS 27.3.1",
+      "at": "iOS"
+     },
+     {
+      "label": "Install iPadOS 27.3.1",
+      "at": "iPadOS"
+     }
+    ],
+    "photo": "img-24.jpg",
+    "see": "iPhone",
+    "credit": "File photo: CGBR, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "47-list",
+   "text": "Apple notes that mercenary spyware historically targets high-risk individuals. These targeted groups include journalists, human rights activists, politicians, and diplomats.",
+   "src": "The Epoch Times",
+   "vis": {
+    "type": "list",
+    "title": "High-Risk Targets",
+    "items": [
+     {
+      "label": "Journalists",
+      "at": "journalists"
+     },
+     {
+      "label": "Activists",
+      "at": "activists"
+     },
+     {
+      "label": "Politicians",
+      "at": "politicians"
+     },
+     {
+      "label": "Diplomats",
+      "at": "diplomats"
+     }
+    ],
+    "photo": "img-11.jpg",
+    "see": "Press conference",
+    "credit": "File photo: Coolcaesar, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "48-versus",
+   "text": "Cybersecurity firms point to future risks, with CERT-EU anticipating more AI attacks while Microsoft highlights rising global defensive expenditures.",
+   "src": "The Epoch Times; The Mirror",
+   "vis": {
+    "type": "versus",
+    "left": {
+     "label": "CERT-EU",
+     "value": "Rising AI Attacks",
+     "at": "CERT-EU"
+    },
+    "right": {
+     "label": "Microsoft",
+     "value": "Rising Defense Costs",
+     "at": "Microsoft"
+    },
+    "photo": "img-25.jpg",
+    "see": "Cybersecurity",
+    "credit": "File photo: belgium24.eu, CC BY 2.0"
+   }
+  },
+  {
+   "id": "49-photo",
+   "text": "Cyber firms like Bitdefender and Kaspersky continue to monitor mobile hacking tools as artificial intelligence reshapes the cybersecurity threat environment.",
+   "src": "The Epoch Times",
+   "vis": {
+    "type": "photo",
+    "photo": "img-26.jpg",
+    "see": "Smartphone",
+    "credit": "File photo: Maps.interlude, CC BY 4.0"
+   }
+  },
+  {
+   "id": "50-outro",
+   "text": "How can tech companies better protect users against sophisticated mercenary spyware attacks? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How can tech companies better protect users against sophisticated mercenary spyware attacks?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Macintosh_portable.jpg: User:Fredcondo Newton-IMG_0320_clean, CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Apple_Inc._Mosaic.jpg",
+   "title": "Apple Inc. Mosaic.jpg",
+   "q": "Apple Inc."
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: Ka Kit Pang, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:IPhone_models.jpg",
+   "title": "IPhone models.jpg",
+   "q": "iPhone"
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: CGBR, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:IPhone_13_iPhone_4s_frontside.jpg",
+   "title": "IPhone 13 iPhone 4s frontside.jpg",
+   "q": "iPhone"
+  },
+  {
+   "file": "img-3.jpg",
+   "credit": "File photo: Klaas `Z4us` van B. V, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:SQLiteHelp310.png",
+   "title": "SQLiteHelp310.png",
+   "q": "SQLite"
+  },
+  {
+   "file": "img-4.jpg",
+   "credit": "File photo: Still, when you think about it, CC0",
+   "page": "https://commons.wikimedia.org/wiki/File:WebKit_Arabic_zwj.jpg",
+   "title": "WebKit Arabic zwj.jpg",
+   "q": "WebKit"
+  },
+  {
+   "file": "img-5.jpg",
+   "credit": "File photo: K54stoney, CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Anatomy_of_an_IP_Address_10_28.png",
+   "title": "Anatomy of an IP Address 10 28.png",
+   "q": "IP address"
+  },
+  {
+   "file": "img-6.jpg",
+   "credit": "File photo: Vivaldi Technologies, CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Vivaldi_Browser_on_macOS.png",
+   "title": "Vivaldi Browser on macOS.png",
+   "q": "macOS"
+  },
+  {
+   "file": "img-7.jpg",
+   "credit": "File photo: Ngmchdz, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Meta_Platforms_Inc.png",
+   "title": "Meta Platforms Inc.png",
+   "q": "Meta Platforms"
+  },
+  {
+   "file": "img-8.jpg",
+   "credit": "File photo: Wikideas1, CC0",
+   "page": "https://commons.wikimedia.org/wiki/File:Screenshot_of_OpenAI_Codex.png",
+   "title": "Screenshot of OpenAI Codex.png",
+   "q": "OpenAI"
+  },
+  {
+   "file": "img-9.jpg",
+   "credit": "File photo: Padaguan, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Munk_School_of_Global_Affairs.jpg",
+   "title": "Munk School of Global Affairs.jpg",
+   "q": "Munk School of Global Affairs"
+  },
+  {
+   "file": "img-10.jpg",
+   "credit": "File photo: FoxTPNL, CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Person_holding_the_OpenAI_icon.jpg",
+   "title": "Person holding the OpenAI icon.jpg",
+   "q": "OpenAI"
+  },
+  {
+   "file": "img-11.jpg",
+   "credit": "File photo: Coolcaesar, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Building92microsoft.jpg",
+   "title": "Building92microsoft.jpg",
+   "q": "Microsoft"
+  },
+  {
+   "file": "img-12.jpg",
+   "credit": "File photo: Skitterphoto, CC0",
+   "page": "https://commons.wikimedia.org/wiki/File:Smartphone_display_screen.jpg",
+   "title": "Smartphone display screen.jpg",
+   "q": "Smartphone"
+  },
+  {
+   "file": "img-13.jpg",
+   "credit": "File photo: 彭家杰, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Apple_iPad_Pro_11.jpg",
+   "title": "Apple iPad Pro 11.jpg",
+   "q": "iPad Pro"
+  },
+  {
+   "file": "img-14.jpg",
+   "credit": "File photo: Zach Vega, CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:IPad_Air.png",
+   "title": "IPad Air.png",
+   "q": "iPad Air"
+  },
+  {
+   "file": "img-15.jpg",
+   "credit": "File photo: Abraham Ortelius, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Theatrum_Orbis_Terrarum,_by_Abraham_Ortelius,_World,_1572.jpg",
+   "title": "Theatrum Orbis Terrarum, by Abraham Ortelius, World, 1572.jpg",
+   "q": "World map"
+  },
+  {
+   "file": "img-16.jpg",
+   "credit": "File photo: Europäische Kommission - Audiovisueller Dienst, Jennifer Jac, CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Participation_of_Julian_King_and_Mariya_Gabriel,_Members_of_the_EC,_at_CERT-EU_Conference_2018_(P-037999-00-04).jpg",
+   "title": "Participation of Julian King and Mariya Gabriel, Members of the EC, at CERT-EU Conference 2018 (P-037999-00-04).jpg",
+   "q": "CERT-EU"
+  },
+  {
+   "file": "img-17.jpg",
+   "credit": "File photo: Pascal Kings, CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Octagon(Information_Technology_department).jpg",
+   "title": "Octagon(Information Technology department).jpg",
+   "q": "Information technology"
+  },
+  {
+   "file": "img-18.jpg",
+   "credit": "File photo: Brian Smale and Microsoft, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:MS-Exec-Nadella-Satya-2017-08-31-22_(cropped).jpg",
+   "title": "MS-Exec-Nadella-Satya-2017-08-31-22 (cropped).jpg",
+   "q": "Satya Nadella"
+  },
+  {
+   "file": "img-19.jpg",
+   "credit": "File photo: Afshin Khadangi, Hanna Marxen, Amir Sartipi, Igor Tchappi, G, CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Artificial_intelligence_Psychology_study_en_IA_psychom%C3%A9trie.png",
+   "title": "Artificial intelligence Psychology study en IA psychométrie.png",
+   "q": "Artificial intelligence"
+  },
+  {
+   "file": "img-20.jpg",
+   "credit": "File photo: belgium24.eu, CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:EU2024BE_240118_Brussels_Cybersecurity_Summit_Square_JNZT_0035.jpg",
+   "title": "EU2024BE 240118 Brussels Cybersecurity Summit Square JNZT 0035.jpg",
+   "q": "Cybersecurity"
+  },
+  {
+   "file": "img-21.jpg",
+   "credit": "File photo: File:Hacker-Pschorr Oktoberfest Girl.jpg by Markburger83 Der, CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Hacker-Pschorr_Oktoberfest_Girl_Remix.jpg",
+   "title": "Hacker-Pschorr Oktoberfest Girl Remix.jpg",
+   "q": "Hacker"
+  },
+  {
+   "file": "img-22.jpg",
+   "credit": "File photo: Y. Bengio, S. Mindermann, D. Privitera, T. Besiroglu, R. Bom, CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Scores_artificial_intelligence_benchmarks_en.png",
+   "title": "Scores artificial intelligence benchmarks en.png",
+   "q": "Artificial intelligence"
+  },
+  {
+   "file": "img-23.jpg",
+   "credit": "File photo: Citizens and Technology Lab, CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Auswirkungen_organisierten_Dankens_Citizens_and_Technology_Lab.png",
+   "title": "Auswirkungen organisierten Dankens Citizens and Technology Lab.png",
+   "q": "Citizen Lab"
+  },
+  {
+   "file": "img-24.jpg",
+   "credit": "File photo: CGBR, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:IPhone_13_iPhone_4s_backside_01.jpg",
+   "title": "IPhone 13 iPhone 4s backside 01.jpg",
+   "q": "iPhone"
+  },
+  {
+   "file": "img-25.jpg",
+   "credit": "File photo: belgium24.eu, CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:EU2024BE_240118_Brussels_Cybersecurity_Summit_Square_JNZT_0013.jpg",
+   "title": "EU2024BE 240118 Brussels Cybersecurity Summit Square JNZT 0013.jpg",
+   "q": "Cybersecurity"
+  },
+  {
+   "file": "img-26.jpg",
+   "credit": "File photo: Maps.interlude, CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Smartphone_ownership_in_2013.jpg",
+   "title": "Smartphone ownership in 2013.jpg",
+   "q": "Smartphone"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: ConformationXII, CC BY-SA 4.0",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:IPhone_11_Display_-_Pixel_Refresher_Slo-mo.webm",
+   "title": "IPhone 11 Display - Pixel Refresher Slo-mo.webm",
+   "q": "iPhone 11",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: Michael Kreil, crowdflow.net, 2011, CC BY 3.0",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Berlin_iPhone_scans_for_wifi_and_cell_towers.ogv",
+   "title": "Berlin iPhone scans for wifi and cell towers.ogv",
+   "q": "iPhone",
+   "seg": 0
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "FILE FOOTAGE: サンワサプライ株式会社, 2019, CC BY 3.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:%E3%82%BF%E3%83%96%E3%83%AC%E3%83%83%E3%83%88%E3%82%92%E6%89%8B%E6%8C%81%E3%81%A1%E3%81%99%E3%82%8B%E3%81%9F%E3%82%81%E3%81%AE%E3%83%9B%E3%83%AB%E3%83%80%E3%83%BC%E3%83%90%E3%83%B3%E3%83%89%E3%80%8210%EF%BD%9E12.9%E3%82%A4%E3%83%B3%E3%83%81%E3%80%81iPad_Pro%E3%83%BBSurface_Pro%E3%81%AA%E3%81%A9%E3%81%AE%E3%82%BF%E3%83%96%E3%83%AC%E3%83%83%E3%83%88%E3%81%AB%E5%AF%BE%E5%BF%9C_PDA-TABH6BK.webm",
+   "title": "タブレットを手持ちするためのホルダーバンド。10～12.9インチ、iPad Pro・Surface Proなどのタブレットに対応 PDA-TABH6BK.webm",
+   "q": "iPad Pro",
+   "seg": 0
+  },
+  {
+   "file": "clip-3.mp4",
+   "credit": "FILE FOOTAGE: サンワサプライ株式会社, 2019, CC BY 3.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:%E3%82%BF%E3%83%96%E3%83%AC%E3%83%83%E3%83%88%E3%82%92%E6%89%8B%E6%8C%81%E3%81%A1%E3%81%99%E3%82%8B%E3%81%9F%E3%82%81%E3%81%AE%E3%83%9B%E3%83%AB%E3%83%80%E3%83%BC%E3%83%90%E3%83%B3%E3%83%89%E3%80%8210%EF%BD%9E12.9%E3%82%A4%E3%83%B3%E3%83%81%E3%80%81iPad_Pro%E3%83%BBSurface_Pro%E3%81%AA%E3%81%A9%E3%81%AE%E3%82%BF%E3%83%96%E3%83%AC%E3%83%83%E3%83%88%E3%81%AB%E5%AF%BE%E5%BF%9C_PDA-TABH6BK.webm",
+   "title": "タブレットを手持ちするためのホルダーバンド。10～12.9インチ、iPad Pro・Surface Proなどのタブレットに対応 PDA-TABH6BK.webm",
+   "q": "iPad Pro",
+   "seg": 1
+  },
+  {
+   "file": "clip-4.mp4",
+   "credit": "FILE FOOTAGE: NASA's Scientific Visualization Studio - NASA Goddard/Sierra, 28 M, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Earth_to_Space-_A_National_Symphony_Orchestra_Concert_(SVS14802_-_IPAD_DELIVERABLES-NASAONAIR-Maven_mars_atmosphere_1920_MASTER_iPad_1920x1080).webm",
+   "title": "Earth to Space- A National Symphony Orchestra Concert (SVS14802 - IPAD DELIVERABLES-NASAONAIR-Maven mars atmosphere 1920 MASTER iPad 1920x1080).webm",
+   "q": "iPad Air",
+   "seg": 0
+  },
+  {
+   "file": "clip-5.mp4",
+   "credit": "FILE FOOTAGE: ZDF/Terra X/SPIEGEL TV/Christopher Gerisch/Tilman Remme/Rein, 2019, CC BY 4.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:World_Map_by_Geradus_Mercator_CC-By.mpg",
+   "title": "World Map by Geradus Mercator CC-By.mpg",
+   "q": "World map",
+   "seg": 0
+  },
+  {
+   "file": "clip-6.mp4",
+   "credit": "FILE FOOTAGE: ZDF/Terra X/SPIEGEL TV/Christopher Gerisch/Tilman Remme/Rein, 2019, CC BY 4.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:World_Map_by_Geradus_Mercator_CC-By.mpg",
+   "title": "World Map by Geradus Mercator CC-By.mpg",
+   "q": "World map",
+   "seg": 1
+  },
+  {
+   "file": "clip-7.mp4",
+   "credit": "FILE FOOTAGE: ZDF/Terra X/SPIEGEL TV/Christopher Gerisch/Tilman Remme/Rein, 2019, CC BY 4.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:World_Map_by_Geradus_Mercator_CC-By.mpg",
+   "title": "World Map by Geradus Mercator CC-By.mpg",
+   "q": "World map",
+   "seg": 2
+  },
+  {
+   "file": "clip-8.mp4",
+   "credit": "FILE FOOTAGE: Complexity Academy, 2014, CC BY 3.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Complexity_Science_-12_Social_Network_Analysis.webm",
+   "title": "Complexity Science -12 Social Network Analysis.webm",
+   "q": "X social network",
+   "seg": 0
+  },
+  {
+   "file": "clip-9.mp4",
+   "credit": "FILE FOOTAGE: Complexity Academy, 2014, CC BY 3.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Complexity_Science_-12_Social_Network_Analysis.webm",
+   "title": "Complexity Science -12 Social Network Analysis.webm",
+   "q": "X social network",
+   "seg": 1
+  },
+  {
+   "file": "clip-10.mp4",
+   "credit": "FILE FOOTAGE: Complexity Academy, 2014, CC BY 3.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Complexity_Science_-12_Social_Network_Analysis.webm",
+   "title": "Complexity Science -12 Social Network Analysis.webm",
+   "q": "X social network",
+   "seg": 2
+  },
+  {
+   "file": "clip-11.mp4",
+   "credit": "FILE FOOTAGE: Kutz D, Shankar K, Connelly K, 2013, CC BY 2.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Making-Sense-of-Mobile--and-Web-Based-Wellness-Information-Technology-Cross-Generational-Study-jmir_v15i5e83_app1.ogv",
+   "title": "Making-Sense-of-Mobile--and-Web-Based-Wellness-Information-Technology-Cross-Generational-Study-jmir v15i5e83 app1.ogv",
+   "q": "Information technology",
+   "seg": 0
+  },
+  {
+   "file": "clip-12.mp4",
+   "credit": "FILE FOOTAGE: Kutz D, Shankar K, Connelly K, 2013, CC BY 2.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Making-Sense-of-Mobile--and-Web-Based-Wellness-Information-Technology-Cross-Generational-Study-jmir_v15i5e83_app1.ogv",
+   "title": "Making-Sense-of-Mobile--and-Web-Based-Wellness-Information-Technology-Cross-Generational-Study-jmir v15i5e83 app1.ogv",
+   "q": "Information technology",
+   "seg": 1
+  },
+  {
+   "file": "clip-13.mp4",
+   "credit": "FILE FOOTAGE: Kutz D, Shankar K, Connelly K, 2013, CC BY 2.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Making-Sense-of-Mobile--and-Web-Based-Wellness-Information-Technology-Cross-Generational-Study-jmir_v15i5e83_app1.ogv",
+   "title": "Making-Sense-of-Mobile--and-Web-Based-Wellness-Information-Technology-Cross-Generational-Study-jmir v15i5e83 app1.ogv",
+   "q": "Information technology",
+   "seg": 2
+  },
+  {
+   "file": "clip-14.mp4",
+   "credit": "FILE FOOTAGE: PainterTutorials, 2021, CC BY 3.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Artificial_Intelligence_Auto-Painting_for_Windows.webm",
+   "title": "Artificial Intelligence Auto-Painting for Windows.webm",
+   "q": "Artificial intelligence",
+   "seg": 0
+  },
+  {
+   "file": "clip-15.mp4",
+   "credit": "FILE FOOTAGE: PainterTutorials, 2021, CC BY 3.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Artificial_Intelligence_Auto-Painting_for_Windows.webm",
+   "title": "Artificial Intelligence Auto-Painting for Windows.webm",
+   "q": "Artificial intelligence",
+   "seg": 1
+  },
+  {
+   "file": "clip-16.mp4",
+   "credit": "FILE FOOTAGE: PainterTutorials, 2021, CC BY 3.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Artificial_Intelligence_Auto-Painting_for_Windows.webm",
+   "title": "Artificial Intelligence Auto-Painting for Windows.webm",
+   "q": "Artificial intelligence",
+   "seg": 2
+  },
+  {
+   "file": "clip-17.mp4",
+   "credit": "FILE FOOTAGE: U.S. Air Force video by Airman 1st Class Ivory Stoker, Take, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Cybersecurity_Awareness_Spot_(1080p)_(996720).webm",
+   "title": "Cybersecurity Awareness Spot (1080p) (996720).webm",
+   "q": "Cybersecurity",
+   "seg": 0
+  },
+  {
+   "file": "clip-18.mp4",
+   "credit": "FILE FOOTAGE: U.S. Air Force video by Airman 1st Class Ivory Stoker, Take, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Cybersecurity_Awareness_Spot_(1080p)_(996720).webm",
+   "title": "Cybersecurity Awareness Spot (1080p) (996720).webm",
+   "q": "Cybersecurity",
+   "seg": 1
+  },
+  {
+   "file": "clip-19.mp4",
+   "credit": "FILE FOOTAGE: U.S. Air Force video by Airman 1st Class Ivory Stoker, Take, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Cybersecurity_Awareness_Spot_(1080p)_(996720).webm",
+   "title": "Cybersecurity Awareness Spot (1080p) (996720).webm",
+   "q": "Cybersecurity",
+   "seg": 2
+  },
+  {
+   "file": "clip-20.mp4",
+   "credit": "FILE FOOTAGE: Universiteit van Vlaanderen, 2022, CC BY 3.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Hoe_steelt_een_hacker_jouw_identiteit.webm",
+   "title": "Hoe steelt een hacker jouw identiteit.webm",
+   "q": "Hacker",
+   "seg": 0
+  },
+  {
+   "file": "clip-21.mp4",
+   "credit": "FILE FOOTAGE: Universiteit van Vlaanderen, 2022, CC BY 3.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Hoe_steelt_een_hacker_jouw_identiteit.webm",
+   "title": "Hoe steelt een hacker jouw identiteit.webm",
+   "q": "Hacker",
+   "seg": 1
+  },
+  {
+   "file": "clip-22.mp4",
+   "credit": "FILE FOOTAGE: Universiteit van Vlaanderen, 2022, CC BY 3.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Hoe_steelt_een_hacker_jouw_identiteit.webm",
+   "title": "Hoe steelt een hacker jouw identiteit.webm",
+   "q": "Hacker",
+   "seg": 2
+  },
+  {
+   "file": "clip-23.mp4",
+   "credit": "FILE FOOTAGE: IBM Research, 2021, CC BY 3.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Using_Artificial_Intelligence_to_automate_the_languages_of_discovery.webm",
+   "title": "Using Artificial Intelligence to automate the languages of discovery.webm",
+   "q": "Artificial intelligence",
+   "seg": 0
+  },
+  {
+   "file": "clip-24.mp4",
+   "credit": "FILE FOOTAGE: IBM Research, 2021, CC BY 3.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Using_Artificial_Intelligence_to_automate_the_languages_of_discovery.webm",
+   "title": "Using Artificial Intelligence to automate the languages of discovery.webm",
+   "q": "Artificial intelligence",
+   "seg": 1
+  },
+  {
+   "file": "clip-25.mp4",
+   "credit": "FILE FOOTAGE: IBM Research, 2021, CC BY 3.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Using_Artificial_Intelligence_to_automate_the_languages_of_discovery.webm",
+   "title": "Using Artificial Intelligence to automate the languages of discovery.webm",
+   "q": "Artificial intelligence",
+   "seg": 2
+  },
+  {
+   "file": "clip-26.mp4",
+   "credit": "FILE FOOTAGE: NASA's Scientific Visualization Studio - eMITS/Paul Morris, , 2 Ma, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:The_Universe_Needs_Your_Eyes!_Hubble%27s_Citizen_Scientists_(SVS15016_-_VERT_MP4).webm",
+   "title": "The Universe Needs Your Eyes! Hubble's Citizen Scientists (SVS15016 - VERT MP4).webm",
+   "q": "Citizen Lab",
+   "seg": 0
+  },
+  {
+   "file": "clip-27.mp4",
+   "credit": "FILE FOOTAGE: NASA's Scientific Visualization Studio - eMITS/Paul Morris, , 2 Ma, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:The_Universe_Needs_Your_Eyes!_Hubble%27s_Citizen_Scientists_(SVS15016_-_VERT_MP4).webm",
+   "title": "The Universe Needs Your Eyes! Hubble's Citizen Scientists (SVS15016 - VERT MP4).webm",
+   "q": "Citizen Lab",
+   "seg": 1
+  },
+  {
+   "file": "clip-28.mp4",
+   "credit": "FILE FOOTAGE: NASA's Scientific Visualization Studio - eMITS/Paul Morris, , 2 Ma, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:The_Universe_Needs_Your_Eyes!_Hubble%27s_Citizen_Scientists_(SVS15016_-_VERT_MP4).webm",
+   "title": "The Universe Needs Your Eyes! Hubble's Citizen Scientists (SVS15016 - VERT MP4).webm",
+   "q": "Citizen Lab",
+   "seg": 2
+  },
+  {
+   "file": "clip-29.mp4",
+   "credit": "FILE FOOTAGE: VGrigas (WMF), 2016, CC BY-SA 4.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Wikipedia_Mobile_5.0_for_iPhone_and_iPad.webm",
+   "title": "Wikipedia Mobile 5.0 for iPhone and iPad.webm",
+   "q": "iPhone",
+   "seg": 0
+  },
+  {
+   "file": "clip-30.mp4",
+   "credit": "FILE FOOTAGE: IBM Research, 2017, CC BY 3.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Unified_Cybersecurity_Knowledge_Graph_by_Ankur_Padia.webm",
+   "title": "Unified Cybersecurity Knowledge Graph by Ankur Padia.webm",
+   "q": "Cybersecurity",
+   "seg": 0
+  },
+  {
+   "file": "clip-31.mp4",
+   "credit": "FILE FOOTAGE: IBM Research, 2017, CC BY 3.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Unified_Cybersecurity_Knowledge_Graph_by_Ankur_Padia.webm",
+   "title": "Unified Cybersecurity Knowledge Graph by Ankur Padia.webm",
+   "q": "Cybersecurity",
+   "seg": 1
+  },
+  {
+   "file": "clip-32.mp4",
+   "credit": "FILE FOOTAGE: IBM Research, 2017, CC BY 3.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Unified_Cybersecurity_Knowledge_Graph_by_Ankur_Padia.webm",
+   "title": "Unified Cybersecurity Knowledge Graph by Ankur Padia.webm",
+   "q": "Cybersecurity",
+   "seg": 2
+  },
+  {
+   "file": "clip-33.mp4",
+   "credit": "FILE FOOTAGE: Accelerating Science Award Program, 2013, CC BY 3.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Smartphone_Becomes_Microscope.webm",
+   "title": "Smartphone Becomes Microscope.webm",
+   "q": "Smartphone",
+   "seg": 0
+  },
+  {
+   "file": "clip-34.mp4",
+   "credit": "FILE FOOTAGE: Accelerating Science Award Program, 2013, CC BY 3.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Smartphone_Becomes_Microscope.webm",
+   "title": "Smartphone Becomes Microscope.webm",
+   "q": "Smartphone",
+   "seg": 1
+  },
+  {
+   "file": "clip-35.mp4",
+   "credit": "FILE FOOTAGE: Accelerating Science Award Program, 2013, CC BY 3.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Smartphone_Becomes_Microscope.webm",
+   "title": "Smartphone Becomes Microscope.webm",
+   "q": "Smartphone",
+   "seg": 2
+  }
+ ],
+ "speed": 0.92
+}
