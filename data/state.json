@@ -1,13 +1,6 @@
 {
  "covered": [
   {
-   "title": "Mystery radio signal from nearby star could be coming from a hidden planet",
-   "topic": "mystery radio signal",
-   "kind": "long",
-   "flavor": "mystery",
-   "at": "2026-12-18T16:43:28.257Z"
-  },
-  {
    "title": "A quake recording magnitude 7.2 shakes eastern Hokkaido, Japan’s weather agency says",
    "topic": "",
    "kind": "short",
@@ -1399,21 +1392,19 @@
    "kind": "short",
    "flavor": "news",
    "at": "2026-12-24T04:48:54.467Z"
+  },
+  {
+   "title": "Three dead, three injured in Texas warehouse collapse",
+   "topic": "",
+   "kind": "short",
+   "flavor": "mystery",
+   "at": "2026-12-24T05:23:03.715Z"
   }
  ],
- "styleIdx": 2,
- "lastStyle": "editorial",
+ "styleIdx": 0,
+ "lastStyle": "journalism",
  "voice": "serena",
  "log": [
-  {
-   "at": "2026-12-15T07:16:08.428Z",
-   "kind": "long",
-   "dir": "stories/2026-12-15/0642-long",
-   "style": "poster",
-   "voice": "brian",
-   "youtube": "https://youtube.com/shorts/tVZj7j5IP2c",
-   "upload_error": null
-  },
   {
    "at": "2026-12-15T10:30:40.121Z",
    "kind": "short",
@@ -4376,6 +4367,16 @@
    "flavor": "news",
    "dir": "stories/2026-12-24/0439-short",
    "style": "editorial",
+   "voice": "serena",
+   "youtube": null,
+   "upload_error": "' + (tok.error || 'no token'));\n                             ^\n\nError: YouTube auth failed: invalid_grant\n    at file:///home/runner/work/news-happening-now/news-happening-now/tools/upload.mjs:14:30\n    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)\n\nNode.js v24.24.0\n"
+  },
+  {
+   "at": "2026-12-24T05:23:03.715Z",
+   "kind": "short",
+   "flavor": "mystery",
+   "dir": "stories/2026-12-24/0509-short",
+   "style": "journalism",
    "voice": "serena",
    "youtube": null,
    "upload_error": "' + (tok.error || 'no token'));\n                             ^\n\nError: YouTube auth failed: invalid_grant\n    at file:///home/runner/work/news-happening-now/news-happening-now/tools/upload.mjs:14:30\n    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)\n\nNode.js v24.24.0\n"

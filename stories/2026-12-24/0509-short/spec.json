@@ -1,0 +1,182 @@
+{
+ "id": "0509-short",
+ "flavor": "mystery",
+ "format": "short",
+ "style": "journalism",
+ "tone": "tragedy",
+ "comp": "studio",
+ "voice": "ms:en-US-SerenaMultilingualNeural",
+ "date": "Dec 24, 2026",
+ "region": "Texas",
+ "title": "Three Dead After Texas Warehouse Collapse #shorts",
+ "story": "Three dead, three injured in Texas warehouse collapse",
+ "sources": [
+  "Bluewin: https://www.bluewin.ch/en/news/three-dead-after-warehouse-collapse-in-texas-li.3727182",
+  "Fakti.bg: https://fakti.bg/en/world/1114409-three-dead-and-three-injured-in-warehouse-collapse-in-texas",
+  "WSAZ: https://www.wsaz.com/2026/12/24/3-dead-several-injured-collapse-40000-square-foot-texas-warehouse/",
+  "Engineering News-Record: https://www.enr.com/articles/64622-three-dead-two-injured-in-warehouse-collapse-near-texas-border",
+  "ABC13 Houston: https://abc13.com/story/texas-news-3-killed-laredo-warehouse-construction-collapse-authorities-say/20191448/"
+ ],
+ "image_queries": [
+  "Laredo Texas",
+  "U.S. Highway 83"
+ ],
+ "footage_queries": [
+  "Laredo Texas highway",
+  "Texas construction site",
+  "Webb County sheriff",
+  "Texas emergency responders",
+  "collapse debris",
+  "rescue drones",
+  "construction collapse",
+  "highway 83 Texas",
+  "Texas warehouse",
+  "emergency vehicles Texas"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "Videos showed a Texas warehouse collapsing like a house of cards.",
+   "src": "Bluewin",
+   "vis": {
+    "type": "headline",
+    "kicker": "WAREHOUSE COLLAPSE",
+    "big": "House Of | Cards",
+    "sub": "Sudden failure in Texas",
+    "subAt": "Texas",
+    "photo": "img-0.jpg",
+    "see": "Laredo Texas",
+    "credit": "File photo: Miguel Angel Omaña Rojas, CC BY 4.0"
+   }
+  },
+  {
+   "id": "01-photo",
+   "text": "Emergency crews searched the debris on foot, using drones and special machinery.",
+   "src": "Fakti.bg, Engineering News-Record, ABC13 Houston",
+   "vis": {
+    "type": "photo",
+    "photo": "img-1.jpg",
+    "caption": "Rescuers search debris",
+    "at": "drones",
+    "see": "rescue drone",
+    "credit": "File photo: Grand Canyon National Park, CC BY 2.0"
+   }
+  },
+  {
+   "id": "02-number",
+   "text": "Officials say three people died in the sudden disaster.",
+   "src": "Bluewin, Fakti.bg, WSAZ, Engineering News-Record, ABC13 Houston",
+   "vis": {
+    "type": "number",
+    "title": "Fatalities",
+    "items": [
+     {
+      "value": "3",
+      "label": "people died",
+      "at": "three"
+     }
+    ]
+   }
+  },
+  {
+   "id": "03-number",
+   "text": "Reports say emergency crews accounted for 12 workers at the site.",
+   "src": "WSAZ, Engineering News-Record",
+   "vis": {
+    "type": "number",
+    "title": "Workers Accounted For",
+    "items": [
+     {
+      "value": "12",
+      "label": "workers located",
+      "at": "12"
+     }
+    ]
+   }
+  },
+  {
+   "id": "04-headline",
+   "text": "Authorities state the exact cause of the collapse remains unconfirmed.",
+   "src": "Bluewin, Fakti.bg, WSAZ, Engineering News-Record, ABC13 Houston",
+   "vis": {
+    "type": "headline",
+    "kicker": "INVESTIGATION",
+    "big": "Cause | Unknown",
+    "sub": "Sheriff office investigating",
+    "subAt": "cause",
+    "photo": "img-2.jpg",
+    "see": "Webb County Texas",
+    "credit": "File photo: William L. Farr, CC BY-SA 4.0"
+   }
+  },
+  {
+   "text": "Engineering News-Record notes the collapsed building was a 40,000-square-foot warehouse located at 16360 U.S. Highway 83 North outside Laredo city limits.",
+   "src": "Engineering News-Record",
+   "vis": {
+    "type": "photo",
+    "photo": "img-3.jpg",
+    "caption": "Warehouse Size And Location",
+    "see": "warehouse exterior",
+    "credit": "File photo: Ken OHYAMA from FUNABASHI, Japan, CC BY-SA 2.0"
+   },
+   "id": "05-photo"
+  },
+  {
+   "id": "06-outro",
+   "text": "How do we stop simple construction mistakes from costing lives? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How do we stop construction mistakes?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Miguel Angel Omaña Rojas, CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Snow_in_Laredo_Texas.jpg",
+   "title": "Snow in Laredo Texas.jpg",
+   "q": "Laredo Texas"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: Grand Canyon National Park, CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Search_and_Rescue_Drone_Operator_(51046738612).jpg",
+   "title": "Search and Rescue Drone Operator (51046738612).jpg",
+   "q": "rescue drone"
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: William L. Farr, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Road_through_Tamaulipan_thornscrub_2,_Webb_County,_Texas,_USA_(10_June_2016).jpg",
+   "title": "Road through Tamaulipan thornscrub 2, Webb County, Texas, USA (10 June 2016).jpg",
+   "q": "Webb County Texas"
+  },
+  {
+   "file": "img-3.jpg",
+   "credit": "File photo: Ken OHYAMA from FUNABASHI, Japan, CC BY-SA 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Warehouse_Kawasaki_-_Amusement_Game_Park_Kawasaku_Warehouse_-_exterior_-_3-7_Nisshinch%C5%8D,_Kawasaki,_2014-06-02_(by_Ken_OHYAMA).jpg",
+   "title": "Warehouse Kawasaki - Amusement Game Park Kawasaku Warehouse - exterior - 3-7 Nisshinchō, Kawasaki, 2014-06-02 (by Ken OHYAMA).jpg",
+   "q": "warehouse exterior"
+  },
+  {
+   "file": "img-4.jpg",
+   "credit": "File photo: Miguel Angel Omaña Rojas, CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Six_flags_of_Laredo_Texas.jpg",
+   "title": "Six flags of Laredo Texas.jpg",
+   "q": "Laredo Texas"
+  }
+ ],
+ "clips": [],
+ "ipa": {
+  "Laredo": "lɚˈeɪdoʊ"
+ },
+ "ms_voice": "en-US-Serena:DragonHDLatestNeural",
+ "ms_fallback": "en-US-SerenaMultilingualNeural",
+ "ms_rate": "+0%",
+ "ms_pitch": "+0Hz",
+ "ms_volume": "+0%",
+ "ms_punch": "soft"
+}
