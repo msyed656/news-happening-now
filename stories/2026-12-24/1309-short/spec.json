@@ -1,0 +1,170 @@
+{
+ "id": "1309-short",
+ "flavor": "care",
+ "format": "short",
+ "style": "journalism",
+ "tone": "tragedy",
+ "comp": "studio",
+ "voice": "ms:en-US-SerenaMultilingualNeural",
+ "date": "Dec 24, 2026",
+ "region": "Ukraine",
+ "title": "Russia And Ukraine Start Christmas Ceasefire #shorts",
+ "story": "Russia-Ukraine ceasefire begins. History suggests these deals rarely hold",
+ "sources": [
+  "PBS News: https://www.pbs.org/newshour/show/russia-bombards-ukraine-ahead-of-christmas-ceasefire",
+  "France 24: https://www.france24.com/en/video/20261224-ukraine-christmas-ceasefire-begins-after-deadly-russian-attacks",
+  "CBS News: https://www.cbsnews.com/news/us-brokered-holiday-truce-begins-ukraine-and-russia/",
+  "The Guardian: https://www.theguardian.com/world/2026/dec/24/zelenskyy-calls-for-two-week-christmas-ceasfire-between-ukraine-and-russia",
+  "DW: https://www.dw.com/en/could-russia-ukraine-christmas-truce-lead-to-a-longer-ceasefire/a-80281193?maca=en-rss-en-all-1573-rdf"
+ ],
+ "image_queries": [
+  "Kyiv skyline",
+  "Volodymyr Zelenskyy"
+ ],
+ "footage_queries": [
+  "Kyiv street",
+  "Ukraine damaged building",
+  "Zaporizhzhia bridge",
+  "Moscow Kremlin",
+  "US Capitol building",
+  "Kramatorsk street",
+  "Dnipro city",
+  "Rostov region",
+  "White House",
+  "EU flag Brussels"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "At least 17 to 19 people were killed in pre-ceasefire Russian strikes across Ukraine.",
+   "src": "PBS News, The Guardian",
+   "vis": {
+    "type": "headline",
+    "kicker": "UKRAINE TRUCE",
+    "big": "17 Killed In Strikes",
+    "sub": "Pre-ceasefire attacks",
+    "subAt": "Strikes",
+    "photo": "img-0.jpg",
+    "see": "Kyiv street",
+    "credit": "File photo: Maksym Kozlenko, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "01-number",
+   "text": "A 48-hour U.S.-brokered Christmas ceasefire then began.",
+   "src": "The Guardian",
+   "vis": {
+    "type": "number",
+    "title": "Ceasefire Length",
+    "items": [
+     {
+      "value": "48",
+      "label": "hours long",
+      "at": "ceasefire"
+     }
+    ]
+   }
+  },
+  {
+   "id": "02-photo",
+   "text": "President Zelenskyy stated: \"We in Ukraine value this opportunity for silence during the three phases of the ceasefire... And it would be right for this silence to be uninterrupted and for us not to return to war after the third phase.\"",
+   "src": "CBS News",
+   "vis": {
+    "type": "photo",
+    "photo": "img-1.jpg",
+    "caption": "Volodymyr Zelenskyy",
+    "at": "silence",
+    "see": "Volodymyr Zelenskyy",
+    "credit": "File photo: Presidential Communications Office, Public domain"
+   }
+  },
+  {
+   "id": "03-headline",
+   "text": "The Russian Defence Ministry claims Ukraine violated the truce.",
+   "src": "The Guardian",
+   "vis": {
+    "type": "headline",
+    "kicker": "MOSCOW CLAIMS",
+    "big": "Truce Violated By Ukraine",
+    "sub": "Defense ministry reports",
+    "subAt": "Violated",
+    "photo": "img-2.jpg",
+    "see": "Moscow Kremlin",
+    "credit": "File photo: Юрий Д.К., CC BY 4.0"
+   }
+  },
+  {
+   "id": "04-list",
+   "text": "Two subsequent holiday truces are scheduled for New Year and Orthodox Christmas.",
+   "src": "The Guardian",
+   "vis": {
+    "type": "list",
+    "title": "Future Truces",
+    "items": [
+     {
+      "label": "New Years",
+      "at": "subsequent"
+     },
+     {
+      "label": "Orthodox Christmas",
+      "at": "scheduled"
+     }
+    ]
+   }
+  },
+  {
+   "id": "05-outro",
+   "text": "Can these holiday truces lead to lasting peace? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "Can these holiday truces lead to lasting peace?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Maksym Kozlenko, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Andriya_Malyshka_Street,_Kyiv,_Ukraine.jpg",
+   "title": "Andriya Malyshka Street, Kyiv, Ukraine.jpg",
+   "q": "Kyiv street"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: Presidential Communications Office, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Volodymyr_Zelenskyy_arrives_at_Malaca%C3%B1ang_Palace,_Manila.jpg",
+   "title": "Volodymyr Zelenskyy arrives at Malacañang Palace, Manila.jpg",
+   "q": "Volodymyr Zelenskyy"
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: Юрий Д.К., CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Moscow_-_2026_-_Kremlin_Wall_between_the_Vodovzvodnaya_and_the_Annunciation_Towers.jpg",
+   "title": "Moscow - 2026 - Kremlin Wall between the Vodovzvodnaya and the Annunciation Towers.jpg",
+   "q": "Moscow Kremlin"
+  },
+  {
+   "file": "img-3.jpg",
+   "credit": "File photo: Sergey Galyonkin from Raleigh, USA, CC BY-SA 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Kyiv_skyline_(15688086793).jpg",
+   "title": "Kyiv skyline (15688086793).jpg",
+   "q": "Kyiv skyline"
+  },
+  {
+   "file": "img-4.jpg",
+   "credit": "File photo: Xuthoria, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:NYCW_2026_-_Volodymyr_Zelenskyy_03.jpg",
+   "title": "NYCW 2026 - Volodymyr Zelenskyy 03.jpg",
+   "q": "Volodymyr Zelenskyy"
+  }
+ ],
+ "clips": [],
+ "ms_voice": "en-US-Serena:DragonHDLatestNeural",
+ "ms_fallback": "en-US-SerenaMultilingualNeural",
+ "ms_rate": "+0%",
+ "ms_pitch": "+0Hz",
+ "ms_volume": "+0%",
+ "ms_punch": "soft"
+}
