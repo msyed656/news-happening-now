@@ -1,0 +1,135 @@
+{
+ "id": "2020-short",
+ "flavor": "mystery",
+ "format": "short",
+ "style": "editorial",
+ "tone": "tragedy",
+ "comp": "studio",
+ "voice": "ms:en-US-SerenaMultilingualNeural",
+ "date": "Dec 24, 2026",
+ "region": "South Africa",
+ "title": "Lightning Strike Kills 6 at South Africa Soccer Tournament #shorts",
+ "story": "A lightning strike kills 6 and injures 11 at a soccer tournament in South Africa",
+ "sources": [
+  "ABC News: https://abcnews.com/International/wireStory/lightning-strike-kills-6-injures-11-soccer-tournament-139168133",
+  "Bleacher Report: https://bleacherreport.com/articles/25548716-lightning-strike-kills-and-injures-people-soccer-tournament-south-africa",
+  "The Punch: https://punchng.com/lightning-kills-six-injures-11-at-south-african-football-tournament/",
+  "The Rio Times: https://www.riotimesonline.com/lightning-kills-six-south-africa-football-match-limpopo/",
+  "The Independent: https://www.independent.co.uk/news/world/africa/south-africa-mopani-lightning-kills-footballers-b3108142.html"
+ ],
+ "image_queries": [
+  "Limpopo province South Africa",
+  "Johannesburg skyline"
+ ],
+ "footage_queries": [
+  "South Africa soccer field",
+  "Limpopo rural landscape",
+  "South African flag",
+  "South Africa weather",
+  "South Africa emergency services",
+  "Johannesburg map",
+  "South Africa stadium",
+  "South Africa storm",
+  "Limpopo province",
+  "South Africa hospital"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "A sudden lightning strike hit an amateur soccer tournament in South Africa, killing six people.",
+   "src": "ABC News",
+   "vis": {
+    "type": "headline",
+    "kicker": "TRAGIC STRIKE",
+    "big": "Lightning Hits | Soccer Match",
+    "sub": "Six dead in South Africa",
+    "subAt": "South",
+    "see": "South Africa soccer field"
+   }
+  },
+  {
+   "id": "01-number",
+   "text": "ABC News reports that 11 other people were injured at the sports field in Raphahlelo on Wednesday.",
+   "src": "ABC News",
+   "vis": {
+    "type": "number",
+    "title": "People Injured",
+    "items": [
+     {
+      "value": "11",
+      "label": "injured",
+      "at": "11"
+     }
+    ],
+    "bg": "clip-0.mp4",
+    "credit": "FILE FOOTAGE: NJR ZA, 2013, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "02-quote",
+   "text": "Mopani District Municipality Executive Mayor Dagma Mamanyoha says the incident has sent shockwaves through the local community, with families, friends and residents devastated by this tragic loss of life.",
+   "src": "The Punch",
+   "vis": {
+    "type": "quote",
+    "quote": "The incident has sent shockwaves through the local community, with families, friends and residents devastated by this tragic loss of life",
+    "who": "Dagma Mamanyoha, Mayor",
+    "at": "says"
+   }
+  },
+  {
+   "id": "03-photo",
+   "text": "Bleacher Report notes that tournament organizers have cancelled the remainder of the Sekgosese Football Cup.",
+   "src": "Bleacher Report",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-0.mp4",
+    "caption": "Tournament cancelled after tragedy",
+    "at": "cancelled",
+    "see": "Limpopo province",
+    "credit": "FILE FOOTAGE: NJR ZA, 2013, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "04-headline",
+   "text": "Officials say the South African Weather Service had issued warnings for severe thunderstorms with frequent lightning in Limpopo that day.",
+   "src": "The Rio Times",
+   "vis": {
+    "type": "headline",
+    "kicker": "WEATHER WARNING",
+    "big": "Severe Storms | In Limpopo",
+    "sub": "Warnings issued earlier",
+    "subAt": "Limpopo",
+    "see": "South Africa storm"
+   }
+  },
+  {
+   "id": "05-outro",
+   "text": "How can local sports venues better protect players from sudden severe weather? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How can venues protect players from severe weather?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: NJR ZA, 2013, CC BY-SA 4.0",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:20131112_-_Johannesburg_Lightning.ogv",
+   "title": "20131112 - Johannesburg Lightning.ogv",
+   "q": "Johannesburg map",
+   "seg": 0
+  }
+ ],
+ "ms_voice": "en-US-Serena:DragonHDLatestNeural",
+ "ms_fallback": "en-US-SerenaMultilingualNeural",
+ "ms_rate": "+0%",
+ "ms_pitch": "+0Hz",
+ "ms_volume": "+0%",
+ "ms_punch": "soft"
+}
