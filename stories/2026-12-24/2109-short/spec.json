@@ -1,0 +1,192 @@
+{
+ "id": "2109-short",
+ "flavor": "news",
+ "format": "short",
+ "style": "editorial",
+ "tone": "conflict",
+ "comp": "studio",
+ "voice": "ms:en-US-SerenaMultilingualNeural",
+ "date": "Dec 24, 2026",
+ "region": "Washington",
+ "title": "Trump Official Blocked From Sending Christmas Wishes By Court #shorts",
+ "story": "GRINCH’D: Trump official blocked by judge from sending Christmas wishes to federal workers",
+ "sources": [
+  "WZTV Fox 17: https://fox17.com/news/nation-world/stealing-christmas-trump-official-blocked-from-sending-religious-christmas-messages-secretary-brooke-rollins-department-of-agriculture-injunction-christianity-easter-law",
+  "Radar Online: https://radaronline.com/p/trump-doj-mocks-federal-judge-how-the-grinch-stole-christmas-court-filing/",
+  "Atlanta Black Star: https://atlantablackstar.com/2026/12/24/trumps-white-house-celebrates-plans-to-deport-thousands-of-somalis/"
+ ],
+ "image_queries": [
+  "Brooke Rollins",
+  "U.S. Department of Agriculture"
+ ],
+ "footage_queries": [
+  "US Court of Appeals",
+  "Washington federal court",
+  "USDA headquarters",
+  "Brooke Rollins",
+  "9th Circuit Court of Appeals",
+  "Washington street",
+  "federal building Washington",
+  "courtesy seal",
+  "US Capitol Washington",
+  "Washington government building"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "A federal appeals court blocked a Trump official from sending a Merry Christmas message to government workers.",
+   "src": "WZTV Fox 17",
+   "vis": {
+    "type": "headline",
+    "kicker": "COURT RULING",
+    "big": "CHRISTMAS WISHES | BLOCKED BY COURT",
+    "sub": "Appeals court rejects USDA holiday message",
+    "subAt": "blocked",
+    "photo": "img-0.jpg",
+    "see": "Brooke Rollins",
+    "credit": "File photo: U.S. Department of Agriculture, Public domain"
+   }
+  },
+  {
+   "id": "01-number",
+   "text": "The 9th U.S. Circuit Court of Appeals voted 2 to 1 against the request by U.S. Secretary of Agriculture Brooke Rollins.",
+   "src": "WZTV Fox 17",
+   "vis": {
+    "type": "number",
+    "title": "Appeals Court Vote",
+    "items": [
+     {
+      "value": "2-1",
+      "label": "Court vote",
+      "at": "2"
+     }
+    ],
+    "bg": "clip-0.mp4",
+    "credit": "FILE FOOTAGE: DC National Guard, 2021, Public domain (US government, DVIDS)"
+   }
+  },
+  {
+   "id": "02-photo",
+   "text": "The decision leaves a lower court injunction in place that stops holiday emails.",
+   "src": "WZTV Fox 17",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-0.mp4",
+    "caption": "Injunction remains in place",
+    "at": "injunction",
+    "see": "U.S. Department of Agriculture",
+    "credit": "FILE FOOTAGE: DC National Guard, 2021, Public domain (US government, DVIDS)"
+   }
+  },
+  {
+   "id": "03-list",
+   "text": "Six federal employees and a government union brought the lawsuit with help from two liberal nonprofits.",
+   "src": "WZTV Fox 17",
+   "vis": {
+    "type": "list",
+    "title": "Lawsuit Plaintiffs",
+    "items": [
+     {
+      "label": "Six federal employees",
+      "at": "employees"
+     },
+     {
+      "label": "Government union",
+      "at": "union"
+     }
+    ]
+   }
+  },
+  {
+   "id": "04-headline",
+   "text": "The legal fight started in April when Rollins sent an Easter message that opened with Happy Easter. Plaintiffs argued it violated the Establishment Clause.",
+   "src": "WZTV Fox 17",
+   "vis": {
+    "type": "headline",
+    "kicker": "BACKGROUND",
+    "big": "EASTER MESSAGE | TRIGGERED LAWSUIT",
+    "sub": "Previous holiday email sparked legal battle",
+    "subAt": "Easter",
+    "photo": "img-2.jpg",
+    "see": "Brooke Rollins",
+    "credit": "File photo: Gage Skidmore from Surprise, AZ, United States of America, CC BY-SA 2.0"
+   }
+  },
+  {
+   "id": "05-quote",
+   "text": "One judge claimed that the decision stole the true meaning of Christmas.",
+   "src": "WZTV Fox 17",
+   "vis": {
+    "type": "quote",
+    "quote": "stole the true meaning of Christmas",
+    "who": "Appeals Judge",
+    "at": "stole"
+   }
+  },
+  {
+   "id": "06-outro",
+   "text": "How should courts balance holiday messages in government workplaces? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How should courts balance holiday messages in government workplaces?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: U.S. Department of Agriculture, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Family_of_Secretary_Brooke_Rollins,_February_2025.jpg",
+   "title": "Family of Secretary Brooke Rollins, February 2025.jpg",
+   "q": "Brooke Rollins"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: USDAgov, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Hawaii_State_Agriculture_Delegation_visits_the_U.S._Department_of_Agriculture_on_June_5-9,_2025,_in_Washington,_D.C._-_10.jpg",
+   "title": "Hawaii State Agriculture Delegation visits the U.S. Department of Agriculture on June 5-9, 2025, in Washington, D.C. - 10.jpg",
+   "q": "U.S. Department of Agriculture"
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: Gage Skidmore from Surprise, AZ, United States of America, CC BY-SA 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Brooke_Rollins_(51248965560).jpg",
+   "title": "Brooke Rollins (51248965560).jpg",
+   "q": "Brooke Rollins"
+  },
+  {
+   "file": "img-3.jpg",
+   "credit": "File photo: Gage Skidmore from Surprise, AZ, United States of America, CC BY-SA 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Brooke_Rollins_(51248667684).jpg",
+   "title": "Brooke Rollins (51248667684).jpg",
+   "q": "Brooke Rollins"
+  },
+  {
+   "file": "img-4.jpg",
+   "credit": "File photo: USDAgov, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Hawaii_State_Agriculture_Delegation_visits_the_U.S._Department_of_Agriculture_on_June_5-9,_2025,_in_Washington,_D.C._-_1.jpg",
+   "title": "Hawaii State Agriculture Delegation visits the U.S. Department of Agriculture on June 5-9, 2025, in Washington, D.C. - 1.jpg",
+   "q": "U.S. Department of Agriculture"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: DC National Guard, 2021, Public domain (US government, DVIDS)",
+   "old": true,
+   "rel": true,
+   "page": "https://www.dvidshub.net/video/781169/us-soldiers-and-airmen-with-national-guard-provide-security-and-around-us-capitol-building",
+   "title": "U.S. Soldiers and Airmen with the National Guard provide security in and around the U.S. Capitol building",
+   "q": "federal building Washington",
+   "seg": 0
+  }
+ ],
+ "ms_voice": "en-US-Serena:DragonHDLatestNeural",
+ "ms_fallback": "en-US-SerenaMultilingualNeural",
+ "ms_rate": "+0%",
+ "ms_pitch": "+0Hz",
+ "ms_volume": "+0%",
+ "ms_punch": "soft"
+}
