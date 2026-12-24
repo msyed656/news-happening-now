@@ -1,19 +1,6 @@
 {
  "checks": [
   {
-   "at": "2026-12-19T05:43:30.373Z",
-   "ok": false,
-   "problems": [
-    {
-     "what": "Run 50447014176 failed",
-     "detail": "Azure voice failed: check AZURE_SPEECH_KEY / region, or the free monthly limit.",
-     "fix": "human",
-     "log": "make\tMake the video\t2026-12-19T05:39:43.1544970Z 5 6.238 How do we prevent safety failures at private coal \nmake\tMake the video\t2026-12-19T05:42:43.9960500Z if (recent.items.some((x) => x.snippet.title === pkg.title && x.snippet.resourceId?.videoId !== process.env.REPLACES)) throw new Error('a video with this title is already on the channel');\nmake\tMake the video\t2026-12-19T05:42:43.9961703Z Error: a video with this title is already on the channel\nmake\tMake the video\t2026-12-19T05:42:44.0021703Z UPLOAD FAILED: \nmake\tMake the video\t2026-12-19T05:42:44.0292760Z ##[error]Process completed with exit code 1."
-    }
-   ],
-   "actions": []
-  },
-  {
    "at": "2026-12-19T06:13:18.588Z",
    "ok": false,
    "problems": [
@@ -7365,7 +7352,26 @@
     }
    ],
    "actions": []
+  },
+  {
+   "at": "2026-12-24T17:28:51.210Z",
+   "ok": false,
+   "problems": [
+    {
+     "what": "Run 51620503277 failed",
+     "detail": "Azure voice failed: check AZURE_SPEECH_KEY / region, or the free monthly limit.",
+     "fix": "human",
+     "log": "make\tMake the video\t2026-12-24T17:27:05.8943162Z if (!out) throw new Error('script failed the format gate');\nmake\tMake the video\t2026-12-24T17:27:05.8943758Z Error: script failed the format gate\nmake\tMake the video\t2026-12-24T17:27:05.9047023Z ##[error]Process completed with exit code 1."
+    },
+    {
+     "what": "Run 51610498037 failed",
+     "detail": "No story passed the fact check this hour (fewer than 2 independent outlets). Nothing was published, on purpose.",
+     "fix": "retry",
+     "log": "make\tUNKNOWN STEP\t2026-12-24T16:04:00.4030445Z (node:3488) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.\nmake\tUNKNOWN STEP\t2026-12-24T16:04:23.3239553Z if (!story) throw new Error('no candidate had 2+ independent sources; nothing made');\nmake\tUNKNOWN STEP\t2026-12-24T16:04:23.3240900Z Error: no candidate had 2+ independent sources; nothing made\nmake\tUNKNOWN STEP\t2026-12-24T16:04:23.3363453Z ##[error]Process completed with exit code 1.\nmake\tUNKNOWN STEP\t2026-12-24T16:04:24.0289931Z ^[[36;1mgit commit -qm \"story: $(cat .last-story 2>/dev/null || echo failed run)\"^[[0m\nmake\tUNKNOWN STEP\t2026-12-24T16:04:24.0290609Z ^[[36;1m# several runs can finish together: retry, and on a clash keep this run's records (never fails the run)^[[0m"
+    }
+   ],
+   "actions": []
   }
  ],
- "status": "Run 51610498037 failed"
+ "status": "Run 51620503277 failed; Run 51610498037 failed"
 }
