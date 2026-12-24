@@ -1,0 +1,212 @@
+{
+ "id": "0538-short",
+ "flavor": "care",
+ "format": "short",
+ "style": "editorial",
+ "tone": "conflict",
+ "comp": "studio",
+ "voice": "ms:en-US-BrianNeural",
+ "date": "Dec 24, 2026",
+ "region": "Cuba",
+ "title": "Trump, Cuba, And Guantánamo Bay Troop Movements Explained #shorts",
+ "story": "Is Trump planning to invade Cuba? What we know",
+ "sources": [
+  "The Hill: https://thehill.com/homenews/administration/6299079-donald-trump-american-red-cross-dc-hq-sale-explainer/",
+  "ms: https://www.ms.now/rachel-maddow-show/maddowblog/cuba-trump-military-strikes-training-exercises-congress",
+  "Newsweek: https://www.newsweek.com/how-cuba-could-fall-to-trump-and-what-happens-next-12857309"
+ ],
+ "image_queries": [
+  "Guantanamo Bay Naval Base",
+  "White House Washington DC"
+ ],
+ "footage_queries": [
+  "Guantanamo Bay military base",
+  "US Marines deployment",
+  "Washington DC GSA building",
+  "Havana Cuba streets",
+  "US Southern Command",
+  "White House exterior",
+  "Red Cross headquarters Washington",
+  "US Navy ships",
+  "Havana skyline",
+  "US Capitol building"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "U.S. Southern Command confirmed that the U.S. military is ramping up planning for possible military or covert strikes near Cuba.",
+   "src": "ms",
+   "vis": {
+    "type": "headline",
+    "kicker": "CUBA TENSIONS",
+    "big": "Strikes Planned | Near Cuba",
+    "sub": "Military ramping up planning",
+    "subAt": "planning",
+    "photo": "img-0.jpg",
+    "see": "Guantanamo Bay Naval Base",
+    "credit": "File photo: U.S. Army photo by Sgt. Blair Heusdens, Public domain"
+   }
+  },
+  {
+   "id": "01-photo",
+   "text": "The Pentagon is sending hundreds of Marines and Special Operations forces to Guantánamo Bay.",
+   "src": "ms",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-1.mp4",
+    "caption": "Troops sent to Guantánamo",
+    "at": "Guantánamo",
+    "see": "US Marines deployment",
+    "credit": "FILE FOOTAGE: [null Courtesy], Take, Public domain"
+   },
+   "say": "The Pentagahn is sending hundreds of Marines and Special Operations forces to Guantánamo Bay."
+  },
+  {
+   "id": "02-headline",
+   "text": "Newsweek reports that the White House has been choking off Cuba's oil supply.",
+   "src": "Newsweek",
+   "vis": {
+    "type": "headline",
+    "kicker": "OIL SUPPLY",
+    "big": "Supply Cut | Off Island",
+    "sub": "White House actions reported",
+    "subAt": "off",
+    "photo": "clip-0.mp4",
+    "see": "Havana Cuba streets",
+    "credit": "FILE FOOTAGE: [null Courtesy], Take, Public domain"
+   }
+  },
+  {
+   "id": "03-headline",
+   "text": "The New York Times reported on December 11 that the U.S. offered exile in Turkey to between three and six senior Cuban officials under threat of military action.",
+   "src": "Newsweek",
+   "vis": {
+    "type": "headline",
+    "kicker": "EXILE OFFER",
+    "big": "Exile Offered | In Turkey",
+    "sub": "Senior figures under threat",
+    "subAt": "Turkey",
+    "photo": "clip-2.mp4",
+    "see": "White House exterior",
+    "credit": "FILE FOOTAGE: [null Courtesy], Take, Public domain"
+   }
+  },
+  {
+   "id": "04-number",
+   "text": "In Washington, the GSA agreed to sell a city block to the Trump Presidential Library Foundation for $25 million.",
+   "src": "The Hill",
+   "vis": {
+    "type": "number",
+    "title": "GSA Deal Price",
+    "items": [
+     {
+      "value": "$25 million",
+      "label": "sale price",
+      "at": "million"
+     }
+    ],
+    "bg": "clip-0.mp4",
+    "credit": "FILE FOOTAGE: [null Courtesy], Take, Public domain"
+   }
+  },
+  {
+   "id": "05-list",
+   "text": "Democratic leaders pledged to investigate the deal while officials continue training exercises. What do you think? Tell us in the comments. Follow for news every hour.",
+   "src": "The Hill",
+   "vis": {
+    "type": "outro",
+    "title": "Next Steps",
+    "items": [
+     {
+      "label": "Senate to investigate deal",
+      "at": "investigate"
+     },
+     {
+      "label": "Exercises near base",
+      "at": "exercises"
+     }
+    ],
+    "q": "What do you think?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: U.S. Army photo by Sgt. Blair Heusdens, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:US_Navy_100117-A-2192H-001_Service_members_from_U.S._Naval_Hospital_Guantanamo_Bay_set_up_base_exercise_tents_in_preparation_for_the_possible_expansion_of_urgent_care_services.jpg",
+   "title": "US Navy 100117-A-2192H-001 Service members from U.S. Naval Hospital Guantanamo Bay set up base exercise tents in preparation for the possible expansion of urgent care services.jpg",
+   "q": "Guantanamo Bay Naval Base"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: U.S. Marine Corps Photo by Lance Cpl. Justin Huffty, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Marines_Recognized_at_Deployment_Ceremony_160913-M-ZZ999-042.jpg",
+   "title": "Marines Recognized at Deployment Ceremony 160913-M-ZZ999-042.jpg",
+   "q": "US Marines deployment"
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: Miscellaneous Items in High Demand, PPOC, Library of Congres, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Exterior_of_the_White_House_LCCN92510787.jpg",
+   "title": "Exterior of the White House LCCN92510787.jpg",
+   "q": "White House exterior"
+  },
+  {
+   "file": "img-3.jpg",
+   "credit": "File photo: Ivan Curra, CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:GUANTANAMO_BAY,_US_NAVAL_BASE._-_panoramio.jpg",
+   "title": "GUANTANAMO BAY, US NAVAL BASE. - panoramio.jpg",
+   "q": "Guantanamo Bay Naval Base"
+  },
+  {
+   "file": "img-4.jpg",
+   "credit": "File photo: G. Edward Johnson, CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:2026-09-09_construction_at_the_White_House_Washington_DC_12-38-13.jpg",
+   "title": "2026-09-09 construction at the White House Washington DC 12-38-13.jpg",
+   "q": "White House Washington DC"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: [null Courtesy], Take, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:U_S_Navy_Ships_support_Operation_Epic_Fury_(998119).webm",
+   "title": "U S Navy Ships support Operation Epic Fury (998119).webm",
+   "q": "US Navy ships",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: [null Courtesy], Take, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:U_S_Navy_Ships_support_Operation_Epic_Fury_(998119).webm",
+   "title": "U S Navy Ships support Operation Epic Fury (998119).webm",
+   "q": "US Navy ships",
+   "seg": 1
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "FILE FOOTAGE: [null Courtesy], Take, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:U_S_Navy_Ships_support_Operation_Epic_Fury_(998119).webm",
+   "title": "U S Navy Ships support Operation Epic Fury (998119).webm",
+   "q": "US Navy ships",
+   "seg": 2
+  }
+ ],
+ "ipa": {
+  "Pentagahn": "ˈpɛntəˌɡɑn"
+ },
+ "ms_voice": "en-US-Brian:DragonHDLatestNeural",
+ "ms_fallback": "en-US-BrianNeural",
+ "ms_rate": "+0%",
+ "ms_pitch": "+0Hz",
+ "ms_volume": "+0%",
+ "ms_punch": "soft"
+}

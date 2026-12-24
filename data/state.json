@@ -1,13 +1,6 @@
 {
  "covered": [
   {
-   "title": "A quake recording magnitude 7.2 shakes eastern Hokkaido, Japan’s weather agency says",
-   "topic": "",
-   "kind": "short",
-   "flavor": "mystery",
-   "at": "2026-12-18T17:12:00.833Z"
-  },
-  {
    "title": "Mourners gather for funeral of Liang ‘Jacky’ Jie Cai, Chinese immigrant chef fatally beaten on NYC subway platform",
    "topic": "jacky liang subway murder",
    "kind": "long",
@@ -1399,21 +1392,19 @@
    "kind": "short",
    "flavor": "mystery",
    "at": "2026-12-24T05:23:03.715Z"
+  },
+  {
+   "title": "Is Trump planning to invade Cuba? What we know",
+   "topic": "trump cuba policy",
+   "kind": "short",
+   "flavor": "care",
+   "at": "2026-12-24T05:46:40.625Z"
   }
  ],
- "styleIdx": 0,
- "lastStyle": "journalism",
- "voice": "serena",
+ "styleIdx": 2,
+ "lastStyle": "editorial",
+ "voice": "brian",
  "log": [
-  {
-   "at": "2026-12-15T10:30:40.121Z",
-   "kind": "short",
-   "dir": "stories/2026-12-15/1024-short",
-   "style": "journalism",
-   "voice": "female",
-   "youtube": "https://youtube.com/shorts/dFnfQDMC5-w",
-   "upload_error": null
-  },
   {
    "at": "2026-12-15T10:35:22.150Z",
    "kind": "short",
@@ -4378,6 +4369,16 @@
    "dir": "stories/2026-12-24/0509-short",
    "style": "journalism",
    "voice": "serena",
+   "youtube": null,
+   "upload_error": "' + (tok.error || 'no token'));\n                             ^\n\nError: YouTube auth failed: invalid_grant\n    at file:///home/runner/work/news-happening-now/news-happening-now/tools/upload.mjs:14:30\n    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)\n\nNode.js v24.24.0\n"
+  },
+  {
+   "at": "2026-12-24T05:46:40.625Z",
+   "kind": "short",
+   "flavor": "care",
+   "dir": "stories/2026-12-24/0538-short",
+   "style": "editorial",
+   "voice": "brian",
    "youtube": null,
    "upload_error": "' + (tok.error || 'no token'));\n                             ^\n\nError: YouTube auth failed: invalid_grant\n    at file:///home/runner/work/news-happening-now/news-happening-now/tools/upload.mjs:14:30\n    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)\n\nNode.js v24.24.0\n"
   }
