@@ -1,0 +1,925 @@
+{
+ "fps": 30,
+ "total": 47.656,
+ "width": 1080,
+ "height": 1920,
+ "style": "editorial",
+ "tone": "serious",
+ "backdrop": "img-0.jpg",
+ "scenes": [
+  {
+   "id": "00-headline",
+   "start": 0,
+   "voStart": 0.55,
+   "dur": 7.896,
+   "text": "President Trump just signed a massive 1.374 trillion dollar farm bill into law at Mar-a-Lago.",
+   "src": "Yahoo",
+   "file": "/home/runner/work/news-happening-now/news-happening-now/stories/2026-12-24/0209-short/vo/scene-0.wav",
+   "sentences": [
+    {
+     "text": "President Trump just signed a massive 1.374 trillion dollar farm bill into law at Mar-a-Lago.",
+     "start": 0.55,
+     "end": 7.676
+    }
+   ],
+   "words": [
+    {
+     "w": "President",
+     "k": "president",
+     "start": 0.55,
+     "end": 1.316
+    },
+    {
+     "w": "Trump",
+     "k": "trump",
+     "start": 1.316,
+     "end": 1.776
+    },
+    {
+     "w": "just",
+     "k": "just",
+     "start": 1.776,
+     "end": 2.159
+    },
+    {
+     "w": "signed",
+     "k": "signed",
+     "start": 2.159,
+     "end": 2.695
+    },
+    {
+     "w": "a",
+     "k": "a",
+     "start": 2.695,
+     "end": 2.849
+    },
+    {
+     "w": "massive",
+     "k": "massive",
+     "start": 2.849,
+     "end": 3.462
+    },
+    {
+     "w": "1.374",
+     "k": "1374",
+     "start": 3.462,
+     "end": 3.921
+    },
+    {
+     "w": "trillion",
+     "k": "trillion",
+     "start": 3.921,
+     "end": 4.611
+    },
+    {
+     "w": "dollar",
+     "k": "dollar",
+     "start": 4.611,
+     "end": 5.147
+    },
+    {
+     "w": "farm",
+     "k": "farm",
+     "start": 5.147,
+     "end": 5.531
+    },
+    {
+     "w": "bill",
+     "k": "bill",
+     "start": 5.531,
+     "end": 5.914
+    },
+    {
+     "w": "into",
+     "k": "into",
+     "start": 5.914,
+     "end": 6.297
+    },
+    {
+     "w": "law",
+     "k": "law",
+     "start": 6.297,
+     "end": 6.603
+    },
+    {
+     "w": "at",
+     "k": "at",
+     "start": 6.603,
+     "end": 6.833
+    },
+    {
+     "w": "Mar-a-Lago.",
+     "k": "maralago",
+     "start": 6.833,
+     "end": 7.676
+    }
+   ],
+   "vis": {
+    "type": "headline",
+    "kicker": "FARM BILL",
+    "big": "$1.374 Trillion | Law Signed",
+    "sub": "Trump signs bill at Mar-a-Lago",
+    "subAt": "bill",
+    "photo": "clip-1.mp4",
+    "see": "Mar-a-Lago estate Palm Beach",
+    "credit": "Footage: The White House, 2026, Public domain"
+   }
+  },
+  {
+   "id": "01-number",
+   "start": 7.896,
+   "voStart": 7.996,
+   "dur": 6.351,
+   "text": "The legislation cleared Congress after a strong bipartisan vote of 88 to 9 in the Senate.",
+   "src": "The Epoch Times",
+   "file": "/home/runner/work/news-happening-now/news-happening-now/stories/2026-12-24/0209-short/vo/scene-1.wav",
+   "sentences": [
+    {
+     "text": "The legislation cleared Congress after a strong bipartisan vote of 88 to 9 in the Senate.",
+     "start": 7.996,
+     "end": 14.027
+    }
+   ],
+   "words": [
+    {
+     "w": "The",
+     "k": "the",
+     "start": 7.996,
+     "end": 8.267
+    },
+    {
+     "w": "legislation",
+     "k": "legislation",
+     "start": 8.267,
+     "end": 9.08
+    },
+    {
+     "w": "cleared",
+     "k": "cleared",
+     "start": 9.08,
+     "end": 9.622
+    },
+    {
+     "w": "Congress",
+     "k": "congress",
+     "start": 9.622,
+     "end": 10.232
+    },
+    {
+     "w": "after",
+     "k": "after",
+     "start": 10.232,
+     "end": 10.639
+    },
+    {
+     "w": "a",
+     "k": "a",
+     "start": 10.639,
+     "end": 10.774
+    },
+    {
+     "w": "strong",
+     "k": "strong",
+     "start": 10.774,
+     "end": 11.249
+    },
+    {
+     "w": "bipartisan",
+     "k": "bipartisan",
+     "start": 11.249,
+     "end": 11.994
+    },
+    {
+     "w": "vote",
+     "k": "vote",
+     "start": 11.994,
+     "end": 12.333
+    },
+    {
+     "w": "of",
+     "k": "of",
+     "start": 12.333,
+     "end": 12.536
+    },
+    {
+     "w": "88",
+     "k": "88",
+     "start": 12.536,
+     "end": 12.739
+    },
+    {
+     "w": "to",
+     "k": "to",
+     "start": 12.739,
+     "end": 12.943
+    },
+    {
+     "w": "9",
+     "k": "9",
+     "start": 12.943,
+     "end": 13.078
+    },
+    {
+     "w": "in",
+     "k": "in",
+     "start": 13.078,
+     "end": 13.282
+    },
+    {
+     "w": "the",
+     "k": "the",
+     "start": 13.282,
+     "end": 13.553
+    },
+    {
+     "w": "Senate.",
+     "k": "senate",
+     "start": 13.553,
+     "end": 14.027
+    }
+   ],
+   "vis": {
+    "type": "photo",
+    "photo": "clip-0.mp4",
+    "caption": "Senate Vote",
+    "credit": "Footage: The White House, 2026, Public domain"
+   }
+  },
+  {
+   "id": "02-photo",
+   "start": 14.247,
+   "voStart": 14.347,
+   "dur": 5.941,
+   "text": "And Trump also signed an executive order targeting food stamp fraud and state accountability.",
+   "src": "DTN/Progressive Farmer",
+   "file": "/home/runner/work/news-happening-now/news-happening-now/stories/2026-12-24/0209-short/vo/scene-2.wav",
+   "sentences": [
+    {
+     "text": "And Trump also signed an executive order targeting food stamp fraud and state accountability.",
+     "start": 14.347,
+     "end": 19.968
+    }
+   ],
+   "words": [
+    {
+     "w": "And",
+     "k": "and",
+     "start": 14.347,
+     "end": 14.589
+    },
+    {
+     "w": "Trump",
+     "k": "trump",
+     "start": 14.589,
+     "end": 14.951
+    },
+    {
+     "w": "also",
+     "k": "also",
+     "start": 14.951,
+     "end": 15.254
+    },
+    {
+     "w": "signed",
+     "k": "signed",
+     "start": 15.254,
+     "end": 15.677
+    },
+    {
+     "w": "an",
+     "k": "an",
+     "start": 15.677,
+     "end": 15.858
+    },
+    {
+     "w": "executive",
+     "k": "executive",
+     "start": 15.858,
+     "end": 16.462
+    },
+    {
+     "w": "order",
+     "k": "order",
+     "start": 16.462,
+     "end": 16.825
+    },
+    {
+     "w": "targeting",
+     "k": "targeting",
+     "start": 16.825,
+     "end": 17.429
+    },
+    {
+     "w": "food",
+     "k": "food",
+     "start": 17.429,
+     "end": 17.732
+    },
+    {
+     "w": "stamp",
+     "k": "stamp",
+     "start": 17.732,
+     "end": 18.094
+    },
+    {
+     "w": "fraud",
+     "k": "fraud",
+     "start": 18.094,
+     "end": 18.457
+    },
+    {
+     "w": "and",
+     "k": "and",
+     "start": 18.457,
+     "end": 18.699
+    },
+    {
+     "w": "state",
+     "k": "state",
+     "start": 18.699,
+     "end": 19.061
+    },
+    {
+     "w": "accountability.",
+     "k": "accountability",
+     "start": 19.061,
+     "end": 19.968
+    }
+   ],
+   "vis": {
+    "type": "photo",
+    "photo": "clip-2.mp4",
+    "caption": "Executive order on SNAP",
+    "at": "order",
+    "see": "Donald Trump Florida",
+    "credit": "Footage: The White House, 2026, Public domain"
+   }
+  },
+  {
+   "id": "03-number",
+   "start": 20.188,
+   "voStart": 20.288,
+   "dur": 6.051,
+   "text": "The White House says federal nutrition assistance costs nearly 100 billion dollars every year.",
+   "src": "DTN/Progressive Farmer",
+   "file": "/home/runner/work/news-happening-now/news-happening-now/stories/2026-12-24/0209-short/vo/scene-3.wav",
+   "sentences": [
+    {
+     "text": "The White House says federal nutrition assistance costs nearly 100 billion dollars every year.",
+     "start": 20.288,
+     "end": 26.019
+    }
+   ],
+   "words": [
+    {
+     "w": "The",
+     "k": "the",
+     "start": 20.288,
+     "end": 20.532
+    },
+    {
+     "w": "White",
+     "k": "white",
+     "start": 20.532,
+     "end": 20.898
+    },
+    {
+     "w": "House",
+     "k": "house",
+     "start": 20.898,
+     "end": 21.263
+    },
+    {
+     "w": "says",
+     "k": "says",
+     "start": 21.263,
+     "end": 21.568
+    },
+    {
+     "w": "federal",
+     "k": "federal",
+     "start": 21.568,
+     "end": 22.056
+    },
+    {
+     "w": "nutrition",
+     "k": "nutrition",
+     "start": 22.056,
+     "end": 22.666
+    },
+    {
+     "w": "assistance",
+     "k": "assistance",
+     "start": 22.666,
+     "end": 23.336
+    },
+    {
+     "w": "costs",
+     "k": "costs",
+     "start": 23.336,
+     "end": 23.702
+    },
+    {
+     "w": "nearly",
+     "k": "nearly",
+     "start": 23.702,
+     "end": 24.129
+    },
+    {
+     "w": "100",
+     "k": "100",
+     "start": 24.129,
+     "end": 24.373
+    },
+    {
+     "w": "billion",
+     "k": "billion",
+     "start": 24.373,
+     "end": 24.861
+    },
+    {
+     "w": "dollars",
+     "k": "dollars",
+     "start": 24.861,
+     "end": 25.348
+    },
+    {
+     "w": "every",
+     "k": "every",
+     "start": 25.348,
+     "end": 25.714
+    },
+    {
+     "w": "year.",
+     "k": "year",
+     "start": 25.714,
+     "end": 26.019
+    }
+   ],
+   "vis": {
+    "type": "number",
+    "title": "Annual Cost",
+    "items": [
+     {
+      "value": "$100 Billion",
+      "label": "SNAP program cost",
+      "at": "billion"
+     }
+    ],
+    "bg": "clip-0.mp4",
+    "credit": "Footage: The White House, 2026, Public domain"
+   }
+  },
+  {
+   "id": "04-quote",
+   "start": 26.239,
+   "voStart": 26.339,
+   "dur": 6.348,
+   "text": "Agriculture Secretary Brooke Rollins says her team will use every tool possible to solve the issue.",
+   "src": "DTN/Progressive Farmer",
+   "file": "/home/runner/work/news-happening-now/news-happening-now/stories/2026-12-24/0209-short/vo/scene-4.wav",
+   "sentences": [
+    {
+     "text": "Agriculture Secretary Brooke Rollins says her team will use every tool possible to solve the issue.",
+     "start": 26.339,
+     "end": 32.367
+    }
+   ],
+   "words": [
+    {
+     "w": "Agriculture",
+     "k": "agriculture",
+     "start": 26.339,
+     "end": 27.07
+    },
+    {
+     "w": "Secretary",
+     "k": "secretary",
+     "start": 27.07,
+     "end": 27.679
+    },
+    {
+     "w": "Brooke",
+     "k": "brooke",
+     "start": 27.679,
+     "end": 28.105
+    },
+    {
+     "w": "Rollins",
+     "k": "rollins",
+     "start": 28.105,
+     "end": 28.592
+    },
+    {
+     "w": "says",
+     "k": "says",
+     "start": 28.592,
+     "end": 28.896
+    },
+    {
+     "w": "her",
+     "k": "her",
+     "start": 28.896,
+     "end": 29.14
+    },
+    {
+     "w": "team",
+     "k": "team",
+     "start": 29.14,
+     "end": 29.444
+    },
+    {
+     "w": "will",
+     "k": "will",
+     "start": 29.444,
+     "end": 29.749
+    },
+    {
+     "w": "use",
+     "k": "use",
+     "start": 29.749,
+     "end": 29.992
+    },
+    {
+     "w": "every",
+     "k": "every",
+     "start": 29.992,
+     "end": 30.358
+    },
+    {
+     "w": "tool",
+     "k": "tool",
+     "start": 30.358,
+     "end": 30.662
+    },
+    {
+     "w": "possible",
+     "k": "possible",
+     "start": 30.662,
+     "end": 31.21
+    },
+    {
+     "w": "to",
+     "k": "to",
+     "start": 31.21,
+     "end": 31.393
+    },
+    {
+     "w": "solve",
+     "k": "solve",
+     "start": 31.393,
+     "end": 31.758
+    },
+    {
+     "w": "the",
+     "k": "the",
+     "start": 31.758,
+     "end": 32.002
+    },
+    {
+     "w": "issue.",
+     "k": "issue",
+     "start": 32.002,
+     "end": 32.367
+    }
+   ],
+   "vis": {
+    "type": "quote",
+    "quote": "Taking every tool in the potential toolkit to solve for that is the current focus",
+    "who": "Brooke Rollins, Agriculture Secretary",
+    "at": "Secretary",
+    "bg": "clip-2.mp4",
+    "credit": "Footage: The White House, 2026, Public domain"
+   }
+  },
+  {
+   "id": "05-headline",
+   "start": 32.587,
+   "voStart": 32.687,
+   "dur": 7.526,
+   "text": "The USDA will now handle implementation while congressional appropriators determine new program funding next year.",
+   "src": "DTN/Progressive Farmer",
+   "file": "/home/runner/work/news-happening-now/news-happening-now/stories/2026-12-24/0209-short/vo/scene-5.wav",
+   "sentences": [
+    {
+     "text": "The USDA will now handle implementation while congressional appropriators determine new program funding next year.",
+     "start": 32.687,
+     "end": 39.893
+    }
+   ],
+   "words": [
+    {
+     "w": "The",
+     "k": "the",
+     "start": 32.687,
+     "end": 32.94
+    },
+    {
+     "w": "USDA",
+     "k": "usda",
+     "start": 32.94,
+     "end": 33.256
+    },
+    {
+     "w": "will",
+     "k": "will",
+     "start": 33.256,
+     "end": 33.572
+    },
+    {
+     "w": "now",
+     "k": "now",
+     "start": 33.572,
+     "end": 33.825
+    },
+    {
+     "w": "handle",
+     "k": "handle",
+     "start": 33.825,
+     "end": 34.267
+    },
+    {
+     "w": "implementation",
+     "k": "implementation",
+     "start": 34.267,
+     "end": 35.215
+    },
+    {
+     "w": "while",
+     "k": "while",
+     "start": 35.215,
+     "end": 35.595
+    },
+    {
+     "w": "congressional",
+     "k": "congressional",
+     "start": 35.595,
+     "end": 36.48
+    },
+    {
+     "w": "appropriators",
+     "k": "appropriators",
+     "start": 36.48,
+     "end": 37.365
+    },
+    {
+     "w": "determine",
+     "k": "determine",
+     "start": 37.365,
+     "end": 37.997
+    },
+    {
+     "w": "new",
+     "k": "new",
+     "start": 37.997,
+     "end": 38.25
+    },
+    {
+     "w": "program",
+     "k": "program",
+     "start": 38.25,
+     "end": 38.755
+    },
+    {
+     "w": "funding",
+     "k": "funding",
+     "start": 38.755,
+     "end": 39.261
+    },
+    {
+     "w": "next",
+     "k": "next",
+     "start": 39.261,
+     "end": 39.577
+    },
+    {
+     "w": "year.",
+     "k": "year",
+     "start": 39.577,
+     "end": 39.893
+    }
+   ],
+   "vis": {
+    "type": "headline",
+    "kicker": "NEXT STEPS",
+    "big": "USDA Implementation | 2027 Funding",
+    "sub": "Programs authorized through fiscal year 2031",
+    "subAt": "USDA",
+    "photo": "clip-3.mp4",
+    "see": "USDA headquarters Washington",
+    "credit": "FILE FOOTAGE: War.gov, 2017, Public domain (US government, DVIDS)"
+   }
+  },
+  {
+   "id": "06-outro",
+   "start": 40.113,
+   "voStart": 40.213,
+   "dur": 7.543,
+   "text": "How can states best prevent improper food stamp payments? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "file": "/home/runner/work/news-happening-now/news-happening-now/stories/2026-12-24/0209-short/vo/scene-6.wav",
+   "sentences": [
+    {
+     "text": "How can states best prevent improper food stamp payments?",
+     "start": 40.213,
+     "end": 43.281
+    },
+    {
+     "text": "Tell us in the comments.",
+     "start": 43.501,
+     "end": 44.694
+    },
+    {
+     "text": "Follow for news every hour.",
+     "start": 44.914,
+     "end": 46.556
+    }
+   ],
+   "words": [
+    {
+     "w": "How",
+     "k": "how",
+     "start": 40.213,
+     "end": 40.428
+    },
+    {
+     "w": "can",
+     "k": "can",
+     "start": 40.428,
+     "end": 40.644
+    },
+    {
+     "w": "states",
+     "k": "states",
+     "start": 40.644,
+     "end": 41.02
+    },
+    {
+     "w": "best",
+     "k": "best",
+     "start": 41.02,
+     "end": 41.289
+    },
+    {
+     "w": "prevent",
+     "k": "prevent",
+     "start": 41.289,
+     "end": 41.72
+    },
+    {
+     "w": "improper",
+     "k": "improper",
+     "start": 41.72,
+     "end": 42.205
+    },
+    {
+     "w": "food",
+     "k": "food",
+     "start": 42.205,
+     "end": 42.474
+    },
+    {
+     "w": "stamp",
+     "k": "stamp",
+     "start": 42.474,
+     "end": 42.797
+    },
+    {
+     "w": "payments?",
+     "k": "payments",
+     "start": 42.797,
+     "end": 43.281
+    },
+    {
+     "w": "Tell",
+     "k": "tell",
+     "start": 43.501,
+     "end": 43.75
+    },
+    {
+     "w": "us",
+     "k": "us",
+     "start": 43.75,
+     "end": 43.899
+    },
+    {
+     "w": "in",
+     "k": "in",
+     "start": 43.899,
+     "end": 44.048
+    },
+    {
+     "w": "the",
+     "k": "the",
+     "start": 44.048,
+     "end": 44.247
+    },
+    {
+     "w": "comments.",
+     "k": "comments",
+     "start": 44.247,
+     "end": 44.694
+    },
+    {
+     "w": "Follow",
+     "k": "follow",
+     "start": 44.914,
+     "end": 45.34
+    },
+    {
+     "w": "for",
+     "k": "for",
+     "start": 45.34,
+     "end": 45.583
+    },
+    {
+     "w": "news",
+     "k": "news",
+     "start": 45.583,
+     "end": 45.887
+    },
+    {
+     "w": "every",
+     "k": "every",
+     "start": 45.887,
+     "end": 46.252
+    },
+    {
+     "w": "hour.",
+     "k": "hour",
+     "start": 46.252,
+     "end": 46.556
+    }
+   ],
+   "vis": {
+    "type": "outro",
+    "q": "How can states prevent improper SNAP payments?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "cues": {
+  "boom": {
+   "t": 0,
+   "sfx": "boom"
+  },
+  "01-number.in": {
+   "t": 7.896,
+   "sfx": "whoosh"
+  },
+  "02-photo.in": {
+   "t": 14.247,
+   "sfx": "whoosh"
+  },
+  "03-number.in": {
+   "t": 20.188,
+   "sfx": "whoosh"
+  },
+  "03-number.n0": {
+   "t": 24.373,
+   "sfx": "ticks12"
+  },
+  "03-number.n0end": {
+   "t": 25.373,
+   "sfx": "stamp"
+  },
+  "04-quote.in": {
+   "t": 26.239,
+   "sfx": "whoosh"
+  },
+  "04-quote.q": {
+   "t": 27.07,
+   "sfx": "stamp"
+  },
+  "05-headline.in": {
+   "t": 32.587,
+   "sfx": "whoosh"
+  },
+  "05-headline.big": {
+   "t": 32.637,
+   "sfx": "thud"
+  },
+  "06-outro.in": {
+   "t": 40.113,
+   "sfx": "whoosh"
+  },
+  "06-outro.q": {
+   "t": 40.213,
+   "sfx": "stamp"
+  },
+  "06-outro.cta": {
+   "t": 44.914,
+   "sfx": "pop"
+  }
+ },
+ "sources": [
+  "Yahoo: https://www.yahoo.com/news/politics/articles/trump-signs-bill-us-farm-223547671.html",
+  "The Epoch Times: https://www.theepochtimes.com/us/trump-signs-1-4-trillion-farm-bill-6140691",
+  "DTN/Progressive Farmer: https://www.dtnpf.com/agriculture/web/ag/columns/washington-insider/article/2026/12/23/trump-signs-5-year-farm-bill-issues",
+  "The Gateway Pundit: https://www.thegatewaypundit.com/2026/12/trump-sign-executive-order-forcing-states-pay-back/",
+  "Dairy Foods: https://www.dairyfoods.com/articles/99611-trump-signs-five-year-farm-bill-into-law"
+ ],
+ "date": "Dec 24, 2026",
+ "region": "Palm Beach",
+ "tension": "03-number"
+}

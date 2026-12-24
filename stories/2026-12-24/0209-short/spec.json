@@ -1,0 +1,199 @@
+{
+ "id": "0209-short",
+ "flavor": "mystery",
+ "format": "short",
+ "style": "editorial",
+ "tone": "serious",
+ "comp": "studio",
+ "voice": "af_heart",
+ "date": "Dec 24, 2026",
+ "region": "Palm Beach",
+ "title": "Trump Signs 1.374 Trillion Farm Bill and SNAP Fraud Order #shorts",
+ "story": "Trump signs farm bill, food stamp fraud executive order",
+ "sources": [
+  "Yahoo: https://www.yahoo.com/news/politics/articles/trump-signs-bill-us-farm-223547671.html",
+  "The Epoch Times: https://www.theepochtimes.com/us/trump-signs-1-4-trillion-farm-bill-6140691",
+  "DTN/Progressive Farmer: https://www.dtnpf.com/agriculture/web/ag/columns/washington-insider/article/2026/12/23/trump-signs-5-year-farm-bill-issues",
+  "The Gateway Pundit: https://www.thegatewaypundit.com/2026/12/trump-sign-executive-order-forcing-states-pay-back/",
+  "Dairy Foods: https://www.dairyfoods.com/articles/99611-trump-signs-five-year-farm-bill-into-law"
+ ],
+ "image_queries": [
+  "Mar-a-Lago estate Palm Beach",
+  "Donald Trump signing law"
+ ],
+ "footage_queries": [
+  "Mar-a-Lago estate Palm Beach",
+  "Donald Trump Florida",
+  "US Capitol building Washington",
+  "US House of Representatives chamber",
+  "US Senate chamber",
+  "USDA headquarters Washington",
+  "White House West Wing",
+  "Florida cattle ranch",
+  "American dairy farm",
+  "Palm Beach Florida"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "President Trump just signed a massive 1.374 trillion dollar farm bill into law at Mar-a-Lago.",
+   "src": "Yahoo",
+   "vis": {
+    "type": "headline",
+    "kicker": "FARM BILL",
+    "big": "$1.374 Trillion | Law Signed",
+    "sub": "Trump signs bill at Mar-a-Lago",
+    "subAt": "bill",
+    "photo": "clip-1.mp4",
+    "see": "Mar-a-Lago estate Palm Beach",
+    "credit": "Footage: The White House, 2026, Public domain"
+   }
+  },
+  {
+   "id": "01-number",
+   "text": "The legislation cleared Congress after a strong bipartisan vote of 88 to 9 in the Senate.",
+   "src": "The Epoch Times",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-0.mp4",
+    "caption": "Senate Vote",
+    "credit": "Footage: The White House, 2026, Public domain"
+   }
+  },
+  {
+   "id": "02-photo",
+   "text": "And Trump also signed an executive order targeting food stamp fraud and state accountability.",
+   "src": "DTN/Progressive Farmer",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-2.mp4",
+    "caption": "Executive order on SNAP",
+    "at": "order",
+    "see": "Donald Trump Florida",
+    "credit": "Footage: The White House, 2026, Public domain"
+   }
+  },
+  {
+   "id": "03-number",
+   "text": "The White House says federal nutrition assistance costs nearly 100 billion dollars every year.",
+   "src": "DTN/Progressive Farmer",
+   "vis": {
+    "type": "number",
+    "title": "Annual Cost",
+    "items": [
+     {
+      "value": "$100 Billion",
+      "label": "SNAP program cost",
+      "at": "billion"
+     }
+    ],
+    "bg": "clip-0.mp4",
+    "credit": "Footage: The White House, 2026, Public domain"
+   }
+  },
+  {
+   "id": "04-quote",
+   "text": "Agriculture Secretary Brooke Rollins says her team will use every tool possible to solve the issue.",
+   "src": "DTN/Progressive Farmer",
+   "vis": {
+    "type": "quote",
+    "quote": "Taking every tool in the potential toolkit to solve for that is the current focus",
+    "who": "Brooke Rollins, Agriculture Secretary",
+    "at": "Secretary",
+    "bg": "clip-2.mp4",
+    "credit": "Footage: The White House, 2026, Public domain"
+   }
+  },
+  {
+   "id": "05-headline",
+   "text": "The USDA will now handle implementation while congressional appropriators determine new program funding next year.",
+   "src": "DTN/Progressive Farmer",
+   "vis": {
+    "type": "headline",
+    "kicker": "NEXT STEPS",
+    "big": "USDA Implementation | 2027 Funding",
+    "sub": "Programs authorized through fiscal year 2031",
+    "subAt": "USDA",
+    "photo": "clip-3.mp4",
+    "see": "USDA headquarters Washington",
+    "credit": "FILE FOOTAGE: War.gov, 2017, Public domain (US government, DVIDS)"
+   }
+  },
+  {
+   "id": "06-outro",
+   "text": "How can states best prevent improper food stamp payments? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How can states prevent improper SNAP payments?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: tommietheturtle from Palm Beach, United States, CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Mar-a-Lago_estate_gate_in_Palm_Beach,_Forida_(14606506904).jpg",
+   "title": "Mar-a-Lago estate gate in Palm Beach, Forida (14606506904).jpg",
+   "q": "Mar-a-Lago estate Palm Beach"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: Official White House Photo by D. Myles Cullen, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:President_Donald_J._Trump_with_Supporters_in_Florida_02.jpg",
+   "title": "President Donald J. Trump with Supporters in Florida 02.jpg",
+   "q": "Donald Trump Florida"
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: USDAgov, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:1890_National_Scholarship_recipients_on_Thursday,_July_25,_2024,_at_the_USDA_Headquarters,_Washington_D.C._-_35.jpg",
+   "title": "1890 National Scholarship recipients on Thursday, July 25, 2024, at the USDA Headquarters, Washington D.C. - 35.jpg",
+   "q": "USDA headquarters Washington"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "Footage: The White House, 2026, Public domain",
+   "old": false,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:President_Trump_Gaggles_with_Press_Upon_Arrival_at_Palm_Beach,_FL,_Dec._12,_2026.webm",
+   "title": "President Trump Gaggles with Press Upon Arrival at Palm Beach, FL, Dec. 12, 2026.webm",
+   "q": "Palm Beach Florida",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "Footage: The White House, 2026, Public domain",
+   "old": false,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:President_Trump_Gaggles_with_Press_Upon_Arrival_at_Palm_Beach,_FL,_Dec._12,_2026.webm",
+   "title": "President Trump Gaggles with Press Upon Arrival at Palm Beach, FL, Dec. 12, 2026.webm",
+   "q": "Palm Beach Florida",
+   "seg": 1
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "Footage: The White House, 2026, Public domain",
+   "old": false,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:President_Trump_Gaggles_with_Press_Upon_Arrival_at_Palm_Beach,_FL,_Dec._12,_2026.webm",
+   "title": "President Trump Gaggles with Press Upon Arrival at Palm Beach, FL, Dec. 12, 2026.webm",
+   "q": "Palm Beach Florida",
+   "seg": 2
+  },
+  {
+   "file": "clip-3.mp4",
+   "credit": "FILE FOOTAGE: War.gov, 2017, Public domain (US government, DVIDS)",
+   "old": true,
+   "rel": true,
+   "page": "https://www.dvidshub.net/video/506038/trump-signs-legislation-allowing-waiver",
+   "title": "Trump Signs Legislation Allowing Waiver",
+   "q": "Donald Trump signing law",
+   "seg": 0
+  }
+ ],
+ "speed": 1.03
+}
