@@ -1,0 +1,294 @@
+{
+ "id": "1609-short",
+ "flavor": "care",
+ "format": "short",
+ "style": "editorial",
+ "tone": "conflict",
+ "comp": "studio",
+ "voice": "ms:en-US-BrianNeural",
+ "date": "Dec 24, 2026",
+ "region": "Ukraine",
+ "title": "Ukraine And Europe Push To Extend Christmas Truce #shorts",
+ "story": "Ukraine war: Kyiv and European allies call for extending two-day truce",
+ "sources": [
+  "DW: https://www.dw.com/en/ukraine-war-kyiv-and-european-allies-call-for-extending-two-day-truce/live-80289926?maca=en-rss-en-all-1573-rdf",
+  "BBC: https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss",
+  "France 24: https://www.france24.com/en/europe/20261224-live-ukrainian-drone-strikes-kill-two-people-in-russia-overnight-say-governors",
+  "Euronews: https://www.euronews.com/2026/12/24/ukraine-and-allies-call-on-russia-to-extend-christmas-truce-into-january"
+ ],
+ "image_queries": [
+  "Kyiv skyline",
+  "Volodymyr Zelenskyy"
+ ],
+ "footage_queries": [
+  "Kyiv street",
+  "Ukraine front line",
+  "Russian missiles",
+  "Volodymyr Zelenskyy",
+  "Dmitry Peskov",
+  "Donald Trump",
+  "Emmanuel Macron",
+  "European Commission",
+  "Ukrainian soldiers",
+  "White House"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "Ukraine and European allies are calling for a temporary Christmas truce to last a full two weeks.",
+   "src": "DW, BBC, France 24, Euronews",
+   "vis": {
+    "type": "headline",
+    "kicker": "TRUCE EXTENSION",
+    "big": "Kyiv Wants | Two Weeks",
+    "sub": "Calling for a longer holiday pause",
+    "subAt": "pause",
+    "photo": "clip-3.mp4",
+    "see": "Volodymyr Zelenskyy",
+    "credit": "Footage: The White House, 2026, Public domain"
+   }
+  },
+  {
+   "id": "01-number",
+   "text": "BBC reports Russia launched more than 80 missiles and 200 drones before the truce came into effect.",
+   "src": "BBC",
+   "vis": {
+    "type": "number",
+    "title": "Pre-Truce Attacks",
+    "items": [
+     {
+      "value": "80",
+      "label": "missiles launched",
+      "at": "80"
+     },
+     {
+      "value": "200",
+      "label": "drones launched",
+      "at": "200"
+     }
+    ],
+    "bg": "clip-6.mp4",
+    "credit": "Footage: Europäische Kommission - Audiovisueller Dienst, Instant News, 2026, CC BY 4.0"
+   }
+  },
+  {
+   "id": "02-quote",
+   "text": "Ukrainian President Volodymyr Zelenskyy said it would be even better not to return to war after these ceasefires.",
+   "src": "DW, Euronews",
+   "vis": {
+    "type": "quote",
+    "quote": "It would be even better not to return to war after these ceasefires",
+    "who": "Volodymyr Zelenskyy, Ukrainian President",
+    "at": "war",
+    "bg": "clip-7.mp4",
+    "credit": "Footage: Europäische Kommission - Audiovisueller Dienst, Instant News, 2026, CC BY 4.0"
+   }
+  },
+  {
+   "id": "03-photo",
+   "text": "Kremlin spokesman Dmitry Peskov says no decisions have been made to prolong the short holiday ceasefires.",
+   "src": "Euronews",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-4.mp4",
+    "caption": "Kremlin response on truce",
+    "at": "decisions",
+    "see": "Moscow Kremlin",
+    "credit": "Footage: The White House, 2026, Public domain"
+   }
+  },
+  {
+   "id": "04-number",
+   "text": "France 24 reports Ukraine received 251 bodies of fallen soldiers while Russia received 22 bodies in return.",
+   "src": "France 24, DW",
+   "vis": {
+    "type": "number",
+    "title": "Soldier Body Exchange",
+    "items": [
+     {
+      "value": "251",
+      "label": "bodies to Ukraine",
+      "at": "251"
+     },
+     {
+      "value": "22",
+      "label": "bodies to Russia",
+      "at": "22"
+     }
+    ],
+    "bg": "clip-8.mp4",
+    "credit": "Footage: Europäische Kommission - Audiovisueller Dienst, Instant News, 2026, CC BY 4.0"
+   }
+  },
+  {
+   "id": "05-headline",
+   "text": "Additional short term holiday ceasefires are already scheduled from December 31 to January 2.",
+   "src": "DW, France 24, Euronews",
+   "vis": {
+    "type": "headline",
+    "kicker": "FUTURE DATES",
+    "big": "More Pauses | Scheduled",
+    "sub": "New Year ceasefire planned",
+    "subAt": "planned",
+    "photo": "clip-5.mp4",
+    "see": "Kyiv snow",
+    "credit": "Footage: The White House, 2026, Public domain"
+   }
+  },
+  {
+   "id": "06-outro",
+   "text": "What would actually convince both sides to turn a temporary holiday truce into lasting peace? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "What would convince both sides to make lasting peace?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: President of Ukraine Volodymyr Zelenskyy Official website, CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Volodymyr_Zelenskyy_speaks_at_the_EU-Ukraine_summit,_6_October_2020.jpg",
+   "title": "Volodymyr Zelenskyy speaks at the EU-Ukraine summit, 6 October 2020.jpg",
+   "q": "Volodymyr Zelenskyy"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: Godot13, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Moscow_Kremlin_at_night_(2001)_02.jpg",
+   "title": "Moscow Kremlin at night (2001) 02.jpg",
+   "q": "Moscow Kremlin"
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: DanilWikiUser, CC0",
+   "page": "https://commons.wikimedia.org/wiki/File:20260215_Playground_in_Heavy_Snow_in_Kyiv,_Ukraine.jpg",
+   "title": "20260215 Playground in Heavy Snow in Kyiv, Ukraine.jpg",
+   "q": "Kyiv snow"
+  },
+  {
+   "file": "img-3.jpg",
+   "credit": "File photo: Sergey Galyonkin from Raleigh, USA, CC BY-SA 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Kyiv_skyline_(15688086793).jpg",
+   "title": "Kyiv skyline (15688086793).jpg",
+   "q": "Kyiv skyline"
+  },
+  {
+   "file": "img-4.jpg",
+   "credit": "File photo: Xuthoria, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:NYCW_2026_-_Volodymyr_Zelenskyy_10.jpg",
+   "title": "NYCW 2026 - Volodymyr Zelenskyy 10.jpg",
+   "q": "Volodymyr Zelenskyy"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: VOA News, 2019, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Voting_on_the_Front_Lines-_Ukraine%27s_Election_and_the_War_With_Russia.webm",
+   "title": "Voting on the Front Lines- Ukraine's Election and the War With Russia.webm",
+   "q": "Ukraine front line",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: VOA News, 2019, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Voting_on_the_Front_Lines-_Ukraine%27s_Election_and_the_War_With_Russia.webm",
+   "title": "Voting on the Front Lines- Ukraine's Election and the War With Russia.webm",
+   "q": "Ukraine front line",
+   "seg": 1
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "FILE FOOTAGE: VOA News, 2019, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Voting_on_the_Front_Lines-_Ukraine%27s_Election_and_the_War_With_Russia.webm",
+   "title": "Voting on the Front Lines- Ukraine's Election and the War With Russia.webm",
+   "q": "Ukraine front line",
+   "seg": 2
+  },
+  {
+   "file": "clip-3.mp4",
+   "credit": "Footage: The White House, 2026, Public domain",
+   "old": false,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:President_Trump_Participates_in_a_G20_Welcome_Ceremony_and_Family_Photo,_Dec._14,_2026.webm",
+   "title": "President Trump Participates in a G20 Welcome Ceremony and Family Photo, Dec. 14, 2026.webm",
+   "q": "Donald Trump",
+   "seg": 0
+  },
+  {
+   "file": "clip-4.mp4",
+   "credit": "Footage: The White House, 2026, Public domain",
+   "old": false,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:President_Trump_Participates_in_a_G20_Welcome_Ceremony_and_Family_Photo,_Dec._14,_2026.webm",
+   "title": "President Trump Participates in a G20 Welcome Ceremony and Family Photo, Dec. 14, 2026.webm",
+   "q": "Donald Trump",
+   "seg": 1
+  },
+  {
+   "file": "clip-5.mp4",
+   "credit": "Footage: The White House, 2026, Public domain",
+   "old": false,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:President_Trump_Participates_in_a_G20_Welcome_Ceremony_and_Family_Photo,_Dec._14,_2026.webm",
+   "title": "President Trump Participates in a G20 Welcome Ceremony and Family Photo, Dec. 14, 2026.webm",
+   "q": "Donald Trump",
+   "seg": 2
+  },
+  {
+   "file": "clip-6.mp4",
+   "credit": "Footage: Europäische Kommission - Audiovisueller Dienst, Instant News, 2026, CC BY 4.0",
+   "old": false,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Visit_of_Dubravka_%C5%A0uica,_to_the_United_States_-_SOUNDBITE_by_Dubravka_%C5%A0uica,_European_Commissioner_for_the_Mediterranean,_(in_ENGLISH)_outlining_the_EU%E2%80%99s_renewed_engagement_with_the_wider_Mediterranean_region,_(I-298475-INT-1%2B001).webm",
+   "title": "Visit of Dubravka Šuica, to the United States - SOUNDBITE by Dubravka Šuica, European Commissioner for the Mediterranean, (in ENGLISH) outlining the EU’s renewed engagement with the wider Mediterranean region, (I-298475-INT-1+001).webm",
+   "q": "European Commission",
+   "seg": 0
+  },
+  {
+   "file": "clip-7.mp4",
+   "credit": "Footage: Europäische Kommission - Audiovisueller Dienst, Instant News, 2026, CC BY 4.0",
+   "old": false,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Visit_of_Dubravka_%C5%A0uica,_to_the_United_States_-_SOUNDBITE_by_Dubravka_%C5%A0uica,_European_Commissioner_for_the_Mediterranean,_(in_ENGLISH)_outlining_the_EU%E2%80%99s_renewed_engagement_with_the_wider_Mediterranean_region,_(I-298475-INT-1%2B001).webm",
+   "title": "Visit of Dubravka Šuica, to the United States - SOUNDBITE by Dubravka Šuica, European Commissioner for the Mediterranean, (in ENGLISH) outlining the EU’s renewed engagement with the wider Mediterranean region, (I-298475-INT-1+001).webm",
+   "q": "European Commission",
+   "seg": 1
+  },
+  {
+   "file": "clip-8.mp4",
+   "credit": "Footage: Europäische Kommission - Audiovisueller Dienst, Instant News, 2026, CC BY 4.0",
+   "old": false,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Visit_of_Dubravka_%C5%A0uica,_to_the_United_States_-_SOUNDBITE_by_Dubravka_%C5%A0uica,_European_Commissioner_for_the_Mediterranean,_(in_ENGLISH)_outlining_the_EU%E2%80%99s_renewed_engagement_with_the_wider_Mediterranean_region,_(I-298475-INT-1%2B001).webm",
+   "title": "Visit of Dubravka Šuica, to the United States - SOUNDBITE by Dubravka Šuica, European Commissioner for the Mediterranean, (in ENGLISH) outlining the EU’s renewed engagement with the wider Mediterranean region, (I-298475-INT-1+001).webm",
+   "q": "European Commission",
+   "seg": 2
+  },
+  {
+   "file": "clip-9.mp4",
+   "credit": "FILE FOOTAGE: Natochannel, 2026, Public domain (US government, DVIDS)",
+   "old": true,
+   "rel": true,
+   "page": "https://www.dvidshub.net/video/1014552/rehabilitation-centres-funded-nato-allies-aid-injured-ukrainian-soldiers",
+   "title": "Rehabilitation centres funded by NATO Allies aid injured Ukrainian soldiers’",
+   "q": "Ukrainian soldiers",
+   "seg": 0
+  }
+ ],
+ "ms_voice": "en-US-Brian:DragonHDLatestNeural",
+ "ms_fallback": "en-US-BrianNeural",
+ "ms_rate": "+0%",
+ "ms_pitch": "+0Hz",
+ "ms_volume": "+0%",
+ "ms_punch": "soft"
+}
