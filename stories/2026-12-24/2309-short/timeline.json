@@ -1,0 +1,772 @@
+{
+ "fps": 30,
+ "total": 36.939,
+ "width": 1080,
+ "height": 1920,
+ "style": "collage",
+ "tone": "science",
+ "backdrop": "img-0.jpg",
+ "scenes": [
+  {
+   "id": "00-headline",
+   "start": 0,
+   "voStart": 0.55,
+   "dur": 5.634,
+   "text": "NASA just released a festive image of a star cluster shaped like a Christmas tree.",
+   "src": "BBC",
+   "file": "stories/2026-12-24/2309-short/vo/scene-0.wav",
+   "sentences": [
+    {
+     "text": "NASA just released a festive image of a star cluster shaped like a Christmas tree.",
+     "start": 0.55,
+     "end": 5.414
+    }
+   ],
+   "words": [
+    {
+     "w": "NASA",
+     "k": "nasa",
+     "start": 0.55,
+     "end": 0.847
+    },
+    {
+     "w": "just",
+     "k": "just",
+     "start": 0.847,
+     "end": 1.143
+    },
+    {
+     "w": "released",
+     "k": "released",
+     "start": 1.143,
+     "end": 1.677
+    },
+    {
+     "w": "a",
+     "k": "a",
+     "start": 1.677,
+     "end": 1.796
+    },
+    {
+     "w": "festive",
+     "k": "festive",
+     "start": 1.796,
+     "end": 2.27
+    },
+    {
+     "w": "image",
+     "k": "image",
+     "start": 2.27,
+     "end": 2.626
+    },
+    {
+     "w": "of",
+     "k": "of",
+     "start": 2.626,
+     "end": 2.804
+    },
+    {
+     "w": "a",
+     "k": "a",
+     "start": 2.804,
+     "end": 2.923
+    },
+    {
+     "w": "star",
+     "k": "star",
+     "start": 2.923,
+     "end": 3.219
+    },
+    {
+     "w": "cluster",
+     "k": "cluster",
+     "start": 3.219,
+     "end": 3.694
+    },
+    {
+     "w": "shaped",
+     "k": "shaped",
+     "start": 3.694,
+     "end": 4.109
+    },
+    {
+     "w": "like",
+     "k": "like",
+     "start": 4.109,
+     "end": 4.406
+    },
+    {
+     "w": "a",
+     "k": "a",
+     "start": 4.406,
+     "end": 4.524
+    },
+    {
+     "w": "Christmas",
+     "k": "christmas",
+     "start": 4.524,
+     "end": 5.117
+    },
+    {
+     "w": "tree.",
+     "k": "tree",
+     "start": 5.117,
+     "end": 5.414
+    }
+   ],
+   "vis": {
+    "type": "headline",
+    "kicker": "SPACE DISCOVERY",
+    "big": "Christmas Tree | Star Cluster",
+    "sub": "NASA releases festive image",
+    "subAt": "festive",
+    "photo": "img-0.jpg",
+    "see": "NGC 2264 Christmas Tree Cluster",
+    "credit": "File photo: ESO, CC BY 4.0"
+   }
+  },
+  {
+   "id": "01-number",
+   "start": 5.634,
+   "voStart": 5.734,
+   "dur": 6.679,
+   "text": "The cosmic formation sits about 2,500 light years from Earth in the Milky Way.",
+   "src": "KCRA Channel 3",
+   "file": "stories/2026-12-24/2309-short/vo/scene-1.wav",
+   "sentences": [
+    {
+     "text": "The cosmic formation sits about 2,500 light years from Earth in the Milky Way.",
+     "start": 5.734,
+     "end": 12.093
+    }
+   ],
+   "words": [
+    {
+     "w": "The",
+     "k": "the",
+     "start": 5.734,
+     "end": 6.06
+    },
+    {
+     "w": "cosmic",
+     "k": "cosmic",
+     "start": 6.06,
+     "end": 6.631
+    },
+    {
+     "w": "formation",
+     "k": "formation",
+     "start": 6.631,
+     "end": 7.446
+    },
+    {
+     "w": "sits",
+     "k": "sits",
+     "start": 7.446,
+     "end": 7.854
+    },
+    {
+     "w": "about",
+     "k": "about",
+     "start": 7.854,
+     "end": 8.343
+    },
+    {
+     "w": "2,500",
+     "k": "2500",
+     "start": 8.343,
+     "end": 8.832
+    },
+    {
+     "w": "light",
+     "k": "light",
+     "start": 8.832,
+     "end": 9.321
+    },
+    {
+     "w": "years",
+     "k": "years",
+     "start": 9.321,
+     "end": 9.81
+    },
+    {
+     "w": "from",
+     "k": "from",
+     "start": 9.81,
+     "end": 10.218
+    },
+    {
+     "w": "Earth",
+     "k": "earth",
+     "start": 10.218,
+     "end": 10.707
+    },
+    {
+     "w": "in",
+     "k": "in",
+     "start": 10.707,
+     "end": 10.952
+    },
+    {
+     "w": "the",
+     "k": "the",
+     "start": 10.952,
+     "end": 11.278
+    },
+    {
+     "w": "Milky",
+     "k": "milky",
+     "start": 11.278,
+     "end": 11.767
+    },
+    {
+     "w": "Way.",
+     "k": "way",
+     "start": 11.767,
+     "end": 12.093
+    }
+   ],
+   "vis": {
+    "type": "number",
+    "title": "Distance from Earth",
+    "items": [
+     {
+      "value": "2,500",
+      "label": "light-years away",
+      "at": "2,500"
+     }
+    ],
+    "bg": "clip-3.mp4",
+    "credit": "FILE FOOTAGE: NASA's Scientific Visualization Studio - eMITS/Adriana Manri, 22 A, Public domain"
+   }
+  },
+  {
+   "id": "02-photo",
+   "start": 12.313,
+   "voStart": 12.413,
+   "dur": 6.142,
+   "text": "NASA used a false colour technique to reveal the tree shaped gas and dust, according to the BBC.",
+   "src": "BBC",
+   "file": "stories/2026-12-24/2309-short/vo/scene-2.wav",
+   "sentences": [
+    {
+     "text": "NASA used a false colour technique to reveal the tree shaped gas and dust, according to the BBC.",
+     "start": 12.413,
+     "end": 18.235
+    }
+   ],
+   "words": [
+    {
+     "w": "NASA",
+     "k": "nasa",
+     "start": 12.413,
+     "end": 12.716
+    },
+    {
+     "w": "used",
+     "k": "used",
+     "start": 12.716,
+     "end": 13.019
+    },
+    {
+     "w": "a",
+     "k": "a",
+     "start": 13.019,
+     "end": 13.141
+    },
+    {
+     "w": "false",
+     "k": "false",
+     "start": 13.141,
+     "end": 13.505
+    },
+    {
+     "w": "colour",
+     "k": "colour",
+     "start": 13.505,
+     "end": 13.929
+    },
+    {
+     "w": "technique",
+     "k": "technique",
+     "start": 13.929,
+     "end": 14.536
+    },
+    {
+     "w": "to",
+     "k": "to",
+     "start": 14.536,
+     "end": 14.718
+    },
+    {
+     "w": "reveal",
+     "k": "reveal",
+     "start": 14.718,
+     "end": 15.142
+    },
+    {
+     "w": "the",
+     "k": "the",
+     "start": 15.142,
+     "end": 15.385
+    },
+    {
+     "w": "tree",
+     "k": "tree",
+     "start": 15.385,
+     "end": 15.688
+    },
+    {
+     "w": "shaped",
+     "k": "shaped",
+     "start": 15.688,
+     "end": 16.112
+    },
+    {
+     "w": "gas",
+     "k": "gas",
+     "start": 16.112,
+     "end": 16.355
+    },
+    {
+     "w": "and",
+     "k": "and",
+     "start": 16.355,
+     "end": 16.598
+    },
+    {
+     "w": "dust,",
+     "k": "dust",
+     "start": 16.598,
+     "end": 16.961
+    },
+    {
+     "w": "according",
+     "k": "according",
+     "start": 16.961,
+     "end": 17.568
+    },
+    {
+     "w": "to",
+     "k": "to",
+     "start": 17.568,
+     "end": 17.75
+    },
+    {
+     "w": "the",
+     "k": "the",
+     "start": 17.75,
+     "end": 17.992
+    },
+    {
+     "w": "BBC.",
+     "k": "bbc",
+     "start": 17.992,
+     "end": 18.235
+    }
+   ],
+   "vis": {
+    "type": "photo",
+    "photo": "clip-0.mp4",
+    "caption": "False colour technique used",
+    "at": "technique",
+    "see": "NGC 2264 Christmas Tree Cluster",
+    "credit": "FILE FOOTAGE: ESO, 2025, CC BY 4.0"
+   }
+  },
+  {
+   "id": "03-photo",
+   "start": 18.455,
+   "voStart": 18.555,
+   "dur": 7.937,
+   "text": "The image combines observations from the Chandra Observatory and the National Science Foundation's WIYN telescope.",
+   "src": "KCRA Channel 3",
+   "file": "stories/2026-12-24/2309-short/vo/scene-3.wav",
+   "sentences": [
+    {
+     "text": "The image combines observations from the Chandra Observatory and the National Science Foundation's WIYN telescope.",
+     "start": 18.555,
+     "end": 26.172
+    }
+   ],
+   "words": [
+    {
+     "w": "The",
+     "k": "the",
+     "start": 18.555,
+     "end": 18.822
+    },
+    {
+     "w": "image",
+     "k": "image",
+     "start": 18.822,
+     "end": 19.223
+    },
+    {
+     "w": "combines",
+     "k": "combines",
+     "start": 19.223,
+     "end": 19.825
+    },
+    {
+     "w": "observations",
+     "k": "observations",
+     "start": 19.825,
+     "end": 20.693
+    },
+    {
+     "w": "from",
+     "k": "from",
+     "start": 20.693,
+     "end": 21.027
+    },
+    {
+     "w": "the",
+     "k": "the",
+     "start": 21.027,
+     "end": 21.294
+    },
+    {
+     "w": "Chandra",
+     "k": "chandra",
+     "start": 21.294,
+     "end": 21.829
+    },
+    {
+     "w": "Observatory",
+     "k": "observatory",
+     "start": 21.829,
+     "end": 22.631
+    },
+    {
+     "w": "and",
+     "k": "and",
+     "start": 22.631,
+     "end": 22.898
+    },
+    {
+     "w": "the",
+     "k": "the",
+     "start": 22.898,
+     "end": 23.165
+    },
+    {
+     "w": "National",
+     "k": "national",
+     "start": 23.165,
+     "end": 23.767
+    },
+    {
+     "w": "Science",
+     "k": "science",
+     "start": 23.767,
+     "end": 24.301
+    },
+    {
+     "w": "Foundation's",
+     "k": "foundations",
+     "start": 24.301,
+     "end": 25.17
+    },
+    {
+     "w": "WIYN",
+     "k": "wiyn",
+     "start": 25.17,
+     "end": 25.504
+    },
+    {
+     "w": "telescope.",
+     "k": "telescope",
+     "start": 25.504,
+     "end": 26.172
+    }
+   ],
+   "vis": {
+    "type": "photo",
+    "photo": "clip-1.mp4",
+    "caption": "Chandra Observatory view",
+    "at": "Chandra",
+    "see": "Chandra X ray Observatory",
+    "credit": "FILE FOOTAGE: ESO, 2025, CC BY 4.0"
+   }
+  },
+  {
+   "id": "04-headline",
+   "start": 26.392,
+   "voStart": 26.492,
+   "dur": 3.017,
+   "text": "And Christmas Day brings another image of a snow angel.",
+   "src": "BBC",
+   "file": "stories/2026-12-24/2309-short/vo/scene-4.wav",
+   "sentences": [
+    {
+     "text": "And Christmas Day brings another image of a snow angel.",
+     "start": 26.492,
+     "end": 29.189
+    }
+   ],
+   "words": [
+    {
+     "w": "And",
+     "k": "and",
+     "start": 26.492,
+     "end": 26.688
+    },
+    {
+     "w": "Christmas",
+     "k": "christmas",
+     "start": 26.688,
+     "end": 27.179
+    },
+    {
+     "w": "Day",
+     "k": "day",
+     "start": 27.179,
+     "end": 27.375
+    },
+    {
+     "w": "brings",
+     "k": "brings",
+     "start": 27.375,
+     "end": 27.718
+    },
+    {
+     "w": "another",
+     "k": "another",
+     "start": 27.718,
+     "end": 28.11
+    },
+    {
+     "w": "image",
+     "k": "image",
+     "start": 28.11,
+     "end": 28.404
+    },
+    {
+     "w": "of",
+     "k": "of",
+     "start": 28.404,
+     "end": 28.552
+    },
+    {
+     "w": "a",
+     "k": "a",
+     "start": 28.552,
+     "end": 28.65
+    },
+    {
+     "w": "snow",
+     "k": "snow",
+     "start": 28.65,
+     "end": 28.895
+    },
+    {
+     "w": "angel.",
+     "k": "angel",
+     "start": 28.895,
+     "end": 29.189
+    }
+   ],
+   "vis": {
+    "type": "headline",
+    "kicker": "NEXT UP",
+    "big": "Snow Angel | Nebula Image",
+    "sub": "Coming Christmas Day",
+    "subAt": "angel",
+    "photo": "clip-2.mp4",
+    "see": "NGC 2264 Christmas Tree Cluster",
+    "credit": "FILE FOOTAGE: ESO, 2025, CC BY 4.0"
+   }
+  },
+  {
+   "id": "05-outro",
+   "start": 29.409,
+   "voStart": 29.509,
+   "dur": 7.53,
+   "text": "What other holiday shapes are hidden in deep space? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "file": "stories/2026-12-24/2309-short/vo/scene-5.wav",
+   "sentences": [
+    {
+     "text": "What other holiday shapes are hidden in deep space? Tell us in the comments. Follow for news every hour.",
+     "start": 29.509,
+     "end": 35.839
+    }
+   ],
+   "words": [
+    {
+     "w": "What",
+     "k": "what",
+     "start": 29.509,
+     "end": 29.813
+    },
+    {
+     "w": "other",
+     "k": "other",
+     "start": 29.813,
+     "end": 30.179
+    },
+    {
+     "w": "holiday",
+     "k": "holiday",
+     "start": 30.179,
+     "end": 30.665
+    },
+    {
+     "w": "shapes",
+     "k": "shapes",
+     "start": 30.665,
+     "end": 31.092
+    },
+    {
+     "w": "are",
+     "k": "are",
+     "start": 31.092,
+     "end": 31.335
+    },
+    {
+     "w": "hidden",
+     "k": "hidden",
+     "start": 31.335,
+     "end": 31.761
+    },
+    {
+     "w": "in",
+     "k": "in",
+     "start": 31.761,
+     "end": 31.944
+    },
+    {
+     "w": "deep",
+     "k": "deep",
+     "start": 31.944,
+     "end": 32.248
+    },
+    {
+     "w": "space?",
+     "k": "space",
+     "start": 32.248,
+     "end": 32.674
+    },
+    {
+     "w": "Tell",
+     "k": "tell",
+     "start": 32.674,
+     "end": 32.978
+    },
+    {
+     "w": "us",
+     "k": "us",
+     "start": 32.978,
+     "end": 33.161
+    },
+    {
+     "w": "in",
+     "k": "in",
+     "start": 33.161,
+     "end": 33.344
+    },
+    {
+     "w": "the",
+     "k": "the",
+     "start": 33.344,
+     "end": 33.587
+    },
+    {
+     "w": "comments.",
+     "k": "comments",
+     "start": 33.587,
+     "end": 34.196
+    },
+    {
+     "w": "Follow",
+     "k": "follow",
+     "start": 34.196,
+     "end": 34.622
+    },
+    {
+     "w": "for",
+     "k": "for",
+     "start": 34.622,
+     "end": 34.865
+    },
+    {
+     "w": "news",
+     "k": "news",
+     "start": 34.865,
+     "end": 35.169
+    },
+    {
+     "w": "every",
+     "k": "every",
+     "start": 35.169,
+     "end": 35.535
+    },
+    {
+     "w": "hour.",
+     "k": "hour",
+     "start": 35.535,
+     "end": 35.839
+    }
+   ],
+   "vis": {
+    "type": "outro",
+    "q": "What other holiday shapes are hidden in deep space?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "cues": {
+  "boom": {
+   "t": 0,
+   "sfx": "boom"
+  },
+  "01-number.in": {
+   "t": 5.634,
+   "sfx": "whoosh"
+  },
+  "01-number.n0": {
+   "t": 8.343,
+   "sfx": "ticks12"
+  },
+  "01-number.n0end": {
+   "t": 9.343,
+   "sfx": "stamp"
+  },
+  "02-photo.in": {
+   "t": 12.313,
+   "sfx": "whoosh"
+  },
+  "03-photo.in": {
+   "t": 18.455,
+   "sfx": "whoosh"
+  },
+  "04-headline.in": {
+   "t": 26.392,
+   "sfx": "whoosh"
+  },
+  "04-headline.big": {
+   "t": 26.442,
+   "sfx": "thud"
+  },
+  "05-outro.in": {
+   "t": 29.409,
+   "sfx": "whoosh"
+  },
+  "05-outro.q": {
+   "t": 29.509,
+   "sfx": "stamp"
+  },
+  "05-outro.cta": {
+   "t": 29.509,
+   "sfx": "pop"
+  }
+ },
+ "sources": [
+  "BBC: https://www.bbc.co.uk/news/articles/cr200g58l81yo?at_medium=RSS&at_campaign=rss",
+  "KCRA Channel 3: https://www.kcra.com/article/nasa-christmas-tree-star-cluster/74783950"
+ ],
+ "date": "Dec 24, 2026",
+ "region": "space",
+ "tension": "03-photo"
+}

@@ -1,0 +1,311 @@
+{
+ "id": "2309-short",
+ "flavor": "mystery",
+ "format": "short",
+ "style": "collage",
+ "tone": "science",
+ "comp": "studio",
+ "voice": "ms:en-US-SerenaMultilingualNeural",
+ "date": "Dec 24, 2026",
+ "region": "space",
+ "title": "NASA Releases Festive Christmas Tree Star Cluster Image #shorts",
+ "story": "APOD: 2026 December 24 - A Christmas Tree Star Cluster in X-Rays",
+ "sources": [
+  "BBC: https://www.bbc.co.uk/news/articles/cr200g58l81yo?at_medium=RSS&at_campaign=rss",
+  "KCRA Channel 3: https://www.kcra.com/article/nasa-christmas-tree-star-cluster/74783950"
+ ],
+ "image_queries": [
+  "NGC 2264 Christmas Tree Cluster",
+  "Chandra X ray Observatory"
+ ],
+ "footage_queries": [
+  "NGC 2264 star cluster",
+  "Chandra X ray Observatory space",
+  "NASA space telescope",
+  "milky way galaxy stars",
+  "space nebula gas",
+  "stellar nursery space",
+  "NASA astronomy image",
+  "X ray space telescope",
+  "astronomy observations",
+  "space telescope launch"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "NASA just released a festive image of a star cluster shaped like a Christmas tree.",
+   "src": "BBC",
+   "vis": {
+    "type": "headline",
+    "kicker": "SPACE DISCOVERY",
+    "big": "Christmas Tree | Star Cluster",
+    "sub": "NASA releases festive image",
+    "subAt": "festive",
+    "photo": "img-0.jpg",
+    "see": "NGC 2264 Christmas Tree Cluster",
+    "credit": "File photo: ESO, CC BY 4.0"
+   }
+  },
+  {
+   "id": "01-number",
+   "text": "The cosmic formation sits about 2,500 light years from Earth in the Milky Way.",
+   "src": "KCRA Channel 3",
+   "vis": {
+    "type": "number",
+    "title": "Distance from Earth",
+    "items": [
+     {
+      "value": "2,500",
+      "label": "light-years away",
+      "at": "2,500"
+     }
+    ],
+    "bg": "clip-3.mp4",
+    "credit": "FILE FOOTAGE: NASA's Scientific Visualization Studio - eMITS/Adriana Manri, 22 A, Public domain"
+   }
+  },
+  {
+   "id": "02-photo",
+   "text": "NASA used a false colour technique to reveal the tree shaped gas and dust, according to the BBC.",
+   "src": "BBC",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-0.mp4",
+    "caption": "False colour technique used",
+    "at": "technique",
+    "see": "NGC 2264 Christmas Tree Cluster",
+    "credit": "FILE FOOTAGE: ESO, 2025, CC BY 4.0"
+   }
+  },
+  {
+   "id": "03-photo",
+   "text": "The image combines observations from the Chandra Observatory and the National Science Foundation's WIYN telescope.",
+   "src": "KCRA Channel 3",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-1.mp4",
+    "caption": "Chandra Observatory view",
+    "at": "Chandra",
+    "see": "Chandra X ray Observatory",
+    "credit": "FILE FOOTAGE: ESO, 2025, CC BY 4.0"
+   }
+  },
+  {
+   "id": "04-headline",
+   "text": "And Christmas Day brings another image of a snow angel.",
+   "src": "BBC",
+   "vis": {
+    "type": "headline",
+    "kicker": "NEXT UP",
+    "big": "Snow Angel | Nebula Image",
+    "sub": "Coming Christmas Day",
+    "subAt": "angel",
+    "photo": "clip-2.mp4",
+    "see": "NGC 2264 Christmas Tree Cluster",
+    "credit": "FILE FOOTAGE: ESO, 2025, CC BY 4.0"
+   }
+  },
+  {
+   "id": "05-outro",
+   "text": "What other holiday shapes are hidden in deep space? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "What other holiday shapes are hidden in deep space?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: ESO, CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:NGC_2264_and_the_Christmas_Tree_cluster*_(eso0848a).jpg",
+   "title": "NGC 2264 and the Christmas Tree cluster* (eso0848a).jpg",
+   "q": "NGC 2264 Christmas Tree Cluster"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: Eric A Smith, CC BY-SA 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:NGC_2264_Christmas_Tree_Cluster_in_Ha_Oiii_Sii_-_Red_Green_Blue_(Eric_Smith).jpg",
+   "title": "NGC 2264 Christmas Tree Cluster in Ha Oiii Sii - Red Green Blue (Eric Smith).jpg",
+   "q": "NGC 2264 Christmas Tree Cluster"
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: X-ray: NASA/CXC/Rutgers/J.Hughes; Optical: NASA/STScI, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:NASA-SNR0519690-ChandraXRayObservatory-20150122.jpg",
+   "title": "NASA-SNR0519690-ChandraXRayObservatory-20150122.jpg",
+   "q": "Chandra X ray Observatory"
+  },
+  {
+   "file": "img-3.jpg",
+   "credit": "File photo: Luka.psk, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Cone_Nebula_and_Christmas_Tree_Cluster.jpg",
+   "title": "Cone Nebula and Christmas Tree Cluster.jpg",
+   "q": "NGC 2264 Christmas Tree Cluster"
+  },
+  {
+   "file": "img-4.jpg",
+   "credit": "File photo: Minnastronomer, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Christmas_Tree_Cluster_October_6_2026.png",
+   "title": "Christmas Tree Cluster October 6 2026.png",
+   "q": "NGC 2264 Christmas Tree Cluster"
+  },
+  {
+   "file": "img-5.jpg",
+   "credit": "File photo: NASA/CXC &amp; J.Vaughan, CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Chandra_X-Ray_Observatory_(noirlab2427c).jpg",
+   "title": "Chandra X-Ray Observatory (noirlab2427c).jpg",
+   "q": "Chandra X ray Observatory"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: ESO, 2025, CC BY 4.0",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Look_into_the_stunning_RCW_38_star_cluster.webm",
+   "title": "Look into the stunning RCW 38 star cluster.webm",
+   "q": "NGC 2264 star cluster",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: ESO, 2025, CC BY 4.0",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Look_into_the_stunning_RCW_38_star_cluster.webm",
+   "title": "Look into the stunning RCW 38 star cluster.webm",
+   "q": "NGC 2264 star cluster",
+   "seg": 1
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "FILE FOOTAGE: ESO, 2025, CC BY 4.0",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Look_into_the_stunning_RCW_38_star_cluster.webm",
+   "title": "Look into the stunning RCW 38 star cluster.webm",
+   "q": "NGC 2264 star cluster",
+   "seg": 2
+  },
+  {
+   "file": "clip-3.mp4",
+   "credit": "FILE FOOTAGE: NASA's Scientific Visualization Studio - eMITS/Adriana Manri, 22 A, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:The_Heliosphere_Within_The_Milky_Way_Galaxy_(SVS20406_-_MilkyWayZoom_30fps_proRes_wStars).webm",
+   "title": "The Heliosphere Within The Milky Way Galaxy (SVS20406 - MilkyWayZoom 30fps proRes wStars).webm",
+   "q": "milky way galaxy stars",
+   "seg": 0
+  },
+  {
+   "file": "clip-4.mp4",
+   "credit": "FILE FOOTAGE: X-ray: NASA/CXC/PSU/L.Townsley et al.; Infrared: NASA/JPL/PS, 10 N, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Tarantula_Nebula-_30_Doradus_and_The_Growing_Tarantula_Within_(2011-30dor_-_spacescoop_30dor_lg_web).webm",
+   "title": "Tarantula Nebula- 30 Doradus and The Growing Tarantula Within (2011-30dor - spacescoop 30dor lg web).webm",
+   "q": "space nebula gas",
+   "seg": 0
+  },
+  {
+   "file": "clip-5.mp4",
+   "credit": "FILE FOOTAGE: X-ray: NASA/CXC/PSU/L.Townsley et al.; Infrared: NASA/JPL/PS, 10 N, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Tarantula_Nebula-_30_Doradus_and_The_Growing_Tarantula_Within_(2011-30dor_-_spacescoop_30dor_lg_web).webm",
+   "title": "Tarantula Nebula- 30 Doradus and The Growing Tarantula Within (2011-30dor - spacescoop 30dor lg web).webm",
+   "q": "space nebula gas",
+   "seg": 1
+  },
+  {
+   "file": "clip-6.mp4",
+   "credit": "FILE FOOTAGE: X-ray: NASA/CXC/PSU/L.Townsley et al.; Infrared: NASA/JPL/PS, 10 N, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Tarantula_Nebula-_30_Doradus_and_The_Growing_Tarantula_Within_(2011-30dor_-_spacescoop_30dor_lg_web).webm",
+   "title": "Tarantula Nebula- 30 Doradus and The Growing Tarantula Within (2011-30dor - spacescoop 30dor lg web).webm",
+   "q": "space nebula gas",
+   "seg": 2
+  },
+  {
+   "file": "clip-7.mp4",
+   "credit": "FILE FOOTAGE: Andrea Luck, Take, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Video_-_Nebula_N159_-_Stellar_Nursery_-_NASA-ESA_JWST_Space_Telescope_(54947090450).webm",
+   "title": "Video - Nebula N159 - Stellar Nursery - NASA-ESA JWST Space Telescope (54947090450).webm",
+   "q": "stellar nursery space",
+   "seg": 0
+  },
+  {
+   "file": "clip-8.mp4",
+   "credit": "FILE FOOTAGE: NASA Langley Research Center, 2026, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:B777_With_Livery_Video_Added_to_images_NASA_gov_(V0002215).webm",
+   "title": "B777 With Livery Video Added to images NASA gov (V0002215).webm",
+   "q": "NASA astronomy image",
+   "seg": 0
+  },
+  {
+   "file": "clip-9.mp4",
+   "credit": "FILE FOOTAGE: NASA Langley Research Center, 2026, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:B777_With_Livery_Video_Added_to_images_NASA_gov_(V0002215).webm",
+   "title": "B777 With Livery Video Added to images NASA gov (V0002215).webm",
+   "q": "NASA astronomy image",
+   "seg": 1
+  },
+  {
+   "file": "clip-10.mp4",
+   "credit": "FILE FOOTAGE: NASA Langley Research Center, 2026, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:B777_With_Livery_Video_Added_to_images_NASA_gov_(V0002215).webm",
+   "title": "B777 With Livery Video Added to images NASA gov (V0002215).webm",
+   "q": "NASA astronomy image",
+   "seg": 2
+  },
+  {
+   "file": "clip-11.mp4",
+   "credit": "FILE FOOTAGE: VIDEO: NASA, ESA, CSA, Danielle Kirshenblat (STScI), 2022, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:James_Webb_Space_Telescope_Launch_Highlights.webm",
+   "title": "James Webb Space Telescope Launch Highlights.webm",
+   "q": "space telescope launch",
+   "seg": 0
+  },
+  {
+   "file": "clip-12.mp4",
+   "credit": "FILE FOOTAGE: VIDEO: NASA, ESA, CSA, Danielle Kirshenblat (STScI), 2022, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:James_Webb_Space_Telescope_Launch_Highlights.webm",
+   "title": "James Webb Space Telescope Launch Highlights.webm",
+   "q": "space telescope launch",
+   "seg": 1
+  },
+  {
+   "file": "clip-13.mp4",
+   "credit": "FILE FOOTAGE: VIDEO: NASA, ESA, CSA, Danielle Kirshenblat (STScI), 2022, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:James_Webb_Space_Telescope_Launch_Highlights.webm",
+   "title": "James Webb Space Telescope Launch Highlights.webm",
+   "q": "space telescope launch",
+   "seg": 2
+  }
+ ],
+ "ms_voice": "en-US-Serena:DragonHDLatestNeural",
+ "ms_fallback": "en-US-SerenaMultilingualNeural",
+ "ms_rate": "+0%",
+ "ms_pitch": "+0Hz",
+ "ms_volume": "+0%",
+ "ms_punch": "soft"
+}
