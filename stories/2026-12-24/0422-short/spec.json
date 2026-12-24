@@ -1,0 +1,155 @@
+{
+ "id": "0422-short",
+ "flavor": "news",
+ "format": "short",
+ "style": "journalism",
+ "tone": "tragedy",
+ "comp": "studio",
+ "voice": "ms:en-US-BrianNeural",
+ "date": "Dec 24, 2026",
+ "region": "Serbia",
+ "title": "Explosions At Serbian Explosives Plant Kill 20 #shorts",
+ "story": "Russian sabotage suspected to be behind deadly blasts at Serbian explosives plant, AP sources say",
+ "sources": [
+  "The Independent: https://www.independent.co.uk/news/world/americas/europe-ukraine-moscow-gru-maria-zakharova-b3107885.html",
+  "The Yeshiva World: https://www.theyeshivaworld.com/news/general/2640673/deadly-sabotage-western-officials-suspect-russia-behind-drone-attack-on-serbian-explosives-plant.html",
+  "Fox News: https://www.foxnews.com/world/deadly-blast-serbian-explosives-factory-raises-fears-russian-sabotage",
+  "sofx.com: https://www.sofx.com/russian-drones-behind-deadly-explosion-at-serbian-defense-plant-western-intelligence/",
+  "hromadske: https://hromadske.ua/en/world/276405-russian-intelligence-suspected-of-deadly-attack-on-serbian-arms-factory-nyt"
+ ],
+ "image_queries": [
+  "Baric Serbia",
+  "Prva Iskra factory"
+ ],
+ "footage_queries": [
+  "Baric Serbia town",
+  "Belgrade Serbia street",
+  "Serbian flag",
+  "EU flag Brussels",
+  "U.S. Capitol building",
+  "Moscow Kremlin",
+  "factory ruins",
+  "fire smoke",
+  "emergency responders",
+  "ambulance vehicle"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "Deadly blasts hit a Serbian explosives plant on December 12, 2026.",
+   "src": "The Independent",
+   "vis": {
+    "type": "headline",
+    "kicker": "DEADLY BLASTS",
+    "big": "Explosions Hit | Serbian Plant",
+    "sub": "Massive fireballs engulf facility",
+    "subAt": "December",
+    "photo": "img-0.jpg",
+    "see": "Baric Serbia",
+    "credit": "File photo: Bjoertvedt, CC BY 4.0"
+   }
+  },
+  {
+   "id": "01-number",
+   "text": "Reports say the explosions killed 20 people and injured over 1,700.",
+   "src": "The Independent",
+   "vis": {
+    "type": "number",
+    "title": "Casualties",
+    "items": [
+     {
+      "value": "20",
+      "label": "deaths reported",
+      "at": "killed"
+     },
+     {
+      "value": "1,700",
+      "label": "people injured",
+      "at": "over"
+     }
+    ]
+   }
+  },
+  {
+   "id": "02-photo",
+   "text": "U.S. and allied intelligence suspect Russian sabotage directed by the GRU using drones.",
+   "src": "The Independent",
+   "vis": {
+    "type": "photo",
+    "photo": "img-0.jpg",
+    "caption": "Intelligence points to sabotage",
+    "at": "intelligence",
+    "see": "U.S. Capitol building",
+    "credit": "File photo: Bjoertvedt, CC BY 4.0"
+   }
+  },
+  {
+   "id": "03-quote",
+   "text": "Russian Economy Minister Maxim Reshetnikov called the allegations an information attack on relations.",
+   "src": "The Independent",
+   "vis": {
+    "type": "quote",
+    "quote": "We know that an information attack is being conducted against relations between Russia and Serbia",
+    "who": "Maxim Reshetnikov, Economy Minister",
+    "at": "Reshetnikov"
+   }
+  },
+  {
+   "id": "04-list",
+   "text": "Serbia organized crime prosecutors lead the investigation with European experts present.",
+   "src": "The Independent",
+   "vis": {
+    "type": "list",
+    "title": "Investigation",
+    "items": [
+     {
+      "label": "Prosecutors lead site",
+      "at": "lead"
+     },
+     {
+      "label": "European experts invited",
+      "at": "present"
+     }
+    ]
+   }
+  },
+  {
+   "text": "The Independent reported that Serbian arms exports reaching Ukraine through third parties reached eight hundred million dollars.",
+   "src": "The Independent",
+   "vis": {
+    "type": "photo",
+    "photo": "img-0.jpg",
+    "caption": "Arms Exports Value",
+    "see": "Serbian arms exports",
+    "credit": "File photo: Bjoertvedt, CC BY 4.0"
+   },
+   "id": "05-photo"
+  },
+  {
+   "id": "06-outro",
+   "text": "What changes for European security now that supply chains are hit? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "What changes for European security now?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Bjoertvedt, CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Explosives_factory_Prva_Iskra_in_Bari%C4%8D_2015.jpg",
+   "title": "Explosives factory Prva Iskra in Barič 2015.jpg",
+   "q": "Prva Iskra factory"
+  }
+ ],
+ "clips": [],
+ "ms_voice": "en-US-Brian:DragonHDLatestNeural",
+ "ms_fallback": "en-US-BrianNeural",
+ "ms_rate": "+0%",
+ "ms_pitch": "+0Hz",
+ "ms_volume": "+0%",
+ "ms_punch": "soft"
+}

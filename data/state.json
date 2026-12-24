@@ -1,13 +1,6 @@
 {
  "covered": [
   {
-   "title": "Britain's prime minister proposes abolishing the unelected House of Lords",
-   "topic": "",
-   "kind": "long",
-   "flavor": "news",
-   "at": "2026-12-18T15:35:35.591Z"
-  },
-  {
    "title": "Secretary-General António Guterres bids farewell to the U.N. 'deeply troubled'",
    "topic": "",
    "kind": "short",
@@ -1399,21 +1392,19 @@
    "kind": "short",
    "flavor": "care",
    "at": "2026-12-24T04:19:09.627Z"
+  },
+  {
+   "title": "Russian sabotage suspected to be behind deadly blasts at Serbian explosives plant, AP sources say",
+   "topic": "",
+   "kind": "short",
+   "flavor": "news",
+   "at": "2026-12-24T04:30:19.669Z"
   }
  ],
- "styleIdx": 4,
- "lastStyle": "sketch",
- "voice": "serena",
+ "styleIdx": 0,
+ "lastStyle": "journalism",
+ "voice": "brian",
  "log": [
-  {
-   "at": "2026-12-15T00:11:36.339Z",
-   "kind": "short",
-   "dir": "stories/2026-12-15/0007-short",
-   "style": "journalism",
-   "voice": "brian",
-   "youtube": "https://youtube.com/shorts/uwQnYHsfK3o",
-   "upload_error": null
-  },
   {
    "at": "2026-12-15T03:22:59.631Z",
    "kind": "long",
@@ -4375,6 +4366,16 @@
    "dir": "stories/2026-12-24/0408-short",
    "style": "sketch",
    "voice": "serena",
+   "youtube": null,
+   "upload_error": "' + (tok.error || 'no token'));\n                             ^\n\nError: YouTube auth failed: invalid_grant\n    at file:///home/runner/work/news-happening-now/news-happening-now/tools/upload.mjs:14:30\n    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)\n\nNode.js v24.24.0\n"
+  },
+  {
+   "at": "2026-12-24T04:30:19.669Z",
+   "kind": "short",
+   "flavor": "news",
+   "dir": "stories/2026-12-24/0422-short",
+   "style": "journalism",
+   "voice": "brian",
    "youtube": null,
    "upload_error": "' + (tok.error || 'no token'));\n                             ^\n\nError: YouTube auth failed: invalid_grant\n    at file:///home/runner/work/news-happening-now/news-happening-now/tools/upload.mjs:14:30\n    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)\n\nNode.js v24.24.0\n"
   }
