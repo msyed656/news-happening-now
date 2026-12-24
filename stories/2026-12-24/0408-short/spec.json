@@ -1,0 +1,190 @@
+{
+ "id": "0408-short",
+ "flavor": "care",
+ "format": "short",
+ "style": "sketch",
+ "tone": "history",
+ "comp": "studio",
+ "voice": "ms:en-US-SerenaMultilingualNeural",
+ "date": "Dec 24, 2026",
+ "region": "United Nations",
+ "title": "Catherine Pollard Appointed First Ever Female UN Caretaker Head #shorts",
+ "story": "UN General Assembly appoints Catherine Pollard as Caretaker Secretary-General",
+ "sources": [
+  "UN News: https://news.un.org/feed/view/en/story/2026/12/1169065",
+  "People's Daily Online: https://en.people.cn/n3/2026/1224/c90000-20532418.html",
+  "Euronews: https://www.euronews.com/2026/12/23/un-appoints-catherine-pollard-as-interim-secretary-general",
+  "France 24: https://www.france24.com/en/americas/20261223-un-gives-final-approval-to-catherine-pollard-as-caretaker-secretary-general",
+  "Jamaica Gleaner: https://jamaica-gleaner.com/article/world-news/20261223/un-approves-guyanas-catherine-pollard-caretaker-secretary-general-after"
+ ],
+ "image_queries": [
+  "UN General Assembly Hall",
+  "Catherine Pollard"
+ ],
+ "footage_queries": [
+  "UN Headquarters New York",
+  "UN General Assembly Hall",
+  "António Guterres",
+  "UN Security Council chamber",
+  "United Nations flag"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "For the first time in eighty-one years, a woman will lead the United Nations.",
+   "src": "UN News",
+   "vis": {
+    "type": "headline",
+    "kicker": "HISTORIC FIRST",
+    "big": "FIRST WOMAN | TO LEAD UN",
+    "sub": "Catherine Pollard steps in",
+    "subAt": "woman",
+    "photo": "img-3.jpg",
+    "see": "United Nations Headquarters",
+    "credit": "File photo: Credits to Mourad Ben Abdallah / Wikimedia Commons, CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "01-photo",
+   "text": "The General Assembly appointed Catherine Pollard as caretaker Secretary-General for two months starting January first.",
+   "src": "UN News",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-0.mp4",
+    "caption": "Caretaker Secretary-General",
+    "at": "Pollard",
+    "see": "Catherine Pollard",
+    "credit": "FILE FOOTAGE: U.S. Department of State, 2019, Public domain (US government, DVIDS)"
+   }
+  },
+  {
+   "id": "02-number",
+   "text": "The Security Council failed to agree on a permanent successor after eleven unsuccessful votes, according to UN News.",
+   "src": "UN News",
+   "vis": {
+    "type": "number",
+    "title": "Failed Votes",
+    "items": [
+     {
+      "value": "11",
+      "label": "unsuccessful votes",
+      "at": "eleven"
+     }
+    ],
+    "bg": "clip-0.mp4",
+    "credit": "FILE FOOTAGE: U.S. Department of State, 2019, Public domain (US government, DVIDS)"
+   }
+  },
+  {
+   "id": "03-quote",
+   "text": "Outgoing chief António Guterres says the highest glass ceiling in global diplomacy had been shattered.",
+   "src": "UN News",
+   "vis": {
+    "type": "quote",
+    "quote": "highest glass ceiling in global diplomacy had been shattered",
+    "who": "António Guterres, Outgoing UN Chief",
+    "at": "shattered"
+   },
+   "say": "Outgoing chief António Goo-terr-ess says the highest glass ceiling in global diplomacy had been shattered."
+  },
+  {
+   "id": "04-photo",
+   "text": "Pollard says her overriding commitment will be to ensure consistency, stability, and service.",
+   "src": "UN News",
+   "vis": {
+    "type": "photo",
+    "photo": "img-1.jpg",
+    "caption": "Three core commitments",
+    "at": "consistency",
+    "see": "UN General Assembly Hall",
+    "credit": "File photo: Ron Cogswell from Arlington, Virginia, USA, CC BY 2.0"
+   }
+  },
+  {
+   "id": "05-headline",
+   "text": "Assembly President Khalilur Rahman called the temporary setup an exceptional response to exceptional circumstances.",
+   "src": "UN News",
+   "vis": {
+    "type": "headline",
+    "kicker": "INTERIM SETUP",
+    "big": "EXCEPTIONAL | CIRCUMSTANCES",
+    "sub": "Purely interim arrangement",
+    "subAt": "exceptional",
+    "photo": "img-2.jpg",
+    "see": "Khalilur Rahman",
+    "credit": "File photo: bastobota, CC BY 3.0"
+   },
+   "say": "Assembly President Kuh-lee-loor Rah-mahn called the temporary setup an exceptional response to exceptional circumstances."
+  },
+  {
+   "id": "06-outro",
+   "text": "What does this deadlock mean for future UN leadership choices? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "What does this deadlock mean for future UN leadership?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Press Information Department, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:2023-06-25_UN_Under-Secretaries_General_Jean-Pierre_Lacroix_and_Catherine_Pollard_meet_Prime_Minister_Sheikh_Hasina_Ganabhaban_(PID-0015209).jpg",
+   "title": "2023-06-25 UN Under-Secretaries General Jean-Pierre Lacroix and Catherine Pollard meet Prime Minister Sheikh Hasina Ganabhaban (PID-0015209).jpg",
+   "q": "Catherine Pollard"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: Ron Cogswell from Arlington, Virginia, USA, CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:U.N._General_Assembly_Hall_New_York_(NY)_April_2016_(27131089892).jpg",
+   "title": "U.N. General Assembly Hall New York (NY) April 2016 (27131089892).jpg",
+   "q": "UN General Assembly Hall"
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: bastobota, CC BY 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Khalilur_Rahman_(economist),_April_2025.png",
+   "title": "Khalilur Rahman (economist), April 2025.png",
+   "q": "Khalilur Rahman"
+  },
+  {
+   "file": "img-3.jpg",
+   "credit": "File photo: Credits to Mourad Ben Abdallah / Wikimedia Commons, CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Assembly_Hall_Concert_General_View.JPG",
+   "title": "Assembly Hall Concert General View.JPG",
+   "q": "UN General Assembly Hall"
+  },
+  {
+   "file": "img-4.jpg",
+   "credit": "File photo: Press Information Department, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:2023-06-25_UN_Under-Secretary-General_Jean-Pierre_Lacroix_and_Under-Secretary-General_Catherine_Pollard_meet_with_State_Minister_Md._Shahriar_Alam_State_Guest_House_Padma_Dhaka_(PID-0015179).jpg",
+   "title": "2023-06-25 UN Under-Secretary-General Jean-Pierre Lacroix and Under-Secretary-General Catherine Pollard meet with State Minister Md. Shahriar Alam State Guest House Padma Dhaka (PID-0015179).jpg",
+   "q": "Catherine Pollard"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: U.S. Department of State, 2019, Public domain (US government, DVIDS)",
+   "old": true,
+   "rel": true,
+   "page": "https://www.dvidshub.net/video/665171/secretary-pompeo-camera-spray-with-secretary-general",
+   "title": "Secretary Pompeo Camera Spray with Secretary-General",
+   "q": "António Guterres",
+   "seg": 0
+  }
+ ],
+ "ipa": {
+  "Goo-terr-ess": "ɡuːˈtɛɹɛs",
+  "Kuh-lee-loor": "kəˈliːlʊɹ",
+  "Rah-mahn": "ɹɑːˈmɑːn"
+ },
+ "ms_voice": "en-US-Serena:DragonHDLatestNeural",
+ "ms_fallback": "en-US-SerenaMultilingualNeural",
+ "ms_rate": "+0%",
+ "ms_pitch": "+0Hz",
+ "ms_volume": "+0%",
+ "ms_punch": "soft"
+}

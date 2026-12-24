@@ -1,13 +1,6 @@
 {
  "covered": [
   {
-   "title": "Luigi Mangione sentencing live updates: Feds seek life for UnitedHealthcare CEO killing",
-   "topic": "luigi mangione case",
-   "kind": "short",
-   "flavor": "care",
-   "at": "2026-12-18T14:43:10.495Z"
-  },
-  {
    "title": "Britain's prime minister proposes abolishing the unelected House of Lords",
    "topic": "",
    "kind": "long",
@@ -1399,21 +1392,19 @@
    "kind": "long",
    "flavor": "news",
    "at": "2026-12-24T03:58:20.433Z"
+  },
+  {
+   "title": "UN General Assembly appoints Catherine Pollard as Caretaker Secretary-General",
+   "topic": "",
+   "kind": "short",
+   "flavor": "care",
+   "at": "2026-12-24T04:19:09.627Z"
   }
  ],
- "styleIdx": 0,
- "lastStyle": "journalism",
- "voice": "brian",
+ "styleIdx": 4,
+ "lastStyle": "sketch",
+ "voice": "serena",
  "log": [
-  {
-   "at": "2026-12-14T23:41:54.432Z",
-   "kind": "long",
-   "dir": "stories/2026-12-14/2243-long",
-   "style": "editorial",
-   "voice": "female",
-   "youtube": "https://youtube.com/shorts/-6EABCDheVo",
-   "upload_error": null
-  },
   {
    "at": "2026-12-15T00:11:36.339Z",
    "kind": "short",
@@ -4374,6 +4365,16 @@
    "dir": "stories/2026-12-24/0244-long",
    "style": "journalism",
    "voice": "brian",
+   "youtube": null,
+   "upload_error": "' + (tok.error || 'no token'));\n                             ^\n\nError: YouTube auth failed: invalid_grant\n    at file:///home/runner/work/news-happening-now/news-happening-now/tools/upload.mjs:14:30\n    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)\n\nNode.js v24.24.0\n"
+  },
+  {
+   "at": "2026-12-24T04:19:09.627Z",
+   "kind": "short",
+   "flavor": "care",
+   "dir": "stories/2026-12-24/0408-short",
+   "style": "sketch",
+   "voice": "serena",
    "youtube": null,
    "upload_error": "' + (tok.error || 'no token'));\n                             ^\n\nError: YouTube auth failed: invalid_grant\n    at file:///home/runner/work/news-happening-now/news-happening-now/tools/upload.mjs:14:30\n    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)\n\nNode.js v24.24.0\n"
   }
