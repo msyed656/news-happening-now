@@ -1,0 +1,161 @@
+{
+ "id": "0038-short",
+ "flavor": "mystery",
+ "format": "short",
+ "style": "poster",
+ "tone": "serious",
+ "comp": "studio",
+ "voice": "af_heart",
+ "date": "Dec 24, 2026",
+ "region": "New Jersey",
+ "title": "New Jersey Declares State Of Emergency For Holiday Storm #shorts",
+ "story": "New Jersey declares state of emergency ahead of holiday storm - ABC News",
+ "sources": [
+  "WWAYTV3: https://www.wwaytv3.com/new-jersey-declares-state-of-emergency-ahead-of-holiday-storm/",
+  "The Economic Times: https://economictimes.indiatimes.com/news/international/world-news/nj-state-of-emergency-new-jersey-declares-emergency-ahead-of-christmas-storm-heavy-rain-strong-winds-and-flooding-expected/articleshow/136993957.cms",
+  "6abc Action News: https://6abc.com/post/new-jersey-declares-state-emergency-ahead-christmas-eve-storm/20191344/",
+  "NTD News: https://www.ntd.com/new-jersey-governor-declares-state-of-emergency-ahead-of-christmas-eve-storm_1192844.html",
+  "Yahoo: https://www.yahoo.com/news/videos/jersey-governor-declares-state-emergency-184447360.html"
+ ],
+ "image_queries": [
+  "New Jersey highway rain",
+  "New Jersey flood water"
+ ],
+ "footage_queries": [
+  "New Jersey Governor Mikie Sherrill",
+  "New Jersey highway rain",
+  "New Jersey flood water",
+  "New Jersey river flood",
+  "New Jersey storm trees",
+  "New Jersey weather radar",
+  "New Jersey street flood",
+  "New Jersey utility trucks",
+  "New Jersey state capitol",
+  "New Jersey emergency vehicle"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "Governor Mikie Sherrill declared a state of emergency for New Jersey ahead of a powerful holiday storm.",
+   "src": "WWAYTV3, The Economic Times, 6abc Action News, NTD News",
+   "vis": {
+    "type": "headline",
+    "kicker": "EMERGENCY DECLARED",
+    "big": "Storm Threatens | Holidays",
+    "sub": "New Jersey state of emergency",
+    "subAt": "Newark",
+    "photo": "img-0.jpg",
+    "see": "Mikie Sherrill",
+    "credit": "File photo: Joeshmonobody, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "01-number",
+   "text": "The emergency takes effect at 10 p.m. Wednesday and runs through Christmas Eve.",
+   "src": "WWAYTV3, The Economic Times, NTD News",
+   "vis": {
+    "type": "number",
+    "title": "Emergency Timeline",
+    "items": [
+     {
+      "value": "10",
+      "label": "p.m. Wednesday start",
+      "at": "10"
+     }
+    ],
+    "bg": "clip-0.mp4",
+    "credit": "FILE FOOTAGE: 108th Wing, 2013, Public domain (US government, DVIDS)"
+   }
+  },
+  {
+   "id": "02-number",
+   "text": "The National Weather Service placed all 21 counties under flood watches as heavy rain approaches.",
+   "src": "The Economic Times",
+   "vis": {
+    "type": "number",
+    "title": "Counties Under Watch",
+    "items": [
+     {
+      "value": "21",
+      "label": "counties affected",
+      "at": "21"
+     }
+    ],
+    "bg": "clip-1.mp4",
+    "credit": "FILE FOOTAGE: 108th Wing, 2012, Public domain (US government, DVIDS)"
+   }
+  },
+  {
+   "id": "03-number",
+   "text": "The Economic Times and NTD News say 2 to 4 inches of rain and winds up to 50 miles per hour will hit the coast.",
+   "src": "The Economic Times, NTD News",
+   "vis": {
+    "type": "number",
+    "title": "Expected Weather",
+    "items": [
+     {
+      "value": "4",
+      "label": "inches of rain maximum",
+      "at": "4"
+     }
+    ],
+    "bg": "clip-0.mp4",
+    "credit": "FILE FOOTAGE: 108th Wing, 2013, Public domain (US government, DVIDS)"
+   }
+  },
+  {
+   "id": "04-quote",
+   "text": "Officials warn that saturated soil could cause trees to uproot and lead to power outages.",
+   "src": "6abc Action News",
+   "vis": {
+    "type": "quote",
+    "quote": "The real problem comes when the wind starts blowing",
+    "who": "Connor McGivney, arborist",
+    "bg": "clip-1.mp4",
+    "credit": "FILE FOOTAGE: 108th Wing, 2012, Public domain (US government, DVIDS)"
+   }
+  },
+  {
+   "id": "05-outro",
+   "text": "How should travelers handle sudden holiday storm warnings? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How should travelers handle sudden holiday storm warnings?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Joeshmonobody, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Mikie_Sherrill_Headshot.jpg",
+   "title": "Mikie Sherrill Headshot.jpg",
+   "q": "Mikie Sherrill"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: 108th Wing, 2013, Public domain (US government, DVIDS)",
+   "old": true,
+   "rel": true,
+   "page": "https://www.dvidshub.net/video/348706/moonachie-residents-rescued",
+   "title": "Moonachie Residents Rescued",
+   "q": "New Jersey flood water",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: 108th Wing, 2012, Public domain (US government, DVIDS)",
+   "old": true,
+   "rel": true,
+   "page": "https://www.dvidshub.net/video/160013/knock-knock-knock-its-national-guard-search-stranded",
+   "title": "\"Knock, Knock, Knock! It’s the National Guard\" A Search for the Stranded",
+   "q": "New Jersey flood water",
+   "seg": 0
+  }
+ ],
+ "speed": 1.03
+}
