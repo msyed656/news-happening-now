@@ -1,12 +1,6 @@
 {
  "checks": [
   {
-   "at": "2026-12-18T18:43:55.159Z",
-   "ok": true,
-   "problems": [],
-   "actions": []
-  },
-  {
    "at": "2026-12-18T19:16:29.256Z",
    "ok": true,
    "problems": [],
@@ -6640,7 +6634,47 @@
     }
    ],
    "actions": []
+  },
+  {
+   "at": "2026-12-24T07:23:30.622Z",
+   "ok": false,
+   "problems": [
+    {
+     "what": "Hourly Short is late",
+     "detail": "last one uploaded 5.1 h ago: https://youtube.com/shorts/BZA5AwG-Nak"
+    },
+    {
+     "what": "4-hourly long-form is late",
+     "detail": "last one uploaded 10.3 h ago: https://youtube.com/shorts/cmysh5SR18U"
+    },
+    {
+     "what": "Run 51528169053 failed",
+     "detail": "YouTube login no longer works: the refresh token or client secret changed. Re-authorize and update the YT_* secrets.",
+     "fix": "human",
+     "log": "make\tMake the video\t2026-12-24T07:13:56.9573245Z footage failed for \"U.S. Highway 83\": Commons busy (cirrussearch-too-busy-error)\nmake\tMake the video\t2026-12-24T07:15:34.1543451Z footage failed for \"Webb County Texas landscape\": Commons busy (cirrussearch-too-busy-error)\nmake\tMake the video\t2026-12-24T07:21:02.5160776Z if (!tok.access_token) throw new Error('YouTube auth failed: ' + (tok.error || 'no token'));\nmake\tMake the video\t2026-12-24T07:21:02.5162052Z Error: YouTube auth failed: invalid_grant\nmake\tMake the video\t2026-12-24T07:21:02.5702766Z UPLOAD FAILED: \nmake\tMake the video\t2026-12-24T07:21:02.6157129Z ##[error]Process completed with exit code 1."
+    },
+    {
+     "what": "Run 51523592484 failed",
+     "detail": "YouTube login no longer works: the refresh token or client secret changed. Re-authorize and update the YT_* secrets.",
+     "fix": "human",
+     "log": "make\tMake the video\t2026-12-24T06:44:03.0130805Z ERROR: [youtube] LhvTsuJEbIA: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies\nmake\tMake the video\t2026-12-24T06:44:04.2406680Z ERROR: [youtube] qNhZAA7E3Ss: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies\nmake\tMake the video\t2026-12-24T06:48:30.0603130Z if (!tok.access_token) throw new Error('YouTube auth failed: ' + (tok.error || 'no token'));\nmake\tMake the video\t2026-12-24T06:48:30.0604004Z Error: YouTube auth failed: invalid_grant\nmake\tMake the video\t2026-12-24T06:48:30.0944873Z UPLOAD FAILED: \nmake\tMake the video\t2026-12-24T06:48:30.1252846Z ##[error]Process completed with exit code 1."
+    },
+    {
+     "what": "Run 51519210838 failed",
+     "detail": "YouTube login no longer works: the refresh token or client secret changed. Re-authorize and update the YT_* secrets.",
+     "fix": "human",
+     "log": "make\tUNKNOWN STEP\t2026-12-24T06:17:04.5683371Z Error: YouTube auth failed: invalid_grant\nmake\tUNKNOWN STEP\t2026-12-24T06:17:04.6135657Z UPLOAD FAILED: \nmake\tUNKNOWN STEP\t2026-12-24T06:17:04.6562003Z ##[error]Process completed with exit code 1.\nmake\tUNKNOWN STEP\t2026-12-24T06:17:05.8704158Z (node:8572) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.\nmake\tUNKNOWN STEP\t2026-12-24T06:17:08.0947005Z ^[[36;1mgit commit -qm \"story: $(cat .last-story 2>/dev/null || echo failed run)\"^[[0m\nmake\tUNKNOWN STEP\t2026-12-24T06:17:08.0947606Z ^[[36;1m# several runs can finish together: retry, and on a clash keep this run's records (never fails the run)^[[0m"
+    },
+    {
+     "what": "YouTube login check failed",
+     "detail": "invalid_grant: re-authorize the channel and update YT_REFRESH_TOKEN",
+     "fix": "human"
+    }
+   ],
+   "actions": [
+    "restarted the hourly Short chain"
+   ]
   }
  ],
- "status": "Hourly Short is late; 4-hourly long-form is late; Run 51523592484 failed; Run 51519210838 failed; Run 51517029979 failed; YouTube login check failed"
+ "status": "Hourly Short is late; 4-hourly long-form is late; Run 51528169053 failed; Run 51523592484 failed; Run 51519210838 failed; YouTube login check failed"
 }
