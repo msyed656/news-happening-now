@@ -1,0 +1,194 @@
+{
+ "id": "1547-short",
+ "flavor": "mystery",
+ "format": "short",
+ "style": "editorial",
+ "tone": "tragedy",
+ "comp": "studio",
+ "voice": "ms:en-US-SerenaMultilingualNeural",
+ "date": "Dec 24, 2026",
+ "region": "Kyiv",
+ "title": "Ukraine And Europe Push For Two Week Holiday Truce #shorts",
+ "story": "Ukraine war: Kyiv and European allies call for extending two-day truce",
+ "sources": [
+  "DW: https://www.dw.com/en/ukraine-war-kyiv-and-european-allies-call-for-extending-two-day-truce/live-80289926?maca=en-rss-en-all-1573-rdf",
+  "BBC: https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss",
+  "France 24: https://www.france24.com/en/europe/20261224-live-ukrainian-drone-strikes-kill-two-people-in-russia-overnight-say-governors",
+  "Euronews: https://www.euronews.com/2026/12/24/ukraine-and-allies-call-on-russia-to-extend-christmas-truce-into-january"
+ ],
+ "image_queries": [
+  "Kyiv cityscape",
+  "Volodymyr Zelenskyy"
+ ],
+ "footage_queries": [
+  "Kyiv street",
+  "Ukraine war rubble",
+  "Zaporizhzhia frontline",
+  "Dnipro city",
+  "Moscow Kremlin",
+  "White House Washington",
+  "European Commission Brussels",
+  "Donbas battlefield",
+  "Ukraine snow landscape",
+  "Orthodox church Ukraine"
+ ],
+ "scenes": [
+  {
+   "id": "00-number",
+   "text": "Ukraine just received the bodies of 251 presumed soldiers in an exchange with Russia.",
+   "src": "France 24",
+   "vis": {
+    "type": "number",
+    "title": "Soldier Bodies Received",
+    "items": [
+     {
+      "value": "251",
+      "label": "received by Ukraine",
+      "at": "251"
+     }
+    ]
+   }
+  },
+  {
+   "id": "01-headline",
+   "text": "And Europe now wants a US-brokered holiday ceasefire to last two whole weeks.",
+   "src": "DW",
+   "vis": {
+    "type": "headline",
+    "kicker": "TRUCE EXTENSION",
+    "big": "Two-Week Truce Sought | For Holidays",
+    "sub": "Europe pushes for continuous ceasefire",
+    "subAt": "Truce",
+    "photo": "clip-0.mp4",
+    "see": "European Commission",
+    "credit": "FILE FOOTAGE: Unknown authorUnknown author, Take, CC BY 4.0"
+   }
+  },
+  {
+   "id": "02-photo",
+   "text": "The Kremlin says no other decisions have been made yet on extending the pause.",
+   "src": "DW",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-1.mp4",
+    "caption": "Kremlin response on truce",
+    "at": "made",
+    "see": "Moscow Kremlin",
+    "credit": "FILE FOOTAGE: Natochannel, 2023, Public domain (US government, DVIDS)"
+   }
+  },
+  {
+   "id": "03-photo",
+   "text": "President Trump expects both sides to fully honor their commitments over the holiday.",
+   "src": "DW",
+   "vis": {
+    "type": "photo",
+    "photo": "img-1.jpg",
+    "caption": "US-brokered holiday ceasefire",
+    "at": "commitments",
+    "see": "Donald Trump",
+    "credit": "File photo: The White House, Public domain"
+   }
+  },
+  {
+   "id": "04-versus",
+   "text": "Both sides reported that the truce was holding while accusing each other of hundreds of violations.",
+   "src": "DW",
+   "vis": {
+    "type": "versus",
+    "left": {
+     "label": "Russia",
+     "value": "346 violations accused",
+     "at": "violations"
+    },
+    "right": {
+     "label": "Ukraine",
+     "value": "Truce holding mostly",
+     "at": "holding"
+    },
+    "bg": "clip-1.mp4",
+    "credit": "FILE FOOTAGE: Natochannel, 2023, Public domain (US government, DVIDS)"
+   }
+  },
+  {
+   "text": "According to France 24, Ukraine received the bodies of 251 presumed soldiers while Russia received 22 bodies in a war dead exchange.",
+   "src": "France 24",
+   "vis": {
+    "type": "photo",
+    "photo": "img-2.jpg",
+    "caption": "Soldier Body Exchange",
+    "see": "soldiers and bodies",
+    "credit": "File photo: Civil War Glass Negatives, Public domain"
+   },
+   "id": "05-photo"
+  },
+  {
+   "id": "06-outro",
+   "text": "Will Russia agree to a longer truce? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "Will Russia agree to a longer truce?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Godot13, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Moscow_Kremlin_at_night_(2001)_02.jpg",
+   "title": "Moscow Kremlin at night (2001) 02.jpg",
+   "q": "Moscow Kremlin"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: The White House, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Donald_Trump_swearing_in_ceremony.jpg",
+   "title": "Donald Trump swearing in ceremony.jpg",
+   "q": "Donald Trump"
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: Civil War Glass Negatives, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Battlefield_of_Gettysburg._Bodies_of_dead_Federal_soldiers_on_the_field_of_the_first_day%27s_battle_LCCN2012648001.jpg",
+   "title": "Battlefield of Gettysburg. Bodies of dead Federal soldiers on the field of the first day's battle LCCN2012648001.jpg",
+   "q": "soldiers and bodies"
+  },
+  {
+   "file": "img-3.jpg",
+   "credit": "File photo: President of Ukraine Volodymyr Zelenskyy Official website, CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Volodymyr_Zelenskyy_speaks_at_the_EU-Ukraine_summit,_6_October_2020.jpg",
+   "title": "Volodymyr Zelenskyy speaks at the EU-Ukraine summit, 6 October 2020.jpg",
+   "q": "Volodymyr Zelenskyy"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: Unknown authorUnknown author, Take, CC BY 4.0",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Visit_of_Ilie_Bolojan,_Romanian_Prime_Minister,_to_Ursula_von_der_Leyen,_President_of_the_European_Commission_(I-285351).webm",
+   "title": "Visit of Ilie Bolojan, Romanian Prime Minister, to Ursula von der Leyen, President of the European Commission (I-285351).webm",
+   "q": "European Commission",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: Natochannel, 2023, Public domain (US government, DVIDS)",
+   "old": true,
+   "rel": true,
+   "page": "https://www.dvidshub.net/video/870660/nato-secretary-general-meeting-with-college-european-commissioners",
+   "title": "NATO Secretary General meeting with the College of European Commissioners",
+   "q": "European Commission Brussels",
+   "seg": 0
+  }
+ ],
+ "ms_voice": "en-US-Serena:DragonHDLatestNeural",
+ "ms_fallback": "en-US-SerenaMultilingualNeural",
+ "ms_rate": "+0%",
+ "ms_pitch": "+0Hz",
+ "ms_volume": "+0%",
+ "ms_punch": "soft"
+}
