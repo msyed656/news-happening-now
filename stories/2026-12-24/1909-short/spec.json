@@ -1,0 +1,232 @@
+{
+ "id": "1909-short",
+ "flavor": "care",
+ "format": "short",
+ "style": "editorial",
+ "tone": "tragedy",
+ "comp": "studio",
+ "voice": "ms:en-US-BrianNeural",
+ "date": "Dec 24, 2026",
+ "region": "Ukraine",
+ "title": "Ukraine And Russia Accuse Each Other Of Ceasefire Violations #shorts",
+ "story": "Ukraine and Russia accuse each other of violating U.S.-brokered Christmas ceasefire",
+ "sources": [
+  "PBS News: https://www.pbs.org/newshour/world/russia-and-ukraine-accuse-each-other-of-violating-2-day-christmas-ceasefire",
+  "CBS News: https://www.cbsnews.com/news/us-brokered-holiday-truce-begins-ukraine-and-russia/",
+  "BBC: https://www.bbc.co.uk/programmes/p0pw06ky",
+  "ABC (Australian Broadcasting Corporation): https://www.abc.net.au/news/2026-12-25/russia-ukraine-accuse-each-other-of-ceasefire-breach/107536120",
+  "Outlook India: https://www.outlookindia.com/international/christmas-truce-under-strain-russia-ukraine-accuse-each-other-of-violations"
+ ],
+ "image_queries": [
+  "Volodymyr Zelenskyy",
+  "Vladimir Putin"
+ ],
+ "footage_queries": [
+  "Kyiv frontline",
+  "Donetsk region",
+  "Kramatorsk",
+  "Zaporizhzhia frontline",
+  "Rostov region",
+  "US European Command",
+  "Volodymyr Zelenskyy",
+  "Vladimir Putin"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "Ukraine and Russia accused each other of violating the U.S. brokered Christmas ceasefire.",
+   "src": "PBS News, CBS News, BBC, ABC, Outlook India",
+   "vis": {
+    "type": "headline",
+    "kicker": "TRUCE ACCUSATIONS",
+    "big": "Ceasefire Violations | Reported Early",
+    "sub": "Ceasefire violated",
+    "subAt": "violating",
+    "photo": "clip-1.mp4",
+    "see": "Kyiv frontline",
+    "credit": "Footage: The White House, 2026, Public domain"
+   }
+  },
+  {
+   "id": "01-number",
+   "text": "Seventeen people were killed in a Russian missile and drone barrage hours before the truce began, according to PBS News and CBS News.",
+   "src": "PBS News, CBS News",
+   "vis": {
+    "type": "number",
+    "title": "Casualties before truce",
+    "items": [
+     {
+      "value": "17",
+      "label": "people killed"
+     }
+    ],
+    "bg": "clip-3.mp4",
+    "credit": "FILE FOOTAGE: Anna Nováková, 2016, CC BY 3.0"
+   }
+  },
+  {
+   "id": "02-number",
+   "text": "The Russian Defense Ministry recorded 346 violations.",
+   "src": "CBS News, ABC, Outlook India",
+   "vis": {
+    "type": "number",
+    "title": "Russian records",
+    "items": [
+     {
+      "value": "346",
+      "label": "alleged violations",
+      "at": "346"
+     }
+    ],
+    "bg": "clip-4.mp4",
+    "credit": "FILE FOOTAGE: Anna Nováková, 2016, CC BY 3.0"
+   }
+  },
+  {
+   "id": "03-number",
+   "text": "Outlook India reported over 100 alleged violations by Kyiv / Ukrainian military by Thursday afternoon.",
+   "src": "Outlook India",
+   "vis": {
+    "type": "number",
+    "title": "Kyiv records",
+    "items": [
+     {
+      "value": "100+",
+      "label": "reported violations",
+      "at": "100"
+     }
+    ],
+    "bg": "clip-5.mp4",
+    "credit": "FILE FOOTAGE: Anna Nováková, 2016, CC BY 3.0"
+   },
+   "say": "Outlook India reported over 100 alleged violations by Keev / Ukrainian military by Thursday afternoon."
+  },
+  {
+   "id": "04-photo",
+   "text": "President Donald Trump called the truce an important step toward peace for families.",
+   "src": "PBS News, CBS News",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-0.mp4",
+    "caption": "Trump on ceasefire",
+    "at": "Trump",
+    "see": "Donald Trump",
+    "credit": "Footage: The White House, 2026, Public domain"
+   }
+  },
+  {
+   "id": "05-photo",
+   "text": "President Volodymyr Zelenskyy said violations occurred mostly in frontline communities.",
+   "src": "PBS News, CBS News, ABC, Outlook India",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-2.mp4",
+    "caption": "Zelenskyy on frontline",
+    "at": "Zelenskyy",
+    "see": "Volodymyr Zelenskyy",
+    "credit": "Footage: The White House, 2026, Public domain"
+   },
+   "say": "President vuh-laaduhmir Zelenskyy said violations occurred mostly in frontline communities."
+  },
+  {
+   "id": "06-outro",
+   "text": "Will these temporary ceasefires actually lead to permanent peace? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "Will ceasefires lead to peace?",
+    "cta": "Follow for news every hour"
+   },
+   "say": "Will these temprary ceasefires actually lead to permanent peace? Tell us in the comments. Follow for news every hour."
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Xuthoria, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:NYCW_2026_-_Volodymyr_Zelenskyy_10.jpg",
+   "title": "NYCW 2026 - Volodymyr Zelenskyy 10.jpg",
+   "q": "Volodymyr Zelenskyy"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: Xuthoria, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:NYCW_2026_-_Volodymyr_Zelenskyy_04.jpg",
+   "title": "NYCW 2026 - Volodymyr Zelenskyy 04.jpg",
+   "q": "Volodymyr Zelenskyy"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "Footage: The White House, 2026, Public domain",
+   "old": false,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:President_Trump_Gaggles_with_Press_Upon_Departure_from_the_White_House,_Dec._12,_2026.webm",
+   "title": "President Trump Gaggles with Press Upon Departure from the White House, Dec. 12, 2026.webm",
+   "q": "Donald Trump",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "Footage: The White House, 2026, Public domain",
+   "old": false,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:President_Trump_Gaggles_with_Press_Upon_Departure_from_the_White_House,_Dec._12,_2026.webm",
+   "title": "President Trump Gaggles with Press Upon Departure from the White House, Dec. 12, 2026.webm",
+   "q": "Donald Trump",
+   "seg": 1
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "Footage: The White House, 2026, Public domain",
+   "old": false,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:President_Trump_Gaggles_with_Press_Upon_Departure_from_the_White_House,_Dec._12,_2026.webm",
+   "title": "President Trump Gaggles with Press Upon Departure from the White House, Dec. 12, 2026.webm",
+   "q": "Donald Trump",
+   "seg": 2
+  },
+  {
+   "file": "clip-3.mp4",
+   "credit": "FILE FOOTAGE: Anna Nováková, 2016, CC BY 3.0",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Vladimir_Putin_100_v%C3%BDro%C4%8D%C3%AD_rusk%C3%A9_kaple_u_pr%C5%AFsmyku_Vr%C5%A1i%C4%8D.webm",
+   "title": "Vladimir Putin 100 výročí ruské kaple u průsmyku Vršič.webm",
+   "q": "Vladimir Putin",
+   "seg": 0
+  },
+  {
+   "file": "clip-4.mp4",
+   "credit": "FILE FOOTAGE: Anna Nováková, 2016, CC BY 3.0",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Vladimir_Putin_100_v%C3%BDro%C4%8D%C3%AD_rusk%C3%A9_kaple_u_pr%C5%AFsmyku_Vr%C5%A1i%C4%8D.webm",
+   "title": "Vladimir Putin 100 výročí ruské kaple u průsmyku Vršič.webm",
+   "q": "Vladimir Putin",
+   "seg": 1
+  },
+  {
+   "file": "clip-5.mp4",
+   "credit": "FILE FOOTAGE: Anna Nováková, 2016, CC BY 3.0",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Vladimir_Putin_100_v%C3%BDro%C4%8D%C3%AD_rusk%C3%A9_kaple_u_pr%C5%AFsmyku_Vr%C5%A1i%C4%8D.webm",
+   "title": "Vladimir Putin 100 výročí ruské kaple u průsmyku Vršič.webm",
+   "q": "Vladimir Putin",
+   "seg": 2
+  }
+ ],
+ "ipa": {
+  "Keev": "ˈkiːv",
+  "vuh-laaduhmir": "vəˈlɑːdɪmɪɹ",
+  "temprary": "ˈtɛmpəɹɛɹi"
+ },
+ "ms_voice": "en-US-Brian:DragonHDLatestNeural",
+ "ms_fallback": "en-US-BrianNeural",
+ "ms_rate": "+0%",
+ "ms_pitch": "+0Hz",
+ "ms_volume": "+0%",
+ "ms_punch": "soft"
+}
