@@ -1,25 +1,6 @@
 {
  "checks": [
   {
-   "at": "2026-12-18T22:08:09.333Z",
-   "ok": false,
-   "problems": [
-    {
-     "what": "Run 50378369448 failed",
-     "detail": "The script did not pass the format gate.",
-     "fix": "retry",
-     "log": "make\tUNKNOWN STEP\t2026-12-18T20:38:22.1013324Z (node:3888) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.\nmake\tUNKNOWN STEP\t2026-12-18T20:38:48.5238887Z if (long ? spoken < 1100 : spoken < 80 || spoken > 160) throw new Error(`bad length ${spoken} words`);\nmake\tUNKNOWN STEP\t2026-12-18T20:38:48.5240077Z Error: bad length 179 words\nmake\tUNKNOWN STEP\t2026-12-18T20:38:48.5315283Z ##[error]Process completed with exit code 1.\nmake\tUNKNOWN STEP\t2026-12-18T20:38:48.9802056Z ^[[36;1mgit commit -qm \"story: $(cat .last-story 2>/dev/null || echo failed run)\"^[[0m\nmake\tUNKNOWN STEP\t2026-12-18T20:38:48.9802899Z ^[[36;1m# several runs can finish together: retry, and on a clash keep this run's records (never fails the run)^[[0m"
-    },
-    {
-     "what": "Run 50373225532 failed",
-     "detail": "Azure voice failed: check AZURE_SPEECH_KEY / region, or the free monthly limit.",
-     "fix": "human",
-     "log": "make\tUNKNOWN STEP\t2026-12-18T20:07:29.4829257Z ##[error]fatal: protocol error: bad pack header\nmake\tUNKNOWN STEP\t2026-12-18T20:07:29.4853025Z The process '/usr/bin/git' failed with exit code 128\nmake\tUNKNOWN STEP\t2026-12-18T20:07:41.5219362Z ##[error]fatal: unable to access 'https://github.com/msyed656/news-happening-now/': Failed to connect to github.com port 443 after 26 ms: Could not connect to server\nmake\tUNKNOWN STEP\t2026-12-18T20:07:41.5252597Z ##[error]The process '/usr/bin/git' failed with exit code 128\nmake\tUNKNOWN STEP\t2026-12-18T20:07:41.6872015Z ^[[36;1mgit commit -qm \"story: $(cat .last-story 2>/dev/null || echo failed run)\"^[[0m\nmake\tUNKNOWN STEP\t2026-12-18T20:07:41.6872881Z ^[[36;1m# several runs can finish together: retry, and on a clash keep this run's records (never fails the run)^[[0m"
-    }
-   ],
-   "actions": []
-  },
-  {
    "at": "2026-12-18T22:13:17.084Z",
    "ok": false,
    "problems": [
@@ -6920,7 +6901,45 @@
     }
    ],
    "actions": []
+  },
+  {
+   "at": "2026-12-24T09:50:10.169Z",
+   "ok": false,
+   "problems": [
+    {
+     "what": "Hourly Short is late",
+     "detail": "last one uploaded 7.5 h ago: https://youtube.com/shorts/BZA5AwG-Nak"
+    },
+    {
+     "what": "4-hourly long-form is late",
+     "detail": "last one uploaded 12.8 h ago: https://youtube.com/shorts/cmysh5SR18U"
+    },
+    {
+     "what": "Run 51552029002 failed",
+     "detail": "YouTube login no longer works: the refresh token or client secret changed. Re-authorize and update the YT_* secrets.",
+     "fix": "human",
+     "log": "make\tMake the video\t2026-12-24T09:41:46.2053354Z footage failed for \"Nawaf Salam\": Commons busy (cirrussearch-too-busy-error)\nmake\tMake the video\t2026-12-24T09:42:47.1609329Z image search failed for \"Lebanese Army\": Commons busy (cirrussearch-too-busy-error)\nmake\tMake the video\t2026-12-24T09:48:24.5154536Z if (!tok.access_token) throw new Error('YouTube auth failed: ' + (tok.error || 'no token'));\nmake\tMake the video\t2026-12-24T09:48:24.5158798Z Error: YouTube auth failed: invalid_grant\nmake\tMake the video\t2026-12-24T09:48:24.5471263Z UPLOAD FAILED: \nmake\tMake the video\t2026-12-24T09:48:24.5877084Z ##[error]Process completed with exit code 1."
+    },
+    {
+     "what": "Run 51547120096 failed",
+     "detail": "YouTube login no longer works: the refresh token or client secret changed. Re-authorize and update the YT_* secrets.",
+     "fix": "human",
+     "log": "make\tMake the video\t2026-12-24T09:13:13.4322551Z footage failed for \"Russia Ukraine border\": Commons busy (cirrussearch-too-busy-error)\nmake\tMake the video\t2026-12-24T09:15:56.1274518Z footage failed for \"Volodymyr Zelenskyy Ukraine\": Commons busy (cirrussearch-too-busy-error)\nmake\tMake the video\t2026-12-24T09:22:13.9173033Z if (!tok.access_token) throw new Error('YouTube auth failed: ' + (tok.error || 'no token'));\nmake\tMake the video\t2026-12-24T09:22:13.9174093Z Error: YouTube auth failed: invalid_grant\nmake\tMake the video\t2026-12-24T09:22:13.9563790Z UPLOAD FAILED: \nmake\tMake the video\t2026-12-24T09:22:13.9949004Z ##[error]Process completed with exit code 1."
+    },
+    {
+     "what": "Run 51542197230 failed",
+     "detail": "YouTube login no longer works: the refresh token or client secret changed. Re-authorize and update the YT_* secrets.",
+     "fix": "human",
+     "log": "make\tMake the video\t2026-12-24T08:45:23.1076037Z footage failed for \"cyber security lab\": Commons busy (cirrussearch-too-busy-error)\nmake\tMake the video\t2026-12-24T08:46:03.6627177Z footage failed for \"digital security\": Commons busy (cirrussearch-too-busy-error)\nmake\tMake the video\t2026-12-24T08:50:38.4900382Z if (!tok.access_token) throw new Error('YouTube auth failed: ' + (tok.error || 'no token'));\nmake\tMake the video\t2026-12-24T08:50:38.4901945Z Error: YouTube auth failed: invalid_grant\nmake\tMake the video\t2026-12-24T08:50:38.5280065Z UPLOAD FAILED: \nmake\tMake the video\t2026-12-24T08:50:38.5674038Z ##[error]Process completed with exit code 1."
+    },
+    {
+     "what": "YouTube login check failed",
+     "detail": "invalid_grant: re-authorize the channel and update YT_REFRESH_TOKEN",
+     "fix": "human"
+    }
+   ],
+   "actions": []
   }
  ],
- "status": "Hourly Short is late; 4-hourly long-form is late; Run 51547120096 failed; Run 51542197230 failed; Run 51539541312 failed; YouTube login check failed"
+ "status": "Hourly Short is late; 4-hourly long-form is late; Run 51552029002 failed; Run 51547120096 failed; Run 51542197230 failed; YouTube login check failed"
 }
