@@ -1,0 +1,181 @@
+{
+ "id": "0839-short",
+ "flavor": "care",
+ "format": "short",
+ "style": "editorial",
+ "tone": "serious",
+ "comp": "studio",
+ "voice": "ms:en-US-BrianNeural",
+ "date": "Dec 24, 2026",
+ "region": "Global",
+ "title": "Apple Issues Warning And Software Updates For Sophisticated Attack #shorts",
+ "story": "‘Extremely Sophisticated Attack’: Apple Issues Warning as iPhone Users Targeted",
+ "sources": [
+  "The Nightly: https://thenightly.com.au/society/technology/apple-warning-to-iphone-users-over-extremely-sophisticated-attack-c-23334023",
+  "Outlook India: https://www.outlookindia.com/international/apple-iphone-security-flaw-zero-day-attack-ios-update-iphone-device-cve-2026-145459",
+  "9to5Mac: https://9to5mac.com/2026/12/22/ios-27-3-1-iphone-backup-flaw/",
+  "The News International: https://www.thenews.com.pk/latest/1428730-apple-warns-of-extremely-sophisticated-attack-as-it-patches-ios-zero-day",
+  "The Epoch Times: https://www.theepochtimes.com/tech/apple-patches-iphone-security-flaw-linked-to-extremely-sophisticated-attack-6140850"
+ ],
+ "image_queries": [
+  "Apple Park",
+  "iPhone"
+ ],
+ "footage_queries": [
+  "Apple headquarters",
+  "iPhone screen",
+  "smartphone security",
+  "Apple software update",
+  "iOS update",
+  "mobile device",
+  "cyber security lab",
+  "digital security",
+  "tech news",
+  "Apple logo"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "Apple issued a warning regarding an extremely sophisticated attack against specific targeted individuals on iOS versions before 27.3.",
+   "src": "The Nightly",
+   "vis": {
+    "type": "headline",
+    "kicker": "SECURITY ALERT",
+    "big": "Sophisticated Attack | Targets iPhones",
+    "sub": "Apple issues warning",
+    "subAt": "Apple",
+    "photo": "img-0.jpg",
+    "see": "iPhone",
+    "credit": "File photo: Hannerdy, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "01-number",
+   "text": "The Nightly reports that updates were released on December 21 to fix a flaw in MobileBackup.",
+   "src": "The Nightly",
+   "vis": {
+    "type": "number",
+    "title": "Software Update",
+    "items": [
+     {
+      "value": "27.3.1",
+      "label": "New iOS Version",
+      "at": "21"
+     }
+    ],
+    "bg": "clip-0.mp4",
+    "credit": "FILE FOOTAGE: Raimond Spekking, 2017, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "02-photo",
+   "text": "OpenAI and Citizen Lab researchers discovered the vulnerability.",
+   "src": "Outlook India",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-0.mp4",
+    "caption": "Researchers report flaw",
+    "see": "OpenAI logo",
+    "at": "researchers",
+    "credit": "FILE FOOTAGE: Raimond Spekking, 2017, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "03-quote",
+   "text": "OpenAI researcher Maddie Stone urged people online to patch your iPhones.",
+   "src": "9to5Mac",
+   "vis": {
+    "type": "quote",
+    "quote": "Patch your iPhones!",
+    "who": "Maddie Stone, OpenAI",
+    "at": "iPhones"
+   }
+  },
+  {
+   "id": "04-headline",
+   "text": "Meta also noted that malicious software caused pop-up warnings on older iOS versions.",
+   "src": "The Nightly",
+   "vis": {
+    "type": "headline",
+    "kicker": "META WARNING",
+    "big": "Malicious Software | Affects Apps",
+    "sub": "Pop-up warnings appear",
+    "subAt": "Meta",
+    "photo": "img-1.jpg",
+    "see": "Meta Platforms",
+    "credit": "File photo: LPS.1, CC0"
+   }
+  },
+  {
+   "id": "05-photo",
+   "text": "Apple has not yet identified who was behind the operation.",
+   "src": "Outlook India",
+   "vis": {
+    "type": "photo",
+    "photo": "img-2.jpg",
+    "caption": "Investigation continues",
+    "see": "Apple Park",
+    "at": "identified",
+    "credit": "File photo: Daniel L. Lu (user:dllu), CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "06-outro",
+   "text": "How can users better protect older devices from complex attacks? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How can users protect older devices?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Hannerdy, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Compare_iPhone_16_Pro_with_the_iPhone_15_Pro.jpg",
+   "title": "Compare iPhone 16 Pro with the iPhone 15 Pro.jpg",
+   "q": "iPhone"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: LPS.1, CC0",
+   "page": "https://commons.wikimedia.org/wiki/File:Meta_Platforms_Headquarters_Menlo_Park_California.jpg",
+   "title": "Meta Platforms Headquarters Menlo Park California.jpg",
+   "q": "Meta Platforms"
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: Daniel L. Lu (user:dllu), CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_Apple_Park_dllu.jpg",
+   "title": "Aerial view of Apple Park dllu.jpg",
+   "q": "Apple Park"
+  },
+  {
+   "file": "img-3.jpg",
+   "credit": "File photo: Ka Kit Pang, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:IPhone_models.jpg",
+   "title": "IPhone models.jpg",
+   "q": "iPhone"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: Raimond Spekking, 2017, CC BY-SA 4.0",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Vibrating_alert_iPhone_4.webm",
+   "title": "Vibrating alert iPhone 4.webm",
+   "q": "iPhone",
+   "seg": 0
+  }
+ ],
+ "ms_voice": "en-US-Brian:DragonHDLatestNeural",
+ "ms_fallback": "en-US-BrianNeural",
+ "ms_rate": "+0%",
+ "ms_pitch": "+0Hz",
+ "ms_volume": "+0%",
+ "ms_punch": "soft"
+}
