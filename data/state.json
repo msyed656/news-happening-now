@@ -1,13 +1,6 @@
 {
  "covered": [
   {
-   "title": "Secretary-General António Guterres bids farewell to the U.N. 'deeply troubled'",
-   "topic": "",
-   "kind": "short",
-   "flavor": "mystery",
-   "at": "2026-12-18T15:47:19.228Z"
-  },
-  {
    "title": "Mystery radio signal from nearby star could be coming from a hidden planet",
    "topic": "mystery radio signal",
    "kind": "long",
@@ -1399,21 +1392,19 @@
    "kind": "short",
    "flavor": "news",
    "at": "2026-12-24T04:30:19.669Z"
+  },
+  {
+   "title": "Trump signs first US farm bill since 2018 as growers struggle with high costs",
+   "topic": "us farm bill",
+   "kind": "short",
+   "flavor": "news",
+   "at": "2026-12-24T04:48:54.467Z"
   }
  ],
- "styleIdx": 0,
- "lastStyle": "journalism",
- "voice": "brian",
+ "styleIdx": 2,
+ "lastStyle": "editorial",
+ "voice": "serena",
  "log": [
-  {
-   "at": "2026-12-15T03:22:59.631Z",
-   "kind": "long",
-   "dir": "stories/2026-12-15/0242-long",
-   "style": "editorial",
-   "voice": "female",
-   "youtube": "https://youtube.com/shorts/AtnBzU16uk0",
-   "upload_error": null
-  },
   {
    "at": "2026-12-15T07:16:08.428Z",
    "kind": "long",
@@ -4376,6 +4367,16 @@
    "dir": "stories/2026-12-24/0422-short",
    "style": "journalism",
    "voice": "brian",
+   "youtube": null,
+   "upload_error": "' + (tok.error || 'no token'));\n                             ^\n\nError: YouTube auth failed: invalid_grant\n    at file:///home/runner/work/news-happening-now/news-happening-now/tools/upload.mjs:14:30\n    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)\n\nNode.js v24.24.0\n"
+  },
+  {
+   "at": "2026-12-24T04:48:54.467Z",
+   "kind": "short",
+   "flavor": "news",
+   "dir": "stories/2026-12-24/0439-short",
+   "style": "editorial",
+   "voice": "serena",
    "youtube": null,
    "upload_error": "' + (tok.error || 'no token'));\n                             ^\n\nError: YouTube auth failed: invalid_grant\n    at file:///home/runner/work/news-happening-now/news-happening-now/tools/upload.mjs:14:30\n    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)\n\nNode.js v24.24.0\n"
   }

@@ -1,0 +1,240 @@
+{
+ "id": "0439-short",
+ "flavor": "news",
+ "format": "short",
+ "style": "editorial",
+ "tone": "serious",
+ "comp": "studio",
+ "voice": "ms:en-US-SerenaMultilingualNeural",
+ "date": "Dec 24, 2026",
+ "region": "Palm Beach",
+ "title": "Trump Signs 2026 Farm Bill At Mar-a-Lago Estate #shorts",
+ "story": "Trump signs first US farm bill since 2018 as growers struggle with high costs",
+ "sources": [
+  "Hindustan Times: https://www.hindustantimes.com/world-news/us-news/trump-signs-five-year-farm-bill-first-since-2018-to-boost-us-farmers-and-ranchers-101798065223457.html",
+  "CNBC: https://www.cnbc.com/2026/12/23/trump-farm-bill.html",
+  "AGDAILY: https://www.agdaily.com/news/trump-signs-long-awaited-five-year-farm-bill-law/",
+  "The News International: https://www.thenews.com.pk/latest/1428845-trump-signs-major-farm-bill-unveils-crackdown-on-snap-fraud",
+  "The Tribune: https://www.tribuneindia.com/news/usa-news/trump-signs-2026-farm-bill-into-law-provides-5-year-certainty-for-us-farmers/"
+ ],
+ "image_queries": [
+  "Mar-a-Lago estate",
+  "Donald Trump signing bill"
+ ],
+ "footage_queries": [
+  "Mar-a-Lago exterior",
+  "US Capitol building",
+  "White House exterior",
+  "USDA building Washington",
+  "agriculture fields USA",
+  "tractor farming USA",
+  "grocery store aisle",
+  "US Senate chamber",
+  "US House of Representatives chamber",
+  "Palm Beach Florida"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "President Donald Trump just signed the first comprehensive five year farm bill since 2018.",
+   "src": "Hindustan Times",
+   "vis": {
+    "type": "headline",
+    "kicker": "FARM BILL",
+    "big": "TRUMP SIGNS | NEW BILL",
+    "sub": "First since 2018",
+    "subAt": "2018",
+    "photo": "clip-0.mp4",
+    "see": "Donald Trump",
+    "credit": "Footage: The White House, 2026, Public domain"
+   }
+  },
+  {
+   "id": "01-photo",
+   "text": "The legislation was signed on Wednesday at Trump's Mar-a-Lago estate in Palm Beach, Florida.",
+   "src": "AGDAILY",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-1.mp4",
+    "caption": "Mar-a-Lago estate",
+    "at": "Florida",
+    "see": "Mar-a-Lago",
+    "credit": "Footage: The White House, 2026, Public domain"
+   }
+  },
+  {
+   "id": "02-number",
+   "text": "The massive 1,370 page bill is projected to cost about $1.4 trillion over 10 years.",
+   "src": "CNBC",
+   "vis": {
+    "type": "number",
+    "title": "Bill Cost",
+    "items": [
+     {
+      "value": "$1.4 trillion",
+      "label": "10-year projected cost",
+      "at": "$1.4"
+     }
+    ],
+    "bg": "clip-0.mp4",
+    "credit": "Footage: The White House, 2026, Public domain"
+   }
+  },
+  {
+   "id": "03-versus",
+   "text": "Senate Minority Leader Chuck Schumer criticized the legislation over nutrition assistance cuts.",
+   "src": "CNBC",
+   "vis": {
+    "type": "versus",
+    "left": {
+     "label": "Trump",
+     "value": "Affordable food supply"
+    },
+    "right": {
+     "label": "Schumer",
+     "value": "Assistance cuts",
+     "at": "legislation"
+    },
+    "bg": "clip-2.mp4",
+    "credit": "Footage: The White House, 2026, Public domain"
+   }
+  },
+  {
+   "text": "According to the Tribune, the House passed the measure 376 to 43 while the Senate passed the legislation 88 to 9.",
+   "src": "The Tribune",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-2.mp4",
+    "caption": "Congressional Vote Results",
+    "see": "House and Senate chambers",
+    "credit": "Footage: The White House, 2026, Public domain"
+   },
+   "id": "04-photo"
+  },
+  {
+   "id": "05-headline",
+   "text": "Attention now turns to the USDA for the implementation of the bill's provisions. What do you think? Tell us in the comments. Follow for news every hour.",
+   "src": "AGDAILY",
+   "vis": {
+    "type": "outro",
+    "kicker": "NEXT STEPS",
+    "big": "USDA TO | IMPLEMENT BILL",
+    "sub": "Months ahead",
+    "subAt": "ahead",
+    "photo": "clip-3.mp4",
+    "see": "United States Department of Agriculture",
+    "q": "What do you think?",
+    "cta": "Follow for news every hour",
+    "credit": "FILE FOOTAGE: Animal and Plant Health Inspection Service, 2026, Public domain (US government, DVIDS)"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Kevin McCarthy, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Kevin_McCarthy_visits_Mar-a-Lago_(January_3,_2020)_02.jpg",
+   "title": "Kevin McCarthy visits Mar-a-Lago (January 3, 2020) 02.jpg",
+   "q": "Mar-a-Lago"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: Montanabw, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Massachusetts_State_House_Senate_chambers.jpg",
+   "title": "Massachusetts State House Senate chambers.jpg",
+   "q": "House and Senate chambers"
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: tommietheturtle from Palm Beach, United States, CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Mar-a-Lago_estate_gate_in_Palm_Beach,_Forida_(14606506904).jpg",
+   "title": "Mar-a-Lago estate gate in Palm Beach, Forida (14606506904).jpg",
+   "q": "Mar-a-Lago estate"
+  },
+  {
+   "file": "img-3.jpg",
+   "credit": "File photo: The White House, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:P20250612JB-0424_President_Donald_Trump_delivers_remarks_at_a_bill_signing_ceremony_supporting_the_auto_and_fuel_industries.jpg",
+   "title": "P20250612JB-0424 President Donald Trump delivers remarks at a bill signing ceremony supporting the auto and fuel industries.jpg",
+   "q": "Donald Trump signing bill"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "Footage: The White House, 2026, Public domain",
+   "old": false,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:President_Trump_Signs_Executive_Orders,_Nov._26,_2026.webm",
+   "title": "President Trump Signs Executive Orders, Nov. 26, 2026.webm",
+   "q": "Donald Trump",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "Footage: The White House, 2026, Public domain",
+   "old": false,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:President_Trump_Signs_Executive_Orders,_Nov._26,_2026.webm",
+   "title": "President Trump Signs Executive Orders, Nov. 26, 2026.webm",
+   "q": "Donald Trump",
+   "seg": 1
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "Footage: The White House, 2026, Public domain",
+   "old": false,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:President_Trump_Signs_Executive_Orders,_Nov._26,_2026.webm",
+   "title": "President Trump Signs Executive Orders, Nov. 26, 2026.webm",
+   "q": "Donald Trump",
+   "seg": 2
+  },
+  {
+   "file": "clip-3.mp4",
+   "credit": "FILE FOOTAGE: Animal and Plant Health Inspection Service, 2026, Public domain (US government, DVIDS)",
+   "old": true,
+   "rel": true,
+   "page": "https://www.dvidshub.net/video/1020710/under-secretary-hoskins-and-leadership-observe-cattle-inspection-and-crossing-us",
+   "title": "Under Secretary Hoskins and Leadership Observe Cattle Inspection and Crossing to US",
+   "q": "United States Department of Agriculture",
+   "seg": 0
+  },
+  {
+   "file": "clip-4.mp4",
+   "credit": "FILE FOOTAGE: C-SPAN, 2025, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:U.S._House_of_Representatives_Observes_Moment_of_Silence_for_Charlie_Kirk.webm",
+   "title": "U.S. House of Representatives Observes Moment of Silence for Charlie Kirk.webm",
+   "q": "US House of Representatives chamber",
+   "seg": 0
+  },
+  {
+   "file": "clip-5.mp4",
+   "credit": "FILE FOOTAGE: C-SPAN, 2025, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:U.S._House_of_Representatives_Observes_Moment_of_Silence_for_Charlie_Kirk.webm",
+   "title": "U.S. House of Representatives Observes Moment of Silence for Charlie Kirk.webm",
+   "q": "US House of Representatives chamber",
+   "seg": 1
+  },
+  {
+   "file": "clip-6.mp4",
+   "credit": "FILE FOOTAGE: C-SPAN, 2025, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:U.S._House_of_Representatives_Observes_Moment_of_Silence_for_Charlie_Kirk.webm",
+   "title": "U.S. House of Representatives Observes Moment of Silence for Charlie Kirk.webm",
+   "q": "US House of Representatives chamber",
+   "seg": 2
+  }
+ ],
+ "ms_voice": "en-US-Serena:DragonHDLatestNeural",
+ "ms_fallback": "en-US-SerenaMultilingualNeural",
+ "ms_rate": "+0%",
+ "ms_pitch": "+0Hz",
+ "ms_volume": "+0%",
+ "ms_punch": "soft"
+}
