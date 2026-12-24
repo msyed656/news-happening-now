@@ -1,0 +1,232 @@
+{
+ "id": "1439-short",
+ "flavor": "care",
+ "format": "short",
+ "style": "editorial",
+ "tone": "serious",
+ "comp": "studio",
+ "voice": "ms:en-US-SerenaMultilingualNeural",
+ "date": "Dec 24, 2026",
+ "region": "United Nations",
+ "title": "UN Appoints Caretaker Chief After Security Council Fails #shorts",
+ "story": "UN approves caretaker secretary-general after failing to pick a leader for the first time since 1961",
+ "sources": [
+  "AsiaOne: https://www.asiaone.com/world/un-approves-caretaker-secretary-general-after-failing-pick-leader-1st-time-1961",
+  "France 24: https://www.france24.com/en/americas/20261223-un-gives-final-approval-to-catherine-pollard-as-caretaker-secretary-general",
+  "UN News: https://news.un.org/feed/view/en/story/2026/12/1169065"
+ ],
+ "image_queries": [
+  "United Nations headquarters",
+  "Catherine Pollard"
+ ],
+ "footage_queries": [
+  "United Nations General Assembly hall",
+  "United Nations Security Council chamber",
+  "United Nations flags",
+  "António Guterres",
+  "United Nations building exterior",
+  "United Nations podium",
+  "United Nations delegates",
+  "United Nations meeting",
+  "New York United Nations",
+  "United Nations press room"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "For the first time since 1961, the UN Security Council failed to pick a permanent leader.",
+   "src": "AsiaOne, France 24, UN News",
+   "vis": {
+    "type": "headline",
+    "kicker": "UN DEADLOCK",
+    "big": "First Time | Since 1961",
+    "sub": "Security Council fails to pick leader",
+    "subAt": "leader",
+    "photo": "img-0.jpg",
+    "see": "United Nations Security Council chamber",
+    "credit": "File photo: Jdforrester, CC BY 4.0"
+   }
+  },
+  {
+   "id": "01-photo",
+   "text": "So the General Assembly approved diplomat Catherine Pollard as caretaker secretary-general for a two-month term.",
+   "src": "AsiaOne, France 24, UN News",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-0.mp4",
+    "caption": "Catherine Pollard appointed caretaker",
+    "at": "Pollard",
+    "see": "Catherine Pollard",
+    "credit": "FILE FOOTAGE: Media Bureau Korea (AFN Pacific), 2025, Public domain (US government, DVIDS)"
+   }
+  },
+  {
+   "id": "02-number",
+   "text": "AsiaOne reports she is the first woman in the UN's 81-year history to take charge of the organization.",
+   "src": "AsiaOne",
+   "vis": {
+    "type": "number",
+    "title": "UN History",
+    "items": [
+     {
+      "value": "81",
+      "label": "years of UN history",
+      "at": "81-year"
+     }
+    ],
+    "bg": "clip-2.mp4",
+    "credit": "FILE FOOTAGE: The Trump White House, 2025, Public domain"
+   }
+  },
+  {
+   "id": "03-number",
+   "text": "France 24 reports the deadlock happened after 11 failed votes by the 15 member council.",
+   "src": "France 24",
+   "vis": {
+    "type": "number",
+    "title": "Council Votes",
+    "items": [
+     {
+      "value": "11",
+      "label": "failed votes",
+      "at": "11"
+     },
+     {
+      "value": "15",
+      "label": "member countries",
+      "at": "15"
+     }
+    ],
+    "bg": "clip-3.mp4",
+    "credit": "FILE FOOTAGE: The Trump White House, 2025, Public domain"
+   }
+  },
+  {
+   "id": "04-quote",
+   "text": "Outgoing chief António Guterres said the highest glass ceiling in global diplomacy has shattered.",
+   "src": "AsiaOne, UN News",
+   "vis": {
+    "type": "quote",
+    "quote": "highest glass ceiling in global diplomacy has shattered",
+    "who": "António Guterres, Outgoing Secretary-General",
+    "at": "shattered",
+    "bg": "clip-0.mp4",
+    "credit": "FILE FOOTAGE: Media Bureau Korea (AFN Pacific), 2025, Public domain (US government, DVIDS)"
+   },
+   "say": "Outgoing chief António goot-TAIR-ess said the highest glass ceiling in global diplomacy has shattered."
+  },
+  {
+   "id": "05-headline",
+   "text": "Pollard's term runs from January 1 to February 28 while the search for a permanent leader continues.",
+   "src": "France 24, UN News",
+   "vis": {
+    "type": "headline",
+    "kicker": "NEXT STEPS",
+    "big": "Two Month | Caretaker Term",
+    "sub": "Search for successor continues",
+    "subAt": "continues",
+    "photo": "clip-1.mp4",
+    "see": "United Nations headquarters",
+    "credit": "FILE FOOTAGE: The Trump White House, 2025, Public domain"
+   }
+  },
+  {
+   "id": "06-outro",
+   "text": "How can the UN fix deep divisions among permanent veto members? Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How can the UN fix Security Council divisions?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Jdforrester, CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:United_Nations_Headquarters_-_Security_Council_chamber_wallpaper.jpg",
+   "title": "United Nations Headquarters - Security Council chamber wallpaper.jpg",
+   "q": "United Nations Security Council chamber"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: Ministry of Foreign Affairs of Poland, CC BY 3.0 pl",
+   "page": "https://commons.wikimedia.org/wiki/File:Catherine_Pollard,_Arkady_Rzegocki.jpg",
+   "title": "Catherine Pollard, Arkady Rzegocki.jpg",
+   "q": "Catherine Pollard"
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: Jdforrester, CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:United_Nations_Headquarters,_seen_from_an_NYC_Ferry_on_the_East_River.jpg",
+   "title": "United Nations Headquarters, seen from an NYC Ferry on the East River.jpg",
+   "q": "United Nations headquarters"
+  },
+  {
+   "file": "img-3.jpg",
+   "credit": "File photo: Jdforrester, CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Boat_passing_United_Nations_Headquarters_and_surrounds,_seen_from_the_East_River.jpg",
+   "title": "Boat passing United Nations Headquarters and surrounds, seen from the East River.jpg",
+   "q": "United Nations headquarters"
+  },
+  {
+   "file": "img-4.jpg",
+   "credit": "File photo: Dean Calma / IAEA, CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Catherine_Pollard,_2025.jpg",
+   "title": "Catherine Pollard, 2025.jpg",
+   "q": "Catherine Pollard"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: Media Bureau Korea (AFN Pacific), 2025, Public domain (US government, DVIDS)",
+   "old": true,
+   "rel": true,
+   "page": "https://www.dvidshub.net/video/974423/unc-hosts-ambassadors-day",
+   "title": "UNC Hosts Ambassadors Day",
+   "q": "United Nations delegates",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: The Trump White House, 2025, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:President_Trump_Participates_in_a_Bilateral_Meeting_with_the_Secretary-General_of_the_United_Nations_(20250923).webm",
+   "title": "President Trump Participates in a Bilateral Meeting with the Secretary-General of the United Nations (20250923).webm",
+   "q": "United Nations meeting",
+   "seg": 0
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "FILE FOOTAGE: The Trump White House, 2025, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:President_Trump_Participates_in_a_Bilateral_Meeting_with_the_Secretary-General_of_the_United_Nations_(20250923).webm",
+   "title": "President Trump Participates in a Bilateral Meeting with the Secretary-General of the United Nations (20250923).webm",
+   "q": "United Nations meeting",
+   "seg": 1
+  },
+  {
+   "file": "clip-3.mp4",
+   "credit": "FILE FOOTAGE: The Trump White House, 2025, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:President_Trump_Participates_in_a_Bilateral_Meeting_with_the_Secretary-General_of_the_United_Nations_(20250923).webm",
+   "title": "President Trump Participates in a Bilateral Meeting with the Secretary-General of the United Nations (20250923).webm",
+   "q": "United Nations meeting",
+   "seg": 2
+  }
+ ],
+ "ipa": {
+  "goot-TAIR-ess": "ɡuːtˈɛɹɛs"
+ },
+ "ms_voice": "en-US-Serena:DragonHDLatestNeural",
+ "ms_fallback": "en-US-SerenaMultilingualNeural",
+ "ms_rate": "+0%",
+ "ms_pitch": "+0Hz",
+ "ms_volume": "+0%",
+ "ms_punch": "soft"
+}
