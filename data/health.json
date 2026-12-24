@@ -1,19 +1,6 @@
 {
  "checks": [
   {
-   "at": "2026-12-18T15:48:21.902Z",
-   "ok": false,
-   "problems": [
-    {
-     "what": "Run 50306566261 failed",
-     "detail": "No story passed the fact check this hour (fewer than 2 independent outlets). Nothing was published, on purpose.",
-     "fix": "retry",
-     "log": "make\tUNKNOWN STEP\t2026-12-18T14:08:36.2581413Z (node:3592) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.\nmake\tUNKNOWN STEP\t2026-12-18T14:09:58.1954730Z if (!cands.length && !process.env.BRIEF) throw new Error('no new trending world story found');\nmake\tUNKNOWN STEP\t2026-12-18T14:09:58.1955453Z Error: no new trending world story found\nmake\tUNKNOWN STEP\t2026-12-18T14:09:58.2005947Z ##[error]Process completed with exit code 1.\nmake\tUNKNOWN STEP\t2026-12-18T14:09:58.4744311Z ^[[36;1mgit commit -qm \"story: $(cat .last-story 2>/dev/null || echo failed run)\"^[[0m\nmake\tUNKNOWN STEP\t2026-12-18T14:09:58.4744776Z ^[[36;1m# several runs can finish together: retry, and on a clash keep this run's records (never fails the run)^[[0m"
-    }
-   ],
-   "actions": []
-  },
-  {
    "at": "2026-12-18T16:15:11.730Z",
    "ok": false,
    "problems": [
@@ -6339,7 +6326,47 @@
    "actions": [
     "restarted the hourly Short chain"
    ]
+  },
+  {
+   "at": "2026-12-24T04:10:02.076Z",
+   "ok": false,
+   "problems": [
+    {
+     "what": "Hourly Short is late",
+     "detail": "last one uploaded 1.8 h ago: https://youtube.com/shorts/BZA5AwG-Nak"
+    },
+    {
+     "what": "4-hourly long-form is late",
+     "detail": "last one uploaded 7.1 h ago: https://youtube.com/shorts/cmysh5SR18U"
+    },
+    {
+     "what": "Run 51497455808 failed",
+     "detail": "YouTube login no longer works: the refresh token or client secret changed. Re-authorize and update the YT_* secrets.",
+     "fix": "human",
+     "log": "make\tMake the video\t2026-12-24T03:46:26.8409006Z ERROR: [youtube] LhvTsuJEbIA: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies\nmake\tMake the video\t2026-12-24T03:46:27.7445044Z ERROR: [youtube] qNhZAA7E3Ss: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies\nmake\tMake the video\t2026-12-24T03:52:18.4252683Z if (!tok.access_token) throw new Error('YouTube auth failed: ' + (tok.error || 'no token'));\nmake\tMake the video\t2026-12-24T03:52:18.4254138Z Error: YouTube auth failed: invalid_grant\nmake\tMake the video\t2026-12-24T03:52:18.4662642Z UPLOAD FAILED: \nmake\tMake the video\t2026-12-24T03:52:18.5061860Z ##[error]Process completed with exit code 1."
+    },
+    {
+     "what": "Run 51493772677 failed",
+     "detail": "The script did not pass the format gate.",
+     "fix": "retry",
+     "log": "make\tMake the video\t2026-12-24T04:04:02.9561981Z   9.5  Trump admin sidelines 36,000 truckers who failed English proficiency requirements amid safety crackdown (Fox News, Arkansas Advocate, KTLO, Heavy Duty Trucking)\nmake\tMake the video\t2026-12-24T04:07:32.1001270Z if (!out) throw new Error('script failed the format gate');\nmake\tMake the video\t2026-12-24T04:07:32.1002535Z Error: script failed the format gate\nmake\tMake the video\t2026-12-24T04:07:32.1107072Z ##[error]Process completed with exit code 1."
+    },
+    {
+     "what": "Run 51493042963 failed",
+     "detail": "YouTube login no longer works: the refresh token or client secret changed. Re-authorize and update the YT_* secrets.",
+     "fix": "human",
+     "log": "make\tMake the video\t2026-12-24T03:14:27.3011499Z if (!tok.access_token) throw new Error('YouTube auth failed: ' + (tok.error || 'no token'));\nmake\tMake the video\t2026-12-24T03:14:27.3013191Z Error: YouTube auth failed: invalid_grant\nmake\tMake the video\t2026-12-24T03:14:27.3359769Z UPLOAD FAILED: \nmake\tMake the video\t2026-12-24T03:14:27.3706233Z ##[error]Process completed with exit code 1."
+    },
+    {
+     "what": "YouTube login check failed",
+     "detail": "invalid_grant: re-authorize the channel and update YT_REFRESH_TOKEN",
+     "fix": "human"
+    }
+   ],
+   "actions": [
+    "restarted the hourly Short chain"
+   ]
   }
  ],
- "status": "Hourly Short is late; 4-hourly long-form is late; Run 51497455808 failed; Run 51493042963 failed; Run 51481711535 failed; YouTube login check failed"
+ "status": "Hourly Short is late; 4-hourly long-form is late; Run 51497455808 failed; Run 51493772677 failed; Run 51493042963 failed; YouTube login check failed"
 }
