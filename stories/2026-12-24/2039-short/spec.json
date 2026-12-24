@@ -1,0 +1,340 @@
+{
+ "id": "2039-short",
+ "flavor": "care",
+ "format": "short",
+ "style": "journalism",
+ "tone": "conflict",
+ "comp": "studio",
+ "voice": "ms:en-US-BrianNeural",
+ "date": "Dec 24, 2026",
+ "region": "Ukraine",
+ "title": "SpaceX Restricts Starlink Speeds In Ukraine After Drone Warfare #shorts",
+ "story": "Musk confirms Ukraine Starlink slowdown: Did Kyiv breach SpaceX contract?",
+ "sources": [
+  "The Independent: https://www.independent.co.uk/news/world/europe/spacex-starlink-russia-ukraine-war-drones-b3107942.html",
+  "Via Satellite: https://www.satellitetoday.com/government-military/2026/12/23/spacex-confirms-it-slowed-ukraines-starlink-access/",
+  "CBS News: https://www.cbsnews.com/news/ukraine-starlink-spacex-restriction-explanation/",
+  "AeroTime: https://www.aerotime.aero/articles/elon-musk-spacex-ukraine-starlink-access-constrained",
+  "NTD News: https://www.ntd.com/spacex-confirms-it-limited-starlink-starshield-in-ukraine-over-drone-warfare_1192936.html"
+ ],
+ "image_queries": [
+  "Elon Musk",
+  "Volodymyr Zelenskyy"
+ ],
+ "footage_queries": [
+  "Kyiv street",
+  "Starlink satellite",
+  "SpaceX headquarters",
+  "drone warfare",
+  "Ukrainian flag",
+  "US Capitol building",
+  "Volodymyr Zelenskyy",
+  "Elon Musk",
+  "military drone",
+  "satellite dish"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "SpaceX restricted Starlink speeds in Ukraine to 80 mph after finding unauthorized drone warfare.",
+   "src": "The Independent, Via Satellite, CBS News",
+   "vis": {
+    "type": "headline",
+    "kicker": "SPEED LIMIT",
+    "big": "Starlink Speed | Restricted",
+    "sub": "SpaceX sets limit",
+    "subAt": "SpaceX",
+    "photo": "img-0.jpg",
+    "see": "Starlink satellite",
+    "credit": "File photo: M. Lewinsky/Creative Commons Attribution 2.0, CC BY 4.0"
+   }
+  },
+  {
+   "id": "01-quote",
+   "text": "Elon Musk says using a civilian commercial service for offensive drone strikes was never allowed.",
+   "src": "CBS News",
+   "vis": {
+    "type": "quote",
+    "quote": "Using Starlink, a civilian commercial service, for offensive drone strikes to kill people has never been allowed.",
+    "who": "Elon Musk, CEO",
+    "at": "Musk",
+    "photo": "clip-0.mp4",
+    "see": "Elon Musk",
+    "credit": "FILE FOOTAGE: Jud McCranie, 2020, CC BY-SA 4.0",
+    "bg": "clip-0.mp4"
+   }
+  },
+  {
+   "id": "02-headline",
+   "text": "SpaceX discovered that unauthorized drone use on the commercial lines had been extensive.",
+   "src": "The Independent, Via Satellite",
+   "vis": {
+    "type": "headline",
+    "kicker": "INVESTIGATION",
+    "big": "Extensive Drone | Use Found",
+    "sub": "Commercial lines affected",
+    "subAt": "drone",
+    "photo": "clip-1.mp4",
+    "see": "military drone",
+    "credit": "FILE FOOTAGE: Jud McCranie, 2020, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "03-quote",
+   "text": "Ukrainian officials say they never received any communication that Starlink was being misused.",
+   "src": "CBS News, AeroTime",
+   "vis": {
+    "type": "quote",
+    "quote": "Prior to SpaceX introducing speed-related restrictions, the Ukrainian side had never received any communication.",
+    "who": "Denys Sienik, Ukrainian Embassy",
+    "at": "say",
+    "photo": "clip-2.mp4",
+    "see": "Volodymyr Zelenskyy",
+    "credit": "FILE FOOTAGE: Jud McCranie, 2020, CC BY-SA 4.0",
+    "bg": "clip-2.mp4"
+   }
+  },
+  {
+   "id": "04-headline",
+   "text": "SpaceX later lifted the speed limit on official U.S. Air Force lines in Ukrainian-controlled territory.",
+   "src": "The Independent, Via Satellite",
+   "vis": {
+    "type": "headline",
+    "kicker": "POLICY UPDATE",
+    "big": "Limit Lifted | For Officials",
+    "sub": "Government lines restored",
+    "subAt": "lifted",
+    "photo": "img-4.jpg",
+    "see": "US Capitol building",
+    "credit": "File photo: Antny08, CC0"
+   }
+  },
+  {
+   "id": "05-number",
+   "text": "Bipartisan U.S. senators are now calling for a Department of Defense investigation.",
+   "src": "Via Satellite, NTD News",
+   "vis": {
+    "type": "number",
+    "title": "Senators demanding inquiry",
+    "items": [
+     {
+      "value": "9",
+      "label": "U.S. senators",
+      "at": "senators"
+     }
+    ],
+    "bg": "clip-0.mp4",
+    "credit": "FILE FOOTAGE: Jud McCranie, 2020, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "06-outro",
+   "text": "How should private tech companies manage military use of their networks? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How should tech companies manage military networks?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: M. Lewinsky/Creative Commons Attribution 2.0, CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Starlink_Satellites_Overhead.jpg",
+   "title": "Starlink Satellites Overhead.jpg",
+   "q": "Starlink satellite"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: Debbie Rowe, CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Elon_Musk_Royal_Society_(crop2).jpg",
+   "title": "Elon Musk Royal Society (crop2).jpg",
+   "q": "Elon Musk"
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: АрміяInform, CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:UA_military_FPV_drones_01.jpg",
+   "title": "UA military FPV drones 01.jpg",
+   "q": "military drone"
+  },
+  {
+   "file": "img-3.jpg",
+   "credit": "File photo: Xuthoria, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:NYCW_2026_-_Volodymyr_Zelenskyy_02.jpg",
+   "title": "NYCW 2026 - Volodymyr Zelenskyy 02.jpg",
+   "q": "Volodymyr Zelenskyy"
+  },
+  {
+   "file": "img-4.jpg",
+   "credit": "File photo: Antny08, CC0",
+   "page": "https://commons.wikimedia.org/wiki/File:US_Capitol_Building_Panorama.jpg",
+   "title": "US Capitol Building Panorama.jpg",
+   "q": "US Capitol building"
+  },
+  {
+   "file": "img-5.jpg",
+   "credit": "File photo: Steve Jurvetson, CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Elon_Musk_2015.jpg",
+   "title": "Elon Musk 2015.jpg",
+   "q": "Elon Musk"
+  },
+  {
+   "file": "img-6.jpg",
+   "credit": "File photo: Xuthoria, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:NYCW_2026_-_Volodymyr_Zelenskyy_09.jpg",
+   "title": "NYCW 2026 - Volodymyr Zelenskyy 09.jpg",
+   "q": "Volodymyr Zelenskyy"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: Jud McCranie, 2020, CC BY-SA 4.0",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Starlink_6_satellites.webm",
+   "title": "Starlink 6 satellites.webm",
+   "q": "Starlink satellite",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: Jud McCranie, 2020, CC BY-SA 4.0",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Starlink_6_satellites.webm",
+   "title": "Starlink 6 satellites.webm",
+   "q": "Starlink satellite",
+   "seg": 1
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "FILE FOOTAGE: Jud McCranie, 2020, CC BY-SA 4.0",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Starlink_6_satellites.webm",
+   "title": "Starlink 6 satellites.webm",
+   "q": "Starlink satellite",
+   "seg": 2
+  },
+  {
+   "file": "clip-3.mp4",
+   "credit": "FILE FOOTAGE: Astroclub Radebeul e.V., Take, CC BY 3.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Space_X_Starlink_satellites.webm",
+   "title": "Space X Starlink satellites.webm",
+   "q": "Starlink satellite",
+   "seg": 0
+  },
+  {
+   "file": "clip-4.mp4",
+   "credit": "FILE FOOTAGE: Astroclub Radebeul e.V., Take, CC BY 3.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Space_X_Starlink_satellites.webm",
+   "title": "Space X Starlink satellites.webm",
+   "q": "Starlink satellite",
+   "seg": 1
+  },
+  {
+   "file": "clip-5.mp4",
+   "credit": "FILE FOOTAGE: Astroclub Radebeul e.V., Take, CC BY 3.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Space_X_Starlink_satellites.webm",
+   "title": "Space X Starlink satellites.webm",
+   "q": "Starlink satellite",
+   "seg": 2
+  },
+  {
+   "file": "clip-6.mp4",
+   "credit": "FILE FOOTAGE: U.S. Army VCORPS by Sgt. Max Elliott, Sgt. Nicodemus Taylor, Take, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Counter-drone_crucible-_Project_Flytrap_applies_lessons_to_inform_the_future_of_warfare_(1005816).webm",
+   "title": "Counter-drone crucible- Project Flytrap applies lessons to inform the future of warfare (1005816).webm",
+   "q": "drone warfare",
+   "seg": 0
+  },
+  {
+   "file": "clip-7.mp4",
+   "credit": "FILE FOOTAGE: U.S. Army VCORPS by Sgt. Max Elliott, Sgt. Nicodemus Taylor, Take, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Counter-drone_crucible-_Project_Flytrap_applies_lessons_to_inform_the_future_of_warfare_(1005816).webm",
+   "title": "Counter-drone crucible- Project Flytrap applies lessons to inform the future of warfare (1005816).webm",
+   "q": "drone warfare",
+   "seg": 1
+  },
+  {
+   "file": "clip-8.mp4",
+   "credit": "FILE FOOTAGE: U.S. Army VCORPS by Sgt. Max Elliott, Sgt. Nicodemus Taylor, Take, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Counter-drone_crucible-_Project_Flytrap_applies_lessons_to_inform_the_future_of_warfare_(1005816).webm",
+   "title": "Counter-drone crucible- Project Flytrap applies lessons to inform the future of warfare (1005816).webm",
+   "q": "drone warfare",
+   "seg": 2
+  },
+  {
+   "file": "clip-9.mp4",
+   "credit": "FILE FOOTAGE: Tore Danielsson, 2022, CC BY 3.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Ukrainian_flag_at_Norderport_2022.webm",
+   "title": "Ukrainian flag at Norderport 2022.webm",
+   "q": "Ukrainian flag",
+   "seg": 0
+  },
+  {
+   "file": "clip-10.mp4",
+   "credit": "FILE FOOTAGE: Tore Danielsson, 2022, CC BY 3.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Ukrainian_flag_at_Norderport_2022.webm",
+   "title": "Ukrainian flag at Norderport 2022.webm",
+   "q": "Ukrainian flag",
+   "seg": 1
+  },
+  {
+   "file": "clip-11.mp4",
+   "credit": "FILE FOOTAGE: Tore Danielsson, 2022, CC BY 3.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Ukrainian_flag_at_Norderport_2022.webm",
+   "title": "Ukrainian flag at Norderport 2022.webm",
+   "q": "Ukrainian flag",
+   "seg": 2
+  },
+  {
+   "file": "clip-12.mp4",
+   "credit": "FILE FOOTAGE: Ministry of Defence of the Russian Federation, 2023, CC BY 4.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Mavic_drone_operator_of_the_Central_Military_District_designate_target_for_T-90M_tank_crew_-_Ukraine,_February_2023.webm",
+   "title": "Mavic drone operator of the Central Military District designate target for T-90M tank crew - Ukraine, February 2023.webm",
+   "q": "military drone",
+   "seg": 0
+  },
+  {
+   "file": "clip-13.mp4",
+   "credit": "FILE FOOTAGE: Ministry of Defence of the Russian Federation, 2023, CC BY 4.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Mavic_drone_operator_of_the_Central_Military_District_designate_target_for_T-90M_tank_crew_-_Ukraine,_February_2023.webm",
+   "title": "Mavic drone operator of the Central Military District designate target for T-90M tank crew - Ukraine, February 2023.webm",
+   "q": "military drone",
+   "seg": 1
+  }
+ ],
+ "ms_voice": "en-US-Brian:DragonHDLatestNeural",
+ "ms_fallback": "en-US-BrianNeural",
+ "ms_rate": "+0%",
+ "ms_pitch": "+0Hz",
+ "ms_volume": "+0%",
+ "ms_punch": "soft"
+}

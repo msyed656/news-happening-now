@@ -1,0 +1,895 @@
+{
+ "fps": 30,
+ "total": 48.526,
+ "width": 1080,
+ "height": 1920,
+ "style": "journalism",
+ "tone": "conflict",
+ "backdrop": "img-0.jpg",
+ "scenes": [
+  {
+   "id": "00-headline",
+   "start": 0,
+   "voStart": 0.55,
+   "dur": 8.316,
+   "text": "SpaceX restricted Starlink speeds in Ukraine to 80 mph after finding unauthorized drone warfare.",
+   "src": "The Independent, Via Satellite, CBS News",
+   "file": "stories/2026-12-24/2039-short/vo/scene-0.wav",
+   "sentences": [
+    {
+     "text": "SpaceX restricted Starlink speeds in Ukraine to 80 mph after finding unauthorized drone warfare.",
+     "start": 0.55,
+     "end": 8.096
+    }
+   ],
+   "words": [
+    {
+     "w": "SpaceX",
+     "k": "spacex",
+     "start": 0.55,
+     "end": 1.1
+    },
+    {
+     "w": "restricted",
+     "k": "restricted",
+     "start": 1.1,
+     "end": 1.965
+    },
+    {
+     "w": "Starlink",
+     "k": "starlink",
+     "start": 1.965,
+     "end": 2.672
+    },
+    {
+     "w": "speeds",
+     "k": "speeds",
+     "start": 2.672,
+     "end": 3.223
+    },
+    {
+     "w": "in",
+     "k": "in",
+     "start": 3.223,
+     "end": 3.458
+    },
+    {
+     "w": "Ukraine",
+     "k": "ukraine",
+     "start": 3.458,
+     "end": 4.087
+    },
+    {
+     "w": "to",
+     "k": "to",
+     "start": 4.087,
+     "end": 4.323
+    },
+    {
+     "w": "80",
+     "k": "80",
+     "start": 4.323,
+     "end": 4.559
+    },
+    {
+     "w": "mph",
+     "k": "mph",
+     "start": 4.559,
+     "end": 4.873
+    },
+    {
+     "w": "after",
+     "k": "after",
+     "start": 4.873,
+     "end": 5.345
+    },
+    {
+     "w": "finding",
+     "k": "finding",
+     "start": 5.345,
+     "end": 5.974
+    },
+    {
+     "w": "unauthorized",
+     "k": "unauthorized",
+     "start": 5.974,
+     "end": 6.996
+    },
+    {
+     "w": "drone",
+     "k": "drone",
+     "start": 6.996,
+     "end": 7.467
+    },
+    {
+     "w": "warfare.",
+     "k": "warfare",
+     "start": 7.467,
+     "end": 8.096
+    }
+   ],
+   "vis": {
+    "type": "headline",
+    "kicker": "SPEED LIMIT",
+    "big": "Starlink Speed | Restricted",
+    "sub": "SpaceX sets limit",
+    "subAt": "SpaceX",
+    "photo": "img-0.jpg",
+    "see": "Starlink satellite",
+    "credit": "File photo: M. Lewinsky/Creative Commons Attribution 2.0, CC BY 4.0"
+   }
+  },
+  {
+   "id": "01-quote",
+   "start": 8.316,
+   "voStart": 8.416,
+   "dur": 6.921,
+   "text": "Elon Musk says using a civilian commercial service for offensive drone strikes was never allowed.",
+   "src": "CBS News",
+   "file": "stories/2026-12-24/2039-short/vo/scene-1.wav",
+   "sentences": [
+    {
+     "text": "Elon Musk says using a civilian commercial service for offensive drone strikes was never allowed.",
+     "start": 8.416,
+     "end": 15.017
+    }
+   ],
+   "words": [
+    {
+     "w": "Elon",
+     "k": "elon",
+     "start": 8.416,
+     "end": 8.756
+    },
+    {
+     "w": "Musk",
+     "k": "musk",
+     "start": 8.756,
+     "end": 9.097
+    },
+    {
+     "w": "says",
+     "k": "says",
+     "start": 9.097,
+     "end": 9.437
+    },
+    {
+     "w": "using",
+     "k": "using",
+     "start": 9.437,
+     "end": 9.845
+    },
+    {
+     "w": "a",
+     "k": "a",
+     "start": 9.845,
+     "end": 9.981
+    },
+    {
+     "w": "civilian",
+     "k": "civilian",
+     "start": 9.981,
+     "end": 10.594
+    },
+    {
+     "w": "commercial",
+     "k": "commercial",
+     "start": 10.594,
+     "end": 11.342
+    },
+    {
+     "w": "service",
+     "k": "service",
+     "start": 11.342,
+     "end": 11.887
+    },
+    {
+     "w": "for",
+     "k": "for",
+     "start": 11.887,
+     "end": 12.159
+    },
+    {
+     "w": "offensive",
+     "k": "offensive",
+     "start": 12.159,
+     "end": 12.839
+    },
+    {
+     "w": "drone",
+     "k": "drone",
+     "start": 12.839,
+     "end": 13.248
+    },
+    {
+     "w": "strikes",
+     "k": "strikes",
+     "start": 13.248,
+     "end": 13.792
+    },
+    {
+     "w": "was",
+     "k": "was",
+     "start": 13.792,
+     "end": 14.064
+    },
+    {
+     "w": "never",
+     "k": "never",
+     "start": 14.064,
+     "end": 14.473
+    },
+    {
+     "w": "allowed.",
+     "k": "allowed",
+     "start": 14.473,
+     "end": 15.017
+    }
+   ],
+   "vis": {
+    "type": "quote",
+    "quote": "Using Starlink, a civilian commercial service, for offensive drone strikes to kill people has never been allowed.",
+    "who": "Elon Musk, CEO",
+    "at": "Musk",
+    "photo": "clip-0.mp4",
+    "see": "Elon Musk",
+    "credit": "FILE FOOTAGE: Jud McCranie, 2020, CC BY-SA 4.0",
+    "bg": "clip-0.mp4"
+   }
+  },
+  {
+   "id": "02-headline",
+   "start": 15.237,
+   "voStart": 15.337,
+   "dur": 5.846,
+   "text": "SpaceX discovered that unauthorized drone use on the commercial lines had been extensive.",
+   "src": "The Independent, Via Satellite",
+   "file": "stories/2026-12-24/2039-short/vo/scene-2.wav",
+   "sentences": [
+    {
+     "text": "SpaceX discovered that unauthorized drone use on the commercial lines had been extensive.",
+     "start": 15.337,
+     "end": 20.863
+    }
+   ],
+   "words": [
+    {
+     "w": "SpaceX",
+     "k": "spacex",
+     "start": 15.337,
+     "end": 15.772
+    },
+    {
+     "w": "discovered",
+     "k": "discovered",
+     "start": 15.772,
+     "end": 16.455
+    },
+    {
+     "w": "that",
+     "k": "that",
+     "start": 16.455,
+     "end": 16.765
+    },
+    {
+     "w": "unauthorized",
+     "k": "unauthorized",
+     "start": 16.765,
+     "end": 17.572
+    },
+    {
+     "w": "drone",
+     "k": "drone",
+     "start": 17.572,
+     "end": 17.945
+    },
+    {
+     "w": "use",
+     "k": "use",
+     "start": 17.945,
+     "end": 18.193
+    },
+    {
+     "w": "on",
+     "k": "on",
+     "start": 18.193,
+     "end": 18.379
+    },
+    {
+     "w": "the",
+     "k": "the",
+     "start": 18.379,
+     "end": 18.628
+    },
+    {
+     "w": "commercial",
+     "k": "commercial",
+     "start": 18.628,
+     "end": 19.311
+    },
+    {
+     "w": "lines",
+     "k": "lines",
+     "start": 19.311,
+     "end": 19.683
+    },
+    {
+     "w": "had",
+     "k": "had",
+     "start": 19.683,
+     "end": 19.932
+    },
+    {
+     "w": "been",
+     "k": "been",
+     "start": 19.932,
+     "end": 20.242
+    },
+    {
+     "w": "extensive.",
+     "k": "extensive",
+     "start": 20.242,
+     "end": 20.863
+    }
+   ],
+   "vis": {
+    "type": "headline",
+    "kicker": "INVESTIGATION",
+    "big": "Extensive Drone | Use Found",
+    "sub": "Commercial lines affected",
+    "subAt": "drone",
+    "photo": "clip-1.mp4",
+    "see": "military drone",
+    "credit": "FILE FOOTAGE: Jud McCranie, 2020, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "03-quote",
+   "start": 21.083,
+   "voStart": 21.183,
+   "dur": 6.575,
+   "text": "Ukrainian officials say they never received any communication that Starlink was being misused.",
+   "src": "CBS News, AeroTime",
+   "file": "stories/2026-12-24/2039-short/vo/scene-3.wav",
+   "sentences": [
+    {
+     "text": "Ukrainian officials say they never received any communication that Starlink was being misused.",
+     "start": 21.183,
+     "end": 27.438
+    }
+   ],
+   "words": [
+    {
+     "w": "Ukrainian",
+     "k": "ukrainian",
+     "start": 21.183,
+     "end": 21.848
+    },
+    {
+     "w": "officials",
+     "k": "officials",
+     "start": 21.848,
+     "end": 22.514
+    },
+    {
+     "w": "say",
+     "k": "say",
+     "start": 22.514,
+     "end": 22.78
+    },
+    {
+     "w": "they",
+     "k": "they",
+     "start": 22.78,
+     "end": 23.113
+    },
+    {
+     "w": "never",
+     "k": "never",
+     "start": 23.113,
+     "end": 23.512
+    },
+    {
+     "w": "received",
+     "k": "received",
+     "start": 23.512,
+     "end": 24.111
+    },
+    {
+     "w": "any",
+     "k": "any",
+     "start": 24.111,
+     "end": 24.377
+    },
+    {
+     "w": "communication",
+     "k": "communication",
+     "start": 24.377,
+     "end": 25.309
+    },
+    {
+     "w": "that",
+     "k": "that",
+     "start": 25.309,
+     "end": 25.641
+    },
+    {
+     "w": "Starlink",
+     "k": "starlink",
+     "start": 25.641,
+     "end": 26.24
+    },
+    {
+     "w": "was",
+     "k": "was",
+     "start": 26.24,
+     "end": 26.506
+    },
+    {
+     "w": "being",
+     "k": "being",
+     "start": 26.506,
+     "end": 26.906
+    },
+    {
+     "w": "misused.",
+     "k": "misused",
+     "start": 26.906,
+     "end": 27.438
+    }
+   ],
+   "vis": {
+    "type": "quote",
+    "quote": "Prior to SpaceX introducing speed-related restrictions, the Ukrainian side had never received any communication.",
+    "who": "Denys Sienik, Ukrainian Embassy",
+    "at": "say",
+    "photo": "clip-2.mp4",
+    "see": "Volodymyr Zelenskyy",
+    "credit": "FILE FOOTAGE: Jud McCranie, 2020, CC BY-SA 4.0",
+    "bg": "clip-2.mp4"
+   }
+  },
+  {
+   "id": "04-headline",
+   "start": 27.658,
+   "voStart": 27.758,
+   "dur": 6.539,
+   "text": "SpaceX later lifted the speed limit on official U.S. Air Force lines in Ukrainian-controlled territory.",
+   "src": "The Independent, Via Satellite",
+   "file": "stories/2026-12-24/2039-short/vo/scene-4.wav",
+   "sentences": [
+    {
+     "text": "SpaceX later lifted the speed limit on official U.S. Air Force lines in Ukrainian-controlled territory.",
+     "start": 27.758,
+     "end": 33.977
+    }
+   ],
+   "words": [
+    {
+     "w": "SpaceX",
+     "k": "spacex",
+     "start": 27.758,
+     "end": 28.181
+    },
+    {
+     "w": "later",
+     "k": "later",
+     "start": 28.181,
+     "end": 28.543
+    },
+    {
+     "w": "lifted",
+     "k": "lifted",
+     "start": 28.543,
+     "end": 28.966
+    },
+    {
+     "w": "the",
+     "k": "the",
+     "start": 28.966,
+     "end": 29.207
+    },
+    {
+     "w": "speed",
+     "k": "speed",
+     "start": 29.207,
+     "end": 29.569
+    },
+    {
+     "w": "limit",
+     "k": "limit",
+     "start": 29.569,
+     "end": 29.932
+    },
+    {
+     "w": "on",
+     "k": "on",
+     "start": 29.932,
+     "end": 30.113
+    },
+    {
+     "w": "official",
+     "k": "official",
+     "start": 30.113,
+     "end": 30.656
+    },
+    {
+     "w": "U.S.",
+     "k": "us",
+     "start": 30.656,
+     "end": 30.958
+    },
+    {
+     "w": "Air",
+     "k": "air",
+     "start": 30.958,
+     "end": 31.2
+    },
+    {
+     "w": "Force",
+     "k": "force",
+     "start": 31.2,
+     "end": 31.562
+    },
+    {
+     "w": "lines",
+     "k": "lines",
+     "start": 31.562,
+     "end": 31.924
+    },
+    {
+     "w": "in",
+     "k": "in",
+     "start": 31.924,
+     "end": 32.105
+    },
+    {
+     "w": "Ukrainian-controlled",
+     "k": "ukrainiancontrolled",
+     "start": 32.105,
+     "end": 33.373
+    },
+    {
+     "w": "territory.",
+     "k": "territory",
+     "start": 33.373,
+     "end": 33.977
+    }
+   ],
+   "vis": {
+    "type": "headline",
+    "kicker": "POLICY UPDATE",
+    "big": "Limit Lifted | For Officials",
+    "sub": "Government lines restored",
+    "subAt": "lifted",
+    "photo": "img-4.jpg",
+    "see": "US Capitol building",
+    "credit": "File photo: Antny08, CC0"
+   }
+  },
+  {
+   "id": "05-number",
+   "start": 34.197,
+   "voStart": 34.297,
+   "dur": 5.264,
+   "text": "Bipartisan U.S. senators are now calling for a Department of Defense investigation.",
+   "src": "Via Satellite, NTD News",
+   "file": "stories/2026-12-24/2039-short/vo/scene-5.wav",
+   "sentences": [
+    {
+     "text": "Bipartisan U.S. senators are now calling for a Department of Defense investigation.",
+     "start": 34.297,
+     "end": 39.241
+    }
+   ],
+   "words": [
+    {
+     "w": "Bipartisan",
+     "k": "bipartisan",
+     "start": 34.297,
+     "end": 34.952
+    },
+    {
+     "w": "U.S.",
+     "k": "us",
+     "start": 34.952,
+     "end": 35.25
+    },
+    {
+     "w": "senators",
+     "k": "senators",
+     "start": 35.25,
+     "end": 35.786
+    },
+    {
+     "w": "are",
+     "k": "are",
+     "start": 35.786,
+     "end": 36.024
+    },
+    {
+     "w": "now",
+     "k": "now",
+     "start": 36.024,
+     "end": 36.263
+    },
+    {
+     "w": "calling",
+     "k": "calling",
+     "start": 36.263,
+     "end": 36.739
+    },
+    {
+     "w": "for",
+     "k": "for",
+     "start": 36.739,
+     "end": 36.977
+    },
+    {
+     "w": "a",
+     "k": "a",
+     "start": 36.977,
+     "end": 37.097
+    },
+    {
+     "w": "Department",
+     "k": "department",
+     "start": 37.097,
+     "end": 37.752
+    },
+    {
+     "w": "of",
+     "k": "of",
+     "start": 37.752,
+     "end": 37.931
+    },
+    {
+     "w": "Defense",
+     "k": "defense",
+     "start": 37.931,
+     "end": 38.407
+    },
+    {
+     "w": "investigation.",
+     "k": "investigation",
+     "start": 38.407,
+     "end": 39.241
+    }
+   ],
+   "vis": {
+    "type": "number",
+    "title": "Senators demanding inquiry",
+    "items": [
+     {
+      "value": "9",
+      "label": "U.S. senators",
+      "at": "senators"
+     }
+    ],
+    "bg": "clip-0.mp4",
+    "credit": "FILE FOOTAGE: Jud McCranie, 2020, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "06-outro",
+   "start": 39.461,
+   "voStart": 39.561,
+   "dur": 9.065,
+   "text": "How should private tech companies manage military use of their networks? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "file": "stories/2026-12-24/2039-short/vo/scene-6.wav",
+   "sentences": [
+    {
+     "text": "How should private tech companies manage military use of their networks? Tell us in the comments. Follow for news every hour.",
+     "start": 39.561,
+     "end": 47.426
+    }
+   ],
+   "words": [
+    {
+     "w": "How",
+     "k": "how",
+     "start": 39.561,
+     "end": 39.813
+    },
+    {
+     "w": "should",
+     "k": "should",
+     "start": 39.813,
+     "end": 40.253
+    },
+    {
+     "w": "private",
+     "k": "private",
+     "start": 40.253,
+     "end": 40.756
+    },
+    {
+     "w": "tech",
+     "k": "tech",
+     "start": 40.756,
+     "end": 41.071
+    },
+    {
+     "w": "companies",
+     "k": "companies",
+     "start": 41.071,
+     "end": 41.7
+    },
+    {
+     "w": "manage",
+     "k": "manage",
+     "start": 41.7,
+     "end": 42.141
+    },
+    {
+     "w": "military",
+     "k": "military",
+     "start": 42.141,
+     "end": 42.707
+    },
+    {
+     "w": "use",
+     "k": "use",
+     "start": 42.707,
+     "end": 42.959
+    },
+    {
+     "w": "of",
+     "k": "of",
+     "start": 42.959,
+     "end": 43.147
+    },
+    {
+     "w": "their",
+     "k": "their",
+     "start": 43.147,
+     "end": 43.525
+    },
+    {
+     "w": "networks?",
+     "k": "networks",
+     "start": 43.525,
+     "end": 44.154
+    },
+    {
+     "w": "Tell",
+     "k": "tell",
+     "start": 44.154,
+     "end": 44.469
+    },
+    {
+     "w": "us",
+     "k": "us",
+     "start": 44.469,
+     "end": 44.658
+    },
+    {
+     "w": "in",
+     "k": "in",
+     "start": 44.658,
+     "end": 44.846
+    },
+    {
+     "w": "the",
+     "k": "the",
+     "start": 44.846,
+     "end": 45.098
+    },
+    {
+     "w": "comments.",
+     "k": "comments",
+     "start": 45.098,
+     "end": 45.727
+    },
+    {
+     "w": "Follow",
+     "k": "follow",
+     "start": 45.727,
+     "end": 46.168
+    },
+    {
+     "w": "for",
+     "k": "for",
+     "start": 46.168,
+     "end": 46.419
+    },
+    {
+     "w": "news",
+     "k": "news",
+     "start": 46.419,
+     "end": 46.734
+    },
+    {
+     "w": "every",
+     "k": "every",
+     "start": 46.734,
+     "end": 47.111
+    },
+    {
+     "w": "hour.",
+     "k": "hour",
+     "start": 47.111,
+     "end": 47.426
+    }
+   ],
+   "vis": {
+    "type": "outro",
+    "q": "How should tech companies manage military networks?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "cues": {
+  "boom": {
+   "t": 0,
+   "sfx": "boom"
+  },
+  "01-quote.in": {
+   "t": 8.316,
+   "sfx": "whoosh"
+  },
+  "01-quote.q": {
+   "t": 8.756,
+   "sfx": "stamp"
+  },
+  "02-headline.in": {
+   "t": 15.237,
+   "sfx": "whoosh"
+  },
+  "02-headline.big": {
+   "t": 15.287,
+   "sfx": "thud"
+  },
+  "03-quote.in": {
+   "t": 21.083,
+   "sfx": "whoosh"
+  },
+  "03-quote.q": {
+   "t": 22.514,
+   "sfx": "stamp"
+  },
+  "04-headline.in": {
+   "t": 27.658,
+   "sfx": "whoosh"
+  },
+  "04-headline.big": {
+   "t": 27.708,
+   "sfx": "thud"
+  },
+  "05-number.in": {
+   "t": 34.197,
+   "sfx": "whoosh"
+  },
+  "05-number.n0": {
+   "t": 35.25,
+   "sfx": "ticks12"
+  },
+  "05-number.n0end": {
+   "t": 36.25,
+   "sfx": "stamp"
+  },
+  "06-outro.in": {
+   "t": 39.461,
+   "sfx": "whoosh"
+  },
+  "06-outro.q": {
+   "t": 39.561,
+   "sfx": "stamp"
+  },
+  "06-outro.cta": {
+   "t": 39.561,
+   "sfx": "pop"
+  }
+ },
+ "sources": [
+  "The Independent: https://www.independent.co.uk/news/world/europe/spacex-starlink-russia-ukraine-war-drones-b3107942.html",
+  "Via Satellite: https://www.satellitetoday.com/government-military/2026/12/23/spacex-confirms-it-slowed-ukraines-starlink-access/",
+  "CBS News: https://www.cbsnews.com/news/ukraine-starlink-spacex-restriction-explanation/",
+  "AeroTime: https://www.aerotime.aero/articles/elon-musk-spacex-ukraine-starlink-access-constrained",
+  "NTD News: https://www.ntd.com/spacex-confirms-it-limited-starlink-starshield-in-ukraine-over-drone-warfare_1192936.html"
+ ],
+ "date": "Dec 24, 2026",
+ "region": "Ukraine",
+ "tension": "03-quote"
+}
