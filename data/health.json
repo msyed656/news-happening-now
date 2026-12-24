@@ -1,12 +1,6 @@
 {
  "checks": [
   {
-   "at": "2026-12-19T08:42:50.734Z",
-   "ok": true,
-   "problems": [],
-   "actions": []
-  },
-  {
    "at": "2026-12-19T09:09:25.116Z",
    "ok": false,
    "problems": [
@@ -7410,7 +7404,26 @@
    "actions": [
     "restarted the hourly Short chain"
    ]
+  },
+  {
+   "at": "2026-12-24T20:19:44.250Z",
+   "ok": false,
+   "problems": [
+    {
+     "what": "Run 51646009386 failed",
+     "detail": "The script did not pass the format gate.",
+     "fix": "retry",
+     "log": "make\tMake the video\t2026-12-24T20:13:49.5306333Z if (!out) throw new Error('script failed the format gate');\nmake\tMake the video\t2026-12-24T20:13:49.5308109Z Error: script failed the format gate\nmake\tMake the video\t2026-12-24T20:13:49.5390458Z ##[error]Process completed with exit code 1."
+    },
+    {
+     "what": "Run 51640571248 failed",
+     "detail": "No story passed the fact check this hour (fewer than 2 independent outlets). Nothing was published, on purpose.",
+     "fix": "retry",
+     "log": "make\tUNKNOWN STEP\t2026-12-24T18:38:57.4081800Z (node:4184) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.\nmake\tUNKNOWN STEP\t2026-12-24T18:39:16.6385588Z if (!story) throw new Error('no candidate had 2+ independent sources; nothing made');\nmake\tUNKNOWN STEP\t2026-12-24T18:39:16.6386955Z Error: no candidate had 2+ independent sources; nothing made\nmake\tUNKNOWN STEP\t2026-12-24T18:39:16.6504376Z ##[error]Process completed with exit code 1.\nmake\tUNKNOWN STEP\t2026-12-24T18:39:17.4448883Z ^[[36;1mgit commit -qm \"story: $(cat .last-story 2>/dev/null || echo failed run)\"^[[0m\nmake\tUNKNOWN STEP\t2026-12-24T18:39:17.4449562Z ^[[36;1m# several runs can finish together: retry, and on a clash keep this run's records (never fails the run)^[[0m"
+    }
+   ],
+   "actions": []
   }
  ],
- "status": "Hourly Short is late; Run 51646009386 failed; Run 51640571248 failed"
+ "status": "Run 51646009386 failed; Run 51640571248 failed"
 }
