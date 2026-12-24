@@ -1,0 +1,246 @@
+{
+ "id": "2339-short",
+ "flavor": "care",
+ "format": "short",
+ "style": "poster",
+ "tone": "serious",
+ "comp": "studio",
+ "voice": "ms:en-US-BrianNeural",
+ "date": "Dec 24, 2026",
+ "region": "United States",
+ "title": "Christmas Eve Storm Cancels Hundreds of Flights Across East Coast #shorts",
+ "story": "Hundreds of flights cancelled, thousands delayed as Christmas Eve storm batters the East Coast - ABC News",
+ "sources": [
+  "ABC7 New York: https://abc7ny.com/story/christmas-eve-storm-brings-flood-threat-east-coast-blizzard-conditions-midwest/20193357/",
+  "Tampa Free Press: https://www.tampafp.com/nearly-3000-flights-delayed-hundreds-canceled-as-christmas-eve-storms-snarl-holiday-travel/",
+  "International Business Times: https://mx.ibtimes.com/winter-storm-us-flight-disruptions-8867"
+ ],
+ "image_queries": [
+  "LaGuardia Airport",
+  "Newark Liberty International Airport"
+ ],
+ "footage_queries": [
+  "New York airport terminal",
+  "Boston Logan airport",
+  "Chicago OHare airport",
+  "Minneapolis airport",
+  "Tampa International Airport",
+  "New York street flooding",
+  "winter snow storm",
+  "airport departures board",
+  "stranded holiday travelers",
+  "airplane on tarmac"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "Hundreds of flights are cancelled and thousands delayed as a powerful storm system hits on Christmas Eve.",
+   "src": "Tampa Free Press; International Business Times",
+   "vis": {
+    "type": "headline",
+    "kicker": "TRAVEL CHAOS",
+    "big": "Hundreds Canceled | On Christmas Eve",
+    "sub": "Storm batters East Coast",
+    "subAt": "storm",
+    "photo": "img-0.jpg",
+    "see": "LaGuardia Airport",
+    "credit": "File photo: Patrick Handrigan, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "01-photo",
+   "text": "ABC7 New York reports that more than 50 million people are under a flood watch from Delaware to Maine.",
+   "src": "ABC7 New York",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-0.mp4",
+    "caption": "Flood watch for millions",
+    "see": "New York street flooding",
+    "credit": "FILE FOOTAGE: U.S. Department of Homeland Security, 2022, Public domain (US government, DVIDS)"
+   }
+  },
+  {
+   "id": "02-number",
+   "text": "International Business Times reports that FlightAware data shows nearly 500 cancellations and over 3,000 delays by midday.",
+   "src": "International Business Times",
+   "vis": {
+    "type": "number",
+    "title": "Flight Disruptions",
+    "items": [
+     {
+      "value": "500",
+      "label": "cancellations",
+      "at": "cancellations"
+     },
+     {
+      "value": "3,000",
+      "label": "delays",
+      "at": "delays"
+     }
+    ],
+    "bg": "clip-0.mp4",
+    "credit": "FILE FOOTAGE: U.S. Department of Homeland Security, 2022, Public domain (US government, DVIDS)"
+   }
+  },
+  {
+   "id": "03-photo",
+   "text": "Ground stops hit airports in New York and Tampa, while a Delta flight slid off a taxiway in Minneapolis.",
+   "src": "ABC7 New York",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-1.mp4",
+    "caption": "Ground stops at major hubs",
+    "see": "Minneapolis Saint Paul International Airport",
+    "credit": "FILE FOOTAGE: Minnesota National Guard, 2025, Public domain (US government, DVIDS)"
+   }
+  },
+  {
+   "id": "04-number",
+   "text": "About 250,000 homes and businesses lost power, mainly across New York, Connecticut, and Michigan.",
+   "src": "International Business Times",
+   "vis": {
+    "type": "number",
+    "title": "Power Outages",
+    "items": [
+     {
+      "value": "250,000",
+      "label": "homes and businesses",
+      "at": "homes"
+     }
+    ],
+    "bg": "clip-5.mp4",
+    "credit": "FILE FOOTAGE: 26th Marine Expeditionary Unit, 2012, Public domain (US government, DVIDS)"
+   }
+  },
+  {
+   "id": "05-headline",
+   "text": "Authorities advise travelers to check flight status and monitor local weather alerts before heading out.",
+   "src": "International Business Times",
+   "vis": {
+    "type": "headline",
+    "kicker": "STAY INFORMED",
+    "big": "Check Flight Status | Before Travel",
+    "sub": "Warnings remain active",
+    "subAt": "active",
+    "photo": "clip-5.mp4",
+    "see": "Boston Logan International Airport",
+    "credit": "FILE FOOTAGE: 26th Marine Expeditionary Unit, 2012, Public domain (US government, DVIDS)"
+   }
+  },
+  {
+   "id": "06-outro",
+   "text": "How can airlines better handle major holiday storm disruptions? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How can airlines handle storm disruptions?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Patrick Handrigan, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LaGuardia_Airport.JPG",
+   "title": "LaGuardia Airport.JPG",
+   "q": "LaGuardia Airport"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: 4300streetcar, CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Minneapolis%E2%80%93Saint_Paul_International_Airport_from_arriving_Delta_flight_July_2017.jpg",
+   "title": "Minneapolis–Saint Paul International Airport from arriving Delta flight July 2017.jpg",
+   "q": "Minneapolis Saint Paul International Airport"
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: Sharon Hahn Darlin, CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Logan_International_Airport_(BOS),_Boston,_Massachusetts_June_2024.jpg",
+   "title": "Logan International Airport (BOS), Boston, Massachusetts June 2024.jpg",
+   "q": "Boston Logan International Airport"
+  },
+  {
+   "file": "img-3.jpg",
+   "credit": "File photo: Ptrump16, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LaGuardia_Airport_-_Piedmont_-_US_Airways_-_JetBlue.jpg",
+   "title": "LaGuardia Airport - Piedmont - US Airways - JetBlue.jpg",
+   "q": "LaGuardia Airport"
+  },
+  {
+   "file": "img-4.jpg",
+   "credit": "File photo: Fan Railer (talk), Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Newark_Liberty_International_Airport_from_the_Air.jpg",
+   "title": "Newark Liberty International Airport from the Air.jpg",
+   "q": "Newark Liberty International Airport"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: U.S. Department of Homeland Security, 2022, Public domain (US government, DVIDS)",
+   "old": true,
+   "rel": true,
+   "page": "https://www.dvidshub.net/video/859758/dhs-officials-meet-with-ny-law-enforcement",
+   "title": "DHS Officials Meet with NY Law Enforcement",
+   "q": "LaGuardia Airport",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: Minnesota National Guard, 2025, Public domain (US government, DVIDS)",
+   "old": true,
+   "rel": true,
+   "page": "https://www.dvidshub.net/video/991455/volunteers-honored-msp-armed-forces-service-center",
+   "title": "Volunteers Honored at the MSP Armed Forces Service Center",
+   "q": "Minneapolis airport",
+   "seg": 0
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "FILE FOOTAGE: Fish &amp; Trips, feb , CC BY 3.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:HOUSTON_TEXAS_WINTER_SNOW_STORM_OF_2021_DJI_MAVIC_MINI_2.webm",
+   "title": "HOUSTON TEXAS WINTER SNOW STORM OF 2021 DJI MAVIC MINI 2.webm",
+   "q": "winter snow storm",
+   "seg": 0
+  },
+  {
+   "file": "clip-3.mp4",
+   "credit": "FILE FOOTAGE: Fish &amp; Trips, feb , CC BY 3.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:HOUSTON_TEXAS_WINTER_SNOW_STORM_OF_2021_DJI_MAVIC_MINI_2.webm",
+   "title": "HOUSTON TEXAS WINTER SNOW STORM OF 2021 DJI MAVIC MINI 2.webm",
+   "q": "winter snow storm",
+   "seg": 1
+  },
+  {
+   "file": "clip-4.mp4",
+   "credit": "FILE FOOTAGE: Fish &amp; Trips, feb , CC BY 3.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:HOUSTON_TEXAS_WINTER_SNOW_STORM_OF_2021_DJI_MAVIC_MINI_2.webm",
+   "title": "HOUSTON TEXAS WINTER SNOW STORM OF 2021 DJI MAVIC MINI 2.webm",
+   "q": "winter snow storm",
+   "seg": 2
+  },
+  {
+   "file": "clip-5.mp4",
+   "credit": "FILE FOOTAGE: 26th Marine Expeditionary Unit, 2012, Public domain (US government, DVIDS)",
+   "old": true,
+   "rel": true,
+   "page": "https://www.dvidshub.net/video/160619/26th-meu-hurricane-sandy-response",
+   "title": "26th MEU Hurricane Sandy Response",
+   "q": "LaGuardia Airport",
+   "seg": 0
+  }
+ ],
+ "ms_voice": "en-US-Brian:DragonHDLatestNeural",
+ "ms_fallback": "en-US-BrianNeural",
+ "ms_rate": "+0%",
+ "ms_pitch": "+0Hz",
+ "ms_volume": "+0%",
+ "ms_punch": "soft"
+}
