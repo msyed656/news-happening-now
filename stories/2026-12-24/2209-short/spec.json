@@ -1,0 +1,267 @@
+{
+ "id": "2209-short",
+ "flavor": "care",
+ "format": "short",
+ "style": "editorial",
+ "tone": "serious",
+ "comp": "studio",
+ "voice": "ms:en-US-BrianNeural",
+ "date": "Dec 24, 2026",
+ "region": "U.S.",
+ "title": "Christmas Eve Travel Disrupted By Winter Storms #shorts",
+ "story": "The weather outside is frightful: Christmas Eve travelers face delayed flights and flooded roads",
+ "sources": [
+  "The Philadelphia Inquirer: https://www.inquirer.com/weather/christmas-eve-travel-weather-delays-rain-snow-20261224.html",
+  "WESH: https://www.wesh.com/article/christmas-eve-travel-delays-orlando-international-airport-mco/74791433"
+ ],
+ "image_queries": [
+  "Orlando International Airport",
+  "snow covered road"
+ ],
+ "footage_queries": [
+  "Orlando International Airport",
+  "snow covered road",
+  "Iowa winter storm",
+  "Boston airport",
+  "New York airport",
+  "flooded street",
+  "blizzard snow",
+  "power outage",
+  "interstate traffic",
+  "airport terminal"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "More than 121 million people expected to travel faced major delays on Christmas Eve.",
+   "src": "The Philadelphia Inquirer",
+   "vis": {
+    "type": "headline",
+    "kicker": "TRAVEL CHAOS",
+    "big": "121 Million | Face Delays",
+    "sub": "Winter storms hit holiday travel",
+    "subAt": "delays",
+    "photo": "img-0.jpg",
+    "see": "Orlando International Airport",
+    "credit": "File photo: Dough4872, Public domain"
+   }
+  },
+  {
+   "id": "01-photo",
+   "text": "Snow dumped over a foot in parts of central Iowa and stranded drivers.",
+   "src": "The Philadelphia Inquirer",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-0.mp4",
+    "caption": "Snow-covered roads in Iowa",
+    "see": "snow covered road",
+    "at": "Iowa",
+    "credit": "FILE FOOTAGE: U.S. Army Corps of Engineers Headquarters, 2026, Public domain (US government, DVIDS)"
+   }
+  },
+  {
+   "id": "02-number",
+   "text": "FlightAware listed over 1,000 delays and nearly 300 cancellations on Thursday.",
+   "src": "The Philadelphia Inquirer",
+   "vis": {
+    "type": "number",
+    "title": "Flight Disruptions",
+    "items": [
+     {
+      "value": "1,000",
+      "label": "delays",
+      "at": "delays"
+     },
+     {
+      "value": "300",
+      "label": "cancellations",
+      "at": "cancellations"
+     }
+    ],
+    "bg": "clip-3.mp4",
+    "credit": "FILE FOOTAGE: Benoît Prieur, 2014, CC0"
+   }
+  },
+  {
+   "id": "03-quote",
+   "text": "Traveler Harlem Smith stated, “Honestly, I’ve been here for a whole 24 hours now.”",
+   "src": "The Philadelphia Inquirer",
+   "vis": {
+    "type": "quote",
+    "quote": "Honestly, I’ve been here for a whole 24 hours now",
+    "who": "Harlem Smith, traveler",
+    "at": "hours",
+    "bg": "clip-0.mp4",
+    "credit": "FILE FOOTAGE: U.S. Army Corps of Engineers Headquarters, 2026, Public domain (US government, DVIDS)"
+   }
+  },
+  {
+   "id": "04-headline",
+   "text": "More than 240,000 customers lost power as high winds and heavy rain hit.",
+   "src": "The Philadelphia Inquirer",
+   "vis": {
+    "type": "headline",
+    "kicker": "POWER CUTS",
+    "big": "240,000 Homes | Without Power",
+    "sub": "High winds and rain cause outages",
+    "subAt": "power",
+    "photo": "clip-1.mp4",
+    "see": "power outage",
+    "credit": "FILE FOOTAGE: Indiana National Guard Headquarters, 2022, Public domain (US government, DVIDS)"
+   }
+  },
+  {
+   "text": "According to The Philadelphia Inquirer, Iowa State Patrol fielded nearly 500 calls for service while storms brought high wind gusts of up to 50 mph.",
+   "src": "The Philadelphia Inquirer",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-2.mp4",
+    "caption": "Iowa Storm Impacts",
+    "see": "Iowa State Patrol",
+    "credit": "FILE FOOTAGE: Benoît Prieur, 2014, CC0"
+   },
+   "id": "05-photo"
+  },
+  {
+   "id": "06-outro",
+   "text": "What should airlines and cities do differently to prevent holiday travel gridlock? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How can we prevent holiday travel gridlock?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Dough4872, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Orlando_International_Airport_terminal_from_arriving_airplane.jpg",
+   "title": "Orlando International Airport terminal from arriving airplane.jpg",
+   "q": "Orlando International Airport"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: Raymond Wambsgans, CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Iowa_State_Patrol_Chevrolet_Tahoe_No._458.jpg",
+   "title": "Iowa State Patrol Chevrolet Tahoe No. 458.jpg",
+   "q": "Iowa State Patrol"
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: Slamforeman, CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Orlando_International_Airport_Chapel.jpg",
+   "title": "Orlando International Airport Chapel.jpg",
+   "q": "Orlando International Airport"
+  },
+  {
+   "file": "img-3.jpg",
+   "credit": "File photo: Peter Cooper Jr., CC0",
+   "page": "https://commons.wikimedia.org/wiki/File:Snow-covered_swamp_by_Hill_Road,_Charlton_MA,_2025-01-20.jpg",
+   "title": "Snow-covered swamp by Hill Road, Charlton MA, 2025-01-20.jpg",
+   "q": "snow covered road"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: U.S. Army Corps of Engineers Headquarters, 2026, Public domain (US government, DVIDS)",
+   "old": true,
+   "rel": true,
+   "page": "https://www.dvidshub.net/video/993992/travel-conditions-louisiana",
+   "title": "Travel Conditions in Louisiana",
+   "q": "snow covered road",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: Indiana National Guard Headquarters, 2022, Public domain (US government, DVIDS)",
+   "old": true,
+   "rel": true,
+   "page": "https://www.dvidshub.net/video/830306/blizzard-blast-2022",
+   "title": "Blizzard Blast 2022",
+   "q": "snow covered road",
+   "seg": 0
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "FILE FOOTAGE: Benoît Prieur, 2014, CC0",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Boston_Airport_-_Snow_and_engines.ogv",
+   "title": "Boston Airport - Snow and engines.ogv",
+   "q": "Boston airport",
+   "seg": 0
+  },
+  {
+   "file": "clip-3.mp4",
+   "credit": "FILE FOOTAGE: Benoît Prieur, 2014, CC0",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Boston_Airport_-_Snow_and_engines.ogv",
+   "title": "Boston Airport - Snow and engines.ogv",
+   "q": "Boston airport",
+   "seg": 1
+  },
+  {
+   "file": "clip-4.mp4",
+   "credit": "FILE FOOTAGE: Ayaosigodfrey, 2023, CC BY-SA 4.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Flooded_Street_of_Obiwali_road_in_Rumuigbo_Rivers_State_after_a_heavy_down_pour.webm",
+   "title": "Flooded Street of Obiwali road in Rumuigbo Rivers State after a heavy down pour.webm",
+   "q": "flooded street",
+   "seg": 0
+  },
+  {
+   "file": "clip-5.mp4",
+   "credit": "FILE FOOTAGE: Ayaosigodfrey, 2023, CC BY-SA 4.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Flooded_Street_of_Obiwali_road_in_Rumuigbo_Rivers_State_after_a_heavy_down_pour.webm",
+   "title": "Flooded Street of Obiwali road in Rumuigbo Rivers State after a heavy down pour.webm",
+   "q": "flooded street",
+   "seg": 1
+  },
+  {
+   "file": "clip-6.mp4",
+   "credit": "FILE FOOTAGE: Ayaosigodfrey, 2023, CC BY-SA 4.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Flooded_Street_of_Obiwali_road_in_Rumuigbo_Rivers_State_after_a_heavy_down_pour.webm",
+   "title": "Flooded Street of Obiwali road in Rumuigbo Rivers State after a heavy down pour.webm",
+   "q": "flooded street",
+   "seg": 2
+  },
+  {
+   "file": "clip-7.mp4",
+   "credit": "FILE FOOTAGE: GOES imagery: CSU/CIRA &amp; NOAA, Take, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Major_Winter_Storm_and_Blizzard_Pummel_Great_Lakes_in_Snow_(CIRA_2026-03-16_-_nolabels).webm",
+   "title": "Major Winter Storm and Blizzard Pummel Great Lakes in Snow (CIRA 2026-03-16 - nolabels).webm",
+   "q": "blizzard snow",
+   "seg": 0
+  },
+  {
+   "file": "clip-8.mp4",
+   "credit": "FILE FOOTAGE: Don Ramey Logan, 2015, CC BY-SA 4.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Beijing_Capital_International_Airport_Terminal_3_water_display_by_Don_Ramey_Logan.webm",
+   "title": "Beijing Capital International Airport Terminal 3 water display by Don Ramey Logan.webm",
+   "q": "airport terminal",
+   "seg": 0
+  }
+ ],
+ "ipa": {
+  "Inquirer": "ɪnˈkwaɪɚɹ"
+ },
+ "ms_voice": "en-US-Brian:DragonHDLatestNeural",
+ "ms_fallback": "en-US-BrianNeural",
+ "ms_rate": "+0%",
+ "ms_pitch": "+0Hz",
+ "ms_volume": "+0%",
+ "ms_punch": "soft"
+}

@@ -1,0 +1,944 @@
+{
+ "fps": 30,
+ "total": 53.377,
+ "width": 1080,
+ "height": 1920,
+ "style": "editorial",
+ "tone": "serious",
+ "backdrop": "img-0.jpg",
+ "scenes": [
+  {
+   "id": "00-headline",
+   "start": 0,
+   "voStart": 0.55,
+   "dur": 7.074,
+   "text": "More than 121 million people expected to travel faced major delays on Christmas Eve.",
+   "src": "The Philadelphia Inquirer",
+   "file": "stories/2026-12-24/2209-short/vo/scene-0.wav",
+   "sentences": [
+    {
+     "text": "More than 121 million people expected to travel faced major delays on Christmas Eve.",
+     "start": 0.55,
+     "end": 6.854
+    }
+   ],
+   "words": [
+    {
+     "w": "More",
+     "k": "more",
+     "start": 0.55,
+     "end": 0.925
+    },
+    {
+     "w": "than",
+     "k": "than",
+     "start": 0.925,
+     "end": 1.3
+    },
+    {
+     "w": "121",
+     "k": "121",
+     "start": 1.3,
+     "end": 1.601
+    },
+    {
+     "w": "million",
+     "k": "million",
+     "start": 1.601,
+     "end": 2.201
+    },
+    {
+     "w": "people",
+     "k": "people",
+     "start": 2.201,
+     "end": 2.726
+    },
+    {
+     "w": "expected",
+     "k": "expected",
+     "start": 2.726,
+     "end": 3.402
+    },
+    {
+     "w": "to",
+     "k": "to",
+     "start": 3.402,
+     "end": 3.627
+    },
+    {
+     "w": "travel",
+     "k": "travel",
+     "start": 3.627,
+     "end": 4.152
+    },
+    {
+     "w": "faced",
+     "k": "faced",
+     "start": 4.152,
+     "end": 4.603
+    },
+    {
+     "w": "major",
+     "k": "major",
+     "start": 4.603,
+     "end": 5.053
+    },
+    {
+     "w": "delays",
+     "k": "delays",
+     "start": 5.053,
+     "end": 5.578
+    },
+    {
+     "w": "on",
+     "k": "on",
+     "start": 5.578,
+     "end": 5.803
+    },
+    {
+     "w": "Christmas",
+     "k": "christmas",
+     "start": 5.803,
+     "end": 6.554
+    },
+    {
+     "w": "Eve.",
+     "k": "eve",
+     "start": 6.554,
+     "end": 6.854
+    }
+   ],
+   "vis": {
+    "type": "headline",
+    "kicker": "TRAVEL CHAOS",
+    "big": "121 Million | Face Delays",
+    "sub": "Winter storms hit holiday travel",
+    "subAt": "delays",
+    "photo": "img-0.jpg",
+    "see": "Orlando International Airport",
+    "credit": "File photo: Dough4872, Public domain"
+   }
+  },
+  {
+   "id": "01-photo",
+   "start": 7.074,
+   "voStart": 7.174,
+   "dur": 4.87,
+   "text": "Snow dumped over a foot in parts of central Iowa and stranded drivers.",
+   "src": "The Philadelphia Inquirer",
+   "file": "stories/2026-12-24/2209-short/vo/scene-1.wav",
+   "sentences": [
+    {
+     "text": "Snow dumped over a foot in parts of central Iowa and stranded drivers.",
+     "start": 7.174,
+     "end": 11.724
+    }
+   ],
+   "words": [
+    {
+     "w": "Snow",
+     "k": "snow",
+     "start": 7.174,
+     "end": 7.499
+    },
+    {
+     "w": "dumped",
+     "k": "dumped",
+     "start": 7.499,
+     "end": 7.954
+    },
+    {
+     "w": "over",
+     "k": "over",
+     "start": 7.954,
+     "end": 8.279
+    },
+    {
+     "w": "a",
+     "k": "a",
+     "start": 8.279,
+     "end": 8.409
+    },
+    {
+     "w": "foot",
+     "k": "foot",
+     "start": 8.409,
+     "end": 8.734
+    },
+    {
+     "w": "in",
+     "k": "in",
+     "start": 8.734,
+     "end": 8.929
+    },
+    {
+     "w": "parts",
+     "k": "parts",
+     "start": 8.929,
+     "end": 9.319
+    },
+    {
+     "w": "of",
+     "k": "of",
+     "start": 9.319,
+     "end": 9.514
+    },
+    {
+     "w": "central",
+     "k": "central",
+     "start": 9.514,
+     "end": 10.034
+    },
+    {
+     "w": "Iowa",
+     "k": "iowa",
+     "start": 10.034,
+     "end": 10.359
+    },
+    {
+     "w": "and",
+     "k": "and",
+     "start": 10.359,
+     "end": 10.619
+    },
+    {
+     "w": "stranded",
+     "k": "stranded",
+     "start": 10.619,
+     "end": 11.204
+    },
+    {
+     "w": "drivers.",
+     "k": "drivers",
+     "start": 11.204,
+     "end": 11.724
+    }
+   ],
+   "vis": {
+    "type": "photo",
+    "photo": "clip-0.mp4",
+    "caption": "Snow-covered roads in Iowa",
+    "see": "snow covered road",
+    "at": "Iowa",
+    "credit": "FILE FOOTAGE: U.S. Army Corps of Engineers Headquarters, 2026, Public domain (US government, DVIDS)"
+   }
+  },
+  {
+   "id": "02-number",
+   "start": 11.944,
+   "voStart": 12.044,
+   "dur": 6.682,
+   "text": "FlightAware listed over 1,000 delays and nearly 300 cancellations on Thursday.",
+   "src": "The Philadelphia Inquirer",
+   "file": "stories/2026-12-24/2209-short/vo/scene-2.wav",
+   "sentences": [
+    {
+     "text": "FlightAware listed over 1,000 delays and nearly 300 cancellations on Thursday.",
+     "start": 12.044,
+     "end": 18.406
+    }
+   ],
+   "words": [
+    {
+     "w": "FlightAware",
+     "k": "flightaware",
+     "start": 12.044,
+     "end": 13.023
+    },
+    {
+     "w": "listed",
+     "k": "listed",
+     "start": 13.023,
+     "end": 13.594
+    },
+    {
+     "w": "over",
+     "k": "over",
+     "start": 13.594,
+     "end": 14.002
+    },
+    {
+     "w": "1,000",
+     "k": "1000",
+     "start": 14.002,
+     "end": 14.491
+    },
+    {
+     "w": "delays",
+     "k": "delays",
+     "start": 14.491,
+     "end": 15.062
+    },
+    {
+     "w": "and",
+     "k": "and",
+     "start": 15.062,
+     "end": 15.388
+    },
+    {
+     "w": "nearly",
+     "k": "nearly",
+     "start": 15.388,
+     "end": 15.959
+    },
+    {
+     "w": "300",
+     "k": "300",
+     "start": 15.959,
+     "end": 16.285
+    },
+    {
+     "w": "cancellations",
+     "k": "cancellations",
+     "start": 16.285,
+     "end": 17.427
+    },
+    {
+     "w": "on",
+     "k": "on",
+     "start": 17.427,
+     "end": 17.672
+    },
+    {
+     "w": "Thursday.",
+     "k": "thursday",
+     "start": 17.672,
+     "end": 18.406
+    }
+   ],
+   "vis": {
+    "type": "number",
+    "title": "Flight Disruptions",
+    "items": [
+     {
+      "value": "1,000",
+      "label": "delays",
+      "at": "delays"
+     },
+     {
+      "value": "300",
+      "label": "cancellations",
+      "at": "cancellations"
+     }
+    ],
+    "bg": "clip-3.mp4",
+    "credit": "FILE FOOTAGE: Benoît Prieur, 2014, CC0"
+   }
+  },
+  {
+   "id": "03-quote",
+   "start": 18.626,
+   "voStart": 18.726,
+   "dur": 5.527,
+   "text": "Traveler Harlem Smith stated, “Honestly, I’ve been here for a whole 24 hours now.”",
+   "src": "The Philadelphia Inquirer",
+   "file": "stories/2026-12-24/2209-short/vo/scene-3.wav",
+   "sentences": [
+    {
+     "text": "Traveler Harlem Smith stated, “Honestly, I’ve been here for a whole 24 hours now.”",
+     "start": 18.726,
+     "end": 23.933
+    }
+   ],
+   "words": [
+    {
+     "w": "Traveler",
+     "k": "traveler",
+     "start": 18.726,
+     "end": 19.298
+    },
+    {
+     "w": "Harlem",
+     "k": "harlem",
+     "start": 19.298,
+     "end": 19.742
+    },
+    {
+     "w": "Smith",
+     "k": "smith",
+     "start": 19.742,
+     "end": 20.123
+    },
+    {
+     "w": "stated,",
+     "k": "stated",
+     "start": 20.123,
+     "end": 20.631
+    },
+    {
+     "w": "“Honestly,",
+     "k": "honestly",
+     "start": 20.631,
+     "end": 21.33
+    },
+    {
+     "w": "I’ve",
+     "k": "ive",
+     "start": 21.33,
+     "end": 21.647
+    },
+    {
+     "w": "been",
+     "k": "been",
+     "start": 21.647,
+     "end": 21.965
+    },
+    {
+     "w": "here",
+     "k": "here",
+     "start": 21.965,
+     "end": 22.282
+    },
+    {
+     "w": "for",
+     "k": "for",
+     "start": 22.282,
+     "end": 22.536
+    },
+    {
+     "w": "a",
+     "k": "a",
+     "start": 22.536,
+     "end": 22.663
+    },
+    {
+     "w": "whole",
+     "k": "whole",
+     "start": 22.663,
+     "end": 23.044
+    },
+    {
+     "w": "24",
+     "k": "24",
+     "start": 23.044,
+     "end": 23.235
+    },
+    {
+     "w": "hours",
+     "k": "hours",
+     "start": 23.235,
+     "end": 23.616
+    },
+    {
+     "w": "now.”",
+     "k": "now",
+     "start": 23.616,
+     "end": 23.933
+    }
+   ],
+   "vis": {
+    "type": "quote",
+    "quote": "Honestly, I’ve been here for a whole 24 hours now",
+    "who": "Harlem Smith, traveler",
+    "at": "hours",
+    "bg": "clip-0.mp4",
+    "credit": "FILE FOOTAGE: U.S. Army Corps of Engineers Headquarters, 2026, Public domain (US government, DVIDS)"
+   }
+  },
+  {
+   "id": "04-headline",
+   "start": 24.153,
+   "voStart": 24.253,
+   "dur": 6.778,
+   "text": "More than 240,000 customers lost power as high winds and heavy rain hit.",
+   "src": "The Philadelphia Inquirer",
+   "file": "stories/2026-12-24/2209-short/vo/scene-4.wav",
+   "sentences": [
+    {
+     "text": "More than 240,000 customers lost power as high winds and heavy rain hit.",
+     "start": 24.253,
+     "end": 30.711
+    }
+   ],
+   "words": [
+    {
+     "w": "More",
+     "k": "more",
+     "start": 24.253,
+     "end": 24.701
+    },
+    {
+     "w": "than",
+     "k": "than",
+     "start": 24.701,
+     "end": 25.15
+    },
+    {
+     "w": "240,000",
+     "k": "240000",
+     "start": 25.15,
+     "end": 25.868
+    },
+    {
+     "w": "customers",
+     "k": "customers",
+     "start": 25.868,
+     "end": 26.764
+    },
+    {
+     "w": "lost",
+     "k": "lost",
+     "start": 26.764,
+     "end": 27.213
+    },
+    {
+     "w": "power",
+     "k": "power",
+     "start": 27.213,
+     "end": 27.751
+    },
+    {
+     "w": "as",
+     "k": "as",
+     "start": 27.751,
+     "end": 28.02
+    },
+    {
+     "w": "high",
+     "k": "high",
+     "start": 28.02,
+     "end": 28.469
+    },
+    {
+     "w": "winds",
+     "k": "winds",
+     "start": 28.469,
+     "end": 29.007
+    },
+    {
+     "w": "and",
+     "k": "and",
+     "start": 29.007,
+     "end": 29.366
+    },
+    {
+     "w": "heavy",
+     "k": "heavy",
+     "start": 29.366,
+     "end": 29.904
+    },
+    {
+     "w": "rain",
+     "k": "rain",
+     "start": 29.904,
+     "end": 30.352
+    },
+    {
+     "w": "hit.",
+     "k": "hit",
+     "start": 30.352,
+     "end": 30.711
+    }
+   ],
+   "vis": {
+    "type": "headline",
+    "kicker": "POWER CUTS",
+    "big": "240,000 Homes | Without Power",
+    "sub": "High winds and rain cause outages",
+    "subAt": "power",
+    "photo": "clip-1.mp4",
+    "see": "power outage",
+    "credit": "FILE FOOTAGE: Indiana National Guard Headquarters, 2022, Public domain (US government, DVIDS)"
+   }
+  },
+  {
+   "id": "05-photo",
+   "start": 30.931,
+   "voStart": 31.031,
+   "dur": 11.845,
+   "text": "According to The Philadelphia Inquirer, Iowa State Patrol fielded nearly 500 calls for service while storms brought high wind gusts of up to 50 mph.",
+   "src": "The Philadelphia Inquirer",
+   "file": "stories/2026-12-24/2209-short/vo/scene-5.wav",
+   "sentences": [
+    {
+     "text": "According to The Philadelphia Inquirer, Iowa State Patrol fielded nearly 500 calls for service while storms brought high wind gusts of up to 50 mph.",
+     "start": 31.031,
+     "end": 42.556
+    }
+   ],
+   "words": [
+    {
+     "w": "According",
+     "k": "according",
+     "start": 31.031,
+     "end": 31.81
+    },
+    {
+     "w": "to",
+     "k": "to",
+     "start": 31.81,
+     "end": 32.043
+    },
+    {
+     "w": "The",
+     "k": "the",
+     "start": 32.043,
+     "end": 32.355
+    },
+    {
+     "w": "Philadelphia",
+     "k": "philadelphia",
+     "start": 32.355,
+     "end": 33.367
+    },
+    {
+     "w": "Inquirer,",
+     "k": "inquirer",
+     "start": 33.367,
+     "end": 34.146
+    },
+    {
+     "w": "Iowa",
+     "k": "iowa",
+     "start": 34.146,
+     "end": 34.535
+    },
+    {
+     "w": "State",
+     "k": "state",
+     "start": 34.535,
+     "end": 35.002
+    },
+    {
+     "w": "Patrol",
+     "k": "patrol",
+     "start": 35.002,
+     "end": 35.548
+    },
+    {
+     "w": "fielded",
+     "k": "fielded",
+     "start": 35.548,
+     "end": 36.171
+    },
+    {
+     "w": "nearly",
+     "k": "nearly",
+     "start": 36.171,
+     "end": 36.716
+    },
+    {
+     "w": "500",
+     "k": "500",
+     "start": 36.716,
+     "end": 37.027
+    },
+    {
+     "w": "calls",
+     "k": "calls",
+     "start": 37.027,
+     "end": 37.494
+    },
+    {
+     "w": "for",
+     "k": "for",
+     "start": 37.494,
+     "end": 37.806
+    },
+    {
+     "w": "service",
+     "k": "service",
+     "start": 37.806,
+     "end": 38.429
+    },
+    {
+     "w": "while",
+     "k": "while",
+     "start": 38.429,
+     "end": 38.896
+    },
+    {
+     "w": "storms",
+     "k": "storms",
+     "start": 38.896,
+     "end": 39.441
+    },
+    {
+     "w": "brought",
+     "k": "brought",
+     "start": 39.441,
+     "end": 40.064
+    },
+    {
+     "w": "high",
+     "k": "high",
+     "start": 40.064,
+     "end": 40.453
+    },
+    {
+     "w": "wind",
+     "k": "wind",
+     "start": 40.453,
+     "end": 40.843
+    },
+    {
+     "w": "gusts",
+     "k": "gusts",
+     "start": 40.843,
+     "end": 41.31
+    },
+    {
+     "w": "of",
+     "k": "of",
+     "start": 41.31,
+     "end": 41.544
+    },
+    {
+     "w": "up",
+     "k": "up",
+     "start": 41.544,
+     "end": 41.777
+    },
+    {
+     "w": "to",
+     "k": "to",
+     "start": 41.777,
+     "end": 42.011
+    },
+    {
+     "w": "50",
+     "k": "50",
+     "start": 42.011,
+     "end": 42.245
+    },
+    {
+     "w": "mph.",
+     "k": "mph",
+     "start": 42.245,
+     "end": 42.556
+    }
+   ],
+   "vis": {
+    "type": "photo",
+    "photo": "clip-2.mp4",
+    "caption": "Iowa Storm Impacts",
+    "see": "Iowa State Patrol",
+    "credit": "FILE FOOTAGE: Benoît Prieur, 2014, CC0"
+   }
+  },
+  {
+   "id": "06-outro",
+   "start": 42.776,
+   "voStart": 42.876,
+   "dur": 10.601,
+   "text": "What should airlines and cities do differently to prevent holiday travel gridlock? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "file": "stories/2026-12-24/2209-short/vo/scene-6.wav",
+   "sentences": [
+    {
+     "text": "What should airlines and cities do differently to prevent holiday travel gridlock? Tell us in the comments. Follow for news every hour.",
+     "start": 42.876,
+     "end": 52.277
+    }
+   ],
+   "words": [
+    {
+     "w": "What",
+     "k": "what",
+     "start": 42.876,
+     "end": 43.224
+    },
+    {
+     "w": "should",
+     "k": "should",
+     "start": 43.224,
+     "end": 43.712
+    },
+    {
+     "w": "airlines",
+     "k": "airlines",
+     "start": 43.712,
+     "end": 44.338
+    },
+    {
+     "w": "and",
+     "k": "and",
+     "start": 44.338,
+     "end": 44.617
+    },
+    {
+     "w": "cities",
+     "k": "cities",
+     "start": 44.617,
+     "end": 45.104
+    },
+    {
+     "w": "do",
+     "k": "do",
+     "start": 45.104,
+     "end": 45.313
+    },
+    {
+     "w": "differently",
+     "k": "differently",
+     "start": 45.313,
+     "end": 46.149
+    },
+    {
+     "w": "to",
+     "k": "to",
+     "start": 46.149,
+     "end": 46.358
+    },
+    {
+     "w": "prevent",
+     "k": "prevent",
+     "start": 46.358,
+     "end": 46.915
+    },
+    {
+     "w": "holiday",
+     "k": "holiday",
+     "start": 46.915,
+     "end": 47.472
+    },
+    {
+     "w": "travel",
+     "k": "travel",
+     "start": 47.472,
+     "end": 47.96
+    },
+    {
+     "w": "gridlock?",
+     "k": "gridlock",
+     "start": 47.96,
+     "end": 48.656
+    },
+    {
+     "w": "Tell",
+     "k": "tell",
+     "start": 48.656,
+     "end": 49.004
+    },
+    {
+     "w": "us",
+     "k": "us",
+     "start": 49.004,
+     "end": 49.213
+    },
+    {
+     "w": "in",
+     "k": "in",
+     "start": 49.213,
+     "end": 49.422
+    },
+    {
+     "w": "the",
+     "k": "the",
+     "start": 49.422,
+     "end": 49.7
+    },
+    {
+     "w": "comments.",
+     "k": "comments",
+     "start": 49.7,
+     "end": 50.397
+    },
+    {
+     "w": "Follow",
+     "k": "follow",
+     "start": 50.397,
+     "end": 50.884
+    },
+    {
+     "w": "for",
+     "k": "for",
+     "start": 50.884,
+     "end": 51.163
+    },
+    {
+     "w": "news",
+     "k": "news",
+     "start": 51.163,
+     "end": 51.511
+    },
+    {
+     "w": "every",
+     "k": "every",
+     "start": 51.511,
+     "end": 51.929
+    },
+    {
+     "w": "hour.",
+     "k": "hour",
+     "start": 51.929,
+     "end": 52.277
+    }
+   ],
+   "vis": {
+    "type": "outro",
+    "q": "How can we prevent holiday travel gridlock?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "cues": {
+  "boom": {
+   "t": 0,
+   "sfx": "boom"
+  },
+  "01-photo.in": {
+   "t": 7.074,
+   "sfx": "whoosh"
+  },
+  "02-number.in": {
+   "t": 11.944,
+   "sfx": "whoosh"
+  },
+  "02-number.n0": {
+   "t": 14.491,
+   "sfx": "ticks12"
+  },
+  "02-number.n0end": {
+   "t": 15.491,
+   "sfx": "stamp"
+  },
+  "02-number.n1": {
+   "t": 16.285,
+   "sfx": "ticks12"
+  },
+  "02-number.n1end": {
+   "t": 17.285,
+   "sfx": "stamp"
+  },
+  "03-quote.in": {
+   "t": 18.626,
+   "sfx": "whoosh"
+  },
+  "03-quote.q": {
+   "t": 23.235,
+   "sfx": "stamp"
+  },
+  "04-headline.in": {
+   "t": 24.153,
+   "sfx": "whoosh"
+  },
+  "04-headline.big": {
+   "t": 24.203,
+   "sfx": "thud"
+  },
+  "05-photo.in": {
+   "t": 30.931,
+   "sfx": "whoosh"
+  },
+  "06-outro.in": {
+   "t": 42.776,
+   "sfx": "whoosh"
+  },
+  "06-outro.q": {
+   "t": 42.876,
+   "sfx": "stamp"
+  },
+  "06-outro.cta": {
+   "t": 42.876,
+   "sfx": "pop"
+  }
+ },
+ "sources": [
+  "The Philadelphia Inquirer: https://www.inquirer.com/weather/christmas-eve-travel-weather-delays-rain-snow-20261224.html",
+  "WESH: https://www.wesh.com/article/christmas-eve-travel-delays-orlando-international-airport-mco/74791433"
+ ],
+ "date": "Dec 24, 2026",
+ "region": "U.S.",
+ "tension": "03-quote"
+}
