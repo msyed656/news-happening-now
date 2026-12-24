@@ -1,0 +1,1460 @@
+{
+ "id": "1844-long",
+ "flavor": "news",
+ "format": "long",
+ "style": "editorial",
+ "tone": "tragedy",
+ "comp": "studio",
+ "voice": "am_puck",
+ "date": "Dec 24, 2026",
+ "region": "Ukraine & Russia",
+ "title": "Ukraine and Russia Trade Violation Claims in U.S. Christmas Truce",
+ "story": "Ukraine and Russia accuse each other of violating U.S.-brokered Christmas ceasefire",
+ "sources": [
+  "PBS News: https://www.pbs.org/newshour/world/russia-and-ukraine-accuse-each-other-of-violating-2-day-christmas-ceasefire",
+  "CBS News: https://www.cbsnews.com/news/us-brokered-holiday-truce-begins-ukraine-and-russia/",
+  "BBC: https://www.bbc.co.uk/programmes/p0pw06ky",
+  "Outlook India: https://www.outlookindia.com/international/christmas-truce-under-strain-russia-ukraine-accuse-each-other-of-violations",
+  "The Guardian: https://www.theguardian.com/world/2026/dec/24/zelenskyy-calls-for-two-week-christmas-ceasfire-between-ukraine-and-russia",
+  "The Independent: https://www.independent.co.uk/news/world/europe/russia-breaking-christmas-ceasefire-ukraine-b3108156.html",
+  "DW: https://www.dw.com/en/could-russia-ukraine-christmas-truce-lead-to-a-longer-ceasefire/a-80281193?maca=en-rss-en-all-1573-rdf",
+  "Fox News: https://www.foxnews.com/world/trump-says-russia-ukraine-christmas-ceasefire-in-effect-now-calls-step-forward-toward-peace",
+  "ABC News: https://abcnews.com/International/ukraine-russia-allege-christmas-ceasefire-violations-truce-begins/story?id=139166162",
+  "France 24: https://www.france24.com/en/video/20261224-ukraine-christmas-ceasefire-begins-after-deadly-russian-attacks",
+  "Euronews: https://www.euronews.com/2026/12/24/ukraine-and-allies-call-on-russia-to-extend-christmas-truce-into-january"
+ ],
+ "image_queries": [
+  "Volodymyr Zelenskyy",
+  "Vladimir Putin",
+  "Kyiv city center",
+  "Donald Trump"
+ ],
+ "footage_queries": [
+  "Kyiv air raid rubble",
+  "Donetsk region frontline",
+  "Volodymyr Zelenskyy speaking",
+  "Vladimir Putin state television",
+  "Donald Trump press conference",
+  "Marco Rubio Capitol",
+  "Jared Kushner diplomacy",
+  "Ukrainian emergency crews Dnipro",
+  "Kramatorsk destruction",
+  "Rostov region Russia",
+  "Ukrainian FPV drone",
+  "Ukrainian artillery Donetsk",
+  "Friedrich Merz Germany",
+  "Ursula von der Leyen",
+  "Markus Reisner Austria",
+  "Ukrainian POW exchange",
+  "Russian POW return",
+  "Kyiv Christmas tree",
+  "European Council Brussels",
+  "US European Command"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "A U.S.-brokered 48-hour Christmas ceasefire between Ukraine and Russia took effect on Wednesday night, even as both nations instantly accused each other of committing hundreds of violations along the line of contact.",
+   "src": "PBS News, CBS News",
+   "vis": {
+    "type": "headline",
+    "kicker": "CHRISTMAS CEASEFIRE",
+    "big": "U.S.-Brokered Truce | Begins Amid Claims",
+    "sub": "Truce starts despite mutual accusations",
+    "subAt": "contact",
+    "photo": "clip-34.mp4",
+    "see": "Volodymyr Zelenskyy",
+    "credit": "Footage: Wikimedia Commons, 2026, CC BY 4.0"
+   },
+   "say": "AU.S.-brokered 48-hour Christmas ceasefire between Ukraine and Russia took effect on Wednesday night, even as both nations instantly accused each other of committing hundreds of violations along the line of contact."
+  },
+  {
+   "id": "01-photo",
+   "text": "Despite mutual claims of shelling in frontline communities, both sides noted a significant drop in major long-range attacks. News outlets report the truce is generally described as holding overall across most fronts.",
+   "src": "PBS News, CBS News",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-35.mp4",
+    "caption": "Frontline in Ukraine",
+    "at": "frontline",
+    "see": "Donetsk region",
+    "credit": "Footage: Wikimedia Commons, 2026, CC BY 4.0"
+   }
+  },
+  {
+   "id": "02-photo",
+   "text": "In the hours right before the truce began, a massive Russian missile and drone barrage struck multiple Ukrainian cities, including Kyiv, Dnipro, and Kramatorsk. Ukrainian emergency crews continued working to clear heavy civilian damage.",
+   "src": "PBS News, CBS News",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-36.mp4",
+    "caption": "Kyiv rescue operations",
+    "at": "cities",
+    "see": "Kyiv air raid",
+    "credit": "Footage: Wikimedia Commons, 2026, CC BY 4.0"
+   },
+   "say": "In the hours right before the truce began, a massive Russian missile and drone barrage struck multiple Ukrainian cities, including Keev, Neepro, and Kramatorsk. Ukrainian emergency crews continued working to clear heavy civilian damage."
+  },
+  {
+   "id": "03-number",
+   "text": "Casualty figures from that pre-truce strike varied across news outlets. PBS News and CBS News reported 17 people were killed. Outlook India reported 25 people died across Ukraine in the barrage.",
+   "src": "PBS News, CBS News, Outlook India",
+   "vis": {
+    "type": "number",
+    "title": "Pre-Truce Casualties",
+    "items": [
+     {
+      "value": "17",
+      "label": "killed (PBS, CBS)",
+      "at": "died"
+     },
+     {
+      "value": "25",
+      "label": "killed (Outlook India)",
+      "at": "barrage"
+     }
+    ],
+    "photo": "clip-1.mp4",
+    "see": "Dnipro",
+    "credit": "FILE FOOTAGE: Graham Phillips, 2014, CC BY 3.0"
+   }
+  },
+  {
+   "id": "04-photo",
+   "text": "ABC News reported 23 people were killed and 112 injured in the pre-truce strikes. The Guardian reported 19 people died across Ukrainian cities right before the midnight deadline took effect.",
+   "src": "ABC News, The Guardian",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-0.mp4",
+    "caption": "Damage in Ukraine",
+    "at": "strikes",
+    "see": "Kramatorsk",
+    "credit": "FILE FOOTAGE: Graham Phillips, 2014, CC BY 3.0"
+   }
+  },
+  {
+   "id": "05-photo",
+   "text": "Inside Russia, governor Yuri Slyusar and local officials in the Rostov region reported a Ukrainian drone strike killed one person. Outlets noted it was unclear whether that attack happened before or after the truce.",
+   "src": "PBS News, Outlook India, The Independent",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-2.mp4",
+    "caption": "Rostov region",
+    "at": "Rostov",
+    "see": "Rostov region",
+    "credit": "FILE FOOTAGE: Graham Phillips, 2014, CC BY 3.0"
+   }
+  },
+  {
+   "id": "06-list",
+   "text": "Key figures represent both sides in the agreement. Ukrainian President Volodymyr Zelenskyy, the Ukrainian Air Force, the General Staff, and ruling party faction leader Davyd Arakhamia represent leadership in Kyiv.",
+   "src": "PBS News, CBS News",
+   "vis": {
+    "type": "list",
+    "title": "Ukrainian Leadership",
+    "items": [
+     {
+      "label": "President Volodymyr Zelenskyy",
+      "at": "Zelenskyy"
+     },
+     {
+      "label": "Davyd Arakhamia (Faction Head)",
+      "at": "Arakhamia"
+     }
+    ],
+    "photo": "img-5.jpg",
+    "see": "Volodymyr Zelenskyy",
+    "credit": "File photo: Xuthoria, CC BY-SA 4.0"
+   },
+   "say": "Key figures represent both sides in the agreement. Ukrainian President Volodymyr Zelenskyy, the Ukrainian Air Force, the General Staff, and ruling party faction leader Davyd Arakhamia represent leadership in Keev."
+  },
+  {
+   "id": "07-photo",
+   "text": "Russian President Vladimir Putin, the Defense Ministry, Kremlin spokesman Dmitry Peskov, and Rostov governor Yuri Slyusar represent official Russian authority during this holiday pause.",
+   "src": "PBS News, Euronews",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-3.mp4",
+    "caption": "Vladimir Putin",
+    "at": "Putin",
+    "see": "Vladimir Putin",
+    "credit": "FILE FOOTAGE: The Presidential Press and Information Office, 2016, CC BY 4.0"
+   }
+  },
+  {
+   "id": "08-list",
+   "text": "The United States mediated the truce. U.S. President Donald Trump, Secretary of State Marco Rubio, and special envoy Jared Kushner led diplomatic efforts to negotiate the holiday pause.",
+   "src": "PBS News, Fox News",
+   "vis": {
+    "type": "list",
+    "title": "U.S. Mediators",
+    "items": [
+     {
+      "label": "President Donald Trump",
+      "at": "Trump"
+     },
+     {
+      "label": "Secretary Marco Rubio",
+      "at": "Rubio"
+     },
+     {
+      "label": "Special Envoy Jared Kushner",
+      "at": "Kushner"
+     }
+    ],
+    "photo": "clip-4.mp4",
+    "see": "Donald Trump",
+    "credit": "Footage: The White House, 2026, Public domain"
+   }
+  },
+  {
+   "id": "09-photo",
+   "text": "European leaders from France, Germany, Italy, Poland, the U.K., and EU officials António Costa and Ursula von der Leyen issued statements alongside military experts Andras Racz and Colonel Markus Reisner.",
+   "src": "PBS News, DW",
+   "vis": {
+    "type": "photo",
+    "photo": "img-6.jpg",
+    "caption": "Friedrich Merz",
+    "at": "Germany",
+    "see": "Friedrich Merz",
+    "credit": "File photo: 内閣広報室 / Cabinet Public Affairs Office, CC BY 4.0"
+   }
+  },
+  {
+   "id": "10-photo",
+   "text": "What do you think about short holiday ceasefires during an ongoing war? Tell us in the comments.",
+   "src": "PBS News",
+   "vis": {
+    "type": "photo",
+    "photo": "img-7.jpg",
+    "caption": "Holiday ceasefire",
+    "at": "war",
+    "see": "Kyiv",
+    "credit": "File photo: Кучерявий Іван, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "11-number",
+   "text": "Russia's Defense Ministry claimed Ukrainian forces committed 346 ceasefire violations shortly after the truce took effect. News outlets including PBS News, CBS News, and The Guardian reported those official Russian claims.",
+   "src": "PBS News, CBS News, The Guardian",
+   "vis": {
+    "type": "number",
+    "title": "Alleged Violations",
+    "items": [
+     {
+      "value": "346",
+      "label": "claimed by Russia",
+      "at": "violations"
+     }
+    ],
+    "photo": "img-8.jpg",
+    "see": "Russian Defense Ministry",
+    "credit": "File photo: Anton Yefimov, CC BY 3.0"
+   }
+  },
+  {
+   "id": "12-photo",
+   "text": "Ukraine's General Staff reported over 100 Russian violations by Thursday afternoon. Outlets such as Outlook India, The Guardian, and The Independent reported Ukrainian accounts of frontline shelling and drone strikes.",
+   "src": "Outlook India, The Guardian, The Independent",
+   "vis": {
+    "type": "photo",
+    "photo": "img-9.jpg",
+    "caption": "Alleged Ukrainian violations",
+    "at": "violations",
+    "see": "General Staff of the Ukrainian Armed Forces",
+    "credit": "File photo: Susanne Goebel, Public domain"
+   }
+  },
+  {
+   "id": "13-number",
+   "text": "The ceasefire follows major prisoner swaps. PBS News, Outlook India, The Guardian, and Fox News reported a mid-December exchange returned 1,002 prisoners of war to each side.",
+   "src": "PBS News, Fox News",
+   "vis": {
+    "type": "number",
+    "title": "Prisoner Exchange",
+    "items": [
+     {
+      "value": "1,002",
+      "label": "POWs each side",
+      "at": "prisoners"
+     }
+    ],
+    "photo": "img-10.jpg",
+    "see": "Prisoner of war",
+    "credit": "File photo: Photograph taken by surgeon A. Hill Messinger. Source: U.S. , Public domain"
+   }
+  },
+  {
+   "id": "14-number",
+   "text": "Euronews reported Ukraine received the bodies of 251 presumed dead soldiers in a separate exchange. Russia received 22 bodies in that same transfer between military authorities.",
+   "src": "Euronews",
+   "vis": {
+    "type": "number",
+    "title": "Body Exchange",
+    "items": [
+     {
+      "value": "251",
+      "label": "bodies to Ukraine",
+      "at": "bodies"
+     },
+     {
+      "value": "22",
+      "label": "bodies to Russia",
+      "at": "transfer"
+     }
+    ],
+    "photo": "clip-5.mp4",
+    "see": "Euronews",
+    "credit": "Footage: The White House, 2026, Public domain"
+   }
+  },
+  {
+   "id": "15-list",
+   "text": "President Zelenskyy noted plans for another swap involving 700 prisoners in the near future. Special envoy Jared Kushner noted negotiators are working to return another 1,400 prisoners of war home.",
+   "src": "PBS News, DW, Fox News",
+   "vis": {
+    "type": "list",
+    "title": "Upcoming POW Swaps",
+    "items": [
+     {
+      "label": "Zelenskyy: 700 prisoners",
+      "at": "prisoners"
+     },
+     {
+      "label": "Kushner: 1,400 prisoners",
+      "at": "home"
+     }
+    ],
+    "photo": "img-11.jpg",
+    "see": "Jared Kushner",
+    "credit": "File photo: Daniel X. O'Neil from USA, CC BY 2.0"
+   }
+  },
+  {
+   "id": "16-headline",
+   "text": "The Christmas ceasefire officially took effect on Wednesday, December 24, 2026, at 11:01 p.m. Kyiv time. That time corresponds to 2101 GMT and 4:01 p.m. Eastern Standard Time in the United States.",
+   "src": "PBS News, CBS News",
+   "vis": {
+    "type": "headline",
+    "kicker": "CEASEFIRE TIMELINE",
+    "big": "Truce Commenced | Dec 24 at 11:01 PM",
+    "sub": "48-hour Christmas pause begins",
+    "subAt": "pause",
+    "photo": "img-12.jpg",
+    "see": "Kyiv",
+    "credit": "File photo: Jorge Láscar, CC BY 2.0"
+   },
+   "say": "The Christmas ceasefire officially took effect on Wednesday, December 24, 2026, at 11:01 p.m. Keev time. That time corresponds to 2101 GMT and 4:01 p.m. Eastern Standard Time in the United States."
+  },
+  {
+   "id": "17-photo",
+   "text": "The pause is scheduled to expire at 11:01 p.m. on Christmas Day, December 25, 2026. Some official reports note the expiration window extends through December 26.",
+   "src": "PBS News, CBS News",
+   "vis": {
+    "type": "photo",
+    "photo": "img-13.jpg",
+    "caption": "Christmas Day in Kyiv",
+    "at": "Christmas",
+    "see": "Kyiv Christmas",
+    "credit": "File photo: Київська міська рада Київська міська державна адміністрація, CC BY 4.0"
+   }
+  },
+  {
+   "id": "18-list",
+   "text": "This is the first of three planned holiday pauses. Further 48-hour truces are scheduled for New Year's from December 31 to January 2, and Orthodox Christmas from January 6 to January 8.",
+   "src": "PBS News, Euronews",
+   "vis": {
+    "type": "list",
+    "title": "Planned Ceasefires",
+    "items": [
+     {
+      "label": "Dec 24-25: Christmas",
+      "at": "Christmas"
+     },
+     {
+      "label": "Dec 31-Jan 2: New Year's",
+      "at": "Year's"
+     },
+     {
+      "label": "Jan 6-8: Orthodox Christmas",
+      "at": "Orthodox"
+     }
+    ],
+    "photo": "img-14.jpg",
+    "see": "Orthodox Christmas",
+    "credit": "File photo: Sergey A., CC BY 4.0"
+   }
+  },
+  {
+   "id": "19-photo",
+   "text": "Ukraine officially moved its public Christmas holiday from January 7 to December 25 in 2023. PBS News and DW report the change was made to break long-standing historical ties with Russia.",
+   "src": "PBS News, DW",
+   "vis": {
+    "type": "photo",
+    "photo": "img-15.jpg",
+    "caption": "Christmas traditions",
+    "at": "Christmas",
+    "see": "Ukraine Christmas",
+    "credit": "File photo: Dima Sergiyenko; Please attribute this image as the work of , CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "20-photo",
+   "text": "Previous brief truces occurred earlier in 2026. DW reported limited halts in April for Easter and in May for Soviet victory commemorations both saw mutual accusations of violations and incomplete halts.",
+   "src": "DW",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-6.mp4",
+    "caption": "Previous truce efforts",
+    "at": "Easter",
+    "see": "DW",
+    "credit": "Footage: The White House, 2026, Public domain"
+   }
+  },
+  {
+   "id": "21-quote",
+   "text": "Ukrainian President Volodymyr Zelenskyy commented on frontline activity on X. Zelenskyy stated, 'Virtually all the violations have occurred in frontline communities and along the line of contact.'",
+   "src": "PBS News, CBS News",
+   "vis": {
+    "type": "quote",
+    "quote": "Virtually all the violations have occurred in frontline communities and along the line of contact.",
+    "who": "Volodymyr Zelenskyy, President of Ukraine",
+    "at": "Zelenskyy",
+    "photo": "img-16.jpg",
+    "see": "Volodymyr Zelenskyy",
+    "credit": "File photo: Xuthoria, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "22-photo",
+   "text": "Zelenskyy also posted on social media regarding conditions across the country. Zelenskyy stated, 'The situation remains relatively calm on most fronts. However, violations by the Russian side are being recorded.'",
+   "src": "ABC News, The Independent",
+   "vis": {
+    "type": "photo",
+    "photo": "img-17.jpg",
+    "caption": "Frontline situation",
+    "at": "fronts",
+    "see": "Volodymyr Zelenskyy",
+    "credit": "File photo: Xuthoria, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "23-quote",
+   "text": "Zelenskyy detailed specific Russian attacks, including FPV drones, artillery shelling, and small arms fire. Zelenskyy proposed that the ceasefire remain uninterrupted through January 8, adding it would be better not to return to war.",
+   "src": "The Guardian, ABC News",
+   "vis": {
+    "type": "quote",
+    "quote": "And it would be even better not to return to war after these ceasefires.",
+    "who": "Volodymyr Zelenskyy, President of Ukraine",
+    "photo": "img-0.jpg",
+    "see": "Volodymyr Zelenskyy",
+    "credit": "File photo: President of Ukraine Volodymyr Zelenskyy Official website, CC BY 4.0"
+   }
+  },
+  {
+   "id": "24-headline",
+   "text": "Russia's Defense Ministry accused Ukrainian troops of continuing attacks. The ministry stated, 'Despite the announcement of a ceasefire for Catholic Christmas, the Ukrainian armed forces continue to carry out artillery fire and aerial drone strikes.'",
+   "src": "CBS News, The Guardian",
+   "vis": {
+    "type": "headline",
+    "kicker": "RUSSIAN DEFENSE MINISTRY",
+    "big": "Moscow Alleges Strikes | Continue During Truce",
+    "sub": "Russian Defense Ministry claims artillery fire",
+    "subAt": "artillery",
+    "photo": "img-18.jpg",
+    "see": "Russian Defense Ministry",
+    "credit": "File photo: MoD of Russian Federation, Public domain"
+   }
+  },
+  {
+   "id": "25-photo",
+   "text": "Kremlin spokesman Dmitry Peskov rejected calls to extend the pause. Peskov told reporters no discussions have taken place and Russia is operating strictly on the agreed three separate truces.",
+   "src": "Euronews, Outlook India",
+   "vis": {
+    "type": "photo",
+    "photo": "img-19.jpg",
+    "caption": "Dmitry Peskov",
+    "at": "Peskov",
+    "see": "Dmitry Peskov",
+    "credit": "File photo: kremlin.ru, CC BY 4.0"
+   }
+  },
+  {
+   "id": "26-quote",
+   "text": "U.S. President Donald Trump announced the truce on Truth Social. Trump wrote, 'The Christmas Ceasefire between Russia and Ukraine (which both sides agreed to upon my request!) is in effect NOW, and will continue through December 26th.'",
+   "src": "PBS News, CBS News",
+   "vis": {
+    "type": "quote",
+    "quote": "The Christmas Ceasefire between Russia and Ukraine... is in effect NOW, and will continue through December 26th",
+    "who": "Donald Trump, U.S. President",
+    "at": "Trump",
+    "photo": "clip-7.mp4",
+    "see": "Donald Trump",
+    "credit": "Footage: The White House, 2026, Public domain"
+   }
+  },
+  {
+   "id": "27-headline",
+   "text": "Trump called the pause an important step forward toward peace and a wonderful Christmas gift. Trump added he expects both sides to honor commitments and hopes to build progress toward ending the war.",
+   "src": "CBS News, The Guardian",
+   "vis": {
+    "type": "headline",
+    "kicker": "TRUMP STATEMENT",
+    "big": "Step Toward Peace | Holiday Gift For Families",
+    "sub": "U.S. President expects commitments honored",
+    "subAt": "commitments",
+    "photo": "clip-10.mp4",
+    "see": "Donald Trump",
+    "credit": "Footage: The White House, 2026, Public domain"
+   }
+  },
+  {
+   "id": "28-quote",
+   "text": "U.S. Secretary of State Marco Rubio credited Trump's leadership on X. Rubio stated the United States will continue working with both sides toward a negotiated solution that delivers a just and lasting peace.",
+   "src": "Fox News",
+   "vis": {
+    "type": "quote",
+    "quote": "Thanks to President Trump’s leadership, a Christmas ceasefire between Russia and Ukraine is now in effect",
+    "who": "Marco Rubio, U.S. Secretary of State",
+    "at": "Rubio",
+    "photo": "img-20.jpg",
+    "see": "Marco Rubio",
+    "credit": "File photo: Gage Skidmore, CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "29-quote",
+   "text": "U.S. Special Envoy Jared Kushner stated on X that coming on the heels of historic prisoner swaps, these ceasefires demonstrate what can be achieved through diplomacy.",
+   "src": "Fox News",
+   "vis": {
+    "type": "quote",
+    "quote": "Coming on the heels of last week’s historic prisoner exchange, these ceasefires are another important demonstration",
+    "who": "Jared Kushner, U.S. Special Envoy",
+    "at": "Kushner",
+    "photo": "img-21.jpg",
+    "see": "Jared Kushner",
+    "credit": "File photo: Daniel X. O'Neil from USA, CC BY 2.0"
+   }
+  },
+  {
+   "id": "30-headline",
+   "text": "Leaders of France, Germany, Italy, Poland, the U.K., and EU officials issued a joint declaration. They called the framework a unique opportunity and urged establishing a full, continuous ceasefire across the entire holiday period.",
+   "src": "PBS News, CBS News, Euronews",
+   "vis": {
+    "type": "headline",
+    "kicker": "EUROPEAN JOINT STATEMENT",
+    "big": "European Leaders Call | For Continuous Truce",
+    "sub": "Full halt across holiday period urged",
+    "subAt": "period",
+    "photo": "img-22.jpg",
+    "see": "Ursula von der Leyen",
+    "credit": "File photo: Grunpfnul, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "31-photo",
+   "text": "Can short holiday pauses build trust, or do they just give armies time to regroup? Tell us in the comments.",
+   "src": "PBS News",
+   "vis": {
+    "type": "photo",
+    "photo": "img-23.jpg",
+    "caption": "Diplomatic negotiations",
+    "see": "Jared Kushner",
+    "credit": "File photo: Daniel X. O'Neil from USA, CC BY 2.0"
+   }
+  },
+  {
+   "id": "32-versus",
+   "text": "Several details are officially confirmed. The truce took effect Wednesday night, both sides accused each other of frontline violations, and Davyd Arakhamia reported U.S. European Command established a joint monitoring mechanism including intelligence officials from both sides.",
+   "src": "PBS News, CBS News",
+   "vis": {
+    "type": "versus",
+    "left": {
+     "label": "Confirmed",
+     "value": "Truce start & US monitoring",
+     "at": "monitoring"
+    },
+    "right": {
+     "label": "Frontline Claims",
+     "value": "Mutual violation claims",
+     "at": "violations"
+    },
+    "bg": "clip-0.mp4",
+    "credit": "FILE FOOTAGE: Graham Phillips, 2014, CC BY 3.0"
+   }
+  },
+  {
+   "id": "33-photo",
+   "text": "However, key claims remain unverified. The Associated Press reported it could not independently verify either Russia or Ukraine's specific allegations of ceasefire violations along the line of contact.",
+   "src": "PBS News, CBS News",
+   "vis": {
+    "type": "photo",
+    "photo": "img-24.jpg",
+    "caption": "Associated Press reporting",
+    "at": "Press",
+    "see": "Associated Press",
+    "credit": "File photo: rochelle hartman, CC BY 2.0"
+   }
+  },
+  {
+   "id": "34-photo",
+   "text": "It is also unconfirmed whether a reported Ukrainian drone strike in Russia's Rostov region killing one person occurred before or after the truce began. The Independent was similarly unable to verify those claims.",
+   "src": "PBS News, The Independent",
+   "vis": {
+    "type": "photo",
+    "photo": "img-25.jpg",
+    "caption": "Rostov area",
+    "at": "Rostov",
+    "see": "The Independent",
+    "credit": "File photo: Larry D. Moore, CC BY 4.0"
+   }
+  },
+  {
+   "id": "35-list",
+   "text": "The Christmas ceasefire is scheduled to expire at 11:01 p.m. on Christmas Day or December 26. Two additional 48-hour truces are set for New Year's and Orthodox Christmas in early January.",
+   "src": "PBS News, Euronews",
+   "vis": {
+    "type": "list",
+    "title": "Upcoming Windows",
+    "items": [
+     {
+      "label": "Dec 31-Jan 2: New Year truce",
+      "at": "Year's"
+     },
+     {
+      "label": "Jan 6-8: Orthodox truce",
+      "at": "Orthodox"
+     }
+    ],
+    "photo": "img-26.jpg",
+    "see": "Kyiv",
+    "credit": "File photo: Sharon Hahn Darlin, CC BY 2.0"
+   }
+  },
+  {
+   "id": "36-versus",
+   "text": "Ukraine and European allies are pushing to extend the pause into a single two-week stretch through January 8. Kremlin spokesman Dmitry Peskov confirmed no such extension decision has been made.",
+   "src": "Euronews, Outlook India",
+   "vis": {
+    "type": "versus",
+    "left": {
+     "label": "Ukraine & EU",
+     "value": "Extend truce to Jan 8",
+     "at": "extend"
+    },
+    "right": {
+     "label": "Kremlin",
+     "value": "No extension talks",
+     "at": "extension"
+    },
+    "bg": "clip-2.mp4",
+    "credit": "FILE FOOTAGE: Graham Phillips, 2014, CC BY 3.0"
+   }
+  },
+  {
+   "id": "37-photo",
+   "text": "Military experts and international leaders outlined different future scenarios. German Chancellor Friedrich Merz warned Russia might use the ceasefire to bring in new forces and regroup for fighting after the pause.",
+   "src": "DW, Fox News",
+   "vis": {
+    "type": "photo",
+    "photo": "img-27.jpg",
+    "caption": "Friedrich Merz",
+    "at": "Merz",
+    "see": "Friedrich Merz",
+    "credit": "File photo: Olaf Kosinsky, CC BY-SA 3.0 de"
+   }
+  },
+  {
+   "id": "38-headline",
+   "text": "Andras Racz of the Hungarian Institute of International Affairs stated neither Moscow nor Kyiv wants a long ceasefire. Racz explained pauses longer than two or three days allow major engineering, demining, or minelaying.",
+   "src": "DW",
+   "vis": {
+    "type": "headline",
+    "kicker": "EXPERT ANALYSIS",
+    "big": "Neither Side Wants | Long Ceasefire Now",
+    "sub": "Andras Racz explains tactical risks",
+    "subAt": "Racz",
+    "photo": "clip-8.mp4",
+    "see": "Andras Racz",
+    "credit": "Footage: The White House, 2026, Public domain"
+   },
+   "say": "Andras Racz of the Hungarian Institute of International Affairs stated neither Moscow nor Keev wants a long ceasefire. Racz explained pauses longer than two or three days allow major engineering, demining, or minelaying."
+  },
+  {
+   "id": "39-photo",
+   "text": "Racz expects armies will use short ceasefires at tactical levels. Forces will evacuate wounded soldiers, repair damaged fighting positions, and move supplies and damaged vehicles.",
+   "src": "DW",
+   "vis": {
+    "type": "photo",
+    "photo": "img-28.jpg",
+    "caption": "Tactical repairs",
+    "at": "Forces",
+    "see": "Ukrainian Armed Forces",
+    "credit": "File photo: Andrii2603, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "40-photo",
+   "text": "Racz does not believe a larger Russian offensive will follow the ceasefire. Racz argued any major Russian offensive would fail due to extensive drone saturation across the battlefield.",
+   "src": "DW",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-9.mp4",
+    "caption": "Drone operations",
+    "at": "drone",
+    "see": "FPV drone Ukraine",
+    "credit": "Footage: The White House, 2026, Public domain"
+   }
+  },
+  {
+   "id": "41-photo",
+   "text": "Reisner warned Ukraine could prepare a new operation in an unexpected place or launch a massive strategic air attack. Reisner added that fighting next year could become even more intense.",
+   "src": "DW",
+   "vis": {
+    "type": "photo",
+    "photo": "img-29.jpg",
+    "caption": "Military preparedness",
+    "at": "fighting",
+    "see": "Theresian Military Academy",
+    "credit": "File photo: ViennaUK, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "42-photo",
+   "text": "This holiday pause takes place during a nearly five-year-old war following Russia's full-scale invasion in 2022. Millions of families across Ukraine and Russia remain impacted as negotiators work on further POW exchanges.",
+   "src": "PBS News, Euronews",
+   "vis": {
+    "type": "photo",
+    "photo": "img-30.jpg",
+    "caption": "Ukraine war context",
+    "at": "war",
+    "see": "Kyiv war",
+    "credit": "File photo: Ввласенко, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "43-outro",
+   "text": "What terms would actually make a lasting peace possible between Ukraine and Russia? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "What terms could make a lasting peace possible?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: President of Ukraine Volodymyr Zelenskyy Official website, CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Volodymyr_Zelenskyy_speaks_at_the_EU-Ukraine_summit,_6_October_2020.jpg",
+   "title": "Volodymyr Zelenskyy speaks at the EU-Ukraine summit, 6 October 2020.jpg",
+   "q": "Volodymyr Zelenskyy"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: President Of Ukraine, CC0",
+   "page": "https://commons.wikimedia.org/wiki/File:Ukraine_President_Volodymyr_Zelenskyy_held_a_meeting_on_the_Security_Situation_and_Inspected_the_Construction_of_Fortifications_in_the_Donetsk_Region,_Ukraine_on_19_April_2024_-_4.jpg",
+   "title": "Ukraine President Volodymyr Zelenskyy held a meeting on the Security Situation and Inspected the Construction of Fortifications in the Donetsk Region, Ukraine on 19 April 2024 - 4.jpg",
+   "q": "Donetsk region"
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: AntonProtsiuk (WMUA), CC0",
+   "page": "https://commons.wikimedia.org/wiki/File:She_Did_It_2023_workshop_in_Kyiv_%E2%80%93_air_raid_instructions.jpg",
+   "title": "She Did It 2023 workshop in Kyiv – air raid instructions.jpg",
+   "q": "Kyiv air raid"
+  },
+  {
+   "file": "img-3.jpg",
+   "credit": "File photo: Andrew J.Kurbiko, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Collage_of_Dnipro_city_images.jpg",
+   "title": "Collage of Dnipro city images.jpg",
+   "q": "Dnipro"
+  },
+  {
+   "file": "img-4.jpg",
+   "credit": "File photo: Лагутин И.Б., CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:%D0%AD%D0%A11-049_%D0%B8_046,_Russia,_Rostov_region,_Rostov-Main_station_(Trainpix_214112).jpg",
+   "title": "ЭС1-049 и 046, Russia, Rostov region, Rostov-Main station (Trainpix 214112).jpg",
+   "q": "Rostov region"
+  },
+  {
+   "file": "img-5.jpg",
+   "credit": "File photo: Xuthoria, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:NYCW_2026_-_Volodymyr_Zelenskyy_10.jpg",
+   "title": "NYCW 2026 - Volodymyr Zelenskyy 10.jpg",
+   "q": "Volodymyr Zelenskyy"
+  },
+  {
+   "file": "img-6.jpg",
+   "credit": "File photo: 内閣広報室 / Cabinet Public Affairs Office, CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Sanae_Takaichi_speaks_with_Friedrich_Merz_000186337.jpg",
+   "title": "Sanae Takaichi speaks with Friedrich Merz 000186337.jpg",
+   "q": "Friedrich Merz"
+  },
+  {
+   "file": "img-7.jpg",
+   "credit": "File photo: Кучерявий Іван, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Good_Wine_Kyiv_inside_2.jpg",
+   "title": "Good Wine Kyiv inside 2.jpg",
+   "q": "Kyiv"
+  },
+  {
+   "file": "img-8.jpg",
+   "credit": "File photo: Anton Yefimov, CC BY 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Russian_Defense_Ministry_building_from_Vozdvizhenka_Street.jpg",
+   "title": "Russian Defense Ministry building from Vozdvizhenka Street.jpg",
+   "q": "Russian Defense Ministry"
+  },
+  {
+   "file": "img-9.jpg",
+   "credit": "File photo: Susanne Goebel, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Ukrainian_panel_with_Maj._Gen._Volodymyr_Horbatiuk,_Deputy_Chief_of_the_General_Staff_of_the_Armed_Forces_of_Ukraine.jpg",
+   "title": "Ukrainian panel with Maj. Gen. Volodymyr Horbatiuk, Deputy Chief of the General Staff of the Armed Forces of Ukraine.jpg",
+   "q": "General Staff of the Ukrainian Armed Forces"
+  },
+  {
+   "file": "img-10.jpg",
+   "credit": "File photo: Photograph taken by surgeon A. Hill Messinger. Source: U.S. , Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Prisoner_of_war,_from_Belle_Isle,_Richmond,_at_the_U.S._General_Hospital,_Div._1,_Annapolis.jpg",
+   "title": "Prisoner of war, from Belle Isle, Richmond, at the U.S. General Hospital, Div. 1, Annapolis.jpg",
+   "q": "Prisoner of war"
+  },
+  {
+   "file": "img-11.jpg",
+   "credit": "File photo: Daniel X. O'Neil from USA, CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Blue_Button_Announcement,_HIMSS18,_Las_Vegas,_March_2018_Jared_Kushner_(40126774744).jpg",
+   "title": "Blue Button Announcement, HIMSS18, Las Vegas, March 2018 Jared Kushner (40126774744).jpg",
+   "q": "Jared Kushner"
+  },
+  {
+   "file": "img-12.jpg",
+   "credit": "File photo: Jorge Láscar, CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Kyiv_Passage,_Kyiv_Ukraine,_August_2012.jpg",
+   "title": "Kyiv Passage, Kyiv Ukraine, August 2012.jpg",
+   "q": "Kyiv"
+  },
+  {
+   "file": "img-13.jpg",
+   "credit": "File photo: Київська міська рада Київська міська державна адміністрація, CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Christmas_trees_in_Kyiv_2021_(13).jpg",
+   "title": "Christmas trees in Kyiv 2021 (13).jpg",
+   "q": "Kyiv Christmas"
+  },
+  {
+   "file": "img-14.jpg",
+   "credit": "File photo: Sergey A., CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Russia_Orthodox_Christmas_candles.jpg",
+   "title": "Russia Orthodox Christmas candles.jpg",
+   "q": "Orthodox Christmas"
+  },
+  {
+   "file": "img-15.jpg",
+   "credit": "File photo: Dima Sergiyenko; Please attribute this image as the work of , CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Christmas_Tree_Ukraine_(MSI).JPG",
+   "title": "Christmas Tree Ukraine (MSI).JPG",
+   "q": "Ukraine Christmas"
+  },
+  {
+   "file": "img-16.jpg",
+   "credit": "File photo: Xuthoria, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:NYCW_2026_-_Volodymyr_Zelenskyy_04.jpg",
+   "title": "NYCW 2026 - Volodymyr Zelenskyy 04.jpg",
+   "q": "Volodymyr Zelenskyy"
+  },
+  {
+   "file": "img-17.jpg",
+   "credit": "File photo: Xuthoria, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:NYCW_2026_-_Volodymyr_Zelenskyy_12.jpg",
+   "title": "NYCW 2026 - Volodymyr Zelenskyy 12.jpg",
+   "q": "Volodymyr Zelenskyy"
+  },
+  {
+   "file": "img-18.jpg",
+   "credit": "File photo: MoD of Russian Federation, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Posters_for_information_security_for_the_Ministry_of_Defense_of_the_Russian_Federation.jpg",
+   "title": "Posters for information security for the Ministry of Defense of the Russian Federation.jpg",
+   "q": "Russian Defense Ministry"
+  },
+  {
+   "file": "img-19.jpg",
+   "credit": "File photo: kremlin.ru, CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Jared_Kushner_with_Dmitry_Peskov_and_Yuri_Ushakov.png",
+   "title": "Jared Kushner with Dmitry Peskov and Yuri Ushakov.png",
+   "q": "Dmitry Peskov"
+  },
+  {
+   "file": "img-20.jpg",
+   "credit": "File photo: Gage Skidmore, CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Marco_Rubio_by_Gage_Skidmore_4.jpg",
+   "title": "Marco Rubio by Gage Skidmore 4.jpg",
+   "q": "Marco Rubio"
+  },
+  {
+   "file": "img-21.jpg",
+   "credit": "File photo: Daniel X. O'Neil from USA, CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Blue_Button_Announcement,_HIMSS18,_Las_Vegas,_March_2018_Jared_Kushner_(40126775444).jpg",
+   "title": "Blue Button Announcement, HIMSS18, Las Vegas, March 2018 Jared Kushner (40126775444).jpg",
+   "q": "Jared Kushner"
+  },
+  {
+   "file": "img-22.jpg",
+   "credit": "File photo: Grunpfnul, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:AC_SO_Karlspreisverleihung_2026_14._Mai_Kr%C3%B6nungssaal_Ursula_von_der_Leyen_I.jpg",
+   "title": "AC SO Karlspreisverleihung 2026 14. Mai Krönungssaal Ursula von der Leyen I.jpg",
+   "q": "Ursula von der Leyen"
+  },
+  {
+   "file": "img-23.jpg",
+   "credit": "File photo: Daniel X. O'Neil from USA, CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Blue_Button_Announcement,_HIMSS18,_Las_Vegas,_March_2018_Jared_Kushner_(39941055395).jpg",
+   "title": "Blue Button Announcement, HIMSS18, Las Vegas, March 2018 Jared Kushner (39941055395).jpg",
+   "q": "Jared Kushner"
+  },
+  {
+   "file": "img-24.jpg",
+   "credit": "File photo: rochelle hartman, CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Associated_Press_teletype.jpg",
+   "title": "Associated Press teletype.jpg",
+   "q": "Associated Press"
+  },
+  {
+   "file": "img-25.jpg",
+   "credit": "File photo: Larry D. Moore, CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:The_Independent_Austin_Texas_NE_Corner_2020.jpg",
+   "title": "The Independent Austin Texas NE Corner 2020.jpg",
+   "q": "The Independent"
+  },
+  {
+   "file": "img-26.jpg",
+   "credit": "File photo: Sharon Hahn Darlin, CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Kyiv,_Ukraine_2012_-_Trolleybus.jpg",
+   "title": "Kyiv, Ukraine 2012 - Trolleybus.jpg",
+   "q": "Kyiv"
+  },
+  {
+   "file": "img-27.jpg",
+   "credit": "File photo: Olaf Kosinsky, CC BY-SA 3.0 de",
+   "page": "https://commons.wikimedia.org/wiki/File:2019-11-22_Friedrich_Merz_CDU_Parteitag_by_OlafKosinsky_MG_5774.jpg",
+   "title": "2019-11-22 Friedrich Merz CDU Parteitag by OlafKosinsky MG 5774.jpg",
+   "q": "Friedrich Merz"
+  },
+  {
+   "file": "img-28.jpg",
+   "credit": "File photo: Andrii2603, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:BTR-70_Ukrainian_Armed_Forces_in_Lviv.jpg",
+   "title": "BTR-70 Ukrainian Armed Forces in Lviv.jpg",
+   "q": "Ukrainian Armed Forces"
+  },
+  {
+   "file": "img-29.jpg",
+   "credit": "File photo: ViennaUK, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Theresian_Military_Academy_Cemetery_grave_-_Schaffer,_Karl.jpg",
+   "title": "Theresian Military Academy Cemetery grave - Schaffer, Karl.jpg",
+   "q": "Theresian Military Academy"
+  },
+  {
+   "file": "img-30.jpg",
+   "credit": "File photo: Ввласенко, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Ivan_Kotliarevsky_monument_in_Kyiv,_sheltered_from_Russian_shelling._Kyiv,_2024.jpg",
+   "title": "Ivan Kotliarevsky monument in Kyiv, sheltered from Russian shelling. Kyiv, 2024.jpg",
+   "q": "Kyiv war"
+  },
+  {
+   "file": "img-31.jpg",
+   "credit": "File photo: Xuthoria, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:NYCW_2026_-_Volodymyr_Zelenskyy_09.jpg",
+   "title": "NYCW 2026 - Volodymyr Zelenskyy 09.jpg",
+   "q": "Volodymyr Zelenskyy"
+  },
+  {
+   "file": "img-32.jpg",
+   "credit": "File photo: Vladimir Putin, CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Vladimir_Spiridonovich_Putin.jpg",
+   "title": "Vladimir Spiridonovich Putin.jpg",
+   "q": "Vladimir Putin"
+  },
+  {
+   "file": "img-33.jpg",
+   "credit": "File photo: Користувач:Andrii, CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:City_Center_of_Yahotyn,_Kyiv_Region,_Ukraine.jpg",
+   "title": "City Center of Yahotyn, Kyiv Region, Ukraine.jpg",
+   "q": "Kyiv city center"
+  },
+  {
+   "file": "img-34.jpg",
+   "credit": "File photo: Ali Shaker/VOA, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Donald_Trump_RNC_July_2016.jpg",
+   "title": "Donald Trump RNC July 2016.jpg",
+   "q": "Donald Trump"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: Graham Phillips, 2014, CC BY 3.0",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Kramatorsk_Soldiers_-_April_25th.ogv",
+   "title": "Kramatorsk Soldiers - April 25th.ogv",
+   "q": "Kramatorsk",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: Graham Phillips, 2014, CC BY 3.0",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Kramatorsk_Soldiers_-_April_25th.ogv",
+   "title": "Kramatorsk Soldiers - April 25th.ogv",
+   "q": "Kramatorsk",
+   "seg": 1
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "FILE FOOTAGE: Graham Phillips, 2014, CC BY 3.0",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Kramatorsk_Soldiers_-_April_25th.ogv",
+   "title": "Kramatorsk Soldiers - April 25th.ogv",
+   "q": "Kramatorsk",
+   "seg": 2
+  },
+  {
+   "file": "clip-3.mp4",
+   "credit": "FILE FOOTAGE: The Presidential Press and Information Office, 2016, CC BY 4.0",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Vladimir_Putin_about_USA_(2016-06-17).ogv",
+   "title": "Vladimir Putin about USA (2016-06-17).ogv",
+   "q": "Vladimir Putin",
+   "seg": 0
+  },
+  {
+   "file": "clip-4.mp4",
+   "credit": "Footage: The White House, 2026, Public domain",
+   "old": false,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:President_Trump_Gaggles_with_Press_Upon_Departure_from_the_White_House,_Dec._12,_2026.webm",
+   "title": "President Trump Gaggles with Press Upon Departure from the White House, Dec. 12, 2026.webm",
+   "q": "Donald Trump",
+   "seg": 0
+  },
+  {
+   "file": "clip-5.mp4",
+   "credit": "Footage: The White House, 2026, Public domain",
+   "old": false,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:President_Trump_Gaggles_with_Press_Upon_Departure_from_the_White_House,_Dec._12,_2026.webm",
+   "title": "President Trump Gaggles with Press Upon Departure from the White House, Dec. 12, 2026.webm",
+   "q": "Donald Trump",
+   "seg": 1
+  },
+  {
+   "file": "clip-6.mp4",
+   "credit": "Footage: The White House, 2026, Public domain",
+   "old": false,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:President_Trump_Gaggles_with_Press_Upon_Departure_from_the_White_House,_Dec._12,_2026.webm",
+   "title": "President Trump Gaggles with Press Upon Departure from the White House, Dec. 12, 2026.webm",
+   "q": "Donald Trump",
+   "seg": 2
+  },
+  {
+   "file": "clip-7.mp4",
+   "credit": "Footage: The White House, 2026, Public domain",
+   "old": false,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:President_Trump_Gaggles_with_Press_Upon_Departure_from_the_White_House,_Dec._10,_2026.webm",
+   "title": "President Trump Gaggles with Press Upon Departure from the White House, Dec. 10, 2026.webm",
+   "q": "Donald Trump",
+   "seg": 0
+  },
+  {
+   "file": "clip-8.mp4",
+   "credit": "Footage: The White House, 2026, Public domain",
+   "old": false,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:President_Trump_Gaggles_with_Press_Upon_Departure_from_the_White_House,_Dec._10,_2026.webm",
+   "title": "President Trump Gaggles with Press Upon Departure from the White House, Dec. 10, 2026.webm",
+   "q": "Donald Trump",
+   "seg": 1
+  },
+  {
+   "file": "clip-9.mp4",
+   "credit": "Footage: The White House, 2026, Public domain",
+   "old": false,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:President_Trump_Gaggles_with_Press_Upon_Departure_from_the_White_House,_Dec._10,_2026.webm",
+   "title": "President Trump Gaggles with Press Upon Departure from the White House, Dec. 10, 2026.webm",
+   "q": "Donald Trump",
+   "seg": 2
+  },
+  {
+   "file": "clip-10.mp4",
+   "credit": "Footage: The White House, 2026, Public domain",
+   "old": false,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:President_Trump_Gaggles_with_Press_Upon_Arrival_at_Joint_Base_Andrews,_MD,_Dec_5,_2026.webm",
+   "title": "President Trump Gaggles with Press Upon Arrival at Joint Base Andrews, MD, Dec 5, 2026.webm",
+   "q": "Donald Trump",
+   "seg": 0
+  },
+  {
+   "file": "clip-11.mp4",
+   "credit": "FILE FOOTAGE: European Commission, 2020, CC BY 4.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Ursula_von_der_leyen_-_Next_Generation_EU_(27-05-2020).webm",
+   "title": "Ursula von der leyen - Next Generation EU (27-05-2020).webm",
+   "q": "Ursula von der Leyen",
+   "seg": 0
+  },
+  {
+   "file": "clip-12.mp4",
+   "credit": "FILE FOOTAGE: European Commission, 2020, CC BY 4.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Ursula_von_der_leyen_-_Next_Generation_EU_(27-05-2020).webm",
+   "title": "Ursula von der leyen - Next Generation EU (27-05-2020).webm",
+   "q": "Ursula von der Leyen",
+   "seg": 1
+  },
+  {
+   "file": "clip-13.mp4",
+   "credit": "FILE FOOTAGE: European Commission, 2020, CC BY 4.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Ursula_von_der_leyen_-_Next_Generation_EU_(27-05-2020).webm",
+   "title": "Ursula von der leyen - Next Generation EU (27-05-2020).webm",
+   "q": "Ursula von der Leyen",
+   "seg": 2
+  },
+  {
+   "file": "clip-14.mp4",
+   "credit": "FILE FOOTAGE: Berean Baptist Church of Port Charlotte, Inc., 2020, CC BY-SA 4.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Short_sermon_on_salvation_by_Independent_Baptist_Pastor_Fred_Cowardin.webm",
+   "title": "Short sermon on salvation by Independent Baptist Pastor Fred Cowardin.webm",
+   "q": "The Independent",
+   "seg": 0
+  },
+  {
+   "file": "clip-15.mp4",
+   "credit": "FILE FOOTAGE: Berean Baptist Church of Port Charlotte, Inc., 2020, CC BY-SA 4.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Short_sermon_on_salvation_by_Independent_Baptist_Pastor_Fred_Cowardin.webm",
+   "title": "Short sermon on salvation by Independent Baptist Pastor Fred Cowardin.webm",
+   "q": "The Independent",
+   "seg": 1
+  },
+  {
+   "file": "clip-16.mp4",
+   "credit": "FILE FOOTAGE: Berean Baptist Church of Port Charlotte, Inc., 2020, CC BY-SA 4.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Short_sermon_on_salvation_by_Independent_Baptist_Pastor_Fred_Cowardin.webm",
+   "title": "Short sermon on salvation by Independent Baptist Pastor Fred Cowardin.webm",
+   "q": "The Independent",
+   "seg": 2
+  },
+  {
+   "file": "clip-17.mp4",
+   "credit": "FILE FOOTAGE: State Emergency Service of Ukraine, 2022, CC BY 4.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Houses_in_Kyiv_after_Russian_shelling,_28_April_2022.webm",
+   "title": "Houses in Kyiv after Russian shelling, 28 April 2022.webm",
+   "q": "Kyiv",
+   "seg": 0
+  },
+  {
+   "file": "clip-18.mp4",
+   "credit": "FILE FOOTAGE: State Emergency Service of Ukraine, 2022, CC BY 4.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Houses_in_Kyiv_after_Russian_shelling,_28_April_2022.webm",
+   "title": "Houses in Kyiv after Russian shelling, 28 April 2022.webm",
+   "q": "Kyiv",
+   "seg": 1
+  },
+  {
+   "file": "clip-19.mp4",
+   "credit": "FILE FOOTAGE: State Emergency Service of Ukraine, 2022, CC BY 4.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Houses_in_Kyiv_after_Russian_shelling,_28_April_2022.webm",
+   "title": "Houses in Kyiv after Russian shelling, 28 April 2022.webm",
+   "q": "Kyiv",
+   "seg": 2
+  },
+  {
+   "file": "clip-20.mp4",
+   "credit": "FILE FOOTAGE: The White House, 2025, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:President_Trump%27s_comments_on_Elon_Musk_during_his_meeting_with_German_Chancellor_Friedrich_Merz_in_the_Oval_Office;_June_2025.webm",
+   "title": "President Trump's comments on Elon Musk during his meeting with German Chancellor Friedrich Merz in the Oval Office; June 2025.webm",
+   "q": "Friedrich Merz",
+   "seg": 0
+  },
+  {
+   "file": "clip-21.mp4",
+   "credit": "FILE FOOTAGE: The White House, 2025, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:President_Trump%27s_comments_on_Elon_Musk_during_his_meeting_with_German_Chancellor_Friedrich_Merz_in_the_Oval_Office;_June_2025.webm",
+   "title": "President Trump's comments on Elon Musk during his meeting with German Chancellor Friedrich Merz in the Oval Office; June 2025.webm",
+   "q": "Friedrich Merz",
+   "seg": 1
+  },
+  {
+   "file": "clip-22.mp4",
+   "credit": "FILE FOOTAGE: The White House, 2025, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:President_Trump%27s_comments_on_Elon_Musk_during_his_meeting_with_German_Chancellor_Friedrich_Merz_in_the_Oval_Office;_June_2025.webm",
+   "title": "President Trump's comments on Elon Musk during his meeting with German Chancellor Friedrich Merz in the Oval Office; June 2025.webm",
+   "q": "Friedrich Merz",
+   "seg": 2
+  },
+  {
+   "file": "clip-23.mp4",
+   "credit": "FILE FOOTAGE: Ministry of Defence of the Russian Federation, 2022, CC BY 4.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Artillery_of_the_Airborne_Forces_hit_military_equipment_of_the_Ukrainian_Armed_Forces.webm",
+   "title": "Artillery of the Airborne Forces hit military equipment of the Ukrainian Armed Forces.webm",
+   "q": "Ukrainian Armed Forces",
+   "seg": 0
+  },
+  {
+   "file": "clip-24.mp4",
+   "credit": "FILE FOOTAGE: Ministry of Defence of the Russian Federation, 2022, CC BY 4.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Artillery_of_the_Airborne_Forces_hit_military_equipment_of_the_Ukrainian_Armed_Forces.webm",
+   "title": "Artillery of the Airborne Forces hit military equipment of the Ukrainian Armed Forces.webm",
+   "q": "Ukrainian Armed Forces",
+   "seg": 1
+  },
+  {
+   "file": "clip-25.mp4",
+   "credit": "FILE FOOTAGE: Ministry of Defence of the Russian Federation, 2022, CC BY 4.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Artillery_of_the_Airborne_Forces_hit_military_equipment_of_the_Ukrainian_Armed_Forces.webm",
+   "title": "Artillery of the Airborne Forces hit military equipment of the Ukrainian Armed Forces.webm",
+   "q": "Ukrainian Armed Forces",
+   "seg": 2
+  },
+  {
+   "file": "clip-26.mp4",
+   "credit": "FILE FOOTAGE: not stated, 2022, CC BY 4.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Rocket_strike_on_Kyiv_TV_Tower,_1_March_2022.webm",
+   "title": "Rocket strike on Kyiv TV Tower, 1 March 2022.webm",
+   "q": "Kyiv war",
+   "seg": 0
+  },
+  {
+   "file": "clip-27.mp4",
+   "credit": "FILE FOOTAGE: State Emergency Service of Ukraine, 2024, CC BY 4.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Destructions_in_Kramatorsk_after_Russian_attack,_2024-08-25_(001).webm",
+   "title": "Destructions in Kramatorsk after Russian attack, 2024-08-25 (001).webm",
+   "q": "Kramatorsk destruction",
+   "seg": 0
+  },
+  {
+   "file": "clip-28.mp4",
+   "credit": "FILE FOOTAGE: State Emergency Service of Ukraine, 2024, CC BY 4.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Destructions_in_Kramatorsk_after_Russian_attack,_2024-08-25_(001).webm",
+   "title": "Destructions in Kramatorsk after Russian attack, 2024-08-25 (001).webm",
+   "q": "Kramatorsk destruction",
+   "seg": 1
+  },
+  {
+   "file": "clip-29.mp4",
+   "credit": "FILE FOOTAGE: State Emergency Service of Ukraine, 2024, CC BY 4.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Destructions_in_Kramatorsk_after_Russian_attack,_2024-08-25_(001).webm",
+   "title": "Destructions in Kramatorsk after Russian attack, 2024-08-25 (001).webm",
+   "q": "Kramatorsk destruction",
+   "seg": 2
+  },
+  {
+   "file": "clip-30.mp4",
+   "credit": "FILE FOOTAGE: Wikimedia Commons, 2025, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Ukrainian_soldier_in_the_back_of_pickup_truck_shoots_down_Russian_ambushing_FPV_drone_with_a_shotgun,_Velyki_Prokhody,_Kharkiv_region,_2025.webm",
+   "title": "Ukrainian soldier in the back of pickup truck shoots down Russian ambushing FPV drone with a shotgun, Velyki Prokhody, Kharkiv region, 2025.webm",
+   "q": "Ukrainian FPV drone",
+   "seg": 0
+  },
+  {
+   "file": "clip-31.mp4",
+   "credit": "FILE FOOTAGE: News 360 Tv, 2020, CC BY 3.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:%27You_run_a_tight_ship_here,_Ursula%27_-_Boris_Johnson_meets_Ursula_von_der_Leyen_in_Brussels.webm",
+   "title": "'You run a tight ship here, Ursula' - Boris Johnson meets Ursula von der Leyen in Brussels.webm",
+   "q": "Ursula von der Leyen",
+   "seg": 0
+  },
+  {
+   "file": "clip-32.mp4",
+   "credit": "FILE FOOTAGE: News 360 Tv, 2020, CC BY 3.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:%27You_run_a_tight_ship_here,_Ursula%27_-_Boris_Johnson_meets_Ursula_von_der_Leyen_in_Brussels.webm",
+   "title": "'You run a tight ship here, Ursula' - Boris Johnson meets Ursula von der Leyen in Brussels.webm",
+   "q": "Ursula von der Leyen",
+   "seg": 1
+  },
+  {
+   "file": "clip-33.mp4",
+   "credit": "FILE FOOTAGE: News 360 Tv, 2020, CC BY 3.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:%27You_run_a_tight_ship_here,_Ursula%27_-_Boris_Johnson_meets_Ursula_von_der_Leyen_in_Brussels.webm",
+   "title": "'You run a tight ship here, Ursula' - Boris Johnson meets Ursula von der Leyen in Brussels.webm",
+   "q": "Ursula von der Leyen",
+   "seg": 2
+  },
+  {
+   "file": "clip-34.mp4",
+   "credit": "Footage: Wikimedia Commons, 2026, CC BY 4.0",
+   "old": false,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:European_Council,_Brussels,_16-12-2026_-_Credit_and_title_(I-299796-INT-1%2B001).webm",
+   "title": "European Council, Brussels, 16-12-2026 - Credit and title (I-299796-INT-1+001).webm",
+   "q": "European Council Brussels",
+   "seg": 0
+  },
+  {
+   "file": "clip-35.mp4",
+   "credit": "Footage: Wikimedia Commons, 2026, CC BY 4.0",
+   "old": false,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:European_Council,_Brussels,_16-12-2026_-_Credit_and_title_(I-299796-INT-1%2B001).webm",
+   "title": "European Council, Brussels, 16-12-2026 - Credit and title (I-299796-INT-1+001).webm",
+   "q": "European Council Brussels",
+   "seg": 1
+  },
+  {
+   "file": "clip-36.mp4",
+   "credit": "Footage: Wikimedia Commons, 2026, CC BY 4.0",
+   "old": false,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:European_Council,_Brussels,_16-12-2026_-_Credit_and_title_(I-299796-INT-1%2B001).webm",
+   "title": "European Council, Brussels, 16-12-2026 - Credit and title (I-299796-INT-1+001).webm",
+   "q": "European Council Brussels",
+   "seg": 2
+  },
+  {
+   "file": "clip-37.mp4",
+   "credit": "FILE FOOTAGE: Staff Sgt. Chad Usher, 11.3, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Challenges_U.S._European_Command_Faces_141103-F-TL233-002.webm",
+   "title": "Challenges U.S. European Command Faces 141103-F-TL233-002.webm",
+   "q": "US European Command",
+   "seg": 0
+  },
+  {
+   "file": "clip-38.mp4",
+   "credit": "FILE FOOTAGE: Staff Sgt. Chad Usher, 11.3, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Challenges_U.S._European_Command_Faces_141103-F-TL233-002.webm",
+   "title": "Challenges U.S. European Command Faces 141103-F-TL233-002.webm",
+   "q": "US European Command",
+   "seg": 1
+  },
+  {
+   "file": "clip-39.mp4",
+   "credit": "FILE FOOTAGE: Staff Sgt. Chad Usher, 11.3, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Challenges_U.S._European_Command_Faces_141103-F-TL233-002.webm",
+   "title": "Challenges U.S. European Command Faces 141103-F-TL233-002.webm",
+   "q": "US European Command",
+   "seg": 2
+  },
+  {
+   "file": "clip-40.mp4",
+   "credit": "FILE FOOTAGE: Anna Nováková, 2016, CC BY 3.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Vladimir_Putin_100_v%C3%BDro%C4%8D%C3%AD_rusk%C3%A9_kaple_u_pr%C5%AFsmyku_Vr%C5%A1i%C4%8D.webm",
+   "title": "Vladimir Putin 100 výročí ruské kaple u průsmyku Vršič.webm",
+   "q": "Vladimir Putin",
+   "seg": 0
+  },
+  {
+   "file": "clip-41.mp4",
+   "credit": "FILE FOOTAGE: Anna Nováková, 2016, CC BY 3.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Vladimir_Putin_100_v%C3%BDro%C4%8D%C3%AD_rusk%C3%A9_kaple_u_pr%C5%AFsmyku_Vr%C5%A1i%C4%8D.webm",
+   "title": "Vladimir Putin 100 výročí ruské kaple u průsmyku Vršič.webm",
+   "q": "Vladimir Putin",
+   "seg": 1
+  },
+  {
+   "file": "clip-42.mp4",
+   "credit": "FILE FOOTAGE: Anna Nováková, 2016, CC BY 3.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Vladimir_Putin_100_v%C3%BDro%C4%8D%C3%AD_rusk%C3%A9_kaple_u_pr%C5%AFsmyku_Vr%C5%A1i%C4%8D.webm",
+   "title": "Vladimir Putin 100 výročí ruské kaple u průsmyku Vršič.webm",
+   "q": "Vladimir Putin",
+   "seg": 2
+  },
+  {
+   "file": "clip-43.mp4",
+   "credit": "FILE FOOTAGE: Trump White House Archived, 2017, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:President_Trump_Meets_with_President_Rajoy.webm",
+   "title": "President Trump Meets with President Rajoy.webm",
+   "q": "Donald Trump",
+   "seg": 0
+  },
+  {
+   "file": "clip-44.mp4",
+   "credit": "FILE FOOTAGE: Trump White House Archived, 2017, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:President_Trump_Meets_with_President_Rajoy.webm",
+   "title": "President Trump Meets with President Rajoy.webm",
+   "q": "Donald Trump",
+   "seg": 1
+  },
+  {
+   "file": "clip-45.mp4",
+   "credit": "FILE FOOTAGE: Trump White House Archived, 2017, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:President_Trump_Meets_with_President_Rajoy.webm",
+   "title": "President Trump Meets with President Rajoy.webm",
+   "q": "Donald Trump",
+   "seg": 2
+  }
+ ],
+ "ipa": {
+  "Keev": "ˈkiːv",
+  "Neepro": "ˈniːpɹoʊ"
+ },
+ "speed": 0.92
+}
