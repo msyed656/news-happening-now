@@ -1,0 +1,878 @@
+{
+ "fps": 30,
+ "total": 43.568,
+ "width": 1080,
+ "height": 1920,
+ "style": "journalism",
+ "tone": "tragedy",
+ "backdrop": "img-0.jpg",
+ "scenes": [
+  {
+   "id": "00-headline",
+   "start": 0,
+   "voStart": 0.55,
+   "dur": 5.397,
+   "text": "A suicide bomber killed at least 27 people at a funeral in northwestern Pakistan.",
+   "src": "Yahoo, ABC News, DW, The Media Line",
+   "file": "stories/2026-12-24/1809-short/vo/scene-0.wav",
+   "sentences": [
+    {
+     "text": "A suicide bomber killed at least 27 people at a funeral in northwestern Pakistan.",
+     "start": 0.55,
+     "end": 5.177
+    }
+   ],
+   "words": [
+    {
+     "w": "A",
+     "k": "a",
+     "start": 0.55,
+     "end": 0.664
+    },
+    {
+     "w": "suicide",
+     "k": "suicide",
+     "start": 0.664,
+     "end": 1.121
+    },
+    {
+     "w": "bomber",
+     "k": "bomber",
+     "start": 1.121,
+     "end": 1.521
+    },
+    {
+     "w": "killed",
+     "k": "killed",
+     "start": 1.521,
+     "end": 1.921
+    },
+    {
+     "w": "at",
+     "k": "at",
+     "start": 1.921,
+     "end": 2.092
+    },
+    {
+     "w": "least",
+     "k": "least",
+     "start": 2.092,
+     "end": 2.435
+    },
+    {
+     "w": "27",
+     "k": "27",
+     "start": 2.435,
+     "end": 2.606
+    },
+    {
+     "w": "people",
+     "k": "people",
+     "start": 2.606,
+     "end": 3.006
+    },
+    {
+     "w": "at",
+     "k": "at",
+     "start": 3.006,
+     "end": 3.178
+    },
+    {
+     "w": "a",
+     "k": "a",
+     "start": 3.178,
+     "end": 3.292
+    },
+    {
+     "w": "funeral",
+     "k": "funeral",
+     "start": 3.292,
+     "end": 3.749
+    },
+    {
+     "w": "in",
+     "k": "in",
+     "start": 3.749,
+     "end": 3.92
+    },
+    {
+     "w": "northwestern",
+     "k": "northwestern",
+     "start": 3.92,
+     "end": 4.663
+    },
+    {
+     "w": "Pakistan.",
+     "k": "pakistan",
+     "start": 4.663,
+     "end": 5.177
+    }
+   ],
+   "vis": {
+    "type": "headline",
+    "kicker": "PAKISTAN BOMBING",
+    "big": "27 Killed At | Funeral Prayer",
+    "sub": "Suicide bomber targets mourners in Khyber district",
+    "subAt": "funeral",
+    "photo": "img-0.jpg",
+    "see": "Khyber Pakhtunkhwa",
+    "credit": "File photo: Totakan sugiar, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "01-photo",
+   "start": 5.397,
+   "voStart": 5.497,
+   "dur": 4.811,
+   "text": "The explosion ripped through the village of Qambar Khel as mourners gathered.",
+   "src": "Yahoo, ABC News, DW, BBC",
+   "file": "stories/2026-12-24/1809-short/vo/scene-1.wav",
+   "sentences": [
+    {
+     "text": "The explosion ripped through the village of Qambar Khel as mourners gathered.",
+     "start": 5.497,
+     "end": 9.988
+    }
+   ],
+   "words": [
+    {
+     "w": "The",
+     "k": "the",
+     "start": 5.497,
+     "end": 5.73
+    },
+    {
+     "w": "explosion",
+     "k": "explosion",
+     "start": 5.73,
+     "end": 6.314
+    },
+    {
+     "w": "ripped",
+     "k": "ripped",
+     "start": 6.314,
+     "end": 6.722
+    },
+    {
+     "w": "through",
+     "k": "through",
+     "start": 6.722,
+     "end": 7.188
+    },
+    {
+     "w": "the",
+     "k": "the",
+     "start": 7.188,
+     "end": 7.422
+    },
+    {
+     "w": "village",
+     "k": "village",
+     "start": 7.422,
+     "end": 7.888
+    },
+    {
+     "w": "of",
+     "k": "of",
+     "start": 7.888,
+     "end": 8.063
+    },
+    {
+     "w": "Qambar",
+     "k": "qambar",
+     "start": 8.063,
+     "end": 8.472
+    },
+    {
+     "w": "Khel",
+     "k": "khel",
+     "start": 8.472,
+     "end": 8.763
+    },
+    {
+     "w": "as",
+     "k": "as",
+     "start": 8.763,
+     "end": 8.938
+    },
+    {
+     "w": "mourners",
+     "k": "mourners",
+     "start": 8.938,
+     "end": 9.463
+    },
+    {
+     "w": "gathered.",
+     "k": "gathered",
+     "start": 9.463,
+     "end": 9.988
+    }
+   ],
+   "vis": {
+    "type": "photo",
+    "photo": "img-2.jpg",
+    "see": "Bara Khyber Pakhtunkhwa",
+    "caption": "Qambar Khel village in Bara",
+    "at": "village",
+    "credit": "File photo: Noumanahmad797, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "02-quote",
+   "start": 10.208,
+   "voStart": 10.308,
+   "dur": 6.425,
+   "text": "Witness Inam Khan Afridi says bodies and injured people lay everywhere after the blast.",
+   "src": "Yahoo",
+   "file": "stories/2026-12-24/1809-short/vo/scene-2.wav",
+   "sentences": [
+    {
+     "text": "Witness Inam Khan Afridi says bodies and injured people lay everywhere after the blast.",
+     "start": 10.308,
+     "end": 16.413
+    }
+   ],
+   "words": [
+    {
+     "w": "Witness",
+     "k": "witness",
+     "start": 10.308,
+     "end": 10.869
+    },
+    {
+     "w": "Inam",
+     "k": "inam",
+     "start": 10.869,
+     "end": 11.22
+    },
+    {
+     "w": "Khan",
+     "k": "khan",
+     "start": 11.22,
+     "end": 11.571
+    },
+    {
+     "w": "Afridi",
+     "k": "afridi",
+     "start": 11.571,
+     "end": 12.062
+    },
+    {
+     "w": "says",
+     "k": "says",
+     "start": 12.062,
+     "end": 12.413
+    },
+    {
+     "w": "bodies",
+     "k": "bodies",
+     "start": 12.413,
+     "end": 12.904
+    },
+    {
+     "w": "and",
+     "k": "and",
+     "start": 12.904,
+     "end": 13.185
+    },
+    {
+     "w": "injured",
+     "k": "injured",
+     "start": 13.185,
+     "end": 13.746
+    },
+    {
+     "w": "people",
+     "k": "people",
+     "start": 13.746,
+     "end": 14.238
+    },
+    {
+     "w": "lay",
+     "k": "lay",
+     "start": 14.238,
+     "end": 14.518
+    },
+    {
+     "w": "everywhere",
+     "k": "everywhere",
+     "start": 14.518,
+     "end": 15.29
+    },
+    {
+     "w": "after",
+     "k": "after",
+     "start": 15.29,
+     "end": 15.711
+    },
+    {
+     "w": "the",
+     "k": "the",
+     "start": 15.711,
+     "end": 15.992
+    },
+    {
+     "w": "blast.",
+     "k": "blast",
+     "start": 15.992,
+     "end": 16.413
+    }
+   ],
+   "vis": {
+    "type": "quote",
+    "quote": "Bodies and injured people lay everywhere",
+    "who": "Inam Khan Afridi, witness",
+    "at": "everywhere"
+   }
+  },
+  {
+   "id": "03-versus",
+   "start": 16.633,
+   "voStart": 16.733,
+   "dur": 6.324,
+   "text": "Police officials say the attack bore the hallmarks of the Pakistan Taliban, though the group denied involvement.",
+   "src": "Yahoo, ABC News, DW, BBC",
+   "file": "stories/2026-12-24/1809-short/vo/scene-3.wav",
+   "sentences": [
+    {
+     "text": "Police officials say the attack bore the hallmarks of the Pakistan Taliban, though the group denied involvement.",
+     "start": 16.733,
+     "end": 22.737
+    }
+   ],
+   "words": [
+    {
+     "w": "Police",
+     "k": "police",
+     "start": 16.733,
+     "end": 17.108
+    },
+    {
+     "w": "officials",
+     "k": "officials",
+     "start": 17.108,
+     "end": 17.644
+    },
+    {
+     "w": "say",
+     "k": "say",
+     "start": 17.644,
+     "end": 17.859
+    },
+    {
+     "w": "the",
+     "k": "the",
+     "start": 17.859,
+     "end": 18.073
+    },
+    {
+     "w": "attack",
+     "k": "attack",
+     "start": 18.073,
+     "end": 18.448
+    },
+    {
+     "w": "bore",
+     "k": "bore",
+     "start": 18.448,
+     "end": 18.716
+    },
+    {
+     "w": "the",
+     "k": "the",
+     "start": 18.716,
+     "end": 18.931
+    },
+    {
+     "w": "hallmarks",
+     "k": "hallmarks",
+     "start": 18.931,
+     "end": 19.467
+    },
+    {
+     "w": "of",
+     "k": "of",
+     "start": 19.467,
+     "end": 19.628
+    },
+    {
+     "w": "the",
+     "k": "the",
+     "start": 19.628,
+     "end": 19.842
+    },
+    {
+     "w": "Pakistan",
+     "k": "pakistan",
+     "start": 19.842,
+     "end": 20.325
+    },
+    {
+     "w": "Taliban,",
+     "k": "taliban",
+     "start": 20.325,
+     "end": 20.807
+    },
+    {
+     "w": "though",
+     "k": "though",
+     "start": 20.807,
+     "end": 21.182
+    },
+    {
+     "w": "the",
+     "k": "the",
+     "start": 21.182,
+     "end": 21.397
+    },
+    {
+     "w": "group",
+     "k": "group",
+     "start": 21.397,
+     "end": 21.718
+    },
+    {
+     "w": "denied",
+     "k": "denied",
+     "start": 21.718,
+     "end": 22.094
+    },
+    {
+     "w": "involvement.",
+     "k": "involvement",
+     "start": 22.094,
+     "end": 22.737
+    }
+   ],
+   "vis": {
+    "type": "versus",
+    "left": {
+     "label": "Police",
+     "value": "Blame Pakistan Taliban",
+     "at": "hallmarks"
+    },
+    "right": {
+     "label": "TTP",
+     "value": "Denied responsibility",
+     "at": "denied"
+    }
+   }
+  },
+  {
+   "id": "04-headline",
+   "start": 22.957,
+   "voStart": 23.057,
+   "dur": 7.211,
+   "text": "Information Minister Attaullah Tarar says preliminary information indicates the perpetrators operated from neighboring Afghanistan.",
+   "src": "ABC News",
+   "file": "stories/2026-12-24/1809-short/vo/scene-4.wav",
+   "sentences": [
+    {
+     "text": "Information Minister Attaullah Tarar says preliminary information indicates the perpetrators operated from neighboring Afghanistan.",
+     "start": 23.057,
+     "end": 29.948
+    }
+   ],
+   "words": [
+    {
+     "w": "Information",
+     "k": "information",
+     "start": 23.057,
+     "end": 23.688
+    },
+    {
+     "w": "Minister",
+     "k": "minister",
+     "start": 23.688,
+     "end": 24.162
+    },
+    {
+     "w": "Attaullah",
+     "k": "attaullah",
+     "start": 24.162,
+     "end": 24.688
+    },
+    {
+     "w": "Tarar",
+     "k": "tarar",
+     "start": 24.688,
+     "end": 25.003
+    },
+    {
+     "w": "says",
+     "k": "says",
+     "start": 25.003,
+     "end": 25.266
+    },
+    {
+     "w": "preliminary",
+     "k": "preliminary",
+     "start": 25.266,
+     "end": 25.898
+    },
+    {
+     "w": "information",
+     "k": "information",
+     "start": 25.898,
+     "end": 26.529
+    },
+    {
+     "w": "indicates",
+     "k": "indicates",
+     "start": 26.529,
+     "end": 27.055
+    },
+    {
+     "w": "the",
+     "k": "the",
+     "start": 27.055,
+     "end": 27.265
+    },
+    {
+     "w": "perpetrators",
+     "k": "perpetrators",
+     "start": 27.265,
+     "end": 27.949
+    },
+    {
+     "w": "operated",
+     "k": "operated",
+     "start": 27.949,
+     "end": 28.423
+    },
+    {
+     "w": "from",
+     "k": "from",
+     "start": 28.423,
+     "end": 28.686
+    },
+    {
+     "w": "neighboring",
+     "k": "neighboring",
+     "start": 28.686,
+     "end": 29.317
+    },
+    {
+     "w": "Afghanistan.",
+     "k": "afghanistan",
+     "start": 29.317,
+     "end": 29.948
+    }
+   ],
+   "vis": {
+    "type": "headline",
+    "kicker": "CROSS BORDER TENSIONS",
+    "big": "Attack Linked | To Afghanistan",
+    "sub": "Information minister shares preliminary details",
+    "subAt": "Afghanistan",
+    "photo": "img-1.jpg",
+    "see": "Afghanistan Pakistan border",
+    "credit": "File photo: Ytpks896, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "05-number",
+   "start": 30.168,
+   "voStart": 30.268,
+   "dur": 5.78,
+   "text": "Hospitals in Peshawar treated dozens of injured survivors as emergency operations launched.",
+   "src": "Yahoo, ABC News, DW",
+   "file": "stories/2026-12-24/1809-short/vo/scene-5.wav",
+   "sentences": [
+    {
+     "text": "Hospitals in Peshawar treated dozens of injured survivors as emergency operations launched.",
+     "start": 30.268,
+     "end": 35.728
+    }
+   ],
+   "words": [
+    {
+     "w": "Hospitals",
+     "k": "hospitals",
+     "start": 30.268,
+     "end": 30.868
+    },
+    {
+     "w": "in",
+     "k": "in",
+     "start": 30.868,
+     "end": 31.048
+    },
+    {
+     "w": "Peshawar",
+     "k": "peshawar",
+     "start": 31.048,
+     "end": 31.588
+    },
+    {
+     "w": "treated",
+     "k": "treated",
+     "start": 31.588,
+     "end": 32.068
+    },
+    {
+     "w": "dozens",
+     "k": "dozens",
+     "start": 32.068,
+     "end": 32.488
+    },
+    {
+     "w": "of",
+     "k": "of",
+     "start": 32.488,
+     "end": 32.668
+    },
+    {
+     "w": "injured",
+     "k": "injured",
+     "start": 32.668,
+     "end": 33.148
+    },
+    {
+     "w": "survivors",
+     "k": "survivors",
+     "start": 33.148,
+     "end": 33.748
+    },
+    {
+     "w": "as",
+     "k": "as",
+     "start": 33.748,
+     "end": 33.928
+    },
+    {
+     "w": "emergency",
+     "k": "emergency",
+     "start": 33.928,
+     "end": 34.528
+    },
+    {
+     "w": "operations",
+     "k": "operations",
+     "start": 34.528,
+     "end": 35.188
+    },
+    {
+     "w": "launched.",
+     "k": "launched",
+     "start": 35.188,
+     "end": 35.728
+    }
+   ],
+   "vis": {
+    "type": "number",
+    "title": "Casualty Count",
+    "items": [
+     {
+      "value": "27",
+      "label": "Confirmed deaths",
+      "at": "dozens"
+     }
+    ]
+   }
+  },
+  {
+   "id": "06-outro",
+   "start": 35.948,
+   "voStart": 36.048,
+   "dur": 7.62,
+   "text": "How can cross border militant violence be stopped? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "file": "stories/2026-12-24/1809-short/vo/scene-6.wav",
+   "sentences": [
+    {
+     "text": "How can cross border militant violence be stopped? Tell us in the comments. Follow for news every hour.",
+     "start": 36.048,
+     "end": 42.468
+    }
+   ],
+   "words": [
+    {
+     "w": "How",
+     "k": "how",
+     "start": 36.048,
+     "end": 36.297
+    },
+    {
+     "w": "can",
+     "k": "can",
+     "start": 36.297,
+     "end": 36.547
+    },
+    {
+     "w": "cross",
+     "k": "cross",
+     "start": 36.547,
+     "end": 36.921
+    },
+    {
+     "w": "border",
+     "k": "border",
+     "start": 36.921,
+     "end": 37.357
+    },
+    {
+     "w": "militant",
+     "k": "militant",
+     "start": 37.357,
+     "end": 37.918
+    },
+    {
+     "w": "violence",
+     "k": "violence",
+     "start": 37.918,
+     "end": 38.479
+    },
+    {
+     "w": "be",
+     "k": "be",
+     "start": 38.479,
+     "end": 38.666
+    },
+    {
+     "w": "stopped?",
+     "k": "stopped",
+     "start": 38.666,
+     "end": 39.227
+    },
+    {
+     "w": "Tell",
+     "k": "tell",
+     "start": 39.227,
+     "end": 39.538
+    },
+    {
+     "w": "us",
+     "k": "us",
+     "start": 39.538,
+     "end": 39.725
+    },
+    {
+     "w": "in",
+     "k": "in",
+     "start": 39.725,
+     "end": 39.912
+    },
+    {
+     "w": "the",
+     "k": "the",
+     "start": 39.912,
+     "end": 40.162
+    },
+    {
+     "w": "comments.",
+     "k": "comments",
+     "start": 40.162,
+     "end": 40.785
+    },
+    {
+     "w": "Follow",
+     "k": "follow",
+     "start": 40.785,
+     "end": 41.221
+    },
+    {
+     "w": "for",
+     "k": "for",
+     "start": 41.221,
+     "end": 41.471
+    },
+    {
+     "w": "news",
+     "k": "news",
+     "start": 41.471,
+     "end": 41.782
+    },
+    {
+     "w": "every",
+     "k": "every",
+     "start": 41.782,
+     "end": 42.156
+    },
+    {
+     "w": "hour.",
+     "k": "hour",
+     "start": 42.156,
+     "end": 42.468
+    }
+   ],
+   "vis": {
+    "type": "outro",
+    "q": "How can cross border militant violence be stopped?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "cues": {
+  "boom": {
+   "t": 0,
+   "sfx": "boom"
+  },
+  "01-photo.in": {
+   "t": 5.397,
+   "sfx": "whoosh"
+  },
+  "02-quote.in": {
+   "t": 10.208,
+   "sfx": "whoosh"
+  },
+  "02-quote.q": {
+   "t": 14.518,
+   "sfx": "stamp"
+  },
+  "03-versus.in": {
+   "t": 16.633,
+   "sfx": "whoosh"
+  },
+  "03-versus.l": {
+   "t": 18.931,
+   "sfx": "stamp"
+  },
+  "03-versus.r": {
+   "t": 21.718,
+   "sfx": "stamp"
+  },
+  "04-headline.in": {
+   "t": 22.957,
+   "sfx": "whoosh"
+  },
+  "04-headline.big": {
+   "t": 23.007,
+   "sfx": "thud"
+  },
+  "05-number.in": {
+   "t": 30.168,
+   "sfx": "whoosh"
+  },
+  "05-number.n0": {
+   "t": 32.068,
+   "sfx": "ticks12"
+  },
+  "05-number.n0end": {
+   "t": 33.068,
+   "sfx": "stamp"
+  },
+  "06-outro.in": {
+   "t": 35.948,
+   "sfx": "whoosh"
+  },
+  "06-outro.q": {
+   "t": 36.048,
+   "sfx": "stamp"
+  },
+  "06-outro.cta": {
+   "t": 36.048,
+   "sfx": "pop"
+  }
+ },
+ "sources": [
+  "Yahoo: https://www.yahoo.com/news/world/articles/bomb-kills-least-10-people-074107704.html",
+  "ABC News: https://abcnews.com/International/wireStory/bomb-kills-10-people-funeral-gathering-northwestern-pakistan-139163466",
+  "DW: https://www.dw.com/en/pakistan-suicide-bombing-at-funeral-kills-at-least-27-people/a-80292052?maca=en-rss-en-all-1573-rdf",
+  "BBC: https://www.bbc.co.uk/news/articles/c3j44v14x8wzo?at_medium=RSS&at_campaign=rss",
+  "The Media Line: https://themedialine.org/headlines/suicide-bombing-at-funeral-in-pakistans-khyber-district-kills-at-least-27/"
+ ],
+ "date": "Dec 24, 2026",
+ "region": "Pakistan",
+ "tension": "03-versus"
+}

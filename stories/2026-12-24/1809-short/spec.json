@@ -1,0 +1,166 @@
+{
+ "id": "1809-short",
+ "flavor": "news",
+ "format": "short",
+ "style": "journalism",
+ "tone": "tragedy",
+ "comp": "studio",
+ "voice": "ms:en-US-SerenaMultilingualNeural",
+ "date": "Dec 24, 2026",
+ "region": "Pakistan",
+ "title": "At Least 27 Killed in Pakistan Funeral Bombing #shorts",
+ "story": "Bomb kills at least 27 people at funeral ceremony in northwestern Pakistan",
+ "sources": [
+  "Yahoo: https://www.yahoo.com/news/world/articles/bomb-kills-least-10-people-074107704.html",
+  "ABC News: https://abcnews.com/International/wireStory/bomb-kills-10-people-funeral-gathering-northwestern-pakistan-139163466",
+  "DW: https://www.dw.com/en/pakistan-suicide-bombing-at-funeral-kills-at-least-27-people/a-80292052?maca=en-rss-en-all-1573-rdf",
+  "BBC: https://www.bbc.co.uk/news/articles/c3j44v14x8wzo?at_medium=RSS&at_campaign=rss",
+  "The Media Line: https://themedialine.org/headlines/suicide-bombing-at-funeral-in-pakistans-khyber-district-kills-at-least-27/"
+ ],
+ "image_queries": [
+  "Khyber Pakhtunkhwa landscape",
+  "Peshawar hospital Pakistan"
+ ],
+ "footage_queries": [
+  "Pakistan police",
+  "Peshawar hospital",
+  "Khyber Pakhtunkhwa",
+  "Pakistan security forces",
+  "Bara Khyber",
+  "Pakistan flag",
+  "Islamabad Parliament",
+  "Afghanistan border",
+  "Hayatabad Medical Complex",
+  "Pakistan ambulance"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "A suicide bomber killed at least 27 people at a funeral in northwestern Pakistan.",
+   "src": "Yahoo, ABC News, DW, The Media Line",
+   "vis": {
+    "type": "headline",
+    "kicker": "PAKISTAN BOMBING",
+    "big": "27 Killed At | Funeral Prayer",
+    "sub": "Suicide bomber targets mourners in Khyber district",
+    "subAt": "funeral",
+    "photo": "img-0.jpg",
+    "see": "Khyber Pakhtunkhwa",
+    "credit": "File photo: Totakan sugiar, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "01-photo",
+   "text": "The explosion ripped through the village of Qambar Khel as mourners gathered.",
+   "src": "Yahoo, ABC News, DW, BBC",
+   "vis": {
+    "type": "photo",
+    "photo": "img-2.jpg",
+    "see": "Bara Khyber Pakhtunkhwa",
+    "caption": "Qambar Khel village in Bara",
+    "at": "village",
+    "credit": "File photo: Noumanahmad797, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "02-quote",
+   "text": "Witness Inam Khan Afridi says bodies and injured people lay everywhere after the blast.",
+   "src": "Yahoo",
+   "vis": {
+    "type": "quote",
+    "quote": "Bodies and injured people lay everywhere",
+    "who": "Inam Khan Afridi, witness",
+    "at": "everywhere"
+   }
+  },
+  {
+   "id": "03-versus",
+   "text": "Police officials say the attack bore the hallmarks of the Pakistan Taliban, though the group denied involvement.",
+   "src": "Yahoo, ABC News, DW, BBC",
+   "vis": {
+    "type": "versus",
+    "left": {
+     "label": "Police",
+     "value": "Blame Pakistan Taliban",
+     "at": "hallmarks"
+    },
+    "right": {
+     "label": "TTP",
+     "value": "Denied responsibility",
+     "at": "denied"
+    }
+   }
+  },
+  {
+   "id": "04-headline",
+   "text": "Information Minister Attaullah Tarar says preliminary information indicates the perpetrators operated from neighboring Afghanistan.",
+   "src": "ABC News",
+   "vis": {
+    "type": "headline",
+    "kicker": "CROSS BORDER TENSIONS",
+    "big": "Attack Linked | To Afghanistan",
+    "sub": "Information minister shares preliminary details",
+    "subAt": "Afghanistan",
+    "photo": "img-1.jpg",
+    "see": "Afghanistan Pakistan border",
+    "credit": "File photo: Ytpks896, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "05-number",
+   "text": "Hospitals in Peshawar treated dozens of injured survivors as emergency operations launched.",
+   "src": "Yahoo, ABC News, DW",
+   "vis": {
+    "type": "number",
+    "title": "Casualty Count",
+    "items": [
+     {
+      "value": "27",
+      "label": "Confirmed deaths",
+      "at": "dozens"
+     }
+    ]
+   }
+  },
+  {
+   "id": "06-outro",
+   "text": "How can cross border militant violence be stopped? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How can cross border militant violence be stopped?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Totakan sugiar, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Sugiar_Khyber_Pakhtunkhwa_%D8%B3%D9%88%DA%AF%DB%8C%D8%A7%DA%91.png",
+   "title": "Sugiar Khyber Pakhtunkhwa سوگیاڑ.png",
+   "q": "Khyber Pakhtunkhwa"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: Ytpks896, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Afghanistan-Pakistan_border.jpg",
+   "title": "Afghanistan-Pakistan border.jpg",
+   "q": "Afghanistan Pakistan border"
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: Noumanahmad797, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Beautiful_landscapes_of_lands_between_the_mountains_in_Khyber_Pakhtunkhwa.jpg",
+   "title": "Beautiful landscapes of lands between the mountains in Khyber Pakhtunkhwa.jpg",
+   "q": "Khyber Pakhtunkhwa landscape"
+  }
+ ],
+ "clips": [],
+ "ms_voice": "en-US-Serena:DragonHDLatestNeural",
+ "ms_fallback": "en-US-SerenaMultilingualNeural",
+ "ms_rate": "+0%",
+ "ms_pitch": "+0Hz",
+ "ms_volume": "+0%",
+ "ms_punch": "soft"
+}
