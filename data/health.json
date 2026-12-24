@@ -1,23 +1,6 @@
 {
  "checks": [
   {
-   "at": "2026-12-18T14:35:43.904Z",
-   "ok": false,
-   "problems": [
-    {
-     "what": "Hourly Short is late",
-     "detail": "last one uploaded 1.4 h ago: https://youtube.com/shorts/38bTwvboHEc"
-    },
-    {
-     "what": "Run 50306566261 failed",
-     "detail": "No story passed the fact check this hour (fewer than 2 independent outlets). Nothing was published, on purpose.",
-     "fix": "retry",
-     "log": "make\tMake the video\t2026-12-18T14:09:58.1954727Z if (!cands.length && !process.env.BRIEF) throw new Error('no new trending world story found');\nmake\tMake the video\t2026-12-18T14:09:58.1955451Z Error: no new trending world story found\nmake\tMake the video\t2026-12-18T14:09:58.2005916Z ##[error]Process completed with exit code 1."
-    }
-   ],
-   "actions": []
-  },
-  {
    "at": "2026-12-18T14:44:09.291Z",
    "ok": false,
    "problems": [
@@ -6260,7 +6243,30 @@
     }
    ],
    "actions": []
+  },
+  {
+   "at": "2026-12-24T02:46:51.326Z",
+   "ok": false,
+   "problems": [
+    {
+     "what": "4-hourly long-form is late",
+     "detail": "last one uploaded 5.7 h ago: https://youtube.com/shorts/cmysh5SR18U"
+    },
+    {
+     "what": "Run 51479341914 failed",
+     "detail": "The script did not pass the format gate.",
+     "fix": "retry",
+     "log": "make\tUNKNOWN STEP\t2026-12-24T01:39:00.7589081Z (node:3613) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.\nmake\tUNKNOWN STEP\t2026-12-24T01:39:49.3594142Z if (long ? spoken < 1100 : spoken < 80 || spoken > 160) throw new Error(`bad length ${spoken} words`);\nmake\tUNKNOWN STEP\t2026-12-24T01:39:49.3594933Z Error: bad length 69 words\nmake\tUNKNOWN STEP\t2026-12-24T01:39:49.3673581Z ##[error]Process completed with exit code 1.\nmake\tUNKNOWN STEP\t2026-12-24T01:39:49.7851099Z ^[[36;1mgit commit -qm \"story: $(cat .last-story 2>/dev/null || echo failed run)\"^[[0m\nmake\tUNKNOWN STEP\t2026-12-24T01:39:49.7851557Z ^[[36;1m# several runs can finish together: retry, and on a clash keep this run's records (never fails the run)^[[0m"
+    },
+    {
+     "what": "Run 51469061890 failed",
+     "detail": "No story passed the fact check this hour (fewer than 2 independent outlets). Nothing was published, on purpose.",
+     "fix": "retry",
+     "log": "make\tUNKNOWN STEP\t2026-12-24T01:23:50.3206552Z (node:4054) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.\nmake\tUNKNOWN STEP\t2026-12-24T01:25:06.3050538Z if (!cands.length && !process.env.BRIEF) throw new Error('no new trending world story found');\nmake\tUNKNOWN STEP\t2026-12-24T01:25:06.3051263Z Error: no new trending world story found\nmake\tUNKNOWN STEP\t2026-12-24T01:25:06.3103512Z ##[error]Process completed with exit code 1.\nmake\tUNKNOWN STEP\t2026-12-24T01:25:06.7495502Z ^[[36;1mgit commit -qm \"story: $(cat .last-story 2>/dev/null || echo failed run)\"^[[0m\nmake\tUNKNOWN STEP\t2026-12-24T01:25:06.7495953Z ^[[36;1m# several runs can finish together: retry, and on a clash keep this run's records (never fails the run)^[[0m"
+    }
+   ],
+   "actions": []
   }
  ],
- "status": "4-hourly long-form is late; Run 51479341914 failed; Run 51469061890 failed; Run 51465074580 failed"
+ "status": "4-hourly long-form is late; Run 51479341914 failed; Run 51469061890 failed"
 }
