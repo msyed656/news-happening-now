@@ -1,0 +1,167 @@
+{
+ "id": "0308-short",
+ "flavor": "news",
+ "format": "short",
+ "style": "sketch",
+ "tone": "history",
+ "comp": "studio",
+ "voice": "ms:en-US-SerenaMultilingualNeural",
+ "date": "Dec 24, 2026",
+ "region": "New York",
+ "title": "UN Appoints Catherine Pollard First Female Caretaker Secretary-General #shorts",
+ "story": "UN General Assembly appoints Catherine Pollard as Caretaker Secretary-General",
+ "sources": [
+  "UN News: https://news.un.org/feed/view/en/story/2026/12/1169065",
+  "People's Daily Online: https://en.people.cn/n3/2026/1224/c90000-20532418.html",
+  "Euronews: https://www.euronews.com/2026/12/23/un-appoints-catherine-pollard-as-interim-secretary-general",
+  "France 24: https://www.france24.com/en/americas/20261223-un-gives-final-approval-to-catherine-pollard-as-caretaker-secretary-general",
+  "The Punch: https://punchng.com/catherine-pollard-emerges-as-uns-first-female-secretary-general/"
+ ],
+ "image_queries": [
+  "UN headquarters New York",
+  "Catherine Pollard"
+ ],
+ "footage_queries": [
+  "UN headquarters New York",
+  "UN General Assembly Hall",
+  "UN Security Council chamber",
+  "Catherine Pollard"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "For the first time in history, a woman is set to lead the United Nations.",
+   "src": "UN News",
+   "vis": {
+    "type": "headline",
+    "kicker": "HISTORIC UN LEADERSHIP",
+    "big": "First Woman | To Lead UN",
+    "sub": "Catherine Pollard appointed",
+    "subAt": "Pollard",
+    "photo": "img-0.jpg",
+    "see": "UN General Assembly Hall",
+    "credit": "File photo: Patrick Gruban, cropped and downsampled by Pine, CC BY-SA 2.0"
+   }
+  },
+  {
+   "id": "01-photo",
+   "text": "The General Assembly appointed Catherine Pollard as caretaker leader on Wednesday.",
+   "src": "People's Daily Online",
+   "vis": {
+    "type": "photo",
+    "photo": "img-1.jpg",
+    "caption": "Catherine Pollard appointed caretaker",
+    "subAt": "Pollard",
+    "see": "Catherine Pollard",
+    "credit": "File photo: Press Information Department, Public domain"
+   },
+   "say": "The General Assembly appointed Cath-yurin Pollard as caretaker leader on Wednesday."
+  },
+  {
+   "id": "02-number",
+   "text": "She takes over after the Security Council faced a deadlock with 11 informal straw polls.",
+   "src": "Euronews",
+   "vis": {
+    "type": "number",
+    "title": "Straw Polls Held",
+    "items": [
+     {
+      "value": "11",
+      "label": "informal votes",
+      "at": "11"
+     }
+    ]
+   }
+  },
+  {
+   "id": "03-number",
+   "text": "Pollard will serve a strict two-month term starting on January 1.",
+   "src": "France 24",
+   "vis": {
+    "type": "number",
+    "title": "Caretaker Term",
+    "items": [
+     {
+      "value": "2",
+      "label": "months duration",
+      "at": "two-month"
+     }
+    ]
+   }
+  },
+  {
+   "id": "04-quote",
+   "text": "Outgoing chief António Guterres says the highest glass ceiling in global diplomacy has been shattered.",
+   "src": "The Punch",
+   "vis": {
+    "type": "quote",
+    "quote": "Madame Secretary-General",
+    "who": "António Guterres, Outgoing UN Secretary-General"
+   },
+   "say": "Outgoing chief António goo-TERR-ess says the highest glass ceiling in global diplomacy has been shattered."
+  },
+  {
+   "text": "According to Euronews, the sixty-six-year-old accountant from Guyana joined the international organization in 1989 and spent nearly four decades in service.",
+   "src": "Euronews",
+   "vis": {
+    "type": "photo",
+    "photo": "img-2.jpg",
+    "caption": "",
+    "see": "",
+    "credit": "File photo: Jual Miah, CC BY-SA 4.0"
+   },
+   "id": "05-photo"
+  },
+  {
+   "id": "06-outro",
+   "text": "How can the UN avoid leadership gridlock in the future? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How can the UN avoid leadership gridlock?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Patrick Gruban, cropped and downsampled by Pine, CC BY-SA 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:UN_General_Assembly_hall.jpg",
+   "title": "UN General Assembly hall.jpg",
+   "q": "UN General Assembly Hall"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: Press Information Department, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Jean-Pierre_Lacroix_and_Catherine_Pollard_meet_Sheikh_Hasina_at_Ganabhaban_2023-06-25_(PID-0015210).jpg",
+   "title": "Jean-Pierre Lacroix and Catherine Pollard meet Sheikh Hasina at Ganabhaban 2023-06-25 (PID-0015210).jpg",
+   "q": "Catherine Pollard"
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: Jual Miah, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:United_Nations_Conference_at_UN_Headquarters,_New_York,_USA.jpg",
+   "title": "United Nations Conference at UN Headquarters, New York, USA.jpg",
+   "q": "UN headquarters New York"
+  },
+  {
+   "file": "img-3.jpg",
+   "credit": "File photo: Press Information Department, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:2023-06-25_UN_Under-Secretaries_General_Jean-Pierre_Lacroix_and_Catherine_Pollard_meet_Prime_Minister_Sheikh_Hasina_Ganabhaban_(PID-0015209).jpg",
+   "title": "2023-06-25 UN Under-Secretaries General Jean-Pierre Lacroix and Catherine Pollard meet Prime Minister Sheikh Hasina Ganabhaban (PID-0015209).jpg",
+   "q": "Catherine Pollard"
+  }
+ ],
+ "clips": [],
+ "ipa": {
+  "Cath-yurin": "kˈæθjʊɹɪn",
+  "goo-TERR-ess": "ɡuːtˈɛɹɛs"
+ },
+ "ms_voice": "en-US-Serena:DragonHDLatestNeural",
+ "ms_fallback": "en-US-SerenaMultilingualNeural",
+ "ms_rate": "+0%",
+ "ms_pitch": "+0Hz",
+ "ms_volume": "+0%",
+ "ms_punch": "soft"
+}
