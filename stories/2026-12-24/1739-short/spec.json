@@ -1,0 +1,163 @@
+{
+ "id": "1739-short",
+ "flavor": "care",
+ "format": "short",
+ "style": "poster",
+ "tone": "serious",
+ "comp": "studio",
+ "voice": "ms:en-US-BrianNeural",
+ "date": "Dec 24, 2026",
+ "region": "United Nations",
+ "title": "UN Approves Caretaker Chief After Historic First Deadlock #shorts",
+ "story": "UN approves caretaker secretary-general after failing to pick a leader for the first time since 1961",
+ "sources": [
+  "AsiaOne: https://www.asiaone.com/world/un-approves-caretaker-secretary-general-after-failing-pick-leader-1st-time-1961",
+  "UN News: https://news.un.org/feed/view/en/story/2026/12/1169065",
+  "France 24: https://www.france24.com/en/americas/20261223-un-gives-final-approval-to-catherine-pollard-as-caretaker-secretary-general?utm_slink=go.france24.com%2F85PA"
+ ],
+ "image_queries": [
+  "United Nations headquarters",
+  "Catherine Pollard"
+ ],
+ "footage_queries": [
+  "United Nations General Assembly Hall",
+  "United Nations headquarters New York",
+  "United Nations Security Council chamber",
+  "United Nations flag"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "For the first time since 1961, the UN failed to pick a leader before a term ended.",
+   "src": "AsiaOne, UN News, France 24",
+   "vis": {
+    "type": "headline",
+    "kicker": "HISTORIC DEADLOCK",
+    "big": "UN FAILS | TO PICK | NEW CHIEF",
+    "sub": "First time since 1961",
+    "subAt": "since",
+    "photo": "img-0.jpg",
+    "see": "United Nations General Assembly Hall",
+    "credit": "File photo: The White House from Washington, DC, Public domain"
+   }
+  },
+  {
+   "id": "01-number",
+   "text": "The 193-member General Assembly approved Catherine Pollard as caretaker secretary-general.",
+   "src": "AsiaOne, UN News, France 24",
+   "vis": {
+    "type": "number",
+    "title": "General Assembly",
+    "items": [
+     {
+      "value": "193",
+      "label": "member states",
+      "at": "193-member"
+     }
+    ]
+   }
+  },
+  {
+   "id": "02-photo",
+   "text": "Pollard is a 66-year-old diplomat from Guyana who joined the UN in 1989.",
+   "src": "AsiaOne, UN News, France 24",
+   "vis": {
+    "type": "photo",
+    "photo": "img-2.jpg",
+    "caption": "Catherine Pollard from Guyana",
+    "at": "Guyana",
+    "see": "Catherine Pollard",
+    "credit": "File photo: Jdforrester, CC BY 4.0"
+   }
+  },
+  {
+   "id": "03-number",
+   "text": "She will serve a two-month term starting January 1 after outgoing chief António Guterres steps down.",
+   "src": "AsiaOne, UN News, France 24",
+   "vis": {
+    "type": "number",
+    "title": "Caretaker Term",
+    "items": [
+     {
+      "value": "2",
+      "label": "months",
+      "at": "two-month"
+     }
+    ]
+   }
+  },
+  {
+   "id": "04-photo",
+   "text": "General Assembly President Khalilur Rahman swore Pollard in immediately after the unanimous vote.",
+   "src": "AsiaOne, UN News, France 24",
+   "vis": {
+    "type": "photo",
+    "photo": "img-1.jpg",
+    "caption": "Khalilur Rahman oversaw proceedings",
+    "at": "Rahman",
+    "see": "United Nations headquarters",
+    "credit": "File photo: Jdforrester, CC BY 4.0"
+   },
+   "say": "General Assembly President kuh-leel-oor Rahman swore Pollard in immediately after the unanimous vote."
+  },
+  {
+   "id": "05-headline",
+   "text": "Under the terms of the agreement, Pollard is not to be considered a candidate for the permanent position.",
+   "src": "AsiaOne, UN News",
+   "vis": {
+    "type": "headline",
+    "kicker": "INTERIM ROLE",
+    "big": "NOT A | PERMANENT | CANDIDATE",
+    "sub": "Temporary two-month term",
+    "subAt": "temporary",
+    "photo": "img-0.jpg",
+    "see": "United Nations flag",
+    "credit": "File photo: The White House from Washington, DC, Public domain"
+   }
+  },
+  {
+   "id": "06-outro",
+   "text": "How can the Security Council prevent another leadership deadlock? Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How can the Security Council prevent another deadlock?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: The White House from Washington, DC, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:President_Barack_Obama_delivers_remarks_at_the_UNGA_Climate_Summit_2014_in_the_General_Assembly_Hall_at_the_United_Nations_in_New_York.jpg",
+   "title": "President Barack Obama delivers remarks at the UNGA Climate Summit 2014 in the General Assembly Hall at the United Nations in New York.jpg",
+   "q": "United Nations General Assembly Hall"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: Jdforrester, CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:United_Nations_Headquarters,_seen_from_an_NYC_Ferry_on_the_East_River.jpg",
+   "title": "United Nations Headquarters, seen from an NYC Ferry on the East River.jpg",
+   "q": "United Nations headquarters"
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: Jdforrester, CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Boat_passing_United_Nations_Headquarters_and_surrounds,_seen_from_the_East_River.jpg",
+   "title": "Boat passing United Nations Headquarters and surrounds, seen from the East River.jpg",
+   "q": "United Nations headquarters"
+  }
+ ],
+ "clips": [],
+ "ipa": {
+  "Guterres": "ɡuːtˈɛɹɛs",
+  "kuh-leel-oor": "kəliːlˈʊɹ"
+ },
+ "ms_voice": "en-US-Brian:DragonHDLatestNeural",
+ "ms_fallback": "en-US-BrianNeural",
+ "ms_rate": "+0%",
+ "ms_pitch": "+0Hz",
+ "ms_volume": "+0%",
+ "ms_punch": "soft"
+}
