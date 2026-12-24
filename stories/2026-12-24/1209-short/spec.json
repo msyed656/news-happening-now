@@ -1,0 +1,167 @@
+{
+ "id": "1209-short",
+ "flavor": "news",
+ "format": "short",
+ "style": "journalism",
+ "tone": "tragedy",
+ "comp": "studio",
+ "voice": "ms:en-US-BrianNeural",
+ "date": "Dec 24, 2026",
+ "region": "Pakistan",
+ "title": "Blast at Pakistan Funeral Kills Dozens as Officials Order Probe #shorts",
+ "story": "Bombing at funeral in northwest Pakistan kills at least 19, police say",
+ "sources": [
+  "Independent Journal Review: https://ijr.com/discover/northwest-pakistan-bombing-kills-14-wounds-32-26e5e707",
+  "Gulf Today: https://www.gulftoday.ae/news/2026/12/24/at-least-13-killed-in-bombing-in-northwest-pakistan",
+  "Yahoo: https://www.yahoo.com/news/world/articles/bomb-kills-least-10-people-074107704.html",
+  "ABC News: https://abcnews.com/International/wireStory/bomb-kills-10-people-funeral-gathering-northwestern-pakistan-139163466",
+  "Republic World: https://www.republicworld.com/global-news/13-killed-in-suspected-suicide-bombing-at-funeral-in-pakistan-s-khyber-pakhtunkhwa-amid-afghan-tensions-2026-12-24-144026"
+ ],
+ "image_queries": [
+  "Khyber Pakhtunkhwa landscape",
+  "Peshawar hospital"
+ ],
+ "footage_queries": [
+  "Khyber Pakhtunkhwa region",
+  "Pakistan police",
+  "Peshawar hospital",
+  "Afghan border mountains",
+  "Bara Khyber",
+  "Pakistan ambulances",
+  "Peshawar medical complex",
+  "Khyber district",
+  "Pakistan security",
+  "Islamabad officials"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "Casualty figures vary, with outlets reporting between 13 and 27 dead after a bomb exploded among mourners during a funeral prayer in northwest Pakistan.",
+   "src": "Independent Journal Review, Gulf Today, Yahoo, ABC News, Republic World",
+   "vis": {
+    "type": "headline",
+    "kicker": "FUNERAL BLAST",
+    "big": "Bomb Kills Mourners | In Northwest Pakistan",
+    "sub": "At least 19 dead",
+    "subAt": "19",
+    "photo": "img-0.jpg",
+    "see": "Khyber Pakhtunkhwa landscape",
+    "credit": "File photo: Noumanahmad797, CC BY-SA 4.0"
+   },
+   "say": "Casualty figures vary, with outlets reporting between 13 and 27 dead after a bomb exploded among mourners during a funeral prayer in northwest Pahkistahn."
+  },
+  {
+   "id": "01-photo",
+   "text": "Police say the explosion hit mourners gathered in the Khyber district near the Afghan border.",
+   "src": "Yahoo; Gulf Today",
+   "vis": {
+    "type": "photo",
+    "photo": "img-3.jpg",
+    "caption": "Khyber district near border",
+    "at": "Khyber",
+    "see": "Afghan border mountains",
+    "credit": "File photo: Shehrology, CC BY 4.0"
+   }
+  },
+  {
+   "id": "02-quote",
+   "text": "Local police official Shabir Ahmad says it has caused huge losses.",
+   "src": "Independent Journal Review; Republic World",
+   "vis": {
+    "type": "quote",
+    "quote": "It has caused huge losses",
+    "who": "Shabir Ahmad, police official",
+    "at": "losses",
+    "photo": "img-1.jpg",
+    "see": "Pakistan police",
+    "credit": "File photo: Xtreme o7, CC BY-SA 4.0"
+   },
+   "say": "Local police official Shabeer Ah-mahd says it has caused huge losses."
+  },
+  {
+   "id": "03-quote",
+   "text": "President Asif Ali Zardari called targeting mourners an act of extreme cowardice and inhumanity.",
+   "src": "Yahoo; ABC News",
+   "vis": {
+    "type": "quote",
+    "quote": "an act of extreme cowardice and inhumanity",
+    "who": "Asif Ali Zardari, President",
+    "at": "cowardice",
+    "photo": "img-2.jpg",
+    "see": "Islamabad officials",
+    "credit": "File photo: USAID Pakistan, Public domain"
+   },
+   "say": "President Ahsif Ali Zardari called targeting mourners an act of extreme cowardice and inhumanity."
+  },
+  {
+   "id": "04-headline",
+   "text": "No group claimed responsibility, while authorities blamed the Pakistani Taliban.",
+   "src": "Yahoo; ABC News; Independent Journal Review",
+   "vis": {
+    "type": "headline",
+    "kicker": "INVESTIGATION",
+    "big": "No Claim | Taliban Denies",
+    "sub": "Authorities blame militant group",
+    "subAt": "blamed",
+    "photo": "img-0.jpg",
+    "see": "Bara Khyber",
+    "credit": "File photo: Noumanahmad797, CC BY-SA 4.0"
+   },
+   "say": "No group claimed responsibility, while authorities blamed the Pahkistahnee Taliban."
+  },
+  {
+   "id": "05-outro",
+   "text": "How can authorities better protect vulnerable public gatherings from such attacks? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How can authorities protect public gatherings from attacks?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Noumanahmad797, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Beautiful_landscapes_of_lands_between_the_mountains_in_Khyber_Pakhtunkhwa.jpg",
+   "title": "Beautiful landscapes of lands between the mountains in Khyber Pakhtunkhwa.jpg",
+   "q": "Khyber Pakhtunkhwa landscape"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: Xtreme o7, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Pakistan_Motorway_Police_Vehicle.jpg",
+   "title": "Pakistan Motorway Police Vehicle.jpg",
+   "q": "Pakistan police"
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: USAID Pakistan, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:US_officials_Meeting_with_Minister_of_Foreign_Affairs,_Assistance_to_Pakistan_Remains_Strong_at_Islamabad_on_April_14,_2012_(7090541043).jpg",
+   "title": "US officials Meeting with Minister of Foreign Affairs, Assistance to Pakistan Remains Strong at Islamabad on April 14, 2012 (7090541043).jpg",
+   "q": "Islamabad officials"
+  },
+  {
+   "file": "img-3.jpg",
+   "credit": "File photo: Shehrology, CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:A_vibrant_rainbow_arches_over_the_Indus_River_near_Hund_village,_framed_by_lush_greenery._This_beautiful_natural_phenomenon_adds_to_the_scenic_landscape_of_the_area_in_Khyber_Pakhtunkhwa,_Pakistan.jpg",
+   "title": "A vibrant rainbow arches over the Indus River near Hund village, framed by lush greenery. This beautiful natural phenomenon adds to the scenic landscape of the area in Khyber Pakhtunkhwa, Pakistan.jpg",
+   "q": "Khyber Pakhtunkhwa landscape"
+  }
+ ],
+ "clips": [],
+ "ipa": {
+  "Pahkistahn": "ˌpɑːkɪstˈɑːn",
+  "Shabeer": "ʃəˈbɪɹ",
+  "Ah-mahd": "ɑːˈmɑːd",
+  "Ahsif": "ˈɑːsɪf",
+  "Pahkistahnee": "ˌpɑːkɪstˈɑːni"
+ },
+ "ms_voice": "en-US-Brian:DragonHDLatestNeural",
+ "ms_fallback": "en-US-BrianNeural",
+ "ms_rate": "+0%",
+ "ms_pitch": "+0Hz",
+ "ms_volume": "+0%",
+ "ms_punch": "soft"
+}
