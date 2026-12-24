@@ -1,0 +1,209 @@
+{
+ "id": "1535-short",
+ "flavor": "news",
+ "format": "short",
+ "style": "journalism",
+ "tone": "tragedy",
+ "comp": "studio",
+ "voice": "ms:en-US-BrianNeural",
+ "date": "Dec 24, 2026",
+ "region": "Ukraine",
+ "title": "Ukraine Christmas Truce Holds After Russian Missiles Kill 17 #shorts",
+ "story": "Christmas truce takes hold in war-weary Ukraine, West calls for longer ceasefire",
+ "sources": [
+  "DW: https://www.dw.com/en/could-russia-ukraine-christmas-truce-lead-to-a-longer-ceasefire/a-80281193?maca=en-rss-en-all-1573-rdf",
+  "The Defense Post: https://thedefensepost.com/2026/12/24/russia-ukraine-christmas-truce/",
+  "CBS News: https://www.cbsnews.com/news/russia-ukraine-kill-before-christmas-ceasefire/",
+  "PBS News: https://www.pbs.org/newshour/show/russia-bombards-ukraine-ahead-of-christmas-ceasefire",
+  "The Independent: https://www.independent.co.uk/news/world/europe/russia-breaking-christmas-ceasefire-ukraine-b3108156.html"
+ ],
+ "image_queries": [
+  "Kyiv cityscape",
+  "Volodymyr Zelenskyy"
+ ],
+ "footage_queries": [
+  "Kyiv damage",
+  "Ukraine missile strike",
+  "Zaporizhzhia",
+  "Kyiv Hydroelectric Power Plant",
+  "Ukraine military front line",
+  "Ukraine power outage",
+  "Kyiv street",
+  "Ukraine snow",
+  "Ukraine ruins",
+  "Donetsk region"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "Hours before a holiday truce, Russia launched a massive missile bombardment that killed 17 people.",
+   "src": "CBS News",
+   "vis": {
+    "type": "headline",
+    "kicker": "TRAGIC STRIKES",
+    "big": "Missiles Kill 17 | Before Truce",
+    "sub": "CBS News reports massive pre-ceasefire attacks",
+    "subAt": "reports",
+    "photo": "img-0.jpg",
+    "see": "Kyiv damage",
+    "credit": "File photo: Kisnaak, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "01-headline",
+   "text": "CBS News reports that strikes targeted Kyiv and Zaporizhzhia, leaving thousands without power.",
+   "src": "CBS News",
+   "vis": {
+    "type": "headline",
+    "kicker": "POWER OUTAGES",
+    "big": "360,000 Without Power | In Kyiv",
+    "sub": "Zaporizhzhia also hit hard",
+    "subAt": "Zaporizhzhia",
+    "photo": "clip-0.mp4",
+    "see": "Zaporizhzhia",
+    "credit": "FILE FOOTAGE: State Emergency Service of Ukraine, 2023, CC BY 4.0"
+   },
+   "say": "CBS News reports that strikes targeted Keev and Zaporeezha, leaving thousands without power."
+  },
+  {
+   "id": "02-quote",
+   "text": "President Volodymyr Zelenskyy said that Putin cannot celebrate Christmas without destruction and deaths.",
+   "src": "CBS News",
+   "vis": {
+    "type": "quote",
+    "quote": "Putin cannot celebrate Christmas without destruction and deaths",
+    "who": "Volodymyr Zelenskyy, President of Ukraine",
+    "at": "deaths",
+    "bg": "clip-0.mp4",
+    "credit": "FILE FOOTAGE: State Emergency Service of Ukraine, 2023, CC BY 4.0"
+   }
+  },
+  {
+   "id": "03-headline",
+   "text": "A US-brokered 48-hour holiday ceasefire then took effect on December 23.",
+   "src": "DW",
+   "vis": {
+    "type": "headline",
+    "kicker": "HOLIDAY TRUCE",
+    "big": "US-Brokered Ceasefire | Takes Effect",
+    "sub": "DW reports first pause begins",
+    "subAt": "begins",
+    "photo": "clip-1.mp4",
+    "see": "Ukraine military front line",
+    "credit": "FILE FOOTAGE: State Emergency Service of Ukraine, 2023, CC BY 4.0"
+   }
+  },
+  {
+   "id": "04-headline",
+   "text": "The Independent reports that Ukraine accused Russia of breaking the truce in frontline areas.",
+   "src": "The Independent",
+   "vis": {
+    "type": "headline",
+    "kicker": "FRONT-LINE VIOLATIONS",
+    "big": "Ukraine Accuses Russia | Of Truce Breaches",
+    "sub": "The Independent reports dead and wounded",
+    "subAt": "reports",
+    "photo": "clip-2.mp4",
+    "see": "Donetsk region",
+    "credit": "FILE FOOTAGE: State Emergency Service of Ukraine, 2023, CC BY 4.0"
+   }
+  },
+  {
+   "id": "05-headline",
+   "text": "President Donald Trump expects both sides to fully honor their commitments to bring this war to an end.",
+   "src": "CBS News",
+   "vis": {
+    "type": "headline",
+    "kicker": "WESTERN CALLS",
+    "big": "Trump Expects Sides | To Honor Commitments",
+    "sub": "CBS News reports calls for longer ceasefire",
+    "subAt": "reports",
+    "photo": "img-2.jpg",
+    "see": "Volodymyr Zelenskyy",
+    "credit": "File photo: Xuthoria, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "06-outro",
+   "text": "Can these short holiday truces lead to a lasting peace? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "Can short truces bring lasting peace?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Kisnaak, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:A_damaged_building_in_Kyiv_after_the_invasion_of_Russian_troops_p2.jpg",
+   "title": "A damaged building in Kyiv after the invasion of Russian troops p2.jpg",
+   "q": "Kyiv damage"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: President Of Ukraine, CC0",
+   "page": "https://commons.wikimedia.org/wiki/File:Ukraine_President_Volodymyr_Zelenskyy_held_a_meeting_on_the_Security_Situation_and_Inspected_the_Construction_of_Fortifications_in_the_Donetsk_Region,_Ukraine_on_19_April_2024_-_4.jpg",
+   "title": "Ukraine President Volodymyr Zelenskyy held a meeting on the Security Situation and Inspected the Construction of Fortifications in the Donetsk Region, Ukraine on 19 April 2024 - 4.jpg",
+   "q": "Donetsk region"
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: Xuthoria, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:NYCW_2026_-_Volodymyr_Zelenskyy_03.jpg",
+   "title": "NYCW 2026 - Volodymyr Zelenskyy 03.jpg",
+   "q": "Volodymyr Zelenskyy"
+  },
+  {
+   "file": "img-3.jpg",
+   "credit": "File photo: President of Ukraine Volodymyr Zelenskyy Official website, CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Volodymyr_Zelenskyy_speaks_at_the_EU-Ukraine_summit,_6_October_2020.jpg",
+   "title": "Volodymyr Zelenskyy speaks at the EU-Ukraine summit, 6 October 2020.jpg",
+   "q": "Volodymyr Zelenskyy"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: State Emergency Service of Ukraine, 2023, CC BY 4.0",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Zaporizhzhia_after_Russian_shelling,_2023-03-02_(003).webm",
+   "title": "Zaporizhzhia after Russian shelling, 2023-03-02 (003).webm",
+   "q": "Zaporizhzhia",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: State Emergency Service of Ukraine, 2023, CC BY 4.0",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Zaporizhzhia_after_Russian_shelling,_2023-03-02_(003).webm",
+   "title": "Zaporizhzhia after Russian shelling, 2023-03-02 (003).webm",
+   "q": "Zaporizhzhia",
+   "seg": 1
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "FILE FOOTAGE: State Emergency Service of Ukraine, 2023, CC BY 4.0",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Zaporizhzhia_after_Russian_shelling,_2023-03-02_(003).webm",
+   "title": "Zaporizhzhia after Russian shelling, 2023-03-02 (003).webm",
+   "q": "Zaporizhzhia",
+   "seg": 2
+  }
+ ],
+ "ipa": {
+  "Keev": "ˈkiːv",
+  "Zaporeezha": "ˌzæpoˈɹiːʒə"
+ },
+ "ms_voice": "en-US-Brian:DragonHDLatestNeural",
+ "ms_fallback": "en-US-BrianNeural",
+ "ms_rate": "+0%",
+ "ms_pitch": "+0Hz",
+ "ms_volume": "+0%",
+ "ms_punch": "soft"
+}
