@@ -1,0 +1,174 @@
+{
+ "id": "2009-short",
+ "flavor": "mystery",
+ "format": "short",
+ "style": "journalism",
+ "tone": "tragedy",
+ "comp": "studio",
+ "voice": "ms:en-US-SerenaMultilingualNeural",
+ "date": "Dec 24, 2026",
+ "region": "Pakistan",
+ "title": "Afghanistan Strikes Pakistani Facility After Airstrikes Kill Civilians #shorts",
+ "story": "Afghanistan says it struck a Pakistani intelligence facility. Pakistan denies it",
+ "sources": [
+  "ABC News: https://abcnews.com/International/wireStory/afghanistan-claims-retaliatory-overnight-strikes-pakistani-intelligence-site-139162769",
+  "Arab Times: https://www.arabtimesonline.com/news/afghanistan-claims-strikes-on-pakistani-facility-as-tensions-escalate/",
+  "DW: https://www.dw.com/en/afghanistan-claims-retaliatory-strikes-on-pakistan/a-80290910?maca=en-rss-en-all-1573-rdf",
+  "Fakti.bg: https://fakti.bg/en/world/1114394-afghanistan-strikes-target-in-northern-pakistan",
+  "Anadolu Agency: https://www.aa.com.tr/en/asia-pacific/afghanistan-claims-it-carried-out-strikes-in-pakistan/4169387"
+ ],
+ "image_queries": [
+  "Khyber Pakhtunkhwa landscape",
+  "Paktika province mountains"
+ ],
+ "footage_queries": [
+  "North Waziristan",
+  "Paktika province",
+  "Afghanistan Pakistan border",
+  "Khyber Pakhtunkhwa",
+  "Islamabad government buildings",
+  "Kabul defense ministry",
+  "Nimroz province",
+  "Balochistan province",
+  "Datta Khel",
+  "Barmal district"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "UNAMA confirms at least 8 civilians were killed and 19 others injured in Pakistani airstrikes in Afghanistan.",
+   "src": "ABC News",
+   "vis": {
+    "type": "headline",
+    "kicker": "UNAMA REPORT",
+    "big": "8 Civilians Killed | In Airstrikes",
+    "sub": "Confirmed by UN",
+    "subAt": "Confirmed",
+    "photo": "img-2.jpg",
+    "see": "Paktika province mountains",
+    "credit": "File photo: Noumanahmad797, CC BY-SA 4.0"
+   },
+   "say": "UNAMA confirms at least 8 civilians were killed and 19 others injured in Pah-kis-tah-nee airstrikes in Afghanistan."
+  },
+  {
+   "id": "01-photo",
+   "text": "Afghanistan says its forces targeted an intelligence facility in northwestern Pakistan in retaliation.",
+   "src": "ABC News",
+   "vis": {
+    "type": "photo",
+    "photo": "img-0.jpg",
+    "caption": "North Waziristan district",
+    "at": "Pakistan",
+    "see": "North Waziristan landscape",
+    "credit": "File photo: WaqarMunir91, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "02-headline",
+   "text": "Pakistan dismissed the claim as baseless and fabricated, calling it a strike by a make believe Taliban Air Force.",
+   "src": "Arab Times",
+   "vis": {
+    "type": "headline",
+    "kicker": "ISLAMABAD RESPONDS",
+    "big": "Claims Called | Baseless",
+    "sub": "Pakistan denies strike",
+    "subAt": "denies",
+    "photo": "img-0.jpg",
+    "see": "Islamabad capital city",
+    "credit": "File photo: WaqarMunir91, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "03-number",
+   "text": "Meanwhile, a suicide bomber killed 27 people at a funeral in northwestern Pakistan on Thursday.",
+   "src": "ABC News",
+   "vis": {
+    "type": "number",
+    "title": "Casualties",
+    "items": [
+     {
+      "value": "27",
+      "label": "people killed",
+      "at": "27"
+     }
+    ]
+   }
+  },
+  {
+   "id": "04-number",
+   "text": "UNAMA says over 1,100 civilian deaths and injuries in Afghanistan from cross-border violence occurred as of September.",
+   "src": "ABC News",
+   "vis": {
+    "type": "number",
+    "title": "UNAMA Data",
+    "items": [
+     {
+      "value": "1,100",
+      "label": "civilian casualties",
+      "at": "1,100"
+     }
+    ]
+   }
+  },
+  {
+   "id": "05-headline",
+   "text": "Mediation by Qatar and China has failed to secure a lasting truce between the two nations.",
+   "src": "DW",
+   "vis": {
+    "type": "headline",
+    "kicker": "FAILED TRUCE",
+    "big": "Mediation Fails | Border Tensions Grow",
+    "sub": "Talks collapse",
+    "subAt": "collapse",
+    "photo": "img-1.jpg",
+    "see": "Afghanistan Pakistan border",
+    "credit": "File photo: United States. Central Intelligence Agency, Public domain"
+   },
+   "say": "Mediation by kuh-TAHR and China has failed to secure a lasting truce between the two nations."
+  },
+  {
+   "id": "06-outro",
+   "text": "How can international mediation finally stop cross border violence here? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How can mediation stop cross border violence here?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: WaqarMunir91, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Capital_city_Islamabad.JPG",
+   "title": "Capital city Islamabad.JPG",
+   "q": "Islamabad capital city"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: United States. Central Intelligence Agency, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Afghanistan-Pakistan_-_northern_border._LOC_2010594050.jpg",
+   "title": "Afghanistan-Pakistan - northern border. LOC 2010594050.jpg",
+   "q": "Afghanistan Pakistan border"
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: Noumanahmad797, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Beautiful_landscapes_of_lands_between_the_mountains_in_Khyber_Pakhtunkhwa.jpg",
+   "title": "Beautiful landscapes of lands between the mountains in Khyber Pakhtunkhwa.jpg",
+   "q": "Khyber Pakhtunkhwa landscape"
+  }
+ ],
+ "clips": [],
+ "ipa": {
+  "Pah-kis-tah-nee": "pɑːkɪstˈɑːni",
+  "kuh-TAHR": "kəˈtɑːɹ"
+ },
+ "ms_voice": "en-US-Serena:DragonHDLatestNeural",
+ "ms_fallback": "en-US-SerenaMultilingualNeural",
+ "ms_rate": "+0%",
+ "ms_pitch": "+0Hz",
+ "ms_volume": "+0%",
+ "ms_punch": "soft"
+}
