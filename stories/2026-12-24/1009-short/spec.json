@@ -1,0 +1,182 @@
+{
+ "id": "1009-short",
+ "flavor": "care",
+ "format": "short",
+ "style": "editorial",
+ "tone": "serious",
+ "comp": "studio",
+ "voice": "ms:en-US-BrianNeural",
+ "date": "Dec 24, 2026",
+ "region": "New York",
+ "title": "UN Approves Caretaker Chief After Security Council Fails For First Time #shorts",
+ "story": "UN approves caretaker secretary-general after failing to pick a leader for the first time since 1961",
+ "sources": [
+  "Orlando Sentinel: https://www.orlandosentinel.com/2026/12/23/un-caretaker-secretary-general-approved/",
+  "France 24: https://www.france24.com/en/americas/20261223-un-gives-final-approval-to-catherine-pollard-as-caretaker-secretary-general",
+  "UN News: https://news.un.org/feed/view/en/story/2026/12/1169065"
+ ],
+ "image_queries": [
+  "United Nations Headquarters",
+  "Catherine Pollard UN"
+ ],
+ "footage_queries": [
+  "United Nations General Assembly hall",
+  "UN Security Council chamber",
+  "United Nations New York",
+  "UN Headquarters exterior",
+  "General Assembly president podium"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "The UN just failed to pick a leader for the first time since 1961.",
+   "src": "France 24",
+   "vis": {
+    "type": "headline",
+    "kicker": "UN DEADLOCK",
+    "big": "First Time Since 1961",
+    "sub": "Security Council fails",
+    "subAt": "failed",
+    "photo": "img-0.jpg",
+    "see": "United Nations Security Council",
+    "credit": "File photo: Unknown authorUnknown author or not provided, Public domain"
+   }
+  },
+  {
+   "id": "01-photo",
+   "text": "So the General Assembly approved senior official Catherine Pollard as caretaker.",
+   "src": "UN News",
+   "vis": {
+    "type": "photo",
+    "photo": "img-1.jpg",
+    "caption": "Catherine Pollard approved",
+    "at": "approved",
+    "see": "Catherine Pollard",
+    "credit": "File photo: Press Information Department, Public domain"
+   }
+  },
+  {
+   "id": "02-number",
+   "text": "She is the first woman to lead the organization in its 81-year history.",
+   "src": "Orlando Sentinel",
+   "vis": {
+    "type": "number",
+    "title": "UN HISTORY",
+    "items": [
+     {
+      "value": "81",
+      "label": "Years of history"
+     }
+    ],
+    "bg": "clip-0.mp4",
+    "credit": "FILE FOOTAGE: U.S. Department of State, 2017, Public domain (US government, DVIDS)"
+   }
+  },
+  {
+   "id": "03-list",
+   "text": "Pollard will serve a two-month term starting on January 1.",
+   "src": "UN News",
+   "vis": {
+    "type": "list",
+    "title": "CARETAKER TERM",
+    "items": [
+     {
+      "label": "Starts Jan 1",
+      "at": "January"
+     },
+     {
+      "label": "Runs two months",
+      "at": "two-month"
+     }
+    ]
+   }
+  },
+  {
+   "id": "04-quote",
+   "text": "Outgoing chief António Guterres says cooperation is under strain.",
+   "src": "UN News",
+   "vis": {
+    "type": "headline",
+    "big": "António Guterres, Outgoing UN Secretary-General",
+    "sub": "",
+    "photo": "clip-0.mp4",
+    "see": "António Guterres",
+    "credit": "FILE FOOTAGE: U.S. Department of State, 2017, Public domain (US government, DVIDS)"
+   },
+   "say": "Outgoing chief António Gooterrez says cooperation is under strain."
+  },
+  {
+   "text": "According to France 24, the diplomat from Guyana first joined the global organization in 1989 as a trained accountant.",
+   "src": "France 24",
+   "vis": {
+    "type": "photo",
+    "photo": "img-2.jpg",
+    "caption": "Joined in 1989",
+    "see": "Catherine Pollard",
+    "credit": "File photo: Press Information Department, Public domain"
+   },
+   "id": "05-photo"
+  },
+  {
+   "id": "06-outro",
+   "text": "How can the Security Council overcome deep divisions to pick a permanent leader? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How can the Security Council pick a permanent leader?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Unknown authorUnknown author or not provided, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:UNITED_NATIONS_-_SECURITY_COUNCIL_-_NARA_-_515905.jpg",
+   "title": "UNITED NATIONS - SECURITY COUNCIL - NARA - 515905.jpg",
+   "q": "United Nations Security Council"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: Press Information Department, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:2023-06-25_UN_Under-Secretaries_General_Jean-Pierre_Lacroix_and_Catherine_Pollard_meet_Prime_Minister_Sheikh_Hasina_Ganabhaban_(PID-0015209).jpg",
+   "title": "2023-06-25 UN Under-Secretaries General Jean-Pierre Lacroix and Catherine Pollard meet Prime Minister Sheikh Hasina Ganabhaban (PID-0015209).jpg",
+   "q": "Catherine Pollard"
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: Press Information Department, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:2023-06-25_UN_Under-Secretary-General_Jean-Pierre_Lacroix_and_Under-Secretary-General_Catherine_Pollard_meet_with_State_Minister_Md._Shahriar_Alam_State_Guest_House_Padma_Dhaka_(PID-0015179).jpg",
+   "title": "2023-06-25 UN Under-Secretary-General Jean-Pierre Lacroix and Under-Secretary-General Catherine Pollard meet with State Minister Md. Shahriar Alam State Guest House Padma Dhaka (PID-0015179).jpg",
+   "q": "Catherine Pollard"
+  },
+  {
+   "file": "img-3.jpg",
+   "credit": "File photo: Ministry of Foreign Affairs of Poland, CC BY 3.0 pl",
+   "page": "https://commons.wikimedia.org/wiki/File:Catherine_Pollard,_Arkady_Rzegocki.jpg",
+   "title": "Catherine Pollard, Arkady Rzegocki.jpg",
+   "q": "Catherine Pollard UN"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: U.S. Department of State, 2017, Public domain (US government, DVIDS)",
+   "old": true,
+   "rel": true,
+   "page": "https://www.dvidshub.net/video/534965/secretary-state-rex-w-tillerson-meets-antonio-guterres-secretary-general-united-nations-camera-spray",
+   "title": "Secretary of State Rex W. Tillerson Meets António Guterres, Secretary-General of the United Nations (camera spray)",
+   "q": "António Guterres",
+   "seg": 0
+  }
+ ],
+ "ipa": {
+  "Gooterrez": "ɡuːtˈɛɹɛs"
+ },
+ "ms_voice": "en-US-Brian:DragonHDLatestNeural",
+ "ms_fallback": "en-US-BrianNeural",
+ "ms_rate": "+0%",
+ "ms_pitch": "+0Hz",
+ "ms_volume": "+0%",
+ "ms_punch": "soft"
+}
