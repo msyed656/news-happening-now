@@ -1,0 +1,206 @@
+{
+ "id": "2240-short",
+ "flavor": "news",
+ "format": "short",
+ "style": "journalism",
+ "tone": "conflict",
+ "comp": "studio",
+ "voice": "ms:en-US-SerenaMultilingualNeural",
+ "date": "Dec 24, 2026",
+ "region": "Bethlehem",
+ "title": "Bethlehem Celebrates Christmas Eve With Festive Parade After Years Of War #shorts",
+ "story": "Bethlehem celebrates Christmas with hopes for post-war turnaround",
+ "sources": [
+  "Al-Monitor: https://www.al-monitor.com/originals/2026/12/bethlehem-celebrates-christmas-hopes-post-war-future",
+  "France 24: https://www.france24.com/en/middle-east/20261224-bethlehem-celebrates-christmas-with-hopes-for-post-war-future-in-occupied-west-bank",
+  "PBS News: https://www.pbs.org/newshour/world/thousands-gather-for-christmas-in-bethlehem",
+  "Catholic World Report: https://www.catholicworldreport.com/2026/12/24/brighter-christmas-festivities-this-year-in-bethlehem/"
+ ],
+ "image_queries": [
+  "Manger Square Bethlehem",
+  "Church of the Nativity"
+ ],
+ "footage_queries": [
+  "Bethlehem Manger Square",
+  "Church of the Nativity Bethlehem",
+  "Palestinian scout band",
+  "Bethlehem Christmas Eve",
+  "West Bank Bethlehem",
+  "Manger Square Christmas",
+  "Bethlehem celebrations",
+  "St Catherines Church Bethlehem",
+  "Bethlehem Christmas tree",
+  "Palestinian Christians Bethlehem"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "Thousands gathered in Bethlehem for Christmas Eve celebrations with scout bands playing bagpipes.",
+   "src": "Al-Monitor",
+   "vis": {
+    "type": "headline",
+    "kicker": "BETHLEHEM CHRISTMAS",
+    "big": "Thousands Gather | In Manger Square",
+    "sub": "Celebrations return",
+    "subAt": "Gathered",
+    "photo": "img-0.jpg",
+    "see": "Manger Square Bethlehem",
+    "credit": "File photo: Konrad Summers from Santa Clarita (Valencia) , California, U, CC BY-SA 2.0"
+   }
+  },
+  {
+   "id": "01-photo",
+   "text": "Heavy fighting has subsided in Gaza and Lebanon after years of war.",
+   "src": "France 24",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-2.mp4",
+    "caption": "Fighting subsides in region",
+    "at": "Fighting",
+    "see": "Church of the Nativity Bethlehem",
+    "credit": "FILE FOOTAGE: The White House, 2017, Public domain"
+   }
+  },
+  {
+   "id": "02-number",
+   "text": "Roughly 80% of Bethlehem residents depend on tourism businesses.",
+   "src": "PBS News",
+   "vis": {
+    "type": "number",
+    "title": "Tourism dependence",
+    "items": [
+     {
+      "value": "80%",
+      "label": "residents depend on tourism",
+      "at": "80%"
+     }
+    ],
+    "bg": "clip-0.mp4",
+    "credit": "FILE FOOTAGE: The White House, 2017, Public domain"
+   }
+  },
+  {
+   "id": "03-headline",
+   "text": "Mayor Hanna Hanania stated that Christmas offered a message of peace on Earth.",
+   "src": "France 24",
+   "vis": {
+    "type": "headline",
+    "kicker": "MAYOR SPEAKS",
+    "big": "Message Of Peace | From Bethlehem",
+    "sub": "Hanna Hanania",
+    "subAt": "Message",
+    "photo": "clip-0.mp4",
+    "see": "Bethlehem",
+    "credit": "FILE FOOTAGE: The White House, 2017, Public domain"
+   }
+  },
+  {
+   "id": "04-number",
+   "text": "Around 600 police personnel patrolled to ensure security during the events.",
+   "src": "France 24",
+   "vis": {
+    "type": "number",
+    "title": "Security presence",
+    "items": [
+     {
+      "value": "600",
+      "label": "police patrolling",
+      "at": "600"
+     }
+    ],
+    "bg": "clip-2.mp4",
+    "credit": "FILE FOOTAGE: The White House, 2017, Public domain"
+   }
+  },
+  {
+   "text": "France 24 reported that Christians constitute a small minority in the Holy Land, numbering no more than 185,000 in Israel and 47,000 in the Palestinian territories.",
+   "src": "France 24",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-1.mp4",
+    "caption": "Christian Population",
+    "see": "Holy Land Christians",
+    "credit": "FILE FOOTAGE: The White House, 2017, Public domain"
+   },
+   "id": "05-photo"
+  },
+  {
+   "id": "06-outro",
+   "text": "How will tourism recovery change Bethlehem's economy? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How will tourism recovery change Bethlehem's economy?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Konrad Summers from Santa Clarita (Valencia) , California, U, CC BY-SA 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Manger_Square,_Bethlehem_(25894141005).jpg",
+   "title": "Manger Square, Bethlehem (25894141005).jpg",
+   "q": "Manger Square Bethlehem"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: Diego Delso, CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Catholic_Grottos_under_the_Church_of_the_Nativity,_Bethlehem,_Palestine5.jpg",
+   "title": "Catholic Grottos under the Church of the Nativity, Bethlehem, Palestine5.jpg",
+   "q": "Church of the Nativity Bethlehem"
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: Radosław Botev, CC BY 3.0 pl",
+   "page": "https://commons.wikimedia.org/wiki/File:Manger_Square_with_a_view_to_the_Mosque_of_Omar_(Bethlehem).jpg",
+   "title": "Manger Square with a view to the Mosque of Omar (Bethlehem).jpg",
+   "q": "Manger Square Bethlehem"
+  },
+  {
+   "file": "img-3.jpg",
+   "credit": "File photo: Юрий Д.К., CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Church_of_the_Nativity_of_the_Theotokos_(Vladykino),_Moscow_-_2026-6.jpg",
+   "title": "Church of the Nativity of the Theotokos (Vladykino), Moscow - 2026-6.jpg",
+   "q": "Church of the Nativity"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: The White House, 2017, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:President_Trump%27s_Trip_Abroad_-_Jerusalem,_Bethlehem.webm",
+   "title": "President Trump's Trip Abroad - Jerusalem, Bethlehem.webm",
+   "q": "Bethlehem",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: The White House, 2017, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:President_Trump%27s_Trip_Abroad_-_Jerusalem,_Bethlehem.webm",
+   "title": "President Trump's Trip Abroad - Jerusalem, Bethlehem.webm",
+   "q": "Bethlehem",
+   "seg": 1
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "FILE FOOTAGE: The White House, 2017, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:President_Trump%27s_Trip_Abroad_-_Jerusalem,_Bethlehem.webm",
+   "title": "President Trump's Trip Abroad - Jerusalem, Bethlehem.webm",
+   "q": "Bethlehem",
+   "seg": 2
+  }
+ ],
+ "ms_voice": "en-US-Serena:DragonHDLatestNeural",
+ "ms_fallback": "en-US-SerenaMultilingualNeural",
+ "ms_rate": "+0%",
+ "ms_pitch": "+0Hz",
+ "ms_volume": "+0%",
+ "ms_punch": "soft"
+}
