@@ -1,0 +1,216 @@
+{
+ "id": "1339-short",
+ "flavor": "news",
+ "format": "short",
+ "style": "editorial",
+ "tone": "conflict",
+ "comp": "studio",
+ "voice": "ms:en-US-BrianNeural",
+ "date": "Dec 24, 2026",
+ "region": "Ukraine",
+ "title": "Ukraine Russia Christmas Ceasefire Begins As West Pushes Peace #shorts",
+ "story": "Christmas truce takes hold in war-weary Ukraine, West calls for longer ceasefire",
+ "sources": [
+  "DW: https://www.dw.com/en/could-russia-ukraine-christmas-truce-lead-to-a-longer-ceasefire/a-80281193?maca=en-rss-en-all-1573-rdf",
+  "The Defense Post: https://thedefensepost.com/2026/12/24/russia-ukraine-christmas-truce/",
+  "The Guardian: https://www.theguardian.com/world/2026/dec/24/zelenskyy-calls-for-two-week-christmas-ceasfire-between-ukraine-and-russia",
+  "CBS News: https://www.cbsnews.com/news/russia-ukraine-kill-before-christmas-ceasefire/",
+  "PBS News: https://www.pbs.org/newshour/show/russia-bombards-ukraine-ahead-of-christmas-ceasefire"
+ ],
+ "image_queries": [
+  "Kyiv skyline",
+  "Volodymyr Zelenskyy"
+ ],
+ "footage_queries": [
+  "Kyiv damage",
+  "Ukraine missile strike",
+  "Volodymyr Zelenskyy",
+  "Donald Trump",
+  "Russian military",
+  "Ukraine military",
+  "Zaporizhzhia damage",
+  "Kyiv Hydroelectric Power Plant",
+  "Kerch bridge",
+  "UN headquarters"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "A 48-hour Christmas ceasefire between Russia and Ukraine just took effect.",
+   "src": "The Defense Post, The Guardian, CBS News",
+   "vis": {
+    "type": "headline",
+    "kicker": "TRUCE TAKES HOLD",
+    "big": "48-Hour Pause | In Ukraine",
+    "sub": "First of three holiday pauses",
+    "subAt": "ceasefire",
+    "photo": "clip-0.mp4",
+    "see": "Kyiv street",
+    "credit": "Footage: Guardian News, 2026, Public domain"
+   }
+  },
+  {
+   "id": "01-photo",
+   "text": "Hours before the truce, CBS News reports Russia launched a massive pre-Christmas barrage hitting Ukrainian cities.",
+   "src": "CBS News, The Guardian",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-1.mp4",
+    "caption": "Heavy strikes hit Ukraine",
+    "at": "barrage",
+    "see": "Kyiv damage",
+    "credit": "Footage: Guardian News, 2026, Public domain"
+   }
+  },
+  {
+   "id": "02-photo",
+   "text": "CBS News says the strikes damaged International Committee of the Red Cross offices in Kyiv.",
+   "src": "CBS News",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-3.mp4",
+    "caption": "Red Cross offices struck",
+    "at": "damaged",
+    "see": "Kyiv building damage",
+    "credit": "Footage: The White House, 2026, Public domain"
+   },
+   "say": "CBS News says the strikes damaged International Committee of the Red Cross offices in Keev."
+  },
+  {
+   "id": "03-headline",
+   "text": "Ukrainian President Volodymyr Zelenskyy proposed extending the truce to two weeks.",
+   "src": "DW, The Defense Post",
+   "vis": {
+    "type": "headline",
+    "kicker": "TRUCE EXTENSION",
+    "big": "Zelenskyy Wants | Two Weeks",
+    "sub": "Leaders push for peace",
+    "subAt": "extending",
+    "photo": "clip-2.mp4",
+    "see": "Volodymyr Zelenskyy",
+    "credit": "Footage: The White House, 2026, Public domain"
+   },
+   "say": "Ukrainian President Volodymyr Zelensky proposed extending the truce to two weeks."
+  },
+  {
+   "id": "04-versus",
+   "text": "The Guardian notes the Russian defense ministry accused Ukraine of 346 ceasefire violations.",
+   "src": "The Guardian",
+   "vis": {
+    "type": "versus",
+    "left": {
+     "label": "Russia",
+     "value": "346 violations claimed"
+    },
+    "right": {
+     "label": "Ukraine",
+     "value": "Will respond in kind",
+     "at": "violations"
+    },
+    "bg": "clip-4.mp4",
+    "credit": "Footage: The White House, 2026, Public domain"
+   }
+  },
+  {
+   "id": "05-quote",
+   "text": "US President Donald Trump stated he expects both sides to fully honor their commitments.",
+   "src": "The Guardian, CBS News",
+   "vis": {
+    "type": "quote",
+    "quote": "I expect both sides to fully honor their commitments",
+    "who": "Donald Trump, US President",
+    "at": "expects",
+    "bg": "clip-0.mp4",
+    "credit": "Footage: Guardian News, 2026, Public domain"
+   }
+  },
+  {
+   "id": "06-outro",
+   "text": "Can short holiday ceasefires ever lead to lasting peace? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "Can ceasefires lead to lasting peace?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Kisnaak, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:A_damaged_building_in_Kyiv_after_the_invasion_of_Russian_troops_p2.jpg",
+   "title": "A damaged building in Kyiv after the invasion of Russian troops p2.jpg",
+   "q": "Kyiv building damage"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: Sergey Galyonkin from Raleigh, USA, CC BY-SA 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Kyiv_skyline_(15688086793).jpg",
+   "title": "Kyiv skyline (15688086793).jpg",
+   "q": "Kyiv skyline"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "Footage: Guardian News, 2026, Public domain",
+   "old": false,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:CCTV_shows_Russian_drone_strike_on_people_next_to_Christmas_tree_in_Ukraine.webm",
+   "title": "CCTV shows Russian drone strike on people next to Christmas tree in Ukraine.webm",
+   "q": "Ukraine missile strike",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "Footage: Guardian News, 2026, Public domain",
+   "old": false,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:CCTV_shows_Russian_drone_strike_on_people_next_to_Christmas_tree_in_Ukraine.webm",
+   "title": "CCTV shows Russian drone strike on people next to Christmas tree in Ukraine.webm",
+   "q": "Ukraine missile strike",
+   "seg": 1
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "Footage: The White House, 2026, Public domain",
+   "old": false,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:President_Trump_Hosts_Trump_Accounts_Roundtable.webm",
+   "title": "President Trump Hosts Trump Accounts Roundtable.webm",
+   "q": "Donald Trump",
+   "seg": 0
+  },
+  {
+   "file": "clip-3.mp4",
+   "credit": "Footage: The White House, 2026, Public domain",
+   "old": false,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:President_Trump_Hosts_Trump_Accounts_Roundtable.webm",
+   "title": "President Trump Hosts Trump Accounts Roundtable.webm",
+   "q": "Donald Trump",
+   "seg": 1
+  },
+  {
+   "file": "clip-4.mp4",
+   "credit": "Footage: The White House, 2026, Public domain",
+   "old": false,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:President_Trump_Hosts_Trump_Accounts_Roundtable.webm",
+   "title": "President Trump Hosts Trump Accounts Roundtable.webm",
+   "q": "Donald Trump",
+   "seg": 2
+  }
+ ],
+ "ipa": {
+  "Keev": "ˈkiːv",
+  "Zelensky": "zəˈlɛnski"
+ },
+ "ms_voice": "en-US-Brian:DragonHDLatestNeural",
+ "ms_fallback": "en-US-BrianNeural",
+ "ms_rate": "+0%",
+ "ms_pitch": "+0Hz",
+ "ms_volume": "+0%",
+ "ms_punch": "soft"
+}
