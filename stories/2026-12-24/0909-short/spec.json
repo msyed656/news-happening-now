@@ -1,0 +1,154 @@
+{
+ "id": "0909-short",
+ "flavor": "news",
+ "format": "short",
+ "style": "journalism",
+ "tone": "tragedy",
+ "comp": "studio",
+ "voice": "ms:en-US-SerenaMultilingualNeural",
+ "date": "Dec 24, 2026",
+ "region": "Ukraine",
+ "title": "Ukraine Skeptical As US Brokered Christmas Ceasefire Takes Effect #shorts",
+ "story": "Ukrainians skeptical as U.S.-brokered Christmas ceasefire takes effect",
+ "sources": [
+  "DW: https://www.dw.com/en/ukraine-christmas-holiday-ceasefire-goes-into-effect/live-80289926?maca=en-rss-en-all-1573-rdf",
+  "Fox News: https://www.foxnews.com/world/trump-says-russia-ukraine-christmas-ceasefire-in-effect-now-calls-step-forward-toward-peace",
+  "Radio Free Europe/Radio Liberty: https://www.rferl.org/a/russia-ukraine-christmas-ceasefire-russian-missile-attack/33926992.html"
+ ],
+ "image_queries": [
+  "Kyiv Ukraine war damage",
+  "Volodymyr Zelenskyy Ukraine"
+ ],
+ "footage_queries": [
+  "Kyiv air raid",
+  "Ukraine war destruction",
+  "Kyiv street damage",
+  "US White House exterior",
+  "Russia Ukraine border",
+  "Kyiv winter city",
+  "Ukraine military checkpoint",
+  "Kyiv damaged building",
+  "US flag Washington",
+  "Ukraine flag Kyiv"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "A U.S. brokered Christmas ceasefire just started. Fox News, DW, and Radio Free Europe report the 48-hour pause began late last night.",
+   "src": "Fox News, DW, RFE/RL",
+   "vis": {
+    "type": "headline",
+    "kicker": "TRUCE TAKES EFFECT",
+    "big": "48-Hour Christmas | Ceasefire Begins",
+    "sub": "US brokered pause starts now",
+    "subAt": "pause",
+    "photo": "img-1.jpg",
+    "see": "Kyiv winter city",
+    "credit": "File photo: President Of Ukraine from Україна, CC0"
+   },
+   "say": "AU.S. brokered Christmas ceasefire just started. Fox News, DW, and Radio Free Europe report the 48-hour pause began late last night."
+  },
+  {
+   "id": "01-photo",
+   "text": "Strikes hit Kyiv, Zaporizhzhya, and Dnipro. DW reports the Red Cross headquarters in Kyiv was damaged. Canadian Foreign Affairs Minister Anita Anand said a Canadian diplomatic residence was also hit.",
+   "src": "DW",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-0.mp4",
+    "caption": "Kyiv headquarters damaged in strikes",
+    "at": "damaged",
+    "see": "Kyiv damaged building",
+    "credit": "FILE FOOTAGE: 173rd Airborne Brigade, 2015, Public domain (US government, DVIDS)"
+   },
+   "say": "Strikes hit Keev, Zah-puh-REEZH-uh, and Neepro. DW reports the Red Cross headquarters in Keev was damaged. Canadian Foreign Affairs Minister Anita Uh-nahnd said a Canadian diplomatic residence was also hit."
+  },
+  {
+   "id": "02-quote",
+   "text": "President Zelenskyy warned that Ukraine will respond in kind if Russia violates the truce. DW reports France and Canada strongly condemned the pre-truce attacks on civilians.",
+   "src": "DW, RFE/RL",
+   "vis": {
+    "type": "quote",
+    "quote": "We will respond in kind if there are any violations by Russia.",
+    "who": "Volodymyr Zelenskyy, Ukrainian President",
+    "at": "respond",
+    "photo": "img-0.jpg",
+    "see": "Volodymyr Zelenskyy",
+    "credit": "FILE FOOTAGE: 173rd Airborne Brigade, 2015, Public domain (US government, DVIDS)",
+    "bg": "clip-0.mp4"
+   },
+   "say": "President Zuh-len-ski warned that Ukraine will respond in kind if Russia violates the truce. DW reports France and Canada strongly condemned the pre-truce attacks on civilians."
+  },
+  {
+   "text": "Radio Free Europe reports that prior to the truce, at least ten people died in the capital city of Kyiv alone.",
+   "src": "Radio Free Europe",
+   "vis": {
+    "type": "photo",
+    "photo": "img-0.jpg",
+    "caption": "Capital City Casualties",
+    "see": "Kyiv street damage",
+    "credit": "File photo: Christophe Licoppe / European Union, 2025 / EC - Audiovisual, CC BY 4.0"
+   },
+   "id": "03-photo",
+   "say": "Radio Free Europe reports that prior to the truce, at least ten people died in the capital city of Keev alone."
+  },
+  {
+   "id": "04-number",
+   "text": "Fox News reports subsequent holiday truces are planned for New Year and Orthodox Christmastime. Negotiators are also working to finalize a major prisoner exchange involving 1,400 people. What do you think? Tell us in the comments. Follow for news every hour.",
+   "src": "Fox News",
+   "vis": {
+    "type": "outro",
+    "title": "Prisoner Exchange",
+    "items": [
+     {
+      "value": "1,400",
+      "label": "prisoners involved",
+      "at": "1,400"
+     }
+    ],
+    "q": "What do you think?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Christophe Licoppe / European Union, 2025 / EC - Audiovisual, CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Volodymyr_Zelenskyy_%26_Emmanuel_Macron_-_Paris,_France_2025.jpg",
+   "title": "Volodymyr Zelenskyy & Emmanuel Macron - Paris, France 2025.jpg",
+   "q": "Volodymyr Zelenskyy"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: President Of Ukraine from Україна, CC0",
+   "page": "https://commons.wikimedia.org/wiki/File:Easter_Greeting_by_the_President_of_Ukraine_Volodymyr_Zelenskyy_on_20_April_2025_in_Ukraine_(cropped).jpg",
+   "title": "Easter Greeting by the President of Ukraine Volodymyr Zelenskyy on 20 April 2025 in Ukraine (cropped).jpg",
+   "q": "Volodymyr Zelenskyy Ukraine"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: 173rd Airborne Brigade, 2015, Public domain (US government, DVIDS)",
+   "old": true,
+   "rel": true,
+   "page": "https://www.dvidshub.net/video/416283/b-roll-rapid-trident-vehicle-checkpoint-operations",
+   "title": "B-Roll Rapid Trident Vehicle Checkpoint Operations",
+   "q": "Ukraine military checkpoint",
+   "seg": 0
+  }
+ ],
+ "ipa": {
+  "Keev": "ˈkiːv",
+  "Neepro": "ˈniːpɹoʊ",
+  "Zah-puh-REEZH-uh": "ˌzɑːpəˈɹɪʒə",
+  "Uh-nahnd": "əˈnɑːnd",
+  "Zuh-len-ski": "zəˈlɛnski"
+ },
+ "ms_voice": "en-US-Serena:DragonHDLatestNeural",
+ "ms_fallback": "en-US-SerenaMultilingualNeural",
+ "ms_rate": "+0%",
+ "ms_pitch": "+0Hz",
+ "ms_volume": "+0%",
+ "ms_punch": "soft"
+}

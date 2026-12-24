@@ -1,13 +1,6 @@
 {
  "covered": [
   {
-   "title": "Girl wearing ‘Hope’ t-shirt among 15 killed after dinghy hits rocks near migrant hub Lampedusa",
-   "topic": "",
-   "kind": "short",
-   "flavor": "news",
-   "at": "2026-12-18T21:12:50.619Z"
-  },
-  {
    "title": "Senate passes 5-year farm bill to shore up food and agriculture support and Trump says he'll sign it",
    "topic": "",
    "kind": "long",
@@ -1399,21 +1392,19 @@
    "kind": "short",
    "flavor": "care",
    "at": "2026-12-24T08:50:38.546Z"
+  },
+  {
+   "title": "Ukrainians skeptical as U.S.-brokered Christmas ceasefire takes effect",
+   "topic": "",
+   "kind": "short",
+   "flavor": "news",
+   "at": "2026-12-24T09:22:13.974Z"
   }
  ],
- "styleIdx": 2,
- "lastStyle": "editorial",
- "voice": "brian",
+ "styleIdx": 0,
+ "lastStyle": "journalism",
+ "voice": "serena",
  "log": [
-  {
-   "at": "2026-12-15T16:11:09.495Z",
-   "kind": "short",
-   "dir": "stories/2026-12-15/1607-short",
-   "style": "editorial",
-   "voice": "brian",
-   "youtube": "https://youtube.com/shorts/--2AC3PjQSI",
-   "upload_error": null
-  },
   {
    "at": "2026-12-15T17:12:06.454Z",
    "kind": "short",
@@ -4385,6 +4376,16 @@
    "dir": "stories/2026-12-24/0839-short",
    "style": "editorial",
    "voice": "brian",
+   "youtube": null,
+   "upload_error": "' + (tok.error || 'no token'));\n                             ^\n\nError: YouTube auth failed: invalid_grant\n    at file:///home/runner/work/news-happening-now/news-happening-now/tools/upload.mjs:14:30\n    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)\n\nNode.js v24.24.0\n"
+  },
+  {
+   "at": "2026-12-24T09:22:13.974Z",
+   "kind": "short",
+   "flavor": "news",
+   "dir": "stories/2026-12-24/0909-short",
+   "style": "journalism",
+   "voice": "serena",
    "youtube": null,
    "upload_error": "' + (tok.error || 'no token'));\n                             ^\n\nError: YouTube auth failed: invalid_grant\n    at file:///home/runner/work/news-happening-now/news-happening-now/tools/upload.mjs:14:30\n    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)\n\nNode.js v24.24.0\n"
   }
