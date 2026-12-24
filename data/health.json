@@ -1,19 +1,6 @@
 {
  "checks": [
   {
-   "at": "2026-12-19T06:28:11.180Z",
-   "ok": false,
-   "problems": [
-    {
-     "what": "Run 50447014176 failed",
-     "detail": "Azure voice failed: check AZURE_SPEECH_KEY / region, or the free monthly limit.",
-     "fix": "human",
-     "log": "make\tMake the video\t2026-12-19T05:39:43.1544970Z 5 6.238 How do we prevent safety failures at private coal \nmake\tMake the video\t2026-12-19T05:42:43.9960500Z if (recent.items.some((x) => x.snippet.title === pkg.title && x.snippet.resourceId?.videoId !== process.env.REPLACES)) throw new Error('a video with this title is already on the channel');\nmake\tMake the video\t2026-12-19T05:42:43.9961703Z Error: a video with this title is already on the channel\nmake\tMake the video\t2026-12-19T05:42:44.0021703Z UPLOAD FAILED: \nmake\tMake the video\t2026-12-19T05:42:44.0292760Z ##[error]Process completed with exit code 1."
-    }
-   ],
-   "actions": []
-  },
-  {
    "at": "2026-12-19T06:44:35.329Z",
    "ok": false,
    "problems": [
@@ -7377,7 +7364,20 @@
     }
    ],
    "actions": []
+  },
+  {
+   "at": "2026-12-24T18:07:09.750Z",
+   "ok": false,
+   "problems": [
+    {
+     "what": "Run 51620503277 failed",
+     "detail": "Azure voice failed: check AZURE_SPEECH_KEY / region, or the free monthly limit.",
+     "fix": "human",
+     "log": "make\tMake the video\t2026-12-24T17:27:05.8943162Z if (!out) throw new Error('script failed the format gate');\nmake\tMake the video\t2026-12-24T17:27:05.8943758Z Error: script failed the format gate\nmake\tMake the video\t2026-12-24T17:27:05.9047023Z ##[error]Process completed with exit code 1."
+    }
+   ],
+   "actions": []
   }
  ],
- "status": "Run 51620503277 failed; Run 51610498037 failed"
+ "status": "Run 51620503277 failed"
 }
