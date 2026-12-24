@@ -1,0 +1,205 @@
+{
+ "id": "1138-short",
+ "flavor": "care",
+ "format": "short",
+ "style": "poster",
+ "tone": "serious",
+ "comp": "studio",
+ "voice": "ms:en-US-SerenaMultilingualNeural",
+ "date": "Dec 24, 2026",
+ "region": "US",
+ "title": "Christmas Eve Storm Threatens Travel Across the Eastern US #shorts",
+ "story": "Christmas Eve travelers can expect heavy rain and snow across the eastern US",
+ "sources": [
+  "France 24: https://www.france24.com/en/americas/20261224-heavy-rain-and-snow-distrupts-holiday-air-travel-across-the-eastern-us",
+  "Yahoo: https://www.yahoo.com/news/weather-news/article/christmas-week-storm-threatens-travel-across-most-of-the-us-what-to-expect-day-by-day-102649398.html",
+  "NBC New York: https://www.nbcnewyork.com/weather/weather-stories/christmas-eve-storm-flood-winds-heavy-rain-tri-state/6588267/",
+  "EL PAÍS English: https://english.elpais.com/usa/2026-12-24/powerful-storm-to-bring-heavy-rain-to-us-east-coast-over-christmas-eve-and-christmas-day.html"
+ ],
+ "image_queries": [
+  "US winter storm",
+  "holiday travel traffic"
+ ],
+ "footage_queries": [
+  "US airport delays",
+  "heavy rain highway",
+  "snow covered road",
+  "severe storm damage",
+  "flooded street",
+  "winter storm driving",
+  "airport terminal crowds",
+  "snow plows working",
+  "power lines storm",
+  "holiday travel snow"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "Over 10,000 flights were delayed nationwide as a strong storm threatened holiday travel across the eastern US.",
+   "src": "France 24",
+   "vis": {
+    "type": "headline",
+    "kicker": "STORM THREAT",
+    "big": "10,000+ FLIGHTS | DELAYED",
+    "sub": "Christmas Eve travel impacted",
+    "subAt": "travel",
+    "photo": "img-0.jpg",
+    "see": "airport terminal crowds",
+    "credit": "File photo: NOAA, Public domain"
+   }
+  },
+  {
+   "id": "01-number",
+   "text": "As many as 35 states faced the severe weather system bringing heavy rain, snow, and strong winds.",
+   "src": "Yahoo",
+   "vis": {
+    "type": "number",
+    "title": "States Affected",
+    "items": [
+     {
+      "value": "35",
+      "label": "states facing severe weather",
+      "at": "35"
+     }
+    ],
+    "bg": "clip-2.mp4",
+    "credit": "FILE FOOTAGE: Federal Emergency Management Agency, 2026, Public domain (US government, DVIDS)"
+   }
+  },
+  {
+   "id": "02-number",
+   "text": "More than 133,000 customers lost power early Thursday, while central Iowa saw over a foot of snow.",
+   "src": "Yahoo, France 24",
+   "vis": {
+    "type": "number",
+    "title": "Storm Impacts",
+    "items": [
+     {
+      "value": "133,000",
+      "label": "without power",
+      "at": "133,000"
+     },
+     {
+      "value": "12",
+      "label": "inches of snow in Iowa",
+      "at": "foot"
+     }
+    ],
+    "bg": "clip-3.mp4",
+    "credit": "FILE FOOTAGE: GOES imagery: CSU/CIRA &amp; NOAA, Take, Public domain"
+   }
+  },
+  {
+   "id": "03-quote",
+   "text": "New York Gov. Kathy Hochul urged residents to rethink travel plans if they had not already reached their destination.",
+   "src": "EL PAÍS English",
+   "vis": {
+    "type": "headline",
+    "big": "Kathy Hochul, New York Governor",
+    "sub": "",
+    "photo": "clip-0.mp4",
+    "see": "Kathy Hochul",
+    "credit": "FILE FOOTAGE: 107th Attack Wing, 2022, Public domain (US government, DVIDS)"
+   },
+   "say": "New York Gov. Kathy Hokul urged residents to rethink travel plans if they had not already reached their destination."
+  },
+  {
+   "id": "04-quote",
+   "text": "And New Jersey Gov. Mikie Sherrill warned of flash flooding and road closures from heavy rain and winds.",
+   "src": "Yahoo",
+   "vis": {
+    "type": "quote",
+    "quote": "We're expecting 2-4 inches of rain and wind gusts of up to 50 mph",
+    "who": "Mikie Sherrill, New Jersey Governor",
+    "at": "flooding",
+    "bg": "clip-0.mp4",
+    "credit": "FILE FOOTAGE: 107th Attack Wing, 2022, Public domain (US government, DVIDS)"
+   },
+   "say": "And New Jersey Gov. Mikey Sherrill warned of flash flooding and road closures from heavy rain and winds."
+  },
+  {
+   "id": "05-photo",
+   "text": "Conditions are expected to clear out by early Christmas morning, leaving colder air and clearer skies for the trip home.",
+   "src": "NBC New York",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-1.mp4",
+    "see": "winter storm clearing",
+    "caption": "Conditions clearing for Christmas Day",
+    "at": "morning",
+    "credit": "FILE FOOTAGE: U.S. Army Corps of Engineers, Louisville District, 2026, Public domain (US government, DVIDS)"
+   }
+  },
+  {
+   "id": "06-outro",
+   "text": "How should cities better prepare infrastructure for extreme winter storms? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How should cities prepare for extreme winter storms?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: NOAA, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Winter_Storm_Uri_February_15_2021.jpg",
+   "title": "Winter Storm Uri February 15 2021.jpg",
+   "q": "US winter storm"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: 107th Attack Wing, 2022, Public domain (US government, DVIDS)",
+   "old": true,
+   "rel": true,
+   "page": "https://www.dvidshub.net/video/865068/operation-november-2022-winter-weather-action",
+   "title": "Operation November 2022 Winter Weather, In Action",
+   "q": "Kathy Hochul",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: U.S. Army Corps of Engineers, Louisville District, 2026, Public domain (US government, DVIDS)",
+   "old": true,
+   "rel": true,
+   "page": "https://www.dvidshub.net/video/994361/usace-lock-personnel-keep-barges-moving-during-winter-storm-fern",
+   "title": "USACE lock personnel keep barges moving during Winter Storm Fern",
+   "q": "winter storm clearing",
+   "seg": 0
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "FILE FOOTAGE: Federal Emergency Management Agency, 2026, Public domain (US government, DVIDS)",
+   "old": true,
+   "rel": true,
+   "page": "https://www.dvidshub.net/video/994560/national-guard-fema-and-mema-conduct-flyover-winter-storm-damage-northern-mississippi",
+   "title": "National Guard, FEMA and MEMA Conduct Flyover of Winter Storm Damage in Northern Mississippi",
+   "q": "severe storm damage",
+   "seg": 0
+  },
+  {
+   "file": "clip-3.mp4",
+   "credit": "FILE FOOTAGE: GOES imagery: CSU/CIRA &amp; NOAA, Take, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Potent_Winter_Storm_for_Much_of_the_US_(CIRA_2026-01-26_-_nolabels_portrait).webm",
+   "title": "Potent Winter Storm for Much of the US (CIRA 2026-01-26 - nolabels portrait).webm",
+   "q": "US winter storm",
+   "seg": 0
+  }
+ ],
+ "ipa": {
+  "Mikey": "ˈmaɪki",
+  "Hokul": "ˈhoʊkəl"
+ },
+ "ms_voice": "en-US-Serena:DragonHDLatestNeural",
+ "ms_fallback": "en-US-SerenaMultilingualNeural",
+ "ms_rate": "+0%",
+ "ms_pitch": "+0Hz",
+ "ms_volume": "+0%",
+ "ms_punch": "soft"
+}
