@@ -1,6 +1,13 @@
 {
  "covered": [
   {
+   "title": "Girl wearing ‘Hope’ t-shirt among 15 killed after dinghy hits rocks near migrant hub Lampedusa",
+   "topic": "",
+   "kind": "short",
+   "flavor": "news",
+   "at": "2026-12-18T21:12:50.619Z"
+  },
+  {
    "title": "Senate passes 5-year farm bill to shore up food and agriculture support and Trump says he'll sign it",
    "topic": "",
    "kind": "long",
@@ -1387,24 +1394,26 @@
    "at": "2026-12-24T08:02:09.776Z"
   },
   {
-   "title": "‘Extremely Sophisticated Attack’: Apple Issues Warning as iPhone Users Targeted",
-   "topic": "apple iphone security warning",
-   "kind": "short",
-   "flavor": "care",
-   "at": "2026-12-24T08:50:38.546Z"
-  },
-  {
-   "title": "Ukrainians skeptical as U.S.-brokered Christmas ceasefire takes effect",
+   "title": "Federal judge halts Trump administration's plan to deport thousands of Somali refugees",
    "topic": "",
-   "kind": "short",
-   "flavor": "news",
-   "at": "2026-12-24T09:22:13.974Z"
+   "kind": "long",
+   "flavor": "mystery",
+   "at": "2026-12-24T09:37:36.841Z"
   }
  ],
- "styleIdx": 0,
- "lastStyle": "journalism",
+ "styleIdx": 2,
+ "lastStyle": "editorial",
  "voice": "serena",
  "log": [
+  {
+   "at": "2026-12-15T16:11:09.495Z",
+   "kind": "short",
+   "dir": "stories/2026-12-15/1607-short",
+   "style": "editorial",
+   "voice": "brian",
+   "youtube": "https://youtube.com/shorts/--2AC3PjQSI",
+   "upload_error": null
+  },
   {
    "at": "2026-12-15T17:12:06.454Z",
    "kind": "short",
@@ -4370,22 +4379,12 @@
    "upload_error": "' + (tok.error || 'no token'));\n                             ^\n\nError: YouTube auth failed: invalid_grant\n    at file:///home/runner/work/news-happening-now/news-happening-now/tools/upload.mjs:14:30\n    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)\n\nNode.js v24.24.0\n"
   },
   {
-   "at": "2026-12-24T08:50:38.547Z",
-   "kind": "short",
-   "flavor": "care",
-   "dir": "stories/2026-12-24/0839-short",
+   "at": "2026-12-24T09:37:36.841Z",
+   "kind": "long",
+   "flavor": "mystery",
+   "dir": "stories/2026-12-24/0810-long",
    "style": "editorial",
-   "voice": "brian",
-   "youtube": null,
-   "upload_error": "' + (tok.error || 'no token'));\n                             ^\n\nError: YouTube auth failed: invalid_grant\n    at file:///home/runner/work/news-happening-now/news-happening-now/tools/upload.mjs:14:30\n    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)\n\nNode.js v24.24.0\n"
-  },
-  {
-   "at": "2026-12-24T09:22:13.974Z",
-   "kind": "short",
-   "flavor": "news",
-   "dir": "stories/2026-12-24/0909-short",
-   "style": "journalism",
-   "voice": "serena",
+   "voice": "puck",
    "youtube": null,
    "upload_error": "' + (tok.error || 'no token'));\n                             ^\n\nError: YouTube auth failed: invalid_grant\n    at file:///home/runner/work/news-happening-now/news-happening-now/tools/upload.mjs:14:30\n    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)\n\nNode.js v24.24.0\n"
   }
