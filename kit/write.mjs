@@ -265,11 +265,17 @@ const voiceState = long || FLAVOR === 'mystery' ? (state.voice || 'brian') : voi
 
 // ---------- 5. write the story folder ----------
 const date = new Date().toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric', timeZone: 'UTC' });
-const spec = { id: path.basename(OUT), flavor: FLAVOR, format: long ? 'long' : 'short', style, tone: out.tone, comp: 'studio', voice: { puck: 'am_puck', serena: 'ms:en-US-SerenaMultilingualNeural', brian: 'ms:en-US-BrianNeural' }[voice], date, region: out.region, title: out.title, story: story.title,
+// LOOK TRIAL (operator, 24 Dec: 3 days, keep it only if it improves the channel): every other Short uses the paper-globe
+// "atlas" look. The order flips each day, so both looks get every time slot and every flavor. LOOK=atlas|studio forces one.
+const TRIAL = ['2026-12-25T06:00:00Z', '2026-12-28T06:00:00Z'].map((x) => Date.parse(x));
+const slotAt = Date.parse(process.env.START_AFTER || '') || Date.now(); const slotNo = Math.floor((slotAt / 1000 - 420 + 900) / 1800);
+const comp = long ? 'studio' : ['atlas', 'studio'].includes(process.env.LOOK) ? process.env.LOOK
+  : slotAt >= TRIAL[0] && slotAt < TRIAL[1] && (slotNo + Math.floor(slotNo / 48)) % 2 === 0 ? 'atlas' : 'studio';
+const spec = { id: path.basename(OUT), flavor: FLAVOR, format: long ? 'long' : 'short', style, tone: out.tone, comp, voice: { puck: 'am_puck', serena: 'ms:en-US-SerenaMultilingualNeural', brian: 'ms:en-US-BrianNeural' }[voice], date, region: out.region, title: out.title, story: story.title,
   sources: story.sources.map((s) => `${s.outlet}: ${s.url}`), image_queries: out.image_queries, footage_queries: out.footage_queries || [], scenes: out.scenes };
 fs.mkdirSync(OUT, { recursive: true });
 fs.writeFileSync(`${OUT}/spec.json`, JSON.stringify(spec, null, 1));
 fs.writeFileSync(`${OUT}/research.md`, `# ${story.title}\n\n${story.facts}\n\n## Sources\n${story.sources.map((s) => `- ${s.outlet}: ${s.url}`).join('\n')}\n`);
 fs.writeFileSync(`${OUT}/package.json`, JSON.stringify({ title: out.title.slice(0, 100), description_first: out.description_first, tags: out.tags, category: '25' }, null, 1));
-fs.writeFileSync(`${OUT}/rotation.json`, JSON.stringify({ styleIdx: si, style, voice, voiceState, story: story.title, topic: story.topic || '', flavor: FLAVOR }));
+fs.writeFileSync(`${OUT}/rotation.json`, JSON.stringify({ styleIdx: si, style, comp, voice, voiceState, story: story.title, topic: story.topic || '', flavor: FLAVOR }));
 console.log(`wrote ${OUT}: "${out.title}" style=${style} voice=${voice} tone=${out.tone} scenes=${n} words=${spoken}`);

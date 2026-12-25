@@ -15,6 +15,7 @@ on:
       replaces: { description: 'video id this upload replaces (optional)', default: '' }
       start_after: { description: 'wait until this UTC time before starting, ISO (optional)', default: '' }
       brief: { description: 'one-off topic to cover, e.g. "the Epstein files" (news fact sheet: last 7 days + background)', default: '' }
+      look: { description: 'force a look for one Short: atlas or studio (optional)', default: '' }
       chain: { description: 'yes = queue the next run of this kind (keeps the hourly / 4-hourly plan going)', default: '' }
 permissions:
   contents: write
@@ -40,6 +41,7 @@ jobs:
       REPLACES: ${{ inputs.replaces }}
       START_AFTER: ${{ inputs.start_after }}
       BRIEF: ${{ inputs.brief }}
+      LOOK: ${{ inputs.look }}
     steps:
       - name: wait for start time
         if: ${{ inputs.start_after != '' }}

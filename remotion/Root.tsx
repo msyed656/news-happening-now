@@ -4,8 +4,9 @@ import { Composition } from 'remotion';
 import { CanvasNews, CanvasBright } from './Canvas';
 import { PosterNews } from './Poster';
 import { StudioNews } from './Studio';
+import { AtlasNews } from './Atlas';
 const sample: any = { fps: 30, total: 5, width: 1080, height: 1920, scenes: [], cues: {}, sources: [], date: '', region: '' };
-const comps: [string, any][] = [['canvas', CanvasNews], ['canvas-bright', CanvasBright], ['poster', PosterNews], ['studio', StudioNews]];
+const comps: [string, any][] = [['canvas', CanvasNews], ['canvas-bright', CanvasBright], ['poster', PosterNews], ['studio', StudioNews], ['atlas', AtlasNews]];
 export const Root: React.FC = () => (
   <>
     {comps.map(([id, C]) => (
