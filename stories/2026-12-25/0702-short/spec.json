@@ -1,0 +1,331 @@
+{
+ "id": "0702-short",
+ "flavor": "news",
+ "format": "short",
+ "style": "journalism",
+ "tone": "tragedy",
+ "comp": "atlas",
+ "voice": "ms:en-US-SerenaMultilingualNeural",
+ "date": "Dec 25, 2026",
+ "region": "Ukraine",
+ "title": "Ukraine and Russia Observe 48-Hour Christmas Ceasefire #shorts",
+ "story": "As Christmas ceasefire holds, a look at where the Ukraine war stands",
+ "sources": [
+  "PBS News: https://www.pbs.org/newshour/show/as-christmas-ceasefire-holds-a-look-at-where-the-ukraine-war-stands",
+  "Euronews: https://www.euronews.com/2026/12/25/russia-and-ukraine-accuse-each-other-of-breaching-fragile-christmas-ceasefire-putin-says-i",
+  "BBC: https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
+  "DW: https://www.dw.com/en/ukraine-zelenskyy-putin-say-christmas-ceasefire-is-holding/live-80289926?maca=en-rss-en-all-1573-rdf",
+  "France 24: https://www.france24.com/en/video/20261224-ukraine-christmas-ceasefire-begins-after-deadly-russian-attacks"
+ ],
+ "image_queries": [
+  "Volodymyr Zelenskyy",
+  "Vladimir Putin"
+ ],
+ "footage_queries": [
+  "Ukraine war front line",
+  "Kyiv city center",
+  "Zaporizhzhia Ukraine",
+  "Russian military equipment",
+  "Ukrainian soldiers",
+  "US State Department",
+  "Donbas region",
+  "Kharkiv damaged buildings",
+  "Dnipro city",
+  "Ukraine landscape"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "A 48-hour Christmas ceasefire is largely holding across the front lines of the Ukraine war.",
+   "src": "PBS, BBC, DW",
+   "vis": {
+    "type": "headline",
+    "kicker": "CEASEFIRE STARTED",
+    "big": "48-HOUR TRUCE | NOW IN EFFECT",
+    "sub": "Front lines remain quiet",
+    "subAt": "quiet",
+    "photo": "img-0.jpg",
+    "see": "Ukraine war",
+    "credit": "File photo: Homoatrox, CC0",
+    "photo2": "img-2.jpg",
+    "credit2": "File photo: Xuthoria, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "01-photo",
+   "text": "The United States brokered this pause for the holiday period. It began Wednesday night and ends Friday night.",
+   "src": "Euronews, BBC",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-0.mp4",
+    "caption": "US brokered holiday truce",
+    "at": "brokered",
+    "see": "United States Capitol",
+    "credit": "FILE FOOTAGE: Daniel D., 2022, CC BY 3.0",
+    "photo2": "img-3.jpg",
+    "credit2": "File photo: Vladimir Putin, CC BY 4.0"
+   }
+  },
+  {
+   "id": "02-number",
+   "text": "BBC reports at least 16 people were killed in attacks leading up to the truce.",
+   "src": "BBC",
+   "vis": {
+    "type": "number",
+    "title": "Pre-truce fatalities",
+    "items": [
+     {
+      "value": "16",
+      "label": "people killed",
+      "at": "16"
+     }
+    ],
+    "bg": "clip-2.mp4",
+    "credit": "FILE FOOTAGE: Presidential Press and Information Office, 2012, CC BY 4.0"
+   }
+  },
+  {
+   "id": "03-versus",
+   "text": "Both sides report minor violations. Russia claims 346 violations by Ukraine overnight into Thursday, while Ukraine reported 99 Russian attacks in the 24 hours leading up to Thursday evening.",
+   "src": "BBC",
+   "vis": {
+    "type": "versus",
+    "left": {
+     "label": "Russia claims",
+     "value": "346 violations",
+     "at": "346"
+    },
+    "right": {
+     "label": "Ukraine reports",
+     "value": "99 attacks",
+     "at": "99"
+    },
+    "bg": "clip-3.mp4",
+    "credit": "FILE FOOTAGE: Presidential Press and Information Office, 2012, CC BY 4.0"
+   }
+  },
+  {
+   "id": "04-quote",
+   "text": "Vladimir Putin said, \"On the whole, it is being observed.\" Volodymyr Zelenskyy said, \"Of course, the hope is that, as agreed, silence will prevail.\"",
+   "src": "PBS, BBC, DW",
+   "vis": {
+    "type": "quote",
+    "quote": "On the whole, it is being observed.",
+    "who": "Vladimir Putin, President of Russia",
+    "at": "observed",
+    "bg": "clip-0.mp4",
+    "credit": "FILE FOOTAGE: Daniel D., 2022, CC BY 3.0"
+   },
+   "say": "Vladimir Putin said, \"On the whole, it is being observed.\" Vuh-lah-dih-meer Zuh-len-skee said, \"Of course, the hope is that, as agreed, silence will prevail.\""
+  },
+  {
+   "id": "05-headline",
+   "text": "Future truces are planned for New Year's and early January, but the Kremlin has not discussed extending this one.",
+   "src": "DW, Euronews",
+   "vis": {
+    "type": "headline",
+    "kicker": "WHAT NEXT",
+    "big": "NO EXTENSION | CURRENTLY PLANNED",
+    "sub": "Future dates scheduled",
+    "subAt": "scheduled",
+    "photo": "clip-1.mp4",
+    "see": "Kremlin",
+    "credit": "FILE FOOTAGE: Presidential Press and Information Office, 2012, CC BY 4.0"
+   }
+  },
+  {
+   "id": "06-outro",
+   "text": "Could these short truces lead to lasting peace talks? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "Could these short truces lead to lasting peace?",
+    "cta": "Follow for news every hour",
+    "bg": "clip-1.mp4",
+    "credit": "FILE FOOTAGE: Presidential Press and Information Office, 2012, CC BY 4.0"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Homoatrox, CC0",
+   "page": "https://commons.wikimedia.org/wiki/File:War_in_Ukraine_(2022)_ru.png",
+   "title": "War in Ukraine (2022) ru.png",
+   "q": "Ukraine war"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: United_States_Capitol_-_west_front.jpg: Architect of the Cap, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:United_States_Capitol_west_front_edit2.jpg",
+   "title": "United States Capitol west front edit2.jpg",
+   "q": "United States Capitol"
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: Xuthoria, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:NYCW_2026_-_Volodymyr_Zelenskyy_09.jpg",
+   "title": "NYCW 2026 - Volodymyr Zelenskyy 09.jpg",
+   "q": "Volodymyr Zelenskyy"
+  },
+  {
+   "file": "img-3.jpg",
+   "credit": "File photo: Vladimir Putin, CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Vladimir_Spiridonovich_Putin.jpg",
+   "title": "Vladimir Spiridonovich Putin.jpg",
+   "q": "Vladimir Putin"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: Daniel D., 2022, CC BY 3.0",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:War_in_Ukraine_-_Day_7_-shorts.webm",
+   "title": "War in Ukraine - Day 7 -shorts.webm",
+   "q": "Ukraine war",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: Presidential Press and Information Office, 2012, CC BY 4.0",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Kremlin_Clock_chimes_in_2012.ogv",
+   "title": "Kremlin Clock chimes in 2012.ogv",
+   "q": "Kremlin",
+   "seg": 0
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "FILE FOOTAGE: Presidential Press and Information Office, 2012, CC BY 4.0",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Kremlin_Clock_chimes_in_2012.ogv",
+   "title": "Kremlin Clock chimes in 2012.ogv",
+   "q": "Kremlin",
+   "seg": 1
+  },
+  {
+   "file": "clip-3.mp4",
+   "credit": "FILE FOOTAGE: Presidential Press and Information Office, 2012, CC BY 4.0",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Kremlin_Clock_chimes_in_2012.ogv",
+   "title": "Kremlin Clock chimes in 2012.ogv",
+   "q": "Kremlin",
+   "seg": 2
+  },
+  {
+   "file": "clip-4.mp4",
+   "credit": "FILE FOOTAGE: VOA News, 2019, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Voting_on_the_Front_Lines-_Ukraine%27s_Election_and_the_War_With_Russia.webm",
+   "title": "Voting on the Front Lines- Ukraine's Election and the War With Russia.webm",
+   "q": "Ukraine war front line",
+   "seg": 0
+  },
+  {
+   "file": "clip-5.mp4",
+   "credit": "FILE FOOTAGE: VOA News, 2019, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Voting_on_the_Front_Lines-_Ukraine%27s_Election_and_the_War_With_Russia.webm",
+   "title": "Voting on the Front Lines- Ukraine's Election and the War With Russia.webm",
+   "q": "Ukraine war front line",
+   "seg": 1
+  },
+  {
+   "file": "clip-6.mp4",
+   "credit": "FILE FOOTAGE: VOA News, 2019, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Voting_on_the_Front_Lines-_Ukraine%27s_Election_and_the_War_With_Russia.webm",
+   "title": "Voting on the Front Lines- Ukraine's Election and the War With Russia.webm",
+   "q": "Ukraine war front line",
+   "seg": 2
+  },
+  {
+   "file": "clip-7.mp4",
+   "credit": "FILE FOOTAGE: EleNte, 2022, CC BY-SA 4.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Exhibition_Of_Destroyed_Russian_Military_Equipment_For_Independence_Day_Of_Ukraine_2022-08-21_By_Elente.webm",
+   "title": "Exhibition Of Destroyed Russian Military Equipment For Independence Day Of Ukraine 2022-08-21 By Elente.webm",
+   "q": "Russian military equipment",
+   "seg": 0
+  },
+  {
+   "file": "clip-8.mp4",
+   "credit": "FILE FOOTAGE: EleNte, 2022, CC BY-SA 4.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Exhibition_Of_Destroyed_Russian_Military_Equipment_For_Independence_Day_Of_Ukraine_2022-08-21_By_Elente.webm",
+   "title": "Exhibition Of Destroyed Russian Military Equipment For Independence Day Of Ukraine 2022-08-21 By Elente.webm",
+   "q": "Russian military equipment",
+   "seg": 1
+  },
+  {
+   "file": "clip-9.mp4",
+   "credit": "FILE FOOTAGE: EleNte, 2022, CC BY-SA 4.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Exhibition_Of_Destroyed_Russian_Military_Equipment_For_Independence_Day_Of_Ukraine_2022-08-21_By_Elente.webm",
+   "title": "Exhibition Of Destroyed Russian Military Equipment For Independence Day Of Ukraine 2022-08-21 By Elente.webm",
+   "q": "Russian military equipment",
+   "seg": 2
+  },
+  {
+   "file": "clip-10.mp4",
+   "credit": "FILE FOOTAGE: U.S. Department of State, 2022, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Secretary_Blinken_visits_the_office_where_he_began_his_career_at_the_State_Department_in_1993..webm",
+   "title": "Secretary Blinken visits the office where he began his career at the State Department in 1993..webm",
+   "q": "US State Department",
+   "seg": 0
+  },
+  {
+   "file": "clip-11.mp4",
+   "credit": "FILE FOOTAGE: U.S. Department of State, 2022, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Secretary_Blinken_visits_the_office_where_he_began_his_career_at_the_State_Department_in_1993..webm",
+   "title": "Secretary Blinken visits the office where he began his career at the State Department in 1993..webm",
+   "q": "US State Department",
+   "seg": 1
+  },
+  {
+   "file": "clip-12.mp4",
+   "credit": "FILE FOOTAGE: U.S. Department of State, 2022, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Secretary_Blinken_visits_the_office_where_he_began_his_career_at_the_State_Department_in_1993..webm",
+   "title": "Secretary Blinken visits the office where he began his career at the State Department in 1993..webm",
+   "q": "US State Department",
+   "seg": 2
+  },
+  {
+   "file": "clip-13.mp4",
+   "credit": "FILE FOOTAGE: Main Directorate of the State Emergency Service of Ukraine i, 2023, CC BY 4.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Dismantling_of_damaged_buildings_in_Kharkiv_(2023-01-25).webm",
+   "title": "Dismantling of damaged buildings in Kharkiv (2023-01-25).webm",
+   "q": "Kharkiv damaged buildings",
+   "seg": 0
+  }
+ ],
+ "ipa": {
+  "Vuh-lah-dih-meer": "vəˈlɑːdɪmɪɹ",
+  "Zuh-len-skee": "zəˈlɛnski"
+ },
+ "ms_voice": "en-US-Serena:DragonHDLatestNeural",
+ "ms_fallback": "en-US-SerenaMultilingualNeural",
+ "ms_rate": "+0%",
+ "ms_pitch": "+0Hz",
+ "ms_volume": "+0%",
+ "ms_punch": "soft"
+}
