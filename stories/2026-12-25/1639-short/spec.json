@@ -1,0 +1,131 @@
+{
+ "id": "1639-short",
+ "flavor": "news",
+ "format": "short",
+ "style": "editorial",
+ "tone": "conflict",
+ "comp": "studio",
+ "voice": "ms:en-US-SerenaMultilingualNeural",
+ "date": "Dec 25, 2026",
+ "region": "United States",
+ "title": "Rep. Robert Garcia Says DOJ Is Withholding Epstein Files #shorts",
+ "story": "Ranking Member Robert Garcia Statement in Response to Department of Justice Not Turning Over Documents, Signaling Unwillingness to Comply with Epstein Files Transparency Act II",
+ "sources": [
+  "PRIMETIMER: https://www.primetimer.com/news/congressman-robert-garcia-has-a-one-line-response-after-doj-refuses-to-release-more-epstein-files",
+  "AOL: https://www.aol.com/articles/president-trumps-doj-accused-withholding-075401000.html"
+ ],
+ "image_queries": [
+  "Robert Garcia politician",
+  "Todd Blanche Attorney General"
+ ],
+ "footage_queries": [
+  "US Department of Justice building",
+  "US House of Representatives chamber",
+  "Robert Garcia politician",
+  "Todd Blanche attorney",
+  "Jeffrey Epstein document",
+  "US Capitol building",
+  "Washington DC press conference",
+  "White House exterior",
+  "US Congress hearing room",
+  "Department of Justice seal"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "Attorney General Todd Blanche refused a request from House Oversight Committee Democrats for more Jeffrey Epstein records.",
+   "src": "PRIMETIMER",
+   "vis": {
+    "type": "headline",
+    "kicker": "EPSTEIN FILES",
+    "big": "DOJ Refuses | Epstein Records",
+    "sub": "Attorney General Todd Blanche declined the request",
+    "subAt": "Attorney",
+    "photo": "img-2.jpg",
+    "see": "Todd Blanche",
+    "credit": "File photo: The White House, Public domain"
+   }
+  },
+  {
+   "id": "01-photo",
+   "text": "Rep. Robert Garcia said the Department of Justice failed to deliver the requested information by a December 24 deadline.",
+   "src": "AOL",
+   "vis": {
+    "type": "photo",
+    "photo": "img-0.jpg",
+    "see": "Robert Garcia politician",
+    "caption": "Deadline passed without documents",
+    "at": "deadline",
+    "credit": "File photo: Gregory Varnum, CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "02-headline",
+   "text": "Rep. Robert Garcia accused the agency of refusing to release key files despite the Epstein Files Transparency Act II.",
+   "src": "AOL",
+   "vis": {
+    "type": "headline",
+    "kicker": "TRANSPARENCY ACT",
+    "big": "Files Withheld | Despite New Law",
+    "sub": "Rep. Robert Garcia issued a statement",
+    "subAt": "Garcia",
+    "photo": "img-0.jpg",
+    "see": "US Department of Justice building",
+    "credit": "File photo: Gregory Varnum, CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "03-photo",
+   "text": "Associate Attorney General Stanley Woodward responded that the department made collected material available in a reading room.",
+   "src": "PRIMETIMER",
+   "vis": {
+    "type": "photo",
+    "photo": "img-1.jpg",
+    "see": "US Capitol building",
+    "caption": "Department provided reading room access",
+    "at": "reading",
+    "credit": "File photo: Jackson Lanier, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "04-outro",
+   "text": "How should lawmakers handle agencies refusing document requests? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How should lawmakers handle agencies refusing document requests?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Gregory Varnum, CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Robert_F._Kennedy_Department_of_Justice_Building_-_Office_of_AG_signage_-_2723.jpg",
+   "title": "Robert F. Kennedy Department of Justice Building - Office of AG signage - 2723.jpg",
+   "q": "US Department of Justice building"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: Jackson Lanier, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:US_Capitol_Building_after_sunset.jpg",
+   "title": "US Capitol Building after sunset.jpg",
+   "q": "US Capitol building"
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: The White House, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:President_Donald_Trump_swears_in_Todd_Blanche_as_Deputy_Attorney_General_(54371866160).jpg",
+   "title": "President Donald Trump swears in Todd Blanche as Deputy Attorney General (54371866160).jpg",
+   "q": "Todd Blanche Attorney General"
+  }
+ ],
+ "clips": [],
+ "ms_voice": "en-US-Serena:DragonHDLatestNeural",
+ "ms_fallback": "en-US-SerenaMultilingualNeural",
+ "ms_rate": "+0%",
+ "ms_pitch": "+0Hz",
+ "ms_volume": "+0%",
+ "ms_punch": "soft"
+}
