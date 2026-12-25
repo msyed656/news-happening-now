@@ -15,6 +15,8 @@ const serveUrl = await bundle({ entryPoint: entry, publicDir: path.join(D, 'publ
 const inputProps = { timeline };
 // WebGL map (remotion-maps skill): ANGLE + one tab
 const chromiumOptions = { gl: 'angle' as const };
+// the atlas globe is heavier to draw: use the cloud runner's spare cores (never on the operator's 8 GB PC)
+const CONC = process.env.GITHUB_ACTIONS && process.env.NN_COMP === 'atlas' ? 3 : 1;
 const composition = await selectComposition({ serveUrl, id: process.env.NN_COMP || 'poster', inputProps, chromiumOptions });
 if (mode === 'stills') {
   fs.mkdirSync(path.join(D, 'stills'), { recursive: true });
@@ -31,7 +33,7 @@ if (mode === 'stills') {
     const b = Math.min(n - 1, a + size - 1); const out = path.join(dir, `p${String(i).padStart(2, '0')}.mp4`); names.push(out);
     if (fs.existsSync(out) && fs.statSync(out).size > 10000) { console.log(`skip ${out}`); continue; }
     const tmp = out + '.tmp.mp4';
-    await renderMedia({ serveUrl, composition, codec: 'h264', outputLocation: tmp, inputProps, frameRange: [a, b], crf: 16, pixelFormat: 'yuv420p', colorSpace: 'bt709', muted: true, concurrency: 1, chromiumOptions, timeoutInMilliseconds: 180000, offthreadVideoCacheSizeInBytes: 256 * 1024 * 1024 });
+    await renderMedia({ serveUrl, composition, codec: 'h264', outputLocation: tmp, inputProps, frameRange: [a, b], crf: 16, pixelFormat: 'yuv420p', colorSpace: 'bt709', muted: true, concurrency: CONC, chromiumOptions, timeoutInMilliseconds: 180000, offthreadVideoCacheSizeInBytes: 256 * 1024 * 1024 });
     fs.renameSync(tmp, out); console.log(`part ${i} frames ${a}-${b} done (${n} total)`);
   }
   fs.writeFileSync(path.join(dir, 'list.txt'), names.map((p) => `file '${p.replace(/\\/g, '/')}'`).join('\n'));
