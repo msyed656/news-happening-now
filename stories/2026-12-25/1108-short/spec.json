@@ -1,0 +1,183 @@
+{
+ "id": "1108-short",
+ "flavor": "mystery",
+ "format": "short",
+ "style": "journalism",
+ "tone": "serious",
+ "comp": "atlas",
+ "voice": "ms:en-US-SerenaMultilingualNeural",
+ "date": "Dec 25, 2026",
+ "region": "South Korea",
+ "title": "South Korea Reports Suspected AI Hack Exposes Travellers #shorts",
+ "story": "South Korea says suspected AI hack exposes data of 860,000 travellers",
+ "sources": [
+  "Free Press Journal: https://www.freepressjournal.in/tech/south-korea-faces-major-cybersecurity-threat-as-ai-aided-hacking-attack-potentially-exposes-personal-data-of-860000-travellers",
+  "Deccan Herald: https://www.deccanherald.com/world/rest-of-world/suspected-ai-driven-cyberattack-breaches-south-korea-customs-portal-exposes-data-of-86-lakh-travellers-4267294"
+ ],
+ "image_queries": [
+  "Seoul skyline",
+  "South Korea customs"
+ ],
+ "footage_queries": [
+  "South Korea customs office",
+  "Seoul government building",
+  "Incheon Airport terminal",
+  "Seoul digital security",
+  "South Korea police",
+  "Seoul cyber command",
+  "South Korea flags",
+  "Seoul central station",
+  "Seoul street view",
+  "South Korea media"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "A suspected AI cyberattack hit South Korea and potentially exposed data belonging to 860,000 travellers.",
+   "src": "Free Press Journal",
+   "vis": {
+    "type": "headline",
+    "kicker": "AI CYBERATTACK",
+    "big": "860,000 Travellers | Data Exposed",
+    "sub": "South Korea customs breach",
+    "subAt": "Korea",
+    "photo": "img-0.jpg",
+    "see": "Seoul skyline",
+    "credit": "File photo: Matthew T Rader, CC BY-SA 4.0",
+    "photo2": "img-4.jpg",
+    "credit2": "File photo: Jimmy McIntyre - Editor HDR One Magazine, CC BY-SA 2.0"
+   }
+  },
+  {
+   "id": "01-photo",
+   "text": "Free Press Journal and Deccan Herald report the breach targeted the online customs declaration system.",
+   "src": "Free Press Journal",
+   "vis": {
+    "type": "photo",
+    "photo": "img-1.jpg",
+    "caption": "Customs system breached",
+    "subAt": "customs",
+    "at": "customs",
+    "see": "Incheon International Airport",
+    "credit": "File photo: Maksym Kozlenko, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "02-number",
+   "text": "Authorities detected unusual access on Tuesday and announced the incident on Friday, December 25, 2026.",
+   "src": "Deccan Herald",
+   "vis": {
+    "type": "number",
+    "title": "Data Collected Over",
+    "items": [
+     {
+      "value": "5",
+      "label": "years of personal data",
+      "at": "Tuesday"
+     }
+    ]
+   }
+  },
+  {
+   "id": "03-photo",
+   "text": "Officials say emergency security measures were taken immediately to block suspicious access.",
+   "src": "Free Press Journal",
+   "vis": {
+    "type": "photo",
+    "photo": "img-2.jpg",
+    "caption": "Emergency security measures",
+    "subAt": "security",
+    "at": "security",
+    "see": "Seoul government building",
+    "credit": "File photo: Seoul Institute, CC BY 4.0"
+   }
+  },
+  {
+   "id": "04-list",
+   "text": "Officials have not named any suspects or disclosed what led them to believe artificial intelligence was deployed.",
+   "src": "Deccan Herald",
+   "vis": {
+    "type": "list",
+    "title": "Unconfirmed Details",
+    "items": [
+     {
+      "label": "No suspects named",
+      "at": "suspects"
+     },
+     {
+      "label": "AI role unverified",
+      "at": "artificial"
+     }
+    ]
+   }
+  },
+  {
+   "id": "05-photo",
+   "text": "Authorities are investigating the full extent of the intrusion and sent notifications to impacted individuals.",
+   "src": "Free Press Journal",
+   "vis": {
+    "type": "photo",
+    "photo": "img-3.jpg",
+    "caption": "Investigations underway",
+    "subAt": "investigating",
+    "at": "investigating",
+    "see": "South Korea police",
+    "credit": "File photo: U.S. Navy photo by Mass Communication Specialist 1st Class D, Public domain"
+   }
+  },
+  {
+   "id": "06-outro",
+   "text": "How can governments better protect travel databases from AI attacks? Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How can governments stop AI cyberattacks?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Matthew T Rader, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Seoul,_South_Korea_skyline_with_Building_63,_2001.jpg",
+   "title": "Seoul, South Korea skyline with Building 63, 2001.jpg",
+   "q": "Seoul skyline"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: Maksym Kozlenko, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:2023-01-27_Incheon_International_Airport.jpg",
+   "title": "2023-01-27 Incheon International Airport.jpg",
+   "q": "Incheon International Airport"
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: Seoul Institute, CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Government_Complex_Seoul_Main_Building.jpg",
+   "title": "Government Complex Seoul Main Building.jpg",
+   "q": "Seoul government building"
+  },
+  {
+   "file": "img-3.jpg",
+   "credit": "File photo: U.S. Navy photo by Mass Communication Specialist 1st Class D, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:South_Korea_Police_Shields.jpg",
+   "title": "South Korea Police Shields.jpg",
+   "q": "South Korea police"
+  },
+  {
+   "file": "img-4.jpg",
+   "credit": "File photo: Jimmy McIntyre - Editor HDR One Magazine, CC BY-SA 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Seoul_Skyline_from_Namsan_(6907572103).jpg",
+   "title": "Seoul Skyline from Namsan (6907572103).jpg",
+   "q": "Seoul skyline"
+  }
+ ],
+ "clips": [],
+ "ms_voice": "en-US-Serena:DragonHDLatestNeural",
+ "ms_fallback": "en-US-SerenaMultilingualNeural",
+ "ms_rate": "+0%",
+ "ms_pitch": "+0Hz",
+ "ms_volume": "+0%",
+ "ms_punch": "soft"
+}
