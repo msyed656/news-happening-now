@@ -1,0 +1,176 @@
+{
+ "id": "0239-short",
+ "flavor": "care",
+ "format": "short",
+ "style": "editorial",
+ "tone": "serious",
+ "comp": "studio",
+ "voice": "ms:en-US-BrianNeural",
+ "date": "Dec 25, 2026",
+ "region": "Russia",
+ "title": "Convicted Fraudster Andrew Mahn Flees US for Russia #shorts",
+ "story": "Andrew Mahn tells ABC News he's in Russia to 'receive protection' amid new investigation",
+ "sources": [
+  "Yahoo: https://www.yahoo.com/news/videos/andrew-mahn-tells-abc-news-141002874.html",
+  "The Boston Globe: https://www.bostonglobe.com/2026/12/23/metro/andrew-mahn-asylum-russia-new-hampshire-missing-plane/"
+ ],
+ "image_queries": [
+  "Moscow Kremlin",
+  "New Hampshire state flag"
+ ],
+ "footage_queries": [
+  "Laconia Municipal Airport",
+  "Moscow city skyline",
+  "Piper Archer airplane",
+  "Montreal Pierre Elliott Trudeau International Airport",
+  "Istanbul Airport",
+  "New Hampshire landscape",
+  "Russian media studio",
+  "US Department of Justice",
+  "Moscow street",
+  "airplane cockpit"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "A convicted fraudster from New Hampshire is now living in Moscow after fleeing the country.",
+   "src": "The Boston Globe",
+   "vis": {
+    "type": "headline",
+    "kicker": "Fugitive Pilot",
+    "big": "Fugitive Pilot | Finds Shelter | In Russia",
+    "sub": "Andrew Mahn arrives in Moscow",
+    "subAt": "Moscow",
+    "photo": "img-0.jpg",
+    "see": "Moscow",
+    "credit": "File photo: Dmitry A. Mottl (cropped by King of Hearts), CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "01-photo",
+   "text": "Andrew Mahn flew a rented plane to Canada, then took commercial flights through Istanbul to reach Russia.",
+   "src": "The Boston Globe",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-1.mp4",
+    "caption": "Mahn escaped via private aircraft",
+    "at": "plane",
+    "see": "Piper Archer",
+    "credit": "FILE FOOTAGE: Artyom Svetlov, Take, CC BY 4.0"
+   }
+  },
+  {
+   "id": "02-number",
+   "text": "Mahn told Yahoo he is \"100%, without a doubt\" the subject of a smear campaign in the U.S.",
+   "src": "Yahoo",
+   "vis": {
+    "type": "number",
+    "title": "Certainty level",
+    "items": [
+     {
+      "value": "100%",
+      "label": "Mahn's certainty",
+      "at": "100%"
+     }
+    ],
+    "bg": "clip-2.mp4",
+    "credit": "FILE FOOTAGE: Artyom Svetlov, Take, CC BY 4.0"
+   }
+  },
+  {
+   "id": "03-photo",
+   "text": "Darren Linvill of Clemson University’s Media Forensics Hub says Russia uses these individuals as mouthpieces to make the West look more foolish.",
+   "src": "The Boston Globe",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-0.mp4",
+    "caption": "Expert warns of propaganda use",
+    "at": "mouthpieces",
+    "see": "Darren Linvill",
+    "credit": "FILE FOOTAGE: Artyom Svetlov, Take, CC BY 4.0"
+   },
+   "say": "Darren Linvill of Clemson University’s Media Fuh-ren-siks Hub says Russia uses these individuals as mouthpieces to make the West look more foolish."
+  },
+  {
+   "id": "04-outro",
+   "text": "How should nations handle citizens who claim asylum to avoid facing domestic criminal charges? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How to handle citizens seeking asylum abroad?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Dmitry A. Mottl (cropped by King of Hearts), CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Moscow_State_University_crop.jpg",
+   "title": "Moscow State University crop.jpg",
+   "q": "Moscow"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: Matti Blume, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Piper_Archer,_Trebbin_(P1090112).jpg",
+   "title": "Piper Archer, Trebbin (P1090112).jpg",
+   "q": "Piper Archer"
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: Godot13, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Moscow_Kremlin_at_night_(2001)_02.jpg",
+   "title": "Moscow Kremlin at night (2001) 02.jpg",
+   "q": "Moscow Kremlin"
+  },
+  {
+   "file": "img-3.jpg",
+   "credit": "File photo: New Hampshire farmer and weekly union, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Proposed_New_Hampshire_State_flag_(1909).png",
+   "title": "Proposed New Hampshire State flag (1909).png",
+   "q": "New Hampshire state flag"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: Artyom Svetlov, Take, CC BY 4.0",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Moscow_trolleybus_BKM-321_1832_2008-07_1214918113_Leningradskoye_Highway.webm",
+   "title": "Moscow trolleybus BKM-321 1832 2008-07 1214918113 Leningradskoye Highway.webm",
+   "q": "Moscow",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: Artyom Svetlov, Take, CC BY 4.0",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Moscow_trolleybus_BKM-321_1832_2008-07_1214918113_Leningradskoye_Highway.webm",
+   "title": "Moscow trolleybus BKM-321 1832 2008-07 1214918113 Leningradskoye Highway.webm",
+   "q": "Moscow",
+   "seg": 1
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "FILE FOOTAGE: Artyom Svetlov, Take, CC BY 4.0",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Moscow_trolleybus_BKM-321_1832_2008-07_1214918113_Leningradskoye_Highway.webm",
+   "title": "Moscow trolleybus BKM-321 1832 2008-07 1214918113 Leningradskoye Highway.webm",
+   "q": "Moscow",
+   "seg": 2
+  }
+ ],
+ "ipa": {
+  "Fuh-ren-siks": "fəˈɹɛnsɪks"
+ },
+ "ms_voice": "en-US-Brian:DragonHDLatestNeural",
+ "ms_fallback": "en-US-BrianNeural",
+ "ms_rate": "+0%",
+ "ms_pitch": "+0Hz",
+ "ms_volume": "+0%",
+ "ms_punch": "soft"
+}

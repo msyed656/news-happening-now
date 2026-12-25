@@ -1,0 +1,766 @@
+{
+ "fps": 30,
+ "total": 43.173,
+ "width": 1080,
+ "height": 1920,
+ "style": "editorial",
+ "tone": "serious",
+ "backdrop": "img-0.jpg",
+ "scenes": [
+  {
+   "id": "00-headline",
+   "start": 0,
+   "voStart": 0.55,
+   "dur": 5.724,
+   "text": "A convicted fraudster from New Hampshire is now living in Moscow after fleeing the country.",
+   "src": "The Boston Globe",
+   "file": "stories/2026-12-25/0239-short/vo/scene-0.wav",
+   "sentences": [
+    {
+     "text": "A convicted fraudster from New Hampshire is now living in Moscow after fleeing the country.",
+     "start": 0.55,
+     "end": 5.504
+    }
+   ],
+   "words": [
+    {
+     "w": "A",
+     "k": "a",
+     "start": 0.55,
+     "end": 0.659
+    },
+    {
+     "w": "convicted",
+     "k": "convicted",
+     "start": 0.659,
+     "end": 1.203
+    },
+    {
+     "w": "fraudster",
+     "k": "fraudster",
+     "start": 1.203,
+     "end": 1.748
+    },
+    {
+     "w": "from",
+     "k": "from",
+     "start": 1.748,
+     "end": 2.02
+    },
+    {
+     "w": "New",
+     "k": "new",
+     "start": 2.02,
+     "end": 2.238
+    },
+    {
+     "w": "Hampshire",
+     "k": "hampshire",
+     "start": 2.238,
+     "end": 2.782
+    },
+    {
+     "w": "is",
+     "k": "is",
+     "start": 2.782,
+     "end": 2.945
+    },
+    {
+     "w": "now",
+     "k": "now",
+     "start": 2.945,
+     "end": 3.163
+    },
+    {
+     "w": "living",
+     "k": "living",
+     "start": 3.163,
+     "end": 3.544
+    },
+    {
+     "w": "in",
+     "k": "in",
+     "start": 3.544,
+     "end": 3.707
+    },
+    {
+     "w": "Moscow",
+     "k": "moscow",
+     "start": 3.707,
+     "end": 4.089
+    },
+    {
+     "w": "after",
+     "k": "after",
+     "start": 4.089,
+     "end": 4.415
+    },
+    {
+     "w": "fleeing",
+     "k": "fleeing",
+     "start": 4.415,
+     "end": 4.851
+    },
+    {
+     "w": "the",
+     "k": "the",
+     "start": 4.851,
+     "end": 5.068
+    },
+    {
+     "w": "country.",
+     "k": "country",
+     "start": 5.068,
+     "end": 5.504
+    }
+   ],
+   "vis": {
+    "type": "headline",
+    "kicker": "Fugitive Pilot",
+    "big": "Fugitive Pilot | Finds Shelter | In Russia",
+    "sub": "Andrew Mahn arrives in Moscow",
+    "subAt": "Moscow",
+    "photo": "img-0.jpg",
+    "see": "Moscow",
+    "credit": "File photo: Dmitry A. Mottl (cropped by King of Hearts), CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "01-photo",
+   "start": 5.724,
+   "voStart": 5.824,
+   "dur": 6.822,
+   "text": "Andrew Mahn flew a rented plane to Canada, then took commercial flights through Istanbul to reach Russia.",
+   "src": "The Boston Globe",
+   "file": "stories/2026-12-25/0239-short/vo/scene-1.wav",
+   "sentences": [
+    {
+     "text": "Andrew Mahn flew a rented plane to Canada, then took commercial flights through Istanbul to reach Russia.",
+     "start": 5.824,
+     "end": 12.326
+    }
+   ],
+   "words": [
+    {
+     "w": "Andrew",
+     "k": "andrew",
+     "start": 5.824,
+     "end": 6.257
+    },
+    {
+     "w": "Mahn",
+     "k": "mahn",
+     "start": 6.257,
+     "end": 6.567
+    },
+    {
+     "w": "flew",
+     "k": "flew",
+     "start": 6.567,
+     "end": 6.877
+    },
+    {
+     "w": "a",
+     "k": "a",
+     "start": 6.877,
+     "end": 7.001
+    },
+    {
+     "w": "rented",
+     "k": "rented",
+     "start": 7.001,
+     "end": 7.434
+    },
+    {
+     "w": "plane",
+     "k": "plane",
+     "start": 7.434,
+     "end": 7.806
+    },
+    {
+     "w": "to",
+     "k": "to",
+     "start": 7.806,
+     "end": 7.991
+    },
+    {
+     "w": "Canada,",
+     "k": "canada",
+     "start": 7.991,
+     "end": 8.487
+    },
+    {
+     "w": "then",
+     "k": "then",
+     "start": 8.487,
+     "end": 8.796
+    },
+    {
+     "w": "took",
+     "k": "took",
+     "start": 8.796,
+     "end": 9.106
+    },
+    {
+     "w": "commercial",
+     "k": "commercial",
+     "start": 9.106,
+     "end": 9.787
+    },
+    {
+     "w": "flights",
+     "k": "flights",
+     "start": 9.787,
+     "end": 10.283
+    },
+    {
+     "w": "through",
+     "k": "through",
+     "start": 10.283,
+     "end": 10.778
+    },
+    {
+     "w": "Istanbul",
+     "k": "istanbul",
+     "start": 10.778,
+     "end": 11.335
+    },
+    {
+     "w": "to",
+     "k": "to",
+     "start": 11.335,
+     "end": 11.521
+    },
+    {
+     "w": "reach",
+     "k": "reach",
+     "start": 11.521,
+     "end": 11.893
+    },
+    {
+     "w": "Russia.",
+     "k": "russia",
+     "start": 11.893,
+     "end": 12.326
+    }
+   ],
+   "vis": {
+    "type": "photo",
+    "photo": "clip-1.mp4",
+    "caption": "Mahn escaped via private aircraft",
+    "at": "plane",
+    "see": "Piper Archer",
+    "credit": "FILE FOOTAGE: Artyom Svetlov, Take, CC BY 4.0"
+   }
+  },
+  {
+   "id": "02-number",
+   "start": 12.546,
+   "voStart": 12.646,
+   "dur": 7.889,
+   "text": "Mahn told Yahoo he is \"100%, without a doubt\" the subject of a smear campaign in the U.S.",
+   "src": "Yahoo",
+   "file": "stories/2026-12-25/0239-short/vo/scene-2.wav",
+   "sentences": [
+    {
+     "text": "Mahn told Yahoo he is \"100%, without a doubt\" the subject of a smear campaign in the U.S.",
+     "start": 12.646,
+     "end": 20.215
+    }
+   ],
+   "words": [
+    {
+     "w": "Mahn",
+     "k": "mahn",
+     "start": 12.646,
+     "end": 13.071
+    },
+    {
+     "w": "told",
+     "k": "told",
+     "start": 13.071,
+     "end": 13.496
+    },
+    {
+     "w": "Yahoo",
+     "k": "yahoo",
+     "start": 13.496,
+     "end": 14.007
+    },
+    {
+     "w": "he",
+     "k": "he",
+     "start": 14.007,
+     "end": 14.262
+    },
+    {
+     "w": "is",
+     "k": "is",
+     "start": 14.262,
+     "end": 14.517
+    },
+    {
+     "w": "\"100%,",
+     "k": "100",
+     "start": 14.517,
+     "end": 15.112
+    },
+    {
+     "w": "without",
+     "k": "without",
+     "start": 15.112,
+     "end": 15.793
+    },
+    {
+     "w": "a",
+     "k": "a",
+     "start": 15.793,
+     "end": 15.963
+    },
+    {
+     "w": "doubt\"",
+     "k": "doubt",
+     "start": 15.963,
+     "end": 16.558
+    },
+    {
+     "w": "the",
+     "k": "the",
+     "start": 16.558,
+     "end": 16.898
+    },
+    {
+     "w": "subject",
+     "k": "subject",
+     "start": 16.898,
+     "end": 17.579
+    },
+    {
+     "w": "of",
+     "k": "of",
+     "start": 17.579,
+     "end": 17.834
+    },
+    {
+     "w": "a",
+     "k": "a",
+     "start": 17.834,
+     "end": 18.004
+    },
+    {
+     "w": "smear",
+     "k": "smear",
+     "start": 18.004,
+     "end": 18.514
+    },
+    {
+     "w": "campaign",
+     "k": "campaign",
+     "start": 18.514,
+     "end": 19.28
+    },
+    {
+     "w": "in",
+     "k": "in",
+     "start": 19.28,
+     "end": 19.535
+    },
+    {
+     "w": "the",
+     "k": "the",
+     "start": 19.535,
+     "end": 19.875
+    },
+    {
+     "w": "U.S.",
+     "k": "us",
+     "start": 19.875,
+     "end": 20.215
+    }
+   ],
+   "vis": {
+    "type": "number",
+    "title": "Certainty level",
+    "items": [
+     {
+      "value": "100%",
+      "label": "Mahn's certainty",
+      "at": "100%"
+     }
+    ],
+    "bg": "clip-2.mp4",
+    "credit": "FILE FOOTAGE: Artyom Svetlov, Take, CC BY 4.0"
+   }
+  },
+  {
+   "id": "03-photo",
+   "start": 20.435,
+   "voStart": 20.535,
+   "dur": 10.747,
+   "text": "Darren Linvill of Clemson University’s Media Forensics Hub says Russia uses these individuals as mouthpieces to make the West look more foolish.",
+   "src": "The Boston Globe",
+   "file": "stories/2026-12-25/0239-short/vo/scene-3.wav",
+   "sentences": [
+    {
+     "text": "Darren Linvill of Clemson University’s Media Forensics Hub says Russia uses these individuals as mouthpieces to make the West look more foolish.",
+     "start": 20.535,
+     "end": 30.962
+    }
+   ],
+   "words": [
+    {
+     "w": "Darren",
+     "k": "darren",
+     "start": 20.535,
+     "end": 21.042
+    },
+    {
+     "w": "Linvill",
+     "k": "linvill",
+     "start": 21.042,
+     "end": 21.621
+    },
+    {
+     "w": "of",
+     "k": "of",
+     "start": 21.621,
+     "end": 21.838
+    },
+    {
+     "w": "Clemson",
+     "k": "clemson",
+     "start": 21.838,
+     "end": 22.418
+    },
+    {
+     "w": "University’s",
+     "k": "universitys",
+     "start": 22.418,
+     "end": 23.359
+    },
+    {
+     "w": "Media",
+     "k": "media",
+     "start": 23.359,
+     "end": 23.793
+    },
+    {
+     "w": "Forensics",
+     "k": "forensics",
+     "start": 23.793,
+     "end": 24.518
+    },
+    {
+     "w": "Hub",
+     "k": "hub",
+     "start": 24.518,
+     "end": 24.807
+    },
+    {
+     "w": "says",
+     "k": "says",
+     "start": 24.807,
+     "end": 25.169
+    },
+    {
+     "w": "Russia",
+     "k": "russia",
+     "start": 25.169,
+     "end": 25.676
+    },
+    {
+     "w": "uses",
+     "k": "uses",
+     "start": 25.676,
+     "end": 26.038
+    },
+    {
+     "w": "these",
+     "k": "these",
+     "start": 26.038,
+     "end": 26.473
+    },
+    {
+     "w": "individuals",
+     "k": "individuals",
+     "start": 26.473,
+     "end": 27.342
+    },
+    {
+     "w": "as",
+     "k": "as",
+     "start": 27.342,
+     "end": 27.559
+    },
+    {
+     "w": "mouthpieces",
+     "k": "mouthpieces",
+     "start": 27.559,
+     "end": 28.428
+    },
+    {
+     "w": "to",
+     "k": "to",
+     "start": 28.428,
+     "end": 28.645
+    },
+    {
+     "w": "make",
+     "k": "make",
+     "start": 28.645,
+     "end": 29.007
+    },
+    {
+     "w": "the",
+     "k": "the",
+     "start": 29.007,
+     "end": 29.297
+    },
+    {
+     "w": "West",
+     "k": "west",
+     "start": 29.297,
+     "end": 29.659
+    },
+    {
+     "w": "look",
+     "k": "look",
+     "start": 29.659,
+     "end": 30.021
+    },
+    {
+     "w": "more",
+     "k": "more",
+     "start": 30.021,
+     "end": 30.383
+    },
+    {
+     "w": "foolish.",
+     "k": "foolish",
+     "start": 30.383,
+     "end": 30.962
+    }
+   ],
+   "vis": {
+    "type": "photo",
+    "photo": "clip-0.mp4",
+    "caption": "Expert warns of propaganda use",
+    "at": "mouthpieces",
+    "see": "Darren Linvill",
+    "credit": "FILE FOOTAGE: Artyom Svetlov, Take, CC BY 4.0"
+   }
+  },
+  {
+   "id": "04-outro",
+   "start": 31.182,
+   "voStart": 31.282,
+   "dur": 11.991,
+   "text": "How should nations handle citizens who claim asylum to avoid facing domestic criminal charges? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "file": "stories/2026-12-25/0239-short/vo/scene-4.wav",
+   "sentences": [
+    {
+     "text": "How should nations handle citizens who claim asylum to avoid facing domestic criminal charges? Tell us in the comments. Follow for news every hour.",
+     "start": 31.282,
+     "end": 42.073
+    }
+   ],
+   "words": [
+    {
+     "w": "How",
+     "k": "how",
+     "start": 31.282,
+     "end": 31.576
+    },
+    {
+     "w": "should",
+     "k": "should",
+     "start": 31.576,
+     "end": 32.089
+    },
+    {
+     "w": "nations",
+     "k": "nations",
+     "start": 32.089,
+     "end": 32.677
+    },
+    {
+     "w": "handle",
+     "k": "handle",
+     "start": 32.677,
+     "end": 33.191
+    },
+    {
+     "w": "citizens",
+     "k": "citizens",
+     "start": 33.191,
+     "end": 33.851
+    },
+    {
+     "w": "who",
+     "k": "who",
+     "start": 33.851,
+     "end": 34.145
+    },
+    {
+     "w": "claim",
+     "k": "claim",
+     "start": 34.145,
+     "end": 34.585
+    },
+    {
+     "w": "asylum",
+     "k": "asylum",
+     "start": 34.585,
+     "end": 35.099
+    },
+    {
+     "w": "to",
+     "k": "to",
+     "start": 35.099,
+     "end": 35.319
+    },
+    {
+     "w": "avoid",
+     "k": "avoid",
+     "start": 35.319,
+     "end": 35.76
+    },
+    {
+     "w": "facing",
+     "k": "facing",
+     "start": 35.76,
+     "end": 36.274
+    },
+    {
+     "w": "domestic",
+     "k": "domestic",
+     "start": 36.274,
+     "end": 36.934
+    },
+    {
+     "w": "criminal",
+     "k": "criminal",
+     "start": 36.934,
+     "end": 37.595
+    },
+    {
+     "w": "charges?",
+     "k": "charges",
+     "start": 37.595,
+     "end": 38.256
+    },
+    {
+     "w": "Tell",
+     "k": "tell",
+     "start": 38.256,
+     "end": 38.623
+    },
+    {
+     "w": "us",
+     "k": "us",
+     "start": 38.623,
+     "end": 38.843
+    },
+    {
+     "w": "in",
+     "k": "in",
+     "start": 38.843,
+     "end": 39.063
+    },
+    {
+     "w": "the",
+     "k": "the",
+     "start": 39.063,
+     "end": 39.357
+    },
+    {
+     "w": "comments.",
+     "k": "comments",
+     "start": 39.357,
+     "end": 40.091
+    },
+    {
+     "w": "Follow",
+     "k": "follow",
+     "start": 40.091,
+     "end": 40.605
+    },
+    {
+     "w": "for",
+     "k": "for",
+     "start": 40.605,
+     "end": 40.898
+    },
+    {
+     "w": "news",
+     "k": "news",
+     "start": 40.898,
+     "end": 41.266
+    },
+    {
+     "w": "every",
+     "k": "every",
+     "start": 41.266,
+     "end": 41.706
+    },
+    {
+     "w": "hour.",
+     "k": "hour",
+     "start": 41.706,
+     "end": 42.073
+    }
+   ],
+   "vis": {
+    "type": "outro",
+    "q": "How to handle citizens seeking asylum abroad?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "cues": {
+  "boom": {
+   "t": 0,
+   "sfx": "boom"
+  },
+  "01-photo.in": {
+   "t": 5.724,
+   "sfx": "whoosh"
+  },
+  "02-number.in": {
+   "t": 12.546,
+   "sfx": "whoosh"
+  },
+  "02-number.n0": {
+   "t": 14.517,
+   "sfx": "ticks12"
+  },
+  "02-number.n0end": {
+   "t": 15.517,
+   "sfx": "stamp"
+  },
+  "03-photo.in": {
+   "t": 20.435,
+   "sfx": "whoosh"
+  },
+  "04-outro.in": {
+   "t": 31.182,
+   "sfx": "whoosh"
+  },
+  "04-outro.q": {
+   "t": 31.282,
+   "sfx": "stamp"
+  },
+  "04-outro.cta": {
+   "t": 31.282,
+   "sfx": "pop"
+  }
+ },
+ "sources": [
+  "Yahoo: https://www.yahoo.com/news/videos/andrew-mahn-tells-abc-news-141002874.html",
+  "The Boston Globe: https://www.bostonglobe.com/2026/12/23/metro/andrew-mahn-asylum-russia-new-hampshire-missing-plane/"
+ ],
+ "date": "Dec 25, 2026",
+ "region": "Russia",
+ "tension": "02-number"
+}
