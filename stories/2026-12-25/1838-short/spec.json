@@ -1,0 +1,208 @@
+{
+ "id": "1838-short",
+ "flavor": "mystery",
+ "format": "short",
+ "style": "journalism",
+ "tone": "serious",
+ "comp": "studio",
+ "voice": "ms:en-US-SerenaMultilingualNeural",
+ "date": "Dec 25, 2026",
+ "region": "United States",
+ "title": "US Winter Storm Knocks Out Power and Disrupts Holiday Travel #shorts",
+ "story": "Potent US Christmas storm knocks out power and disrupts travel",
+ "sources": [
+  "The Guardian: https://www.theguardian.com/us-news/2026/dec/25/us-winter-storm-christmas",
+  "Euronews: https://www.euronews.com/2026/12/25/major-winter-storm-disrupts-us-christmas-travel-as-hundereds-of-flights-cancelled",
+  "Yahoo: https://www.yahoo.com/news/weather-news/articles/christmas-eve-storm-knocks-power-200350625.html",
+  "BBC: https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
+  "PBS News: https://www.pbs.org/newshour/nation/storms-disrupt-christmas-travel-forcing-flight-cancellations-and-leaving-many-without-power"
+ ],
+ "image_queries": [
+  "Minneapolis St Paul International Airport winter",
+  "Maine power outage winter storm"
+ ],
+ "footage_queries": [
+  "Minneapolis airport runway snow",
+  "US winter storm snow",
+  "Maine winter storm flooding",
+  "Connecticut winter storm",
+  "New York winter storm snow",
+  "Texas severe storm damage",
+  "Georgia storm flooding",
+  "Canada winter storm snow",
+  "California winter storm rain",
+  "Oregon winter storm rain"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "A potent winter storm swept across the central and eastern US, knocking out power for hundreds of thousands.",
+   "src": "The Guardian",
+   "vis": {
+    "type": "headline",
+    "kicker": "WINTER STORM",
+    "big": "Storm Hits US | Power Outages",
+    "sub": "Central and eastern US affected",
+    "subAt": "eastern",
+    "photo": "img-0.jpg",
+    "see": "US winter storm",
+    "credit": "File photo: GOES imagery: CSU/CIRA &amp; NOAA, Public domain"
+   }
+  },
+  {
+   "id": "01-number",
+   "text": "Euronews reports more than 7,400 flights were delayed nationwide and 749 were cancelled on Thursday alone.",
+   "src": "Euronews",
+   "vis": {
+    "type": "number",
+    "title": "Flight Disruptions",
+    "items": [
+     {
+      "value": "7,400",
+      "label": "flights delayed",
+      "at": "7,400"
+     },
+     {
+      "value": "749",
+      "label": "cancellations",
+      "at": "749"
+     }
+    ],
+    "bg": "clip-3.mp4",
+    "credit": "FILE FOOTAGE: GOES imagery: CSU/CIRA &amp; NOAA, Take, Public domain"
+   }
+  },
+  {
+   "id": "02-photo",
+   "text": "BBC reports a Delta Air Lines plane slid off a taxiway at Minneapolis St Paul Airport amid blizzard conditions.",
+   "src": "BBC",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-1.mp4",
+    "caption": "Plane slides off taxiway",
+    "at": "Delta",
+    "see": "Minneapolis-St Paul International Airport",
+    "credit": "FILE FOOTAGE: NOAA, 30 J, Public domain"
+   }
+  },
+  {
+   "id": "03-headline",
+   "text": "The Guardian says severe storms with 80mph winds and tornado warnings hit east and north Texas, southern Oklahoma, Arkansas, and Louisiana.",
+   "src": "The Guardian",
+   "vis": {
+    "type": "headline",
+    "kicker": "SEVERE WEATHER",
+    "big": "80mph Winds | Tornado Warnings",
+    "sub": "Texas and neighboring states hit",
+    "subAt": "Texas",
+    "photo": "clip-2.mp4",
+    "see": "Texas severe weather",
+    "credit": "FILE FOOTAGE: NOAA, 30 J, Public domain"
+   }
+  },
+  {
+   "id": "04-photo",
+   "text": "Yahoo reports a holiday storm ravaging the East Coast brought high winds and several inches of rain, causing flooding along Maine rivers.",
+   "src": "Yahoo",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-0.mp4",
+    "caption": "Flooding along Maine rivers",
+    "at": "Maine",
+    "see": "Maine river flooding",
+    "credit": "FILE FOOTAGE: NOAA, 30 J, Public domain"
+   }
+  },
+  {
+   "id": "05-outro",
+   "text": "How can communities better prepare for severe winter storms during the holidays? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How can communities better prepare for winter storms?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: GOES imagery: CSU/CIRA &amp; NOAA, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Potent_Winter_Storm_for_Much_of_the_US_(CIRA_2026-01-26).png",
+   "title": "Potent Winter Storm for Much of the US (CIRA 2026-01-26).png",
+   "q": "US winter storm"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: DHSgov, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Minneapolis-St_Paul_International_Airport_(54946427096).jpg",
+   "title": "Minneapolis-St Paul International Airport (54946427096).jpg",
+   "q": "Minneapolis-St Paul International Airport"
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: GOES imagery: CSU/CIRA &amp; NOAA, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Moon%E2%80%99s_Shadow_Followed_by_Severe_Weather_in_Texas_(CIRA_2024-04-09).png",
+   "title": "Moon’s Shadow Followed by Severe Weather in Texas (CIRA 2024-04-09).png",
+   "q": "Texas severe weather"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: NOAA, 30 J, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:NOAA_Satellites_Monitor_Massive_Winter_Storm_(NESDIS_2026-01-30_2026_01_30_Massive_Winter_Storm_NO_TEXT).webm",
+   "title": "NOAA Satellites Monitor Massive Winter Storm (NESDIS 2026-01-30 2026 01 30 Massive Winter Storm NO TEXT).webm",
+   "q": "US winter storm",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: NOAA, 30 J, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:NOAA_Satellites_Monitor_Massive_Winter_Storm_(NESDIS_2026-01-30_2026_01_30_Massive_Winter_Storm_NO_TEXT).webm",
+   "title": "NOAA Satellites Monitor Massive Winter Storm (NESDIS 2026-01-30 2026 01 30 Massive Winter Storm NO TEXT).webm",
+   "q": "US winter storm",
+   "seg": 1
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "FILE FOOTAGE: NOAA, 30 J, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:NOAA_Satellites_Monitor_Massive_Winter_Storm_(NESDIS_2026-01-30_2026_01_30_Massive_Winter_Storm_NO_TEXT).webm",
+   "title": "NOAA Satellites Monitor Massive Winter Storm (NESDIS 2026-01-30 2026 01 30 Massive Winter Storm NO TEXT).webm",
+   "q": "US winter storm",
+   "seg": 2
+  },
+  {
+   "file": "clip-3.mp4",
+   "credit": "FILE FOOTAGE: GOES imagery: CSU/CIRA &amp; NOAA, Take, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Major_Winter_Storm_and_Blizzard_Pummel_Great_Lakes_in_Snow_(CIRA_2026-03-16_-_nolabels_portrait).webm",
+   "title": "Major Winter Storm and Blizzard Pummel Great Lakes in Snow (CIRA 2026-03-16 - nolabels portrait).webm",
+   "q": "US winter storm snow",
+   "seg": 0
+  },
+  {
+   "file": "clip-4.mp4",
+   "credit": "FILE FOOTAGE: 174th Attack Wing, 2014, Public domain (US government, DVIDS)",
+   "old": true,
+   "rel": true,
+   "page": "https://www.dvidshub.net/video/375534/new-york-air-national-guard-provides-winter-storm-support",
+   "title": "New York Air National Guard Provides Winter Storm Support",
+   "q": "New York winter storm snow",
+   "seg": 0
+  }
+ ],
+ "ms_voice": "en-US-Serena:DragonHDLatestNeural",
+ "ms_fallback": "en-US-SerenaMultilingualNeural",
+ "ms_rate": "+0%",
+ "ms_pitch": "+0Hz",
+ "ms_volume": "+0%",
+ "ms_punch": "soft"
+}
