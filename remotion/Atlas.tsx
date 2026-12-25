@@ -138,7 +138,7 @@ const Headline: React.FC<SP> = ({ sc, t, W }) => {
   </div>{v.photo && v.photo !== 'auto' && <Print file={v.photo} t={t} t0={sc.start + 0.2} box={[58, 740, W - 116, 610]} rot={-1.3} />}{v.photo && v.photo2 && <Print file={v.photo2} t={t} t0={half(sc)} box={[58, 740, W - 116, 610]} rot={1.2} />}</>);
 };
 const NumberS: React.FC<SP> = ({ sc, t, W }) => {
-  const v = sc.vis; const items = (v.items || [v]).slice(0, 3); const n = items.length; const step = n > 2 ? 360 : 460; const y0 = n > 1 ? 250 : 400;
+  const v = sc.vis; const items = (v.items || [v]).slice(0, 3); const n = items.length; const step = n > 2 ? 360 : 460; const y0 = n > 1 ? 250 : 285;
   return (<>{v.title && <Rise t={t} t0={sc.start} style={{ position: 'absolute', left: X, top: 190, fontFamily: 'JBMono', fontWeight: 700, fontSize: 36, letterSpacing: 4, color: C.gold }}>{v.title.toUpperCase()}</Rise>}
     {items.map((it: any, i: number) => { const said = at(sc, it.at, 0.3 + i * 1.2); const t0 = Math.min(said, sc.start + 0.3 + i * 0.5); const p = clamp((t - t0) / 0.55); const fs = fit(String(it.value), n > 2 ? 190 : n > 1 ? 280 : 400, W - X * 2, 0.62);
       return <div key={i}><Rise t={t} t0={t0} style={{ position: 'absolute', left: X, top: y0 + i * step }}><span style={{ ...BIG, letterSpacing: -8, fontSize: fs, display: 'inline-block', whiteSpace: 'nowrap', fontVariantNumeric: 'tabular-nums' }}>{count(it.value, p)}<Marker p={inOut(clamp((t - said) / 0.5))} seed={i * 9 + 2} h={26} /></span></Rise>

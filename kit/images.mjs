@@ -131,6 +131,19 @@ async function relevant(items, subj) {
   } catch (e) { console.log(`relevance ${model}: ${e.message}`); }
   return new Set(); // no answer -> the clip is not used (never guess relevance)
 }
+// Photos are found by name only, so a strict check reads the file name first (25 Dec: 9 of 10 known cases right, every wrong
+// picture rejected; the clip check above let the London school through on the free model). Used for the atlas look's extras.
+async function photosFit(items) {
+  const K = process.env.GEMINI_API_KEY; if (!K || !items.length) return new Set();
+  const ask = `NEWS STORY: ${spec.title}\n${String(spec.story || '').slice(0, 400)}\n\nPHOTO FILE NAMES:\n${items.map((t, i) => `${i}. ${t}`).join('\n')}\n\nYou check pictures for a TV news desk. The file name is all you know. For EACH photo write "shows": exactly what and WHERE the name says it is, reading every word (a school, hotel, street, ship, museum or company that carries a famous name is NOT the famous place), and "country" if the name implies one. Then "ok": true only if a viewer of this story would agree the picture shows this story's own people, place, organisation or equipment. ok is false if any word points to another building, institution, country, armed force, event or era, or if you are unsure. Return ONLY JSON: [{"i":0,"shows":"...","country":"...","ok":true}]`;
+  for (const model of ['gemini-3.5-flash-lite', 'gemini-3.1-flash-lite']) try {
+    const r = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent`, { method: 'POST', headers: { 'Content-Type': 'application/json', 'x-goog-api-key': K }, body: JSON.stringify({ contents: [{ role: 'user', parts: [{ text: ask }] }], generationConfig: { responseMimeType: 'application/json', temperature: 0 } }) });
+    const j = await r.json(); if (!r.ok) { console.log(`photo check ${model}: HTTP ${r.status}`); continue; }
+    const a = JSON.parse((j.candidates?.[0]?.content?.parts || []).map((p) => p.text || '').join('').replace(/^```(json)?|```$/gm, '')); a.forEach((x) => console.log(`photo ${x.ok === true ? 'ok' : 'NO'}: ${items[x.i]} = ${x.shows}`));
+    return new Set(a.filter((x) => x.ok === true).map((x) => x.i));
+  } catch (e) { console.log(`photo check ${model}: ${e.message}`); }
+  return new Set(); // no answer = no extra photo
+}
 // ONE relevance call for all clips of a video (23 Dec, free AI allowance): every planned search runs first, and all its
 // hits are judged together (60 at a time). A search not planned here is judged on its own, at most 3 times.
 const dvHits = async (q) => { const j = await (await fetch(`https://api.dvidshub.net/search?api_key=${encodeURIComponent(DVK)}&q=${encodeURIComponent(q)}&type[]=video&max_results=15&sort=date`, { headers: UA })).json();
@@ -254,7 +267,11 @@ if (!LONG) { const cur = clips.filter((x) => usable(x, false)); let j = 0;
 // ATLAS look (operator 25 Dec: "keep using more videos and images when necessary"): finds that passed the checks above but
 // were not shown yet give long scenes a second picture, and the closing question some footage. Nothing off-topic is added.
 if (!LONG && spec.comp === 'atlas') { let n = 0;
-  const spare = (first) => freshest(clips, (x) => !taken.has(x.file) && usable(x, first)) || got.find((x) => !taken.has(x.file));
+  // photos are only matched by name: a London school ("The Pentagon Building") opened a Pentagon story on 25 Dec. An
+  // extra photo must pass photosFit; no answer = no extra photo.
+  const left = got.filter((x) => !taken.has(x.file)); const okP = await photosFit(left.map((x) => x.title)); const fine = new Set(left.filter((x, i) => okP.has(i)).map((x) => x.file));
+  if (left.length) console.log(`atlas: ${fine.size} of ${left.length} spare photos on topic`);
+  const spare = (first) => freshest(clips, (x) => !taken.has(x.file) && usable(x, first)) || got.find((x) => !taken.has(x.file) && fine.has(x.file));
   for (const sc of spec.scenes) { const v = sc.vis || {}; const first = sc === spec.scenes[0];
     if (!['headline', 'photo'].includes(v.type) || !v.photo || sc.text.split(/\s+/).length < 13) continue;
     const g = spare(first); if (!g) continue; v.photo2 = g.file; v.credit2 = g.credit; taken.add(g.file); if (/\.mp4$/.test(g.file)) use(g.file); n++; }
