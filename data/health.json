@@ -1,12 +1,6 @@
 {
  "checks": [
   {
-   "at": "2026-12-20T03:16:57.817Z",
-   "ok": true,
-   "problems": [],
-   "actions": []
-  },
-  {
    "at": "2026-12-20T03:31:51.152Z",
    "ok": true,
    "problems": [],
@@ -7888,7 +7882,30 @@
     }
    ],
    "actions": []
+  },
+  {
+   "at": "2026-12-25T16:15:38.781Z",
+   "ok": false,
+   "problems": [
+    {
+     "what": "4-hourly long-form is late",
+     "detail": "last one uploaded 7.2 h ago: https://youtube.com/shorts/rUWpD8sm2pE"
+    },
+    {
+     "what": "Run 51801406891 failed",
+     "detail": "The script did not pass the format gate.",
+     "fix": "retry",
+     "log": "make\tMake the video\t2026-12-25T16:14:13.2019913Z if (long ? spoken < 1100 : spoken < 80 || spoken > 160) throw new Error(`bad length ${spoken} words`);\nmake\tMake the video\t2026-12-25T16:14:13.2020627Z Error: bad length 1094 words\nmake\tMake the video\t2026-12-25T16:14:13.2121338Z ##[error]Process completed with exit code 1."
+    },
+    {
+     "what": "Run 51791630783 failed",
+     "detail": "Azure voice failed: check AZURE_SPEECH_KEY / region, or the free monthly limit.",
+     "fix": "human",
+     "log": "make\tSave the story record (script, sources, YouTube link) + rotation state\t2026-12-25T15:48:48.2781345Z ^[[36;1mgit commit -qm \"story: $(cat .last-story 2>/dev/null || echo failed run)\"^[[0m\nmake\tSave the story record (script, sources, YouTube link) + rotation state\t2026-12-25T15:48:48.2781856Z ^[[36;1m# several runs can finish together: retry, and on a clash keep this run's records (never fails the run)^[[0m\nmake\tSave the story record (script, sources, YouTube link) + rotation state\t2026-12-25T15:48:55.6727453Z error: failed to push some refs to 'https://github.com/msyed656/news-happening-now'\nmake\tSave the story record (script, sources, YouTube link) + rotation state\t2026-12-25T15:48:55.6771985Z ##[error]Process completed with exit code 128."
+    }
+   ],
+   "actions": []
   }
  ],
- "status": "4-hourly long-form is late; Run 51791630783 failed"
+ "status": "4-hourly long-form is late; Run 51801406891 failed; Run 51791630783 failed"
 }
