@@ -1,0 +1,188 @@
+{
+ "id": "1809-short",
+ "flavor": "news",
+ "format": "short",
+ "style": "collage",
+ "tone": "light",
+ "comp": "atlas",
+ "voice": "ms:en-US-SerenaMultilingualNeural",
+ "date": "Dec 25, 2026",
+ "region": "Gloucestershire",
+ "title": "King Charles Delivers Christmas Message From Highgrove #shorts",
+ "story": "King Charles delivers Christmas message from his home for the first time",
+ "sources": [
+  "Manchester Evening News: https://www.manchestereveningnews.co.uk/news/uk-news/king-charles-issues-ai-warning-35104558",
+  "Us Weekly: https://www.usmagazine.com/celebrity-news/news/king-charles-2026-christmas-speech-preaches-forgiveness-more/",
+  "France 24: https://www.france24.com/en/europe/20261225-king-charles-iii-technology-must-not-eclipse-humanity-annual-christmas-message",
+  "Yahoo: https://www.yahoo.com/news/us/articles/king-charles-shows-moves-times-151231036.html",
+  "Geo News: https://www.geo.tv/latest/696517-king-charles-hints-at-forgiving-harry-in-emotional-christmas-message"
+ ],
+ "image_queries": [
+  "Highgrove House",
+  "King Charles III"
+ ],
+ "footage_queries": [
+  "Highgrove House Gloucestershire",
+  "King Charles III",
+  "Highgrove gardens",
+  "Sandringham estate",
+  "Buckingham Palace",
+  "Westminster Abbey",
+  "St George Chapel Windsor",
+  "Guy Hospital London",
+  "Francis Crick Institute",
+  "Christmas tree decorations"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "For the first time, King Charles recorded his Christmas broadcast from his private home, Highgrove House.",
+   "src": "Manchester Evening News",
+   "vis": {
+    "type": "headline",
+    "kicker": "HISTORIC MOVE",
+    "big": "King Charles | At Highgrove",
+    "sub": "First private home broadcast",
+    "subAt": "Highgrove",
+    "photo": "img-0.jpg",
+    "see": "Highgrove House",
+    "credit": "File photo: Harrison49, CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "01-number",
+   "text": "The 78-year-old monarch used the address to warn about the potential harms and benefits of artificial intelligence.",
+   "src": "Us Weekly",
+   "vis": {
+    "type": "number",
+    "title": "King Charles",
+    "items": [
+     {
+      "value": "78",
+      "label": "years old",
+      "at": "78-year-old"
+     }
+    ]
+   }
+  },
+  {
+   "id": "02-photo",
+   "text": "Queen Camilla missed the Sandringham church service due to a bout of flu.",
+   "src": "Yahoo",
+   "vis": {
+    "type": "photo",
+    "photo": "img-3.jpg",
+    "caption": "Queen Camilla missed church",
+    "at": "Camilla",
+    "see": "Queen Camilla",
+    "credit": "File photo: Alan Reid, CC BY-SA 2.0"
+   }
+  },
+  {
+   "id": "03-headline",
+   "text": "Prince Harry and Meghan Markle spent the holiday in California and did not attend the family gathering.",
+   "src": "France 24",
+   "vis": {
+    "type": "headline",
+    "kicker": "HOLIDAY PLANS",
+    "big": "Harry And Meghan | In California",
+    "sub": "Did not attend Christmas",
+    "subAt": "California",
+    "photo": "img-1.jpg",
+    "see": "Prince Harry Duke of Sussex",
+    "credit": "File photo: File:Prince Harry arrives at the UK-Africa Investment Summit, CC BY 2.0"
+   }
+  },
+  {
+   "id": "04-photo",
+   "text": "The broadcast also featured glimpses of Highgrove gardens, including a chicken coop named Cluckingham Palace.",
+   "src": "Yahoo",
+   "vis": {
+    "type": "photo",
+    "photo": "img-2.jpg",
+    "caption": "Highgrove gardens and chicken coop",
+    "at": "gardens",
+    "see": "Highgrove House",
+    "credit": "File photo: Harrison49, CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "05-outro",
+   "text": "How should monarchs balance tradition and new technology? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How should monarchs balance tradition and new technology?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Harrison49, CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Highgrove_House,_Eastcote.jpg",
+   "title": "Highgrove House, Eastcote.jpg",
+   "q": "Highgrove House"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: File:Prince Harry arrives at the UK-Africa Investment Summit, CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Prince_Harry,_Duke_of_Sussex_2020_cropped_01.jpg",
+   "title": "Prince Harry, Duke of Sussex 2020 cropped 01.jpg",
+   "q": "Prince Harry Duke of Sussex"
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: Harrison49, CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Highgrove_House,_Eastcote_-_October_2011.jpg",
+   "title": "Highgrove House, Eastcote - October 2011.jpg",
+   "q": "Highgrove House"
+  },
+  {
+   "file": "img-3.jpg",
+   "credit": "File photo: Alan Reid, CC BY-SA 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Highgrove_House_-_geograph.org.uk_-_6933236.jpg",
+   "title": "Highgrove House - geograph.org.uk - 6933236.jpg",
+   "q": "Highgrove House"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: Trump White House Archived, 2020, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:2020_Christmas_Decorations_at_the_White_House.webm",
+   "title": "2020 Christmas Decorations at the White House.webm",
+   "q": "Christmas tree decorations",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: Trump White House Archived, 2020, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:2020_Christmas_Decorations_at_the_White_House.webm",
+   "title": "2020 Christmas Decorations at the White House.webm",
+   "q": "Christmas tree decorations",
+   "seg": 1
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "FILE FOOTAGE: Trump White House Archived, 2020, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:2020_Christmas_Decorations_at_the_White_House.webm",
+   "title": "2020 Christmas Decorations at the White House.webm",
+   "q": "Christmas tree decorations",
+   "seg": 2
+  }
+ ],
+ "ms_voice": "en-US-Serena:DragonHDLatestNeural",
+ "ms_fallback": "en-US-SerenaMultilingualNeural",
+ "ms_rate": "+0%",
+ "ms_pitch": "+0Hz",
+ "ms_volume": "+0%",
+ "ms_punch": "soft"
+}
