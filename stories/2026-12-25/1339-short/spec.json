@@ -1,0 +1,171 @@
+{
+ "id": "1339-short",
+ "flavor": "news",
+ "format": "short",
+ "style": "editorial",
+ "tone": "tragedy",
+ "comp": "studio",
+ "voice": "ms:en-US-SerenaMultilingualNeural",
+ "date": "Dec 25, 2026",
+ "region": "Ukraine",
+ "title": "Russia and Ukraine Christmas Ceasefire Begins After Deadly Airstrikes #shorts",
+ "story": "Russia launches blitz on Ukraine before ceasefire, insists it is winning",
+ "sources": [
+  "PBS News: https://www.pbs.org/newshour/show/russia-bombards-ukraine-ahead-of-christmas-ceasefire",
+  "The Guardian: https://www.theguardian.com/world/2026/dec/24/zelenskyy-calls-for-two-week-christmas-ceasfire-between-ukraine-and-russia",
+  "The Independent: https://www.independent.co.uk/news/world/europe/ukraine-russia-war-live-christmas-truce-strikes-violation-trump-putin-zelensky-b3108333.html",
+  "Fox News: https://www.foxnews.com/world/trump-says-russia-ukraine-christmas-ceasefire-in-effect-now-calls-step-forward-toward-peace",
+  "ABC News: https://abcnews.com/International/ukraine-russia-allege-christmas-ceasefire-violations-truce-begins/story?id=139166162"
+ ],
+ "image_queries": [
+  "Kyiv damage",
+  "Volodymyr Zelenskyy"
+ ],
+ "footage_queries": [
+  "Kyiv air raid",
+  "Zaporizhzhia frontline",
+  "Kherson shelling",
+  "Ukrainian Red Cross office",
+  "Volodymyr Zelenskyy",
+  "Vladimir Putin",
+  "Finnish airspace missile",
+  "White House",
+  "US Capitol",
+  "United Nations flag"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "ABC News reported that at least 23 people were killed and 112 injured in long-range attacks leading up to the truce.",
+   "src": "ABC News",
+   "vis": {
+    "type": "headline",
+    "kicker": "DEADLY STRIKES",
+    "big": "23 Killed In Blitz | Before Truce",
+    "sub": "ABC News reports casualties",
+    "subAt": "killed",
+    "photo": "img-0.jpg",
+    "see": "Kyiv damage",
+    "credit": "File photo: Kisnaak, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "01-photo",
+   "text": "A 48-hour Christmas ceasefire is now in effect after being brokered by the US.",
+   "src": "Fox News",
+   "vis": {
+    "type": "photo",
+    "photo": "img-1.jpg",
+    "caption": "Christmas truce in effect",
+    "at": "effect",
+    "see": "White House",
+    "credit": "File photo: Dmitry Ivanov., CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "02-number",
+   "text": "The Russian defense ministry claimed to record 346 violations during the pause.",
+   "src": "The Guardian",
+   "vis": {
+    "type": "number",
+    "title": "Reported Violations",
+    "items": [
+     {
+      "value": "346",
+      "label": "Russian defense ministry count",
+      "at": "346"
+     }
+    ]
+   }
+  },
+  {
+   "id": "03-photo",
+   "text": "President Zelenskyy proposed extending the series of holiday pauses to a full two weeks.",
+   "src": "The Guardian",
+   "vis": {
+    "type": "photo",
+    "photo": "img-2.jpg",
+    "caption": "Zelenskyy proposes two-week truce",
+    "see": "Volodymyr Zelenskyy",
+    "credit": "File photo: Xuthoria, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "04-quote",
+   "text": "President Putin stated the Kremlin had received no requests to prolong the ceasefire.",
+   "src": "The Independent",
+   "vis": {
+    "type": "quote",
+    "quote": "No other requests have been received.",
+    "who": "Vladimir Putin, Russian President",
+    "at": "stated"
+   }
+  },
+  {
+   "id": "05-photo",
+   "text": "The Independent reported that Finland shot down a mysterious object identified as highly likely a Russian cruise missile over its eastern airspace.",
+   "src": "The Independent",
+   "vis": {
+    "type": "photo",
+    "photo": "img-3.jpg",
+    "caption": "Mysterious object shot down in Finland",
+    "at": "Finland",
+    "see": "Finnish flag",
+    "credit": "File photo: Kisnaak, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "06-outro",
+   "vis": {
+    "type": "outro",
+    "q": "How can temporary holiday truces lead to permanent peace?",
+    "cta": "Follow for news every hour"
+   },
+   "text": "How can temporary holiday truces lead to permanent peace? Tell us in the comments. Follow for news every hour."
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Kisnaak, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:A_damaged_building_in_Kyiv_after_the_invasion_of_Russian_troops_p1.jpg",
+   "title": "A damaged building in Kyiv after the invasion of Russian troops p1.jpg",
+   "q": "Kyiv damage"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: Dmitry Ivanov., CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Russian_White_House_and_Comecon_building.jpg",
+   "title": "Russian White House and Comecon building.jpg",
+   "q": "White House"
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: Xuthoria, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:NYCW_2026_-_Volodymyr_Zelenskyy_02.jpg",
+   "title": "NYCW 2026 - Volodymyr Zelenskyy 02.jpg",
+   "q": "Volodymyr Zelenskyy"
+  },
+  {
+   "file": "img-3.jpg",
+   "credit": "File photo: Kisnaak, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:A_damaged_building_in_Kyiv_after_the_invasion_of_Russian_troops_p2.jpg",
+   "title": "A damaged building in Kyiv after the invasion of Russian troops p2.jpg",
+   "q": "Kyiv damage"
+  },
+  {
+   "file": "img-4.jpg",
+   "credit": "File photo: Xuthoria, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:NYCW_2026_-_Volodymyr_Zelenskyy_15.jpg",
+   "title": "NYCW 2026 - Volodymyr Zelenskyy 15.jpg",
+   "q": "Volodymyr Zelenskyy"
+  }
+ ],
+ "clips": [],
+ "ms_voice": "en-US-Serena:DragonHDLatestNeural",
+ "ms_fallback": "en-US-SerenaMultilingualNeural",
+ "ms_rate": "+0%",
+ "ms_pitch": "+0Hz",
+ "ms_volume": "+0%",
+ "ms_punch": "soft"
+}

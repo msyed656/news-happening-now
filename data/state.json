@@ -1,13 +1,6 @@
 {
  "covered": [
   {
-   "title": "Cuba’s leader warns of ‘hell on earth’ if attacked as tensions with US rise",
-   "topic": "",
-   "kind": "short",
-   "flavor": "mystery",
-   "at": "2026-12-20T02:15:15.868Z"
-  },
-  {
    "title": "Vance fights through jeers and boos to give populist speech at Turning Point convention",
    "topic": "turning point convention",
    "kind": "long",
@@ -1399,22 +1392,19 @@
    "kind": "short",
    "flavor": "care",
    "at": "2026-12-25T13:19:29.259Z"
+  },
+  {
+   "title": "Russia launches blitz on Ukraine before ceasefire, insists it is winning",
+   "topic": "",
+   "kind": "short",
+   "flavor": "news",
+   "at": "2026-12-25T13:52:14.092Z"
   }
  ],
- "styleIdx": 0,
- "lastStyle": "journalism",
- "voice": "brian",
+ "styleIdx": 2,
+ "lastStyle": "editorial",
+ "voice": "serena",
  "log": [
-  {
-   "at": "2026-12-17T01:13:20.677Z",
-   "kind": "short",
-   "flavor": "care",
-   "dir": "stories/2026-12-17/0107-short",
-   "style": "journalism",
-   "voice": "brian",
-   "youtube": null,
-   "upload_error": "' + (tok.error || 'no token'));\n                             ^\n\nError: YouTube auth failed: invalid_grant\n    at file:///home/runner/work/news-happening-now/news-happening-now/tools/upload.mjs:14:30\n    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)\n\nNode.js v24.22.3\n"
-  },
   {
    "at": "2026-12-17T02:00:40.496Z",
    "kind": "long",
@@ -4421,6 +4411,17 @@
    "comp": "atlas",
    "voice": "brian",
    "youtube": "https://youtube.com/shorts/Ew-4gjFpkrM",
+   "upload_error": null
+  },
+  {
+   "at": "2026-12-25T13:52:14.092Z",
+   "kind": "short",
+   "flavor": "news",
+   "dir": "stories/2026-12-25/1339-short",
+   "style": "editorial",
+   "comp": "studio",
+   "voice": "serena",
+   "youtube": "https://youtube.com/shorts/iMKvIyDZ8cw",
    "upload_error": null
   }
  ]
