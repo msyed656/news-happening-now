@@ -1,12 +1,6 @@
 {
  "checks": [
   {
-   "at": "2026-12-19T17:46:29.284Z",
-   "ok": true,
-   "problems": [],
-   "actions": []
-  },
-  {
    "at": "2026-12-19T18:15:02.376Z",
    "ok": false,
    "problems": [
@@ -7656,7 +7650,24 @@
     }
    ],
    "actions": []
+  },
+  {
+   "at": "2026-12-25T06:29:04.607Z",
+   "ok": false,
+   "problems": [
+    {
+     "what": "4-hourly long-form is late",
+     "detail": "last one uploaded 10.3 h ago: https://youtube.com/shorts/PFJnAOt0CMM"
+    },
+    {
+     "what": "Run 51721275222 failed",
+     "detail": "Azure voice failed: check AZURE_SPEECH_KEY / region, or the free monthly limit.",
+     "fix": "human",
+     "log": "make\tMake the video\t2026-12-25T05:24:27.7984713Z   -3.7  Partial dam failure sparks Christmas Eve evacuations in Georgia as life-threatening flooding looms (FOX Weather, WSAV-TV, WALB, Coastal Courier)\nmake\tMake the video\t2026-12-25T05:24:32.2066724Z research \"Partial dam failure sparks Christmas Eve evacuations in Georgia as life-threatening flooding looms\": 0 independent articles ()\nmake\tMake the video\t2026-12-25T05:30:48.0483074Z if (!out) throw new Error('script failed the format gate');\nmake\tMake the video\t2026-12-25T05:30:48.0484048Z Error: script failed the format gate\nmake\tMake the video\t2026-12-25T05:30:48.0599110Z ##[error]Process completed with exit code 1."
+    }
+   ],
+   "actions": []
   }
  ],
- "status": "4-hourly long-form is late; Run 51721275222 failed; Run 51714418975 failed"
+ "status": "4-hourly long-form is late; Run 51721275222 failed"
 }
