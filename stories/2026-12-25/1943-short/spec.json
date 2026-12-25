@@ -1,0 +1,316 @@
+{
+ "id": "1943-short",
+ "flavor": "news",
+ "format": "short",
+ "style": "journalism",
+ "tone": "tragedy",
+ "comp": "studio",
+ "voice": "ms:en-US-SerenaMultilingualNeural",
+ "date": "Dec 25, 2026",
+ "region": "Palm Beach",
+ "title": "Trump Claims Crime Hits Record Low In Christmas Message #shorts",
+ "story": "Trump says ‘America is Great Again’ while calling out blue state crime in Christmas post",
+ "sources": [
+  "The Independent: https://www.independent.co.uk/news/world/americas/us-politics/trump-christmas-truth-social-post-b3108450.html",
+  "The Hill: https://thehill.com/homenews/administration/6302343-trump-shares-christmas-message/"
+ ],
+ "image_queries": [
+  "Mar-a-Lago estate",
+  "Donald Trump"
+ ],
+ "footage_queries": [
+  "Mar-a-Lago Palm Beach",
+  "Donald Trump Truth Social",
+  "Washington DC police",
+  "US Capitol building",
+  "New York City street",
+  "Chicago city skyline",
+  "Los Angeles downtown",
+  "White House exterior",
+  "US Capitol dome",
+  "Palm Beach Florida"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "President Donald Trump posted a Christmas Day message on Truth Social discussing crime and the economy.",
+   "src": "The Independent; The Hill",
+   "vis": {
+    "type": "headline",
+    "kicker": "TRUMP CHRISTMAS",
+    "big": "Truth Social | Holiday Message",
+    "sub": "Trump posts about crime",
+    "subAt": "message",
+    "photo": "clip-0.mp4",
+    "see": "Donald Trump",
+    "credit": "Footage: The White House, 2026, Public domain"
+   }
+  },
+  {
+   "id": "01-number",
+   "text": "Trump wrote that murder is at its lowest level since 1900, which is 126 years.",
+   "src": "The Independent; The Hill",
+   "vis": {
+    "type": "number",
+    "title": "Murder Claim",
+    "items": [
+     {
+      "value": "1900",
+      "label": "Lowest level since",
+      "at": "1900"
+     },
+     {
+      "value": "126",
+      "label": "Years claimed",
+      "at": "years"
+     }
+    ],
+    "bg": "clip-4.mp4",
+    "credit": "Footage: Joint Task Force DC, 2026, Public domain (US government, DVIDS)"
+   }
+  },
+  {
+   "id": "02-headline",
+   "text": "Trump claimed crime in Washington, D.C., dropped by 90 percent.",
+   "src": "The Independent; The Hill",
+   "vis": {
+    "type": "headline",
+    "kicker": "WASHINGTON CRIME",
+    "big": "90 Percent | Claimed Drop",
+    "sub": "Trump claims crime fell in DC",
+    "subAt": "percent",
+    "photo": "clip-3.mp4",
+    "see": "Washington DC",
+    "credit": "FILE FOOTAGE: G. Edward Johnson, 2026, CC BY 4.0"
+   }
+  },
+  {
+   "id": "03-number",
+   "text": "The Metropolitan Police Department reports total crimes in D.C. reduced by 9 percent.",
+   "src": "The Hill",
+   "vis": {
+    "type": "number",
+    "title": "Police Data",
+    "items": [
+     {
+      "value": "9",
+      "label": "Percent reduction",
+      "at": "9"
+     }
+    ],
+    "bg": "clip-5.mp4",
+    "credit": "FILE FOOTAGE: the Dronalist, 2021, CC BY 3.0"
+   }
+  },
+  {
+   "id": "04-photo",
+   "text": "Trump is currently spending 23 days over the holidays at his Mar-a-Lago estate.",
+   "src": "The Independent",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-2.mp4",
+    "caption": "Mar-a-Lago Estate",
+    "at": "estate",
+    "see": "Mar-a-Lago",
+    "credit": "Footage: The White House, 2026, Public domain"
+   },
+   "say": "Trump is currently spending 23 days over the holidays at his Mah-ruh-lah-go estate."
+  },
+  {
+   "text": "The Hill reported that national violent crime rates decreased from last year by just over 6 percent and by 14 percent from 2024.",
+   "src": "The Hill",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-1.mp4",
+    "caption": "Crime Rate Data",
+    "see": "Crime statistics graph",
+    "credit": "Footage: The White House, 2026, Public domain"
+   },
+   "id": "05-photo"
+  },
+  {
+   "id": "06-outro",
+   "text": "How do differing crime data sources impact public safety debates? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How do differing crime data sources impact debates?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Kevin McCarthy, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Kevin_McCarthy_visits_Mar-a-Lago_(January_3,_2020)_04.jpg",
+   "title": "Kevin McCarthy visits Mar-a-Lago (January 3, 2020) 04.jpg",
+   "q": "Mar-a-Lago"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: tommietheturtle from Palm Beach, United States, CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Mar-a-Lago_estate_gate_in_Palm_Beach,_Forida_(14606506904).jpg",
+   "title": "Mar-a-Lago estate gate in Palm Beach, Forida (14606506904).jpg",
+   "q": "Mar-a-Lago estate"
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: Fulton County Sheriff's Office, State of Georgia, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Donald_Trump_mugshot.jpg",
+   "title": "Donald Trump mugshot.jpg",
+   "q": "Donald Trump"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "Footage: The White House, 2026, Public domain",
+   "old": false,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:President_Trump_Gaggles_with_Press_Upon_Arrival_at_Palm_Beach,_FL,_Nov._6,_2026.webm",
+   "title": "President Trump Gaggles with Press Upon Arrival at Palm Beach, FL, Nov. 6, 2026.webm",
+   "q": "Donald Trump",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "Footage: The White House, 2026, Public domain",
+   "old": false,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:President_Trump_Gaggles_with_Press_Upon_Arrival_at_Palm_Beach,_FL,_Nov._6,_2026.webm",
+   "title": "President Trump Gaggles with Press Upon Arrival at Palm Beach, FL, Nov. 6, 2026.webm",
+   "q": "Donald Trump",
+   "seg": 1
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "Footage: The White House, 2026, Public domain",
+   "old": false,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:President_Trump_Gaggles_with_Press_Upon_Arrival_at_Palm_Beach,_FL,_Nov._6,_2026.webm",
+   "title": "President Trump Gaggles with Press Upon Arrival at Palm Beach, FL, Nov. 6, 2026.webm",
+   "q": "Donald Trump",
+   "seg": 2
+  },
+  {
+   "file": "clip-3.mp4",
+   "credit": "FILE FOOTAGE: G. Edward Johnson, 2026, CC BY 4.0",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:DC_Streetcar_3rd_and_H_Streets_NE_Washington_DC_2026-03-18_13-16-37_1.webm",
+   "title": "DC Streetcar 3rd and H Streets NE Washington DC 2026-03-18 13-16-37 1.webm",
+   "q": "Washington DC",
+   "seg": 0
+  },
+  {
+   "file": "clip-4.mp4",
+   "credit": "Footage: Joint Task Force DC, 2026, Public domain (US government, DVIDS)",
+   "old": false,
+   "rel": true,
+   "page": "https://www.dvidshub.net/video/1033941/jtf-dc-guardsmen-conduct-presence-patrol",
+   "title": "JTF-DC Guardsmen conduct presence patrol",
+   "q": "Washington DC police",
+   "seg": 0
+  },
+  {
+   "file": "clip-5.mp4",
+   "credit": "FILE FOOTAGE: the Dronalist, 2021, CC BY 3.0",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Aerial_views_of_Lower_Manhattan_and_Tribeca_in_autumn_at_sunrise_including_56_Leonard,_AT%26T_building,_32_6th_Avenue_and_60_Hudson_Street,_New_York_City,_USA.webm",
+   "title": "Aerial views of Lower Manhattan and Tribeca in autumn at sunrise including 56 Leonard, AT&T building, 32 6th Avenue and 60 Hudson Street, New York City, USA.webm",
+   "q": "New York City street",
+   "seg": 0
+  },
+  {
+   "file": "clip-6.mp4",
+   "credit": "FILE FOOTAGE: the Dronalist, 2021, CC BY 3.0",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Aerial_views_of_Lower_Manhattan_and_Tribeca_in_autumn_at_sunrise_including_56_Leonard,_AT%26T_building,_32_6th_Avenue_and_60_Hudson_Street,_New_York_City,_USA.webm",
+   "title": "Aerial views of Lower Manhattan and Tribeca in autumn at sunrise including 56 Leonard, AT&T building, 32 6th Avenue and 60 Hudson Street, New York City, USA.webm",
+   "q": "New York City street",
+   "seg": 1
+  },
+  {
+   "file": "clip-7.mp4",
+   "credit": "FILE FOOTAGE: the Dronalist, 2021, CC BY 3.0",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Aerial_views_of_Lower_Manhattan_and_Tribeca_in_autumn_at_sunrise_including_56_Leonard,_AT%26T_building,_32_6th_Avenue_and_60_Hudson_Street,_New_York_City,_USA.webm",
+   "title": "Aerial views of Lower Manhattan and Tribeca in autumn at sunrise including 56 Leonard, AT&T building, 32 6th Avenue and 60 Hudson Street, New York City, USA.webm",
+   "q": "New York City street",
+   "seg": 2
+  },
+  {
+   "file": "clip-8.mp4",
+   "credit": "FILE FOOTAGE: the Dronalist, 2022, CC BY 3.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Aerial_views_of_Downtown_Los_Angeles_California_USA_at_sunrise.webm",
+   "title": "Aerial views of Downtown Los Angeles California USA at sunrise.webm",
+   "q": "Los Angeles downtown",
+   "seg": 0
+  },
+  {
+   "file": "clip-9.mp4",
+   "credit": "FILE FOOTAGE: the Dronalist, 2022, CC BY 3.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Aerial_views_of_Downtown_Los_Angeles_California_USA_at_sunrise.webm",
+   "title": "Aerial views of Downtown Los Angeles California USA at sunrise.webm",
+   "q": "Los Angeles downtown",
+   "seg": 1
+  },
+  {
+   "file": "clip-10.mp4",
+   "credit": "FILE FOOTAGE: the Dronalist, 2022, CC BY 3.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Aerial_views_of_Downtown_Los_Angeles_California_USA_at_sunrise.webm",
+   "title": "Aerial views of Downtown Los Angeles California USA at sunrise.webm",
+   "q": "Los Angeles downtown",
+   "seg": 2
+  },
+  {
+   "file": "clip-11.mp4",
+   "credit": "FILE FOOTAGE: U.S. Capitol, 2015, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:New_U.S._Capitol_Dome_Cupola_Windows.webm",
+   "title": "New U.S. Capitol Dome Cupola Windows.webm",
+   "q": "US Capitol dome",
+   "seg": 0
+  },
+  {
+   "file": "clip-12.mp4",
+   "credit": "FILE FOOTAGE: U.S. Capitol, 2015, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:New_U.S._Capitol_Dome_Cupola_Windows.webm",
+   "title": "New U.S. Capitol Dome Cupola Windows.webm",
+   "q": "US Capitol dome",
+   "seg": 1
+  },
+  {
+   "file": "clip-13.mp4",
+   "credit": "FILE FOOTAGE: U.S. Capitol, 2015, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:New_U.S._Capitol_Dome_Cupola_Windows.webm",
+   "title": "New U.S. Capitol Dome Cupola Windows.webm",
+   "q": "US Capitol dome",
+   "seg": 2
+  }
+ ],
+ "ipa": {
+  "Mah-ruh-lah-go": "mɑːɹəˈlɑːɡoʊ"
+ },
+ "ms_voice": "en-US-Serena:DragonHDLatestNeural",
+ "ms_fallback": "en-US-SerenaMultilingualNeural",
+ "ms_rate": "+0%",
+ "ms_pitch": "+0Hz",
+ "ms_volume": "+0%",
+ "ms_punch": "soft"
+}
