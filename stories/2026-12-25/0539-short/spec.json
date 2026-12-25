@@ -1,0 +1,149 @@
+{
+ "id": "0539-short",
+ "flavor": "care",
+ "format": "short",
+ "style": "poster",
+ "tone": "serious",
+ "comp": "studio",
+ "voice": "ms:en-US-BrianNeural",
+ "date": "Dec 25, 2026",
+ "region": "Ladera Ranch",
+ "title": "California Health Officials Confirm Childhood Cancer Cluster #shorts",
+ "story": "Health Officials Confirm Childhood Cancer Cluster in California Suburb",
+ "sources": [
+  "Gizmodo: https://gizmodo.com/too-many-kids-in-this-california-suburb-have-gotten-a-rare-bone-cancer-no-one-knows-why-2000856364",
+  "JKN News: https://news.jkn.co.kr/editions/english/post/1192011"
+ ],
+ "image_queries": [
+  "Ladera Ranch California",
+  "California Department of Public Health logo"
+ ],
+ "footage_queries": [
+  "Ladera Ranch landscape",
+  "Orange County California",
+  "California suburban neighborhood",
+  "hospital building",
+  "medical laboratory",
+  "science research center",
+  "doctor consultation",
+  "California medical facility",
+  "Southern California neighborhood",
+  "community health center"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "Health officials in California just confirmed a rare cancer cluster in the community of Ladera Ranch.",
+   "src": "Gizmodo, JKN News",
+   "vis": {
+    "type": "headline",
+    "kicker": "CANCER CLUSTER",
+    "big": "Ladera Ranch | Cancer Cluster",
+    "sub": "Confirmed by state health officials",
+    "subAt": "confirmed",
+    "photo": "img-0.jpg",
+    "see": "Ladera Ranch",
+    "credit": "File photo: Don Ramey Logan, CC BY-SA 3.0"
+   },
+   "say": "Health officials in California just confirmed a rare cancer cluster in the community of Luh-dair-uh Ranch."
+  },
+  {
+   "id": "01-number",
+   "text": "Between 2010 and 2023, five children and teens were diagnosed with Ewing sarcoma in the area.",
+   "src": "Gizmodo, JKN News",
+   "vis": {
+    "type": "number",
+    "title": "Confirmed Cases",
+    "items": [
+     {
+      "value": "5",
+      "label": "Ewing sarcoma cases",
+      "at": "five"
+     }
+    ],
+    "bg": "clip-0.mp4",
+    "credit": "FILE FOOTAGE: Defense Department Support to FEMA COVID-19, 2021, Public domain (US government, DVIDS)"
+   }
+  },
+  {
+   "id": "02-number",
+   "text": "The CDPH expected fewer than one case, making this rate approximately 7.5 times higher than expected.",
+   "src": "Gizmodo, JKN News",
+   "vis": {
+    "type": "number",
+    "title": "Expected vs Observed",
+    "items": [
+     {
+      "value": "7.5",
+      "label": "times higher rate",
+      "at": "7.5"
+     }
+    ]
+   }
+  },
+  {
+   "id": "03-quote",
+   "text": "The CDPH says the cases meet the official CDC definition of a cancer cluster.",
+   "src": "JKN News",
+   "vis": {
+    "type": "quote",
+    "quote": "The cases meet the Centers for Disease Control and Prevention (CDC) definition of a cancer cluster.",
+    "who": "California Department of Public Health",
+    "at": "cluster"
+   }
+  },
+  {
+   "id": "04-photo",
+   "text": "The cause of this cluster is not yet confirmed, as no specific environmental hazards have been identified.",
+   "src": "JKN News",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-0.mp4",
+    "caption": "Ongoing health investigation",
+    "at": "confirmed",
+    "see": "California Department of Public Health",
+    "credit": "FILE FOOTAGE: Defense Department Support to FEMA COVID-19, 2021, Public domain (US government, DVIDS)"
+   }
+  },
+  {
+   "id": "05-outro",
+   "text": "What steps should researchers prioritize to determine the cause of this cluster? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "What should researchers prioritize to find the cause?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Don Ramey Logan, CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Ladera_Ranch_California_photo_Don_Ramey_Logan.jpg",
+   "title": "Ladera Ranch California photo Don Ramey Logan.jpg",
+   "q": "Ladera Ranch"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: Defense Department Support to FEMA COVID-19, 2021, Public domain (US government, DVIDS)",
+   "old": true,
+   "rel": true,
+   "page": "https://www.dvidshub.net/video/782619/dod-medical-personnel-complete-orientation-california-hospital",
+   "title": "DOD medical personnel complete orientation at California hospital",
+   "q": "California Department of Public Health",
+   "seg": 0
+  }
+ ],
+ "ipa": {
+  "Luh-dair-uh": "ləˈdɛəɹə"
+ },
+ "ms_voice": "en-US-Brian:DragonHDLatestNeural",
+ "ms_fallback": "en-US-BrianNeural",
+ "ms_rate": "+0%",
+ "ms_pitch": "+0Hz",
+ "ms_volume": "+0%",
+ "ms_punch": "soft"
+}
