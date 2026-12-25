@@ -1,0 +1,204 @@
+{
+ "id": "0109-short",
+ "flavor": "care",
+ "format": "short",
+ "style": "journalism",
+ "tone": "tragedy",
+ "comp": "studio",
+ "voice": "ms:en-US-BrianNeural",
+ "date": "Dec 25, 2026",
+ "region": "New York",
+ "title": "Brooklyn Subway Assault Death Ruled Homicide #shorts",
+ "story": "Brooklyn man's subway assault death ruled another subway homicide amid train safety fears",
+ "sources": [
+  "Gothamist: https://gothamist.com/news/brooklyn-mans-subway-assault-death-ruled-another-subway-homicide-amid-train-safety-fears",
+  "ABC7 New York: https://abc7ny.com/post/brooklyn-subway-punch-victims-death-ruled-homicide/20192938/",
+  "El-Balad: https://el-balad.com/17079004",
+  "Hoodline: https://hoodline.com/2026/12/brooklyn-subway-punch-victim-s-death-ruled-homicide-no-arrests-made/"
+ ],
+ "image_queries": [
+  "Grant Avenue subway station",
+  "West Fourth Street subway station"
+ ],
+ "footage_queries": [
+  "New York City subway station",
+  "New York subway train",
+  "Grant Avenue subway station",
+  "West Fourth Street subway station",
+  "New York police department",
+  "Manhattan subway platform",
+  "New York transit police",
+  "Brooklyn subway tracks",
+  "New York subway entrance",
+  "New York City street"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "A Brooklyn man's subway assault death is now officially ruled a homicide.",
+   "src": "Gothamist",
+   "vis": {
+    "type": "headline",
+    "kicker": "SUBWAY TRAGEDY",
+    "big": "DEATH RULED | A HOMICIDE",
+    "sub": "Medical examiner ruling confirmed",
+    "subAt": "ruled",
+    "photo": "img-0.jpg",
+    "see": "New York City subway station",
+    "credit": "File photo: NevinThompson, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "01-photo",
+   "text": "ABC7 New York reports that 53-year-old Arnulfo Felipe Suchite was punched in the head during a dispute at the Grant Avenue station on November 24.",
+   "src": "ABC7 New York",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-0.mp4",
+    "see": "Grant Avenue subway station",
+    "caption": "Grant Avenue station",
+    "at": "dispute",
+    "credit": "FILE FOOTAGE: Subhashish Panigrahi, 2016, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "02-headline",
+   "text": "Officials say he later collapsed on a Manhattan subway platform at the West Fourth Street station and died the following day.",
+   "src": "Hoodline",
+   "vis": {
+    "type": "headline",
+    "kicker": "TRANSIT INCIDENT",
+    "big": "COLLAPSED ON | PLATFORM",
+    "sub": "West Fourth Street station",
+    "subAt": "platform",
+    "photo": "clip-1.mp4",
+    "see": "West Fourth Street subway station",
+    "credit": "FILE FOOTAGE: Subhashish Panigrahi, 2016, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "03-quote",
+   "text": "Police say there is nothing at this time to suggest this was an unprovoked attack.",
+   "src": "El-Balad",
+   "vis": {
+    "type": "quote",
+    "quote": "There’s nothing at this time to suggest this was an unprovoked attack.",
+    "who": "Brad Weekes, NYPD spokesperson",
+    "at": "time",
+    "bg": "clip-3.mp4",
+    "credit": "FILE FOOTAGE: the Dronalist, 2022, CC BY 3.0"
+   }
+  },
+  {
+   "id": "04-number",
+   "text": "This marks the 11th subway homicide recorded in the transit system this year.",
+   "src": "Gothamist",
+   "vis": {
+    "type": "number",
+    "title": "Subway Homicides 2026",
+    "items": [
+     {
+      "value": "11",
+      "label": "Transit homicides",
+      "at": "11th"
+     }
+    ],
+    "bg": "clip-4.mp4",
+    "credit": "FILE FOOTAGE: the Dronalist, 2022, CC BY 3.0"
+   }
+  },
+  {
+   "id": "05-photo",
+   "text": "Police are searching for a person of interest, though no suspect has been publicly named.",
+   "src": "Gothamist",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-2.mp4",
+    "see": "New York police department",
+    "caption": "Active police search",
+    "at": "searching",
+    "credit": "FILE FOOTAGE: the Dronalist, 2022, CC BY 3.0"
+   }
+  },
+  {
+   "id": "06-outro",
+   "text": "How can transit safety be improved? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How can transit safety be improved?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: NevinThompson, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:New_York_City_Subway_car_at_Penn_Station,_New_York_City,_October_2024.jpg",
+   "title": "New York City Subway car at Penn Station, New York City, October 2024.jpg",
+   "q": "New York City subway station"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: Subhashish Panigrahi, 2016, CC BY-SA 4.0",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:A_beatboxer_making_beats_at_West_Fourth_Street_%E2%80%93_Washington_Square_Subway_station,_New_York_City.webm",
+   "title": "A beatboxer making beats at West Fourth Street – Washington Square Subway station, New York City.webm",
+   "q": "New York City subway station",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: Subhashish Panigrahi, 2016, CC BY-SA 4.0",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:A_beatboxer_making_beats_at_West_Fourth_Street_%E2%80%93_Washington_Square_Subway_station,_New_York_City.webm",
+   "title": "A beatboxer making beats at West Fourth Street – Washington Square Subway station, New York City.webm",
+   "q": "New York City subway station",
+   "seg": 1
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "FILE FOOTAGE: the Dronalist, 2022, CC BY 3.0",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_MTA_Subway_Trains_on_Williamsburg_Bridge,_The_East_River,_Downtown_Manhattan,_Williamsburg_Brooklyn,_420_Kent,_Brooklyn_Shipyard,_Williamsburg_Bank,_New_York_City,_USA.webm",
+   "title": "Aerial view of MTA Subway Trains on Williamsburg Bridge, The East River, Downtown Manhattan, Williamsburg Brooklyn, 420 Kent, Brooklyn Shipyard, Williamsburg Bank, New York City, USA.webm",
+   "q": "New York subway train",
+   "seg": 0
+  },
+  {
+   "file": "clip-3.mp4",
+   "credit": "FILE FOOTAGE: the Dronalist, 2022, CC BY 3.0",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_MTA_Subway_Trains_on_Williamsburg_Bridge,_The_East_River,_Downtown_Manhattan,_Williamsburg_Brooklyn,_420_Kent,_Brooklyn_Shipyard,_Williamsburg_Bank,_New_York_City,_USA.webm",
+   "title": "Aerial view of MTA Subway Trains on Williamsburg Bridge, The East River, Downtown Manhattan, Williamsburg Brooklyn, 420 Kent, Brooklyn Shipyard, Williamsburg Bank, New York City, USA.webm",
+   "q": "New York subway train",
+   "seg": 1
+  },
+  {
+   "file": "clip-4.mp4",
+   "credit": "FILE FOOTAGE: the Dronalist, 2022, CC BY 3.0",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_MTA_Subway_Trains_on_Williamsburg_Bridge,_The_East_River,_Downtown_Manhattan,_Williamsburg_Brooklyn,_420_Kent,_Brooklyn_Shipyard,_Williamsburg_Bank,_New_York_City,_USA.webm",
+   "title": "Aerial view of MTA Subway Trains on Williamsburg Bridge, The East River, Downtown Manhattan, Williamsburg Brooklyn, 420 Kent, Brooklyn Shipyard, Williamsburg Bank, New York City, USA.webm",
+   "q": "New York subway train",
+   "seg": 2
+  }
+ ],
+ "ipa": {
+  "Suchite": "suːtʃˈiːteɪ"
+ },
+ "ms_voice": "en-US-Brian:DragonHDLatestNeural",
+ "ms_fallback": "en-US-BrianNeural",
+ "ms_rate": "+0%",
+ "ms_pitch": "+0Hz",
+ "ms_volume": "+0%",
+ "ms_punch": "soft"
+}
