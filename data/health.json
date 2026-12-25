@@ -1,19 +1,6 @@
 {
  "checks": [
   {
-   "at": "2026-12-19T18:22:34.932Z",
-   "ok": false,
-   "problems": [
-    {
-     "what": "Run 50518304688 failed",
-     "detail": "Azure voice failed: check AZURE_SPEECH_KEY / region, or the free monthly limit.",
-     "fix": "human",
-     "log": "make\tMake the video\t2026-12-19T18:13:21.2399734Z if (spec.pronunciation_hold?.length) throw new Error(`pronunciation still wrong for: ${spec.pronunciation_hold.join(', ')} (add a respelling to kit/qa/news-terms.tsv); not uploaded`);\nmake\tMake the video\t2026-12-19T18:13:21.2401312Z Error: pronunciation still wrong for: Montpellier (add a respelling to kit/qa/news-terms.tsv); not uploaded\nmake\tMake the video\t2026-12-19T18:13:21.2475795Z UPLOAD FAILED: \nmake\tMake the video\t2026-12-19T18:13:21.2858753Z ##[error]Process completed with exit code 1."
-    }
-   ],
-   "actions": []
-  },
-  {
    "at": "2026-12-19T18:36:52.418Z",
    "ok": false,
    "problems": [
@@ -7677,7 +7664,24 @@
     }
    ],
    "actions": []
+  },
+  {
+   "at": "2026-12-25T07:23:20.404Z",
+   "ok": false,
+   "problems": [
+    {
+     "what": "4-hourly long-form is late",
+     "detail": "last one uploaded 11.2 h ago: https://youtube.com/shorts/PFJnAOt0CMM"
+    },
+    {
+     "what": "Run 51731258312 failed",
+     "detail": "Azure voice failed: check AZURE_SPEECH_KEY / region, or the free monthly limit.",
+     "fix": "human",
+     "log": "make\tMake the video\t2026-12-25T06:44:03.9511821Z if (!out) throw new Error('script failed the format gate');\nmake\tMake the video\t2026-12-25T06:44:03.9512547Z Error: script failed the format gate\nmake\tMake the video\t2026-12-25T06:44:03.9573803Z ##[error]Process completed with exit code 1."
+    }
+   ],
+   "actions": []
   }
  ],
- "status": "4-hourly long-form is late; Run 51731258312 failed; Run 51721275222 failed"
+ "status": "4-hourly long-form is late; Run 51731258312 failed"
 }
