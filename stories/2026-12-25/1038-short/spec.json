@@ -1,0 +1,182 @@
+{
+ "id": "1038-short",
+ "flavor": "news",
+ "format": "short",
+ "style": "editorial",
+ "tone": "conflict",
+ "comp": "studio",
+ "voice": "ms:en-US-SerenaMultilingualNeural",
+ "date": "Dec 25, 2026",
+ "region": "Bethlehem",
+ "title": "Thousands Gather In Bethlehem For Christmas #shorts",
+ "story": "Thousands gather for Christmas in Bethlehem with cautious hope",
+ "sources": [
+  "ABC News: https://abcnews.com/International/wireStory/thousands-gather-christmas-bethlehem-cautious-hope-139163997",
+  "EWTN: https://www.ewtnnews.com/world/christmas-eve-festivities-underway-in-bethlehem"
+ ],
+ "image_queries": [
+  "Manger Square Bethlehem",
+  "Church of the Nativity"
+ ],
+ "footage_queries": [
+  "Bethlehem Manger Square",
+  "Church of the Nativity",
+  "West Bank Bethlehem streets",
+  "Bethlehem Christmas celebrations",
+  "St Catherines Church Bethlehem"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "Thousands of people gathered in Bethlehem for Christmas Eve celebrations.",
+   "src": "ABC News",
+   "vis": {
+    "type": "headline",
+    "kicker": "CHRISTMAS EVE",
+    "big": "Thousands Gather | In Bethlehem",
+    "sub": "Festive parade and services",
+    "subAt": "Bethlehem",
+    "photo": "img-0.jpg",
+    "see": "Manger Square Bethlehem",
+    "credit": "File photo: Radosław Botev, CC BY 3.0 pl"
+   }
+  },
+  {
+   "id": "01-photo",
+   "text": "Scout bands played drums and bagpipes while balloon and light displays filled Manger Square.",
+   "src": "ABC News",
+   "vis": {
+    "type": "photo",
+    "photo": "img-1.jpg",
+    "caption": "Scout bands in Manger Square",
+    "at": "Square",
+    "see": "Church of the Nativity",
+    "credit": "File photo: Юрий Д.К., CC BY 4.0"
+   }
+  },
+  {
+   "id": "02-headline",
+   "text": "Latin Patriarch Pierbattista Pizzaballa led a traditional procession from Jerusalem to Bethlehem.",
+   "src": "ABC News",
+   "vis": {
+    "type": "headline",
+    "kicker": "TRADITIONAL PROCESSION",
+    "big": "Patriarch Leads | Procession",
+    "sub": "Traveling from Jerusalem",
+    "subAt": "Bethlehem",
+    "photo": "img-2.jpg",
+    "see": "Pierbattista Pizzaballa",
+    "credit": "File photo: Syrio, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "03-headline",
+   "text": "Public Christmas festivities in Bethlehem were canceled for the past three years due to the war in Gaza.",
+   "src": "EWTN",
+   "vis": {
+    "type": "headline",
+    "kicker": "PAST YEARS",
+    "big": "Festivities Resume | After War",
+    "sub": "Celebrations return",
+    "subAt": "war",
+    "photo": "img-3.jpg",
+    "see": "Bethlehem Manger Square",
+    "credit": "File photo: adriatikus en:commons:talk, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "04-number",
+   "text": "Around 80% of Bethlehem residents depend on tourism businesses for their livelihoods.",
+   "src": "ABC News",
+   "vis": {
+    "type": "number",
+    "title": "Tourism Dependence",
+    "items": [
+     {
+      "value": "80%",
+      "label": "residents depend on tourism",
+      "at": "80%"
+     }
+    ]
+   }
+  },
+  {
+   "id": "05-photo",
+   "text": "Grace Saeh says the mood is lighter.",
+   "src": "EWTN",
+   "vis": {
+    "type": "photo",
+    "photo": "img-4.jpg",
+    "caption": "Lighter mood in Bethlehem",
+    "see": "Bethlehem Christmas celebrations",
+    "credit": "File photo: Bahnfrend, CC BY-SA 4.0"
+   },
+   "say": "Grace Say says the mood is lighter."
+  },
+  {
+   "id": "06-outro",
+   "text": "What would actually help rebuild the local economy? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "What would help rebuild the local economy?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Radosław Botev, CC BY 3.0 pl",
+   "page": "https://commons.wikimedia.org/wiki/File:Manger_Square_with_a_view_to_the_Mosque_of_Omar_(Bethlehem).jpg",
+   "title": "Manger Square with a view to the Mosque of Omar (Bethlehem).jpg",
+   "q": "Manger Square Bethlehem"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: Юрий Д.К., CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Church_of_the_Nativity_of_the_Theotokos_(Vladykino),_Moscow_-_2026-6.jpg",
+   "title": "Church of the Nativity of the Theotokos (Vladykino), Moscow - 2026-6.jpg",
+   "q": "Church of the Nativity"
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: Syrio, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Pierbattista_Pizzaballa_ed_Ernesto_Olivero.jpg",
+   "title": "Pierbattista Pizzaballa ed Ernesto Olivero.jpg",
+   "q": "Pierbattista Pizzaballa"
+  },
+  {
+   "file": "img-3.jpg",
+   "credit": "File photo: adriatikus en:commons:talk, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:4776-20080121-0852UTC--bethlehem-manger-square.jpg",
+   "title": "4776-20080121-0852UTC--bethlehem-manger-square.jpg",
+   "q": "Bethlehem Manger Square"
+  },
+  {
+   "file": "img-4.jpg",
+   "credit": "File photo: Bahnfrend, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Il_Bambino,_Manger_Square,_Bethlehem,_2019_(01).jpg",
+   "title": "Il Bambino, Manger Square, Bethlehem, 2019 (01).jpg",
+   "q": "Manger Square Bethlehem"
+  },
+  {
+   "file": "img-5.jpg",
+   "credit": "File photo: Neil Ward, CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Church_of_the_Nativity_(7703592746).jpg",
+   "title": "Church of the Nativity (7703592746).jpg",
+   "q": "Church of the Nativity"
+  }
+ ],
+ "clips": [],
+ "ipa": {
+  "Pierbattista": "ˌpɪəɹbəˈtiːstə",
+  "Say": "ˈseɪ"
+ },
+ "ms_voice": "en-US-Serena:DragonHDLatestNeural",
+ "ms_fallback": "en-US-SerenaMultilingualNeural",
+ "ms_rate": "+0%",
+ "ms_pitch": "+0Hz",
+ "ms_volume": "+0%",
+ "ms_punch": "soft"
+}
