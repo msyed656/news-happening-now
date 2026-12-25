@@ -1,12 +1,6 @@
 {
  "checks": [
   {
-   "at": "2026-12-20T04:54:32.172Z",
-   "ok": true,
-   "problems": [],
-   "actions": []
-  },
-  {
    "at": "2026-12-20T05:14:35.875Z",
    "ok": true,
    "problems": [],
@@ -7977,7 +7971,30 @@
     }
    ],
    "actions": []
+  },
+  {
+   "at": "2026-12-25T18:46:01.378Z",
+   "ok": false,
+   "problems": [
+    {
+     "what": "4-hourly long-form is late",
+     "detail": "last one uploaded 9.7 h ago: https://youtube.com/shorts/rUWpD8sm2pE"
+    },
+    {
+     "what": "Run 51821185884 failed",
+     "detail": "The script did not pass the format gate.",
+     "fix": "retry",
+     "log": "make\tMake the video\t2026-12-25T18:45:29.0462348Z if (!out) throw new Error('script failed the format gate');\nmake\tMake the video\t2026-12-25T18:45:29.0463196Z Error: script failed the format gate\nmake\tMake the video\t2026-12-25T18:45:29.0556083Z ##[error]Process completed with exit code 1."
+    },
+    {
+     "what": "Run 51811295783 failed",
+     "detail": "The script did not pass the format gate.",
+     "fix": "retry",
+     "log": "make\tUNKNOWN STEP\t2026-12-25T17:23:21.4883496Z (node:4068) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.\nmake\tUNKNOWN STEP\t2026-12-25T17:24:21.1523479Z if (!out) throw new Error('script failed the format gate');\nmake\tUNKNOWN STEP\t2026-12-25T17:24:21.1527118Z Error: script failed the format gate\nmake\tUNKNOWN STEP\t2026-12-25T17:24:21.1621329Z ##[error]Process completed with exit code 1.\nmake\tUNKNOWN STEP\t2026-12-25T17:24:21.7617917Z ^[[36;1mgit commit -qm \"story: $(cat .last-story 2>/dev/null || echo failed run)\"^[[0m\nmake\tUNKNOWN STEP\t2026-12-25T17:24:21.7618420Z ^[[36;1m# several runs can finish together: retry, and on a clash keep this run's records (never fails the run)^[[0m"
+    }
+   ],
+   "actions": []
   }
  ],
- "status": "4-hourly long-form is late; Run 51811295783 failed"
+ "status": "4-hourly long-form is late; Run 51821185884 failed; Run 51811295783 failed"
 }
