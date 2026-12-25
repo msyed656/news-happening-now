@@ -1,0 +1,135 @@
+{
+ "id": "1009-short",
+ "flavor": "care",
+ "format": "short",
+ "style": "journalism",
+ "tone": "tragedy",
+ "comp": "atlas",
+ "voice": "ms:en-US-BrianNeural",
+ "date": "Dec 25, 2026",
+ "region": "Nepal",
+ "title": "Nepal Declares Hundreds Missing From Floods Dead #shorts",
+ "story": "Nepal flood death toll reaches 4,568 as hundreds missing declared dead",
+ "sources": [
+  "The Business Standard: https://www.tbsnews.net/worldbiz/asia/nepal-flood-death-toll-reaches-4568-hundreds-missing-people-declared-dead-1641801",
+  "Ianslive: https://ianslive.in/nepal-floods-541-more-missing-persons-declared-dead-toll-reaches-nearly-6000--20261224142015"
+ ],
+ "image_queries": [
+  "Nepal flood damage",
+  "Bhote Koshi river"
+ ],
+ "footage_queries": [
+  "Nepal flood debris",
+  "Bhote Koshi river",
+  "Rasuwa Nepal floods",
+  "Nepal disaster damage",
+  "Trishuli river Nepal",
+  "Nepal Tibet border",
+  "Gyirong County floods",
+  "Nepal earthquake reconstruction",
+  "Nepal hydro plant damage",
+  "Kathmandu flood news"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "Nepal declared hundreds of missing people dead following devastating border floods.",
+   "src": "The Business Standard",
+   "vis": {
+    "type": "headline",
+    "kicker": "NEPAL FLOODS",
+    "big": "Hundreds Missing | Declared Dead",
+    "sub": "Death toll reaches 4568",
+    "subAt": "dead",
+    "photo": "img-0.jpg",
+    "see": "Nepal flood damage",
+    "credit": "File photo: Chainwit., CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "01-number",
+   "text": "The government officially added 541 more missing persons to the death toll after completing due legal processes.",
+   "src": "Ianslive",
+   "vis": {
+    "type": "number",
+    "title": "Newly Declared Dead",
+    "items": [
+     {
+      "value": "541",
+      "label": "missing persons",
+      "at": "541"
+     }
+    ]
+   }
+  },
+  {
+   "id": "02-quote",
+   "text": "Dharam Raj Uprety of the NDRRMA says authorities verified claims and removed repeated names.",
+   "src": "The Business Standard",
+   "vis": {
+    "type": "quote",
+    "quote": "We have verified the claims regarding those missing and removed repeated names now",
+    "who": "Dharam Raj Uprety, head of the NDRRMA",
+    "at": "says"
+   },
+   "say": "Dharam Raj Oo-pret-ee of the NDRRMA says authorities verified claims and removed repeated names."
+  },
+  {
+   "id": "03-headline",
+   "text": "Families need the official death certificates to obtain financial assistance and settle insurance claims.",
+   "src": "The Business Standard",
+   "vis": {
+    "type": "headline",
+    "kicker": "LEGAL PROCESS",
+    "big": "Relief Claims | Now Possible",
+    "sub": "Families obtain certificates",
+    "subAt": "certificates",
+    "photo": "img-0.jpg",
+    "see": "Kathmandu street",
+    "credit": "File photo: Chainwit., CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "04-photo",
+   "text": "The disaster struck in August after a glacial collapse unleashed massive torrents along the border with China.",
+   "src": "The Business Standard",
+   "vis": {
+    "type": "photo",
+    "photo": "img-0.jpg",
+    "caption": "Glacial collapse caused floods",
+    "at": "August",
+    "see": "Bhote Koshi river",
+    "credit": "File photo: Chainwit., CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "05-outro",
+   "text": "How can remote mountain communities better prepare for sudden glacial floods? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How can communities prepare for glacial floods?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Chainwit., CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:A_building_on_a_street_towards_Kathmandu_Durbar_Sq.jpg",
+   "title": "A building on a street towards Kathmandu Durbar Sq.jpg",
+   "q": "Kathmandu street"
+  }
+ ],
+ "clips": [],
+ "ipa": {
+  "Oo-pret-ee": "uːˈpɹɛti"
+ },
+ "ms_voice": "en-US-Brian:DragonHDLatestNeural",
+ "ms_fallback": "en-US-BrianNeural",
+ "ms_rate": "+0%",
+ "ms_pitch": "+0Hz",
+ "ms_volume": "+0%",
+ "ms_punch": "soft"
+}
