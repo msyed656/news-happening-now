@@ -1,0 +1,184 @@
+{
+ "id": "1509-short",
+ "flavor": "news",
+ "format": "short",
+ "style": "journalism",
+ "tone": "conflict",
+ "comp": "atlas",
+ "voice": "ms:en-US-SerenaMultilingualNeural",
+ "date": "Dec 25, 2026",
+ "region": "Vatican City",
+ "title": "Pope Leo Warns World Over AI And Global Wars #shorts",
+ "story": "Pope Leo issues Christmas 'wake-up' call over AI and global wars",
+ "sources": [
+  "The Economic Times: https://economictimes.indiatimes.com/news/international/world-news/baby-jesus-is-born-in-the-gloom-pope-leo-issues-christmas-wake-up-call-over-ai-global-wars/videoshow/137043561.cms",
+  "CBS News: https://www.cbsnews.com/news/pope-leo-christmas-day-message-wars-ai/",
+  "America Magazine: https://www.americamagazine.org/news/2026/12/25/christmas-pope-leo-jesus-urbi-et-orbi-artificial-intelligence/",
+  "Saudi Gazette: https://saudigazette.com.sa/article/667227/world/world-needs-wake-up-call-on-ai-risks-and-misuse-of-power-pope-warns-in-christmas-message",
+  "The Guardian: https://www.theguardian.com/world/2026/dec/25/pope-leo-laments-darkness-of-wars-warns-ai-risks-christmas-message"
+ ],
+ "image_queries": [
+  "St. Peter's Basilica",
+  "Pope Leo XIV"
+ ],
+ "footage_queries": [
+  "Vatican St Peters Square",
+  "St Peters Basilica Vatican",
+  "Vatican Christmas Mass",
+  "St Peters Square crowd"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "Pope Leo issued a Christmas wake-up call over artificial intelligence and global wars.",
+   "src": "The Economic Times",
+   "vis": {
+    "type": "headline",
+    "kicker": "VATICAN MESSAGE",
+    "big": "Pope Issues Wake-Up Call | Over AI And Wars",
+    "sub": "Christmas address in Rome",
+    "subAt": "Rome",
+    "photo": "img-0.jpg",
+    "see": "Pope Leo XIV",
+    "credit": "File photo: INFOWeather1, CC BY-SA 4.0",
+    "photo2": "img-4.jpg",
+    "credit2": "File photo: NormanB, CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "01-number",
+   "text": "Around 25,000 people gathered in St. Peter's Square for the Vatican address.",
+   "src": "CBS News",
+   "vis": {
+    "type": "number",
+    "title": "Faithful in Square",
+    "items": [
+     {
+      "value": "25,000",
+      "label": "people gathered",
+      "at": "25,000"
+     }
+    ]
+   }
+  },
+  {
+   "id": "02-photo",
+   "text": "The Chicago-born pontiff warned the world against the slumber of reason and responsibility.",
+   "src": "America Magazine",
+   "vis": {
+    "type": "photo",
+    "photo": "img-1.jpg",
+    "caption": "Pope Leo XIV in Vatican City",
+    "at": "pontiff",
+    "see": "Pope Leo XIV",
+    "credit": "File photo: Edgar Beltrán, The Pillar, CC BY-SA 4.0",
+    "photo2": "img-5.jpg",
+    "credit2": "File photo: Edgar Beltrán, The Pillar, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "03-headline",
+   "text": "The Guardian reported he lamented the suffering of children in Ukraine, Gaza, and Sudan.",
+   "src": "The Guardian",
+   "vis": {
+    "type": "headline",
+    "kicker": "GLOBAL CONFLICTS",
+    "big": "Lamenting Suffering | In Ukraine And Gaza",
+    "sub": "Urbi et Orbi address",
+    "subAt": "address",
+    "photo": "img-2.jpg",
+    "see": "St. Peter's Square",
+    "credit": "File photo: Livioandronico2013, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "04-quote",
+   "text": "The Pope said technological advances demand an awakening of our consciences.",
+   "src": "Saudi Gazette",
+   "vis": {
+    "type": "quote",
+    "quote": "The age in which we live, marked by extraordinary technological advances but also by so many contradictions, demands an awakening of our consciences.",
+    "who": "Pope Leo XIV",
+    "at": "Pope"
+   }
+  },
+  {
+   "id": "05-photo",
+   "text": "Following the celebrations, the Pope is expected to rest at Castel Gandolfo.",
+   "src": "Saudi Gazette",
+   "vis": {
+    "type": "photo",
+    "photo": "img-3.jpg",
+    "caption": "Papal retreat at Castel Gandolfo",
+    "at": "Gandolfo",
+    "see": "Castel Gandolfo",
+    "credit": "File photo: Livioandronico2013, CC BY-SA 4.0"
+   },
+   "say": "Following the celebrations, the Pope is expected to rest at kah-stel Gandolfo."
+  },
+  {
+   "id": "06-outro",
+   "text": "How can nations balance new technology with human dignity? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How can nations balance technology and human dignity?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: INFOWeather1, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Pope_Leo_XIV_Waving.jpg",
+   "title": "Pope Leo XIV Waving.jpg",
+   "q": "Pope Leo XIV"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: Edgar Beltrán, The Pillar, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Pope_Leo_XIV_4.png",
+   "title": "Pope Leo XIV 4.png",
+   "q": "Pope Leo XIV"
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: Livioandronico2013, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Tip_of_the_%22Bernini%27s_fountain%22_of_St._Peter%27s_Square_at_night.jpg",
+   "title": "Tip of the \"Bernini's fountain\" of St. Peter's Square at night.jpg",
+   "q": "St. Peter's Square"
+  },
+  {
+   "file": "img-3.jpg",
+   "credit": "File photo: Livioandronico2013, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Dome_of_Bernini%27s_Parish_Church_in_Castel_Gandolfo.jpg",
+   "title": "Dome of Bernini's Parish Church in Castel Gandolfo.jpg",
+   "q": "Castel Gandolfo"
+  },
+  {
+   "file": "img-4.jpg",
+   "credit": "File photo: NormanB, CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Rome_-_St.Peter%27s_Basilica_-_Facade_-_Balcony_0465c.jpg",
+   "title": "Rome - St.Peter's Basilica - Facade - Balcony 0465c.jpg",
+   "q": "St. Peter's Basilica"
+  },
+  {
+   "file": "img-5.jpg",
+   "credit": "File photo: Edgar Beltrán, The Pillar, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Pope_Leo_XIV_3.png",
+   "title": "Pope Leo XIV 3.png",
+   "q": "Pope Leo XIV"
+  }
+ ],
+ "clips": [],
+ "ipa": {
+  "kah-stel": "kɑːstˈɛl"
+ },
+ "ms_voice": "en-US-Serena:DragonHDLatestNeural",
+ "ms_fallback": "en-US-SerenaMultilingualNeural",
+ "ms_rate": "+0%",
+ "ms_pitch": "+0Hz",
+ "ms_volume": "+0%",
+ "ms_punch": "soft"
+}
