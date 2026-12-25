@@ -1,12 +1,6 @@
 {
  "checks": [
   {
-   "at": "2026-12-20T03:46:06.177Z",
-   "ok": true,
-   "problems": [],
-   "actions": []
-  },
-  {
    "at": "2026-12-20T03:58:30.379Z",
    "ok": true,
    "problems": [],
@@ -7907,6 +7901,23 @@
     {
      "what": "4-hourly long-form is late",
      "detail": "last one uploaded 7.5 h ago: https://youtube.com/shorts/rUWpD8sm2pE"
+    },
+    {
+     "what": "Run 51801406891 failed",
+     "detail": "The script did not pass the format gate.",
+     "fix": "retry",
+     "log": "make\tMake the video\t2026-12-25T16:14:13.2019913Z if (long ? spoken < 1100 : spoken < 80 || spoken > 160) throw new Error(`bad length ${spoken} words`);\nmake\tMake the video\t2026-12-25T16:14:13.2020627Z Error: bad length 1094 words\nmake\tMake the video\t2026-12-25T16:14:13.2121338Z ##[error]Process completed with exit code 1."
+    }
+   ],
+   "actions": []
+  },
+  {
+   "at": "2026-12-25T16:53:31.630Z",
+   "ok": false,
+   "problems": [
+    {
+     "what": "4-hourly long-form is late",
+     "detail": "last one uploaded 7.8 h ago: https://youtube.com/shorts/rUWpD8sm2pE"
     },
     {
      "what": "Run 51801406891 failed",
