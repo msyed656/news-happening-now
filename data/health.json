@@ -1,12 +1,6 @@
 {
  "checks": [
   {
-   "at": "2026-12-20T01:29:30.639Z",
-   "ok": true,
-   "problems": [],
-   "actions": []
-  },
-  {
    "at": "2026-12-20T01:44:50.587Z",
    "ok": true,
    "problems": [],
@@ -7814,6 +7808,23 @@
     {
      "what": "4-hourly long-form is late",
      "detail": "last one uploaded 4.9 h ago: https://youtube.com/shorts/rUWpD8sm2pE"
+    },
+    {
+     "what": "Run 51781875411 failed",
+     "detail": "The script did not pass the format gate.",
+     "fix": "retry",
+     "log": "make\tMake the video\t2026-12-25T13:24:47.7825968Z if (!out) throw new Error('script failed the format gate');\nmake\tMake the video\t2026-12-25T13:24:47.7826661Z Error: script failed the format gate\nmake\tMake the video\t2026-12-25T13:24:47.7896341Z ##[error]Process completed with exit code 1."
+    }
+   ],
+   "actions": []
+  },
+  {
+   "at": "2026-12-25T14:21:13.119Z",
+   "ok": false,
+   "problems": [
+    {
+     "what": "4-hourly long-form is late",
+     "detail": "last one uploaded 5.3 h ago: https://youtube.com/shorts/rUWpD8sm2pE"
     },
     {
      "what": "Run 51781875411 failed",
