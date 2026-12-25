@@ -1,0 +1,195 @@
+{
+ "id": "2108-short",
+ "flavor": "news",
+ "format": "short",
+ "style": "collage",
+ "tone": "light",
+ "comp": "atlas",
+ "voice": "ms:en-US-SerenaMultilingualNeural",
+ "date": "Dec 25, 2026",
+ "region": "South Florida",
+ "title": "South Florida Freezes After Record Christmas Eve Heat #shorts",
+ "story": "Christmas Day temperatures drop into the 40s and 50s across South Florida",
+ "sources": [
+  "WSVN 7News: https://wsvn.com/weather-blog/a-cool-christmas-across-south-florida/",
+  "CBS News: https://www.cbsnews.com/miami/news/south-florida-christmas-eve-heat-storms-christmas-day-cold-front/"
+ ],
+ "image_queries": [
+  "South Florida beach",
+  "Miami skyline"
+ ],
+ "footage_queries": [
+  "South Florida beach",
+  "Miami downtown",
+  "Florida Keys highway",
+  "Miami beach palm trees"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "South Florida went from record heat to a chilly Christmas morning in the 50s.",
+   "src": "WSVN 7News, CBS News",
+   "vis": {
+    "type": "headline",
+    "kicker": "WEATHER SHIFT",
+    "big": "50s ON | CHRISTMAS",
+    "sub": "Cold front drops temperatures",
+    "subAt": "50s",
+    "photo": "img-0.jpg",
+    "see": "South Florida beach",
+    "credit": "File photo: Kiran891, CC BY-SA 4.0",
+    "photo2": "img-2.jpg",
+    "credit2": "File photo: Sharon Hahn Darlin, CC BY 2.0"
+   }
+  },
+  {
+   "id": "01-number",
+   "text": "CBS News reports temperatures reached 85 degrees in Miami and Fort Lauderdale on Christmas Eve.",
+   "src": "CBS News",
+   "vis": {
+    "type": "number",
+    "title": "Christmas Eve Highs",
+    "items": [
+     {
+      "value": "85",
+      "label": "degrees in Miami",
+      "at": "85"
+     }
+    ],
+    "bg": "clip-2.mp4",
+    "credit": "FILE FOOTAGE: EmpoweRN, 2017, CC BY 3.0"
+   }
+  },
+  {
+   "id": "02-photo",
+   "text": "WSVN 7News notes that a cold front moved through overnight, bringing brisk winds.",
+   "src": "WSVN 7News",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-0.mp4",
+    "caption": "Brisk wind in South Florida",
+    "at": "winds",
+    "see": "Miami downtown",
+    "credit": "FILE FOOTAGE: EmpoweRN, 2017, CC BY 3.0",
+    "photo2": "img-3.jpg",
+    "credit2": "File photo: Dori, CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "03-headline",
+   "text": "CBS News adds that Christmas Day highs only reached the low 60s with windy conditions.",
+   "src": "CBS News",
+   "vis": {
+    "type": "headline",
+    "kicker": "CHILLY DAY",
+    "big": "LOW 60s | HIGH",
+    "sub": "Windy conditions persist",
+    "subAt": "60s",
+    "photo": "clip-1.mp4",
+    "see": "Florida Keys highway",
+    "credit": "FILE FOOTAGE: EmpoweRN, 2017, CC BY 3.0"
+   }
+  },
+  {
+   "id": "04-list",
+   "text": "WSVN 7News reports that Saturday morning will start chilly in the 50s before a warm-up.",
+   "src": "WSVN 7News",
+   "vis": {
+    "type": "list",
+    "title": "Weekend Forecast",
+    "items": [
+     {
+      "label": "Saturday lows in 50s",
+      "at": "50s"
+     },
+     {
+      "label": "Mid 70s high",
+      "at": "warm-up"
+     }
+    ],
+    "bg": "clip-0.mp4",
+    "credit": "FILE FOOTAGE: EmpoweRN, 2017, CC BY 3.0"
+   }
+  },
+  {
+   "id": "05-outro",
+   "text": "How does sudden winter weather change your holiday plans? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How does sudden winter weather change your holiday plans?",
+    "cta": "Follow for news every hour",
+    "bg": "clip-1.mp4",
+    "credit": "FILE FOOTAGE: EmpoweRN, 2017, CC BY 3.0"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Kiran891, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Photographer_in_action_at_South_beach_in_Vero_Beach,_Florida_(2023).jpg",
+   "title": "Photographer in action at South beach in Vero Beach, Florida (2023).jpg",
+   "q": "South Florida beach"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: Unknown authorUnknown author or not provided, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Florida_Keys_Scenic_Highway_-_Advanced_Information_Management_Technology_on_the_Florida_Keys_Scenic_Highway_-_NARA_-_7718456.jpg",
+   "title": "Florida Keys Scenic Highway - Advanced Information Management Technology on the Florida Keys Scenic Highway - NARA - 7718456.jpg",
+   "q": "Florida Keys highway"
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: Sharon Hahn Darlin, CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:South_Beach,_Miami_Beach,_Florida_8_June_2021.jpg",
+   "title": "South Beach, Miami Beach, Florida 8 June 2021.jpg",
+   "q": "South Florida beach"
+  },
+  {
+   "file": "img-3.jpg",
+   "credit": "File photo: Dori, CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Downtown_Miami_skyline_20100305.jpg",
+   "title": "Downtown Miami skyline 20100305.jpg",
+   "q": "Miami skyline"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: EmpoweRN, 2017, CC BY 3.0",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Hurricane_Irma_Raw_Footage_Downtown_Miami.webm",
+   "title": "Hurricane Irma Raw Footage Downtown Miami.webm",
+   "q": "Miami downtown",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: EmpoweRN, 2017, CC BY 3.0",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Hurricane_Irma_Raw_Footage_Downtown_Miami.webm",
+   "title": "Hurricane Irma Raw Footage Downtown Miami.webm",
+   "q": "Miami downtown",
+   "seg": 1
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "FILE FOOTAGE: EmpoweRN, 2017, CC BY 3.0",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Hurricane_Irma_Raw_Footage_Downtown_Miami.webm",
+   "title": "Hurricane Irma Raw Footage Downtown Miami.webm",
+   "q": "Miami downtown",
+   "seg": 2
+  }
+ ],
+ "ms_voice": "en-US-Serena:DragonHDLatestNeural",
+ "ms_fallback": "en-US-SerenaMultilingualNeural",
+ "ms_rate": "+0%",
+ "ms_pitch": "+0Hz",
+ "ms_volume": "+0%",
+ "ms_punch": "soft"
+}
