@@ -1,31 +1,6 @@
 {
  "checks": [
   {
-   "at": "2026-12-19T15:09:52.773Z",
-   "ok": false,
-   "problems": [
-    {
-     "what": "Run 50499832111 failed",
-     "detail": "Azure voice failed: check AZURE_SPEECH_KEY / region, or the free monthly limit.",
-     "fix": "human",
-     "log": "make\tRun npm ci --no-audit --no-fund\t2026-12-19T15:08:34.0044798Z npm error     at TLSSocket.emit (node:domain:489:12)\nmake\tRun npm ci --no-audit --no-fund\t2026-12-19T15:08:34.0045182Z npm error     at addChunk (node:internal/streams/readable:575:12)\nmake\tRun npm ci --no-audit --no-fund\t2026-12-19T15:08:34.0045542Z npm error\nmake\tRun npm ci --no-audit --no-fund\t2026-12-19T15:08:34.0045756Z npm error Node.js v24.24.0\nmake\tRun npm ci --no-audit --no-fund\t2026-12-19T15:08:34.0046226Z npm error A complete log of this run can be found in: /home/runner/.npm/_logs/2026-12-19T15_08_28_475Z-debug-0.log\nmake\tRun npm ci --no-audit --no-fund\t2026-12-19T15:08:34.0471924Z ##[error]Process completed with exit code 1."
-    },
-    {
-     "what": "Run 50493955827 failed",
-     "detail": "The script did not pass the format gate.",
-     "fix": "retry",
-     "log": "make\tUNKNOWN STEP\t2026-12-19T14:08:01.8822301Z (node:3513) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.\nmake\tUNKNOWN STEP\t2026-12-19T14:08:22.5537252Z if (long ? spoken < 1100 : spoken < 80 || spoken > 160) throw new Error(`bad length ${spoken} words`);\nmake\tUNKNOWN STEP\t2026-12-19T14:08:22.5538482Z Error: bad length 78 words\nmake\tUNKNOWN STEP\t2026-12-19T14:08:22.5612413Z ##[error]Process completed with exit code 1.\nmake\tUNKNOWN STEP\t2026-12-19T14:08:22.9330012Z ^[[36;1mgit commit -qm \"story: $(cat .last-story 2>/dev/null || echo failed run)\"^[[0m\nmake\tUNKNOWN STEP\t2026-12-19T14:08:22.9330504Z ^[[36;1m# several runs can finish together: retry, and on a clash keep this run's records (never fails the run)^[[0m"
-    },
-    {
-     "what": "Run 50488222930 failed",
-     "detail": "Azure voice failed: check AZURE_SPEECH_KEY / region, or the free monthly limit.",
-     "fix": "human",
-     "log": "make\tUNKNOWN STEP\t2026-12-19T13:13:34.1577852Z Error: pronunciation still wrong for: Mar-a-Lago (add a respelling to kit/qa/news-terms.tsv); not uploaded\nmake\tUNKNOWN STEP\t2026-12-19T13:13:34.1630082Z UPLOAD FAILED: \nmake\tUNKNOWN STEP\t2026-12-19T13:13:34.1972058Z ##[error]Process completed with exit code 1.\nmake\tUNKNOWN STEP\t2026-12-19T13:13:35.1294536Z (node:8465) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.\nmake\tUNKNOWN STEP\t2026-12-19T13:13:36.1132130Z ^[[36;1mgit commit -qm \"story: $(cat .last-story 2>/dev/null || echo failed run)\"^[[0m\nmake\tUNKNOWN STEP\t2026-12-19T13:13:36.1132781Z ^[[36;1m# several runs can finish together: retry, and on a clash keep this run's records (never fails the run)^[[0m"
-    }
-   ],
-   "actions": []
-  },
-  {
    "at": "2026-12-19T15:42:59.774Z",
    "ok": false,
    "problems": [
@@ -7562,6 +7537,29 @@
     {
      "what": "4-hourly long-form is late",
      "detail": "last one uploaded 7.3 h ago: https://youtube.com/shorts/PFJnAOt0CMM"
+    },
+    {
+     "what": "Run 51701061749 failed",
+     "detail": "Azure voice failed: check AZURE_SPEECH_KEY / region, or the free monthly limit.",
+     "fix": "human",
+     "log": "make\tMake the video\t2026-12-25T02:45:20.6454355Z if (!out) throw new Error('script failed the format gate');\nmake\tMake the video\t2026-12-25T02:45:20.6455365Z Error: script failed the format gate\nmake\tMake the video\t2026-12-25T02:45:20.6534890Z ##[error]Process completed with exit code 1."
+    },
+    {
+     "what": "Run 51699093904 failed",
+     "detail": "Azure voice failed: check AZURE_SPEECH_KEY / region, or the free monthly limit.",
+     "fix": "human",
+     "log": "make\tUNKNOWN STEP\t2026-12-25T01:47:43.6547115Z Error: pronunciation still wrong for: Virgien (add a respelling to kit/qa/news-terms.tsv); not uploaded\nmake\tUNKNOWN STEP\t2026-12-25T01:47:43.6606642Z UPLOAD FAILED: \nmake\tUNKNOWN STEP\t2026-12-25T01:47:43.7038014Z ##[error]Process completed with exit code 1.\nmake\tUNKNOWN STEP\t2026-12-25T01:47:44.9215646Z (node:9198) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.\nmake\tUNKNOWN STEP\t2026-12-25T01:47:46.7532260Z ^[[36;1mgit commit -qm \"story: $(cat .last-story 2>/dev/null || echo failed run)\"^[[0m\nmake\tUNKNOWN STEP\t2026-12-25T01:47:46.7533136Z ^[[36;1m# several runs can finish together: retry, and on a clash keep this run's records (never fails the run)^[[0m"
+    }
+   ],
+   "actions": []
+  },
+  {
+   "at": "2026-12-25T03:38:58.035Z",
+   "ok": false,
+   "problems": [
+    {
+     "what": "4-hourly long-form is late",
+     "detail": "last one uploaded 7.5 h ago: https://youtube.com/shorts/PFJnAOt0CMM"
     },
     {
      "what": "Run 51701061749 failed",
