@@ -7657,13 +7657,9 @@
    "actions": []
   },
   {
-   "at": "2026-12-25T09:28:54.708Z",
+   "at": "2026-12-25T09:30:55.066Z",
    "ok": false,
    "problems": [
-    {
-     "what": "Hourly Short is late",
-     "detail": "last one uploaded 1.6 h ago: https://youtube.com/shorts/J803LB1iy8c"
-    },
     {
      "what": "Run 51751871148 failed",
      "detail": "The script did not pass the format gate.",
@@ -7671,10 +7667,8 @@
      "log": "make\tMake the video\t2026-12-25T09:27:44.6039590Z if (long ? spoken < 1100 : spoken < 80 || spoken > 160) throw new Error(`bad length ${spoken} words`);\nmake\tMake the video\t2026-12-25T09:27:44.6040393Z Error: bad length 1042 words\nmake\tMake the video\t2026-12-25T09:27:44.6115410Z ##[error]Process completed with exit code 1."
     }
    ],
-   "actions": [
-    "restarted the hourly Short chain"
-   ]
+   "actions": []
   }
  ],
- "status": "Hourly Short is late; Run 51751871148 failed"
+ "status": "Run 51751871148 failed"
 }
