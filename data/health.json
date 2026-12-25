@@ -1,19 +1,6 @@
 {
  "checks": [
   {
-   "at": "2026-12-19T19:13:40.134Z",
-   "ok": false,
-   "problems": [
-    {
-     "what": "Run 50518304688 failed",
-     "detail": "Azure voice failed: check AZURE_SPEECH_KEY / region, or the free monthly limit.",
-     "fix": "human",
-     "log": "make\tUNKNOWN STEP\t2026-12-19T18:13:21.2401330Z Error: pronunciation still wrong for: Montpellier (add a respelling to kit/qa/news-terms.tsv); not uploaded\nmake\tUNKNOWN STEP\t2026-12-19T18:13:21.2475838Z UPLOAD FAILED: \nmake\tUNKNOWN STEP\t2026-12-19T18:13:21.2858779Z ##[error]Process completed with exit code 1.\nmake\tUNKNOWN STEP\t2026-12-19T18:13:22.0463514Z (node:7239) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.\nmake\tUNKNOWN STEP\t2026-12-19T18:13:23.7475523Z ^[[36;1mgit commit -qm \"story: $(cat .last-story 2>/dev/null || echo failed run)\"^[[0m\nmake\tUNKNOWN STEP\t2026-12-19T18:13:23.7475893Z ^[[36;1m# several runs can finish together: retry, and on a clash keep this run's records (never fails the run)^[[0m"
-    }
-   ],
-   "actions": []
-  },
-  {
    "at": "2026-12-19T19:24:44.088Z",
    "ok": false,
    "problems": [
@@ -7680,6 +7667,23 @@
     {
      "what": "4-hourly long-form is late",
      "detail": "last one uploaded 11.7 h ago: https://youtube.com/shorts/PFJnAOt0CMM"
+    },
+    {
+     "what": "Run 51731258312 failed",
+     "detail": "Azure voice failed: check AZURE_SPEECH_KEY / region, or the free monthly limit.",
+     "fix": "human",
+     "log": "make\tUNKNOWN STEP\t2026-12-25T06:44:03.9511824Z if (!out) throw new Error('script failed the format gate');\nmake\tUNKNOWN STEP\t2026-12-25T06:44:03.9512550Z Error: script failed the format gate\nmake\tUNKNOWN STEP\t2026-12-25T06:44:03.9573828Z ##[error]Process completed with exit code 1.\nmake\tUNKNOWN STEP\t2026-12-25T06:44:04.3885951Z ^[[36;1mgit commit -qm \"story: $(cat .last-story 2>/dev/null || echo failed run)\"^[[0m\nmake\tUNKNOWN STEP\t2026-12-25T06:44:04.3886400Z ^[[36;1m# several runs can finish together: retry, and on a clash keep this run's records (never fails the run)^[[0m"
+    }
+   ],
+   "actions": []
+  },
+  {
+   "at": "2026-12-25T08:22:00.586Z",
+   "ok": false,
+   "problems": [
+    {
+     "what": "4-hourly long-form is late",
+     "detail": "last one uploaded 12.2 h ago: https://youtube.com/shorts/PFJnAOt0CMM"
     },
     {
      "what": "Run 51731258312 failed",
