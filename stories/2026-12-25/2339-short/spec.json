@@ -1,0 +1,180 @@
+{
+ "id": "2339-short",
+ "flavor": "care",
+ "format": "short",
+ "style": "journalism",
+ "tone": "tragedy",
+ "comp": "studio",
+ "voice": "ms:en-US-BrianNeural",
+ "date": "Dec 25, 2026",
+ "region": "Nigeria",
+ "title": "At Least 19 Killed in Nigeria Christmas Charity Crush #shorts",
+ "story": "A crush at a Christmas charity event in southern Nigeria leaves at least 19 dead",
+ "sources": [
+  "ABC News: https://abcnews.com/International/wireStory/crush-christmas-charity-event-southern-nigeria-leaves-19-139180452",
+  "DW: https://www.dw.com/en/nigeria-christmas-day-stampede-leaves-many-dead/a-80296330?maca=en-rss-en-all-1573-rdf",
+  "Yahoo: https://www.yahoo.com/news/world/articles/least-19-killed-crush-christmas-164820402.html"
+ ],
+ "image_queries": [
+  "Calabar",
+  "Nigeria poverty"
+ ],
+ "footage_queries": [
+  "Nigeria crowd",
+  "Calabar Cross River",
+  "Nigeria food distribution",
+  "Nigeria charity event",
+  "Nigeria police",
+  "Nigeria hospital",
+  "Amnesty International Nigeria",
+  "Nigeria poverty",
+  "Nigeria market",
+  "Calabar city"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "At least nineteen people died in a crush at a Christmas charity event in southern Nigeria.",
+   "src": "ABC News, DW, Yahoo",
+   "vis": {
+    "type": "headline",
+    "kicker": "TRAGIC CRUSH",
+    "big": "19 Killed | In Nigeria",
+    "sub": "Christmas charity event turns fatal",
+    "subAt": "fatal",
+    "photo": "img-0.jpg",
+    "see": "Calabar",
+    "credit": "File photo: Fotos GOVBA, CC BY 2.0"
+   }
+  },
+  {
+   "id": "01-photo",
+   "text": "Crowds tried to force their way into the property in Calabar to collect rice.",
+   "src": "DW",
+   "vis": {
+    "type": "photo",
+    "photo": "img-1.jpg",
+    "caption": "Crowds gathered for food handout",
+    "at": "Calabar",
+    "see": "Calabar Cross River",
+    "credit": "File photo: Otomeonoge, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "02-number",
+   "text": "Police say the victims include fifteen females, three adult males, and one minor.",
+   "src": "DW",
+   "vis": {
+    "type": "number",
+    "title": "Casualties breakdown",
+    "items": [
+     {
+      "value": "19",
+      "label": "total dead",
+      "at": "fifteen"
+     },
+     {
+      "value": "12",
+      "label": "injured",
+      "at": "minor"
+     }
+    ]
+   }
+  },
+  {
+   "id": "03-photo",
+   "text": "Residents had arrived as early as three in the morning expecting a distribution.",
+   "src": "Yahoo",
+   "vis": {
+    "type": "photo",
+    "photo": "img-2.jpg",
+    "caption": "Residents arrived early for food",
+    "at": "distribution",
+    "see": "Nigeria market",
+    "credit": "File photo: Zouzou Wizman from Rennes, France, CC BY 2.0"
+   }
+  },
+  {
+   "id": "04-quote",
+   "text": "President Bola Tinubu says compassion must be extended safely and with dignity.",
+   "src": "DW",
+   "vis": {
+    "type": "quote",
+    "quote": "We must not allow an unfortunate incident to extinguish the light of kindness.",
+    "who": "Bola Ahmed Tinubu, President",
+    "at": "safely"
+   },
+   "say": "President Bola Tin-oo-boo says compassion must be extended safely and with dignity."
+  },
+  {
+   "text": "ABC News reports that family members went to the hospital to identify the victims after twelve people were injured in the southern Nigeria tragedy.",
+   "src": "ABC News",
+   "vis": {
+    "type": "photo",
+    "photo": "img-3.jpg",
+    "caption": "Hospital Identification",
+    "see": "hospital victims family",
+    "credit": "File photo: Otomeonoge, CC BY-SA 4.0"
+   },
+   "id": "05-photo"
+  },
+  {
+   "id": "06-outro",
+   "text": "How do we stop simple mistakes like this costing lives? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How do we stop simple mistakes like this costing lives?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Fotos GOVBA, CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Base_Comunit%C3%A1ria_de_Seguran%C3%A7a_do_Calabar_-_5660894147.jpg",
+   "title": "Base Comunitária de Segurança do Calabar - 5660894147.jpg",
+   "q": "Calabar"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: Otomeonoge, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Annual_calabar_carnival,_cross_river_state_03.jpg",
+   "title": "Annual calabar carnival, cross river state 03.jpg",
+   "q": "Calabar Cross River"
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: Zouzou Wizman from Rennes, France, CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:2005_market_Lagos_Nigeria_12129001.jpg",
+   "title": "2005 market Lagos Nigeria 12129001.jpg",
+   "q": "Nigeria market"
+  },
+  {
+   "file": "img-3.jpg",
+   "credit": "File photo: Otomeonoge, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Calabar_carnival_9.jpg",
+   "title": "Calabar carnival 9.jpg",
+   "q": "Calabar"
+  },
+  {
+   "file": "img-4.jpg",
+   "credit": "File photo: Lovelyn Obiakor, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Poverty_in_Nigeria.jpg",
+   "title": "Poverty in Nigeria.jpg",
+   "q": "Nigeria poverty"
+  }
+ ],
+ "clips": [],
+ "ipa": {
+  "Nigeria": "naɪˈdʒɪəɹiə",
+  "Tin-oo-boo": "tɪnˈuːbuː"
+ },
+ "ms_voice": "en-US-Brian:DragonHDLatestNeural",
+ "ms_fallback": "en-US-BrianNeural",
+ "ms_rate": "+0%",
+ "ms_pitch": "+0Hz",
+ "ms_volume": "+0%",
+ "ms_punch": "soft"
+}
