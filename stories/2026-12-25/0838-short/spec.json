@@ -1,0 +1,310 @@
+{
+ "id": "0838-short",
+ "flavor": "care",
+ "format": "short",
+ "style": "journalism",
+ "tone": "conflict",
+ "comp": "studio",
+ "voice": "ms:en-US-SerenaMultilingualNeural",
+ "date": "Dec 25, 2026",
+ "region": "United States and Cuba",
+ "title": "Trump Says US Will Decide on Military Action Against Cuba #shorts",
+ "story": "Trump says ‘we’ll figure out’ over the next few weeks whether to take military action against Cuba",
+ "sources": [
+  "Outlook India: https://www.outlookindia.com/international/donald-trump-us-military-action-cuba-threat",
+  "Bastille Post: https://www.bastillepost.com/global/article/6486056-trump-says-us-to-review-military-action-against-cuba-in-coming-weeks",
+  "DW: https://www.dw.com/en/trump-doesn-t-rule-out-us-military-action-against-cuba/a-80293716?maca=en-rss-en-all-1573-rdf",
+  "CNA: https://www.channelnewsasia.com/world/donald-trump-weighing-cuba-military-action-necessary-nbc-6736626",
+  "BBC: https://www.bbc.co.uk/news/videos/ckedd9l0edl9o?at_medium=RSS&at_campaign=rss"
+ ],
+ "image_queries": [
+  "Donald Trump",
+  "Havana Cuba"
+ ],
+ "footage_queries": [
+  "Donald Trump",
+  "Havana Cuba",
+  "Guantanamo Bay",
+  "White House Washington",
+  "US Navy ships",
+  "Cuban flag",
+  "Mar-a-Lago",
+  "US military drills",
+  "Washington DC",
+  "Capitol building"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "President Trump says the United States will figure out over the next few weeks whether to take military action against Cuba.",
+   "src": "Outlook India",
+   "vis": {
+    "type": "headline",
+    "kicker": "CUBA ACTION",
+    "big": "US MIGHT TAKE\nMILITARY STEPS",
+    "sub": "Trump speaks on plans",
+    "subAt": "Trump",
+    "photo": "img-0.jpg",
+    "see": "Donald Trump",
+    "credit": "File photo: Ali Shaker/VOA, Public domain"
+   }
+  },
+  {
+   "id": "01-photo",
+   "text": "Tensions escalated after American Special Forces captured Venezuelan President Nicolas Maduro earlier this year.",
+   "src": "Outlook India",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-0.mp4",
+    "caption": "Tensions rise in the region",
+    "at": "Maduro",
+    "see": "Nicolas Maduro",
+    "credit": "FILE FOOTAGE: The White House, 2025, Public domain"
+   },
+   "say": "Tensions escalated after American Special Forces captured Venezuelan President Nicolas muh-doo-roh earlier this year."
+  },
+  {
+   "id": "02-number",
+   "text": "The administration then imposed a strict oil blockade and sanctions, leading to food shortages across the island.",
+   "src": "Bastille Post",
+   "vis": {
+    "type": "number",
+    "title": "People struggling",
+    "items": [
+     {
+      "value": "9 million",
+      "label": "people facing food shortages"
+     }
+    ],
+    "bg": "clip-2.mp4",
+    "credit": "FILE FOOTAGE: The White House, 2025, Public domain"
+   }
+  },
+  {
+   "id": "03-quote",
+   "text": "Trump stated his administration does not want any threat to the United States.",
+   "src": "DW",
+   "vis": {
+    "type": "quote",
+    "quote": "We don't want them to have military, where there's any threat, even a small threat to the United States.",
+    "who": "Donald Trump, US President",
+    "at": "threat",
+    "bg": "clip-3.mp4",
+    "credit": "FILE FOOTAGE: The White House, 2025, Public domain"
+   }
+  },
+  {
+   "id": "04-headline",
+   "text": "Cuban President Miguel Díaz-Canel warned that any invading force would face \"hell on earth.\"",
+   "src": "Bastille Post",
+   "vis": {
+    "type": "headline",
+    "kicker": "HAVANA WARNING",
+    "big": "HELL ON EARTH\nFOR INVADERS",
+    "sub": "Cuba ready for conflict",
+    "subAt": "warned",
+    "photo": "clip-1.mp4",
+    "see": "Miguel Diaz-Canel",
+    "credit": "FILE FOOTAGE: The White House, 2025, Public domain"
+   }
+  },
+  {
+   "id": "05-outro",
+   "text": "Experts say an invasion could bring heavy costs, but the White House has not confirmed any final attack. What do you think? Tell us in the comments. Follow for news every hour.",
+   "src": "Outlook India",
+   "vis": {
+    "type": "outro",
+    "q": "What stops nations from repeating past conflicts?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Ali Shaker/VOA, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Donald_Trump_RNC_July_2016.jpg",
+   "title": "Donald Trump RNC July 2016.jpg",
+   "q": "Donald Trump"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: Fabio Rodrigues Pozzebom/ABr Derivative work: Coronades (tal, CC BY 3.0 br",
+   "page": "https://commons.wikimedia.org/wiki/File:Nicolas_Maduro_in_Brasilia.jpg",
+   "title": "Nicolas Maduro in Brasilia.jpg",
+   "q": "Nicolas Maduro"
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: UNASUR SG, CC BY-SA 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Miguel_Diaz-Canel_en_UNASUR.jpg",
+   "title": "Miguel Diaz-Canel en UNASUR.jpg",
+   "q": "Miguel Diaz-Canel"
+  },
+  {
+   "file": "img-3.jpg",
+   "credit": "File photo: Fulton County Sheriff's Office, State of Georgia, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Donald_Trump_mugshot.jpg",
+   "title": "Donald Trump mugshot.jpg",
+   "q": "Donald Trump"
+  },
+  {
+   "file": "img-4.jpg",
+   "credit": "File photo: Jorge Royan, CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Havana_-_Cuba_-_Man_giving_a_V_sign_-_1326.jpg",
+   "title": "Havana - Cuba - Man giving a V sign - 1326.jpg",
+   "q": "Havana Cuba"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: The White House, 2025, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:President_Trump_at_Daytona_500_-_We_Brought_the_American_Spirit_Back_in_Less_Than_Four_Weeks.webm",
+   "title": "President Trump at Daytona 500 - We Brought the American Spirit Back in Less Than Four Weeks.webm",
+   "q": "Donald Trump",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: The White House, 2025, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:President_Trump_at_Daytona_500_-_We_Brought_the_American_Spirit_Back_in_Less_Than_Four_Weeks.webm",
+   "title": "President Trump at Daytona 500 - We Brought the American Spirit Back in Less Than Four Weeks.webm",
+   "q": "Donald Trump",
+   "seg": 1
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "FILE FOOTAGE: The White House, 2025, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:President_Trump_at_Daytona_500_-_We_Brought_the_American_Spirit_Back_in_Less_Than_Four_Weeks.webm",
+   "title": "President Trump at Daytona 500 - We Brought the American Spirit Back in Less Than Four Weeks.webm",
+   "q": "Donald Trump",
+   "seg": 2
+  },
+  {
+   "file": "clip-3.mp4",
+   "credit": "FILE FOOTAGE: The White House, 2025, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:President_Trump_Arrives_Dade_-_Collier_Training_and_Transition_Airport,_July_01,_2025.webm",
+   "title": "President Trump Arrives Dade - Collier Training and Transition Airport, July 01, 2025.webm",
+   "q": "Donald Trump",
+   "seg": 0
+  },
+  {
+   "file": "clip-4.mp4",
+   "credit": "FILE FOOTAGE: The White House, 2025, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:President_Trump_Arrives_Dade_-_Collier_Training_and_Transition_Airport,_July_01,_2025.webm",
+   "title": "President Trump Arrives Dade - Collier Training and Transition Airport, July 01, 2025.webm",
+   "q": "Donald Trump",
+   "seg": 1
+  },
+  {
+   "file": "clip-5.mp4",
+   "credit": "FILE FOOTAGE: The White House, 2025, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:President_Trump_Arrives_Dade_-_Collier_Training_and_Transition_Airport,_July_01,_2025.webm",
+   "title": "President Trump Arrives Dade - Collier Training and Transition Airport, July 01, 2025.webm",
+   "q": "Donald Trump",
+   "seg": 2
+  },
+  {
+   "file": "clip-6.mp4",
+   "credit": "FILE FOOTAGE: U.S. Navy video by Emily McCamy, Take, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Under_Pressure-_Corpsmen_Test_Combat_Medical_Skills_During_TCCC_Training_in_Guantanamo_Bay_(1025493).webm",
+   "title": "Under Pressure- Corpsmen Test Combat Medical Skills During TCCC Training in Guantanamo Bay (1025493).webm",
+   "q": "Guantanamo Bay",
+   "seg": 0
+  },
+  {
+   "file": "clip-7.mp4",
+   "credit": "FILE FOOTAGE: The Trump White House, 2025, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:2025_White_House_Easter_Egg_Roll.webm",
+   "title": "2025 White House Easter Egg Roll.webm",
+   "q": "White House Washington",
+   "seg": 0
+  },
+  {
+   "file": "clip-8.mp4",
+   "credit": "FILE FOOTAGE: The Trump White House, 2025, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:2025_White_House_Easter_Egg_Roll.webm",
+   "title": "2025 White House Easter Egg Roll.webm",
+   "q": "White House Washington",
+   "seg": 1
+  },
+  {
+   "file": "clip-9.mp4",
+   "credit": "FILE FOOTAGE: U.S. Navy, 2018, CC BY 3.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:U.S._Navy_Ships_Sortie_Out_of_Naval_Station_Norfolk_Prior_to_Hurricane_Florence.webm",
+   "title": "U.S. Navy Ships Sortie Out of Naval Station Norfolk Prior to Hurricane Florence.webm",
+   "q": "US Navy ships",
+   "seg": 0
+  },
+  {
+   "file": "clip-10.mp4",
+   "credit": "FILE FOOTAGE: U.S. Navy, 2018, CC BY 3.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:U.S._Navy_Ships_Sortie_Out_of_Naval_Station_Norfolk_Prior_to_Hurricane_Florence.webm",
+   "title": "U.S. Navy Ships Sortie Out of Naval Station Norfolk Prior to Hurricane Florence.webm",
+   "q": "US Navy ships",
+   "seg": 1
+  },
+  {
+   "file": "clip-11.mp4",
+   "credit": "FILE FOOTAGE: U.S. Navy, 2018, CC BY 3.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:U.S._Navy_Ships_Sortie_Out_of_Naval_Station_Norfolk_Prior_to_Hurricane_Florence.webm",
+   "title": "U.S. Navy Ships Sortie Out of Naval Station Norfolk Prior to Hurricane Florence.webm",
+   "q": "US Navy ships",
+   "seg": 2
+  },
+  {
+   "file": "clip-12.mp4",
+   "credit": "FILE FOOTAGE: U.S. Department of State, 2015, Public domain (US government, DVIDS)",
+   "old": true,
+   "rel": true,
+   "page": "https://www.dvidshub.net/video/415693/hanging-cuban-flag",
+   "title": "Hanging of Cuban Flag",
+   "q": "Cuban flag",
+   "seg": 0
+  },
+  {
+   "file": "clip-13.mp4",
+   "credit": "FILE FOOTAGE: G. Edward Johnson, 2026, CC BY 4.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:DC_Streetcar_3rd_and_H_Streets_NE_Washington_DC_2026-03-18_13-16-37_1.webm",
+   "title": "DC Streetcar 3rd and H Streets NE Washington DC 2026-03-18 13-16-37 1.webm",
+   "q": "Washington DC",
+   "seg": 0
+  }
+ ],
+ "ipa": {
+  "muh-doo-roh": "məˈdʊɹoʊ"
+ },
+ "ms_voice": "en-US-Serena:DragonHDLatestNeural",
+ "ms_fallback": "en-US-SerenaMultilingualNeural",
+ "ms_rate": "+0%",
+ "ms_pitch": "+0Hz",
+ "ms_volume": "+0%",
+ "ms_punch": "soft"
+}
