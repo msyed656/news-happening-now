@@ -1,25 +1,6 @@
 {
  "checks": [
   {
-   "at": "2026-12-20T08:05:45.115Z",
-   "ok": false,
-   "problems": [
-    {
-     "what": "Run 50592487860 failed",
-     "detail": "No story passed the fact check this hour (fewer than 2 independent outlets). Nothing was published, on purpose.",
-     "fix": "retry",
-     "log": "make\tMake the video\t2026-12-20T08:04:40.0968055Z if (!cands.length && !process.env.BRIEF) throw new Error('no new trending world story found');\nmake\tMake the video\t2026-12-20T08:04:40.0975792Z Error: no new trending world story found\nmake\tMake the video\t2026-12-20T08:04:40.1012186Z ##[error]Process completed with exit code 1."
-    },
-    {
-     "what": "Run 50592045469 failed",
-     "detail": "The script did not pass the format gate.",
-     "fix": "retry",
-     "log": "make\tMake the video\t2026-12-20T07:14:38.3923199Z if (spec.pronunciation_hold?.length) throw new Error(`pronunciation still wrong for: ${spec.pronunciation_hold.join(', ')} (add a respelling to kit/qa/news-terms.tsv); not uploaded`);\nmake\tMake the video\t2026-12-20T07:14:38.3925843Z Error: pronunciation still wrong for: Bundibugyo, Ghebergesus (add a respelling to kit/qa/news-terms.tsv); not uploaded\nmake\tMake the video\t2026-12-20T07:14:38.3989531Z UPLOAD FAILED: \nmake\tMake the video\t2026-12-20T07:14:38.4418708Z ##[error]Process completed with exit code 1."
-    }
-   ],
-   "actions": []
-  },
-  {
    "at": "2026-12-20T08:18:14.897Z",
    "ok": false,
    "problems": [
@@ -8115,7 +8096,30 @@
     }
    ],
    "actions": []
+  },
+  {
+   "at": "2026-12-25T22:15:09.060Z",
+   "ok": false,
+   "problems": [
+    {
+     "what": "4-hourly long-form is late",
+     "detail": "last one uploaded 13.2 h ago: https://youtube.com/shorts/rUWpD8sm2pE"
+    },
+    {
+     "what": "Run 51848083318 failed",
+     "detail": "No story passed the fact check this hour (fewer than 2 independent outlets). Nothing was published, on purpose.",
+     "fix": "retry",
+     "log": "make\tMake the video\t2026-12-25T21:39:37.7606383Z if (!story) throw new Error('no candidate had 2+ independent sources; nothing made');\nmake\tMake the video\t2026-12-25T21:39:37.7608458Z Error: no candidate had 2+ independent sources; nothing made\nmake\tMake the video\t2026-12-25T21:39:37.7723804Z ##[error]Process completed with exit code 1."
+    },
+    {
+     "what": "Run 51840445929 failed",
+     "detail": "The script did not pass the format gate.",
+     "fix": "retry",
+     "log": "make\tMake the video\t2026-12-25T21:26:02.2419926Z if (!out) throw new Error('script failed the format gate');\nmake\tMake the video\t2026-12-25T21:26:02.2438742Z Error: script failed the format gate\nmake\tMake the video\t2026-12-25T21:26:02.2526557Z ##[error]Process completed with exit code 1."
+    }
+   ],
+   "actions": []
   }
  ],
- "status": "4-hourly long-form is late; Run 51848083318 failed; Run 51840445929 failed; Run 51830936267 failed"
+ "status": "4-hourly long-form is late; Run 51848083318 failed; Run 51840445929 failed"
 }
