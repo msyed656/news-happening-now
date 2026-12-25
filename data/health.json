@@ -1,12 +1,6 @@
 {
  "checks": [
   {
-   "at": "2026-12-19T22:21:41.333Z",
-   "ok": true,
-   "problems": [],
-   "actions": []
-  },
-  {
    "at": "2026-12-19T22:36:49.028Z",
    "ok": true,
    "problems": [],
@@ -7718,7 +7712,20 @@
     }
    ],
    "actions": []
+  },
+  {
+   "at": "2026-12-25T11:12:11.271Z",
+   "ok": false,
+   "problems": [
+    {
+     "what": "Run 51762227870 failed",
+     "detail": "No story passed the fact check this hour (fewer than 2 independent outlets). Nothing was published, on purpose.",
+     "fix": "retry",
+     "log": "make\tMake the video\t2026-12-25T10:45:52.5549694Z topic scoring skipped: Gemini kept failing\nmake\tMake the video\t2026-12-25T10:46:24.0359558Z if (!story) throw new Error('no candidate had 2+ independent sources; nothing made');\nmake\tMake the video\t2026-12-25T10:46:24.0360636Z Error: no candidate had 2+ independent sources; nothing made\nmake\tMake the video\t2026-12-25T10:46:24.0475342Z ##[error]Process completed with exit code 1."
+    }
+   ],
+   "actions": []
   }
  ],
- "status": "Run 51762227870 failed; Run 51751871148 failed"
+ "status": "Run 51762227870 failed"
 }
