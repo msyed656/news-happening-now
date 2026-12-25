@@ -1,0 +1,239 @@
+{
+ "id": "2239-short",
+ "flavor": "news",
+ "format": "short",
+ "style": "editorial",
+ "tone": "tragedy",
+ "comp": "studio",
+ "voice": "ms:en-US-SerenaMultilingualNeural",
+ "date": "Dec 25, 2026",
+ "region": "New York",
+ "title": "Family Killed After Freeing Wrongly Accused Son From Jail #shorts",
+ "story": "New York family killed in car crash while driving wrongly accused son home from jail",
+ "sources": [
+  "The Rio Times: https://www.riotimesonline.com/dominican-family-four-die-new-york-crash/",
+  "New York Post: https://nypost.com/2026/12/25/us-news/tragic-twist-for-wrongly-accused-nyc-man-killed-with-kin-in-crash-on-way-home-from-jail/",
+  "Yahoo: https://www.yahoo.com/news/articles/brooklyn-family-dies-devastating-ny-153400811.html",
+  "NNY360: https://www.nny360.com/news/statenews/brooklyn-family-dies-in-devastating-crash-while-driving-exonerated-son-home/article_b38b7f6e-2da3-5cc6-9419-48a853756e60.html"
+ ],
+ "image_queries": [
+  "Interstate 87 New York",
+  "Brooklyn New York"
+ ],
+ "footage_queries": [
+  "Interstate 87 New York",
+  "New York State Thruway",
+  "Lowville New York",
+  "Lewis County jail",
+  "Brooklyn New York street",
+  "Dominican Republic flag",
+  "Saugerties New York highway",
+  "U.S. Marshals badge",
+  "New York State Police car",
+  "Box truck highway"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "A New York family driving their newly freed son home from jail died in a highway crash.",
+   "src": "The Rio Times, New York Post, Yahoo",
+   "vis": {
+    "type": "headline",
+    "kicker": "TRAGIC WRECK",
+    "big": "Family Killed Driving Son | Home From Jail",
+    "sub": "Four family members died in highway crash",
+    "subAt": "family",
+    "photo": "img-0.jpg",
+    "see": "Interstate 87 New York",
+    "credit": "File photo: bobbsled, CC BY-SA 2.0"
+   }
+  },
+  {
+   "id": "01-photo",
+   "text": "Jordy López spent days in Lewis County jail before officials dropped his rape charge.",
+   "src": "The Rio Times, Yahoo",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-2.mp4",
+    "caption": "Lewis County jail release",
+    "at": "jail",
+    "see": "Lewis County New York",
+    "credit": "FILE FOOTAGE: James H. White, 1899, Public domain"
+   }
+  },
+  {
+   "id": "02-headline",
+   "text": "The family picked him up and headed south to Brooklyn on Interstate 87.",
+   "src": "The Rio Times, New York Post, Yahoo",
+   "vis": {
+    "type": "headline",
+    "kicker": "THE JOURNEY",
+    "big": "Heading South | To Brooklyn",
+    "sub": "Traveling down Interstate 87",
+    "subAt": "South",
+    "photo": "clip-0.mp4",
+    "see": "Brooklyn New York",
+    "credit": "FILE FOOTAGE: James H. White, 1899, Public domain"
+   }
+  },
+  {
+   "id": "03-photo",
+   "text": "Police say a box truck rear-ended their car after they pulled over for a flat tire.",
+   "src": "The Rio Times, New York Post, Yahoo",
+   "vis": {
+    "type": "photo",
+    "photo": "img-2.jpg",
+    "caption": "Box truck crash on I-87",
+    "at": "truck",
+    "see": "New York State Thruway",
+    "credit": "File photo: Mr. Matté (if there is an issue with this image, contact me , CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "04-headline",
+   "text": "New York State Police report that the investigation into the crash is still ongoing.",
+   "src": "The Rio Times, New York Post",
+   "vis": {
+    "type": "headline",
+    "kicker": "INVESTIGATION",
+    "big": "Police Probe | Fatal Crash",
+    "sub": "No charges filed against truck driver",
+    "subAt": "investigation",
+    "photo": "clip-3.mp4",
+    "see": "New York State Police",
+    "credit": "FILE FOOTAGE: U.S. Coast Guard Great Lakes, 2021, Public domain (US government, DVIDS)"
+   }
+  },
+  {
+   "text": "The New York Post reported that twenty-five-year-old box truck driver Miguel Huezo Machado sustained injuries in the December crash on Interstate 87.",
+   "src": "New York Post",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-1.mp4",
+    "caption": "Box Truck Driver Injured",
+    "see": "Miguel Huezo Machado",
+    "credit": "FILE FOOTAGE: James H. White, 1899, Public domain"
+   },
+   "id": "05-photo",
+   "say": "The New York Post reported that twenty-five-year-old box truck driver Miguel Woezo Machado sustained injuries in the December crash on Interstate 87."
+  },
+  {
+   "id": "06-outro",
+   "text": "How do we stop administrative mistakes like wrongful arrests from triggering such tragedies? Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How can we prevent wrongful arrest tragedies?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: bobbsled, CC BY-SA 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Metric_speed_limit_on_southbound_Interstate_87_in_Champlain,_New_York,_USA.jpg",
+   "title": "Metric speed limit on southbound Interstate 87 in Champlain, New York, USA.jpg",
+   "q": "Interstate 87 New York"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: Dougtone, CC BY-SA 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Lewis_County,_New_York_-_5332931608.jpg",
+   "title": "Lewis County, New York - 5332931608.jpg",
+   "q": "Lewis County New York"
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: Mr. Matté (if there is an issue with this image, contact me , CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:New_York_State_Thruway_Authority_headquaters,_Aug_2022.jpg",
+   "title": "New York State Thruway Authority headquaters, Aug 2022.jpg",
+   "q": "New York State Thruway"
+  },
+  {
+   "file": "img-3.jpg",
+   "credit": "File photo: Dougtone, CC BY-SA 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Palisades_Interstate_Parkway_-_New_York_-_6820702537.jpg",
+   "title": "Palisades Interstate Parkway - New York - 6820702537.jpg",
+   "q": "Interstate 87 New York"
+  },
+  {
+   "file": "img-4.jpg",
+   "credit": "File photo: King of Hearts, CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Brooklyn_Botanic_Garden_New_York_May_2015_panorama_2.jpg",
+   "title": "Brooklyn Botanic Garden New York May 2015 panorama 2.jpg",
+   "q": "Brooklyn New York"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: James H. White, 1899, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:New_Brooklyn_to_New_York_via_Brooklyn_Bridge,_no._2_(1899).webm",
+   "title": "New Brooklyn to New York via Brooklyn Bridge, no. 2 (1899).webm",
+   "q": "Brooklyn New York",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: James H. White, 1899, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:New_Brooklyn_to_New_York_via_Brooklyn_Bridge,_no._2_(1899).webm",
+   "title": "New Brooklyn to New York via Brooklyn Bridge, no. 2 (1899).webm",
+   "q": "Brooklyn New York",
+   "seg": 1
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "FILE FOOTAGE: James H. White, 1899, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:New_Brooklyn_to_New_York_via_Brooklyn_Bridge,_no._2_(1899).webm",
+   "title": "New Brooklyn to New York via Brooklyn Bridge, no. 2 (1899).webm",
+   "q": "Brooklyn New York",
+   "seg": 2
+  },
+  {
+   "file": "clip-3.mp4",
+   "credit": "FILE FOOTAGE: U.S. Coast Guard Great Lakes, 2021, Public domain (US government, DVIDS)",
+   "old": true,
+   "rel": true,
+   "page": "https://www.dvidshub.net/video/824921/coast-guard-air-station-detroit-crew-hoists-female-vehicle-water-niagara-falls",
+   "title": "Coast Guard Air Station Detroit crew hoists female from vehicle in water at Niagara Falls",
+   "q": "New York State Police",
+   "seg": 0
+  },
+  {
+   "file": "clip-4.mp4",
+   "credit": "FILE FOOTAGE: Andre Carrotflower, 2022, CC BY-SA 4.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:NYC_Subway_trains_crossing_paths_on_the_Williamsburg_Bridge,_Williamsburg,_Brooklyn,_New_York_-_20221126.webm",
+   "title": "NYC Subway trains crossing paths on the Williamsburg Bridge, Williamsburg, Brooklyn, New York - 20221126.webm",
+   "q": "Brooklyn New York",
+   "seg": 0
+  },
+  {
+   "file": "clip-5.mp4",
+   "credit": "FILE FOOTAGE: Andre Carrotflower, 2022, CC BY-SA 4.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:NYC_Subway_trains_crossing_paths_on_the_Williamsburg_Bridge,_Williamsburg,_Brooklyn,_New_York_-_20221126.webm",
+   "title": "NYC Subway trains crossing paths on the Williamsburg Bridge, Williamsburg, Brooklyn, New York - 20221126.webm",
+   "q": "Brooklyn New York",
+   "seg": 1
+  }
+ ],
+ "ipa": {
+  "Woezo": "wˈɛzoʊ"
+ },
+ "ms_voice": "en-US-Serena:DragonHDLatestNeural",
+ "ms_fallback": "en-US-SerenaMultilingualNeural",
+ "ms_rate": "+0%",
+ "ms_pitch": "+0Hz",
+ "ms_volume": "+0%",
+ "ms_punch": "soft"
+}
