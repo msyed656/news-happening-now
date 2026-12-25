@@ -1,0 +1,196 @@
+{
+ "id": "1209-short",
+ "flavor": "news",
+ "format": "short",
+ "style": "journalism",
+ "tone": "serious",
+ "comp": "atlas",
+ "voice": "ms:en-US-SerenaMultilingualNeural",
+ "date": "Dec 25, 2026",
+ "region": "Norfolk",
+ "title": "Queen Camilla Misses Christmas Church Service Due To Flu #shorts",
+ "story": "Britain's Queen Camilla to miss Christmas church service as she recovers from flu",
+ "sources": [
+  "The Guardian: https://www.theguardian.com/uk-news/2026/dec/25/queen-camilla-miss-christmas-day-church-service-recovers-flu",
+  "Yahoo: https://www.yahoo.com/news/world/articles/britains-queen-camilla-miss-christmas-103325700.html",
+  "London Evening Standard: https://www.standard.co.uk/news/uk/queen-camilla-sandringham-church-service-flu-b1310193.html",
+  "CBS News: https://www.cbsnews.com/news/queen-camilla-british-royal-family-christmas-day-service-flu/",
+  "The News International: https://www.thenews.com.pk/latest/1429003-king-charles-arrives-at-christmas-day-church-service-with-prince-william-george"
+ ],
+ "image_queries": [
+  "Queen Camilla",
+  "Sandringham estate"
+ ],
+ "footage_queries": [
+  "Sandringham church Norfolk",
+  "King Charles III",
+  "Queen Camilla",
+  "St Mary Magdalene church",
+  "Sandringham estate",
+  "Prince William family",
+  "Buckingham Palace",
+  "Norfolk church Christmas",
+  "Royal family church",
+  "British royal family"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "Queen Camilla missed the traditional Christmas Day church service because of the flu, according to Yahoo.",
+   "src": "Yahoo",
+   "vis": {
+    "type": "headline",
+    "kicker": "ROYAL NEWS",
+    "big": "Camilla Misses | Christmas Service",
+    "sub": "Recovering from flu virus",
+    "subAt": "flu",
+    "photo": "img-1.jpg",
+    "see": "Queen Camilla",
+    "credit": "File photo: Rick Crowley, CC BY-SA 2.0"
+   }
+  },
+  {
+   "id": "01-photo",
+   "text": "King Charles led other members of the royal family to St Mary Magdalene church without her, reports The Guardian.",
+   "src": "The Guardian",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-3.mp4",
+    "see": "King Charles III",
+    "caption": "King Charles at Sandringham",
+    "at": "church",
+    "credit": "FILE FOOTAGE: 316th Wing, 2026, Public domain (US government, DVIDS)",
+    "photo2": "clip-2.mp4",
+    "credit2": "FILE FOOTAGE: The White House, 2026, Public domain"
+   },
+   "say": "King Charles led other members of the royal family to St Mary Magdalin church without her, reports The Guardian."
+  },
+  {
+   "id": "02-quote",
+   "text": "A Buckingham Palace spokesperson said her majesty is recovering from a seasonal flu virus and has been advised to prioritise rest.",
+   "src": "Yahoo",
+   "vis": {
+    "type": "quote",
+    "quote": "Her majesty is recovering from a seasonal flu virus and has been advised by doctors to prioritise rest.",
+    "who": "Buckingham Palace spokesperson",
+    "at": "recovering",
+    "bg": "clip-1.mp4",
+    "credit": "FILE FOOTAGE: The White House, 2026, Public domain"
+   }
+  },
+  {
+   "id": "03-headline",
+   "text": "The Guardian reports she hopes to join the family for some elements of private celebrations later in the day.",
+   "src": "The Guardian",
+   "vis": {
+    "type": "headline",
+    "kicker": "PRIVATE CELEBRATIONS",
+    "big": "Hopes To Join | Later Today",
+    "sub": "Private family time",
+    "subAt": "celebrations",
+    "photo": "clip-0.mp4",
+    "see": "Sandringham estate",
+    "credit": "FILE FOOTAGE: The White House, 2026, Public domain",
+    "photo2": "clip-4.mp4",
+    "credit2": "FILE FOOTAGE: 316th Wing, 2026, Public domain (US government, DVIDS)"
+   }
+  },
+  {
+   "id": "04-number",
+   "text": "London Evening Standard notes she previously missed the Christmas Day service in 2018 due to a cold. What do you think? Tell us in the comments. Follow for news every hour.",
+   "src": "London Evening Standard",
+   "vis": {
+    "type": "outro",
+    "title": "Previous Absence",
+    "items": [
+     {
+      "value": "2018",
+      "label": "Missed service due to cold",
+      "at": "2018"
+     }
+    ],
+    "q": "What do you think?",
+    "cta": "Follow for news every hour",
+    "bg": "clip-0.mp4",
+    "credit": "FILE FOOTAGE: The White House, 2026, Public domain"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Peter Jeffery, CC BY-SA 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Sandringham_Estate_Gardens_-_geograph.org.uk_-_6768483.jpg",
+   "title": "Sandringham Estate Gardens - geograph.org.uk - 6768483.jpg",
+   "q": "Sandringham estate"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: Rick Crowley, CC BY-SA 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Lake_in_Sandringham_Estate_-_geograph.org.uk_-_6149188.jpg",
+   "title": "Lake in Sandringham Estate - geograph.org.uk - 6149188.jpg",
+   "q": "Sandringham estate"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: The White House, 2026, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:President_Trump_and_the_First_Lady_Welcome_King_Charles_III_and_Queen_Camilla_for_State_Visit.webm",
+   "title": "President Trump and the First Lady Welcome King Charles III and Queen Camilla for State Visit.webm",
+   "q": "Queen Camilla",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: The White House, 2026, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:President_Trump_and_the_First_Lady_Welcome_King_Charles_III_and_Queen_Camilla_for_State_Visit.webm",
+   "title": "President Trump and the First Lady Welcome King Charles III and Queen Camilla for State Visit.webm",
+   "q": "Queen Camilla",
+   "seg": 1
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "FILE FOOTAGE: The White House, 2026, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:President_Trump_and_the_First_Lady_Welcome_King_Charles_III_and_Queen_Camilla_for_State_Visit.webm",
+   "title": "President Trump and the First Lady Welcome King Charles III and Queen Camilla for State Visit.webm",
+   "q": "Queen Camilla",
+   "seg": 2
+  },
+  {
+   "file": "clip-3.mp4",
+   "credit": "FILE FOOTAGE: 316th Wing, 2026, Public domain (US government, DVIDS)",
+   "old": true,
+   "rel": true,
+   "page": "https://www.dvidshub.net/video/1006560/king-charles-iii-concludes-us-state-visit",
+   "title": "King Charles III concludes U.S. state visit",
+   "q": "King Charles III",
+   "seg": 0
+  },
+  {
+   "file": "clip-4.mp4",
+   "credit": "FILE FOOTAGE: 316th Wing, 2026, Public domain (US government, DVIDS)",
+   "old": true,
+   "rel": true,
+   "page": "https://www.dvidshub.net/video/1004208/king-charles-iii-and-queen-camilla-arrive-joint-base-andrews-state-visit",
+   "title": "King Charles III and Queen Camilla arrive at Joint Base Andrews for state visit",
+   "q": "King Charles III",
+   "seg": 0
+  }
+ ],
+ "ipa": {
+  "Magdalin": "ˈmæɡdəlɪn"
+ },
+ "ms_voice": "en-US-Serena:DragonHDLatestNeural",
+ "ms_fallback": "en-US-SerenaMultilingualNeural",
+ "ms_rate": "+0%",
+ "ms_pitch": "+0Hz",
+ "ms_volume": "+0%",
+ "ms_punch": "soft"
+}
