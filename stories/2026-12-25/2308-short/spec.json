@@ -1,0 +1,174 @@
+{
+ "id": "2308-short",
+ "flavor": "mystery",
+ "format": "short",
+ "style": "collage",
+ "tone": "light",
+ "comp": "atlas",
+ "voice": "ms:en-US-SerenaMultilingualNeural",
+ "date": "Dec 25, 2026",
+ "region": "Global",
+ "title": "Australia Sees Rare White Christmas Amid Global Celebrations #shorts",
+ "story": "Photos: Christmas Celebrations Around the World",
+ "sources": [
+  "The Eagle-Tribune: https://www.eagletribune.com/region/festive-folklore-dazzling-lights-and-sacred-rituals-mark-the-holiday-season-around-the-world-in/article_b4acf712-9108-5643-9be1-1da8307bc0a0.html",
+  "The BayNet: https://thebaynet.com/christmas-traditions-from-around-the-world-to-southern-maryland-what-are-yours/",
+  "The Independent: https://www.independent.co.uk/news/world/santa-norad-tracker-christmas-2026-live-updates-b3108349.html"
+ ],
+ "image_queries": [
+  "Snowy Mountains New South Wales",
+  "Norad command center"
+ ],
+ "footage_queries": [
+  "Snowy Mountains New South Wales",
+  "Norad command center",
+  "Frankfurt Christmas market",
+  "Sydney summer weather",
+  "Catalonia Tio de Nadal",
+  "Sweden Lucia celebration",
+  "Japan KFC Christmas Eve",
+  "Italy La Befana",
+  "Moon over Earth",
+  "Santa Claus decorations"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "Australia just experienced a rare white Christmas as freak snowfall covered the mountains after summer heatwaves.",
+   "src": "The Independent",
+   "vis": {
+    "type": "headline",
+    "kicker": "Rare Snow",
+    "big": "Australia Sees | White Christmas",
+    "sub": "Snowy Mountains snow",
+    "subAt": "snowfall",
+    "photo": "clip-0.mp4",
+    "see": "Snowy Mountains New South Wales",
+    "credit": "Footage: NORAD Tracks Santa, 2026, Public domain (US government, DVIDS)"
+   }
+  },
+  {
+   "id": "01-photo",
+   "text": "People worldwide marked the holiday with local events, like feeding a hollow log in Spain and eating KFC in Japan.",
+   "src": "The Eagle-Tribune, The BayNet",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-2.mp4",
+    "caption": "Global holiday traditions",
+    "at": "worldwide",
+    "see": "Christmas market Frankfurt",
+    "credit": "FILE FOOTAGE: NORAD Tracks Santa, 2025, Public domain (US government, DVIDS)"
+   }
+  },
+  {
+   "id": "02-number",
+   "text": "A massive Christmas supermoon lit up the skies, coming within about 357,000 km of Earth.",
+   "src": "The Independent",
+   "vis": {
+    "type": "number",
+    "title": "Supermoon distance",
+    "items": [
+     {
+      "value": "357,000 km",
+      "label": "distance from Earth",
+      "at": "357,000"
+     }
+    ],
+    "bg": "clip-0.mp4",
+    "credit": "Footage: NORAD Tracks Santa, 2026, Public domain (US government, DVIDS)"
+   }
+  },
+  {
+   "id": "03-photo",
+   "text": "Norad wrapped up its 71-year tradition of tracking Santa Claus across the globe.",
+   "src": "The Independent",
+   "vis": {
+    "type": "photo",
+    "photo": "img-1.jpg",
+    "caption": "Norad tracking operation",
+    "at": "Norad",
+    "see": "Norad headquarters",
+    "credit": "File photo: Colten Tessness, Public domain"
+   }
+  },
+  {
+   "id": "04-quote",
+   "text": "Officials said they brought people together across borders, cultures, and languages during the 20-hour operation.",
+   "src": "The Independent",
+   "vis": {
+    "type": "headline",
+    "big": "Norad official account on X",
+    "sub": "",
+    "photo": "clip-1.mp4",
+    "see": "Norad official account on X",
+    "credit": "FILE FOOTAGE: Natochannel, 2017, Public domain (US government, DVIDS)"
+   }
+  },
+  {
+   "id": "05-outro",
+   "text": "What global holiday tradition would you want to try? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "What holiday tradition would you try?",
+    "cta": "Follow for news every hour",
+    "bg": "clip-1.mp4",
+    "credit": "FILE FOOTAGE: Natochannel, 2017, Public domain (US government, DVIDS)"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Anneli Salo, CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Frankfurt_Christmas_Market_IM1331_New_Street_C.JPG",
+   "title": "Frankfurt Christmas Market IM1331 New Street C.JPG",
+   "q": "Christmas market Frankfurt"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: Colten Tessness, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:RCAF_personnel_at_NORAD_and_U.S._Northern_Command_headquarters.jpg",
+   "title": "RCAF personnel at NORAD and U.S. Northern Command headquarters.jpg",
+   "q": "Norad headquarters"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "Footage: NORAD Tracks Santa, 2026, Public domain (US government, DVIDS)",
+   "old": false,
+   "rel": true,
+   "page": "https://www.dvidshub.net/video/1033675/2026-norad-tracks-santa-set-up-underway",
+   "title": "2026 NORAD Tracks Santa Set-Up Underway",
+   "q": "Norad command center",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: Natochannel, 2017, Public domain (US government, DVIDS)",
+   "old": true,
+   "rel": true,
+   "page": "https://www.dvidshub.net/video/577077/nordic-soldiers-christmas-decorating-kabul",
+   "title": "Nordic soldiers Christmas decorating in Kabul",
+   "q": "Santa Claus decorations",
+   "seg": 0
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "FILE FOOTAGE: NORAD Tracks Santa, 2025, Public domain (US government, DVIDS)",
+   "old": true,
+   "rel": true,
+   "page": "https://www.dvidshub.net/video/991616/norad-tracks-santa-2025",
+   "title": "NORAD Tracks Santa 2025",
+   "q": "Norad command center",
+   "seg": 0
+  }
+ ],
+ "ms_voice": "en-US-Serena:DragonHDLatestNeural",
+ "ms_fallback": "en-US-SerenaMultilingualNeural",
+ "ms_rate": "+0%",
+ "ms_pitch": "+0Hz",
+ "ms_volume": "+0%",
+ "ms_punch": "soft"
+}
