@@ -17,7 +17,7 @@ const at = (sc: Scene, word?: string, fb = 0.35) => { const w = word && sc.words
 const rnd = (n: number) => { const x = Math.sin(n * 127.1 + 11.7) * 43758.5453; return x - Math.floor(x); };
 
 // ---------- geography ----------
-const ALIAS: Record<string, string> = { us: 'United States of America', usa: 'United States of America', unitedstates: 'United States of America', washington: 'United States of America', uk: 'United Kingdom', britain: 'United Kingdom', drc: 'Dem. Rep. Congo', gaza: 'Palestine', westbank: 'Palestine', palestinianterritories: 'Palestine', uae: 'United Arab Emirates', ivorycoast: "Côte d'Ivoire", beijing: 'China', moscow: 'Russia', kyiv: 'Ukraine', bethlehem: 'Palestine' };
+const ALIAS: Record<string, string> = { us: 'United States of America', usa: 'United States of America', unitedstates: 'United States of America', washington: 'United States of America', uk: 'United Kingdom', britain: 'United Kingdom', drc: 'Dem. Rep. Congo', drcongo: 'Dem. Rep. Congo', democraticrepublicofcongo: 'Dem. Rep. Congo', gaza: 'Palestine', westbank: 'Palestine', palestinianterritories: 'Palestine', uae: 'United Arab Emirates', ivorycoast: "Côte d'Ivoire", beijing: 'China', moscow: 'Russia', kyiv: 'Ukraine', bethlehem: 'Palestine', tehran: 'Iran', jerusalem: 'Israel', london: 'United Kingdom', paris: 'France' };
 const key = (s: any) => String(s || '').toLowerCase().normalize('NFD').replace(/[^a-z]/g, '');
 type Place = { f: any; c: [number, number]; r: number; name: string };
 let world: any = null; const cache: Record<string, Place | null> = {};
@@ -30,17 +30,29 @@ const place = (n: string): Place | null => {
   const c = geoCentroid(main) as [number, number]; const r = Math.max(...main.coordinates[0].map((p: any) => geoDistance(c, p)));
   return (cache[k] = { f, c, r, name: f.properties.NAME });
 };
+// Names that are not the country they look like: US states count as the United States, seas and part-names count as nothing,
+// and people's names or doubles (Jordan, Chad, Georgia) are never read as a country from narration.
+const STATES = 'alabama|alaska|arizona|arkansas|california|colorado|connecticut|delaware|florida|georgia|hawaii|idaho|illinois|indiana|iowa|kansas|kentucky|louisiana|maine|maryland|massachusetts|michigan|minnesota|mississippi|missouri|montana|nebraska|nevada|new hampshire|new jersey|new mexico|new york|north carolina|north dakota|ohio|oklahoma|oregon|pennsylvania|rhode island|south carolina|south dakota|tennessee|texas|utah|vermont|virginia|washington|west virginia|wisconsin|wyoming|los angeles|chicago|houston|miami|boston|san francisco|philadelphia|seattle|atlanta'.split('|');
+const NOT_PLACES = / (?:(?:south|east) china sea|gulf of mexico|sea of japan|indian ocean|northern ireland|new england|little italy) /g;
+const SKIP = new Set(['jordan', 'chad', 'georgia', 'jersey', 'guernsey', 'turkey']);
+const plain = (text: string) => ` ${text.replace(/U\.S\.A?\.?/g, 'usa').replace(/U\.K\.?/g, 'uk').toLowerCase().replace(/[^\p{L}\s]/gu, ' ').replace(/\s+/g, ' ').trim()} `.replace(NOT_PLACES, ' ');
+const caucasus = (s: string) => / (tbilisi|georgian|georgians|caucasus) /.test(s);
 // a country named in the narration ("U.S." counts); short names must match as whole words
 const mentioned = (text: string): Place[] => {
-  const s = ` ${text.replace(/U\.S\.A?\.?/g, 'usa').replace(/U\.K\.?/g, 'uk').toLowerCase().replace(/[^\p{L}\s]/gu, ' ').replace(/\s+/g, ' ')} `; const out: [number, Place][] = [];
-  const add = (n: string) => { const i = s.indexOf(` ${n.toLowerCase()} `); if (i >= 0) { const p = place(n); if (p && !out.some((x) => x[1] === p)) out.push([i, p]); } };
-  world.features.forEach((f: any) => { add(f.properties.NAME); add(f.properties.NAME_EN || ''); }); ['usa', 'uk', 'britain', 'united states', 'gaza', 'west bank', 'beijing', 'moscow', 'kyiv', 'bethlehem', 'washington'].forEach(add);
+  let s = plain(text); if (!caucasus(s)) STATES.forEach((x) => { s = s.split(` ${x} `).join(' usa '); }); const out: [number, Place][] = [];
+  // longest names first, and each match is blanked out, so "Papua New Guinea" never also counts as Guinea
+  const add = (n: string) => { if (SKIP.has(key(n)) && !(key(n) === 'georgia' && caucasus(s))) return; const q = ` ${plain(n).trim()} `; const i = q.length > 2 ? s.indexOf(q) : -1; if (i < 0) return; const p = place(n); if (!p) return; s = s.split(q).join(` ${'_'.repeat(q.length - 2)} `); if (!out.some((x) => x[1] === p)) out.push([i, p]); };
+  const names: string[] = [...world.features.flatMap((f: any) => [f.properties.NAME, f.properties.NAME_EN || '', f.properties.ADMIN || '']), 'Democratic Republic of Congo', 'DR Congo', 'usa', 'uk', 'britain', 'united states', 'gaza', 'west bank', 'beijing', 'moscow', 'kyiv', 'bethlehem', 'tehran', 'jerusalem', 'london', 'paris'];
+  [...new Set(names)].sort((a, b) => b.length - a.length).forEach(add);
   return out.sort((a, b) => a[0] - b[0]).map((x) => x[1]);
 };
 type Cam = { c: [number, number]; s: number };
 type Plan = { cam: Cam; hi: { p: Place; t0: number; label?: string }[] };
 const plan = (tl: TL, W: number): Plan[] => {
-  const home = place(tl.region || '') || null; let last: Cam = { c: home ? home.c : [15, 25], s: W * 0.62 };
+  // the story's own country: its region (a state or city counts), else the first country on its maps or in its words
+  const all = tl.scenes.map((x) => x.text).join(' '); const inRegion = mentioned(tl.region || '')[0]; const exact = SKIP.has(key(tl.region)) && key(tl.region) !== 'georgia' ? place(tl.region!) : null;
+  const home = inRegion || exact || tl.scenes.flatMap((x) => (x.vis.type === 'map' ? x.vis.places || [] : [])).map((x: any) => place(x.name)).find(Boolean) || mentioned(all)[0] || null;
+  let last: Cam = { c: home ? home.c : [-35, 25], s: home ? W * 0.62 : W * 0.46 };
   return tl.scenes.map((sc) => {
     const v = sc.vis; let hi: Plan['hi'] = [];
     if (v.type === 'map') hi = (v.places || []).map((x: any, i: number) => ({ p: place(x.name)!, t0: at(sc, x.at, 0.3 + i * 0.6), label: x.label || x.name })).filter((x: any) => x.p);
@@ -117,18 +129,18 @@ const count = (v: string, p: number) => { const m = String(v).match(/^([^\d-]*)(
 type SP = { sc: Scene; t: number; W: number };
 const X = 76;
 const Headline: React.FC<SP> = ({ sc, t, W }) => {
-  const v = sc.vis; const lines = String(v.big || '').split('|').map((s) => s.trim()).filter(Boolean); const w = W - X * 2; const fs = Math.min(...lines.map((l) => fit(l, 150, w, 0.575)));
+  const v = sc.vis; const lines = String(v.big || '').split('|').map((s) => s.trim()).filter(Boolean); const w = W - X * 2; const one = Math.min(...lines.map((l) => fit(l, 150, w, 0.575))); const wrap = one < 96; const fs = wrap ? 98 : one;
   return (<><div style={{ position: 'absolute', left: X, top: 210, width: w }}>
     {v.kicker && <Rise t={t} t0={sc.start} style={{ fontFamily: 'JBMono', fontWeight: 700, fontSize: 36, letterSpacing: 4, color: C.gold, marginBottom: 22 }}>{v.kicker.toUpperCase()}</Rise>}
-    {lines.map((l, i) => <Rise key={i} t={t} t0={sc.start + 0.05 + i * 0.14}><span style={{ ...BIG, fontSize: fs, display: 'inline-block', whiteSpace: 'nowrap' }}>{l}{i === lines.length - 1 && <Marker p={inOut(clamp((t - sc.start - 0.5) / 0.5))} seed={sc.start + 3} />}</span></Rise>)}
-    {v.sub && <Rise t={t} t0={at(sc, v.subAt, 0.6)} style={{ marginTop: 20, fontFamily: 'Tinos', fontStyle: 'italic', fontSize: 62, color: C.cream, textShadow: '0 3px 14px rgba(0,0,0,0.8)' }}>{v.sub}</Rise>}
+    {lines.map((l, i) => <Rise key={i} t={t} t0={sc.start + 0.05 + i * 0.14}><span style={{ ...BIG, fontSize: fs, display: 'inline-block', whiteSpace: wrap ? 'normal' : 'nowrap' }}>{l}{i === lines.length - 1 && <Marker p={inOut(clamp((t - sc.start - 0.5) / 0.5))} seed={sc.start + 3} />}</span></Rise>)}
+    {v.sub && !wrap && <Rise t={t} t0={at(sc, v.subAt, 0.6)} style={{ marginTop: 20, fontFamily: 'Tinos', fontStyle: 'italic', fontSize: 62, color: C.cream, textShadow: '0 3px 14px rgba(0,0,0,0.8)' }}>{v.sub}</Rise>}
   </div>{v.photo && v.photo !== 'auto' && <Print file={v.photo} t={t} t0={sc.start + 0.2} box={[58, 740, W - 116, 610]} rot={-1.3} />}</>);
 };
 const NumberS: React.FC<SP> = ({ sc, t, W }) => {
   const v = sc.vis; const items = (v.items || [v]).slice(0, 3); const n = items.length; const step = n > 2 ? 360 : 460; const y0 = n > 1 ? 250 : 400;
   return (<>{v.title && <Rise t={t} t0={sc.start} style={{ position: 'absolute', left: X, top: 190, fontFamily: 'JBMono', fontWeight: 700, fontSize: 36, letterSpacing: 4, color: C.gold }}>{v.title.toUpperCase()}</Rise>}
-    {items.map((it: any, i: number) => { const said = at(sc, it.at, 0.3 + i * 1.2); const t0 = Math.min(said, sc.start + 0.3 + i * 0.5); const p = outExpo(clamp((t - t0) / Math.max(0.8, said - t0 + 0.4))); const fs = fit(String(it.value), n > 2 ? 220 : n > 1 ? 280 : 400, W - X * 2, 0.62);
-      return <div key={i}><Rise t={t} t0={t0} style={{ position: 'absolute', left: X, top: y0 + i * step }}><span style={{ ...BIG, letterSpacing: -8, fontSize: fs, display: 'inline-block', whiteSpace: 'nowrap', fontVariantNumeric: 'tabular-nums' }}>{count(it.value, p > 0.995 ? 1 : p)}<Marker p={inOut(clamp((t - said) / 0.5))} seed={i * 9 + 2} h={26} /></span></Rise>
+    {items.map((it: any, i: number) => { const said = at(sc, it.at, 0.3 + i * 1.2); const t0 = Math.min(said, sc.start + 0.3 + i * 0.5); const p = clamp((t - t0) / 0.55); const fs = fit(String(it.value), n > 2 ? 190 : n > 1 ? 280 : 400, W - X * 2, 0.62);
+      return <div key={i}><Rise t={t} t0={t0} style={{ position: 'absolute', left: X, top: y0 + i * step }}><span style={{ ...BIG, letterSpacing: -8, fontSize: fs, display: 'inline-block', whiteSpace: 'nowrap', fontVariantNumeric: 'tabular-nums' }}>{count(it.value, p)}<Marker p={inOut(clamp((t - said) / 0.5))} seed={i * 9 + 2} h={26} /></span></Rise>
         <Slip t={t} t0={t0 + 0.3} seed={i * 31 + 5} rot={i % 2 ? 1.2 : -1.6} style={{ left: X + 6, top: y0 + i * step + fs * 0.98 + 44, maxWidth: W - X * 2 }}><div style={{ fontFamily: 'InterN', fontWeight: 800, fontSize: 52, lineHeight: 1.08 }}>{it.label}</div></Slip></div>; })}</>);
 };
 const MapS: React.FC<SP & { P: Plan }> = ({ sc, t, W, P }) => (<>
@@ -171,11 +183,13 @@ export const AtlasNews: React.FC<{ timeline: TL }> = ({ timeline: tl }) => {
   if (!tex) return null;
   let i = tl.scenes.findIndex((s) => t < s.start + s.dur); if (i < 0) i = tl.scenes.length - 1; const sc = tl.scenes[i]; const v = sc.vis; const V = VIEWS[v.type] || Headline;
   const end = sc.start + sc.dur; const out = i < tl.scenes.length - 1 ? Math.pow(clamp((t - end + 0.2) / 0.2), 2) : 0; // paper slides off as the camera moves on
+  const full = ['list', 'versus'].includes(v.type) || (v.type === 'number' && (v.items || []).length > 1); // these fill the screen: footage goes behind them, darkened
   const d1 = DIM[v.type] ?? 0.4, d0 = i ? DIM[tl.scenes[i - 1].vis.type] ?? 0.4 : 0;
   return (<AbsoluteFill style={{ background: C.night, overflow: 'hidden' }}>
     <Globe tl={tl} P={P} i={i} t={t} W={W} H={H} tex={tex} dim={d0 + (d1 - d0) * clamp((t - sc.start) / 0.5)} />
     <AbsoluteFill key={sc.id} style={{ transform: `translateX(${-out * W * 1.1}px) rotate(${-out * 3}deg)` }}>
-      {v.bg && <Print file={v.bg} t={t} t0={sc.start + 0.1} box={v.type === 'quote' ? [40, 210, W - 80, 620] : [40, 800, W - 80, 570]} rot={1.2} />}
+      {v.bg && <Print file={v.bg} t={t} t0={sc.start + 0.1} box={v.type === 'quote' ? [40, 210, W - 80, 620] : full ? [40, 180, W - 80, 1200] : [40, 800, W - 80, 570]} rot={1.2} />}
+      {v.bg && full && <AbsoluteFill style={{ background: 'rgba(5,18,25,0.62)', opacity: clamp((t - sc.start - 0.1) / 0.3) }} />}
       <V sc={sc} t={t} W={W} P={P[i]} /></AbsoluteFill>
     <div style={{ position: 'absolute', left: X, top: 104, display: 'flex', alignItems: 'center', gap: 16, fontFamily: 'JBMono', fontWeight: 700, fontSize: 28, letterSpacing: 2, color: C.cream }}><span style={{ width: 18, height: 18, borderRadius: 9, background: C.red, opacity: 0.55 + 0.45 * Math.abs(Math.sin(t * 3)) }} />NEWS HAPPENING NOW<span style={{ opacity: 0.65 }}>{tl.date}</span></div>
     <div style={{ position: 'absolute', left: X, top: 1405, width: W - X * 2, fontFamily: 'JBMono', fontWeight: 700, color: C.cream, textShadow: '0 2px 8px #000' }}>{sc.src && v.type !== 'outro' && <div style={{ fontSize: 28 }}><span style={{ color: C.gold }}>SOURCE </span>{sc.src}</div>}{v.credit && <div style={{ fontSize: 21, opacity: 0.75, marginTop: 6 }}>{v.credit}</div>}</div>
