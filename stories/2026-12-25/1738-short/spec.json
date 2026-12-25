@@ -1,0 +1,236 @@
+{
+ "id": "1738-short",
+ "flavor": "care",
+ "format": "short",
+ "style": "editorial",
+ "tone": "serious",
+ "comp": "studio",
+ "voice": "ms:en-US-BrianNeural",
+ "date": "Dec 25, 2026",
+ "region": "United States",
+ "title": "US Winter Storms Cancel Hundreds of Flights on Christmas #shorts",
+ "story": "320 flights canceled and thousands without power as storms stretch into Christmas Day",
+ "sources": [
+  "spotmedia.ro: https://spotmedia.ro/en/news/news/storms-cause-chaos-in-the-usa-at-christmas-thousands-of-flights-affected-floods-and-hundreds-of-thousands-of-people-without-power-photo-video",
+  "AOL: https://www.aol.com/articles/us-winter-storm-chaos-leaves-165800000.html",
+  "BBC: https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
+  "PBS News: https://www.pbs.org/newshour/nation/storms-disrupt-christmas-travel-forcing-flight-cancellations-and-leaving-many-without-power",
+  "Yahoo: https://www.yahoo.com/news/videos/hundreds-flights-canceled-christmas-day-142709484.html"
+ ],
+ "image_queries": [
+  "Minneapolis-Saint Paul International Airport",
+  "Central Park snow"
+ ],
+ "footage_queries": [
+  "US airport snow",
+  "Minneapolis airport runway",
+  "Maine power outage",
+  "New York rain storm",
+  "winter storm snow",
+  "airplane deicing",
+  "airport flight board",
+  "snowy highway traffic",
+  "utility crew snow",
+  "winter storm road"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "Over 300 flights were canceled and thousands lost power as winter storms hit the US.",
+   "src": "spotmedia.ro",
+   "vis": {
+    "type": "headline",
+    "kicker": "WINTER STORMS",
+    "big": "Flights Canceled | On Christmas",
+    "sub": "Hundreds grounded across the US",
+    "subAt": "flights",
+    "photo": "img-0.jpg",
+    "see": "US airport snow",
+    "credit": "File photo: MassDOT, Public domain"
+   }
+  },
+  {
+   "id": "01-photo",
+   "text": "A Delta Air Lines plane carrying 190 passengers skidded off a runway in Minneapolis.",
+   "src": "spotmedia.ro",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-1.mp4",
+    "caption": "Plane skids off runway",
+    "at": "skidded",
+    "see": "Minneapolis-Saint Paul International Airport",
+    "credit": "FILE FOOTAGE: Fish &amp; Trips, feb , CC BY 3.0"
+   }
+  },
+  {
+   "id": "02-quote",
+   "text": "Airport spokesperson John Welbes says crews are assessing how the plane will be towed.",
+   "src": "spotmedia.ro",
+   "vis": {
+    "type": "quote",
+    "quote": "The airport and Delta are assessing how the plane will be removed and towed",
+    "who": "John Welbes, airport spokesperson",
+    "at": "towed",
+    "photo": "clip-0.mp4",
+    "see": "Minneapolis airport runway",
+    "credit": "FILE FOOTAGE: Fish &amp; Trips, feb , CC BY 3.0",
+    "bg": "clip-0.mp4"
+   }
+  },
+  {
+   "id": "03-number",
+   "text": "AOL reports nearly 240000 utility customers were without power on Friday morning.",
+   "src": "AOL",
+   "vis": {
+    "type": "number",
+    "title": "Power Outages",
+    "items": [
+     {
+      "value": "240,000",
+      "label": "customers without power",
+      "at": "240000"
+     }
+    ],
+    "bg": "clip-4.mp4",
+    "credit": "FILE FOOTAGE: Arkansas National Guard Public Affairs Office, 2026, Public domain (US government, DVIDS)"
+   }
+  },
+  {
+   "id": "04-photo",
+   "text": "Central Park saw record-breaking rainfall of 3.03 inches on Christmas Eve.",
+   "src": "AOL",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-2.mp4",
+    "caption": "Record rainfall in New York",
+    "at": "rainfall",
+    "see": "Central Park snow",
+    "credit": "FILE FOOTAGE: Fish &amp; Trips, feb , CC BY 3.0"
+   }
+  },
+  {
+   "id": "05-quote",
+   "text": "Traveler Shari Carr says a bad day at the airport is still better than a good day at work.",
+   "src": "AOL",
+   "vis": {
+    "type": "quote",
+    "quote": "A bad day at the airport is still better than a good day at work",
+    "who": "Shari Carr, traveler",
+    "at": "work",
+    "photo": "clip-3.mp4",
+    "see": "US airport snow",
+    "credit": "FILE FOOTAGE: 92nd Air Refueling Wing, 2017, Public domain (US government, DVIDS)",
+    "bg": "clip-3.mp4"
+   },
+   "say": "Traveler Shah-ree Carr says a bad day at the airport is still better than a good day at work."
+  },
+  {
+   "id": "06-outro",
+   "text": "How can airlines better handle extreme holiday storms? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How can airlines handle extreme holiday storms?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: MassDOT, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Boston_Logan_Airport_Snow_Blowers_(5658141911).jpg",
+   "title": "Boston Logan Airport Snow Blowers (5658141911).jpg",
+   "q": "US airport snow"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: Cory W. Watts from Madison, Wisconsin, United States of Amer, CC BY-SA 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Minneapolis-Saint_Paul_International_Airport_(423656489).jpg",
+   "title": "Minneapolis-Saint Paul International Airport (423656489).jpg",
+   "q": "Minneapolis-Saint Paul International Airport"
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: Rhododendrites, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Snow_goose_in_Central_Park_(33138).jpg",
+   "title": "Snow goose in Central Park (33138).jpg",
+   "q": "Central Park snow"
+  },
+  {
+   "file": "img-3.jpg",
+   "credit": "File photo: MassDOT, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Mansfield_Airport_Snow_Removal,_Winter_2010-2011_(5658141681).jpg",
+   "title": "Mansfield Airport Snow Removal, Winter 2010-2011 (5658141681).jpg",
+   "q": "US airport snow"
+  },
+  {
+   "file": "img-4.jpg",
+   "credit": "File photo: Rhododendrites, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Snow_goose_in_Central_Park_(33021).jpg",
+   "title": "Snow goose in Central Park (33021).jpg",
+   "q": "Central Park snow"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: Fish &amp; Trips, feb , CC BY 3.0",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:HOUSTON_TEXAS_WINTER_SNOW_STORM_OF_2021_DJI_MAVIC_MINI_2.webm",
+   "title": "HOUSTON TEXAS WINTER SNOW STORM OF 2021 DJI MAVIC MINI 2.webm",
+   "q": "winter storm snow",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: Fish &amp; Trips, feb , CC BY 3.0",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:HOUSTON_TEXAS_WINTER_SNOW_STORM_OF_2021_DJI_MAVIC_MINI_2.webm",
+   "title": "HOUSTON TEXAS WINTER SNOW STORM OF 2021 DJI MAVIC MINI 2.webm",
+   "q": "winter storm snow",
+   "seg": 1
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "FILE FOOTAGE: Fish &amp; Trips, feb , CC BY 3.0",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:HOUSTON_TEXAS_WINTER_SNOW_STORM_OF_2021_DJI_MAVIC_MINI_2.webm",
+   "title": "HOUSTON TEXAS WINTER SNOW STORM OF 2021 DJI MAVIC MINI 2.webm",
+   "q": "winter storm snow",
+   "seg": 2
+  },
+  {
+   "file": "clip-3.mp4",
+   "credit": "FILE FOOTAGE: 92nd Air Refueling Wing, 2017, Public domain (US government, DVIDS)",
+   "old": true,
+   "rel": true,
+   "page": "https://www.dvidshub.net/video/569180/fairchild-supports-global-thunder",
+   "title": "Fairchild Supports Global Thunder",
+   "q": "airplane deicing",
+   "seg": 0
+  },
+  {
+   "file": "clip-4.mp4",
+   "credit": "FILE FOOTAGE: Arkansas National Guard Public Affairs Office, 2026, Public domain (US government, DVIDS)",
+   "old": true,
+   "rel": true,
+   "page": "https://www.dvidshub.net/video/993757/arkansas-national-guard-supports-public-safety-during-winter-storm-fern",
+   "title": "Arkansas National Guard Supports Public Safety During Winter Storm Fern",
+   "q": "winter storm road",
+   "seg": 0
+  }
+ ],
+ "ipa": {
+  "Shah-ree": "ʃˈɛɹi"
+ },
+ "ms_voice": "en-US-Brian:DragonHDLatestNeural",
+ "ms_fallback": "en-US-BrianNeural",
+ "ms_rate": "+0%",
+ "ms_pitch": "+0Hz",
+ "ms_volume": "+0%",
+ "ms_punch": "soft"
+}
