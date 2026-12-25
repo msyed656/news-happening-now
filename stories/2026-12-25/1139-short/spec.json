@@ -1,0 +1,242 @@
+{
+ "id": "1139-short",
+ "flavor": "care",
+ "format": "short",
+ "style": "editorial",
+ "tone": "serious",
+ "comp": "studio",
+ "voice": "ms:en-US-BrianNeural",
+ "date": "Dec 25, 2026",
+ "region": "United States",
+ "title": "Trump Signs $1.4 Trillion Farm Bill Setting Policy Through 2031 #shorts",
+ "story": "What Trump’s New Farm Bill Means for Your Grocery, Gas Bills",
+ "sources": [
+  "Newsweek: https://www.newsweek.com/what-trumps-new-farm-bill-means-for-your-grocery-gas-bills-12866590",
+  "CNBC: https://www.cnbc.com/2026/12/23/trump-farm-bill.html"
+ ],
+ "image_queries": [
+  "Donald Trump Mar-a-Lago",
+  "US Capitol Washington DC"
+ ],
+ "footage_queries": [
+  "Mar-a-Lago Florida",
+  "US Capitol building",
+  "US House of Representatives chamber",
+  "grocery store aisle",
+  "gas station pump",
+  "farm tractor field",
+  "cattle ranch texas",
+  "White House Washington DC"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "President Trump just signed a new five-year farm bill that costs nearly $1.4 trillion.",
+   "src": "Newsweek, CNBC",
+   "vis": {
+    "type": "headline",
+    "kicker": "FARM BILL",
+    "big": "$1.4 Trillion | Package Signed",
+    "sub": "Sets policy through 2031",
+    "subAt": "trillion",
+    "photo": "img-1.jpg",
+    "see": "Donald Trump",
+    "credit": "File photo: The White House, Public domain"
+   }
+  },
+  {
+   "id": "01-headline",
+   "text": "Congress passed the legislation in December with strong bipartisan support.",
+   "src": "Newsweek",
+   "vis": {
+    "type": "headline",
+    "kicker": "VOTE RESULTS",
+    "big": "Bipartisan Support | In Congress",
+    "sub": "Passed in December",
+    "subAt": "December",
+    "photo": "clip-2.mp4",
+    "see": "US Capitol building",
+    "credit": "FILE FOOTAGE: The White House, 2025, Public domain"
+   }
+  },
+  {
+   "id": "02-number",
+   "text": "The bill boosts farmer subsidies and allows year-round sales of E15 gasoline.",
+   "src": "Newsweek",
+   "vis": {
+    "type": "number",
+    "title": "Gasoline",
+    "items": [
+     {
+      "value": "15",
+      "label": "percent ethanol E15",
+      "at": "E15"
+     }
+    ],
+    "bg": "clip-0.mp4",
+    "credit": "FILE FOOTAGE: The White House, 2025, Public domain"
+   }
+  },
+  {
+   "id": "03-headline",
+   "text": "It also delays a requirement for states to share food stamp costs until October 2029.",
+   "src": "Newsweek",
+   "vis": {
+    "type": "headline",
+    "kicker": "SNAP POLICY",
+    "big": "Cost-Sharing | Postponed To 2029",
+    "sub": "Reauthorizes food assistance",
+    "subAt": "2029",
+    "photo": "clip-0.mp4",
+    "see": "grocery store aisle",
+    "credit": "FILE FOOTAGE: The White House, 2025, Public domain"
+   }
+  },
+  {
+   "id": "04-quote",
+   "text": "An expert notes that subsidies help farmers manage risk rather than cut retail prices.",
+   "src": "Newsweek",
+   "vis": {
+    "type": "quote",
+    "quote": "Subsidies are meant to help farmers manage risk, not to cut retail prices.",
+    "who": "David L. Ortega, Michigan State University",
+    "at": "prices",
+    "bg": "clip-2.mp4",
+    "credit": "FILE FOOTAGE: The White House, 2025, Public domain"
+   }
+  },
+  {
+   "text": "According to CNBC, the House voted 376-43 on December 11, and the Senate voted 88-9 on December 18.",
+   "src": "CNBC",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-1.mp4",
+    "caption": "Congressional Voting Results",
+    "see": "U.S. Capitol building",
+    "credit": "FILE FOOTAGE: The White House, 2025, Public domain"
+   },
+   "id": "05-photo"
+  },
+  {
+   "id": "06-outro",
+   "vis": {
+    "type": "outro",
+    "q": "Will this bill actually lower grocery bills?",
+    "cta": "Follow for news every hour"
+   },
+   "text": "Will this bill actually lower grocery bills? Tell us in the comments. Follow for news every hour.",
+   "src": ""
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Jackson Lanier, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:US_Capitol_Building_after_sunset.jpg",
+   "title": "US Capitol Building after sunset.jpg",
+   "q": "US Capitol building"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: The White House, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:President_Donald_J._Trump_oversees_Operation_Epic_Fury_at_Mar-a-Lago_(55124355922)_(cropped).jpg",
+   "title": "President Donald J. Trump oversees Operation Epic Fury at Mar-a-Lago (55124355922) (cropped).jpg",
+   "q": "Donald Trump Mar-a-Lago"
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: Babu595, CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:The_US_Capitol_in_Washington_DC.jpg",
+   "title": "The US Capitol in Washington DC.jpg",
+   "q": "US Capitol Washington DC"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: The White House, 2025, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:President_Trump_Signs_a_Proclamation_-_90th_ANNIVERSARY_OF_THE_SOCIAL_SECURITY_ACT.webm",
+   "title": "President Trump Signs a Proclamation - 90th ANNIVERSARY OF THE SOCIAL SECURITY ACT.webm",
+   "q": "Donald Trump",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: The White House, 2025, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:President_Trump_Signs_a_Proclamation_-_90th_ANNIVERSARY_OF_THE_SOCIAL_SECURITY_ACT.webm",
+   "title": "President Trump Signs a Proclamation - 90th ANNIVERSARY OF THE SOCIAL SECURITY ACT.webm",
+   "q": "Donald Trump",
+   "seg": 1
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "FILE FOOTAGE: The White House, 2025, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:President_Trump_Signs_a_Proclamation_-_90th_ANNIVERSARY_OF_THE_SOCIAL_SECURITY_ACT.webm",
+   "title": "President Trump Signs a Proclamation - 90th ANNIVERSARY OF THE SOCIAL SECURITY ACT.webm",
+   "q": "Donald Trump",
+   "seg": 2
+  },
+  {
+   "file": "clip-3.mp4",
+   "credit": "FILE FOOTAGE: Combined Joint Task Force - Operation Inherent Resolve, 12.3, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Daesh_main_oil_pump_station_airstrike_in_support_of_Operation_Tidal_Wave_II.webm",
+   "title": "Daesh main oil pump station airstrike in support of Operation Tidal Wave II.webm",
+   "q": "gas station pump",
+   "seg": 0
+  },
+  {
+   "file": "clip-4.mp4",
+   "credit": "FILE FOOTAGE: Combined Joint Task Force - Operation Inherent Resolve, 12.3, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Daesh_main_oil_pump_station_airstrike_in_support_of_Operation_Tidal_Wave_II.webm",
+   "title": "Daesh main oil pump station airstrike in support of Operation Tidal Wave II.webm",
+   "q": "gas station pump",
+   "seg": 1
+  },
+  {
+   "file": "clip-5.mp4",
+   "credit": "FILE FOOTAGE: Combined Joint Task Force - Operation Inherent Resolve, 12.3, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Daesh_main_oil_pump_station_airstrike_in_support_of_Operation_Tidal_Wave_II.webm",
+   "title": "Daesh main oil pump station airstrike in support of Operation Tidal Wave II.webm",
+   "q": "gas station pump",
+   "seg": 2
+  },
+  {
+   "file": "clip-6.mp4",
+   "credit": "FILE FOOTAGE: The Trump White House, 2025, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:2025_White_House_Easter_Egg_Roll.webm",
+   "title": "2025 White House Easter Egg Roll.webm",
+   "q": "White House Washington DC",
+   "seg": 0
+  },
+  {
+   "file": "clip-7.mp4",
+   "credit": "FILE FOOTAGE: The Trump White House, 2025, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:2025_White_House_Easter_Egg_Roll.webm",
+   "title": "2025 White House Easter Egg Roll.webm",
+   "q": "White House Washington DC",
+   "seg": 1
+  }
+ ],
+ "ms_voice": "en-US-Brian:DragonHDLatestNeural",
+ "ms_fallback": "en-US-BrianNeural",
+ "ms_rate": "+0%",
+ "ms_pitch": "+0Hz",
+ "ms_volume": "+0%",
+ "ms_punch": "soft"
+}
