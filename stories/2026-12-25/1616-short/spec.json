@@ -1,0 +1,240 @@
+{
+ "id": "1616-short",
+ "flavor": "care",
+ "format": "short",
+ "style": "journalism",
+ "tone": "tragedy",
+ "comp": "atlas",
+ "voice": "ms:en-US-BrianNeural",
+ "date": "Dec 25, 2026",
+ "region": "Gaza",
+ "title": "Gaza Christians Mark Christmas Amid Ongoing War #shorts",
+ "story": "‘We pray to stop war’: Gaza’s Christians mark Christmas amid uncertainty",
+ "sources": [
+  "The New Arab: https://www.newarab.com/news/gazas-christians-mark-christmas-despite-israels-genocide",
+  "Truthout: https://truthout.org/articles/this-christmas-peace-on-earth-has-a-heavy-meaning-for-gazas-christians/"
+ ],
+ "image_queries": [
+  "Gaza City",
+  "Christmas tree"
+ ],
+ "footage_queries": [
+  "Gaza Strip",
+  "Gaza City",
+  "St Porphyrius Church",
+  "Gaza church",
+  "Gaza rubble",
+  "Bethlehem church",
+  "Jerusalem holy sites",
+  "Gaza olive trees",
+  "Gaza families",
+  "Gaza children"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "500 to 600 Christians remain in Gaza to mark Christmas according to church estimates and published reports.",
+   "src": "Truthout",
+   "vis": {
+    "type": "headline",
+    "kicker": "GAZA CHRISTMAS",
+    "big": "600 Christians | Mark Holiday",
+    "sub": "Somber atmosphere in Gaza",
+    "subAt": "Christians",
+    "photo": "img-0.jpg",
+    "see": "Gaza City",
+    "credit": "File photo: OCHA OpT, Public domain",
+    "photo2": "img-4.jpg",
+    "credit2": "File photo: Ramez Habboub, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "01-number",
+   "text": "Truthout reports that figure dropped from 1,017 before October 2023.",
+   "src": "Truthout",
+   "vis": {
+    "type": "number",
+    "title": "Christian Population",
+    "items": [
+     {
+      "value": "1,017",
+      "label": "Before October 2023",
+      "at": "1,017"
+     }
+    ]
+   }
+  },
+  {
+   "id": "02-headline",
+   "text": "Truthout reports 18 people were killed when St. Porphyrius Church's compound was struck in an Israeli attack.",
+   "src": "Truthout",
+   "vis": {
+    "type": "headline",
+    "kicker": "CHURCH STRUCK",
+    "big": "18 People | Killed in Strike",
+    "sub": "St Porphyrius Church compound",
+    "subAt": "killed",
+    "photo": "img-1.jpg",
+    "see": "St Porphyrius Church",
+    "credit": "File photo: Dan Palraz, CC BY-SA 4.0",
+    "photo2": "img-5.jpg",
+    "credit2": "File photo: aismallard, CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "03-quote",
+   "text": "Resident Laila Ghattas says they pray to stop the war.",
+   "src": "The New Arab",
+   "vis": {
+    "type": "quote",
+    "quote": "Our greatest wish is the Israeli war to end",
+    "who": "Laila Ghattas, resident",
+    "at": "pray"
+   },
+   "say": "Resident Laila guh-toss says they pray to stop the war."
+  },
+  {
+   "id": "04-headline",
+   "text": "Families cannot visit holy sites in Jerusalem and Bethlehem now.",
+   "src": "The New Arab, Truthout",
+   "vis": {
+    "type": "headline",
+    "kicker": "TRAVEL RESTRICTIONS",
+    "big": "No Access To | Holy Sites",
+    "sub": "Jerusalem and Bethlehem",
+    "subAt": "Jerusalem",
+    "photo": "img-2.jpg",
+    "see": "Church of the Nativity Bethlehem",
+    "credit": "File photo: Diego Delso, CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "05-photo",
+   "text": "Residents try to preserve traditions so children can feel the occasion.",
+   "src": "Truthout",
+   "vis": {
+    "type": "photo",
+    "photo": "img-3.jpg",
+    "caption": "Preserving Christmas traditions",
+    "at": "traditions",
+    "see": "Christmas tree",
+    "credit": "File photo: Lotus Head from Johannesburg, Gauteng, South Africa, CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "06-outro",
+   "text": "How can communities rebuild shared traditions after such deep loss? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How can communities rebuild shared traditions after loss?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: OCHA OpT, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Gaza_city_access_and_closure_july_2018.png",
+   "title": "Gaza city access and closure july 2018.png",
+   "q": "Gaza City"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: Dan Palraz, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Saint_Porphyrius_Church,_Gaza_City.jpg",
+   "title": "Saint Porphyrius Church, Gaza City.jpg",
+   "q": "St Porphyrius Church"
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: Diego Delso, CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Catholic_Grottos_under_the_Church_of_the_Nativity,_Bethlehem,_Palestine5.jpg",
+   "title": "Catholic Grottos under the Church of the Nativity, Bethlehem, Palestine5.jpg",
+   "q": "Church of the Nativity Bethlehem"
+  },
+  {
+   "file": "img-3.jpg",
+   "credit": "File photo: Lotus Head from Johannesburg, Gauteng, South Africa, CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Christmas_tree_sxc_hu.jpg",
+   "title": "Christmas tree sxc hu.jpg",
+   "q": "Christmas tree"
+  },
+  {
+   "file": "img-4.jpg",
+   "credit": "File photo: Ramez Habboub, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Beacon_port_Gaza_City.jpg",
+   "title": "Beacon port Gaza City.jpg",
+   "q": "Gaza City"
+  },
+  {
+   "file": "img-5.jpg",
+   "credit": "File photo: aismallard, CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Looking_up_at_a_large_Christmas_tree.jpg",
+   "title": "Looking up at a large Christmas tree.jpg",
+   "q": "Christmas tree"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: Tasnim, 2026, CC BY 4.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Gaza_bleeds_after_truce_-_Children_and_women_pay_the_price_for_Israeli_violations.webm",
+   "title": "Gaza bleeds after truce - Children and women pay the price for Israeli violations.webm",
+   "q": "Gaza children",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: Tasnim, 2026, CC BY 4.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Gaza_bleeds_after_truce_-_Children_and_women_pay_the_price_for_Israeli_violations.webm",
+   "title": "Gaza bleeds after truce - Children and women pay the price for Israeli violations.webm",
+   "q": "Gaza children",
+   "seg": 1
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "FILE FOOTAGE: Tasnim, 2026, CC BY 4.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Gaza_bleeds_after_truce_-_Children_and_women_pay_the_price_for_Israeli_violations.webm",
+   "title": "Gaza bleeds after truce - Children and women pay the price for Israeli violations.webm",
+   "q": "Gaza children",
+   "seg": 2
+  },
+  {
+   "file": "clip-3.mp4",
+   "credit": "FILE FOOTAGE: California's Great America, 2016, CC BY 3.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Christmas_Tree_going_up_timelapse.webm",
+   "title": "Christmas Tree going up timelapse.webm",
+   "q": "Christmas tree",
+   "seg": 0
+  },
+  {
+   "file": "clip-4.mp4",
+   "credit": "FILE FOOTAGE: California's Great America, 2016, CC BY 3.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Christmas_Tree_going_up_timelapse.webm",
+   "title": "Christmas Tree going up timelapse.webm",
+   "q": "Christmas tree",
+   "seg": 1
+  }
+ ],
+ "ipa": {
+  "guh-toss": "ɡəˈtɑːs"
+ },
+ "ms_voice": "en-US-Brian:DragonHDLatestNeural",
+ "ms_fallback": "en-US-BrianNeural",
+ "ms_rate": "+0%",
+ "ms_pitch": "+0Hz",
+ "ms_volume": "+0%",
+ "ms_punch": "soft"
+}
