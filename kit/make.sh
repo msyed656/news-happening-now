@@ -12,6 +12,7 @@ if [ -z "${AZURE_SPEECH_KEY:-}" ] && [ -f .env ]; then
 fi
 mkdir -p "$D/public"
 cp "$K"/fonts/mono/*.ttf "$K"/fonts/unbounded/*.ttf "$K"/fonts/tinos/*.ttf "$K"/assets/*.png "$D/public/"
+cp "$K/geo/ne_50m_admin_0_countries.geojson" "$D/public/world.geojson"   # the atlas look draws its own globe
 find "$D" -maxdepth 1 \( -name '*.jpg' -o -name '*.png' -o -name '*.mp4' -o -name '*.webp' \) ! -name 'final*.mp4' ! -name 'preview*.mp4' -exec cp {} "$D/public/" \;
 node "$K/qa/pronounce-qa.mjs" "$D"                                  # QA gate: pronunciation
 node "$K/qa/pronounce-ai.mjs" "$D" || echo "pronounce-ai check failed to run"   # every name/long word, read as the voice will
@@ -29,8 +30,9 @@ setvoice "$V"; echo "voice: $V"
 if [ "$V" = puck ]; then node "$K/tts_kokoro.mjs" "$D"
 # Azure refused (free monthly limit, key, outage): switch this video to the free voice instead of failing it
 elif ! $PY "$K/tts_ms.py" "$D"; then echo "Azure voice failed: using the free voice (puck) instead"; setvoice puck; node "$K/tts_kokoro.mjs" "$D"; fi
-node "$K/timeline.cjs" "$D"
+# maps first: timeline.json copies each scene, so outlines added after it never reached the video (blank maps until 25 Dec)
 node "$K/prep.mjs" "$D"
+node "$K/timeline.cjs" "$D"
 BED=${BED:-0.22} $PY -I "$K/news_score.py" "$D"
 rm -rf "$D/render/parts"
 NN_COMP=${NN_COMP:-$($PY -c "import json,sys;print(json.load(open(sys.argv[1]+'/spec.json',encoding='utf-8')).get('comp','poster'))" "$D")} node "$K/render.ts" "$D" chunks 300
