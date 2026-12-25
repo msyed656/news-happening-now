@@ -1,0 +1,154 @@
+{
+ "id": "1709-short",
+ "flavor": "mystery",
+ "format": "short",
+ "style": "journalism",
+ "tone": "tragedy",
+ "comp": "atlas",
+ "voice": "ms:en-US-SerenaMultilingualNeural",
+ "date": "Dec 25, 2026",
+ "region": "Serbia",
+ "title": "Trump Questions Cause of Serbia Explosions Killing 20 #shorts",
+ "story": "‘Why would it be Russia?’: Trump questions cause of deadly Serbia blasts",
+ "sources": [
+  "Meduza: https://meduza.io/en/news/2026/12/25/why-would-it-be-russia-trump-questions-moscow-s-involvement-in-deadly-serbia-factory-explosions-despite-u-s-intelligence-pointing-to-russian-sabotage",
+  "United News of Bangladesh: https://unb.com.bd/category/World/trump-questions-suspected-russian-role-in-deadly-serbia-explosions/203584"
+ ],
+ "image_queries": [
+  "Prva Iskra Baric Serbia",
+  "Donald Trump press conference"
+ ],
+ "footage_queries": [
+  "Baric Serbia village",
+  "Belgrade Serbia street",
+  "Donald Trump speaking",
+  "Prva Iskra explosives plant",
+  "Serbia flag",
+  "Russian economy minister",
+  "US intelligence seal",
+  "explosive factory ruins",
+  "Serbia town view",
+  "Belgrade cityscape"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "Twenty people were killed after a series of explosions struck the Prva Iskra explosives plant in Serbia.",
+   "src": "Meduza; United News of Bangladesh",
+   "vis": {
+    "type": "headline",
+    "kicker": "DEADLY BLASTS",
+    "big": "20 Killed In | Serbia Explosions",
+    "sub": "Prva Iskra plant hit",
+    "subAt": "plant",
+    "photo": "img-1.jpg",
+    "see": "Prva Iskra Baric Serbia",
+    "credit": "File photo: Daniel Torok, Public domain"
+   }
+  },
+  {
+   "id": "01-photo",
+   "text": "The blasts partially destroyed the nearby village of Baric on December 12.",
+   "src": "Meduza; United News of Bangladesh",
+   "vis": {
+    "type": "photo",
+    "photo": "img-0.jpg",
+    "caption": "Village of Baric near Belgrade",
+    "at": "December",
+    "see": "Baric Serbia village",
+    "credit": "File photo: 'Skolkovo Innovation Center' (Q1091186), CC BY 4.0"
+   }
+  },
+  {
+   "id": "02-versus",
+   "text": "U.S. and allied intelligence agencies believe Russian military intelligence was involved in sabotage using drones, with findings remaining preliminary.",
+   "src": "Meduza; United News of Bangladesh",
+   "vis": {
+    "type": "versus",
+    "left": {
+     "label": "US Intelligence",
+     "value": "Russian drone sabotage",
+     "at": "believe"
+    },
+    "right": {
+     "label": "Status",
+     "value": "Preliminary findings",
+     "at": "preliminary"
+    }
+   }
+  },
+  {
+   "id": "03-quote",
+   "text": "Donald Trump questioned the claims, asking why it would be Russia.",
+   "src": "Meduza; United News of Bangladesh",
+   "vis": {
+    "type": "quote",
+    "quote": "Why would it be Russia?",
+    "who": "Donald Trump",
+    "at": "Russia"
+   }
+  },
+  {
+   "id": "04-photo",
+   "text": "Russian Economy Minister Maxim Reshetnikov dismissed the allegations as an information attack.",
+   "src": "Meduza; United News of Bangladesh",
+   "vis": {
+    "type": "photo",
+    "photo": "img-0.jpg",
+    "caption": "Maxim Reshetnikov in Belgrade",
+    "at": "attack",
+    "see": "Maxim Reshetnikov",
+    "credit": "File photo: 'Skolkovo Innovation Center' (Q1091186), CC BY 4.0"
+   }
+  },
+  {
+   "id": "05-number",
+   "text": "Trump stated the U.S. would probably know everything about the cause within 24 hours.",
+   "src": "Meduza; United News of Bangladesh",
+   "vis": {
+    "type": "number",
+    "title": "Investigation Timeline",
+    "items": [
+     {
+      "value": "24",
+      "label": "Hours to answers",
+      "at": "hours"
+     }
+    ]
+   }
+  },
+  {
+   "id": "06-outro",
+   "text": "How can nations prevent sabotage at critical defense plants? Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How can nations prevent sabotage at critical plants?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: 'Skolkovo Innovation Center' (Q1091186), CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Maxim_Reshetnikov_2021-04-24.jpg",
+   "title": "Maxim Reshetnikov 2021-04-24.jpg",
+   "q": "Maxim Reshetnikov"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: Daniel Torok, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:P20250530DT-0013_President_Donald_Trump_participates_in_a_press_conference_with_departing_DOGE_adviser_Elon_Musk_(cropped).jpg",
+   "title": "P20250530DT-0013 President Donald Trump participates in a press conference with departing DOGE adviser Elon Musk (cropped).jpg",
+   "q": "Donald Trump press conference"
+  }
+ ],
+ "clips": [],
+ "ms_voice": "en-US-Serena:DragonHDLatestNeural",
+ "ms_fallback": "en-US-SerenaMultilingualNeural",
+ "ms_rate": "+0%",
+ "ms_pitch": "+0Hz",
+ "ms_volume": "+0%",
+ "ms_punch": "soft"
+}
