@@ -1,25 +1,6 @@
 {
  "checks": [
   {
-   "at": "2026-12-20T07:31:20.160Z",
-   "ok": false,
-   "problems": [
-    {
-     "what": "Hourly Short is late",
-     "detail": "last one uploaded 2.3 h ago: https://youtube.com/shorts/OPsYrDwI7EQ"
-    },
-    {
-     "what": "Run 50592045469 failed",
-     "detail": "The script did not pass the format gate.",
-     "fix": "retry",
-     "log": "make\tMake the video\t2026-12-20T07:14:38.3923199Z if (spec.pronunciation_hold?.length) throw new Error(`pronunciation still wrong for: ${spec.pronunciation_hold.join(', ')} (add a respelling to kit/qa/news-terms.tsv); not uploaded`);\nmake\tMake the video\t2026-12-20T07:14:38.3925843Z Error: pronunciation still wrong for: Bundibugyo, Ghebergesus (add a respelling to kit/qa/news-terms.tsv); not uploaded\nmake\tMake the video\t2026-12-20T07:14:38.3989531Z UPLOAD FAILED: \nmake\tMake the video\t2026-12-20T07:14:38.4418708Z ##[error]Process completed with exit code 1."
-    }
-   ],
-   "actions": [
-    "restarted the hourly Short chain"
-   ]
-  },
-  {
    "at": "2026-12-20T07:42:50.046Z",
    "ok": false,
    "problems": [
@@ -8084,6 +8065,23 @@
      "detail": "The script did not pass the format gate.",
      "fix": "retry",
      "log": "make\tMake the video\t2026-12-25T20:05:42.0991281Z if (!out) throw new Error('script failed the format gate');\nmake\tMake the video\t2026-12-25T20:05:42.1009954Z Error: script failed the format gate\nmake\tMake the video\t2026-12-25T20:05:42.1103765Z ##[error]Process completed with exit code 1."
+    }
+   ],
+   "actions": []
+  },
+  {
+   "at": "2026-12-25T21:20:07.501Z",
+   "ok": false,
+   "problems": [
+    {
+     "what": "4-hourly long-form is late",
+     "detail": "last one uploaded 12.2 h ago: https://youtube.com/shorts/rUWpD8sm2pE"
+    },
+    {
+     "what": "Run 51830936267 failed",
+     "detail": "The script did not pass the format gate.",
+     "fix": "retry",
+     "log": "make\tUNKNOWN STEP\t2026-12-25T20:05:42.0991288Z if (!out) throw new Error('script failed the format gate');\nmake\tUNKNOWN STEP\t2026-12-25T20:05:42.1009971Z Error: script failed the format gate\nmake\tUNKNOWN STEP\t2026-12-25T20:05:42.1103782Z ##[error]Process completed with exit code 1.\nmake\tUNKNOWN STEP\t2026-12-25T20:05:42.7641857Z ^[[36;1mgit commit -qm \"story: $(cat .last-story 2>/dev/null || echo failed run)\"^[[0m\nmake\tUNKNOWN STEP\t2026-12-25T20:05:42.7642729Z ^[[36;1m# several runs can finish together: retry, and on a clash keep this run's records (never fails the run)^[[0m"
     }
    ],
    "actions": []
