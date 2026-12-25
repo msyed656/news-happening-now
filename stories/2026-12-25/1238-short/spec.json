@@ -1,0 +1,208 @@
+{
+ "id": "1238-short",
+ "flavor": "mystery",
+ "format": "short",
+ "style": "collage",
+ "tone": "light",
+ "comp": "studio",
+ "voice": "ms:en-US-SerenaMultilingualNeural",
+ "date": "Dec 25, 2026",
+ "region": "Norfolk",
+ "title": "Queen Camilla Misses Christmas Service #shorts",
+ "story": "UK royals arrive for Christmas service before King Charles' broadcast; queen is absent with the flu",
+ "sources": [
+  "Daily Mail: https://www.dailymail.com/news/royals/article-16393819/Royal-Family-Christmas-Day-service-Sandringham.html",
+  "The Guardian: https://www.theguardian.com/uk-news/2026/dec/25/queen-camilla-miss-christmas-day-church-service-recovers-flu",
+  "CBS News: https://www.cbsnews.com/news/queen-camilla-british-royal-family-christmas-day-service-flu/"
+ ],
+ "image_queries": [
+  "Queen Camilla",
+  "St Mary Magdalene Church Sandringham"
+ ],
+ "footage_queries": [
+  "Sandringham estate church",
+  "King Charles Christmas",
+  "British royal family Christmas",
+  "St Mary Magdalene Church",
+  "King Charles III",
+  "Sandringham House",
+  "Norfolk church service",
+  "royal walkabout",
+  "Christmas Day church",
+  "Highgrove House"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "Queen Camilla missed the royal Christmas church service because of a flu virus.",
+   "src": "Daily Mail",
+   "vis": {
+    "type": "headline",
+    "kicker": "ROYAL HEALTH",
+    "big": "Camilla Misses | Christmas",
+    "sub": "Queen Camilla has the flu",
+    "subAt": "flu",
+    "photo": "img-0.jpg",
+    "see": "Queen Camilla",
+    "credit": "File photo: Mark Tantrum, CC BY 4.0"
+   }
+  },
+  {
+   "id": "01-quote",
+   "text": "Buckingham Palace says she is recovering and was advised to prioritise rest.",
+   "src": "Daily Mail",
+   "vis": {
+    "type": "quote",
+    "quote": "Her Majesty is recovering from a seasonal flu virus",
+    "who": "Buckingham Palace spokesman",
+    "at": "recovering",
+    "photo": "clip-0.mp4",
+    "see": "Buckingham Palace",
+    "credit": "FILE FOOTAGE: Gzen92, 2011, CC BY-SA 4.0",
+    "bg": "clip-0.mp4"
+   }
+  },
+  {
+   "id": "02-photo",
+   "text": "King Charles led the family at St Mary Magdalene Church on the Sandringham estate.",
+   "src": "CBS News",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-1.mp4",
+    "caption": "Sandringham estate service",
+    "at": "Sandringham",
+    "see": "King Charles III",
+    "credit": "FILE FOOTAGE: Gzen92, 2011, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "03-photo",
+   "text": "Prince William and Princess Catherine attended with their children George, Charlotte, and Louis.",
+   "src": "Daily Mail",
+   "vis": {
+    "type": "photo",
+    "photo": "img-2.jpg",
+    "caption": "Royal family arrives",
+    "at": "children",
+    "see": "Prince William",
+    "credit": "File photo: Huw Williams (Huwmanbeing), Public domain"
+   }
+  },
+  {
+   "id": "04-headline",
+   "text": "The public will watch the King's prerecorded Christmas message on TV at 3 PM.",
+   "src": "CBS News",
+   "vis": {
+    "type": "headline",
+    "kicker": "CHRISTMAS BROADCAST",
+    "big": "King Charles | Speech",
+    "sub": "Ais broadcast at 3 PM",
+    "subAt": "broadcast",
+    "photo": "img-3.jpg",
+    "see": "Highgrove House",
+    "credit": "File photo: Ian Harrison, CC BY-SA 2.0"
+   }
+  },
+  {
+   "text": "According to the Daily Mail, Prince George is 13 years old and Princess Charlotte is 11 years old.",
+   "src": "Daily Mail",
+   "vis": {
+    "type": "photo",
+    "photo": "img-4.jpg",
+    "caption": "Ages of Royal Children",
+    "see": "Prince George",
+    "credit": "File photo: Mojo Hand, CC BY-SA 4.0"
+   },
+   "id": "05-photo"
+  },
+  {
+   "id": "06-outro",
+   "text": "How do sudden illnesses change family plans? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How do sudden illnesses change family plans?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Mark Tantrum, CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Queen_Camilla_in_Aotearoa_2019.jpg",
+   "title": "Queen Camilla in Aotearoa 2019.jpg",
+   "q": "Queen Camilla"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: SKINNYSODAQUEEN, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:King_Charles_III_and_Queen_Camilla_Garter_Day_2024.jpg",
+   "title": "King Charles III and Queen Camilla Garter Day 2024.jpg",
+   "q": "King Charles III"
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: Huw Williams (Huwmanbeing), Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Prince_William,_Indiana.png",
+   "title": "Prince William, Indiana.png",
+   "q": "Prince William"
+  },
+  {
+   "file": "img-3.jpg",
+   "credit": "File photo: Ian Harrison, CC BY-SA 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Highgrove_House,_Eastcote_-_geograph.org.uk_-_2509186.jpg",
+   "title": "Highgrove House, Eastcote - geograph.org.uk - 2509186.jpg",
+   "q": "Highgrove House"
+  },
+  {
+   "file": "img-4.jpg",
+   "credit": "File photo: Mojo Hand, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Prince_George_VA.JPG",
+   "title": "Prince George VA.JPG",
+   "q": "Prince George"
+  },
+  {
+   "file": "img-5.jpg",
+   "credit": "File photo: Roger Harris, CC BY 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Queen_Camilla_(enthroned)_2024.jpg",
+   "title": "Queen Camilla (enthroned) 2024.jpg",
+   "q": "Queen Camilla"
+  },
+  {
+   "file": "img-6.jpg",
+   "credit": "File photo: DeFacto, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:St_Mary_Magdalene_Church,_Sandringham.jpg",
+   "title": "St Mary Magdalene Church, Sandringham.jpg",
+   "q": "St Mary Magdalene Church Sandringham"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: Gzen92, 2011, CC BY-SA 4.0",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Buckingham_Palace_-_D%C3%A9fil%C3%A9_(Londres,_Angleterre)_(1).ogv",
+   "title": "Buckingham Palace - Défilé (Londres, Angleterre) (1).ogv",
+   "q": "Buckingham Palace",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: Gzen92, 2011, CC BY-SA 4.0",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Buckingham_Palace_-_D%C3%A9fil%C3%A9_(Londres,_Angleterre)_(1).ogv",
+   "title": "Buckingham Palace - Défilé (Londres, Angleterre) (1).ogv",
+   "q": "Buckingham Palace",
+   "seg": 1
+  }
+ ],
+ "ms_voice": "en-US-Serena:DragonHDLatestNeural",
+ "ms_fallback": "en-US-SerenaMultilingualNeural",
+ "ms_rate": "+0%",
+ "ms_pitch": "+0Hz",
+ "ms_volume": "+0%",
+ "ms_punch": "soft"
+}
