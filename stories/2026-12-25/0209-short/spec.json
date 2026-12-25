@@ -1,0 +1,229 @@
+{
+ "id": "0209-short",
+ "flavor": "mystery",
+ "format": "short",
+ "style": "journalism",
+ "tone": "conflict",
+ "comp": "studio",
+ "voice": "ms:en-US-SerenaMultilingualNeural",
+ "date": "Dec 25, 2026",
+ "region": "Washington DC",
+ "title": "Trump Plans Red Cross HQ Sale To Foundation As GOP Aides Vow To Block #shorts",
+ "story": "GOP aides say leaders will team up with Democrats to block Trump’s ‘corrupt’ Red Cross HQ sale",
+ "sources": [
+  "The Independent: https://www.independent.co.uk/news/world/americas/us-politics/gop-aides-think-their-leaders-will-join-hands-with-democrats-to-block-trump-s-corrupt-red-cross-sale-b3108263.html",
+  "The Hill: https://thehill.com/homenews/senate/6300600-gop-to-block-trump-red-cross-sale/"
+ ],
+ "image_queries": [
+  "American Red Cross Headquarters Washington DC",
+  "Donald Trump portrait"
+ ],
+ "footage_queries": [
+  "Washington DC 17th Street",
+  "American Red Cross building Washington DC",
+  "US Capitol building",
+  "White House West Wing",
+  "US House of Representatives chamber",
+  "Donald Trump speaking",
+  "US Senate chamber",
+  "General Services Administration Washington",
+  "Washington DC skyline",
+  "US Capitol dome"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "President Donald Trump plans to sell the American Red Cross Washington headquarters city block for $25 million to his foundation, according to The Independent.",
+   "src": "The Independent",
+   "vis": {
+    "type": "headline",
+    "kicker": "HQ SALE",
+    "big": "Red Cross Block Sold | For 25 Million",
+    "sub": "The Independent reports",
+    "subAt": "Independent",
+    "photo": "img-0.jpg",
+    "see": "American Red Cross Headquarters Washington DC",
+    "credit": "File photo: Tony Webster, CC BY 2.0"
+   }
+  },
+  {
+   "id": "01-photo",
+   "text": "The historic buildings on 17th Street have been home to the Red Cross since 1917, and the federal property is currently used without paying rent.",
+   "src": "The Independent",
+   "vis": {
+    "type": "photo",
+    "photo": "img-1.jpg",
+    "caption": "Historic 17th Street buildings",
+    "at": "1917",
+    "see": "American Red Cross Headquarters Washington DC",
+    "credit": "File photo: Unknown authorUnknown author or not provided, Public domain"
+   }
+  },
+  {
+   "id": "02-number",
+   "text": "The Independent reports the property has an estimated valuation of $112 million, while Trump wrote on Truth Social that the building is a burden on taxpayers.",
+   "src": "The Independent",
+   "vis": {
+    "type": "number",
+    "title": "Valuation versus Price",
+    "items": [
+     {
+      "value": "$112 million",
+      "label": "Estimated value",
+      "at": "$112"
+     },
+     {
+      "value": "$25 million",
+      "label": "Sale price"
+     }
+    ]
+   }
+  },
+  {
+   "id": "03-headline",
+   "text": "GOP aides predict strong bipartisan support to block the transaction by adding language to must-pass legislation like government funding stopgaps before March 19.",
+   "src": "The Hill",
+   "vis": {
+    "type": "headline",
+    "kicker": "BLOCKING THE SALE",
+    "big": "GOP Aides Plan | Bipartisan Block",
+    "sub": "The Hill reports",
+    "subAt": "Hill",
+    "photo": "img-2.jpg",
+    "see": "US Capitol building",
+    "credit": "File photo: Diliff, Public domain"
+   }
+  },
+  {
+   "id": "04-number",
+   "text": "The transaction is set to close in 90 days, and lawmakers plan to reconvene in January for the 120th Congress.",
+   "src": "The Independent",
+   "vis": {
+    "type": "number",
+    "title": "Closing Timeline",
+    "items": [
+     {
+      "value": "90 days",
+      "label": "Transaction close",
+      "at": "90"
+     }
+    ]
+   }
+  },
+  {
+   "id": "05-outro",
+   "text": "How should lawmakers handle federal property transfers to presidential foundations? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How should lawmakers handle federal property transfers?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Tony Webster, CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:American_Red_Cross_Headquarters_-_Washington_D.C._(53799059363).jpg",
+   "title": "American Red Cross Headquarters - Washington D.C. (53799059363).jpg",
+   "q": "American Red Cross Headquarters Washington DC"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: Unknown authorUnknown author or not provided, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:American_Red_Cross_-_Groups_-_American_Red_Cross_Workers_at_American_Red_Cross_Headquarters,_Washington,_D.C._American_Red_Cross_worker_in_center_in_pose_similar_to_the_poster,_%22The_Greatest_Mother_in_the_World.%22_-_NARA_-_20806798.jpg",
+   "title": "American Red Cross - Groups - American Red Cross Workers at American Red Cross Headquarters, Washington, D.C. American Red Cross worker in center in pose similar to the poster, \"The Greatest Mother in the World.\" - NARA - 20806798.jpg",
+   "q": "American Red Cross Headquarters Washington DC"
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: Diliff, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:US_Capitol_Building_at_night_Jan_2006.jpg",
+   "title": "US Capitol Building at night Jan 2006.jpg",
+   "q": "US Capitol building"
+  },
+  {
+   "file": "img-3.jpg",
+   "credit": "File photo: Carol M. Highsmith, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Headquarters_building_of_the_American_Red_Cross,_Washington,_D.C_LCCN2011632232.jpg",
+   "title": "Headquarters building of the American Red Cross, Washington, D.C LCCN2011632232.jpg",
+   "q": "American Red Cross Headquarters Washington DC"
+  },
+  {
+   "file": "img-4.jpg",
+   "credit": "File photo: Daniel Torok, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:National_Portrait_Gallery_Portrait_of_President_Donald_J_Trump_2026_(HR).jpg",
+   "title": "National Portrait Gallery Portrait of President Donald J Trump 2026 (HR).jpg",
+   "q": "Donald Trump portrait"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: Office of Kamala Harris, 2020, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Kamala_Harris_about_the_Impeachment_of_Donald_Trump_-_2020-01-31.ogv",
+   "title": "Kamala Harris about the Impeachment of Donald Trump - 2020-01-31.ogv",
+   "q": "Donald Trump speaking",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: Office of Kamala Harris, 2020, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Kamala_Harris_about_the_Impeachment_of_Donald_Trump_-_2020-01-31.ogv",
+   "title": "Kamala Harris about the Impeachment of Donald Trump - 2020-01-31.ogv",
+   "q": "Donald Trump speaking",
+   "seg": 1
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "FILE FOOTAGE: Office of Kamala Harris, 2020, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Kamala_Harris_about_the_Impeachment_of_Donald_Trump_-_2020-01-31.ogv",
+   "title": "Kamala Harris about the Impeachment of Donald Trump - 2020-01-31.ogv",
+   "q": "Donald Trump speaking",
+   "seg": 2
+  },
+  {
+   "file": "clip-3.mp4",
+   "credit": "FILE FOOTAGE: U.S. Capitol, 2015, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:New_U.S._Capitol_Dome_Cupola_Windows.webm",
+   "title": "New U.S. Capitol Dome Cupola Windows.webm",
+   "q": "US Capitol dome",
+   "seg": 0
+  },
+  {
+   "file": "clip-4.mp4",
+   "credit": "FILE FOOTAGE: U.S. Capitol, 2015, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:New_U.S._Capitol_Dome_Cupola_Windows.webm",
+   "title": "New U.S. Capitol Dome Cupola Windows.webm",
+   "q": "US Capitol dome",
+   "seg": 1
+  },
+  {
+   "file": "clip-5.mp4",
+   "credit": "FILE FOOTAGE: U.S. Capitol, 2015, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:New_U.S._Capitol_Dome_Cupola_Windows.webm",
+   "title": "New U.S. Capitol Dome Cupola Windows.webm",
+   "q": "US Capitol dome",
+   "seg": 2
+  }
+ ],
+ "ms_voice": "en-US-Serena:DragonHDLatestNeural",
+ "ms_fallback": "en-US-SerenaMultilingualNeural",
+ "ms_rate": "+0%",
+ "ms_pitch": "+0Hz",
+ "ms_volume": "+0%",
+ "ms_punch": "soft"
+}
