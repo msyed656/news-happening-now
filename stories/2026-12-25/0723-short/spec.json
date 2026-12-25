@@ -1,0 +1,231 @@
+{
+ "id": "0723-short",
+ "flavor": "mystery",
+ "format": "short",
+ "style": "editorial",
+ "tone": "tragedy",
+ "comp": "studio",
+ "voice": "ms:en-US-SerenaMultilingualNeural",
+ "date": "Dec 25, 2026",
+ "region": "Ukraine",
+ "title": "Ukraine and Russia Begin Holiday Ceasefire After Deadly Strikes #shorts",
+ "story": "Stormy Christmas Eve snarls travel plans and Russia-Ukraine holiday ceasefire begins: Morning Rundown",
+ "sources": [
+  "PBS News: https://www.pbs.org/newshour/show/russia-bombards-ukraine-ahead-of-christmas-ceasefire",
+  "France 24: https://www.france24.com/en/video/20261224-ukraine-christmas-ceasefire-begins-after-deadly-russian-attacks",
+  "The Independent: https://www.independent.co.uk/news/world/europe/russia-breaking-christmas-ceasefire-ukraine-b3108156.html",
+  "DW: https://www.dw.com/en/ukraine-zelenskyy-putin-say-christmas-ceasefire-is-holding/live-80289926?maca=en-rss-en-all-1573-rdf",
+  "CBS News: https://www.cbsnews.com/news/russia-ukraine-kill-before-christmas-ceasefire/"
+ ],
+ "image_queries": [
+  "Volodymyr Zelenskyy",
+  "Kyiv Ukraine"
+ ],
+ "footage_queries": [
+  "Kyiv air raid",
+  "Zaporizhzhia destruction",
+  "Ukraine frontline",
+  "Volodymyr Zelenskyy",
+  "Vladimir Putin",
+  "Ukrainian military",
+  "Russian military",
+  "Kyiv power grid",
+  "Ukraine damaged building",
+  "Dnipro Ukraine"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "A US-brokered Christmas ceasefire has started in Ukraine, following a massive wave of missile and drone strikes. PBS News and CBS News report at least 17 people were killed.",
+   "src": "PBS News, CBS News",
+   "vis": {
+    "type": "headline",
+    "kicker": "CEASEFIRE BEGINS",
+    "big": "Holiday Truce | After Deadly Strikes",
+    "sub": "At least 17 people killed",
+    "subAt": "17",
+    "photo": "img-0.jpg",
+    "see": "Kyiv air raid",
+    "credit": "File photo: AntonProtsiuk (WMUA), CC0"
+   }
+  },
+  {
+   "id": "01-number",
+   "text": "President Zelenskyy says the strikes targeted cities like Kyiv and Zaporizhzhia. He noted that 360,000 people were left without power overnight.",
+   "src": "CBS News",
+   "vis": {
+    "type": "number",
+    "title": "People without power",
+    "items": [
+     {
+      "value": "360,000",
+      "label": "people without power",
+      "at": "360,000"
+     }
+    ],
+    "bg": "clip-2.mp4",
+    "credit": "FILE FOOTAGE: Press Service of the President of the Republic of Azerbaijan, 2025, CC BY 4.0"
+   },
+   "say": "President Zelenskyy says the strikes targeted cities like Keev and Zaporeezha. He noted that 360,000 people were left without power overnight."
+  },
+  {
+   "id": "02-photo",
+   "text": "President Putin says the situation is calm in most sectors. He told reporters he discussed this truce with US President Trump.",
+   "src": "DW",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-0.mp4",
+    "see": "Vladimir Putin",
+    "caption": "President Vladimir Putin",
+    "at": "Putin",
+    "credit": "FILE FOOTAGE: Press Service of the President of the Republic of Azerbaijan, 2025, CC BY 4.0"
+   }
+  },
+  {
+   "id": "03-versus",
+   "text": "Both sides are now accusing each other of violating the agreement. The Independent reports Ukraine logged over 100 violations, while the Russian defense ministry recorded 346.",
+   "src": "The Independent",
+   "vis": {
+    "type": "versus",
+    "left": {
+     "label": "Ukraine",
+     "value": "100 violations",
+     "at": "100"
+    },
+    "right": {
+     "label": "Russia",
+     "value": "346 violations",
+     "at": "346"
+    },
+    "bg": "clip-0.mp4",
+    "credit": "FILE FOOTAGE: Press Service of the President of the Republic of Azerbaijan, 2025, CC BY 4.0"
+   }
+  },
+  {
+   "id": "04-photo",
+   "text": "This truce is the first of three planned holiday ceasefires. It is scheduled to last until Friday, December 25, Boxing Day, or Saturday, December 26.",
+   "src": "France 24, The Independent, CBS News",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-1.mp4",
+    "see": "Ukraine frontline",
+    "caption": "Frontline during holiday truce",
+    "at": "truce",
+    "credit": "FILE FOOTAGE: Press Service of the President of the Republic of Azerbaijan, 2025, CC BY 4.0"
+   }
+  },
+  {
+   "id": "05-outro",
+   "text": "How can international leaders ensure these temporary holiday truces lead to a lasting peace? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "Can these holiday truces lead to lasting peace?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: AntonProtsiuk (WMUA), CC0",
+   "page": "https://commons.wikimedia.org/wiki/File:She_Did_It_2023_workshop_in_Kyiv_%E2%80%93_air_raid_instructions.jpg",
+   "title": "She Did It 2023 workshop in Kyiv – air raid instructions.jpg",
+   "q": "Kyiv air raid"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: L-BBE, CC BY 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Ukraine_frontline_-_panoramio.jpg",
+   "title": "Ukraine frontline - panoramio.jpg",
+   "q": "Ukraine frontline"
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: Dati Bendo / European Union, 2026 / EC - Audiovisual Service, CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Volodymyr_Zelenskyy_speaking_during_the_2026_NATO_Summit_in_Ankara,_T%C3%BCrkiye.jpg",
+   "title": "Volodymyr Zelenskyy speaking during the 2026 NATO Summit in Ankara, Türkiye.jpg",
+   "q": "Volodymyr Zelenskyy"
+  },
+  {
+   "file": "img-3.jpg",
+   "credit": "File photo: Ввласенко, CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:March_Defenders_of_Ukraine_on_Independence_Day_in_Kyiv,_2021_119.jpg",
+   "title": "March Defenders of Ukraine on Independence Day in Kyiv, 2021 119.jpg",
+   "q": "Kyiv Ukraine"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: Press Service of the President of the Republic of Azerbaijan, 2025, CC BY 4.0",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:D%C3%BC%C5%9F%C9%99nb%C9%99d%C9%99_Prezident_%C4%B0lham_%C6%8Fliyevin_Rusiya_Prezidenti_Vladimir_Putinl%C9%99_t%C9%99kb%C9%99t%C9%99k_g%C3%B6r%C3%BC%C5%9F%C3%BC.webm",
+   "title": "Düşənbədə Prezident İlham Əliyevin Rusiya Prezidenti Vladimir Putinlə təkbətək görüşü.webm",
+   "q": "Vladimir Putin",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: Press Service of the President of the Republic of Azerbaijan, 2025, CC BY 4.0",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:D%C3%BC%C5%9F%C9%99nb%C9%99d%C9%99_Prezident_%C4%B0lham_%C6%8Fliyevin_Rusiya_Prezidenti_Vladimir_Putinl%C9%99_t%C9%99kb%C9%99t%C9%99k_g%C3%B6r%C3%BC%C5%9F%C3%BC.webm",
+   "title": "Düşənbədə Prezident İlham Əliyevin Rusiya Prezidenti Vladimir Putinlə təkbətək görüşü.webm",
+   "q": "Vladimir Putin",
+   "seg": 1
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "FILE FOOTAGE: Press Service of the President of the Republic of Azerbaijan, 2025, CC BY 4.0",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:D%C3%BC%C5%9F%C9%99nb%C9%99d%C9%99_Prezident_%C4%B0lham_%C6%8Fliyevin_Rusiya_Prezidenti_Vladimir_Putinl%C9%99_t%C9%99kb%C9%99t%C9%99k_g%C3%B6r%C3%BC%C5%9F%C3%BC.webm",
+   "title": "Düşənbədə Prezident İlham Əliyevin Rusiya Prezidenti Vladimir Putinlə təkbətək görüşü.webm",
+   "q": "Vladimir Putin",
+   "seg": 2
+  },
+  {
+   "file": "clip-3.mp4",
+   "credit": "FILE FOOTAGE: tomas rafa, 2014, CC BY 3.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Euro_Maidan_Kyiv_Ukraine_2014_on_Vimeo.webm",
+   "title": "Euro Maidan Kyiv Ukraine 2014 on Vimeo.webm",
+   "q": "Kyiv Ukraine",
+   "seg": 0
+  },
+  {
+   "file": "clip-4.mp4",
+   "credit": "FILE FOOTAGE: tomas rafa, 2014, CC BY 3.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Euro_Maidan_Kyiv_Ukraine_2014_on_Vimeo.webm",
+   "title": "Euro Maidan Kyiv Ukraine 2014 on Vimeo.webm",
+   "q": "Kyiv Ukraine",
+   "seg": 1
+  },
+  {
+   "file": "clip-5.mp4",
+   "credit": "FILE FOOTAGE: tomas rafa, 2014, CC BY 3.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Euro_Maidan_Kyiv_Ukraine_2014_on_Vimeo.webm",
+   "title": "Euro Maidan Kyiv Ukraine 2014 on Vimeo.webm",
+   "q": "Kyiv Ukraine",
+   "seg": 2
+  }
+ ],
+ "ipa": {
+  "Keev": "ˈkiːv",
+  "Zaporeezha": "ˌzæpoˈɹiːʒə",
+  "Zelenskyy": "zəˈlɛnski"
+ },
+ "ms_voice": "en-US-Serena:DragonHDLatestNeural",
+ "ms_fallback": "en-US-SerenaMultilingualNeural",
+ "ms_rate": "+0%",
+ "ms_pitch": "+0Hz",
+ "ms_volume": "+0%",
+ "ms_punch": "soft"
+}
