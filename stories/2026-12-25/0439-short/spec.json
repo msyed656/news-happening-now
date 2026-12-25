@@ -1,0 +1,291 @@
+{
+ "id": "0439-short",
+ "flavor": "news",
+ "format": "short",
+ "style": "journalism",
+ "tone": "conflict",
+ "comp": "studio",
+ "voice": "ms:en-US-SerenaMultilingualNeural",
+ "date": "Dec 25, 2026",
+ "region": "Florida",
+ "title": "Trump Warns Iran During Christmas Eve NORAD Calls #shorts",
+ "story": "Trump weighs in on Iran, Cuba during Christmas Eve remarks following NORAD calls, warns Tehran \"better behave\"",
+ "sources": [
+  "Fox News: https://www.foxnews.com/world/trump-weighs-iran-cuba-christmas-eve-remarks-following-norad-calls-warns-tehran-better-behave",
+  "BBC: https://www.bbc.co.uk/news/videos/cmd99ngq5yz0o?at_medium=RSS&at_campaign=rss",
+  "Euronews: https://www.euronews.com/video/2026/12/24/iran-christmas-traditions-transcend-religious-boundaries-in-tehran"
+ ],
+ "image_queries": [
+  "Donald Trump",
+  "Mar-a-Lago"
+ ],
+ "footage_queries": [
+  "Donald Trump",
+  "Melania Trump",
+  "Mar-a-Lago",
+  "NORAD",
+  "US Navy",
+  "US Air Force",
+  "Iran flag",
+  "Palm Beach Florida",
+  "Santa Claus",
+  "White House"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "President Trump warned Tehran that it better behave or it will not be around very long.",
+   "src": "Fox News",
+   "vis": {
+    "type": "headline",
+    "kicker": "Trump's Warning",
+    "big": "TEHRAN BETTER BEHAVE",
+    "sub": "Trump speaks on Iran at Christmas",
+    "subAt": "Iran",
+    "photo": "clip-0.mp4",
+    "see": "Donald Trump",
+    "credit": "Footage: The White House, 2026, Public domain"
+   }
+  },
+  {
+   "id": "01-photo",
+   "text": "The remarks came after Trump and the First Lady helped children track Santa with NORAD on Christmas Eve.",
+   "src": "BBC",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-3.mp4",
+    "caption": "Tracking Santa with NORAD",
+    "at": "NORAD",
+    "see": "NORAD",
+    "credit": "Footage: NORAD Tracks Santa, 2026, Public domain (US government, DVIDS)"
+   }
+  },
+  {
+   "id": "02-headline",
+   "text": "Trump also dismissed reports that Iranian drones use specific computer chips to cause damage.",
+   "src": "Fox News",
+   "vis": {
+    "type": "headline",
+    "kicker": "Drone Reports",
+    "big": "CHIPS NOT WORKING",
+    "sub": "Trump dismisses damage claims",
+    "subAt": "damage",
+    "photo": "clip-1.mp4",
+    "see": "Unmanned aerial vehicle",
+    "credit": "Footage: The White House, 2026, Public domain"
+   }
+  },
+  {
+   "id": "03-photo",
+   "text": "Meanwhile, in Tehran, younger and middle-class Muslims adopted Christmas traditions alongside their Yalda winter solstice celebration.",
+   "src": "Euronews",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-4.mp4",
+    "caption": "Festive traditions in Tehran",
+    "at": "Tehran",
+    "see": "Tehran",
+    "credit": "FILE FOOTAGE: مانفی, 2014, CC BY-SA 4.0"
+   },
+   "say": "Meanwhile, in Tehran, younger and middle-class Muslims adopted Christmas traditions alongside their Yaal-daa winter solstice celebration."
+  },
+  {
+   "id": "04-list",
+   "text": "Trump stated the U.S. has Cuba in a weakened state and claimed the U.S. has taken over Venezuela.",
+   "src": "Fox News",
+   "vis": {
+    "type": "list",
+    "title": "Foreign Policy Status",
+    "items": [
+     {
+      "label": "Cuba is weakened",
+      "at": "weakened"
+     },
+     {
+      "label": "Venezuela taken over",
+      "at": "Venezuela"
+     }
+    ],
+    "bg": "clip-2.mp4",
+    "credit": "Footage: The White House, 2026, Public domain"
+   }
+  },
+  {
+   "id": "05-outro",
+   "text": "How should the U.S. balance holiday diplomacy with these foreign policy warnings? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How should the U.S. balance holiday diplomacy?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Ali Shaker/VOA, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Donald_Trump_RNC_July_2016.jpg",
+   "title": "Donald Trump RNC July 2016.jpg",
+   "q": "Donald Trump"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: Kevin McCarthy, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Kevin_McCarthy_visits_Mar-a-Lago_(January_3,_2020)_04.jpg",
+   "title": "Kevin McCarthy visits Mar-a-Lago (January 3, 2020) 04.jpg",
+   "q": "Mar-a-Lago"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "Footage: The White House, 2026, Public domain",
+   "old": false,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:President_Trump_Signs_the_2026_Farm_Bill_Into_Law.webm",
+   "title": "President Trump Signs the 2026 Farm Bill Into Law.webm",
+   "q": "Donald Trump",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "Footage: The White House, 2026, Public domain",
+   "old": false,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:President_Trump_Signs_the_2026_Farm_Bill_Into_Law.webm",
+   "title": "President Trump Signs the 2026 Farm Bill Into Law.webm",
+   "q": "Donald Trump",
+   "seg": 1
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "Footage: The White House, 2026, Public domain",
+   "old": false,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:President_Trump_Signs_the_2026_Farm_Bill_Into_Law.webm",
+   "title": "President Trump Signs the 2026 Farm Bill Into Law.webm",
+   "q": "Donald Trump",
+   "seg": 2
+  },
+  {
+   "file": "clip-3.mp4",
+   "credit": "Footage: NORAD Tracks Santa, 2026, Public domain (US government, DVIDS)",
+   "old": false,
+   "rel": true,
+   "page": "https://www.dvidshub.net/video/1033816/26-norad-tracks-santa-set-up-underway",
+   "title": "26 NORAD Tracks Santa Set-Up Underway",
+   "q": "NORAD",
+   "seg": 0
+  },
+  {
+   "file": "clip-4.mp4",
+   "credit": "FILE FOOTAGE: مانفی, 2014, CC BY-SA 4.0",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Tehran_expansion.webm",
+   "title": "Tehran expansion.webm",
+   "q": "Tehran",
+   "seg": 0
+  },
+  {
+   "file": "clip-5.mp4",
+   "credit": "FILE FOOTAGE: مانفی, 2014, CC BY-SA 4.0",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Tehran_expansion.webm",
+   "title": "Tehran expansion.webm",
+   "q": "Tehran",
+   "seg": 1
+  },
+  {
+   "file": "clip-6.mp4",
+   "credit": "FILE FOOTAGE: مانفی, 2014, CC BY-SA 4.0",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Tehran_expansion.webm",
+   "title": "Tehran expansion.webm",
+   "q": "Tehran",
+   "seg": 2
+  },
+  {
+   "file": "clip-7.mp4",
+   "credit": "FILE FOOTAGE: Amerika'nın Sesi, 2017, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Donald_Trump_Beyaz_Saray%27a_ula%C5%9Ft%C4%B1._Trump_ve_e%C5%9Fi_Melania_Trump%27%C4%B1,_Barack_ve_Mi....webm",
+   "title": "Donald Trump Beyaz Saray'a ulaştı. Trump ve eşi Melania Trump'ı, Barack ve Mi....webm",
+   "q": "Melania Trump",
+   "seg": 0
+  },
+  {
+   "file": "clip-8.mp4",
+   "credit": "FILE FOOTAGE: Amerika'nın Sesi, 2017, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Donald_Trump_Beyaz_Saray%27a_ula%C5%9Ft%C4%B1._Trump_ve_e%C5%9Fi_Melania_Trump%27%C4%B1,_Barack_ve_Mi....webm",
+   "title": "Donald Trump Beyaz Saray'a ulaştı. Trump ve eşi Melania Trump'ı, Barack ve Mi....webm",
+   "q": "Melania Trump",
+   "seg": 1
+  },
+  {
+   "file": "clip-9.mp4",
+   "credit": "FILE FOOTAGE: Amerika'nın Sesi, 2017, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Donald_Trump_Beyaz_Saray%27a_ula%C5%9Ft%C4%B1._Trump_ve_e%C5%9Fi_Melania_Trump%27%C4%B1,_Barack_ve_Mi....webm",
+   "title": "Donald Trump Beyaz Saray'a ulaştı. Trump ve eşi Melania Trump'ı, Barack ve Mi....webm",
+   "q": "Melania Trump",
+   "seg": 2
+  },
+  {
+   "file": "clip-10.mp4",
+   "credit": "Footage: NORAD Tracks Santa, 2026, Public domain (US government, DVIDS)",
+   "old": false,
+   "rel": true,
+   "page": "https://www.dvidshub.net/video/1033675/2026-norad-tracks-santa-set-up-underway",
+   "title": "2026 NORAD Tracks Santa Set-Up Underway",
+   "q": "NORAD",
+   "seg": 0
+  },
+  {
+   "file": "clip-11.mp4",
+   "credit": "FILE FOOTAGE: United States Army, 1943, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:WASPS-Women-Airforce-Service-Pilots-Training-1943-Army-Navy-Screen-Magazine-No.-16.ogv",
+   "title": "WASPS-Women-Airforce-Service-Pilots-Training-1943-Army-Navy-Screen-Magazine-No.-16.ogv",
+   "q": "US Navy",
+   "seg": 0
+  },
+  {
+   "file": "clip-12.mp4",
+   "credit": "FILE FOOTAGE: United States Army, 1943, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:WASPS-Women-Airforce-Service-Pilots-Training-1943-Army-Navy-Screen-Magazine-No.-16.ogv",
+   "title": "WASPS-Women-Airforce-Service-Pilots-Training-1943-Army-Navy-Screen-Magazine-No.-16.ogv",
+   "q": "US Navy",
+   "seg": 1
+  },
+  {
+   "file": "clip-13.mp4",
+   "credit": "FILE FOOTAGE: United States Army, 1943, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:WASPS-Women-Airforce-Service-Pilots-Training-1943-Army-Navy-Screen-Magazine-No.-16.ogv",
+   "title": "WASPS-Women-Airforce-Service-Pilots-Training-1943-Army-Navy-Screen-Magazine-No.-16.ogv",
+   "q": "US Navy",
+   "seg": 2
+  }
+ ],
+ "ipa": {
+  "Yaal-daa": "jɑːlˈdɑː"
+ },
+ "ms_voice": "en-US-Serena:DragonHDLatestNeural",
+ "ms_fallback": "en-US-SerenaMultilingualNeural",
+ "ms_rate": "+0%",
+ "ms_pitch": "+0Hz",
+ "ms_volume": "+0%",
+ "ms_punch": "soft"
+}
