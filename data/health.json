@@ -1,25 +1,6 @@
 {
  "checks": [
   {
-   "at": "2026-12-19T14:09:13.640Z",
-   "ok": false,
-   "problems": [
-    {
-     "what": "Run 50493955827 failed",
-     "detail": "The script did not pass the format gate.",
-     "fix": "retry",
-     "log": "make\tMake the video\t2026-12-19T14:08:22.5537207Z if (long ? spoken < 1100 : spoken < 80 || spoken > 160) throw new Error(`bad length ${spoken} words`);\nmake\tMake the video\t2026-12-19T14:08:22.5538480Z Error: bad length 78 words\nmake\tMake the video\t2026-12-19T14:08:22.5612395Z ##[error]Process completed with exit code 1."
-    },
-    {
-     "what": "Run 50488222930 failed",
-     "detail": "Azure voice failed: check AZURE_SPEECH_KEY / region, or the free monthly limit.",
-     "fix": "human",
-     "log": "make\tMake the video\t2026-12-19T13:13:34.1576135Z if (spec.pronunciation_hold?.length) throw new Error(`pronunciation still wrong for: ${spec.pronunciation_hold.join(', ')} (add a respelling to kit/qa/news-terms.tsv); not uploaded`);\nmake\tMake the video\t2026-12-19T13:13:34.1577849Z Error: pronunciation still wrong for: Mar-a-Lago (add a respelling to kit/qa/news-terms.tsv); not uploaded\nmake\tMake the video\t2026-12-19T13:13:34.1630054Z UPLOAD FAILED: \nmake\tMake the video\t2026-12-19T13:13:34.1972031Z ##[error]Process completed with exit code 1."
-    }
-   ],
-   "actions": []
-  },
-  {
    "at": "2026-12-19T14:30:47.386Z",
    "ok": false,
    "problems": [
@@ -7536,6 +7517,29 @@
     {
      "what": "4-hourly long-form is late",
      "detail": "last one uploaded 5.7 h ago: https://youtube.com/shorts/PFJnAOt0CMM"
+    },
+    {
+     "what": "Run 51699093904 failed",
+     "detail": "Azure voice failed: check AZURE_SPEECH_KEY / region, or the free monthly limit.",
+     "fix": "human",
+     "log": "make\tMake the video\t2026-12-25T01:41:40.8809970Z footage failed for \"immigration detention facility exterior\": Commons busy (cirrussearch-too-busy-error)\nmake\tMake the video\t2026-12-25T01:47:43.6545734Z if (spec.pronunciation_hold?.length) throw new Error(`pronunciation still wrong for: ${spec.pronunciation_hold.join(', ')} (add a respelling to kit/qa/news-terms.tsv); not uploaded`);\nmake\tMake the video\t2026-12-25T01:47:43.6547109Z Error: pronunciation still wrong for: Virgien (add a respelling to kit/qa/news-terms.tsv); not uploaded\nmake\tMake the video\t2026-12-25T01:47:43.6606595Z UPLOAD FAILED: \nmake\tMake the video\t2026-12-25T01:47:43.7037977Z ##[error]Process completed with exit code 1."
+    },
+    {
+     "what": "Run 51690662252 failed",
+     "detail": "Azure voice failed: check AZURE_SPEECH_KEY / region, or the free monthly limit.",
+     "fix": "human",
+     "log": "make\tMake the video\t2026-12-25T01:25:20.9093314Z if (!out) throw new Error('script failed the format gate');\nmake\tMake the video\t2026-12-25T01:25:20.9094718Z Error: script failed the format gate\nmake\tMake the video\t2026-12-25T01:25:20.9162128Z ##[error]Process completed with exit code 1."
+    }
+   ],
+   "actions": []
+  },
+  {
+   "at": "2026-12-25T02:19:07.614Z",
+   "ok": false,
+   "problems": [
+    {
+     "what": "4-hourly long-form is late",
+     "detail": "last one uploaded 6.2 h ago: https://youtube.com/shorts/PFJnAOt0CMM"
     },
     {
      "what": "Run 51699093904 failed",
