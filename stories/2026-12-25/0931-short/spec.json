@@ -1,0 +1,252 @@
+{
+ "id": "0931-short",
+ "flavor": "mystery",
+ "format": "short",
+ "style": "poster",
+ "tone": "serious",
+ "comp": "studio",
+ "voice": "ms:en-US-SerenaMultilingualNeural",
+ "date": "Dec 25, 2026",
+ "region": "New York",
+ "title": "NYC Breaks Christmas Eve Rainfall Records #shorts",
+ "story": "Wettest. Christmas. Eve. Ever: NYC shatters rainfall record",
+ "sources": [
+  "Gothamist: https://gothamist.com/news/wettest-christmas-eve-ever-nyc-shatters-rainfall-record",
+  "Yahoo: https://www.yahoo.com/news/weather-news/articles/nyc-sets-record-wettest-christmas-011900045.html",
+  "MEAWW News: https://news.meaww.com/nyc-records-wettest-christmas-eve-ever-as-heavy-rain-breaks-rainfall-records-across-region"
+ ],
+ "image_queries": [
+  "Central Park New York",
+  "LaGuardia Airport"
+ ],
+ "footage_queries": [
+  "New York City rain",
+  "Central Park rain",
+  "LaGuardia Airport rain",
+  "JFK Airport rain",
+  "Newark Airport rain",
+  "New York flooding",
+  "NYC rainstorm",
+  "New York weather",
+  "Christmas Eve New York",
+  "New York street rain"
+ ],
+ "scenes": [
+  {
+   "id": "00-number",
+   "text": "Central Park got 2.5 inches of rain, shattering the old record from 2003.",
+   "src": "Gothamist; Yahoo; MEAWW News",
+   "vis": {
+    "type": "number",
+    "title": "Central Park Rainfall",
+    "items": [
+     {
+      "value": "2.5",
+      "label": "inches of rain",
+      "at": "2.5"
+     }
+    ]
+   }
+  },
+  {
+   "id": "01-headline",
+   "text": "All 6 climate sites broke daily records, making it the wettest Christmas Eve ever.",
+   "src": "Yahoo; MEAWW News",
+   "vis": {
+    "type": "headline",
+    "kicker": "RECORD RAIN",
+    "big": "WETTEST CHRISTMAS | EVE EVER",
+    "sub": "All 6 climate sites broke records",
+    "subAt": "records",
+    "photo": "clip-3.mp4",
+    "see": "New York City skyline",
+    "credit": "FILE FOOTAGE: NOAA, 6 Oc, Public domain"
+   }
+  },
+  {
+   "id": "02-quote",
+   "text": "NWS forecaster Matt Wunsch said light rain was still expected Thursday evening.",
+   "src": "Gothamist",
+   "vis": {
+    "type": "headline",
+    "big": "Matt Wunsch, forecaster",
+    "sub": "",
+    "photo": "clip-0.mp4",
+    "see": "Matt Wunsch",
+    "credit": "FILE FOOTAGE: NOAA, 6 Oc, Public domain"
+   }
+  },
+  {
+   "id": "03-number",
+   "text": "Travelers faced average delays over three and a half hours for flights bound for Newark.",
+   "src": "Gothamist",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-1.mp4",
+    "caption": "Flight Delays",
+    "credit": "FILE FOOTAGE: NOAA, 6 Oc, Public domain"
+   }
+  },
+  {
+   "id": "04-number",
+   "text": "NYC Emergency Management tracked 35 severe weather events so far this year.",
+   "src": "Gothamist",
+   "vis": {
+    "type": "number",
+    "title": "Severe Weather",
+    "items": [
+     {
+      "value": "35",
+      "label": "events this year",
+      "at": "35"
+     }
+    ],
+    "bg": "clip-4.mp4",
+    "credit": "FILE FOOTAGE: NOAA, 6 Oc, Public domain"
+   }
+  },
+  {
+   "text": "Gothamist reported that police and firefighters made no water rescues as of the agency check around 4:30 p.m.",
+   "src": "Gothamist",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-2.mp4",
+    "caption": "No Water Rescues",
+    "see": "Police and firefighters",
+    "credit": "FILE FOOTAGE: NOAA, 6 Oc, Public domain"
+   },
+   "id": "05-photo"
+  },
+  {
+   "id": "06-outro",
+   "text": "Officials will look for new tools to adjust to a changing climate. What do you think? Tell us in the comments. Follow for news every hour.",
+   "src": "Gothamist",
+   "vis": {
+    "type": "outro",
+    "q": "How should cities adapt to worse storms?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Martin Dürrschnabel (Martin-D1 of de.wikipedia.org), Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Skyline-New-York-City.jpg",
+   "title": "Skyline-New-York-City.jpg",
+   "q": "New York City skyline"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: Jet Lowe, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Central_Park_New_York_City_New_York_23_cropped.jpg",
+   "title": "Central Park New York City New York 23 cropped.jpg",
+   "q": "Central Park New York"
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: Ptrump16, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LaGuardia_Airport_-_Piedmont_-_US_Airways_-_JetBlue.jpg",
+   "title": "LaGuardia Airport - Piedmont - US Airways - JetBlue.jpg",
+   "q": "LaGuardia Airport"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: NOAA, 6 Oc, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Heavy_Rains_Cause_Flooding_in_New_York_City_(NESDIS_2023-10-06_2023_10_06_Heavy_Rains_Cause_Flooding_in_NY).webm",
+   "title": "Heavy Rains Cause Flooding in New York City (NESDIS 2023-10-06 2023 10 06 Heavy Rains Cause Flooding in NY).webm",
+   "q": "New York City rain",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: NOAA, 6 Oc, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Heavy_Rains_Cause_Flooding_in_New_York_City_(NESDIS_2023-10-06_2023_10_06_Heavy_Rains_Cause_Flooding_in_NY).webm",
+   "title": "Heavy Rains Cause Flooding in New York City (NESDIS 2023-10-06 2023 10 06 Heavy Rains Cause Flooding in NY).webm",
+   "q": "New York City rain",
+   "seg": 1
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "FILE FOOTAGE: NOAA, 6 Oc, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Heavy_Rains_Cause_Flooding_in_New_York_City_(NESDIS_2023-10-06_2023_10_06_Heavy_Rains_Cause_Flooding_in_NY).webm",
+   "title": "Heavy Rains Cause Flooding in New York City (NESDIS 2023-10-06 2023 10 06 Heavy Rains Cause Flooding in NY).webm",
+   "q": "New York City rain",
+   "seg": 2
+  },
+  {
+   "file": "clip-3.mp4",
+   "credit": "FILE FOOTAGE: NOAA, 6 Oc, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Heavy_Rains_Cause_Flooding_in_New_York_City_(NESDIS_2023-10-06_2023_10_06_Heavy_Rains_Cause_Flooding_in_NY_NO_TEXT).webm",
+   "title": "Heavy Rains Cause Flooding in New York City (NESDIS 2023-10-06 2023 10 06 Heavy Rains Cause Flooding in NY NO TEXT).webm",
+   "q": "New York flooding",
+   "seg": 0
+  },
+  {
+   "file": "clip-4.mp4",
+   "credit": "FILE FOOTAGE: NOAA, 6 Oc, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Heavy_Rains_Cause_Flooding_in_New_York_City_(NESDIS_2023-10-06_2023_10_06_Heavy_Rains_Cause_Flooding_in_NY_NO_TEXT).webm",
+   "title": "Heavy Rains Cause Flooding in New York City (NESDIS 2023-10-06 2023 10 06 Heavy Rains Cause Flooding in NY NO TEXT).webm",
+   "q": "New York flooding",
+   "seg": 1
+  },
+  {
+   "file": "clip-5.mp4",
+   "credit": "FILE FOOTAGE: NOAA, 6 Oc, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Heavy_Rains_Cause_Flooding_in_New_York_City_(NESDIS_2023-10-06_2023_10_06_Heavy_Rains_Cause_Flooding_in_NY_NO_TEXT).webm",
+   "title": "Heavy Rains Cause Flooding in New York City (NESDIS 2023-10-06 2023 10 06 Heavy Rains Cause Flooding in NY NO TEXT).webm",
+   "q": "New York flooding",
+   "seg": 2
+  },
+  {
+   "file": "clip-6.mp4",
+   "credit": "FILE FOOTAGE: Mount Rainier National Park, 2019, CC BY 3.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Mountain_Moment-_Mowich_Rainstorm.webm",
+   "title": "Mountain Moment- Mowich Rainstorm.webm",
+   "q": "NYC rainstorm",
+   "seg": 0
+  },
+  {
+   "file": "clip-7.mp4",
+   "credit": "FILE FOOTAGE: Mount Rainier National Park, 2019, CC BY 3.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Mountain_Moment-_Mowich_Rainstorm.webm",
+   "title": "Mountain Moment- Mowich Rainstorm.webm",
+   "q": "NYC rainstorm",
+   "seg": 1
+  },
+  {
+   "file": "clip-8.mp4",
+   "credit": "FILE FOOTAGE: Mount Rainier National Park, 2019, CC BY 3.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Mountain_Moment-_Mowich_Rainstorm.webm",
+   "title": "Mountain Moment- Mowich Rainstorm.webm",
+   "q": "NYC rainstorm",
+   "seg": 2
+  }
+ ],
+ "ms_voice": "en-US-Serena:DragonHDLatestNeural",
+ "ms_fallback": "en-US-SerenaMultilingualNeural",
+ "ms_rate": "+0%",
+ "ms_pitch": "+0Hz",
+ "ms_volume": "+0%",
+ "ms_punch": "soft"
+}
