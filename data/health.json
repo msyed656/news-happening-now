@@ -1,12 +1,6 @@
 {
  "checks": [
   {
-   "at": "2026-12-20T02:06:19.075Z",
-   "ok": true,
-   "problems": [],
-   "actions": []
-  },
-  {
    "at": "2026-12-20T02:16:24.525Z",
    "ok": true,
    "problems": [],
@@ -7856,7 +7850,18 @@
     }
    ],
    "actions": []
+  },
+  {
+   "at": "2026-12-25T15:23:34.286Z",
+   "ok": false,
+   "problems": [
+    {
+     "what": "4-hourly long-form is late",
+     "detail": "last one uploaded 6.3 h ago: https://youtube.com/shorts/rUWpD8sm2pE"
+    }
+   ],
+   "actions": []
   }
  ],
- "status": "4-hourly long-form is late; Run 51781875411 failed"
+ "status": "4-hourly long-form is late"
 }
