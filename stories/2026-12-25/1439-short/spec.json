@@ -1,0 +1,248 @@
+{
+ "id": "1439-short",
+ "flavor": "care",
+ "format": "short",
+ "style": "editorial",
+ "tone": "serious",
+ "comp": "studio",
+ "voice": "ms:en-US-BrianNeural",
+ "date": "Dec 25, 2026",
+ "region": "United States",
+ "title": "Winter Storms Cause Power Outages and Flight Disruptions On Christmas #shorts",
+ "story": "Photos show flooding and travel disruption as powerful winter storms batter the Northeast over Christmas",
+ "sources": [
+  "BBC: https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
+  "DW: https://www.dw.com/en/storms-spark-us-holiday-travel-chaos/a-80293334?maca=en-rss-en-all-1573-rdf",
+  "CNN: https://www.cnn.com/2026/12/24/weather/christmas-winter-storm"
+ ],
+ "image_queries": [
+  "Northeast US winter storm",
+  "airport flight delays Christmas"
+ ],
+ "footage_queries": [
+  "US winter storm snow",
+  "airport flight delays",
+  "Northeast US flooding",
+  "Maine power outages",
+  "New York LaGuardia airport",
+  "Iowa heavy snow",
+  "California coastal flood",
+  "Seattle winter snow",
+  "Texas winter storm",
+  "Boston Logan airport"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "Over 200,000 homes lost power as fierce winter storms hit the US on Christmas Day.",
+   "src": "BBC",
+   "vis": {
+    "type": "headline",
+    "kicker": "CHRISTMAS STORM",
+    "big": "Hundreds of Thousands | Lose Power",
+    "sub": "Winter weather hits US",
+    "subAt": "power",
+    "photo": "img-0.jpg",
+    "see": "Northeast US winter storm",
+    "credit": "File photo: GOES imagery: CSU/CIRA &amp; NOAA, Public domain"
+   }
+  },
+  {
+   "id": "01-photo",
+   "text": "DW reports heavy rain, winds, and snow caused thousands of flight disruptions in the Northeast.",
+   "src": "DW",
+   "vis": {
+    "type": "photo",
+    "photo": "img-1.jpg",
+    "caption": "Flights disrupted nationwide",
+    "at": "disruptions",
+    "see": "Boston Logan airport",
+    "credit": "File photo: 4300streetcar, CC BY 4.0"
+   }
+  },
+  {
+   "id": "02-photo",
+   "text": "BBC notes a Delta Air Lines plane slid off a taxiway during the blizzard.",
+   "src": "BBC",
+   "vis": {
+    "type": "photo",
+    "photo": "img-2.jpg",
+    "caption": "Plane slides off taxiway",
+    "at": "taxiway",
+    "see": "Minneapolis-St Paul Airport",
+    "credit": "File photo: Tony Webster, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "03-quote",
+   "text": "Officials warned residents to keep phones charged and torches ready.",
+   "src": "BBC",
+   "vis": {
+    "type": "quote",
+    "quote": "keep phones charged and torches at hand in case the power goes out",
+    "who": "Officials",
+    "at": "charged",
+    "photo": "clip-0.mp4",
+    "see": "Maine power outages",
+    "credit": "FILE FOOTAGE: GOES imagery: CSU/CIRA &amp; NOAA, Take, Public domain",
+    "bg": "clip-0.mp4"
+   }
+  },
+  {
+   "id": "04-quote",
+   "text": "New Jersey Governor Mikie Sherrill urged people to stay off the roads.",
+   "src": "DW",
+   "vis": {
+    "type": "quote",
+    "quote": "The safest option this Christmas Eve is to stay off the roads during the storm",
+    "who": "Mikie Sherrill, New Jersey Governor",
+    "at": "roads",
+    "photo": "img-3.jpg",
+    "see": "New Jersey flooding",
+    "credit": "FILE FOOTAGE: GOES imagery: CSU/CIRA &amp; NOAA, Take, Public domain",
+    "bg": "clip-0.mp4"
+   },
+   "say": "New Jersey Governor Mikey Sherrill urged people to stay off the roads."
+  },
+  {
+   "text": "DW reports that 563 flights were canceled nationwide and more than 4400 experienced delays across the United States.",
+   "src": "DW",
+   "vis": {
+    "type": "photo",
+    "photo": "img-4.jpg",
+    "caption": "Nationwide Flight Delays",
+    "see": "delayed flights board",
+    "credit": "File photo: Sgt. 1st Class Jon Soucy, Public domain"
+   },
+   "id": "05-photo"
+  },
+  {
+   "id": "06-outro",
+   "text": "So how can authorities better protect holiday travelers from sudden extreme winter weather? Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How can authorities better protect holiday travelers from severe weather?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: GOES imagery: CSU/CIRA &amp; NOAA, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Blockbuster_Winter_Storm_Takes_Shape_in_Northeast_(CIRA_2026-02-22).png",
+   "title": "Blockbuster Winter Storm Takes Shape in Northeast (CIRA 2026-02-22).png",
+   "q": "Northeast US winter storm"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: 4300streetcar, CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LD8_containers_at_Boston_Logan_Airport_May_2025.jpg",
+   "title": "LD8 containers at Boston Logan Airport May 2025.jpg",
+   "q": "Boston Logan airport"
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: Tony Webster, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Minneapolis-St_Paul_International_Airport_MSP_Tram_15807922495.jpg",
+   "title": "Minneapolis-St Paul International Airport MSP Tram 15807922495.jpg",
+   "q": "Minneapolis-St Paul Airport"
+  },
+  {
+   "file": "img-3.jpg",
+   "credit": "File photo: Unknown authorUnknown author, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Albany_Street,_New_Brunswick,_New_Jersey_during_the_March_5,_1920_flooding_caused_by_an_ice_dam_on_the_Raritan_River.jpg",
+   "title": "Albany Street, New Brunswick, New Jersey during the March 5, 1920 flooding caused by an ice dam on the Raritan River.jpg",
+   "q": "New Jersey flooding"
+  },
+  {
+   "file": "img-4.jpg",
+   "credit": "File photo: Sgt. 1st Class Jon Soucy, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Guard_responds_to_winter_storm_in_Northeast_DVIDS136201.jpg",
+   "title": "Guard responds to winter storm in Northeast DVIDS136201.jpg",
+   "q": "Northeast US winter storm"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: GOES imagery: CSU/CIRA &amp; NOAA, Take, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Major_Winter_Storm_and_Blizzard_Pummel_Great_Lakes_in_Snow_(CIRA_2026-03-16_-_nolabels).webm",
+   "title": "Major Winter Storm and Blizzard Pummel Great Lakes in Snow (CIRA 2026-03-16 - nolabels).webm",
+   "q": "US winter storm snow",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: Fish &amp; Trips, feb , CC BY 3.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:HOUSTON_TEXAS_WINTER_SNOW_STORM_OF_2021_DJI_MAVIC_MINI_2.webm",
+   "title": "HOUSTON TEXAS WINTER SNOW STORM OF 2021 DJI MAVIC MINI 2.webm",
+   "q": "Texas winter storm",
+   "seg": 0
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "FILE FOOTAGE: Fish &amp; Trips, feb , CC BY 3.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:HOUSTON_TEXAS_WINTER_SNOW_STORM_OF_2021_DJI_MAVIC_MINI_2.webm",
+   "title": "HOUSTON TEXAS WINTER SNOW STORM OF 2021 DJI MAVIC MINI 2.webm",
+   "q": "Texas winter storm",
+   "seg": 1
+  },
+  {
+   "file": "clip-3.mp4",
+   "credit": "FILE FOOTAGE: Fish &amp; Trips, feb , CC BY 3.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:HOUSTON_TEXAS_WINTER_SNOW_STORM_OF_2021_DJI_MAVIC_MINI_2.webm",
+   "title": "HOUSTON TEXAS WINTER SNOW STORM OF 2021 DJI MAVIC MINI 2.webm",
+   "q": "Texas winter storm",
+   "seg": 2
+  },
+  {
+   "file": "clip-4.mp4",
+   "credit": "FILE FOOTAGE: Senator Elizabeth Warren, 2017, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Senator_Elizabeth_Warren_at_Boston_Logan_Airport_for_-NoBanNoWall_Protest.webm",
+   "title": "Senator Elizabeth Warren at Boston Logan Airport for -NoBanNoWall Protest.webm",
+   "q": "Boston Logan airport",
+   "seg": 0
+  },
+  {
+   "file": "clip-5.mp4",
+   "credit": "FILE FOOTAGE: Senator Elizabeth Warren, 2017, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Senator_Elizabeth_Warren_at_Boston_Logan_Airport_for_-NoBanNoWall_Protest.webm",
+   "title": "Senator Elizabeth Warren at Boston Logan Airport for -NoBanNoWall Protest.webm",
+   "q": "Boston Logan airport",
+   "seg": 1
+  },
+  {
+   "file": "clip-6.mp4",
+   "credit": "FILE FOOTAGE: Senator Elizabeth Warren, 2017, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Senator_Elizabeth_Warren_at_Boston_Logan_Airport_for_-NoBanNoWall_Protest.webm",
+   "title": "Senator Elizabeth Warren at Boston Logan Airport for -NoBanNoWall Protest.webm",
+   "q": "Boston Logan airport",
+   "seg": 2
+  }
+ ],
+ "ipa": {
+  "Mikey": "ˈmaɪki"
+ },
+ "ms_voice": "en-US-Brian:DragonHDLatestNeural",
+ "ms_fallback": "en-US-BrianNeural",
+ "ms_rate": "+0%",
+ "ms_pitch": "+0Hz",
+ "ms_volume": "+0%",
+ "ms_punch": "soft"
+}
