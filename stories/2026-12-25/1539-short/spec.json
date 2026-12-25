@@ -1,0 +1,320 @@
+{
+ "id": "1539-short",
+ "flavor": "mystery",
+ "format": "short",
+ "style": "editorial",
+ "tone": "conflict",
+ "comp": "studio",
+ "voice": "ms:en-US-SerenaMultilingualNeural",
+ "date": "Dec 25, 2026",
+ "region": "Finland",
+ "title": "Finland Shoots Down Object in Airspace Near Weapons Depot #shorts",
+ "story": "Finnish president: Object shot down in Finnish airspace ‘highly likely’ Russian cruise missile",
+ "sources": [
+  "The Hill: https://thehill.com/homenews/6302150-finland-shoots-down-russian-missile/",
+  "Yahoo: https://www.yahoo.com/news/world/articles/object-shot-down-finnish-airspace-141037240.html",
+  "CBS News: https://www.cbsnews.com/news/finnish-president-says-downed-object-was-highly-likely-a-russian-cruise-missile/",
+  "The Moscow Times: https://www.themoscowtimes.com/2026/12/25/finlands-president-says-object-shot-down-in-finland-was-russian-cruise-missile-a812617",
+  "CNN: https://www.cnn.com/2026/12/25/world/russian-missile-carrying-explosives-shot-down-intl"
+ ],
+ "image_queries": [
+  "Alexander Stubb",
+  "Finnish Air Force"
+ ],
+ "footage_queries": [
+  "Finland airspace",
+  "Finnish flag",
+  "Helsinki winter",
+  "snow covered forest",
+  "fighter jet",
+  "Russian border",
+  "munitions depot",
+  "smoke in forest",
+  "military radar",
+  "Nordic landscape"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "CBS News and CNN note it was believed to be the first time Finland opened fire on a hostile target in its airspace since World War II.",
+   "src": "CBS News, CNN",
+   "vis": {
+    "type": "headline",
+    "kicker": "AIRSPACE INCIDENT",
+    "big": "Finland Shoots Down | Unknown Object",
+    "sub": "First time since World War Two",
+    "subAt": "first",
+    "photo": "img-0.jpg",
+    "see": "Finnish Air Force",
+    "credit": "File photo: Julian Herzog (Website), CC BY 4.0"
+   }
+  },
+  {
+   "id": "01-photo",
+   "text": "President Alexander Stubb says the object was highly likely a Russian Kh-101 cruise missile.",
+   "src": "The Hill",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-2.mp4",
+    "caption": "President Alexander Stubb",
+    "at": "Stubb",
+    "see": "Alexander Stubb",
+    "credit": "FILE FOOTAGE: TP Kanslia, 2025, CC BY 3.0"
+   }
+  },
+  {
+   "id": "02-number",
+   "text": "CNN reports the missile spent about 30 minutes in Finnish airspace headed toward a weapons depot.",
+   "src": "CNN",
+   "vis": {
+    "type": "number",
+    "title": "Airspace duration",
+    "items": [
+     {
+      "value": "30",
+      "label": "minutes in airspace",
+      "at": "30"
+     }
+    ],
+    "bg": "clip-3.mp4",
+    "credit": "FILE FOOTAGE: TP Kanslia, 2025, CC BY 3.0"
+   }
+  },
+  {
+   "id": "03-quote",
+   "text": "President Stubb says Finland is not facing a direct military threat, but called the incident very serious.",
+   "src": "The Hill",
+   "vis": {
+    "type": "quote",
+    "quote": "Finland is not facing a direct military threat",
+    "who": "Alexander Stubb, President",
+    "at": "facing",
+    "bg": "clip-4.mp4",
+    "credit": "FILE FOOTAGE: TP Kanslia, 2025, CC BY 3.0"
+   }
+  },
+  {
+   "id": "04-headline",
+   "text": "The Finnish Foreign Ministry summoned the Russian ambassador to demand an explanation for the violation.",
+   "src": "Yahoo",
+   "vis": {
+    "type": "headline",
+    "kicker": "DIPLOMATIC ACTION",
+    "big": "Russian Ambassador | Summoned By Finland",
+    "sub": "Demand explanation for violation",
+    "subAt": "Demand",
+    "photo": "clip-0.mp4",
+    "see": "Ministry for Foreign Affairs Finland",
+    "credit": "FILE FOOTAGE: U.S. Air Force 82TRW by 1st Lt. Elizabeth Notice, Take, Public domain"
+   }
+  },
+  {
+   "id": "05-photo",
+   "text": "NATO Secretary General Mark Rutte says the alliance stands in full solidarity with Finland.",
+   "src": "NATO",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-1.mp4",
+    "caption": "NATO Secretary General Mark Rutte",
+    "at": "Rutte",
+    "see": "Mark Rutte",
+    "credit": "FILE FOOTAGE: U.S. Air Force 82TRW by 1st Lt. Elizabeth Notice, Take, Public domain"
+   }
+  },
+  {
+   "id": "06-outro",
+   "text": "How should NATO respond to repeated airspace violations? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How should NATO respond to airspace violations?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Julian Herzog (Website), CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Finnish_Air_Force_BAE_Hawk_Mk.66_HW-361_Royal_International_Air_Tattoo_2024_01.jpg",
+   "title": "Finnish Air Force BAE Hawk Mk.66 HW-361 Royal International Air Tattoo 2024 01.jpg",
+   "q": "Finnish Air Force"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: Lasse Keskinen, CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Merikasarmi_ulkoministeri%C3%B6_modern_office_wing_(Ministry_for_Foreign_Affairs,_Katajanokka,_Helsinki,_Finland)_Jun_6,_2026.jpg",
+   "title": "Merikasarmi ulkoministeriö modern office wing (Ministry for Foreign Affairs, Katajanokka, Helsinki, Finland) Jun 6, 2026.jpg",
+   "q": "Ministry for Foreign Affairs Finland"
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: European Commission (Christophe Licoppe), CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Mark_Rutte,_23.03.23_(cropped).jpg",
+   "title": "Mark Rutte, 23.03.23 (cropped).jpg",
+   "q": "Mark Rutte"
+  },
+  {
+   "file": "img-3.jpg",
+   "credit": "File photo: Kynnap, CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Alexander_Stubb_in_2024_(cropped).jpg",
+   "title": "Alexander Stubb in 2024 (cropped).jpg",
+   "q": "Alexander Stubb"
+  },
+  {
+   "file": "img-4.jpg",
+   "credit": "File photo: Peng Chen, CC BY-SA 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Finnish_Air_Force_Hawker_Hurricane_warbird_and_US_Navy_T-6_Texan_warbird_in_flight_over_Finland.jpg",
+   "title": "Finnish Air Force Hawker Hurricane warbird and US Navy T-6 Texan warbird in flight over Finland.jpg",
+   "q": "Finnish Air Force"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: U.S. Air Force 82TRW by 1st Lt. Elizabeth Notice, Take, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:80th_Flying_Training_Wing_engages_in_pilot_training_exchange_with_Finnish_Air_Force_Academy_(989657).webm",
+   "title": "80th Flying Training Wing engages in pilot training exchange with Finnish Air Force Academy (989657).webm",
+   "q": "Finnish Air Force",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: U.S. Air Force 82TRW by 1st Lt. Elizabeth Notice, Take, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:80th_Flying_Training_Wing_engages_in_pilot_training_exchange_with_Finnish_Air_Force_Academy_(989657).webm",
+   "title": "80th Flying Training Wing engages in pilot training exchange with Finnish Air Force Academy (989657).webm",
+   "q": "Finnish Air Force",
+   "seg": 1
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "FILE FOOTAGE: TP Kanslia, 2025, CC BY 3.0",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Tasavallan_presidentti_Alexander_Stubbin_tervehdys_ulkosuomalaisille_6.12.2025.webm",
+   "title": "Tasavallan presidentti Alexander Stubbin tervehdys ulkosuomalaisille 6.12.2025.webm",
+   "q": "Alexander Stubb",
+   "seg": 0
+  },
+  {
+   "file": "clip-3.mp4",
+   "credit": "FILE FOOTAGE: TP Kanslia, 2025, CC BY 3.0",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Tasavallan_presidentti_Alexander_Stubbin_tervehdys_ulkosuomalaisille_6.12.2025.webm",
+   "title": "Tasavallan presidentti Alexander Stubbin tervehdys ulkosuomalaisille 6.12.2025.webm",
+   "q": "Alexander Stubb",
+   "seg": 1
+  },
+  {
+   "file": "clip-4.mp4",
+   "credit": "FILE FOOTAGE: TP Kanslia, 2025, CC BY 3.0",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Tasavallan_presidentti_Alexander_Stubbin_tervehdys_ulkosuomalaisille_6.12.2025.webm",
+   "title": "Tasavallan presidentti Alexander Stubbin tervehdys ulkosuomalaisille 6.12.2025.webm",
+   "q": "Alexander Stubb",
+   "seg": 2
+  },
+  {
+   "file": "clip-5.mp4",
+   "credit": "FILE FOOTAGE: U.S. Air Forces in Europe and Air Forces Africa, 2022, Public domain (US government, DVIDS)",
+   "old": true,
+   "rel": true,
+   "page": "https://www.dvidshub.net/video/880376/us-kc-46-pegasus-refueled-finnish-f-18s-first-time-finland-airspace",
+   "title": "A U.S. KC-46 Pegasus refueled Finnish F/A-18s for the first time in Finland airspace",
+   "q": "Finland airspace",
+   "seg": 0
+  },
+  {
+   "file": "clip-6.mp4",
+   "credit": "FILE FOOTAGE: MKFI, 2014, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Parachuting_with_Finnish_flag_Tour_de_Sky_Oulu_2014-08-10.webm",
+   "title": "Parachuting with Finnish flag Tour de Sky Oulu 2014-08-10.webm",
+   "q": "Finnish flag",
+   "seg": 0
+  },
+  {
+   "file": "clip-7.mp4",
+   "credit": "FILE FOOTAGE: U.S. Marine Corps video by Lance Cpl. Nathan Saucier, Take, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:The_Eagle_has_landed-_Kadena_Air_Base_receives_its_newest_fighter_jet_(1030678).webm",
+   "title": "The Eagle has landed- Kadena Air Base receives its newest fighter jet (1030678).webm",
+   "q": "fighter jet",
+   "seg": 0
+  },
+  {
+   "file": "clip-8.mp4",
+   "credit": "FILE FOOTAGE: U.S. Marine Corps video by Lance Cpl. Nathan Saucier, Take, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:The_Eagle_has_landed-_Kadena_Air_Base_receives_its_newest_fighter_jet_(1030678).webm",
+   "title": "The Eagle has landed- Kadena Air Base receives its newest fighter jet (1030678).webm",
+   "q": "fighter jet",
+   "seg": 1
+  },
+  {
+   "file": "clip-9.mp4",
+   "credit": "FILE FOOTAGE: U.S. Marine Corps video by Lance Cpl. Nathan Saucier, Take, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:The_Eagle_has_landed-_Kadena_Air_Base_receives_its_newest_fighter_jet_(1030678).webm",
+   "title": "The Eagle has landed- Kadena Air Base receives its newest fighter jet (1030678).webm",
+   "q": "fighter jet",
+   "seg": 2
+  },
+  {
+   "file": "clip-10.mp4",
+   "credit": "FILE FOOTAGE: Erwin Rol, 2011, CC BY 3.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Visit_to_the_Norwegian-Russian_Border.webm",
+   "title": "Visit to the Norwegian-Russian Border.webm",
+   "q": "Russian border",
+   "seg": 0
+  },
+  {
+   "file": "clip-11.mp4",
+   "credit": "FILE FOOTAGE: Erwin Rol, 2011, CC BY 3.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Visit_to_the_Norwegian-Russian_Border.webm",
+   "title": "Visit to the Norwegian-Russian Border.webm",
+   "q": "Russian border",
+   "seg": 1
+  },
+  {
+   "file": "clip-12.mp4",
+   "credit": "FILE FOOTAGE: Erwin Rol, 2011, CC BY 3.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Visit_to_the_Norwegian-Russian_Border.webm",
+   "title": "Visit to the Norwegian-Russian Border.webm",
+   "q": "Russian border",
+   "seg": 2
+  },
+  {
+   "file": "clip-13.mp4",
+   "credit": "FILE FOOTAGE: Natochannel, 2024, Public domain (US government, DVIDS)",
+   "old": true,
+   "rel": true,
+   "page": "https://www.dvidshub.net/video/922095/natos-marines-brave-norwegian-arctic-exercise-nordic-response-2024-b-roll",
+   "title": "NATO’s marines brave the Norwegian Arctic for exercise Nordic Response 2024 (b-roll)",
+   "q": "Nordic landscape",
+   "seg": 0
+  }
+ ],
+ "ms_voice": "en-US-Serena:DragonHDLatestNeural",
+ "ms_fallback": "en-US-SerenaMultilingualNeural",
+ "ms_rate": "+0%",
+ "ms_pitch": "+0Hz",
+ "ms_volume": "+0%",
+ "ms_punch": "soft"
+}
