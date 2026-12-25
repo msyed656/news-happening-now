@@ -1,25 +1,6 @@
 {
  "checks": [
   {
-   "at": "2026-12-20T08:43:25.139Z",
-   "ok": false,
-   "problems": [
-    {
-     "what": "Run 50592487860 failed",
-     "detail": "No story passed the fact check this hour (fewer than 2 independent outlets). Nothing was published, on purpose.",
-     "fix": "retry",
-     "log": "make\tMake the video\t2026-12-20T08:04:40.0968055Z if (!cands.length && !process.env.BRIEF) throw new Error('no new trending world story found');\nmake\tMake the video\t2026-12-20T08:04:40.0975792Z Error: no new trending world story found\nmake\tMake the video\t2026-12-20T08:04:40.1012186Z ##[error]Process completed with exit code 1."
-    },
-    {
-     "what": "Run 50592045469 failed",
-     "detail": "Azure voice failed: check AZURE_SPEECH_KEY / region, or the free monthly limit.",
-     "fix": "human",
-     "log": "make\tUNKNOWN STEP\t2026-12-20T07:14:38.3925886Z Error: pronunciation still wrong for: Bundibugyo, Ghebergesus (add a respelling to kit/qa/news-terms.tsv); not uploaded\nmake\tUNKNOWN STEP\t2026-12-20T07:14:38.3989559Z UPLOAD FAILED: \nmake\tUNKNOWN STEP\t2026-12-20T07:14:38.4418738Z ##[error]Process completed with exit code 1.\nmake\tUNKNOWN STEP\t2026-12-20T07:14:39.4211648Z (node:4767) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.\nmake\tUNKNOWN STEP\t2026-12-20T07:14:41.7025656Z ^[[36;1mgit commit -qm \"story: $(cat .last-story 2>/dev/null || echo failed run)\"^[[0m\nmake\tUNKNOWN STEP\t2026-12-20T07:14:41.7026170Z ^[[36;1m# several runs can finish together: retry, and on a clash keep this run's records (never fails the run)^[[0m"
-    }
-   ],
-   "actions": []
-  },
-  {
    "at": "2026-12-20T09:16:41.761Z",
    "ok": false,
    "problems": [
@@ -8127,7 +8108,36 @@
     }
    ],
    "actions": []
+  },
+  {
+   "at": "2026-12-25T22:47:22.738Z",
+   "ok": false,
+   "problems": [
+    {
+     "what": "4-hourly long-form is late",
+     "detail": "last one uploaded 13.7 h ago: https://youtube.com/shorts/rUWpD8sm2pE"
+    },
+    {
+     "what": "Run 51849856470 failed",
+     "detail": "The script did not pass the format gate.",
+     "fix": "retry",
+     "log": "make\tMake the video\t2026-12-25T22:45:23.0583261Z if (!out) throw new Error('script failed the format gate');\nmake\tMake the video\t2026-12-25T22:45:23.0584250Z Error: script failed the format gate\nmake\tMake the video\t2026-12-25T22:45:23.0662236Z ##[error]Process completed with exit code 1."
+    },
+    {
+     "what": "Run 51848083318 failed",
+     "detail": "No story passed the fact check this hour (fewer than 2 independent outlets). Nothing was published, on purpose.",
+     "fix": "retry",
+     "log": "make\tUNKNOWN STEP\t2026-12-25T21:39:12.0941656Z (node:3823) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.\nmake\tUNKNOWN STEP\t2026-12-25T21:39:37.7606972Z if (!story) throw new Error('no candidate had 2+ independent sources; nothing made');\nmake\tUNKNOWN STEP\t2026-12-25T21:39:37.7608462Z Error: no candidate had 2+ independent sources; nothing made\nmake\tUNKNOWN STEP\t2026-12-25T21:39:37.7723817Z ##[error]Process completed with exit code 1.\nmake\tUNKNOWN STEP\t2026-12-25T21:39:38.6618883Z ^[[36;1mgit commit -qm \"story: $(cat .last-story 2>/dev/null || echo failed run)\"^[[0m\nmake\tUNKNOWN STEP\t2026-12-25T21:39:38.6619802Z ^[[36;1m# several runs can finish together: retry, and on a clash keep this run's records (never fails the run)^[[0m"
+    },
+    {
+     "what": "Run 51840445929 failed",
+     "detail": "The script did not pass the format gate.",
+     "fix": "retry",
+     "log": "make\tUNKNOWN STEP\t2026-12-25T21:26:02.2419934Z if (!out) throw new Error('script failed the format gate');\nmake\tUNKNOWN STEP\t2026-12-25T21:26:02.2438760Z Error: script failed the format gate\nmake\tUNKNOWN STEP\t2026-12-25T21:26:02.2526570Z ##[error]Process completed with exit code 1.\nmake\tUNKNOWN STEP\t2026-12-25T21:26:03.1216572Z ^[[36;1mgit commit -qm \"story: $(cat .last-story 2>/dev/null || echo failed run)\"^[[0m\nmake\tUNKNOWN STEP\t2026-12-25T21:26:03.1217247Z ^[[36;1m# several runs can finish together: retry, and on a clash keep this run's records (never fails the run)^[[0m"
+    }
+   ],
+   "actions": []
   }
  ],
- "status": "4-hourly long-form is late; Run 51848083318 failed; Run 51840445929 failed"
+ "status": "4-hourly long-form is late; Run 51849856470 failed; Run 51848083318 failed; Run 51840445929 failed"
 }
