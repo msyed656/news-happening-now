@@ -76,9 +76,9 @@ const camera = (tl: TL, P: Plan[], i: number, t: number, W: number): Cam => {
 };
 
 const Globe: React.FC<{ tl: TL; P: Plan[]; i: number; t: number; W: number; H: number; tex: HTMLImageElement; dim: number }> = ({ tl, P, i, t, W, H, tex, dim }) => {
-  const ref = React.useRef<HTMLCanvasElement>(null);
+  const ref = React.useRef<HTMLCanvasElement>(null); const k0 = tl.scenes[i].vis.type === 'map' ? 1 : 2 / 3; // behind other scenes the globe is a dimmed backdrop: fewer pixels, half the render time
   React.useLayoutEffect(() => {
-    const g = ref.current!.getContext('2d')!; const cam = camera(tl, P, i, t, W); const cx = W / 2, cy = H * 0.44, R = cam.s;
+    const g = ref.current!.getContext('2d')!; g.setTransform(k0, 0, 0, k0, 0, 0); const cam = camera(tl, P, i, t, W); const cx = W / 2, cy = H * 0.44, R = cam.s;
     const pr = geoOrthographic().rotate([-cam.c[0], -cam.c[1], -4]).translate([cx, cy]).scale(R).clipAngle(90).clipExtent([[-40, -40], [W + 40, H + 40]]).precision(0.6);
     const path = geoPath(pr, g as any); const draw = (o: any) => { g.beginPath(); path(o); };
     g.fillStyle = C.night; g.fillRect(0, 0, W, H);
@@ -103,7 +103,7 @@ const Globe: React.FC<{ tl: TL; P: Plan[]; i: number; t: number; W: number; H: n
     if (dim) { g.fillStyle = `rgba(5,18,25,${dim})`; g.fillRect(0, 0, W, H); }
     const vg = g.createLinearGradient(0, 0, 0, H); vg.addColorStop(0, 'rgba(5,16,22,0.88)'); vg.addColorStop(0.2, 'rgba(5,16,22,0.12)'); vg.addColorStop(0.64, 'rgba(5,16,22,0)'); vg.addColorStop(0.8, 'rgba(5,16,22,0.9)'); vg.addColorStop(1, 'rgba(5,16,22,0.97)'); g.fillStyle = vg; g.fillRect(0, 0, W, H);
   });
-  return <canvas ref={ref} width={W} height={H} style={{ position: 'absolute', inset: 0 }} />;
+  return <canvas ref={ref} width={Math.round(W * k0)} height={Math.round(H * k0)} style={{ position: 'absolute', left: 0, top: 0, width: W, height: H }} />;
 };
 
 // ---------- paper, marker, type ----------
