@@ -1,12 +1,6 @@
 {
  "checks": [
   {
-   "at": "2026-12-20T03:02:24.841Z",
-   "ok": true,
-   "problems": [],
-   "actions": []
-  },
-  {
    "at": "2026-12-20T03:16:57.817Z",
    "ok": true,
    "problems": [],
@@ -7868,6 +7862,23 @@
     {
      "what": "4-hourly long-form is late",
      "detail": "last one uploaded 6.8 h ago: https://youtube.com/shorts/rUWpD8sm2pE"
+    },
+    {
+     "what": "Run 51791630783 failed",
+     "detail": "Azure voice failed: check AZURE_SPEECH_KEY / region, or the free monthly limit.",
+     "fix": "human",
+     "log": "make\tSave the story record (script, sources, YouTube link) + rotation state\t2026-12-25T15:48:48.2781345Z ^[[36;1mgit commit -qm \"story: $(cat .last-story 2>/dev/null || echo failed run)\"^[[0m\nmake\tSave the story record (script, sources, YouTube link) + rotation state\t2026-12-25T15:48:48.2781856Z ^[[36;1m# several runs can finish together: retry, and on a clash keep this run's records (never fails the run)^[[0m\nmake\tSave the story record (script, sources, YouTube link) + rotation state\t2026-12-25T15:48:55.6727453Z error: failed to push some refs to 'https://github.com/msyed656/news-happening-now'\nmake\tSave the story record (script, sources, YouTube link) + rotation state\t2026-12-25T15:48:55.6771985Z ##[error]Process completed with exit code 128."
+    }
+   ],
+   "actions": []
+  },
+  {
+   "at": "2026-12-25T15:56:25.034Z",
+   "ok": false,
+   "problems": [
+    {
+     "what": "4-hourly long-form is late",
+     "detail": "last one uploaded 6.9 h ago: https://youtube.com/shorts/rUWpD8sm2pE"
     },
     {
      "what": "Run 51791630783 failed",
