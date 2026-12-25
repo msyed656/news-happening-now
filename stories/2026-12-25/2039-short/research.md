@@ -1,0 +1,33 @@
+# Russian attack kills 2 amid accusations of Christmas truce violations
+
+**Fact Sheet**
+
+*   **What happened:** A 48-hour US-brokered Christmas ceasefire took effect, which both Russia and Ukraine largely said was holding despite trading accusations of violations along the front line and frontline communities using drones, artillery, and firearms. (Outlets: Euronews, ABC, The Guardian, France 24, Mathrubhumi English). Separately, Euronews, ABC, The Guardian, and Mathrubhumi English reported that Russian attacks killed two people and wounded six more in the Donetsk region, a separate drone attack wounded two people in Kherson, and a Ukrainian drone wounded a 15-year-old boy in Russian-occupied Zaporizhzhia. France 24 reported that before the truce, a Russian barrage killed over a dozen people (19 according to The Guardian) and set the International Red Cross's Kyiv headquarters ablaze. ABC and The Guardian also reported that Finnish President Alexander Stubb stated an object shot down in Finnish airspace was "highly likely" a Russian cruise missile carrying explosives.
+*   **Who:** Ukrainian and Russian military/civilian officials, including Ukrainian President Volodymyr Zelenskyy, Russian President Vladimir Putin, Kremlin spokesperson Dmitry Peskov, Ukrainian police, Ukraine's State Emergency Service, Moscow-installed regional head Yevgeny Balitsky, Russia's Defence Ministry, the US European Command, and US President Donald Trump. (Outlets: Euronews, ABC, The Guardian, France 24, Mathrubhumi English).
+*   **Where:** Along the Ukraine front line, the eastern Donetsk region, southern Kherson, the Russian-occupied part of Zaporizhzhia, and Finland airspace. (Outlets: Euronews, ABC, The Guardian, France 24, Mathrubhumi English).
+*   **When:** The 48-hour Christmas truce began at 11:01 PM on Wednesday and was scheduled to expire at 11:01 PM on Friday, Christmas Day (2026). (Outlets: Euronews, ABC, The Guardian, France 24, Mathrubhumi English).
+*   **Key Numbers:** 
+    *   Two people killed and six wounded in the Donetsk region. (Outlets: Euronews, ABC, The Guardian, Mathrubhumi English).
+    *   Two people wounded in Kherson. (Outlets: Euronews, ABC, The Guardian, Mathrubhumi English).
+    *   One 15-year-old boy wounded in Zaporizhzhia. (Outlets: Euronews, ABC, The Guardian, Mathrubhumi English).
+    *   Russia's Defence Ministry claimed Ukrainian forces violated the ceasefire 3,210 times in 24 hours (reported via Tass). (Outlets: Euronews, ABC, The Guardian). France 24 reported Russia claimed 346 violations.
+    *   The Ukrainian army recorded over 100 violations by Russia (Outlets: The Guardian, France 24).
+    *   A pre-truce Russian barrage killed 17 people (Euronews), at least 19 people (The Guardian), or "over a dozen people" (France 24).
+    *   France 24 noted Ukraine received the bodies of 251 presumed soldiers and Russia received 22 bodies in an exchange.
+*   **What officials said (short quotes copied exactly):**
+    *   *“If there are any minor violations, they are of no significant consequence. We shall see what happens next. As of now, it is being observed by both sides,”* — Vladimir Putin, Russian President. (Outlet: Euronews)
+    *   *“We are observing the ceasefire for now and intend to continue doing so,”* and *“The ceasefire is holding in accordance with the agreements reached. We also hope that the New Year and Orthodox Christmas ceasefires will work.”* — Dmitry Peskov, Kremlin Spokesperson. (Outlet: ABC)
+    *   *“The Christmas Ceasefire between Russia and Ukraine is holding over the last 24 hrs. After nearly five years of war there have been no major long range strikes reported by either side since the ceasefire began.”* — US European Command Spokesperson/Statement. (Outlets: ABC, The Guardian)
+    *   *“Today marks an important step forward toward PEACE, and a wonderful Christmas gift for millions of families in Russia and Ukraine,”* — Donald Trump, US President. (Outlets: ABC, The Guardian, Mathrubhumi English)
+    *   *“As of now, no Russian missile strikes, use of aerial bombs, or massive drone attacks have been recorded since the start of the day. Unfortunately, however, violations by the Russian side are also being recorded,”* — Volodymyr Zelenskyy, Ukrainian President. (Outlet: France 24)
+*   **Confirmed vs Not Yet Confirmed:** 
+    *   *Confirmed:* The ceasefire went into effect, long-range missile and bomb strikes largely stopped, and various localized front-line attacks/drone strikes occurred resulting in casualties. (Outlets: Euronews, ABC, The Guardian, France 24, Mathrubhumi English). Finland confirmed an object shot down in its airspace was "highly likely" a Russian cruise missile. (Outlets: ABC, The Guardian).
+    *   *Not yet confirmed / Disputed:* The exact number of truce violations. Russia claimed 3,210 (Tass via Euronews, ABC, The Guardian) or 346 violations (France 24), while Ukraine recorded over 100 violations (The Guardian, France 24). Euronews stated it was not able to independently verify Russia's claims. Whether a reported drone strike in Russia's Rostov region that killed one person happened before or after the truce began was not immediately clear (Euronews).
+*   **What happens next:** Two more 48-hour pauses are planned for the holidays: December 31 to January 2 (New Year), and January 6 to January 8 (Orthodox Christmas). (Outlets: Euronews, ABC, The Guardian, France 24, Mathrubhumi English). Ukraine and several European nations called for an extension of the ceasefire for two weeks or the entire holiday period, but Moscow stated it had not received concrete proposals to extend it beyond what was agreed. (Outlets: Euronews, ABC, The Guardian, France 24).
+*   **Brief background:** The conflict involves a nearly five-year war following Russia's full-scale invasion of Ukraine in February 2022, resulting in hundreds of thousands of deaths and millions displaced. (Outlets: ABC, The Guardian, France 24, Mathrubhumi English). Ukraine shifted its official Christmas holiday from January 7 to December 25 in 2023. (Outlets: ABC, The Guardian, Mathrubhumi English).
+
+## Sources
+- Euronews: https://www.euronews.com/2026/12/25/russia-and-ukraine-accuse-each-other-of-breaching-fragile-christmas-ceasefire-putin-says-i
+- The Guardian: https://www.theguardian.com/world/2026/dec/25/russian-attacks-ukraine-christmas-truce-violations
+- France 24: https://www.france24.com/en/europe/20261224-ukraine-russia-christmas-truce-largely-holding-despite-violations-reported-both-sides
+- Mathrubhumi English: https://english.mathrubhumi.com/news/world/russia-ukraine-war-two-more-holiday-ceasefire-pauses-planned-after-christmas-truce-violations-xr04urk3

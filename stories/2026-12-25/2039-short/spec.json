@@ -1,0 +1,160 @@
+{
+ "id": "2039-short",
+ "flavor": "care",
+ "format": "short",
+ "style": "journalism",
+ "tone": "tragedy",
+ "comp": "studio",
+ "voice": "ms:en-US-BrianNeural",
+ "date": "Dec 25, 2026",
+ "region": "Ukraine",
+ "title": "Russia And Ukraine Observe Christmas Ceasefire After Attacks Kill 2 #shorts",
+ "story": "Russian attack kills 2 amid accusations of Christmas truce violations",
+ "sources": [
+  "Euronews: https://www.euronews.com/2026/12/25/russia-and-ukraine-accuse-each-other-of-breaching-fragile-christmas-ceasefire-putin-says-i",
+  "The Guardian: https://www.theguardian.com/world/2026/dec/25/russian-attacks-ukraine-christmas-truce-violations",
+  "France 24: https://www.france24.com/en/europe/20261224-ukraine-russia-christmas-truce-largely-holding-despite-violations-reported-both-sides",
+  "Mathrubhumi English: https://english.mathrubhumi.com/news/world/russia-ukraine-war-two-more-holiday-ceasefire-pauses-planned-after-christmas-truce-violations-xr04urk3"
+ ],
+ "image_queries": [
+  "Volodymyr Zelenskyy",
+  "Vladimir Putin"
+ ],
+ "footage_queries": [
+  "Kyiv frontline",
+  "Donetsk region",
+  "Kherson street",
+  "Zaporizhzhia area",
+  "Finnish airspace",
+  "Moscow Kremlin",
+  "White House",
+  "US European Command",
+  "Kyiv Red Cross",
+  "Kyiv snow"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "A Christmas ceasefire began even as Russian attacks killed two people and wounded six in Donetsk.",
+   "src": "Euronews, The Guardian",
+   "vis": {
+    "type": "headline",
+    "kicker": "CHRISTMAS TRUCE",
+    "big": "Ceasefire Begins | Amid Attacks",
+    "sub": "Two killed in Donetsk",
+    "subAt": "Donetsk",
+    "photo": "img-0.jpg",
+    "see": "Donetsk region",
+    "credit": "File photo: Xuthoria, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "01-photo",
+   "text": "The US European Command stated that long range strikes stopped since the truce began.",
+   "src": "The Guardian, ABC",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-0.mp4",
+    "caption": "Truce holds along front line",
+    "at": "began",
+    "see": "US European Command",
+    "credit": "FILE FOOTAGE: The Presidential Press and Information Office, 2018, CC BY 4.0"
+   }
+  },
+  {
+   "id": "02-headline",
+   "text": "Finland reported an object shot down in its airspace was likely a Russian cruise missile.",
+   "src": "The Guardian, ABC",
+   "vis": {
+    "type": "headline",
+    "kicker": "FINLAND AIRSPACE",
+    "big": "Missile Shot Down | In Finland",
+    "sub": "Cruise missile suspected",
+    "subAt": "Finland",
+    "photo": "clip-1.mp4",
+    "see": "Finland airspace",
+    "credit": "FILE FOOTAGE: The Presidential Press and Information Office, 2018, CC BY 4.0"
+   }
+  },
+  {
+   "text": "France 24 reported that before the truce a Russian barrage killed over a dozen people and set the International Red Cross Kyiv headquarters ablaze.",
+   "src": "France 24",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-2.mp4",
+    "caption": "Red Cross Headquarters Hit",
+    "see": "Red Cross headquarters",
+    "credit": "FILE FOOTAGE: The Presidential Press and Information Office, 2018, CC BY 4.0"
+   },
+   "id": "03-photo",
+   "say": "France 24 reported that before the truce a Russian barrage killed over a dozen people and set the International Red Cross Keev headquarters ablaze."
+  },
+  {
+   "id": "04-outro",
+   "text": "How can leaders turn a brief holiday truce into lasting peace? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How can leaders turn a brief holiday truce into lasting peace?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Xuthoria, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:NYCW_2026_-_Volodymyr_Zelenskyy_15.jpg",
+   "title": "NYCW 2026 - Volodymyr Zelenskyy 15.jpg",
+   "q": "Volodymyr Zelenskyy"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: The Presidential Press and Information Office, CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Vladimir_Putin_17-11-2021_(cropped).jpg",
+   "title": "Vladimir Putin 17-11-2021 (cropped).jpg",
+   "q": "Vladimir Putin"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: The Presidential Press and Information Office, 2018, CC BY 4.0",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:2018_inauguration_of_Vladimir_Putin._Part_3.ogv",
+   "title": "2018 inauguration of Vladimir Putin. Part 3.ogv",
+   "q": "Vladimir Putin",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: The Presidential Press and Information Office, 2018, CC BY 4.0",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:2018_inauguration_of_Vladimir_Putin._Part_3.ogv",
+   "title": "2018 inauguration of Vladimir Putin. Part 3.ogv",
+   "q": "Vladimir Putin",
+   "seg": 1
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "FILE FOOTAGE: The Presidential Press and Information Office, 2018, CC BY 4.0",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:2018_inauguration_of_Vladimir_Putin._Part_3.ogv",
+   "title": "2018 inauguration of Vladimir Putin. Part 3.ogv",
+   "q": "Vladimir Putin",
+   "seg": 2
+  }
+ ],
+ "ipa": {
+  "Keev": "ˈkiːv"
+ },
+ "ms_voice": "en-US-Brian:DragonHDLatestNeural",
+ "ms_fallback": "en-US-BrianNeural",
+ "ms_rate": "+0%",
+ "ms_pitch": "+0Hz",
+ "ms_volume": "+0%",
+ "ms_punch": "soft"
+}
