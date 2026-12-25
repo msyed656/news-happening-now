@@ -251,4 +251,14 @@ if (!LONG) { const cur = clips.filter((x) => usable(x, false)); let j = 0;
     const pool = sc === spec.scenes[0] ? cur.filter((x) => !x.old) : cur;
     const g = freshest(pool, (x) => !taken.has(x.file)) || reuse(pool, j++);
     if (g) { v.bg = g.file; taken.add(g.file); use(g.file); v.credit = g.credit; } } }
+// ATLAS look (operator 25 Dec: "keep using more videos and images when necessary"): finds that passed the checks above but
+// were not shown yet give long scenes a second picture, and the closing question some footage. Nothing off-topic is added.
+if (!LONG && spec.comp === 'atlas') { let n = 0;
+  const spare = (first) => freshest(clips, (x) => !taken.has(x.file) && usable(x, first)) || got.find((x) => !taken.has(x.file));
+  for (const sc of spec.scenes) { const v = sc.vis || {}; const first = sc === spec.scenes[0];
+    if (!['headline', 'photo'].includes(v.type) || !v.photo || sc.text.split(/\s+/).length < 13) continue;
+    const g = spare(first); if (!g) continue; v.photo2 = g.file; v.credit2 = g.credit; taken.add(g.file); if (/\.mp4$/.test(g.file)) use(g.file); n++; }
+  const o = spec.scenes.at(-1); const cur = clips.filter((x) => usable(x, false)); const g = o.vis?.type === 'outro' && (spare(false) || reuse(cur, 0));
+  if (g) { o.vis.bg = g.file; o.vis.credit = g.credit; taken.add(g.file); n++; }
+  console.log(`atlas: ${n} extra pictures`); }
 spec.photos = got; spec.clips = clips; fs.writeFileSync(`${D}/spec.json`, JSON.stringify(spec, null, 1));

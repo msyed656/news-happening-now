@@ -120,12 +120,13 @@ const BIG: React.CSSProperties = { fontFamily: 'InterN', fontWeight: 900, color:
 const fit = (s: string, max: number, w: number, k = 0.6) => Math.min(max, w / Math.max(1, s.length * k));
 
 const Print: React.FC<{ file: string; t: number; t0: number; box: [number, number, number, number]; rot?: number }> = ({ file, t, t0, box, rot = 1.4 }) => {
-  const { fps } = useVideoConfig(); const [x, y, w, h] = box; const p = outExpo(clamp((t - t0) / 0.55)); const st: React.CSSProperties = { width: '100%', height: '100%', objectFit: 'cover', objectPosition: '50% 30%', transform: `scale(${1.03 + (t - t0) * 0.014})`, filter: 'contrast(1.06) saturate(1.05)' };
+  const { fps } = useVideoConfig(); const [x, y, w, h] = box; const p = outExpo(clamp((t - t0) / 0.55)); if (t < t0) return null; const st: React.CSSProperties = { width: '100%', height: '100%', objectFit: 'cover', objectPosition: '50% 30%', transform: `scale(${1.03 + (t - t0) * 0.014})`, filter: 'contrast(1.06) saturate(1.05)' };
   return <div style={{ position: 'absolute', left: x, top: y, width: w, height: h, padding: 18, boxSizing: 'border-box', background: C.paper, opacity: clamp(p * 3), transform: `translateY(${(1 - p) * 160}px) rotate(${rot + (1 - p) * 5}deg)`, boxShadow: '0 26px 60px rgba(0,0,0,0.6)' }}><div style={{ width: '100%', height: '100%', overflow: 'hidden' }}>
     {/\.mp4$/.test(file) ? <Sequence from={Math.max(0, Math.round(t0 * fps))} layout="none"><OffthreadVideo src={staticFile(file)} muted style={st} /></Sequence> : <Img src={staticFile(file)} style={st} />}</div></div>;
 };
 
 const count = (v: string, p: number) => { const m = String(v).match(/^([^\d-]*)([\d,.]*\d)(.*)$/); if (!m) return v; const n = parseFloat(m[2].replace(/,/g, '')); const d = (m[2].split('.')[1] || '').length; return m[1] + (p >= 1 ? m[2] : d ? (n * p).toFixed(d) : Math.round(n * p).toLocaleString('en-US')) + m[3]; };
+const half = (sc: Scene) => sc.start + sc.dur * 0.52; // when a long scene's second picture lands on the first
 type SP = { sc: Scene; t: number; W: number };
 const X = 76;
 const Headline: React.FC<SP> = ({ sc, t, W }) => {
@@ -134,7 +135,7 @@ const Headline: React.FC<SP> = ({ sc, t, W }) => {
     {v.kicker && <Rise t={t} t0={sc.start} style={{ fontFamily: 'JBMono', fontWeight: 700, fontSize: 36, letterSpacing: 4, color: C.gold, marginBottom: 22 }}>{v.kicker.toUpperCase()}</Rise>}
     {lines.map((l, i) => <Rise key={i} t={t} t0={sc.start + 0.05 + i * 0.14}><span style={{ ...BIG, fontSize: fs, display: 'inline-block', whiteSpace: wrap ? 'normal' : 'nowrap' }}>{l}{i === lines.length - 1 && <Marker p={inOut(clamp((t - sc.start - 0.5) / 0.5))} seed={sc.start + 3} />}</span></Rise>)}
     {v.sub && !wrap && <Rise t={t} t0={at(sc, v.subAt, 0.6)} style={{ marginTop: 20, fontFamily: 'Tinos', fontStyle: 'italic', fontSize: 62, color: C.cream, textShadow: '0 3px 14px rgba(0,0,0,0.8)' }}>{v.sub}</Rise>}
-  </div>{v.photo && v.photo !== 'auto' && <Print file={v.photo} t={t} t0={sc.start + 0.2} box={[58, 740, W - 116, 610]} rot={-1.3} />}</>);
+  </div>{v.photo && v.photo !== 'auto' && <Print file={v.photo} t={t} t0={sc.start + 0.2} box={[58, 740, W - 116, 610]} rot={-1.3} />}{v.photo && v.photo2 && <Print file={v.photo2} t={t} t0={half(sc)} box={[58, 740, W - 116, 610]} rot={1.2} />}</>);
 };
 const NumberS: React.FC<SP> = ({ sc, t, W }) => {
   const v = sc.vis; const items = (v.items || [v]).slice(0, 3); const n = items.length; const step = n > 2 ? 360 : 460; const y0 = n > 1 ? 250 : 400;
@@ -155,11 +156,11 @@ const ListS: React.FC<SP> = ({ sc, t, W }) => { const v = sc.vis; return (<>{v.t
   {(v.items || []).slice(0, 5).map((it: any, i: number) => <Slip key={i} t={t} t0={at(sc, it.at, 0.4 + i * 0.9)} seed={i * 23 + 9} rot={i % 2 ? 0.9 : -1.1} style={{ left: X + (i % 2) * 24, top: 430 + i * 178, width: W - X * 2 - 24 }}><div style={{ display: 'flex', gap: 28, alignItems: 'center', fontFamily: 'InterN', fontWeight: 800, fontSize: 50, lineHeight: 1.06 }}><span style={{ color: C.red, fontWeight: 900, fontSize: 68 }}>{i + 1}</span>{it.label}</div></Slip>)}</>); };
 const VersusS: React.FC<SP> = ({ sc, t, W }) => (<>{[sc.vis.left, sc.vis.right].map((s: any, i: number) => s && <Slip key={i} t={t} t0={at(sc, s.at, 0.3 + i * 1.2)} seed={i * 41 + 6} rot={i ? 1.6 : -1.6} pad="44px 50px 52px" style={{ left: i ? 130 : 60, top: i ? 860 : 330, width: W - 190 }}>
   <div style={{ fontFamily: 'InterN', fontWeight: 900, fontSize: fit(s.label, 108, W - 300), letterSpacing: -3, lineHeight: 1, color: i ? '#0D5563' : '#C22A15' }}>{s.label}</div>{s.value && <div style={{ fontFamily: 'Tinos', fontSize: 62, lineHeight: 1.1, marginTop: 20 }}>{s.value}</div>}</Slip>)}</>);
-const PhotoS: React.FC<SP> = ({ sc, t, W }) => { const v = sc.vis; return (<>{v.photo && v.photo !== 'auto' && <Print file={v.photo} t={t} t0={sc.start} box={[40, 220, W - 80, 1010]} rot={1.1} />}
+const PhotoS: React.FC<SP> = ({ sc, t, W }) => { const v = sc.vis; return (<>{v.photo && v.photo !== 'auto' && <Print file={v.photo} t={t} t0={sc.start} box={[40, 220, W - 80, 1010]} rot={1.1} />}{v.photo && v.photo2 && <Print file={v.photo2} t={t} t0={half(sc)} box={[40, 220, W - 80, 1010]} rot={-1} />}
   {v.caption && <Slip t={t} t0={at(sc, v.at, 0.4)} seed={51} rot={-2} style={{ left: 60, top: 1130, maxWidth: W - 120 }}><div style={{ fontFamily: 'InterN', fontWeight: 900, fontSize: fit(v.caption, 84, W - 220, 0.56), letterSpacing: -2, whiteSpace: 'nowrap' }}>{v.caption}</div></Slip>}</>); };
 const OutroS: React.FC<SP> = ({ sc, t, W }) => { const cta = sc.words.find((w) => w.k === 'follow'); const q = String(sc.vis.q); return (<>
   <Slip t={t} t0={sc.start + 0.05} seed={88} rot={-1.6} style={{ left: 60, top: 300, width: W - 120 }} pad="56px 56px 64px"><div style={{ fontFamily: 'InterN', fontWeight: 900, fontSize: q.length > 60 ? 74 : q.length > 34 ? 92 : 116, lineHeight: 1.02, letterSpacing: -3 }}>{q}</div></Slip>
-  <Rise t={t} t0={cta ? cta.start : sc.voStart + 2} style={{ position: 'absolute', left: 60, width: W - 120, top: 1190, textAlign: 'center' }}><span style={{ display: 'inline-block', background: C.gold, color: C.ink, fontFamily: 'InterN', fontWeight: 900, fontSize: 50, padding: '24px 46px' }}>{sc.vis.cta || 'Follow for news every hour'}</span></Rise></>); };
+  <Rise t={t} t0={cta ? cta.start : sc.voStart + 2} style={{ position: 'absolute', left: 60, width: W - 120, top: sc.vis.bg ? 1268 : 1190, textAlign: 'center' }}><span style={{ display: 'inline-block', background: C.gold, color: C.ink, fontFamily: 'InterN', fontWeight: 900, fontSize: 50, padding: '24px 46px' }}>{sc.vis.cta || 'Follow for news every hour'}</span></Rise></>); };
 const VIEWS: Record<string, React.FC<any>> = { headline: Headline, number: NumberS, map: MapS, quote: QuoteS, list: ListS, versus: VersusS, photo: PhotoS, outro: OutroS };
 const DIM: Record<string, number> = { map: 0, photo: 0.35, outro: 0.25, number: 0.5, headline: 0.42 };
 
@@ -192,7 +193,7 @@ export const AtlasNews: React.FC<{ timeline: TL }> = ({ timeline: tl }) => {
       {v.bg && full && <AbsoluteFill style={{ background: 'rgba(5,18,25,0.62)', opacity: clamp((t - sc.start - 0.1) / 0.3) }} />}
       <V sc={sc} t={t} W={W} P={P[i]} /></AbsoluteFill>
     <div style={{ position: 'absolute', left: X, top: 104, display: 'flex', alignItems: 'center', gap: 16, fontFamily: 'JBMono', fontWeight: 700, fontSize: 28, letterSpacing: 2, color: C.cream }}><span style={{ width: 18, height: 18, borderRadius: 9, background: C.red, opacity: 0.55 + 0.45 * Math.abs(Math.sin(t * 3)) }} />NEWS HAPPENING NOW<span style={{ opacity: 0.65 }}>{tl.date}</span></div>
-    <div style={{ position: 'absolute', left: X, top: 1405, width: W - X * 2, fontFamily: 'JBMono', fontWeight: 700, color: C.cream, textShadow: '0 2px 8px #000' }}>{sc.src && v.type !== 'outro' && <div style={{ fontSize: 28 }}><span style={{ color: C.gold }}>SOURCE </span>{sc.src}</div>}{v.credit && <div style={{ fontSize: 21, opacity: 0.75, marginTop: 6 }}>{v.credit}</div>}</div>
+    <div style={{ position: 'absolute', left: X, top: 1405, width: W - X * 2, fontFamily: 'JBMono', fontWeight: 700, color: C.cream, textShadow: '0 2px 8px #000' }}>{sc.src && v.type !== 'outro' && <div style={{ fontSize: 28 }}><span style={{ color: C.gold }}>SOURCE </span>{sc.src}</div>}{v.credit && <div style={{ fontSize: 21, opacity: 0.75, marginTop: 6 }}>{v.photo2 && v.credit2 && t >= half(sc) ? v.credit2 : v.credit}</div>}</div>
     <Captions sc={sc} t={t} W={W} />
   </AbsoluteFill>);
 };
