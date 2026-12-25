@@ -1,12 +1,6 @@
 {
  "checks": [
   {
-   "at": "2026-12-19T23:17:44.212Z",
-   "ok": true,
-   "problems": [],
-   "actions": []
-  },
-  {
    "at": "2026-12-19T23:41:08.062Z",
    "ok": true,
    "problems": [],
@@ -7736,6 +7730,25 @@
   },
   {
    "at": "2026-12-25T12:06:30.109Z",
+   "ok": false,
+   "problems": [
+    {
+     "what": "Run 51772217337 failed",
+     "detail": "No story passed the fact check this hour (fewer than 2 independent outlets). Nothing was published, on purpose.",
+     "fix": "retry",
+     "log": "make\tMake the video\t2026-12-25T12:04:29.1645116Z if (!story) throw new Error('no candidate had 2+ independent sources; nothing made');\nmake\tMake the video\t2026-12-25T12:04:29.1646222Z Error: no candidate had 2+ independent sources; nothing made\nmake\tMake the video\t2026-12-25T12:04:29.1745683Z ##[error]Process completed with exit code 1."
+    },
+    {
+     "what": "Run 51762227870 failed",
+     "detail": "No story passed the fact check this hour (fewer than 2 independent outlets). Nothing was published, on purpose.",
+     "fix": "retry",
+     "log": "make\tUNKNOWN STEP\t2026-12-25T10:45:52.5549744Z topic scoring skipped: Gemini kept failing\nmake\tUNKNOWN STEP\t2026-12-25T10:46:24.0359621Z if (!story) throw new Error('no candidate had 2+ independent sources; nothing made');\nmake\tUNKNOWN STEP\t2026-12-25T10:46:24.0360648Z Error: no candidate had 2+ independent sources; nothing made\nmake\tUNKNOWN STEP\t2026-12-25T10:46:24.0475372Z ##[error]Process completed with exit code 1.\nmake\tUNKNOWN STEP\t2026-12-25T10:46:24.6539715Z ^[[36;1mgit commit -qm \"story: $(cat .last-story 2>/dev/null || echo failed run)\"^[[0m\nmake\tUNKNOWN STEP\t2026-12-25T10:46:24.6540207Z ^[[36;1m# several runs can finish together: retry, and on a clash keep this run's records (never fails the run)^[[0m"
+    }
+   ],
+   "actions": []
+  },
+  {
+   "at": "2026-12-25T12:08:18.078Z",
    "ok": false,
    "problems": [
     {
