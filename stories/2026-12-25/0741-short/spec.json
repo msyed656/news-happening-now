@@ -1,0 +1,220 @@
+{
+ "id": "0741-short",
+ "flavor": "news",
+ "format": "short",
+ "style": "journalism",
+ "tone": "serious",
+ "comp": "studio",
+ "voice": "ms:en-US-BrianNeural",
+ "date": "Dec 25, 2026",
+ "region": "Vatican City",
+ "title": "Pope Leo XIV Leads Christmas Eve Mass at St. Peter's Basilica #shorts",
+ "story": "At Christmas, Pope Leo leans into pro-human message",
+ "sources": [
+  "BBC: https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
+  "France 24: https://www.france24.com/en/europe/20261225-pope-leo-prays-for-peace-as-world-celebrates-christmas",
+  "The Independent: https://www.independent.co.uk/news/world/europe/pope-leo-christmas-eve-message-sermon-b3108308.html"
+ ],
+ "image_queries": [
+  "Pope Leo XIV",
+  "St. Peter's Basilica interior"
+ ],
+ "footage_queries": [
+  "Vatican City St. Peters Basilica",
+  "Pope Leo XIV",
+  "St. Peters Square Vatican",
+  "Vatican Christmas Mass",
+  "Vatican City interior",
+  "St. Peters Basilica altar",
+  "Vatican City Christmas",
+  "Pope Leo XIV sermon",
+  "St. Peters Square crowd",
+  "Vatican City exterior"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "Pope Leo XIV led a Christmas Eve Mass at St. Peter’s Basilica. He focused his sermon on the peace of Christmas.",
+   "src": "BBC, France 24, The Independent",
+   "vis": {
+    "type": "headline",
+    "kicker": "CHRISTMAS MESSAGE",
+    "big": "POPE LEO XIV | LEADS CHRISTMAS MASS",
+    "sub": "Focusing on peace and charity",
+    "subAt": "peace",
+    "photo": "img-0.jpg",
+    "see": "Pope Leo XIV",
+    "credit": "File photo: Edgar Beltrán, The Pillar, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "01-photo",
+   "text": "Thousands of worshippers gathered inside the basilica. Thousands more watched on screens in St. Peter’s Square.",
+   "src": "The Independent",
+   "vis": {
+    "type": "photo",
+    "photo": "img-1.jpg",
+    "caption": "Thousands attend Christmas Eve Mass",
+    "at": "thousands",
+    "see": "St. Peter's Square",
+    "credit": "File photo: John Samuel, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "02-number",
+   "text": "Pope Leo XIV leads 1.4 billion Catholics. He is now 19 months into his papacy.",
+   "src": "BBC, France 24, The Independent",
+   "vis": {
+    "type": "number",
+    "title": "Papal Reach",
+    "items": [
+     {
+      "value": "1.4 billion",
+      "label": "Catholics led",
+      "at": "billion"
+     },
+     {
+      "value": "19",
+      "label": "Months in papacy",
+      "at": "19"
+     }
+    ]
+   }
+  },
+  {
+   "id": "03-photo",
+   "text": "He reflected on humanity’s struggle to heal wounds caused by errors, injustices, and deceptions.",
+   "src": "The Independent",
+   "vis": {
+    "type": "photo",
+    "photo": "img-2.jpg",
+    "caption": "Reflecting on global struggles",
+    "at": "struggle",
+    "see": "St. Peter's Basilica",
+    "credit": "File photo: Jakub Hałun, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "04-headline",
+   "text": "The Pope will celebrate a Christmas Day Mass. He will also deliver his traditional Urbi et Orbi message.",
+   "src": "The Independent",
+   "vis": {
+    "type": "headline",
+    "kicker": "WHAT NEXT",
+    "big": "CHRISTMAS DAY | URBI ET ORBI",
+    "sub": "Scheduled for December 25",
+    "subAt": "December",
+    "photo": "img-3.jpg",
+    "see": "St. Peter's Basilica",
+    "credit": "File photo: Max_Ryazanov, CC BY-SA 3.0"
+   },
+   "say": "The Pope will celebrate a Christmas Day Mass. He will also deliver his traditional Urbi et Orbee message."
+  },
+  {
+   "id": "05-outro",
+   "text": "How can global leaders effectively apply these calls for humility to current geopolitical tensions? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "Can humility resolve current geopolitical tensions?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Edgar Beltrán, The Pillar, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Pope_Leo_XIV_5.png",
+   "title": "Pope Leo XIV 5.png",
+   "q": "Pope Leo XIV"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: John Samuel, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Fountain_in_St._Peter%27s_Square_02.jpg",
+   "title": "Fountain in St. Peter's Square 02.jpg",
+   "q": "St. Peter's Square"
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: Jakub Hałun, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:St._Peter%27s_Basilica_Rome_-_20140808_2350.jpg",
+   "title": "St. Peter's Basilica Rome - 20140808 2350.jpg",
+   "q": "St. Peter's Basilica"
+  },
+  {
+   "file": "img-3.jpg",
+   "credit": "File photo: Max_Ryazanov, CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:St._Peter%27s_Basilica_2013-09-16.jpg",
+   "title": "St. Peter's Basilica 2013-09-16.jpg",
+   "q": "St. Peter's Basilica"
+  },
+  {
+   "file": "img-4.jpg",
+   "credit": "File photo: Edgar Beltrán, The Pillar, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Pope_Leo_XIV_6.png",
+   "title": "Pope Leo XIV 6.png",
+   "q": "Pope Leo XIV"
+  },
+  {
+   "file": "img-5.jpg",
+   "credit": "File photo: Wknight94, CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Dome_of_St._Peter%27s_Basilica_(interior).jpg",
+   "title": "Dome of St. Peter's Basilica (interior).jpg",
+   "q": "St. Peter's Basilica interior"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: Dan Scavino, 2025, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Dan_Scavino_-_Behind_Scenes,_Vatican_City%E2%80%94President_Trump_sat_down_to_meet_privatel....webm",
+   "title": "Dan Scavino - Behind Scenes, Vatican City—President Trump sat down to meet privatel....webm",
+   "q": "Vatican City interior",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: User:Howardcorn33, 2024, CC BY-SA 4.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Pope_Francis_in_Leuven,_September_27,_2024.webm",
+   "title": "Pope Francis in Leuven, September 27, 2024.webm",
+   "q": "Pope Leo XIV",
+   "seg": 0
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "FILE FOOTAGE: User:Howardcorn33, 2024, CC BY-SA 4.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Pope_Francis_in_Leuven,_September_27,_2024.webm",
+   "title": "Pope Francis in Leuven, September 27, 2024.webm",
+   "q": "Pope Leo XIV",
+   "seg": 1
+  },
+  {
+   "file": "clip-3.mp4",
+   "credit": "FILE FOOTAGE: User:Howardcorn33, 2024, CC BY-SA 4.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Pope_Francis_in_Leuven,_September_27,_2024.webm",
+   "title": "Pope Francis in Leuven, September 27, 2024.webm",
+   "q": "Pope Leo XIV",
+   "seg": 2
+  }
+ ],
+ "ipa": {
+  "Urbi": "ˈʊəɹbi",
+  "Orbee": "ˈɔːɹbi"
+ },
+ "ms_voice": "en-US-Brian:DragonHDLatestNeural",
+ "ms_fallback": "en-US-BrianNeural",
+ "ms_rate": "+0%",
+ "ms_pitch": "+0Hz",
+ "ms_volume": "+0%",
+ "ms_punch": "soft"
+}
