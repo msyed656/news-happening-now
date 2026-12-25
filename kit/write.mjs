@@ -267,7 +267,7 @@ const voiceState = long || FLAVOR === 'mystery' ? (state.voice || 'brian') : voi
 const date = new Date().toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric', timeZone: 'UTC' });
 // LOOK TRIAL (operator, 24 Dec: 3 days, keep it only if it improves the channel): every other Short uses the paper-globe
 // "atlas" look. The order flips each day, so both looks get every time slot and every flavor. LOOK=atlas|studio forces one.
-const TRIAL = ['2026-12-25T06:00:00Z', '2026-12-28T06:00:00Z'].map((x) => Date.parse(x));
+const TRIAL = ['2026-12-25T03:00:00Z', '2026-12-28T03:00:00Z'].map((x) => Date.parse(x));
 const slotAt = Date.parse(process.env.START_AFTER || '') || Date.now(); const slotNo = Math.floor((slotAt / 1000 - 420 + 900) / 1800);
 const comp = long ? 'studio' : ['atlas', 'studio'].includes(process.env.LOOK) ? process.env.LOOK
   : slotAt >= TRIAL[0] && slotAt < TRIAL[1] && (slotNo + Math.floor(slotNo / 48)) % 2 === 0 ? 'atlas' : 'studio';
