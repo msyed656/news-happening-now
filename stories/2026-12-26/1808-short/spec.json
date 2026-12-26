@@ -1,0 +1,242 @@
+{
+ "id": "1808-short",
+ "flavor": "news",
+ "format": "short",
+ "style": "editorial",
+ "tone": "serious",
+ "comp": "studio",
+ "voice": "ms:en-US-SerenaMultilingualNeural",
+ "date": "Dec 26, 2026",
+ "region": "Washington D.C.",
+ "title": "Lawmakers Push Against Cuba Intervention As Trinidad Withdraws Staff #shorts",
+ "story": "Cassidy, Gallego, Kim lead latest bipartisan push against military intervention in Cuba",
+ "sources": [
+  "The Hill: https://thehill.com/policy/defense/6302564-lawmakers-oppose-cuba-military-action/",
+  "ABC News: https://abcnews.com/International/wireStory/trinidad-tobago-pulls-diplomats-cuba-amid-fears-us-139181507"
+ ],
+ "image_queries": [
+  "US Capitol building",
+  "Havana Cuba"
+ ],
+ "footage_queries": [
+  "US Capitol building",
+  "Havana Cuba",
+  "US House of Representatives chamber",
+  "Trinidad and Tobago flag",
+  "Donald Trump",
+  "Bill Cassidy",
+  "Ruben Gallego",
+  "Andy Kim",
+  "Carlos Gimenez",
+  "Port of Spain"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "A bipartisan group of lawmakers is pushing hard against potential military action in Cuba.",
+   "src": "The Hill",
+   "vis": {
+    "type": "headline",
+    "kicker": "CUBA PUSH",
+    "big": "Lawmakers Oppose | Military Action",
+    "sub": "Bipartisan group demands oversight",
+    "subAt": "Bipartisan",
+    "photo": "clip-2.mp4",
+    "see": "US Capitol building",
+    "credit": "Footage: The White House, 2026, Public domain"
+   }
+  },
+  {
+   "id": "01-list",
+   "text": "Senators Bill Cassidy, Ruben Gallego, and Andy Kim lead the push demanding congressional approval for any operations.",
+   "src": "The Hill",
+   "vis": {
+    "type": "list",
+    "title": "Senate Leaders",
+    "items": [
+     {
+      "label": "Bill Cassidy",
+      "at": "Cassidy"
+     },
+     {
+      "label": "Ruben Gallego",
+      "at": "Gallego"
+     },
+     {
+      "label": "Andy Kim",
+      "at": "Kim"
+     }
+    ],
+    "bg": "clip-3.mp4",
+    "credit": "Footage: The White House, 2026, Public domain"
+   }
+  },
+  {
+   "id": "02-quote",
+   "text": "Senator Cassidy says the administration has made zero effort to prove Cuba is a significant national security risk.",
+   "src": "The Hill",
+   "vis": {
+    "type": "quote",
+    "quote": "zero effort to make the case that Cuba represents a significant national security risk",
+    "who": "Sen. Bill Cassidy",
+    "at": "effort",
+    "bg": "clip-4.mp4",
+    "credit": "Footage: Date un Short, 2026, Public domain"
+   }
+  },
+  {
+   "id": "03-headline",
+   "text": "Trinidad and Tobago announced it will immediately withdraw its diplomatic personnel from Havana due to intervention concerns.",
+   "src": "ABC News",
+   "vis": {
+    "type": "headline",
+    "kicker": "DIPLOMATIC EXIT",
+    "big": "Trinidad Withdraws | Staff From Havana",
+    "sub": "Citing intervention concerns",
+    "subAt": "Trinidad",
+    "photo": "clip-1.mp4",
+    "see": "Port of Spain",
+    "credit": "Footage: The White House, 2026, Public domain"
+   }
+  },
+  {
+   "id": "04-quote",
+   "text": "Cuba's Ministry of Foreign Affairs called the move an unwarranted decision stemming from complete submission to US policy.",
+   "src": "ABC News",
+   "vis": {
+    "type": "quote",
+    "quote": "unwarranted decision",
+    "who": "Cuba Ministry of Foreign Affairs",
+    "at": "unwarranted",
+    "bg": "clip-5.mp4",
+    "credit": "Footage: Date un Short, 2026, Public domain"
+   }
+  },
+  {
+   "id": "05-photo",
+   "text": "President Trump stated that we will see what happens with Cuba and that they do not want any small threats to the United States.",
+   "src": "ABC News",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-0.mp4",
+    "caption": "President Trump on Cuba",
+    "see": "Donald Trump",
+    "credit": "Footage: The White House, 2026, Public domain"
+   }
+  },
+  {
+   "id": "06-outro",
+   "text": "How should Congress handle potential military actions abroad? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How should Congress handle potential military actions?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Noclip, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Capitol_Building_Full_View.jpg",
+   "title": "Capitol Building Full View.jpg",
+   "q": "US Capitol building"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: Raydann, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:United_States_Capitol_Building_2024.jpg",
+   "title": "United States Capitol Building 2024.jpg",
+   "q": "US Capitol building"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "Footage: The White House, 2026, Public domain",
+   "old": false,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:President_Trump_Gaggles_with_Press_Upon_Arrival_at_Dubuque,_IA,_Nov._1,_2026.webm",
+   "title": "President Trump Gaggles with Press Upon Arrival at Dubuque, IA, Nov. 1, 2026.webm",
+   "q": "Donald Trump",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "Footage: The White House, 2026, Public domain",
+   "old": false,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:President_Trump_Gaggles_with_Press_Upon_Arrival_at_Dubuque,_IA,_Nov._1,_2026.webm",
+   "title": "President Trump Gaggles with Press Upon Arrival at Dubuque, IA, Nov. 1, 2026.webm",
+   "q": "Donald Trump",
+   "seg": 1
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "Footage: The White House, 2026, Public domain",
+   "old": false,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:President_Trump_Gaggles_with_Press_Upon_Arrival_at_Dubuque,_IA,_Nov._1,_2026.webm",
+   "title": "President Trump Gaggles with Press Upon Arrival at Dubuque, IA, Nov. 1, 2026.webm",
+   "q": "Donald Trump",
+   "seg": 2
+  },
+  {
+   "file": "clip-3.mp4",
+   "credit": "Footage: The White House, 2026, Public domain",
+   "old": false,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:President_Trump_Welcomes_Back_Stephen_Hubbard.webm",
+   "title": "President Trump Welcomes Back Stephen Hubbard.webm",
+   "q": "Donald Trump",
+   "seg": 0
+  },
+  {
+   "file": "clip-4.mp4",
+   "credit": "Footage: Date un Short, 2026, Public domain",
+   "old": false,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:El_huevo-_el_relato_de_Andy_Weir_que_te_hace_mirar_distinto.webm",
+   "title": "El huevo- el relato de Andy Weir que te hace mirar distinto.webm",
+   "q": "Andy Kim",
+   "seg": 0
+  },
+  {
+   "file": "clip-5.mp4",
+   "credit": "Footage: Date un Short, 2026, Public domain",
+   "old": false,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:El_huevo-_el_relato_de_Andy_Weir_que_te_hace_mirar_distinto.webm",
+   "title": "El huevo- el relato de Andy Weir que te hace mirar distinto.webm",
+   "q": "Andy Kim",
+   "seg": 1
+  },
+  {
+   "file": "clip-6.mp4",
+   "credit": "Footage: Date un Short, 2026, Public domain",
+   "old": false,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:El_huevo-_el_relato_de_Andy_Weir_que_te_hace_mirar_distinto.webm",
+   "title": "El huevo- el relato de Andy Weir que te hace mirar distinto.webm",
+   "q": "Andy Kim",
+   "seg": 2
+  },
+  {
+   "file": "clip-7.mp4",
+   "credit": "FILE FOOTAGE: U.S. Department of State, 2015, Public domain (US government, DVIDS)",
+   "old": true,
+   "rel": true,
+   "page": "https://www.dvidshub.net/video/419577/secretary-kerry-meets-cuban-minister-foreign-affairs",
+   "title": "Secretary Kerry Meets Cuban Minister of Foreign Affairs",
+   "q": "Havana Cuba",
+   "seg": 0
+  }
+ ],
+ "ms_voice": "en-US-Serena:DragonHDLatestNeural",
+ "ms_fallback": "en-US-SerenaMultilingualNeural",
+ "ms_rate": "+0%",
+ "ms_pitch": "+0Hz",
+ "ms_volume": "+0%",
+ "ms_punch": "soft"
+}
