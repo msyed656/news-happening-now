@@ -1,0 +1,156 @@
+{
+ "id": "1708-short",
+ "flavor": "mystery",
+ "format": "short",
+ "style": "editorial",
+ "tone": "tragedy",
+ "comp": "studio",
+ "voice": "ms:en-US-SerenaMultilingualNeural",
+ "date": "Dec 26, 2026",
+ "region": "Serbia",
+ "title": "Serbia Presidential Frontrunner Says Blast Cause Unknown #shorts",
+ "story": "EXCLUSIVE: Serbia's presidential frontrunner says blast cause unknown, too soon to blame Russia",
+ "sources": [
+  "France 24: https://www.france24.com/en/serbia-to-hold-presidential-election",
+  "Euronews: https://www.euronews.com/2026/12/26/serbia-holds-presidential-elections-after-factory-blast-and-political-shift"
+ ],
+ "image_queries": [
+  "Belgrade Serbia",
+  "Serbia flag"
+ ],
+ "footage_queries": [
+  "Belgrade street",
+  "Serbia factory",
+  "Baric Serbia",
+  "Belgrade buildings",
+  "Serbia government",
+  "Serbia police",
+  "Belgrade city",
+  "Serbia elections",
+  "Belgrade Danube",
+  "Serbia protest"
+ ],
+ "scenes": [
+  {
+   "text": "Twenty people died in a massive factory explosion in Baric just weeks before Sunday's election.",
+   "src": "Euronews",
+   "vis": {
+    "type": "headline",
+    "kicker": "FACTORY BLAST",
+    "big": "Twenty Dead | In Baric",
+    "sub": "Explosion kills 20 people",
+    "subAt": "people",
+    "photo": "img-1.jpg",
+    "see": "Baric Serbia",
+    "credit": "File photo: ImStevan, CC BY-SA 4.0"
+   },
+   "id": "00-headline"
+  },
+  {
+   "text": "Euronews reports that more than 1,700 people were injured in the disaster.",
+   "src": "Euronews",
+   "vis": {
+    "type": "number",
+    "title": "Injured people",
+    "items": [
+     {
+      "value": "1,700",
+      "label": "injured",
+      "at": "1,700"
+     }
+    ]
+   },
+   "id": "01-number"
+  },
+  {
+   "text": "The disaster triggered speculation of alleged sabotage by Russia, which Moscow denied.",
+   "src": "Euronews",
+   "vis": {
+    "type": "photo",
+    "photo": "img-0.jpg",
+    "caption": "Moscow denies sabotage claims",
+    "subAt": "sabotage",
+    "see": "Moscow Kremlin",
+    "credit": "File photo: Bulatovic20, CC BY-SA 4.0"
+   },
+   "id": "02-photo"
+  },
+  {
+   "text": "Front-runner Radomir Saičić stated it is too soon to blame Russia, according to Euronews.",
+   "src": "Euronews",
+   "vis": {
+    "type": "headline",
+    "kicker": "CANDIDATE SAYS",
+    "big": "Cause Unknown | Too Soon",
+    "sub": "Radomir Saičić speaks out",
+    "subAt": "Saičić",
+    "photo": "img-1.jpg",
+    "see": "Radomir Saičić",
+    "credit": "File photo: ImStevan, CC BY-SA 4.0"
+   },
+   "id": "03-headline",
+   "say": "Front-runner Rahdohmir Saičić stated it is too soon to blame Russia, according to Euronews."
+  },
+  {
+   "text": "Presidential candidates suspended their campaigns after the tragedy, and voters head to the polls on Sunday.",
+   "src": "Euronews",
+   "vis": {
+    "type": "photo",
+    "photo": "img-0.jpg",
+    "caption": "Voters head to polls",
+    "subAt": "polls",
+    "see": "Serbia election",
+    "credit": "File photo: Bulatovic20, CC BY-SA 4.0"
+   },
+   "id": "04-photo"
+  },
+  {
+   "text": "Euronews reports that the Baric factory explosions occurred on 12 December, injuring more than 1,700 people and causing widespread destruction across the area.",
+   "src": "Euronews",
+   "vis": {
+    "type": "photo",
+    "photo": "img-0.jpg",
+    "caption": "Factory Blast Details",
+    "see": "Baric factory ruins",
+    "credit": "File photo: Bulatovic20, CC BY-SA 4.0"
+   },
+   "id": "05-photo"
+  },
+  {
+   "text": "What does this election change for Serbia? Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "What does this election change for Serbia?",
+    "cta": "Follow for news every hour"
+   },
+   "id": "06-outro"
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Bulatovic20, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:2008_Serbian_presidential_election_by_municipality_second_round.png",
+   "title": "2008 Serbian presidential election by municipality second round.png",
+   "q": "Serbia election"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: ImStevan, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Gay_man_pride_flag_Serbia_basic.png",
+   "title": "Gay man pride flag Serbia basic.png",
+   "q": "Serbia flag"
+  }
+ ],
+ "clips": [],
+ "ipa": {
+  "Rahdohmir": "ɹˈɑːdoʊmˌɪɹ"
+ },
+ "ms_voice": "en-US-Serena:DragonHDLatestNeural",
+ "ms_fallback": "en-US-SerenaMultilingualNeural",
+ "ms_rate": "+0%",
+ "ms_pitch": "+0Hz",
+ "ms_volume": "+0%",
+ "ms_punch": "soft"
+}
