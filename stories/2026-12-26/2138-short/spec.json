@@ -1,0 +1,173 @@
+{
+ "id": "2138-short",
+ "flavor": "mystery",
+ "format": "short",
+ "style": "journalism",
+ "tone": "conflict",
+ "comp": "atlas",
+ "design": "atlas",
+ "voice": "ms:en-US-SerenaMultilingualNeural",
+ "date": "Dec 26, 2026",
+ "region": "Lebanon",
+ "title": "IDF Targets Hezbollah Chief of Staff Bilal Abu Issa in Beirut #shorts",
+ "story": "IDF targets Hezbollah chief of staff in rare strike near Beirut",
+ "sources": [
+  "ynetnews: https://www.ynetnews.com/article/sjgds5azql",
+  "Times Now: https://www.timesnownews.com/world/israel-says-it-struck-senior-hezbollah-commander-near-beirut-article-156728597",
+  "The Independent: https://www.independent.co.uk/news/world/middle-east/lebabon-israel-strikes-hezbollah-beirut-b3108719.html"
+ ],
+ "image_queries": [
+  "Beirut skyline",
+  "Hezbollah flag"
+ ],
+ "footage_queries": [
+  "Beirut buildings",
+  "southern Lebanon",
+  "Kirya military headquarters",
+  "Israel military",
+  "Hezbollah flag",
+  "Beirut smoke",
+  "Lebanon residential area",
+  "Tel Aviv skyline",
+  "Zar'it Galilee",
+  "Dohat al-Hoss"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "Israel targeted Hezbollah Chief of Staff Bilal Abu Issa in a rare strike south of Beirut.",
+   "src": "ynetnews",
+   "vis": {
+    "type": "headline",
+    "kicker": "RARE STRIKE",
+    "big": "Hezbollah Chief Targeted | Near Beirut",
+    "sub": "Israel targeted Bilal Abu Issa",
+    "subAt": "targeted",
+    "photo": "img-0.jpg",
+    "see": "Beirut skyline",
+    "credit": "File photo: Vyacheslav Argenberg, CC BY 4.0"
+   },
+   "say": "Israel targeted Hez-buh-loh Chief of Staff Bih-LALL Abu Issa in a rare strike south of Beirut."
+  },
+  {
+   "id": "01-photo",
+   "text": "Lebanese media reported the hit struck a residential building in Dohat al-Hoss.",
+   "src": "Times Now",
+   "vis": {
+    "type": "photo",
+    "photo": "img-1.jpg",
+    "caption": "Residential area hit",
+    "see": "Dohat al-Hoss",
+    "at": "residential",
+    "credit": "File photo: Laura C Ellis, CC BY-SA 4.0"
+   },
+   "say": "Lebanese media reported the hit struck a residential building in Doh-haht al-Hoss."
+  },
+  {
+   "id": "02-headline",
+   "text": "The Israeli military said it has struck and eliminated the chief of staff.",
+   "src": "The Independent",
+   "vis": {
+    "type": "headline",
+    "kicker": "MILITARY UPDATE",
+    "big": "Chief of Staff | Eliminated",
+    "sub": "The Israeli military said",
+    "subAt": "said",
+    "photo": "img-2.jpg",
+    "see": "Israel military",
+    "credit": "File photo: Giorgio Montersino, CC BY-SA 2.0"
+   }
+  },
+  {
+   "id": "03-list",
+   "text": "The operation was authorized by Israel's political leadership and the United States was notified.",
+   "src": "ynetnews",
+   "vis": {
+    "type": "list",
+    "title": "Operation Details",
+    "items": [
+     {
+      "label": "Authorized by political leadership",
+      "at": "authorized"
+     },
+     {
+      "label": "United States notified",
+      "at": "United"
+     }
+    ]
+   }
+  },
+  {
+   "id": "04-photo",
+   "text": "The IDF is preparing for possible Hezbollah retaliation.",
+   "src": "ynetnews",
+   "vis": {
+    "type": "photo",
+    "photo": "img-0.jpg",
+    "caption": "IDF prepares for retaliation",
+    "see": "Kirya military headquarters",
+    "at": "retaliation",
+    "credit": "File photo: Vyacheslav Argenberg, CC BY 4.0"
+   },
+   "say": "The IDF is preparing for possible Hez-buh-loh retaliation."
+  },
+  {
+   "text": "According to ynetnews, the operation in southern Lebanon involved destroying five Hezbollah tunnels using thirty metric tons of explosives.",
+   "src": "ynetnews",
+   "vis": {
+    "type": "photo",
+    "photo": "img-1.jpg",
+    "caption": "Tunnel Destruction",
+    "see": "Hezbollah tunnels",
+    "credit": "File photo: Laura C Ellis, CC BY-SA 4.0"
+   },
+   "id": "05-photo",
+   "say": "According to ynetnews, the operation in southern Lebanon involved destroying five Hez-buh-loh tunnels using thirty metric tons of explosives."
+  },
+  {
+   "id": "06-outro",
+   "text": "What does this strike mean for the fragile ceasefire? Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "What does this mean for the ceasefire?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Vyacheslav Argenberg, CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Beirut_skyline,_Beirut,_Lebanon.jpg",
+   "title": "Beirut skyline, Beirut, Lebanon.jpg",
+   "q": "Beirut skyline"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: Laura C Ellis, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Beirut_skyline_from_O_Monot_hotel.jpg",
+   "title": "Beirut skyline from O Monot hotel.jpg",
+   "q": "Beirut skyline"
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: Giorgio Montersino, CC BY-SA 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Hezbollah_flag_at_beaufort_castle.jpg",
+   "title": "Hezbollah flag at beaufort castle.jpg",
+   "q": "Hezbollah flag"
+  }
+ ],
+ "clips": [],
+ "ipa": {
+  "Hez-buh-loh": "hˌɛzbəˈloʊ",
+  "Bih-LALL": "bɪˈlɑːl",
+  "Doh-haht": "doʊˈhɑːt"
+ },
+ "ms_voice": "en-US-Serena:DragonHDLatestNeural",
+ "ms_fallback": "en-US-SerenaMultilingualNeural",
+ "ms_rate": "+0%",
+ "ms_pitch": "+0Hz",
+ "ms_volume": "+0%",
+ "ms_punch": "soft"
+}
