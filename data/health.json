@@ -1,12 +1,6 @@
 {
  "checks": [
   {
-   "at": "2026-12-21T05:15:21.336Z",
-   "ok": true,
-   "problems": [],
-   "actions": []
-  },
-  {
    "at": "2026-12-21T05:23:58.092Z",
    "ok": true,
    "problems": [],
@@ -8902,6 +8896,29 @@
   },
   {
    "at": "2026-12-26T18:47:24.584Z",
+   "ok": false,
+   "problems": [
+    {
+     "what": "4-hourly long-form is late",
+     "detail": "last one uploaded 5.9 h ago: https://youtube.com/shorts/NgXqgUmSfuE"
+    },
+    {
+     "what": "Run 51981883794 failed",
+     "detail": "The script did not pass the format gate.",
+     "fix": "retry",
+     "log": "make\tMake the video\t2026-12-26T18:46:13.8316048Z if (!out) throw new Error('script failed the format gate');\nmake\tMake the video\t2026-12-26T18:46:13.8317012Z Error: script failed the format gate\nmake\tMake the video\t2026-12-26T18:46:13.8416891Z ##[error]Process completed with exit code 1."
+    },
+    {
+     "what": "Run 51972180328 failed",
+     "detail": "The script did not pass the format gate.",
+     "fix": "retry",
+     "log": "make\tUNKNOWN STEP\t2026-12-26T17:24:57.3560785Z if (!out) throw new Error('script failed the format gate');\nmake\tUNKNOWN STEP\t2026-12-26T17:24:57.3561463Z Error: script failed the format gate\nmake\tUNKNOWN STEP\t2026-12-26T17:24:57.3635435Z ##[error]Process completed with exit code 1.\nmake\tUNKNOWN STEP\t2026-12-26T17:24:57.8790452Z ^[[36;1mgit commit -qm \"story: $(cat .last-story 2>/dev/null || echo failed run)\"^[[0m\nmake\tUNKNOWN STEP\t2026-12-26T17:24:57.8790900Z ^[[36;1m# several runs can finish together: retry, and on a clash keep this run's records (never fails the run)^[[0m"
+    }
+   ],
+   "actions": []
+  },
+  {
+   "at": "2026-12-26T18:49:10.004Z",
    "ok": false,
    "problems": [
     {
