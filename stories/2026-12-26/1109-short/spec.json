@@ -1,0 +1,276 @@
+{
+ "id": "1109-short",
+ "flavor": "mystery",
+ "format": "short",
+ "style": "journalism",
+ "tone": "tragedy",
+ "comp": "studio",
+ "voice": "ms:en-US-SerenaMultilingualNeural",
+ "date": "Dec 26, 2026",
+ "region": "Chad",
+ "title": "Boko Haram Attack Kills 56 Chadian Soldiers in Lake Chad #shorts",
+ "story": "Boko Haram attack kills 56 Chadian soldiers, army says, one of the deadliest attacks by the jihadists",
+ "sources": [
+  "DW: https://www.dw.com/en/boko-haram-attack-kills-56-chadian-soldiers-army-says/a-80297108?maca=en-rss-en-all-1573-rdf",
+  "France 24: https://www.france24.com/en/africa/20261226-boko-haram-attack-kills-more-than-50-chadian-soldiers",
+  "CBS News: https://www.cbsnews.com/news/boko-haram-attack-chad/",
+  "CNN: https://www.cnn.com/2026/12/26/africa/boko-haram-attack-kills-56-chadian-soldiers-intl",
+  "Fakti.bg: https://fakti.bg/en/world/1114840-dozens-of-chadian-soldiers-killed-in-boko-haram-attack"
+ ],
+ "image_queries": [
+  "Lake Chad",
+  "Boko Haram"
+ ],
+ "footage_queries": [
+  "Lake Chad basin",
+  "Chad military",
+  "Boko Haram conflict",
+  "Niger border",
+  "Chadian army",
+  "Lac Province",
+  "African military patrol",
+  "Multinational Joint Task Force",
+  "Chad security forces",
+  "Lake Chad region"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "Fifty-six Chadian soldiers died during a five hour clash with Boko Haram militants, CNN reports.",
+   "src": "CNN",
+   "vis": {
+    "type": "headline",
+    "kicker": "DEADLY ATTACK",
+    "big": "56 Chadian Soldiers | Killed by Boko Haram",
+    "sub": "CNN reports",
+    "subAt": "CNN",
+    "photo": "img-0.jpg",
+    "see": "Lake Chad",
+    "credit": "File photo: NASA, Public domain"
+   },
+   "say": "Fifty-six Chadian soldiers died during a five hour clash with Boko Ha-rahm militants, CNN reports."
+  },
+  {
+   "id": "01-photo",
+   "text": "The army says the security forces were on a routine patrol along the border with Niger.",
+   "src": "Fakti.bg",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-0.mp4",
+    "caption": "Routine patrol near Niger border",
+    "at": "patrol",
+    "see": "Niger border",
+    "credit": "FILE FOOTAGE: Special Operations Command Africa, 2024, Public domain (US government, DVIDS)"
+   },
+   "say": "The army says the security forces were on a routine patrol along the border with Nee-zher."
+  },
+  {
+   "id": "02-number",
+   "text": "DW reports that more than 200 Boko Haram militants also died in the intense fighting.",
+   "src": "DW",
+   "vis": {
+    "type": "number",
+    "title": "Militant Casualties",
+    "items": [
+     {
+      "value": "200",
+      "label": "militants killed",
+      "at": "200"
+     }
+    ],
+    "bg": "clip-0.mp4",
+    "credit": "FILE FOOTAGE: Special Operations Command Africa, 2024, Public domain (US government, DVIDS)"
+   },
+   "say": "DW reports that more than 200 Boko Ha-rahm militants also died in the intense fighting."
+  },
+  {
+   "id": "03-quote",
+   "text": "France 24 notes that French President Emmanuel Macron stated France stands with the Chadian people.",
+   "src": "France 24",
+   "vis": {
+    "type": "quote",
+    "quote": "stands with the Chadian people",
+    "who": "Emmanuel Macron, French President",
+    "at": "stands",
+    "photo": "img-2.jpg",
+    "see": "Emmanuel Macron",
+    "credit": "File photo: Влада на Република Северна Македонија, Public domain"
+   },
+   "say": "France 24 notes that French President ih-man-yu-EL Ma-krohn stated France stands with the Chadian people."
+  },
+  {
+   "id": "04-photo",
+   "text": "Fakti.bg reports that earlier differing media sources from Agence France-Presse cited lower death tolls.",
+   "src": "Fakti.bg",
+   "vis": {
+    "type": "photo",
+    "photo": "img-3.jpg",
+    "caption": "Discrepancy in early reports",
+    "at": "reports",
+    "see": "Lac Province",
+    "credit": "File photo: Arthur Buies, Public domain"
+   },
+   "say": "Fakti.bg reports that earlier differing media sources from Ah-zhonss France-Presse cited lower death tolls."
+  },
+  {
+   "id": "05-headline",
+   "text": "Fakti.bg notes that Chadian authorities have not yet announced a new operation following the clash.",
+   "src": "Fakti.bg",
+   "vis": {
+    "type": "headline",
+    "kicker": "STATUS UPDATE",
+    "big": "No New Operation | Announced Yet",
+    "sub": "Fakti.bg reports",
+    "subAt": "Fakti.bg",
+    "photo": "img-4.jpg",
+    "see": "Chad military",
+    "credit": "File photo: Nafextreme, CC BY 4.0"
+   }
+  },
+  {
+   "id": "06-outro",
+   "text": "What would actually stop militant groups from targeting patrols in the region? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How can patrols prevent attacks in the region?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: NASA, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Lake_Chad_from_Apollo_7.jpg",
+   "title": "Lake Chad from Apollo 7.jpg",
+   "q": "Lake Chad"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: Gwanki, CC0",
+   "page": "https://commons.wikimedia.org/wiki/File:Niger-Niger_border.jpg",
+   "title": "Niger-Niger border.jpg",
+   "q": "Niger border"
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: Влада на Република Северна Македонија, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Emmanuel_Macron_June_2021_(cropped).jpg",
+   "title": "Emmanuel Macron June 2021 (cropped).jpg",
+   "q": "Emmanuel Macron"
+  },
+  {
+   "file": "img-3.jpg",
+   "credit": "File photo: Arthur Buies, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Buies_-_La_r%C3%A9gion_du_lac_St-Jean,_grenier_de_la_province_de_Qu%C3%A9bec,_1890,_illust_-_0006.png",
+   "title": "Buies - La région du lac St-Jean, grenier de la province de Québec, 1890, illust - 0006.png",
+   "q": "Lac Province"
+  },
+  {
+   "file": "img-4.jpg",
+   "credit": "File photo: Nafextreme, CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Proforce_ARA_MK2_During_Chad_Military_Parade.png",
+   "title": "Proforce ARA MK2 During Chad Military Parade.png",
+   "q": "Chad military"
+  },
+  {
+   "file": "img-5.jpg",
+   "credit": "File photo: NASA, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:S66-38444_Lake_Chad.jpg",
+   "title": "S66-38444 Lake Chad.jpg",
+   "q": "Lake Chad"
+  },
+  {
+   "file": "img-6.jpg",
+   "credit": "File photo: ApplodionBorysk5, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:ISWAP_and_Boko_Haram_territory_in_early_2019.png",
+   "title": "ISWAP and Boko Haram territory in early 2019.png",
+   "q": "Boko Haram"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: Special Operations Command Africa, 2024, Public domain (US government, DVIDS)",
+   "old": true,
+   "rel": true,
+   "page": "https://www.dvidshub.net/video/924946/chadian-and-senegalese-forces-conduct-recon-mission-flintlock-24",
+   "title": "Chadian and Senegalese Forces Conduct RECON Mission at Flintlock 24",
+   "q": "Chadian army",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: Zolfeqar Fatihzadeh, 2026, CC BY-SA 4.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Tigrovaya_Balka_Nature_Reserve_in_Khatlon_Province_Dusti_District.webm",
+   "title": "Tigrovaya Balka Nature Reserve in Khatlon Province Dusti District.webm",
+   "q": "Lac Province",
+   "seg": 0
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "FILE FOOTAGE: Zolfeqar Fatihzadeh, 2026, CC BY-SA 4.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Tigrovaya_Balka_Nature_Reserve_in_Khatlon_Province_Dusti_District.webm",
+   "title": "Tigrovaya Balka Nature Reserve in Khatlon Province Dusti District.webm",
+   "q": "Lac Province",
+   "seg": 1
+  },
+  {
+   "file": "clip-3.mp4",
+   "credit": "FILE FOOTAGE: Zolfeqar Fatihzadeh, 2026, CC BY-SA 4.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Tigrovaya_Balka_Nature_Reserve_in_Khatlon_Province_Dusti_District.webm",
+   "title": "Tigrovaya Balka Nature Reserve in Khatlon Province Dusti District.webm",
+   "q": "Lac Province",
+   "seg": 2
+  },
+  {
+   "file": "clip-4.mp4",
+   "credit": "FILE FOOTAGE: VOA Africa, 2017, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Boko_Haram_-_Unmasked-_Part_1.webm",
+   "title": "Boko Haram - Unmasked- Part 1.webm",
+   "q": "Boko Haram",
+   "seg": 0
+  },
+  {
+   "file": "clip-5.mp4",
+   "credit": "FILE FOOTAGE: VOA Africa, 2017, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Boko_Haram_-_Unmasked-_Part_1.webm",
+   "title": "Boko Haram - Unmasked- Part 1.webm",
+   "q": "Boko Haram",
+   "seg": 1
+  },
+  {
+   "file": "clip-6.mp4",
+   "credit": "FILE FOOTAGE: VOA Africa, 2017, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Boko_Haram_-_Unmasked-_Part_1.webm",
+   "title": "Boko Haram - Unmasked- Part 1.webm",
+   "q": "Boko Haram",
+   "seg": 2
+  }
+ ],
+ "ipa": {
+  "Ha-rahm": "hɑːˈɹɑːm",
+  "Nee-zher": "niːˈʒɛɹ",
+  "ih-man-yu-EL": "ɪˌmænjuˈɛl",
+  "Ma-krohn": "mɑːˈkɹoʊn"
+ },
+ "ms_voice": "en-US-Serena:DragonHDLatestNeural",
+ "ms_fallback": "en-US-SerenaMultilingualNeural",
+ "ms_rate": "+0%",
+ "ms_pitch": "+0Hz",
+ "ms_volume": "+0%",
+ "ms_punch": "soft"
+}
