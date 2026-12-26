@@ -1,0 +1,217 @@
+{
+ "id": "2038-short",
+ "flavor": "care",
+ "format": "short",
+ "style": "journalism",
+ "tone": "conflict",
+ "comp": "explainer",
+ "design": "ledger",
+ "voice": "ms:en-US-BrianNeural",
+ "date": "Dec 26, 2026",
+ "region": "Cuba",
+ "title": "US Lawmakers Warn Trump Against Taking Military Action in Cuba #shorts",
+ "story": "US lawmakers increasingly warn Trump against taking military action in Cuba",
+ "sources": [
+  "TIME: https://time.com/article/2026/12/26/cuba-warns-against-u-s-invasion-as-trump-weighs-military-action/",
+  "Yahoo: https://www.yahoo.com/news/us/articles/cuba-braces-possible-us-military-182508135.html"
+ ],
+ "image_queries": [
+  "Guantanamo Bay naval base",
+  "Havana Cuba"
+ ],
+ "footage_queries": [
+  "Guantanamo Bay naval base",
+  "US Navy warship",
+  "Havana Cuba street",
+  "White House Washington DC",
+  "United Nations headquarters",
+  "US Capitol building",
+  "Caribbean Sea",
+  "USS Hershel Woody Williams",
+  "US military drills",
+  "Havana residents"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "U.S. President Donald Trump weighed potential military action against Cuba while the U.S. military engaged in a buildup.",
+   "src": "TIME",
+   "vis": {
+    "type": "headline",
+    "kicker": "CUBA BUILDPUR",
+    "big": "Trump Weighs | Military Action",
+    "sub": "U.S. military buildup near island",
+    "subAt": "buildup",
+    "photo": "img-0.jpg",
+    "see": "Guantanamo Bay naval base",
+    "credit": "File photo: Ivan Curra, CC BY-SA 3.0",
+    "photo2": "img-3.jpg",
+    "credit2": "File photo: Unknown authorUnknown author, Public domain"
+   }
+  },
+  {
+   "id": "01-number",
+   "text": "TIME reports a warship was positioned roughly 7 miles off the coast of eastern Cuba during maritime drills.",
+   "src": "TIME",
+   "vis": {
+    "type": "number",
+    "title": "Warship Distance",
+    "items": [
+     {
+      "value": "7",
+      "label": "miles off coast",
+      "at": "7"
+     }
+    ],
+    "bg": "clip-0.mp4",
+    "credit": "FILE FOOTAGE: Naval Station Guantanamo Bay, Cuba, 2025, Public domain (US government, DVIDS)"
+   }
+  },
+  {
+   "id": "02-headline",
+   "text": "Yahoo reports Cuba's government braced for intervention amid deepening economic crisis, shortages, and widespread blackouts.",
+   "src": "Yahoo",
+   "vis": {
+    "type": "headline",
+    "kicker": "CRISIS IN CUBA",
+    "big": "Regime Braces | For Intervention",
+    "sub": "Widespread blackouts and shortages",
+    "subAt": "shortages",
+    "photo": "clip-2.mp4",
+    "see": "Havana Cuba",
+    "credit": "FILE FOOTAGE: U.S. Department of State, 2015, Public domain (US government, DVIDS)",
+    "photo2": "img-4.jpg",
+    "credit2": "File photo: Fraganda, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "03-number",
+   "text": "The United Nations projected a more than 11% contraction of Cuba's economy in 2026.",
+   "src": "Yahoo",
+   "vis": {
+    "type": "number",
+    "title": "UN Economic Projection",
+    "items": [
+     {
+      "value": "11%",
+      "label": "economy contraction",
+      "at": "11%"
+     }
+    ],
+    "bg": "clip-2.mp4",
+    "credit": "FILE FOOTAGE: U.S. Department of State, 2015, Public domain (US government, DVIDS)"
+   }
+  },
+  {
+   "id": "04-quote",
+   "text": "Ernesto Soberón Guzmán said Cuba is ready to defend its sovereignty if someone decides to invade.",
+   "src": "TIME",
+   "vis": {
+    "type": "quote",
+    "quote": "We are ready to defend our sovereignty",
+    "who": "Ernesto Soberón Guzmán, Ambassador",
+    "at": "sovereignty"
+   }
+  },
+  {
+   "id": "05-headline",
+   "text": "U.S. President Donald Trump weighed potential military action against Cuba while the U.S. military engaged in a buildup.",
+   "src": "TIME",
+   "vis": {
+    "type": "headline",
+    "kicker": "LAWMAKERS WARN",
+    "big": "Warning Trump | On Military Move",
+    "sub": "Decision expected in coming weeks",
+    "subAt": "weeks",
+    "photo": "clip-0.mp4",
+    "see": "US Capitol building",
+    "credit": "FILE FOOTAGE: Naval Station Guantanamo Bay, Cuba, 2025, Public domain (US government, DVIDS)"
+   }
+  },
+  {
+   "id": "06-outro",
+   "vis": {
+    "type": "outro",
+    "q": "How can diplomacy resolve this standoff?",
+    "cta": "Follow for news every hour"
+   },
+   "text": "How can diplomacy resolve this standoff? Tell us in the comments. Follow for news every hour.",
+   "src": ""
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Ivan Curra, CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:GUANTANAMO_BAY,_US_NAVAL_BASE._-_panoramio.jpg",
+   "title": "GUANTANAMO BAY, US NAVAL BASE. - panoramio.jpg",
+   "q": "Guantanamo Bay naval base"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: Jorge Royan, CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Havana_-_Cuba_-_Man_giving_a_V_sign_-_1326.jpg",
+   "title": "Havana - Cuba - Man giving a V sign - 1326.jpg",
+   "q": "Havana Cuba"
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: Noclip, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Capitol_Building_Full_View.jpg",
+   "title": "Capitol Building Full View.jpg",
+   "q": "US Capitol building"
+  },
+  {
+   "file": "img-3.jpg",
+   "credit": "File photo: Unknown authorUnknown author, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Guantanamo_Bay_Naval_Base,_Cuba,_1916_%E2%80%A7_1.jpg",
+   "title": "Guantanamo Bay Naval Base, Cuba, 1916 ‧ 1.jpg",
+   "q": "Guantanamo Bay naval base"
+  },
+  {
+   "file": "img-4.jpg",
+   "credit": "File photo: Fraganda, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:National-Capitol-and-classic-cars-in-Havana-Cuba-225-031-061A.jpg",
+   "title": "National-Capitol-and-classic-cars-in-Havana-Cuba-225-031-061A.jpg",
+   "q": "Havana Cuba"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: Naval Station Guantanamo Bay, Cuba, 2025, Public domain (US government, DVIDS)",
+   "old": true,
+   "rel": true,
+   "page": "https://www.dvidshub.net/video/973600/us-marines-honor-fallen-service-member",
+   "title": "U.S. Marines honor fallen service member",
+   "q": "Guantanamo Bay naval base",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: GOES imagery: CSU/CIRA &amp; NOAA, Take, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Tropical_Storm_Ian_Bubbling_in_the_Caribbean_Sea_(CIRA_2022-09-24_-_nolabels).webm",
+   "title": "Tropical Storm Ian Bubbling in the Caribbean Sea (CIRA 2022-09-24 - nolabels).webm",
+   "q": "Caribbean Sea",
+   "seg": 0
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "FILE FOOTAGE: U.S. Department of State, 2015, Public domain (US government, DVIDS)",
+   "old": true,
+   "rel": true,
+   "page": "https://www.dvidshub.net/video/419577/secretary-kerry-meets-cuban-minister-foreign-affairs",
+   "title": "Secretary Kerry Meets Cuban Minister of Foreign Affairs",
+   "q": "Havana Cuba",
+   "seg": 0
+  }
+ ],
+ "ms_voice": "en-US-Brian:DragonHDLatestNeural",
+ "ms_fallback": "en-US-BrianNeural",
+ "ms_rate": "+0%",
+ "ms_pitch": "+0Hz",
+ "ms_volume": "+0%",
+ "ms_punch": "soft"
+}
