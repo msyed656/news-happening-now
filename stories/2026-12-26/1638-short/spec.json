@@ -1,0 +1,299 @@
+{
+ "id": "1638-short",
+ "flavor": "news",
+ "format": "short",
+ "style": "journalism",
+ "tone": "conflict",
+ "comp": "atlas",
+ "design": "atlas",
+ "voice": "ms:en-US-SerenaMultilingualNeural",
+ "date": "Dec 26, 2026",
+ "region": "Cuba",
+ "title": "US Warship Spotted Off Cuba Coast On Christmas Eve After Threats #shorts",
+ "story": "US warship seen near Cuba after Trump’s latest threat: What we know so far",
+ "sources": [
+  "Outlook India: https://www.outlookindia.com/international/is-cuba-next-after-venezuela-us-warship-trump-threats",
+  "Yahoo: https://www.yahoo.com/news/us/articles/us-warship-spotted-near-cuba-023454819.html",
+  "ynetnews: https://www.ynetnews.com/article/rjqdswtw7e",
+  "UNILAD: https://www.unilad.com/news/world-news/us-warship-spotted-off-coast-of-cuba-589119-20261226"
+ ],
+ "image_queries": [
+  "USS Hershel Woody Williams",
+  "Guantanamo Bay"
+ ],
+ "footage_queries": [
+  "USS Hershel Woody Williams",
+  "Cuba coast",
+  "Guantanamo Bay",
+  "US Navy ship",
+  "Caribbean Sea",
+  "MS Volendam",
+  "Havana Cuba",
+  "Florida coast",
+  "Playa Covarrubias",
+  "US Southern Command"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "The U.S. Navy warship USS Hershel \"Woody\" Williams was spotted off the coast of Cuba on December 24, 2026.",
+   "src": "Outlook India, Yahoo, 6abc Action News, ynetnews, UNILAD",
+   "vis": {
+    "type": "headline",
+    "kicker": "NAVY SIGHTING",
+    "big": "US Warship | Near Cuba",
+    "sub": "Spotted on December 24",
+    "subAt": "December",
+    "photo": "clip-3.mp4",
+    "see": "USS Hershel Woody Williams",
+    "credit": "Footage: Señal en vivo Sur, 2026, Public domain",
+    "photo2": "img-1.jpg",
+    "credit2": "File photo: SGT. Megan Roses, Public domain"
+   }
+  },
+  {
+   "id": "01-photo",
+   "text": "Passengers on a cruise ship filmed the USS Hershel Woody Williams near Playa Covarrubias.",
+   "src": "Outlook India, ynetnews",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-4.mp4",
+    "see": "MS Volendam",
+    "caption": "Cruise passengers spot warship",
+    "at": "Williams",
+    "credit": "Footage: Señal en vivo Sur, 2026, Public domain",
+    "photo2": "img-2.jpg",
+    "credit2": "File photo: Unknown author, Public domain"
+   }
+  },
+  {
+   "id": "02-headline",
+   "text": "The sighting coincided with U.S. Southern Command training exercises in the Caribbean.",
+   "src": "Outlook India, UNILAD",
+   "vis": {
+    "type": "headline",
+    "kicker": "SOUTHCOM",
+    "big": "Training Drills | In Caribbean",
+    "sub": "Near Guantanamo Bay",
+    "subAt": "Guantanamo",
+    "photo": "clip-1.mp4",
+    "see": "Guantanamo Bay",
+    "credit": "FILE FOOTAGE: U.S. Navy video by Emily McCamy, Take, Public domain"
+   }
+  },
+  {
+   "id": "03-headline",
+   "text": "Pentagon officials reviewed options for potential military action against Cuba.",
+   "src": "Outlook India, ynetnews",
+   "vis": {
+    "type": "headline",
+    "kicker": "PENTAGON",
+    "big": "Reviewing Options | For Action",
+    "sub": "Possible drone strikes",
+    "subAt": "Action",
+    "photo": "clip-0.mp4",
+    "see": "Pentagon",
+    "credit": "FILE FOOTAGE: Commander, U.S. 2nd Fleet, 2025, Public domain (US government, DVIDS)"
+   },
+   "say": "Pentagahn officials reviewed options for potential military action against Cuba."
+  },
+  {
+   "text": "According to ynetnews, the island nation is situated 140 kilometers from Florida while its domestic oil production covers only 40% of needs.",
+   "src": "ynetnews",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-2.mp4",
+    "caption": "Proximity and Oil",
+    "see": "map of Cuba",
+    "credit": "Footage: Señal en vivo Sur, 2026, Public domain"
+   },
+   "id": "04-photo"
+  },
+  {
+   "id": "05-outro",
+   "text": "What does this deployment mean for future U.S. and Cuba relations? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "What does this deployment mean for future relations?",
+    "cta": "Follow for news every hour",
+    "bg": "clip-0.mp4",
+    "credit": "FILE FOOTAGE: Commander, U.S. 2nd Fleet, 2025, Public domain (US government, DVIDS)"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: NewsInstar, CC BY 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Pentagon_190327.png",
+   "title": "Pentagon 190327.png",
+   "q": "Pentagon"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: SGT. Megan Roses, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Uss_hershel_woody_williams_operates_with_the_Kedougou_(1).jpg",
+   "title": "Uss hershel woody williams operates with the Kedougou (1).jpg",
+   "q": "USS Hershel Woody Williams"
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: Unknown author, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Guantanamo_Bay_-_Boqueron%27s_Wharf.jpg",
+   "title": "Guantanamo Bay - Boqueron's Wharf.jpg",
+   "q": "Guantanamo Bay"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: Commander, U.S. 2nd Fleet, 2025, Public domain (US government, DVIDS)",
+   "old": true,
+   "rel": true,
+   "page": "https://www.dvidshub.net/video/958318/uss-hershel-woody-williams-esb-4-returns-naval-station-norfolk",
+   "title": "USS Hershel \"Woody\" Williams (ESB 4) Returns to Naval Station Norfolk",
+   "q": "USS Hershel Woody Williams",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: U.S. Navy video by Emily McCamy, Take, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Under_Pressure-_Corpsmen_Test_Combat_Medical_Skills_During_TCCC_Training_in_Guantanamo_Bay_(1025493).webm",
+   "title": "Under Pressure- Corpsmen Test Combat Medical Skills During TCCC Training in Guantanamo Bay (1025493).webm",
+   "q": "Guantanamo Bay",
+   "seg": 0
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "Footage: Señal en vivo Sur, 2026, Public domain",
+   "old": false,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Pdte._D%C3%ADaz-Canel_denuncia_violaci%C3%B3n_al_espacio_a%C3%A9reo_de_Cuba.webm",
+   "title": "Pdte. Díaz-Canel denuncia violación al espacio aéreo de Cuba.webm",
+   "q": "map of Cuba",
+   "seg": 0
+  },
+  {
+   "file": "clip-3.mp4",
+   "credit": "Footage: Señal en vivo Sur, 2026, Public domain",
+   "old": false,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Pdte._D%C3%ADaz-Canel_denuncia_violaci%C3%B3n_al_espacio_a%C3%A9reo_de_Cuba.webm",
+   "title": "Pdte. Díaz-Canel denuncia violación al espacio aéreo de Cuba.webm",
+   "q": "map of Cuba",
+   "seg": 1
+  },
+  {
+   "file": "clip-4.mp4",
+   "credit": "Footage: Señal en vivo Sur, 2026, Public domain",
+   "old": false,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Pdte._D%C3%ADaz-Canel_denuncia_violaci%C3%B3n_al_espacio_a%C3%A9reo_de_Cuba.webm",
+   "title": "Pdte. Díaz-Canel denuncia violación al espacio aéreo de Cuba.webm",
+   "q": "map of Cuba",
+   "seg": 2
+  },
+  {
+   "file": "clip-5.mp4",
+   "credit": "FILE FOOTAGE: U.S. Navy NMRTC by Emily McCamy, Take, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Guantanamo_Bay_Honors_118_Years_of_Navy_Nurse_Corps_(1006686).webm",
+   "title": "Guantanamo Bay Honors 118 Years of Navy Nurse Corps (1006686).webm",
+   "q": "Guantanamo Bay",
+   "seg": 0
+  },
+  {
+   "file": "clip-6.mp4",
+   "credit": "FILE FOOTAGE: U. S. Navy Released/Video created by Marco Hinahon, Eric Osb, 2021, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:US_Navy_Self_Defense_Test_Ship_(SDTS)_-_Virtual_Tour.webm",
+   "title": "US Navy Self Defense Test Ship (SDTS) - Virtual Tour.webm",
+   "q": "US Navy ship",
+   "seg": 0
+  },
+  {
+   "file": "clip-7.mp4",
+   "credit": "FILE FOOTAGE: U. S. Navy Released/Video created by Marco Hinahon, Eric Osb, 2021, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:US_Navy_Self_Defense_Test_Ship_(SDTS)_-_Virtual_Tour.webm",
+   "title": "US Navy Self Defense Test Ship (SDTS) - Virtual Tour.webm",
+   "q": "US Navy ship",
+   "seg": 1
+  },
+  {
+   "file": "clip-8.mp4",
+   "credit": "FILE FOOTAGE: U. S. Navy Released/Video created by Marco Hinahon, Eric Osb, 2021, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:US_Navy_Self_Defense_Test_Ship_(SDTS)_-_Virtual_Tour.webm",
+   "title": "US Navy Self Defense Test Ship (SDTS) - Virtual Tour.webm",
+   "q": "US Navy ship",
+   "seg": 2
+  },
+  {
+   "file": "clip-9.mp4",
+   "credit": "FILE FOOTAGE: GOES imagery: CSU/CIRA &amp; NOAA, Take, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Tropical_Storm_Ian_Bubbling_in_the_Caribbean_Sea_(CIRA_2022-09-24_-_nolabels).webm",
+   "title": "Tropical Storm Ian Bubbling in the Caribbean Sea (CIRA 2022-09-24 - nolabels).webm",
+   "q": "Caribbean Sea",
+   "seg": 0
+  },
+  {
+   "file": "clip-10.mp4",
+   "credit": "FILE FOOTAGE: Polygoon Hollands Nieuws (producent) / Nederlands Instituut , 2 De, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:NIEUWS_UIT_INDONESIE_-_AANKOMST_VAN_HET_SS_VOLENDAM_-_PARADE_VAN_DE_7_DECEMBER_DIVISIE_-_DODENHERDENKING_OP_EREVELD_TJILILITAN-PGM4011909.webm",
+   "title": "NIEUWS UIT INDONESIE - AANKOMST VAN HET SS VOLENDAM - PARADE VAN DE 7 DECEMBER DIVISIE - DODENHERDENKING OP EREVELD TJILILITAN-PGM4011909.webm",
+   "q": "MS Volendam",
+   "seg": 0
+  },
+  {
+   "file": "clip-11.mp4",
+   "credit": "FILE FOOTAGE: Polygoon Hollands Nieuws (producent) / Nederlands Instituut , 2 De, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:NIEUWS_UIT_INDONESIE_-_AANKOMST_VAN_HET_SS_VOLENDAM_-_PARADE_VAN_DE_7_DECEMBER_DIVISIE_-_DODENHERDENKING_OP_EREVELD_TJILILITAN-PGM4011909.webm",
+   "title": "NIEUWS UIT INDONESIE - AANKOMST VAN HET SS VOLENDAM - PARADE VAN DE 7 DECEMBER DIVISIE - DODENHERDENKING OP EREVELD TJILILITAN-PGM4011909.webm",
+   "q": "MS Volendam",
+   "seg": 1
+  },
+  {
+   "file": "clip-12.mp4",
+   "credit": "FILE FOOTAGE: Polygoon Hollands Nieuws (producent) / Nederlands Instituut , 2 De, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:NIEUWS_UIT_INDONESIE_-_AANKOMST_VAN_HET_SS_VOLENDAM_-_PARADE_VAN_DE_7_DECEMBER_DIVISIE_-_DODENHERDENKING_OP_EREVELD_TJILILITAN-PGM4011909.webm",
+   "title": "NIEUWS UIT INDONESIE - AANKOMST VAN HET SS VOLENDAM - PARADE VAN DE 7 DECEMBER DIVISIE - DODENHERDENKING OP EREVELD TJILILITAN-PGM4011909.webm",
+   "q": "MS Volendam",
+   "seg": 2
+  },
+  {
+   "file": "clip-13.mp4",
+   "credit": "FILE FOOTAGE: U.S. Navy photo by Emily McCamy, Take, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:USNMRTC_Guantanamo_Bay_Builds_Lifesaving_Readiness_for_Security_Forces_(1026031).webm",
+   "title": "USNMRTC Guantanamo Bay Builds Lifesaving Readiness for Security Forces (1026031).webm",
+   "q": "Guantanamo Bay",
+   "seg": 0
+  }
+ ],
+ "ipa": {
+  "Pentagahn": "ˈpɛntəˌɡɑn"
+ },
+ "ms_voice": "en-US-Serena:DragonHDLatestNeural",
+ "ms_fallback": "en-US-SerenaMultilingualNeural",
+ "ms_rate": "+0%",
+ "ms_pitch": "+0Hz",
+ "ms_volume": "+0%",
+ "ms_punch": "soft"
+}
