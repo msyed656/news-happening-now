@@ -1,0 +1,271 @@
+{
+ "id": "0739-short",
+ "flavor": "news",
+ "format": "short",
+ "style": "journalism",
+ "tone": "tragedy",
+ "comp": "atlas",
+ "design": "atlas",
+ "voice": "ms:en-US-SerenaMultilingualNeural",
+ "date": "Dec 26, 2026",
+ "region": "Bangladesh",
+ "title": "Ousted Leader Sheikh Hasina Plans Return To Bangladesh #shorts",
+ "story": "Bangladesh’s ousted leader Hasina to return home Monday as tensions rise in the country",
+ "sources": [
+  "ABC News: https://abcnews.com/International/wireStory/bangladeshs-ousted-leader-hasina-plans-end-exile-india-139161482",
+  "BBC: https://www.bbc.co.uk/news/articles/cqj33m7vg8exo?at_medium=RSS&at_campaign=rss",
+  "DW: https://www.dw.com/en/sheikh-hasina-plans-to-return-to-bangladesh-on-december-28/a-80297105?maca=en-rss-en-all-1573-rdf",
+  "France 24: https://www.france24.com/en/ex-pm-hasina-plans-to-enter-bangladesh",
+  "The Hindu BusinessLine: https://www.thehindubusinessline.com/news/bangladesh-tightens-security-ahead-of-ousted-pm-hasinas-new-return-date/article71858401.ece"
+ ],
+ "image_queries": [
+  "Sheikh Hasina",
+  "Dhaka Bangladesh"
+ ],
+ "footage_queries": [
+  "Bangladesh border",
+  "Dhaka street",
+  "India Bangladesh border",
+  "Sheikh Hasina",
+  "Bangladesh police",
+  "Border Guard Bangladesh",
+  "Dhaka protest",
+  "Benapole land port",
+  "Bangladesh flag",
+  "West Bengal border"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "Ousted Prime Minister Sheikh Hasina plans to end over two years of exile in India.",
+   "src": "ABC News",
+   "vis": {
+    "type": "headline",
+    "kicker": "RETURN PLANNED",
+    "big": "Hasina Plans Return | To Bangladesh",
+    "sub": "Ending over two years of exile",
+    "subAt": "two",
+    "photo": "img-2.jpg",
+    "see": "Sheikh Hasina",
+    "credit": "File photo: DelwarHossain, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "01-headline",
+   "text": "Her banned Awami League party announced she will arrive via a land border on December 28, 2026.",
+   "src": "The Hindu BusinessLine",
+   "vis": {
+    "type": "headline",
+    "kicker": "DATE ANNOUNCED",
+    "big": "Returning December 28 | Via Land Port",
+    "sub": "Awami League party announcement",
+    "subAt": "December",
+    "photo": "clip-4.mp4",
+    "see": "Benapole",
+    "credit": "FILE FOOTAGE: Oregon National Guard Public Affairs Office, 2016, Public domain (US government, DVIDS)"
+   }
+  },
+  {
+   "id": "02-number",
+   "text": "ABC News reports that 26 people have died in political clashes since the return announcement.",
+   "src": "ABC News",
+   "vis": {
+    "type": "number",
+    "title": "Casualties in Clashes",
+    "items": [
+     {
+      "value": "26",
+      "label": "people killed",
+      "at": "26"
+     }
+    ],
+    "bg": "clip-0.mp4",
+    "credit": "FILE FOOTAGE: U.S. Pacific Command, 2018, Public domain (US government, DVIDS)"
+   }
+  },
+  {
+   "id": "03-quote",
+   "text": "Home Minister Salahuddin Ahmed described the party as ousted mafia forces and said they will not be allowed to re-enter politics.",
+   "src": "The Hindu BusinessLine",
+   "vis": {
+    "type": "quote",
+    "quote": "Those driven from power following mass killings will not be allowed by the public to re-enter politics",
+    "who": "Salahuddin Ahmed, Home Minister",
+    "bg": "clip-4.mp4",
+    "credit": "FILE FOOTAGE: Oregon National Guard Public Affairs Office, 2016, Public domain (US government, DVIDS)"
+   },
+   "say": "Home Minister Salahuddin Ah-med described the party as ousted mafia forces and said they will not be allowed to re-enter politics."
+  },
+  {
+   "id": "04-photo",
+   "text": "Officials at the Bangladesh High Commission in New Delhi dismissed the return plans as misleading propaganda.",
+   "src": "The Hindu BusinessLine",
+   "vis": {
+    "type": "photo",
+    "photo": "img-1.jpg",
+    "caption": "New Delhi diplomatic mission",
+    "at": "Delhi",
+    "see": "Bangladesh High Commission New Delhi",
+    "credit": "File photo: Aashaa, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "05-headline",
+   "text": "Authorities have warned she faces immediate arrest under an extradition treaty request upon arrival.",
+   "src": "ABC News",
+   "vis": {
+    "type": "headline",
+    "kicker": "ARREST WARNING",
+    "big": "Extradition Request | Pending Arrest",
+    "sub": "Authorities warn of crackdown",
+    "subAt": "arrest",
+    "photo": "clip-0.mp4",
+    "see": "Bangladesh Police",
+    "credit": "FILE FOOTAGE: U.S. Pacific Command, 2018, Public domain (US government, DVIDS)"
+   }
+  },
+  {
+   "id": "06-outro",
+   "text": "How will border security handle this return? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How will border security handle this return?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: ROCKY, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Benapole_-_%E0%A6%AC%E0%A7%87%E0%A6%A8%E0%A6%BE%E0%A6%AA%E0%A7%8B%E0%A6%B2_-_Paddy_-_DSC00601.jpg",
+   "title": "Benapole - বেনাপোল - Paddy - DSC00601.jpg",
+   "q": "Benapole"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: Aashaa, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Bangladesh_High_Commission_in_New_Delhi_close.jpg",
+   "title": "Bangladesh High Commission in New Delhi close.jpg",
+   "q": "Bangladesh High Commission New Delhi"
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: DelwarHossain, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Sheikh_Hasina_in_2023.jpg",
+   "title": "Sheikh Hasina in 2023.jpg",
+   "q": "Sheikh Hasina"
+  },
+  {
+   "file": "img-3.jpg",
+   "credit": "File photo: Jubair Bin Iqbal, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Victory_Day_Parade,_Dhaka,_Bangladesh_2011.jpg",
+   "title": "Victory Day Parade, Dhaka, Bangladesh 2011.jpg",
+   "q": "Dhaka Bangladesh"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: U.S. Pacific Command, 2018, Public domain (US government, DVIDS)",
+   "old": true,
+   "rel": true,
+   "page": "https://www.dvidshub.net/video/587197/patrol-training-during-exercise-shanti-doot",
+   "title": "Patrol Training During Exercise Shanti Doot",
+   "q": "Bangladesh Police",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: SAKIB HOWLADER, CC BY-SA 4.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:University_students_and_the_public_react_at_TSC_to_the_trial_of_Sheikh_Hasina..webm",
+   "title": "University students and the public react at TSC to the trial of Sheikh Hasina..webm",
+   "q": "Sheikh Hasina",
+   "seg": 0
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "FILE FOOTAGE: SAKIB HOWLADER, CC BY-SA 4.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:University_students_and_the_public_react_at_TSC_to_the_trial_of_Sheikh_Hasina..webm",
+   "title": "University students and the public react at TSC to the trial of Sheikh Hasina..webm",
+   "q": "Sheikh Hasina",
+   "seg": 1
+  },
+  {
+   "file": "clip-3.mp4",
+   "credit": "FILE FOOTAGE: SAKIB HOWLADER, CC BY-SA 4.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:University_students_and_the_public_react_at_TSC_to_the_trial_of_Sheikh_Hasina..webm",
+   "title": "University students and the public react at TSC to the trial of Sheikh Hasina..webm",
+   "q": "Sheikh Hasina",
+   "seg": 2
+  },
+  {
+   "file": "clip-4.mp4",
+   "credit": "FILE FOOTAGE: Oregon National Guard Public Affairs Office, 2016, Public domain (US government, DVIDS)",
+   "old": true,
+   "rel": true,
+   "page": "https://www.dvidshub.net/video/483434/border-guard-bangladesh-trains-with-oregon-national-guard",
+   "title": "Border Guard Bangladesh trains with Oregon National Guard",
+   "q": "Border Guard Bangladesh",
+   "seg": 0
+  },
+  {
+   "file": "clip-5.mp4",
+   "credit": "FILE FOOTAGE: Ayra001, 2024, CC BY-SA 4.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:BD_Police_arresting_protestors_in_ECB,_Dhaka_Cant._01.webm",
+   "title": "BD Police arresting protestors in ECB, Dhaka Cant. 01.webm",
+   "q": "Dhaka protest",
+   "seg": 0
+  },
+  {
+   "file": "clip-6.mp4",
+   "credit": "FILE FOOTAGE: Owais Al Qarni, 2024, CC BY-SA 4.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Immediate_Celebrations_at_Chittagong%E2%80%99s_Muradpur_Following_Sheikh_Hasina%27s_Fall.webm",
+   "title": "Immediate Celebrations at Chittagong’s Muradpur Following Sheikh Hasina's Fall.webm",
+   "q": "Sheikh Hasina",
+   "seg": 0
+  },
+  {
+   "file": "clip-7.mp4",
+   "credit": "FILE FOOTAGE: Owais Al Qarni, 2024, CC BY-SA 4.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Immediate_Celebrations_at_Chittagong%E2%80%99s_Muradpur_Following_Sheikh_Hasina%27s_Fall.webm",
+   "title": "Immediate Celebrations at Chittagong’s Muradpur Following Sheikh Hasina's Fall.webm",
+   "q": "Sheikh Hasina",
+   "seg": 1
+  },
+  {
+   "file": "clip-8.mp4",
+   "credit": "FILE FOOTAGE: Owais Al Qarni, 2024, CC BY-SA 4.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Immediate_Celebrations_at_Chittagong%E2%80%99s_Muradpur_Following_Sheikh_Hasina%27s_Fall.webm",
+   "title": "Immediate Celebrations at Chittagong’s Muradpur Following Sheikh Hasina's Fall.webm",
+   "q": "Sheikh Hasina",
+   "seg": 2
+  }
+ ],
+ "ipa": {
+  "Hasina": "həˈsiːnə",
+  "Salahuddin": "ˌsɑːləhʊˈdiːn",
+  "Ah-med": "ˈɑːmɛd"
+ },
+ "ms_voice": "en-US-Serena:DragonHDLatestNeural",
+ "ms_fallback": "en-US-SerenaMultilingualNeural",
+ "ms_rate": "+0%",
+ "ms_pitch": "+0Hz",
+ "ms_volume": "+0%",
+ "ms_punch": "soft"
+}
