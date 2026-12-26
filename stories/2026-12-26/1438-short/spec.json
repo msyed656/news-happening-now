@@ -1,0 +1,192 @@
+{
+ "id": "1438-short",
+ "flavor": "care",
+ "format": "short",
+ "style": "journalism",
+ "tone": "tragedy",
+ "comp": "explainer",
+ "design": "pulse",
+ "voice": "ms:en-US-SerenaMultilingualNeural",
+ "date": "Dec 26, 2026",
+ "region": "Democratic Republic of Congo",
+ "title": "Congo Ebola Outbreak Death Toll Surpasses 7,000 In DRC #shorts",
+ "story": "Congo says Ebola outbreak death toll tops 7,000",
+ "sources": [
+  "DW: https://www.dw.com/en/dr-congo-ebola-outbreak-death-toll-tops-7-000/a-80297642?maca=en-rss-en-all-1573-rdf",
+  "France 24: https://www.france24.com/en/africa/20261226-ebola-death-toll-tops-7-000-in-record-outbreak-government-data-shows",
+  "ABC News: https://abcnews.com/International/wireStory/death-toll-congos-ebola-outbreak-surpasses-7000-people-139184347",
+  "The Straits Times: https://www.straitstimes.com/world/congo-says-ebola-outbreak-death-toll-tops-7000",
+  "The News International: https://www.thenews.com.pk/latest/1429203-ebola-outbreak-death-toll-tops-7000officials-say"
+ ],
+ "image_queries": [
+  "Democratic Republic of Congo health workers",
+  "Ebola treatment center"
+ ],
+ "footage_queries": [
+  "Democratic Republic of Congo health workers",
+  "North Kivu Ebola center",
+  "Beni Congo medical staff",
+  "World Health Organization briefing",
+  "Ebola vaccine trials",
+  "Goma health facility",
+  "Kinshasa government building",
+  "Uganda Ebola border",
+  "South Kivu medical team",
+  "Kisangani hospital"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "Government data shows the Ebola death toll in the Democratic Republic of Congo has surpassed 7,000.",
+   "src": "DW",
+   "vis": {
+    "type": "headline",
+    "kicker": "EBOLA TOLL",
+    "big": "DEATH TOLL TOPS\n7,000 IN CONGO",
+    "sub": "Government data published",
+    "subAt": "Government",
+    "photo": "img-0.jpg",
+    "see": "Democratic Republic of Congo health workers",
+    "credit": "File photo: CDC Global, CC BY 2.0"
+   }
+  },
+  {
+   "id": "01-number",
+   "text": "Nearly 14,000 confirmed cases are reported across eight provinces as the disease outpaces containment efforts.",
+   "src": "France 24",
+   "vis": {
+    "type": "number",
+    "title": "Confirmed Cases",
+    "items": [
+     {
+      "value": "13,946",
+      "label": "confirmed cases",
+      "at": "14,000"
+     },
+     {
+      "value": "8",
+      "label": "provinces affected",
+      "at": "eight"
+     }
+    ],
+    "bg": "clip-0.mp4",
+    "credit": "FILE FOOTAGE: Staff Sgt. Chad Usher, 11.3, Public domain"
+   }
+  },
+  {
+   "id": "02-quote",
+   "text": "Regional public health experts say a higher ratio points to shortcomings in surveillance, case detection and access to care.",
+   "src": "ABC News",
+   "vis": {
+    "type": "quote",
+    "quote": "A higher ratio points to shortcomings in surveillance, case detection and access to care",
+    "who": "Regional public health experts",
+    "at": "experts",
+    "bg": "clip-2.mp4",
+    "credit": "FILE FOOTAGE: Staff Sgt. Chad Usher, 11.3, Public domain"
+   }
+  },
+  {
+   "id": "03-photo",
+   "text": "World Health Organization head Tedros Adhanom Ghebreyesus called for a ceasefire to allow health workers to operate safely.",
+   "src": "ABC News",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-0.mp4",
+    "see": "Tedros Adhanom Ghebreyesus",
+    "caption": "WHO calls for ceasefire",
+    "at": "Tedros",
+    "credit": "FILE FOOTAGE: Staff Sgt. Chad Usher, 11.3, Public domain"
+   }
+  },
+  {
+   "id": "04-headline",
+   "text": "Over 130 attacks on health facilities have been reported since May, hampering containment efforts in eastern Congo.",
+   "src": "The Straits Times",
+   "vis": {
+    "type": "headline",
+    "kicker": "FACILITIES ATTACKED",
+    "big": "OVER 130 ATTACKS\nON CLINICS",
+    "sub": "Reported since May",
+    "subAt": "reported",
+    "photo": "clip-1.mp4",
+    "see": "Ebola treatment center",
+    "credit": "FILE FOOTAGE: Staff Sgt. Chad Usher, 11.3, Public domain"
+   }
+  },
+  {
+   "id": "05-headline",
+   "text": "Trials are underway for treatments and vaccines for this rare virus strain.",
+   "src": "The News International",
+   "vis": {
+    "type": "headline",
+    "kicker": "TREATMENT",
+    "big": "TRIALS UNDERWAY\nFOR VACCINES",
+    "sub": "For specific strain",
+    "subAt": "trials",
+    "photo": "clip-2.mp4",
+    "see": "Ebola vaccine trials",
+    "credit": "FILE FOOTAGE: Staff Sgt. Chad Usher, 11.3, Public domain"
+   }
+  },
+  {
+   "id": "06-outro",
+   "text": "How do we protect health workers in conflict zones? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How do we protect health workers in conflict zones?",
+    "cta": "Follow for news every hour",
+    "bg": "clip-1.mp4",
+    "credit": "FILE FOOTAGE: Staff Sgt. Chad Usher, 11.3, Public domain"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: CDC Global, CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Democratic_Republic_of_Congo_Training_Healthcare_Workers_(36813869690).jpg",
+   "title": "Democratic Republic of Congo Training Healthcare Workers (36813869690).jpg",
+   "q": "Democratic Republic of Congo health workers"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: Staff Sgt. Chad Usher, 11.3, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Ebola_Vaccine_Clinical_Trials_141103-F-TL233-003.webm",
+   "title": "Ebola Vaccine Clinical Trials 141103-F-TL233-003.webm",
+   "q": "Ebola vaccine trials",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: Staff Sgt. Chad Usher, 11.3, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Ebola_Vaccine_Clinical_Trials_141103-F-TL233-003.webm",
+   "title": "Ebola Vaccine Clinical Trials 141103-F-TL233-003.webm",
+   "q": "Ebola vaccine trials",
+   "seg": 1
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "FILE FOOTAGE: Staff Sgt. Chad Usher, 11.3, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Ebola_Vaccine_Clinical_Trials_141103-F-TL233-003.webm",
+   "title": "Ebola Vaccine Clinical Trials 141103-F-TL233-003.webm",
+   "q": "Ebola vaccine trials",
+   "seg": 2
+  }
+ ],
+ "ms_voice": "en-US-Serena:DragonHDLatestNeural",
+ "ms_fallback": "en-US-SerenaMultilingualNeural",
+ "ms_rate": "+0%",
+ "ms_pitch": "+0Hz",
+ "ms_volume": "+0%",
+ "ms_punch": "soft"
+}
