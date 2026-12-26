@@ -1,0 +1,181 @@
+{
+ "id": "0709-short",
+ "flavor": "care",
+ "format": "short",
+ "style": "editorial",
+ "tone": "conflict",
+ "comp": "studio",
+ "voice": "ms:en-US-BrianNeural",
+ "date": "Dec 26, 2026",
+ "region": "Cuba",
+ "title": "US Warship Spotted Off Cuba Coast #shorts",
+ "story": "US warship spotted off Cuba as fears of military strike mount",
+ "sources": [
+  "TRT World: https://www.trtworld.com/article/19bcfc633f86",
+  "The Hill: https://thehill.com/policy/defense/6302499-us-navy-warship-spotted-cuba/",
+  "The Mirror: https://www.mirror.co.uk/news/world-news/warship-cuba-invasion-fears-soar-38013510",
+  "Mathrubhumi English: https://english.mathrubhumi.com/news/world/delhi-weather-minimum-temperature-rain-yellow-alert-wfar69qs",
+  "ABC News: https://abcnews.com/International/wireStory/trinidad-tobago-pulls-diplomats-cuba-amid-fears-us-139181507"
+ ],
+ "image_queries": [
+  "Hershel Woody Williams ship",
+  "Havana coast"
+ ],
+ "footage_queries": [
+  "US Navy warship",
+  "Guantanamo Bay naval base",
+  "Playa Covarrubias",
+  "Havana Cuba",
+  "Caribbean Sea",
+  "US military drills",
+  "Cuban flag",
+  "White House Washington",
+  "Pentagon building",
+  "Trinidad and Tobago flag"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "A US Navy warship was spotted just 12 kilometers off the northern coast of Cuba.",
+   "src": "TRT World",
+   "vis": {
+    "type": "headline",
+    "kicker": "WARSHIP SIGHTING",
+    "big": "US Warship | Off Cuba",
+    "sub": "Spotted 12 kilometers from coast",
+    "subAt": "kilometers",
+    "photo": "img-0.jpg",
+    "see": "Hershel Woody Williams ship",
+    "credit": "File photo: US Embassy South Africa, CC BY 2.0"
+   },
+   "say": "A US Navy warship was spotted just 12 KILL-uh-mee-terz off the northern coast of Cuba."
+  },
+  {
+   "id": "01-photo",
+   "text": "The sighting comes as Trinidad and Tobago withdrew its diplomats from Havana.",
+   "src": "Mathrubhumi English",
+   "vis": {
+    "type": "photo",
+    "photo": "img-1.jpg",
+    "caption": "Diplomats withdrawn from Havana",
+    "see": "Trinidad and Tobago flag",
+    "at": "withdrew",
+    "credit": "File photo: 744cody, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "02-quote",
+   "text": "President Donald Trump said the United States does not want any military threat from Cuba.",
+   "src": "Mathrubhumi English",
+   "vis": {
+    "type": "quote",
+    "quote": "We don’t want them to have military where there’s any threat, even a small threat to the United States.",
+    "who": "Donald Trump, US President",
+    "at": "said"
+   }
+  },
+  {
+   "id": "03-number",
+   "text": "Mathrubhumi English reports nineteen US aerial refueling aircraft moved toward Florida.",
+   "src": "Mathrubhumi English",
+   "vis": {
+    "type": "number",
+    "title": "Aircraft Movement",
+    "items": [
+     {
+      "value": "19",
+      "label": "aerial refueling aircraft",
+      "at": "nineteen"
+     }
+    ]
+   }
+  },
+  {
+   "id": "04-quote",
+   "text": "President Miguel Díaz Canel stated the island will end up being hell on earth for any invader.",
+   "src": "The Mirror",
+   "vis": {
+    "type": "headline",
+    "big": "Miguel Díaz Canel, Cuban President",
+    "sub": "",
+    "photo": "img-2.jpg",
+    "see": "Miguel Díaz Canel",
+    "credit": "File photo: Пресс-служба Президента России, CC BY 4.0"
+   },
+   "say": "President Miguel Díaz kuh-NELL stated the island will end up being hell on earth for any invader."
+  },
+  {
+   "id": "05-photo",
+   "text": "The Pentagon declined to discuss future operations but confirmed it stands ready to execute any mission.",
+   "src": "The Mirror",
+   "vis": {
+    "type": "photo",
+    "photo": "img-3.jpg",
+    "caption": "Pentagon operations",
+    "see": "Pentagon building",
+    "at": "Pentagon",
+    "credit": "File photo: Department of Defense. American Forces Information Service. , Public domain"
+   },
+   "say": "The Pentagahn declined to discuss future operations but confirmed it stands ready to execute any mission."
+  },
+  {
+   "id": "06-outro",
+   "text": "How can diplomatic channels prevent escalation in the Caribbean? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How can diplomatic channels prevent escalation?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: US Embassy South Africa, CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:USS_Hershel_Woody_Williams_Ship_Visit_(51581087710).jpg",
+   "title": "USS Hershel Woody Williams Ship Visit (51581087710).jpg",
+   "q": "Hershel Woody Williams ship"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: 744cody, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Trinidad_and_Tobago_flag_and_Tracy_Davidson-Celestine_portrait.png",
+   "title": "Trinidad and Tobago flag and Tracy Davidson-Celestine portrait.png",
+   "q": "Trinidad and Tobago flag"
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: Пресс-служба Президента России, CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Vladimir_Putin_and_Miguel_D%C3%ADaz-Canel,_2016.jpg",
+   "title": "Vladimir Putin and Miguel Díaz-Canel, 2016.jpg",
+   "q": "Miguel Díaz Canel"
+  },
+  {
+   "file": "img-3.jpg",
+   "credit": "File photo: Department of Defense. American Forces Information Service. , Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Renovation_of_the_Pentagon_building._Welder_at_work_during_the_Pentagon_renovation_-_DPLA_-_4da6a9a42cffc207aec8857d2d62d617.jpeg",
+   "title": "Renovation of the Pentagon building. Welder at work during the Pentagon renovation - DPLA - 4da6a9a42cffc207aec8857d2d62d617.jpeg",
+   "q": "Pentagon building"
+  },
+  {
+   "file": "img-4.jpg",
+   "credit": "File photo: Secretaria de Obras Publicas, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Caleta_de_San_Lazaro._North_coast_of_Havana.jpg",
+   "title": "Caleta de San Lazaro. North coast of Havana.jpg",
+   "q": "Havana coast"
+  }
+ ],
+ "clips": [],
+ "ipa": {
+  "Pentagahn": "ˈpɛntəˌɡɑn",
+  "KILL-uh-mee-terz": "ˈkɪləˌmiːtəɹz",
+  "kuh-NELL": "kəˈnɛl"
+ },
+ "ms_voice": "en-US-Brian:DragonHDLatestNeural",
+ "ms_fallback": "en-US-BrianNeural",
+ "ms_rate": "+0%",
+ "ms_pitch": "+0Hz",
+ "ms_volume": "+0%",
+ "ms_punch": "soft"
+}
