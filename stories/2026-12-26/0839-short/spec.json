@@ -1,0 +1,250 @@
+{
+ "id": "0839-short",
+ "flavor": "care",
+ "format": "short",
+ "style": "editorial",
+ "tone": "tragedy",
+ "comp": "explainer",
+ "design": "casefile",
+ "voice": "ms:en-US-BrianNeural",
+ "date": "Dec 26, 2026",
+ "region": "Japan",
+ "title": "Japan Defense Minister Admits Failures in Army Death Scandal #shorts",
+ "story": "Japan defense minister admits communication failures as army death scandal widens",
+ "sources": [
+  "ABC News: https://abcnews.com/International/wireStory/japan-defense-minister-admits-communication-failures-army-death-139180409",
+  "BBC: https://www.bbc.co.uk/news/articles/cwy88y54lv9jo?at_medium=RSS&at_campaign=rss",
+  "UA.NEWS: https://ua.news/en/dovkolo-svitu/ministr-oboroni-iaponiyi-viznav-pomilki-u-spravi-pro-smert-viiskovogo-abc-news",
+  "Kenya Today: https://kenya-today.com/report-japans-defence-minister-admits-communication-lapses-in-soldiers-death-47856/"
+ ],
+ "image_queries": [
+  "Shinjiro Koizumi",
+  "Tokyo Ministry of Defense"
+ ],
+ "footage_queries": [
+  "Tokyo Ministry of Defense",
+  "Japan Self Defense Forces",
+  "Shinjiro Koizumi press conference",
+  "Matsumoto city Japan",
+  "Tokyo court",
+  "Japan army",
+  "Japan parliament",
+  "Japan defense headquarters",
+  "Tokyo police",
+  "Japan military camp"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "Five people were arrested after a 25-year-old army officer died in Japan.",
+   "src": "BBC",
+   "vis": {
+    "type": "headline",
+    "kicker": "ARMY SCANDAL",
+    "big": "Officer Dies | Five Arrested",
+    "sub": "Japan army death scandal widens",
+    "subAt": "Japan",
+    "photo": "img-0.jpg",
+    "see": "Japan Self Defense Forces",
+    "credit": "File photo: Arlington National Cemetery, Public domain"
+   }
+  },
+  {
+   "id": "01-photo",
+   "text": "ABC News says the victim was beaten with whips and bamboo swords over a four-day period.",
+   "src": "ABC News",
+   "vis": {
+    "type": "photo",
+    "photo": "img-1.jpg",
+    "caption": "unofficial training session",
+    "at": "whips",
+    "see": "Tokyo Ministry of Defense",
+    "credit": "File photo: U.S. Army USACE-JD by Patrick Ciccarone, Public domain"
+   }
+  },
+  {
+   "id": "02-headline",
+   "text": "Defense Minister Shinjiro Koizumi admitted to communication failures within the military.",
+   "src": "UA.NEWS",
+   "vis": {
+    "type": "headline",
+    "kicker": "MINISTER ADMITS FAULT",
+    "big": "Communication | Failures Admitted",
+    "sub": "Koizumi takes responsibility",
+    "subAt": "failures",
+    "photo": "img-5.jpg",
+    "see": "Shinjiro Koizumi",
+    "credit": "File photo: Syced, CC0"
+   },
+   "say": "Defense Minister Shinjiro koh-ee-zoo-mee admitted to communication failures within the military."
+  },
+  {
+   "id": "03-photo",
+   "text": "Kenya Today says Koizumi did not approach other officials or military chiefs about the case until media coverage began.",
+   "src": "Kenya Today",
+   "vis": {
+    "type": "photo",
+    "photo": "img-2.jpg",
+    "caption": "delayed public disclosure",
+    "at": "officials",
+    "see": "Tokyo police",
+    "credit": "File photo: Ames from New York, NY, USA, CC BY 2.0"
+   },
+   "say": "Kenya Today says koh-ee-zoo-mee did not approach other officials or military chiefs about the case until media coverage began."
+  },
+  {
+   "id": "04-quote",
+   "text": "Prime Minister Sanae Takaichi expects Koizumi to put all his efforts into preventive measures.",
+   "src": "BBC",
+   "vis": {
+    "type": "quote",
+    "quote": "Koizumi to put all his efforts into resolving the case",
+    "who": "Sanae Takaichi, Prime Minister",
+    "at": "Takaichi",
+    "photo": "img-3.jpg",
+    "see": "Sanae Takaichi",
+    "credit": "File photo: 内閣官房内閣広報室, CC BY 4.0"
+   },
+   "say": "Prime Minister suh-nah-ay tah-kah-ee-chee expects koh-ee-zoo-mee to put all his efforts into preventive measures."
+  },
+  {
+   "id": "05-headline",
+   "text": "The defense ministry will now directly report all non-illness deaths to the defense minister.",
+   "src": "ABC News",
+   "vis": {
+    "type": "headline",
+    "kicker": "NEW MEASURES",
+    "big": "Direct Reporting | Rules Changed",
+    "sub": "Ministry sets countermeasures",
+    "subAt": "directly",
+    "photo": "img-4.jpg",
+    "see": "Japan defense headquarters",
+    "credit": "File photo: U.S. Marine Corps photo by Sgt. Andrew Herwig, Public domain"
+   }
+  },
+  {
+   "id": "06-outro",
+   "text": "How can military transparency be improved? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How can military transparency be improved?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Arlington National Cemetery, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Chief_of_Staff_of_the_Joint_Staff_of_the_Japan_Self-Defense_Forces_Gen._K%C5%8Dji_Yamazaki_Participates_in_a_Public_Wreath-Laying_Ceremony_at_the_Tomb_of_the_Unknown_Soldier.jpg",
+   "title": "Chief of Staff of the Joint Staff of the Japan Self-Defense Forces Gen. Kōji Yamazaki Participates in a Public Wreath-Laying Ceremony at the Tomb of the Unknown Soldier.jpg",
+   "q": "Japan Self Defense Forces"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: U.S. Army USACE-JD by Patrick Ciccarone, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Japan_Engineer_District_and_Japan_Ministry_of_Defense_Unite_for_Strategic_Technical_Forum_in_Tokyo_(8766878).jpg",
+   "title": "Japan Engineer District and Japan Ministry of Defense Unite for Strategic Technical Forum in Tokyo (8766878).jpg",
+   "q": "Tokyo Ministry of Defense"
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: Ames from New York, NY, USA, CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Tokyo_Police_Club.jpg",
+   "title": "Tokyo Police Club.jpg",
+   "q": "Tokyo police"
+  },
+  {
+   "file": "img-3.jpg",
+   "credit": "File photo: 内閣官房内閣広報室, CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Sanae_Takaichi_20100909.jpg",
+   "title": "Sanae Takaichi 20100909.jpg",
+   "q": "Sanae Takaichi"
+  },
+  {
+   "file": "img-4.jpg",
+   "credit": "File photo: U.S. Marine Corps photo by Sgt. Andrew Herwig, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:MARFORPAC_commander_visits_Japan_Air_Defense_Command_headquarters_(9602397).jpg",
+   "title": "MARFORPAC commander visits Japan Air Defense Command headquarters (9602397).jpg",
+   "q": "Japan defense headquarters"
+  },
+  {
+   "file": "img-5.jpg",
+   "credit": "File photo: Syced, CC0",
+   "page": "https://commons.wikimedia.org/wiki/File:Few_people_gathered_in_front_of_Sakuragich%C5%8D_Station_for_Koizumi_Shinjiro%27s_speech_3.jpg",
+   "title": "Few people gathered in front of Sakuragichō Station for Koizumi Shinjiro's speech 3.jpg",
+   "q": "Shinjiro Koizumi"
+  },
+  {
+   "file": "img-6.jpg",
+   "credit": "File photo: U.S. Army USACE-JD by Patrick Ciccarone, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Japan_Engineer_District_and_Japan_Ministry_of_Defense_Unite_for_Strategic_Technical_Forum_in_Tokyo_(8766880).jpg",
+   "title": "Japan Engineer District and Japan Ministry of Defense Unite for Strategic Technical Forum in Tokyo (8766880).jpg",
+   "q": "Tokyo Ministry of Defense"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: U.S. Army USAGJ by Daisuke Sato, Take, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Patching_ceremony_aligns_U_S_Army_Garrison_Japan,_U_S_Army_Japan_on_service,_support_operations_(955117).webm",
+   "title": "Patching ceremony aligns U S Army Garrison Japan, U S Army Japan on service, support operations (955117).webm",
+   "q": "Japan army",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: U.S. Army USAGJ by Daisuke Sato, Take, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Patching_ceremony_aligns_U_S_Army_Garrison_Japan,_U_S_Army_Japan_on_service,_support_operations_(955117).webm",
+   "title": "Patching ceremony aligns U S Army Garrison Japan, U S Army Japan on service, support operations (955117).webm",
+   "q": "Japan army",
+   "seg": 1
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "FILE FOOTAGE: U.S. Army USAGJ by Daisuke Sato, Take, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Patching_ceremony_aligns_U_S_Army_Garrison_Japan,_U_S_Army_Japan_on_service,_support_operations_(955117).webm",
+   "title": "Patching ceremony aligns U S Army Garrison Japan, U S Army Japan on service, support operations (955117).webm",
+   "q": "Japan army",
+   "seg": 2
+  },
+  {
+   "file": "clip-3.mp4",
+   "credit": "FILE FOOTAGE: U.S. Marine Corps video by Lance Cpl. Isabella Mancini, Take, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Headquarters_and_Headquarters_Squadron_Relief_and_Appointment,_MCAS_Iwakuni,_Japan,_2026_(1010552).webm",
+   "title": "Headquarters and Headquarters Squadron Relief and Appointment, MCAS Iwakuni, Japan, 2026 (1010552).webm",
+   "q": "Japan defense headquarters",
+   "seg": 0
+  },
+  {
+   "file": "clip-4.mp4",
+   "credit": "FILE FOOTAGE: U.S. Marine Corps video by Lance Cpl. Isabella Mancini, Take, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Headquarters_and_Headquarters_Squadron_Relief_and_Appointment,_MCAS_Iwakuni,_Japan,_2026_(1010552).webm",
+   "title": "Headquarters and Headquarters Squadron Relief and Appointment, MCAS Iwakuni, Japan, 2026 (1010552).webm",
+   "q": "Japan defense headquarters",
+   "seg": 1
+  }
+ ],
+ "ipa": {
+  "koh-ee-zoo-mee": "koʊˈiːzuːmi",
+  "suh-nah-ay": "səˈnɑːeɪ",
+  "tah-kah-ee-chee": "tɑːkɑːˈiːtʃi"
+ },
+ "ms_voice": "en-US-Brian:DragonHDLatestNeural",
+ "ms_fallback": "en-US-BrianNeural",
+ "ms_rate": "+0%",
+ "ms_pitch": "+0Hz",
+ "ms_volume": "+0%",
+ "ms_punch": "soft"
+}
