@@ -1,25 +1,6 @@
 {
  "checks": [
   {
-   "at": "2026-12-20T18:16:39.112Z",
-   "ok": false,
-   "problems": [
-    {
-     "what": "Run 50657739419 failed",
-     "detail": "Azure voice failed: check AZURE_SPEECH_KEY / region, or the free monthly limit.",
-     "fix": "human",
-     "log": "make\tMake the video\t2026-12-20T18:13:24.3280920Z if (spec.pronunciation_hold?.length) throw new Error(`pronunciation still wrong for: ${spec.pronunciation_hold.join(', ')} (add a respelling to kit/qa/news-terms.tsv); not uploaded`);\nmake\tMake the video\t2026-12-20T18:13:24.3283654Z Error: pronunciation still wrong for: Hezbollah, Sabah (add a respelling to kit/qa/news-terms.tsv); not uploaded\nmake\tMake the video\t2026-12-20T18:13:24.3349387Z UPLOAD FAILED: \nmake\tMake the video\t2026-12-20T18:13:24.3738395Z ##[error]Process completed with exit code 1."
-    },
-    {
-     "what": "Run 50654517069 failed",
-     "detail": "No story passed the fact check this hour (fewer than 2 independent outlets). Nothing was published, on purpose.",
-     "fix": "retry",
-     "log": "make\tMake the video\t2026-12-20T17:39:56.7576463Z if (!cands.length && !process.env.BRIEF) throw new Error('no new trending world story found');\nmake\tMake the video\t2026-12-20T17:39:56.7577392Z Error: no new trending world story found\nmake\tMake the video\t2026-12-20T17:39:56.7623837Z ##[error]Process completed with exit code 1."
-    }
-   ],
-   "actions": []
-  },
-  {
    "at": "2026-12-20T18:46:25.720Z",
    "ok": false,
    "problems": [
@@ -8705,6 +8686,29 @@
     {
      "what": "4-hourly long-form is late",
      "detail": "last one uploaded 23.7 h ago: https://youtube.com/shorts/rUWpD8sm2pE"
+    },
+    {
+     "what": "Run 51916474705 failed",
+     "detail": "No story passed the fact check this hour (fewer than 2 independent outlets). Nothing was published, on purpose.",
+     "fix": "retry",
+     "log": "make\tMake the video\t2026-12-26T08:08:46.4551420Z if (!story) throw new Error('no candidate had 2+ independent sources; nothing made');\nmake\tMake the video\t2026-12-26T08:08:46.4552767Z Error: no candidate had 2+ independent sources; nothing made\nmake\tMake the video\t2026-12-26T08:08:46.4630323Z ##[error]Process completed with exit code 1."
+    },
+    {
+     "what": "Run 51907017758 failed",
+     "detail": "No story passed the fact check this hour (fewer than 2 independent outlets). Nothing was published, on purpose.",
+     "fix": "retry",
+     "log": "make\tUNKNOWN STEP\t2026-12-26T06:39:12.9151623Z (node:3627) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.\nmake\tUNKNOWN STEP\t2026-12-26T06:39:32.1711853Z if (!story) throw new Error('no candidate had 2+ independent sources; nothing made');\nmake\tUNKNOWN STEP\t2026-12-26T06:39:32.1712541Z Error: no candidate had 2+ independent sources; nothing made\nmake\tUNKNOWN STEP\t2026-12-26T06:39:32.1803597Z ##[error]Process completed with exit code 1.\nmake\tUNKNOWN STEP\t2026-12-26T06:39:32.6808469Z ^[[36;1mgit commit -qm \"story: $(cat .last-story 2>/dev/null || echo failed run)\"^[[0m\nmake\tUNKNOWN STEP\t2026-12-26T06:39:32.6808823Z ^[[36;1m# several runs can finish together: retry, and on a clash keep this run's records (never fails the run)^[[0m"
+    }
+   ],
+   "actions": []
+  },
+  {
+   "at": "2026-12-26T09:02:28.236Z",
+   "ok": false,
+   "problems": [
+    {
+     "what": "4-hourly long-form is late",
+     "detail": "last one uploaded 24.0 h ago: https://youtube.com/shorts/rUWpD8sm2pE"
     },
     {
      "what": "Run 51916474705 failed",
