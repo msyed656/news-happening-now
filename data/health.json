@@ -1,12 +1,6 @@
 {
  "checks": [
   {
-   "at": "2026-12-21T08:12:04.330Z",
-   "ok": true,
-   "problems": [],
-   "actions": []
-  },
-  {
    "at": "2026-12-21T08:15:34.859Z",
    "ok": false,
    "problems": [
@@ -9041,6 +9035,23 @@
     {
      "what": "4-hourly long-form is late",
      "detail": "last one uploaded 9.3 h ago: https://youtube.com/shorts/NgXqgUmSfuE"
+    },
+    {
+     "what": "Run 52001077113 failed",
+     "detail": "The script did not pass the format gate.",
+     "fix": "retry",
+     "log": "make\tMake the video\t2026-12-26T21:23:23.9786383Z   6.0  IDF, Shin Bet destroy Hamas weapon production facilities, kill Oct 7 terrorists in Gaza strikes (The Jerusalem Post, Reuters, The Times of Israel, Middle East Eye)\nmake\tMake the video\t2026-12-26T21:23:28.2160977Z research \"IDF, Shin Bet destroy Hamas weapon production facilities, kill Oct 7 terrorists in Gaza strikes\": 1 independent articles (france24.com)\nmake\tMake the video\t2026-12-26T21:24:13.7989431Z if (!out) throw new Error('script failed the format gate');\nmake\tMake the video\t2026-12-26T21:24:13.7990078Z Error: script failed the format gate\nmake\tMake the video\t2026-12-26T21:24:13.8076570Z ##[error]Process completed with exit code 1."
+    }
+   ],
+   "actions": []
+  },
+  {
+   "at": "2026-12-26T22:19:28.943Z",
+   "ok": false,
+   "problems": [
+    {
+     "what": "4-hourly long-form is late",
+     "detail": "last one uploaded 9.4 h ago: https://youtube.com/shorts/NgXqgUmSfuE"
     },
     {
      "what": "Run 52001077113 failed",
