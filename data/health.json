@@ -1,12 +1,6 @@
 {
  "checks": [
   {
-   "at": "2026-12-20T14:43:39.229Z",
-   "ok": true,
-   "problems": [],
-   "actions": []
-  },
-  {
    "at": "2026-12-20T15:15:09.102Z",
    "ok": true,
    "problems": [],
@@ -8454,7 +8448,30 @@
     }
    ],
    "actions": []
+  },
+  {
+   "at": "2026-12-26T05:14:49.099Z",
+   "ok": false,
+   "problems": [
+    {
+     "what": "4-hourly long-form is late",
+     "detail": "last one uploaded 20.2 h ago: https://youtube.com/shorts/rUWpD8sm2pE"
+    },
+    {
+     "what": "Run 51888144696 failed",
+     "detail": "No story passed the fact check this hour (fewer than 2 independent outlets). Nothing was published, on purpose.",
+     "fix": "retry",
+     "log": "make\tUNKNOWN STEP\t2026-12-26T03:39:24.7231264Z (node:3578) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.\nmake\tUNKNOWN STEP\t2026-12-26T03:39:43.3327487Z if (!story) throw new Error('no candidate had 2+ independent sources; nothing made');\nmake\tUNKNOWN STEP\t2026-12-26T03:39:43.3328353Z Error: no candidate had 2+ independent sources; nothing made\nmake\tUNKNOWN STEP\t2026-12-26T03:39:43.3398411Z ##[error]Process completed with exit code 1.\nmake\tUNKNOWN STEP\t2026-12-26T03:39:44.0958900Z ^[[36;1mgit commit -qm \"story: $(cat .last-story 2>/dev/null || echo failed run)\"^[[0m\nmake\tUNKNOWN STEP\t2026-12-26T03:39:44.0959593Z ^[[36;1m# several runs can finish together: retry, and on a clash keep this run's records (never fails the run)^[[0m"
+    },
+    {
+     "what": "Run 51885507552 failed",
+     "detail": "No story passed the fact check this hour (fewer than 2 independent outlets). Nothing was published, on purpose.",
+     "fix": "retry",
+     "log": "make\tUNKNOWN STEP\t2026-12-26T04:04:13.8561760Z (node:4744) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.\nmake\tUNKNOWN STEP\t2026-12-26T04:04:32.0103094Z if (!story) throw new Error('no candidate had 2+ independent sources; nothing made');\nmake\tUNKNOWN STEP\t2026-12-26T04:04:32.0103883Z Error: no candidate had 2+ independent sources; nothing made\nmake\tUNKNOWN STEP\t2026-12-26T04:04:32.0221814Z ##[error]Process completed with exit code 1.\nmake\tUNKNOWN STEP\t2026-12-26T04:04:32.5171178Z ^[[36;1mgit commit -qm \"story: $(cat .last-story 2>/dev/null || echo failed run)\"^[[0m\nmake\tUNKNOWN STEP\t2026-12-26T04:04:32.5171547Z ^[[36;1m# several runs can finish together: retry, and on a clash keep this run's records (never fails the run)^[[0m"
+    }
+   ],
+   "actions": []
   }
  ],
- "status": "4-hourly long-form is late; Run 51888144696 failed; Run 51885507552 failed; Run 51881713895 failed"
+ "status": "4-hourly long-form is late; Run 51888144696 failed; Run 51885507552 failed"
 }
