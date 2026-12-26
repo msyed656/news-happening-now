@@ -1,0 +1,205 @@
+{
+ "id": "1838-short",
+ "flavor": "mystery",
+ "format": "short",
+ "style": "journalism",
+ "tone": "tragedy",
+ "comp": "explainer",
+ "design": "chronicle",
+ "voice": "ms:en-US-SerenaMultilingualNeural",
+ "date": "Dec 26, 2026",
+ "region": "Nigeria",
+ "title": "Two Christmas Crowds In Nigeria Turn Deadly In Stampedes #shorts",
+ "story": "Two crowd crushes at Christmas events in Nigeria leave dozens dead",
+ "sources": [
+  "CNN: https://www.cnn.com/2026/12/26/africa/nigeria-christmas-crowd-crush-intl",
+  "DW: https://www.dw.com/en/nigeria-christmas-day-stampede-leaves-many-dead/a-80296330?maca=en-rss-en-all-1573-rdf",
+  "BBC: https://www.bbc.co.uk/news/articles/cwp883p2qeg5o?at_medium=RSS&at_campaign=rss",
+  "ABC News: https://abcnews.com/International/wireStory/crush-christmas-charity-event-southern-nigeria-leaves-19-139180452",
+  "Al Jazeera: https://www.aljazeera.com/news/2026/12/26/at-least-20-dead-as-nigeria-suffers-second-christmas-crush-in-two-days"
+ ],
+ "image_queries": [
+  "Calabar Cross River State",
+  "Bauchi State Government House"
+ ],
+ "footage_queries": [
+  "Nigeria crowd",
+  "Calabar Cross River",
+  "Bauchi State",
+  "Nigeria police",
+  "Nigeria charity",
+  "Nigeria food distribution",
+  "Nigeria street",
+  "Nigeria government",
+  "Cross River State",
+  "Bauchi Governor"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "Two crowd crushes at Christmas events in Nigeria left 39 people dead.",
+   "src": "CNN",
+   "vis": {
+    "type": "headline",
+    "kicker": "TRAGIC EVENTS",
+    "big": "39 Dead In | Nigeria Crushes",
+    "sub": "Two separate Christmas events turn fatal",
+    "subAt": "fatal",
+    "photo": "clip-0.mp4",
+    "see": "Nigeria flag",
+    "credit": "Footage: Wikimedia Nigeria Foundation Inc, 13th, CC BY-SA 4.0"
+   },
+   "say": "Two crowd crushes at Christmas events in Nygeeria left 39 people dead."
+  },
+  {
+   "id": "01-photo",
+   "text": "DW and BBC report rumors of rice distribution sparked a surge and stampede in Calabar on Friday.",
+   "src": "DW, BBC",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-1.mp4",
+    "caption": "Calabar event site",
+    "at": "Friday",
+    "see": "Calabar Cross River",
+    "credit": "Footage: Wikimedia Nigeria Foundation Inc, 13th, CC BY-SA 4.0",
+    "photo2": "img-1.jpg",
+    "credit2": "File photo: Otomeonoge, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "02-number",
+   "text": "Police say 19 people died in Calabar, including 15 females, three adult males, and one minor.",
+   "src": "DW",
+   "vis": {
+    "type": "number",
+    "title": "Calabar Casualties",
+    "items": [
+     {
+      "value": "19",
+      "label": "people died",
+      "at": "died"
+     }
+    ],
+    "bg": "clip-0.mp4",
+    "credit": "Footage: Wikimedia Nigeria Foundation Inc, 13th, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "03-photo",
+   "text": "On Saturday, a crowd at the Government House in Bauchi broke through a gate for gifts.",
+   "src": "BBC",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-2.mp4",
+    "caption": "Bauchi Government House",
+    "at": "Saturday",
+    "see": "Bauchi State",
+    "credit": "Footage: Wikimedia Nigeria Foundation Inc, 13th, CC BY-SA 4.0"
+   },
+   "say": "On Saturday, a crowd at the Government House in Bowchee broke through a gate for gifts."
+  },
+  {
+   "id": "04-number",
+   "text": "CNN reports 20 people died in the Bauchi crush, mostly Christian women.",
+   "src": "CNN",
+   "vis": {
+    "type": "number",
+    "title": "Bauchi Casualties",
+    "items": [
+     {
+      "value": "20",
+      "label": "people died",
+      "at": "died"
+     }
+    ],
+    "bg": "clip-2.mp4",
+    "credit": "Footage: Wikimedia Nigeria Foundation Inc, 13th, CC BY-SA 4.0"
+   },
+   "say": "CNN reports 20 people died in the Bowchee crush, mostly Christian women."
+  },
+  {
+   "id": "05-quote",
+   "text": "Bauchi Governor Bala Mohammed says officials are handling the emergency and the event is suspended.",
+   "src": "Al Jazeera",
+   "vis": {
+    "type": "quote",
+    "quote": "The stampede was too much. The gate was broken.",
+    "who": "Bala Mohammed, Bauchi Governor",
+    "at": "suspended",
+    "bg": "clip-1.mp4",
+    "credit": "Footage: Wikimedia Nigeria Foundation Inc, 13th, CC BY-SA 4.0"
+   },
+   "say": "Bowchee Governor Bala Mohammed says officials are handling the emergency and the event is suspended."
+  },
+  {
+   "id": "06-outro",
+   "text": "How can charities distribute food safely without risking lives? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How can charities distribute food safely?",
+    "cta": "Follow for news every hour"
+   },
+   "say": "How can charities Dis-trib-yoot food safely without risking lives? Tell us in the comments. Follow for news every hour."
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Charles Emogor, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Water_buck_(Kobus_ellipsiprymnus)_-Yankari_game_reserve,_Bauchi_State_(1).jpg",
+   "title": "Water buck (Kobus ellipsiprymnus) -Yankari game reserve, Bauchi State (1).jpg",
+   "q": "Bauchi State"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: Otomeonoge, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Annual_calabar_carnival,_cross_river_state_07.jpg",
+   "title": "Annual calabar carnival, cross river state 07.jpg",
+   "q": "Calabar Cross River State"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "Footage: Wikimedia Nigeria Foundation Inc, 13th, CC BY-SA 4.0",
+   "old": false,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:A_montage_of_the_audiovisual_documentary_of_indigenous_languages_in_Cross_River_State.webm",
+   "title": "A montage of the audiovisual documentary of indigenous languages in Cross River State.webm",
+   "q": "Cross River State",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "Footage: Wikimedia Nigeria Foundation Inc, 13th, CC BY-SA 4.0",
+   "old": false,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:A_montage_of_the_audiovisual_documentary_of_indigenous_languages_in_Cross_River_State.webm",
+   "title": "A montage of the audiovisual documentary of indigenous languages in Cross River State.webm",
+   "q": "Cross River State",
+   "seg": 1
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "Footage: Wikimedia Nigeria Foundation Inc, 13th, CC BY-SA 4.0",
+   "old": false,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:A_montage_of_the_audiovisual_documentary_of_indigenous_languages_in_Cross_River_State.webm",
+   "title": "A montage of the audiovisual documentary of indigenous languages in Cross River State.webm",
+   "q": "Cross River State",
+   "seg": 2
+  }
+ ],
+ "ipa": {
+  "Nygeeria": "naɪˈdʒɪɹiə",
+  "Bowchee": "ˈbaʊtʃi",
+  "Dis-trib-yoot": "dɪˈstɹɪbjuːt"
+ },
+ "ms_voice": "en-US-Serena:DragonHDLatestNeural",
+ "ms_fallback": "en-US-SerenaMultilingualNeural",
+ "ms_rate": "+0%",
+ "ms_pitch": "+0Hz",
+ "ms_volume": "+0%",
+ "ms_punch": "soft"
+}
