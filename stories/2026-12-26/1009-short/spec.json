@@ -1,0 +1,180 @@
+{
+ "id": "1009-short",
+ "flavor": "care",
+ "format": "short",
+ "style": "editorial",
+ "tone": "tragedy",
+ "comp": "studio",
+ "voice": "ms:en-US-BrianNeural",
+ "date": "Dec 26, 2026",
+ "region": "Kyiv",
+ "title": "Ukrainian Mother Keeps Christmas Tree Glowing Amid War #shorts",
+ "story": "Ukrainian mother determined to keep Christmas spirit alive despite war with Russia: \"They can't break us\"",
+ "sources": [
+  "CBS News: https://www.cbsnews.com/news/ukrainian-mother-kyiv-christmas-russian-strikes/",
+  "UNITED24 Media: https://united24media.com/life-in-ukraine/how-one-ukrainian-family-keeps-christmas-alive-during-the-war-25454"
+ ],
+ "image_queries": [
+  "Kyiv Christmas tree",
+  "Kyiv apartment building war damage"
+ ],
+ "footage_queries": [
+  "Kyiv residential damage",
+  "Kyiv power grid",
+  "Kyiv school building",
+  "Kyiv winter street",
+  "Kyiv church exterior",
+  "Lviv winter street",
+  "Ukrainian didukh wheat",
+  "Ukraine holiday baking",
+  "Kyiv apartment window",
+  "Ukraine military family"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "A Russian drone struck right next to an 8-year-old schoolgirl's school in Kyiv.",
+   "src": "CBS News",
+   "vis": {
+    "type": "headline",
+    "kicker": "KYIV STRIKE",
+    "big": "Drone Hits Near | School",
+    "sub": "War nears fifth year",
+    "subAt": "year",
+    "photo": "img-0.jpg",
+    "see": "Kyiv school building",
+    "credit": "File photo: Kisnaak, CC BY-SA 4.0"
+   },
+   "say": "A Russian drone struck right next to an 8-year-old schoolgirl's school in Keev."
+  },
+  {
+   "id": "01-number",
+   "text": "Power grid attacks leave residents with under four hours of daily electricity.",
+   "src": "CBS News",
+   "vis": {
+    "type": "number",
+    "title": "Daily Power",
+    "items": [
+     {
+      "value": "4",
+      "label": "hours of daily power",
+      "at": "four"
+     }
+    ]
+   }
+  },
+  {
+   "id": "02-photo",
+   "text": "Authorities say missile and drone attacks killed 17 people across Ukraine.",
+   "src": "CBS News",
+   "vis": {
+    "type": "photo",
+    "photo": "img-3.jpg",
+    "caption": "Attacks kill 17 people",
+    "at": "killed",
+    "see": "Kyiv residential damage",
+    "credit": "File photo: KressInsel, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "03-headline",
+   "text": "A 48-hour holiday ceasefire began Wednesday night, but both sides accused each other of violations.",
+   "src": "CBS News",
+   "vis": {
+    "type": "headline",
+    "kicker": "CEASEFIRE",
+    "big": "48-Hour Truce | Faces Violations",
+    "sub": "Both sides accuse",
+    "subAt": "accused",
+    "photo": "img-1.jpg",
+    "see": "Kyiv winter street",
+    "credit": "File photo: Maksym Kozlenko, CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "04-photo",
+   "text": "In Kyiv, Natalia Antonenko used a gas generator to keep her Christmas tree glowing.",
+   "src": "CBS News",
+   "vis": {
+    "type": "photo",
+    "photo": "img-2.jpg",
+    "caption": "Tree glowing with generator",
+    "at": "glowing",
+    "see": "Kyiv Christmas tree",
+    "credit": "File photo: KressInsel, CC BY-SA 4.0"
+   },
+   "say": "In Keev, Nuh-tahlyuh Antonenko used a gas generator to keep her Christmas tree glowing."
+  },
+  {
+   "text": "UNITED24 Media reported that twenty-two-year-old Olha Rura and her family in Lviv maintained their holiday traditions despite her father being drafted in 2024.",
+   "src": "UNITED24 Media",
+   "vis": {
+    "type": "photo",
+    "photo": "img-0.jpg",
+    "caption": "Holiday Traditions in Lviv",
+    "see": "Olha Rura",
+    "credit": "File photo: Kisnaak, CC BY-SA 4.0"
+   },
+   "id": "05-photo",
+   "say": "UNITED24 Media reported that twenty-two-year-old Olha Rura and her family in Luh-veev maintained their holiday traditions despite her father being drafted in 2024."
+  },
+  {
+   "id": "06-photo",
+   "text": "Families across Lviv also kept traditions alive by baking plyatsky and making festive wheat bundles. What do you think? Tell us in the comments. Follow for news every hour.",
+   "src": "UNITED24 Media",
+   "vis": {
+    "type": "outro",
+    "photo": "img-1.jpg",
+    "caption": "Lviv holiday traditions",
+    "at": "alive",
+    "see": "Lviv winter street",
+    "q": "What do you think?",
+    "cta": "Follow for news every hour",
+    "credit": "File photo: Maksym Kozlenko, CC BY-SA 3.0"
+   },
+   "say": "Families across Luh-veev also kept traditions alive by baking plyatsky and making festive wheat bundles. What do you think? Tell us in the comments. Follow for news every hour."
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Kisnaak, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:A_destroyed_school_building_in_Kyiv_oblast_after_the_invasion_of_Russian_troops_p1.jpg",
+   "title": "A destroyed school building in Kyiv oblast after the invasion of Russian troops p1.jpg",
+   "q": "Kyiv school building"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: Maksym Kozlenko, CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Solomianska_Street_in_winter,_Kyiv,_Ukraine.jpg",
+   "title": "Solomianska Street in winter, Kyiv, Ukraine.jpg",
+   "q": "Kyiv winter street"
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: KressInsel, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Christmas_tree_in_Kyiv,_2019.jpg",
+   "title": "Christmas tree in Kyiv, 2019.jpg",
+   "q": "Kyiv Christmas tree"
+  },
+  {
+   "file": "img-3.jpg",
+   "credit": "File photo: KressInsel, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Christmas_tree_in_Kyiv,_2020.jpg",
+   "title": "Christmas tree in Kyiv, 2020.jpg",
+   "q": "Kyiv Christmas tree"
+  }
+ ],
+ "clips": [],
+ "ipa": {
+  "Keev": "ˈkiːv",
+  "Nuh-tahlyuh": "nəˈtɑːliə",
+  "Luh-veev": "lʊˈviːv"
+ },
+ "ms_voice": "en-US-Brian:DragonHDLatestNeural",
+ "ms_fallback": "en-US-BrianNeural",
+ "ms_rate": "+0%",
+ "ms_pitch": "+0Hz",
+ "ms_volume": "+0%",
+ "ms_punch": "soft"
+}
