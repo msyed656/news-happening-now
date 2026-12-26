@@ -1,0 +1,239 @@
+{
+ "id": "1939-short",
+ "flavor": "news",
+ "format": "short",
+ "style": "journalism",
+ "tone": "tragedy",
+ "comp": "atlas",
+ "design": "atlas",
+ "voice": "ms:en-US-SerenaMultilingualNeural",
+ "date": "Dec 26, 2026",
+ "region": "Chad",
+ "title": "56 Chadian Soldiers Killed in Boko Haram Attack Near Niger Border #shorts",
+ "story": "Chad President Deby says Boko Haram militants who killed 56 fled to Niger",
+ "sources": [
+  "The Rio Times: https://www.riotimesonline.com/chad-army-says-boko-haram-killed-56-soldiers/",
+  "The Defense Post: https://thedefensepost.com/2026/12/25/chad-says-56-soldiers-killed-in-boko-haram-attack-near-niger-border/",
+  "France 24: https://www.france24.com/en/boko-haram-attacks-kill-56-in-chad",
+  "BBC: https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss",
+  "Euronews: https://www.euronews.com/2026/12/26/boko-haram-attack-killed-56-chadian-soldiers-145-wounded"
+ ],
+ "image_queries": [
+  "Lake Chad",
+  "Mahamat Idriss Deby"
+ ],
+ "footage_queries": [
+  "Lake Chad basin",
+  "Chadian army",
+  "Boko Haram",
+  "Niger border",
+  "Mahamat Idriss Deby",
+  "Chadian military",
+  "Lake Province Chad",
+  "military patrol",
+  "African Union",
+  "French President Emmanuel Macron"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "Fifty-six Chadian soldiers were killed after Boko Haram militants attacked a military patrol in western Chad.",
+   "src": "The Rio Times",
+   "vis": {
+    "type": "headline",
+    "kicker": "CHAD ATTACK",
+    "big": "56 Soldiers Killed | By Boko Haram",
+    "sub": "Clash lasted five hours",
+    "subAt": "hours",
+    "photo": "img-0.jpg",
+    "see": "Lake Chad basin",
+    "credit": "File photo: ERCC - Emergency Response Coordination Centre, Public domain",
+    "photo2": "img-2.jpg",
+    "credit2": "File photo: NASA, Public domain"
+   },
+   "say": "Fifty-six Chad-ee-un soldiers were killed after Boko Hah-rahm militants attacked a military patrol in western Chad."
+  },
+  {
+   "id": "01-photo",
+   "text": "The army says the clash happened on Thursday near the Niger border in Lake Province.",
+   "src": "The Defense Post",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-1.mp4",
+    "caption": "Lake Province region",
+    "at": "Province",
+    "see": "Lake Chad",
+    "credit": "FILE FOOTAGE: VOA Africa, 2017, Public domain",
+    "photo2": "clip-4.mp4",
+    "credit2": "FILE FOOTAGE: Regional Media Center AFN Europe, 2019, Public domain (US government, DVIDS)"
+   },
+   "say": "The army says the clash happened on Thursday near the Nee-zhair border in Lake Province."
+  },
+  {
+   "id": "02-number",
+   "text": "The army reports that more than two hundred Boko Haram fighters were killed in the fighting.",
+   "src": "BBC",
+   "vis": {
+    "type": "number",
+    "title": "Militant Toll",
+    "items": [
+     {
+      "value": "200",
+      "label": "fighters killed",
+      "at": "two"
+     }
+    ],
+    "bg": "clip-3.mp4",
+    "credit": "FILE FOOTAGE: VOA Africa, 2017, Public domain"
+   },
+   "say": "The army reports that more than two hundred Boko Hah-rahm fighters were killed in the fighting."
+  },
+  {
+   "id": "03-headline",
+   "text": "France strongly condemned the attack and the African Union called for a coordinated regional response.",
+   "src": "Euronews",
+   "vis": {
+    "type": "headline",
+    "kicker": "INTERNATIONAL RESPONSE",
+    "big": "Leaders Condemn | Border Violence",
+    "sub": "AU calls for action",
+    "subAt": "action",
+    "photo": "clip-2.mp4",
+    "see": "African Union headquarters",
+    "credit": "FILE FOOTAGE: VOA Africa, 2017, Public domain",
+    "photo2": "clip-5.mp4",
+    "credit2": "FILE FOOTAGE: Anasskoko, 2022, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "04-photo",
+   "text": "President Deby vowed that the military is actively pursuing the fleeing fighters.",
+   "src": "BBC",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-0.mp4",
+    "caption": "Chadian military operations",
+    "at": "pursuing",
+    "see": "Chadian army",
+    "credit": "FILE FOOTAGE: Indiana National Guard Headquarters, 2018, Public domain (US government, DVIDS)"
+   },
+   "say": "President Deb-ee vowed that the military is actively pursuing the fleeing fighters."
+  },
+  {
+   "id": "05-outro",
+   "text": "How can regional forces better secure the porous borders around Lake Chad? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How can regional forces better secure borders?",
+    "cta": "Follow for news every hour",
+    "bg": "img-3.jpg",
+    "credit": "File photo: André Kodmadjingar (VOA), Public domain"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: ERCC - Emergency Response Coordination Centre, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:20171204_LakeChadBasin_Displacement_Dec2017.png",
+   "title": "20171204 LakeChadBasin Displacement Dec2017.png",
+   "q": "Lake Chad basin"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: Wang Guansen for Xinhua, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:African_Union_Headquarters_Addis_Ababa.jpg",
+   "title": "African Union Headquarters Addis Ababa.jpg",
+   "q": "African Union headquarters"
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: NASA, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:S66-38444_Lake_Chad.jpg",
+   "title": "S66-38444 Lake Chad.jpg",
+   "q": "Lake Chad"
+  },
+  {
+   "file": "img-3.jpg",
+   "credit": "File photo: André Kodmadjingar (VOA), Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Mahamat_Idriss_Deby_(en_boubou_blanc).png",
+   "title": "Mahamat Idriss Deby (en boubou blanc).png",
+   "q": "Mahamat Idriss Deby"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: Indiana National Guard Headquarters, 2018, Public domain (US government, DVIDS)",
+   "old": true,
+   "rel": true,
+   "page": "https://www.dvidshub.net/video/594933/flintlock-2018-training-niger-b-roll",
+   "title": "Flintlock 2018 training in Niger (B-ROLL)",
+   "q": "Chadian army",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: VOA Africa, 2017, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Boko_Haram_-_Unmasked-_Part_1.webm",
+   "title": "Boko Haram - Unmasked- Part 1.webm",
+   "q": "Boko Haram",
+   "seg": 0
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "FILE FOOTAGE: VOA Africa, 2017, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Boko_Haram_-_Unmasked-_Part_1.webm",
+   "title": "Boko Haram - Unmasked- Part 1.webm",
+   "q": "Boko Haram",
+   "seg": 1
+  },
+  {
+   "file": "clip-3.mp4",
+   "credit": "FILE FOOTAGE: VOA Africa, 2017, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Boko_Haram_-_Unmasked-_Part_1.webm",
+   "title": "Boko Haram - Unmasked- Part 1.webm",
+   "q": "Boko Haram",
+   "seg": 2
+  },
+  {
+   "file": "clip-4.mp4",
+   "credit": "FILE FOOTAGE: Regional Media Center AFN Europe, 2019, Public domain (US government, DVIDS)",
+   "old": true,
+   "rel": true,
+   "page": "https://www.dvidshub.net/video/714294/chad-border-control-range-day",
+   "title": "Chad Border Control - Range Day",
+   "q": "Chadian military",
+   "seg": 0
+  },
+  {
+   "file": "clip-5.mp4",
+   "credit": "FILE FOOTAGE: Anasskoko, 2022, CC BY-SA 4.0",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Lake_Chad_Abuja.webm",
+   "title": "Lake Chad Abuja.webm",
+   "q": "Lake Chad",
+   "seg": 0
+  }
+ ],
+ "ipa": {
+  "Chad-ee-un": "ˈtʃædiən",
+  "Hah-rahm": "hɑːˈɹɑːm",
+  "Nee-zhair": "niːˈʒɛəɹ",
+  "Deb-ee": "dɛˈbiː"
+ },
+ "ms_voice": "en-US-Serena:DragonHDLatestNeural",
+ "ms_fallback": "en-US-SerenaMultilingualNeural",
+ "ms_rate": "+0%",
+ "ms_pitch": "+0Hz",
+ "ms_volume": "+0%",
+ "ms_punch": "soft"
+}
