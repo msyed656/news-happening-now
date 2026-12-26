@@ -1,12 +1,6 @@
 {
  "checks": [
   {
-   "at": "2026-12-20T15:36:14.291Z",
-   "ok": true,
-   "problems": [],
-   "actions": []
-  },
-  {
    "at": "2026-12-20T15:48:30.289Z",
    "ok": true,
    "problems": [],
@@ -8511,7 +8505,36 @@
     }
    ],
    "actions": []
+  },
+  {
+   "at": "2026-12-26T05:42:41.111Z",
+   "ok": false,
+   "problems": [
+    {
+     "what": "4-hourly long-form is late",
+     "detail": "last one uploaded 20.6 h ago: https://youtube.com/shorts/rUWpD8sm2pE"
+    },
+    {
+     "what": "Run 51900775233 failed",
+     "detail": "No story passed the fact check this hour (fewer than 2 independent outlets). Nothing was published, on purpose.",
+     "fix": "retry",
+     "log": "make\tMake the video\t2026-12-26T05:40:30.4553513Z if (!cands.length && !process.env.BRIEF) throw new Error('no new trending world story found');\nmake\tMake the video\t2026-12-26T05:40:30.4554222Z Error: no new trending world story found\nmake\tMake the video\t2026-12-26T05:40:30.4609954Z ##[error]Process completed with exit code 1."
+    },
+    {
+     "what": "Run 51893980453 failed",
+     "detail": "Azure voice failed: check AZURE_SPEECH_KEY / region, or the free monthly limit.",
+     "fix": "human",
+     "log": "make\tMake the video\t2026-12-26T05:24:37.4019006Z   0.0  IDF, Shin Bet destroy Hamas weapon production facilities, kill Oct 7 terrorists in Gaza strikes (The Jerusalem Post, The Times of Israel, Algemeiner.com, Ynetnews)\nmake\tMake the video\t2026-12-26T05:25:15.1296310Z if (!out) throw new Error('script failed the format gate');\nmake\tMake the video\t2026-12-26T05:25:15.1298222Z Error: script failed the format gate\nmake\tMake the video\t2026-12-26T05:25:15.1409018Z ##[error]Process completed with exit code 1."
+    },
+    {
+     "what": "Run 51888144696 failed",
+     "detail": "No story passed the fact check this hour (fewer than 2 independent outlets). Nothing was published, on purpose.",
+     "fix": "retry",
+     "log": "make\tUNKNOWN STEP\t2026-12-26T03:39:24.7231264Z (node:3578) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.\nmake\tUNKNOWN STEP\t2026-12-26T03:39:43.3327487Z if (!story) throw new Error('no candidate had 2+ independent sources; nothing made');\nmake\tUNKNOWN STEP\t2026-12-26T03:39:43.3328353Z Error: no candidate had 2+ independent sources; nothing made\nmake\tUNKNOWN STEP\t2026-12-26T03:39:43.3398411Z ##[error]Process completed with exit code 1.\nmake\tUNKNOWN STEP\t2026-12-26T03:39:44.0958900Z ^[[36;1mgit commit -qm \"story: $(cat .last-story 2>/dev/null || echo failed run)\"^[[0m\nmake\tUNKNOWN STEP\t2026-12-26T03:39:44.0959593Z ^[[36;1m# several runs can finish together: retry, and on a clash keep this run's records (never fails the run)^[[0m"
+    }
+   ],
+   "actions": []
   }
  ],
- "status": "4-hourly long-form is late; Run 51893980453 failed; Run 51888144696 failed; Run 51885507552 failed"
+ "status": "4-hourly long-form is late; Run 51900775233 failed; Run 51893980453 failed; Run 51888144696 failed"
 }
