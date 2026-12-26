@@ -1,0 +1,142 @@
+{
+ "id": "1208-short",
+ "flavor": "news",
+ "format": "short",
+ "style": "journalism",
+ "tone": "conflict",
+ "comp": "studio",
+ "voice": "ms:en-US-SerenaMultilingualNeural",
+ "date": "Dec 26, 2026",
+ "region": "Pakistan",
+ "title": "Pakistan Shuts Down Al Jazeera Islamabad Bureau Over Terminology #shorts",
+ "story": "Pakistan Shuts Down Al Jazeera’s Islamabad Bureau",
+ "sources": [
+  "Global Village Space: https://www.globalvillagespace.com/pakistan-shuts-down-al-jazeeras-islamabad-bureau-network-condemns-ban/",
+  "Middle East Eye: https://www.middleeasteye.net/news/pakistan-bans-al-jazeera-footage-officials-close-islamabad-bureau",
+  "ABC News: https://abcnews.com/International/wireStory/pakistan-closes-al-jazeeras-islamabad-bureau-regulatory-issues-139181776",
+  "The Economic Times: https://economictimes.indiatimes.com/news/international/world-news/pakistan-moves-to-shut-al-jazeeras-islamabad-bureau-after-dispute-over-militant-attack-coverage/articleshow/137051189.cms",
+  "Republic World: https://www.republicworld.com/world-news/serious-escalation-al-jazeera-urges-pakistan-to-lift-restrictions-after-islamabad-bureau-closure-2026-12-26-144130"
+ ],
+ "image_queries": [
+  "Islamabad skyline",
+  "Al Jazeera logo"
+ ],
+ "footage_queries": [
+  "Islamabad government building",
+  "Al Jazeera office Islamabad",
+  "Pakistan flag Islamabad",
+  "Information Ministry Pakistan",
+  "Pakistani military spokesman",
+  "Reko Diq Balochistan",
+  "Balochistan desert landscape",
+  "Islamabad street view",
+  "Pakistani parliament",
+  "Al Jazeera English website"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "Pakistani security officials just shut down Al Jazeera's Islamabad bureau and stopped all journalists from working.",
+   "src": "Global Village Space, Middle East Eye, ABC News, The Economic Times, Republic World",
+   "vis": {
+    "type": "headline",
+    "kicker": "BUREAU CLOSED",
+    "big": "Pakistan Shuts Down | Al Jazeera Office",
+    "sub": "Journalists stopped from working immediately.",
+    "subAt": "immediately",
+    "photo": "img-0.jpg",
+    "see": "Islamabad skyline",
+    "credit": "File photo: Bilalnaqeeb, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "01-headline",
+   "text": "The Board of Investment says the network's liaison office permits expired and approvals were not secured.",
+   "src": "ABC News, The Economic Times, Republic World",
+   "vis": {
+    "type": "headline",
+    "kicker": "PERMITS EXPIRED",
+    "big": "Liaison Permits | Were Not Secured",
+    "sub": "Board of Investment states approvals lapsed.",
+    "subAt": "lapsed",
+    "photo": "img-1.jpg",
+    "see": "Pakistan government building",
+    "credit": "File photo: Bilalnaqeeb, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "02-quote",
+   "text": "The Information Ministry says Al Jazeera called terrorists fighters and separatists in coverage of a mining project attack.",
+   "src": "Middle East Eye, ABC News, The Economic Times",
+   "vis": {
+    "type": "quote",
+    "quote": "Terrorists must be called terrorists wherever they are in the world.",
+    "who": "Attaullah Tarar, Information Minister"
+   }
+  },
+  {
+   "id": "03-headline",
+   "text": "Al Jazeera called the move a serious escalation that undermines press freedom and the independence of journalism.",
+   "src": "Global Village Space, Middle East Eye, ABC News, The Economic Times, Republic World",
+   "vis": {
+    "type": "headline",
+    "kicker": "MEDIA FREEDOM",
+    "big": "Al Jazeera Calls Ban | A Serious Escalation",
+    "sub": "Network urges authorities to reverse decision.",
+    "subAt": "decision",
+    "photo": "img-0.jpg",
+    "see": "Al Jazeera logo",
+    "credit": "File photo: Bilalnaqeeb, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "04-photo",
+   "text": "The network urged authorities to immediately lift restrictions and enable journalists to carry out their professional duties safely.",
+   "src": "Global Village Space, Middle East Eye, ABC News, The Economic Times, Republic World",
+   "vis": {
+    "type": "photo",
+    "photo": "img-1.jpg",
+    "caption": "Network urges authorities to lift restrictions",
+    "at": "safely",
+    "see": "Islamabad street view",
+    "credit": "File photo: Bilalnaqeeb, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "05-outro",
+   "text": "How should international media and governments balance national security with press freedom? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How should nations balance security with press freedom?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Bilalnaqeeb, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Skyline_of_Islamabad_from_Pakistan_Monument.jpg",
+   "title": "Skyline of Islamabad from Pakistan Monument.jpg",
+   "q": "Islamabad skyline"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: Bilalnaqeeb, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Skyline_of_Islamabad_from_Pakistan_Monument_(Landscape).jpg",
+   "title": "Skyline of Islamabad from Pakistan Monument (Landscape).jpg",
+   "q": "Islamabad skyline"
+  }
+ ],
+ "clips": [],
+ "ipa": {
+  "Jazeera": "dʒəˈzɪəɹə"
+ },
+ "ms_voice": "en-US-Serena:DragonHDLatestNeural",
+ "ms_fallback": "en-US-SerenaMultilingualNeural",
+ "ms_rate": "+0%",
+ "ms_pitch": "+0Hz",
+ "ms_volume": "+0%",
+ "ms_punch": "soft"
+}
