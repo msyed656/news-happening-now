@@ -1,0 +1,182 @@
+{
+ "id": "0109-short",
+ "flavor": "care",
+ "format": "short",
+ "style": "journalism",
+ "tone": "conflict",
+ "comp": "studio",
+ "voice": "ms:en-US-BrianNeural",
+ "date": "Dec 26, 2026",
+ "region": "Trinidad and Tobago",
+ "title": "Trinidad Pulls Diplomats From Cuba Amid US Intervention Fears #shorts",
+ "story": "Trinidad and Tobago pulls diplomats from Cuba as fears of a US military intervention heighten",
+ "sources": [
+  "ABC News: https://abcnews.com/International/wireStory/trinidad-tobago-pulls-diplomats-cuba-amid-fears-us-139181507",
+  "BNO News: https://bnonews.com/index.php/2026/12/trinidad-and-tobago-downgrades-ties-with-cuba-withdraws-diplomats/",
+  "Caribbean National Weekly: https://www.caribbeannationalweekly.com/posts/trinidad-and-tobago-moves-to-withdraw-diplomats-from-cuba-as-tensions-escalate"
+ ],
+ "image_queries": [
+  "Port of Spain skyline",
+  "Havana skyline"
+ ],
+ "footage_queries": [
+  "Trinidad and Tobago flag",
+  "Havana Cuba street",
+  "US Embassy Port of Spain",
+  "White House Washington DC",
+  "CARICOM flag",
+  "Havana Capitolio",
+  "Port of Spain Trinidad",
+  "Cuba flag",
+  "United Nations General Assembly",
+  "Washington DC streets"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "Trinidad and Tobago is pulling all diplomatic personnel from Havana as fears of a U.S. military intervention grow.",
+   "src": "ABC News",
+   "vis": {
+    "type": "headline",
+    "kicker": "DIPLOMATIC CRISIS",
+    "big": "Trinidad Pulls\nDiplomats From Cuba",
+    "sub": "Fears of U.S. intervention rise",
+    "subAt": "Cuba",
+    "photo": "img-2.jpg",
+    "see": "Havana skyline",
+    "credit": "File photo: Elizabeth K. Joseph from San Francisco, United States, CC BY 2.0"
+   }
+  },
+  {
+   "id": "01-number",
+   "text": "The government announced the downgrade late Thursday night, ending a relationship that started back in 1972.",
+   "src": "Caribbean National Weekly",
+   "vis": {
+    "type": "number",
+    "title": "TIES SINCE",
+    "items": [
+     {
+      "value": "1972",
+      "label": "Year relations began",
+      "at": "1972"
+     }
+    ],
+    "bg": "clip-0.mp4",
+    "credit": "FILE FOOTAGE: U.S. Department of State, 2015, Public domain (US government, DVIDS)"
+   }
+  },
+  {
+   "id": "02-quote",
+   "text": "Philip Kern at the U.S. Embassy in Trinidad said the country took a principled stand against the Cuban dictatorship.",
+   "src": "ABC News",
+   "vis": {
+    "type": "headline",
+    "big": "Philip Kern, U.S. Embassy",
+    "sub": "",
+    "photo": "img-0.jpg",
+    "see": "Philip Kern",
+    "credit": "File photo: War Department. The Adjutant General's Office. 3/4/1907-9/18, Public domain"
+   }
+  },
+  {
+   "id": "03-photo",
+   "text": "Cuba's Ministry of Foreign Affairs called the decision an unwarranted action resulting from complete submission to U.S. policy.",
+   "src": "ABC News",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-0.mp4",
+    "caption": "Cuba condemns decision",
+    "at": "decision",
+    "see": "Havana Cuba street",
+    "credit": "FILE FOOTAGE: U.S. Department of State, 2015, Public domain (US government, DVIDS)"
+   }
+  },
+  {
+   "id": "04-photo",
+   "text": "President Donald Trump said the U.S. will watch what happens with Cuba over the next period of time.",
+   "src": "ABC News",
+   "vis": {
+    "type": "photo",
+    "photo": "img-1.jpg",
+    "caption": "U.S. monitors situation",
+    "at": "U.S.",
+    "see": "White House Washington DC",
+    "credit": "File photo: Diego Delso, CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "05-list",
+   "text": "Trinidad officials say consular relations will stay intact and they will still protect the interests of their citizens in Cuba.",
+   "src": "BNO News",
+   "vis": {
+    "type": "list",
+    "title": "WHAT STAYS",
+    "items": [
+     {
+      "label": "Consular relations kept",
+      "at": "consular"
+     },
+     {
+      "label": "Citizens protected",
+      "at": "protect"
+     }
+    ]
+   }
+  },
+  {
+   "id": "06-outro",
+   "text": "How will this sudden split reshape Caribbean politics? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How will this sudden split reshape Caribbean politics?",
+    "cta": "Follow for news every hour"
+   },
+   "say": "How will this sudden split reshape Cuh-rib-ee-uhn politics? Tell us in the comments. Follow for news every hour."
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: War Department. The Adjutant General's Office. 3/4/1907-9/18, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Kern,_Philip_-_State-_Pennsylvania_-_Regiment-_2_Riflemen_(Piper%27s),_Pennsylvania_-_DPLA_-_f77fdc65105f3feaea81e164781fe368.jpg",
+   "title": "Kern, Philip - State- Pennsylvania - Regiment- 2 Riflemen (Piper's), Pennsylvania - DPLA - f77fdc65105f3feaea81e164781fe368.jpg",
+   "q": "Philip Kern"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: Diego Delso, CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:The_White_House,_Washington,_D.C._USA2.jpg",
+   "title": "The White House, Washington, D.C. USA2.jpg",
+   "q": "White House Washington DC"
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: Elizabeth K. Joseph from San Francisco, United States, CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Skyline_of_Havana_DSC01711_(37621328844).jpg",
+   "title": "Skyline of Havana DSC01711 (37621328844).jpg",
+   "q": "Havana skyline"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: U.S. Department of State, 2015, Public domain (US government, DVIDS)",
+   "old": true,
+   "rel": true,
+   "page": "https://www.dvidshub.net/video/415693/hanging-cuban-flag",
+   "title": "Hanging of Cuban Flag",
+   "q": "Cuba flag",
+   "seg": 0
+  }
+ ],
+ "ipa": {
+  "Cuh-rib-ee-uhn": "kəˈɹɪbiən"
+ },
+ "ms_voice": "en-US-Brian:DragonHDLatestNeural",
+ "ms_fallback": "en-US-BrianNeural",
+ "ms_rate": "+0%",
+ "ms_pitch": "+0Hz",
+ "ms_volume": "+0%",
+ "ms_punch": "soft"
+}
