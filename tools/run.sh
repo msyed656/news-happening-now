@@ -33,7 +33,7 @@ node -e "
 const fs=require('fs');const p='data/state.json';const s=fs.existsSync(p)?JSON.parse(fs.readFileSync(p)):{covered:[],styleIdx:-1,voice:'brian',log:[]};
 const r=JSON.parse(fs.readFileSync('$D/rotation.json'));const u=fs.existsSync('$D/upload.json')?JSON.parse(fs.readFileSync('$D/upload.json')):null;
 s.styleIdx=r.styleIdx;s.lastStyle=r.style;s.voice=r.voiceState||r.voice;s.covered.push({title:r.story,topic:r.topic||'',kind:'$KIND',flavor:r.flavor||'news',at:new Date().toISOString()});s.covered=s.covered.slice(-200);
-const ue=fs.existsSync('$D/upload.log')&&!u?fs.readFileSync('$D/upload.log','utf8').slice(-300):null;s.log.push({at:new Date().toISOString(),kind:'$KIND',flavor:r.flavor||'news',dir:'$D',style:r.style,comp:r.comp||'studio',voice:r.voice,youtube:u&&u.url,upload_error:ue});s.log=s.log.slice(-300);fs.mkdirSync('data',{recursive:true});fs.writeFileSync(p,JSON.stringify(s,null,1));"
+const ue=fs.existsSync('$D/upload.log')&&!u?fs.readFileSync('$D/upload.log','utf8').slice(-300):null;s.log.push({at:new Date().toISOString(),kind:'$KIND',flavor:r.flavor||'news',dir:'$D',style:r.style,comp:r.comp||'studio',design:r.design,voice:r.voice,youtube:u&&u.url,upload_error:ue});s.log=s.log.slice(-300);fs.mkdirSync('data',{recursive:true});fs.writeFileSync(p,JSON.stringify(s,null,1));"
 # keep the repo small: the video goes to YouTube + artifacts, not git
 rm -rf "$D/render" "$D/public" "$D/vo"/*.mp3
 echo "$D" > .last-story

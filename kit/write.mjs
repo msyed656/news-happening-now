@@ -1,6 +1,7 @@
 // Story desk: finds what is trending in WORLD news right now, reads real articles about it (kit/research.mjs, free), and writes
 // spec.json + package.json for one video. Facts come only from the sources found; 2+ independent outlets or no video.
 // usage: node kit/write.mjs <short|long> <outDir>   env: GEMINI_API_KEY [GEMINI_MODEL]   state: data/state.json
+import { DESIGNS, pickDesign } from './designs.mjs';
 import fs from 'node:fs'; import path from 'node:path'; import './ai-fallback.mjs'; import { findArticles } from './research.mjs'; import { quoteProblem } from './quotes.mjs';
 const [kind = 'short', OUT] = process.argv.slice(2);
 // optional TOPIC (regex), e.g. TOPIC='Gaza|West Bank|Palestin': only stories about it, from its own Google News search
@@ -154,8 +155,10 @@ ${FLAVOR === 'mystery' ? `- This is a MYSTERY video: a strange, unexplained or a
 - PICTURES (Short): real video of the story is what keeps viewers, so show it in most scenes. Use mostly headline and photo scenes (at most 2 number/quote/list/versus/map scenes), and on EVERY headline and photo scene add "photo":"auto" and "see":"the Wikimedia Commons search term for exactly the person, place or thing that scene talks about" (full proper names, e.g. "Benjamin Netanyahu", "Port of Rotterdam"). Do not put the named person in a quote scene unless a headline or photo scene also shows them.`}
 - tone: "tragedy" if people died or were hurt, a disaster, war casualties or crime victims; "conflict" for war/politics without casualties; "history" if it is mainly about the past; "science" for science/space/health discoveries; "light" for odd/fun stories; else "serious".
 
+${long ? '' : `- design: the picture world that fits THIS story's subject. Choose from: ${Object.entries(DESIGNS).map(([k, v]) => `"${k}" = ${v}`).join('; ')}. Give the best fit first, then a second one ONLY if it truly fits the subject too.
+`}
 Return ONLY JSON:
-{"tone":"...","region":"short place name","title":"YouTube title, under 70 characters, accurate, no clickbait: name the main person or country AND the conflict, stakes or most surprising thing they said or did (e.g. 'Trump Tells G20 Leaders He Lacks Respect For A Few'); never a bare event label like 'Summit Concludes', 'X Hosts Y', 'Leaders Meet'${long ? '' : ', ends with #shorts'}","description_first":"2-3 neutral sentences summarising the confirmed facts","tags":["8 to 12 audience search terms"],"image_queries":["${long ? '4' : '2'} Wikimedia Commons search terms for real photos of the place, people or objects (e.g. 'Seoul skyline', 'Port of Rotterdam')"],"footage_queries":["${long ? '20' : '10'} short Wikimedia Commons search terms, every one about THIS story's people, place, objects or event (nothing generic like 'city street' or 'crowd') (2-3 words, place first) for REAL news footage of the place and event, always naming the country for an institution other countries share (e.g. 'US House of Representatives chamber', never 'House of Representatives' alone), e.g. 'Gaza aid trucks', 'Gaza rubble', 'Khan Younis', 'Kyiv air raid'; real footage is shown before photos, so make these concrete"],"scenes":[{"id":"hook","text":"...","src":"...","vis":{...}}]}`;
+{"tone":"...",${long ? '' : '"design":["best","second or leave out"],'}"region":"short place name","title":"YouTube title, under 70 characters, accurate, no clickbait: name the main person or country AND the conflict, stakes or most surprising thing they said or did (e.g. 'Trump Tells G20 Leaders He Lacks Respect For A Few'); never a bare event label like 'Summit Concludes', 'X Hosts Y', 'Leaders Meet'${long ? '' : ', ends with #shorts'}","description_first":"2-3 neutral sentences summarising the confirmed facts","tags":["8 to 12 audience search terms"],"image_queries":["${long ? '4' : '2'} Wikimedia Commons search terms for real photos of the place, people or objects (e.g. 'Seoul skyline', 'Port of Rotterdam')"],"footage_queries":["${long ? '20' : '10'} short Wikimedia Commons search terms, every one about THIS story's people, place, objects or event (nothing generic like 'city street' or 'crowd') (2-3 words, place first) for REAL news footage of the place and event, always naming the country for an institution other countries share (e.g. 'US House of Representatives chamber', never 'House of Representatives' alone), e.g. 'Gaza aid trucks', 'Gaza rubble', 'Khan Younis', 'Kyiv air raid'; real footage is shown before photos, so make these concrete"],"scenes":[{"id":"hook","text":"...","src":"...","vis":{...}}]}`;
 const repair = (t) => JSON.parse(t.replace(/^```(json)?|```$/gm, '').replace(/([{,]\s*)([A-Za-z_][\w]*)\s*:/g, '$1"$2":').replace(/,\s*([}\]])/g, '$1'));
 let out = null; let fix = '';
 for (let k = 0; k < (long ? 4 : 3) && !out; k++) {
@@ -266,16 +269,20 @@ const voiceState = long || FLAVOR === 'mystery' ? (state.voice || 'brian') : voi
 // ---------- 5. write the story folder ----------
 const date = new Date().toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric', timeZone: 'UTC' });
 // LOOK TRIAL (operator, 24 Dec: 3 days, keep it only if it improves the channel): every other Short uses the paper-globe
-// "atlas" look. The order flips each day, so both looks get every time slot and every flavor. LOOK=atlas|studio forces one.
+// "atlas" look. The order flips each day, so both looks get every time slot and every flavor. LOOK=studio, explainer (topic picks the design) or a design name forces one.
 const TRIAL = ['2026-12-25T03:00:00Z', '2026-12-28T03:00:00Z'].map((x) => Date.parse(x));
 const slotAt = Date.parse(process.env.START_AFTER || '') || Date.now(); const slotNo = Math.floor((slotAt / 1000 - 420 + 900) / 1800);
-const comp = long ? 'studio' : ['atlas', 'studio'].includes(process.env.LOOK) ? process.env.LOOK
-  : slotAt >= TRIAL[0] && slotAt < TRIAL[1] && (slotNo + Math.floor(slotNo / 48)) % 2 === 0 ? 'atlas' : 'studio';
-const spec = { id: path.basename(OUT), flavor: FLAVOR, format: long ? 'long' : 'short', style, tone: out.tone, comp, voice: { puck: 'am_puck', serena: 'ms:en-US-SerenaMultilingualNeural', brian: 'ms:en-US-BrianNeural' }[voice], date, region: out.region, title: out.title, story: story.title,
+const comp0 = long || process.env.LOOK === 'studio' ? 'studio'
+  : DESIGNS[process.env.LOOK] || process.env.LOOK === 'explainer' || (slotAt >= TRIAL[0] && slotAt < TRIAL[1] && (slotNo + Math.floor(slotNo / 48)) % 2 === 0) ? 'explainer' : 'studio';
+// EXPLAINER DESIGN (operator, 25 Dec: vary the designs, always one that suits the topic): the globe is now one of eight
+const lastDesign = [...(state.log || [])].reverse().find((x) => x.design || x.comp === 'atlas'); const picked = comp0 !== 'explainer' ? null : DESIGNS[process.env.LOOK] ? { design: process.env.LOOK, why: 'forced' }
+  : pickDesign({ asked: out.design, title: out.title, texts: out.scenes.map((s) => s.text), tone: out.tone, maps: out.scenes.filter((s) => s.vis?.type === 'map').length, last: lastDesign ? lastDesign.design || 'atlas' : '' });
+const design = picked?.design; const comp = design === 'atlas' ? 'atlas' : comp0; if (picked) console.log(`design: ${design} (${picked.why})`);
+const spec = { id: path.basename(OUT), flavor: FLAVOR, format: long ? 'long' : 'short', style, tone: out.tone, comp, design, voice: { puck: 'am_puck', serena: 'ms:en-US-SerenaMultilingualNeural', brian: 'ms:en-US-BrianNeural' }[voice], date, region: out.region, title: out.title, story: story.title,
   sources: story.sources.map((s) => `${s.outlet}: ${s.url}`), image_queries: out.image_queries, footage_queries: out.footage_queries || [], scenes: out.scenes };
 fs.mkdirSync(OUT, { recursive: true });
 fs.writeFileSync(`${OUT}/spec.json`, JSON.stringify(spec, null, 1));
 fs.writeFileSync(`${OUT}/research.md`, `# ${story.title}\n\n${story.facts}\n\n## Sources\n${story.sources.map((s) => `- ${s.outlet}: ${s.url}`).join('\n')}\n`);
 fs.writeFileSync(`${OUT}/package.json`, JSON.stringify({ title: out.title.slice(0, 100), description_first: out.description_first, tags: out.tags, category: '25' }, null, 1));
-fs.writeFileSync(`${OUT}/rotation.json`, JSON.stringify({ styleIdx: si, style, comp, voice, voiceState, story: story.title, topic: story.topic || '', flavor: FLAVOR }));
+fs.writeFileSync(`${OUT}/rotation.json`, JSON.stringify({ styleIdx: si, style, comp, design, voice, voiceState, story: story.title, topic: story.topic || '', flavor: FLAVOR }));
 console.log(`wrote ${OUT}: "${out.title}" style=${style} voice=${voice} tone=${out.tone} scenes=${n} words=${spoken}`);
