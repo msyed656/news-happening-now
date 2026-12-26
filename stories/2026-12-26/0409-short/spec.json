@@ -1,0 +1,274 @@
+{
+ "id": "0409-short",
+ "flavor": "care",
+ "format": "short",
+ "style": "poster",
+ "tone": "serious",
+ "comp": "studio",
+ "voice": "ms:en-US-SerenaMultilingualNeural",
+ "date": "Dec 26, 2026",
+ "region": "United States",
+ "title": "Winter Storms Disrupt Holiday Travel For Millions Across The US #shorts",
+ "story": "Storms are still disrupting travel as the holidays provide no break from winter’s grasp",
+ "sources": [
+  "The Hill: https://thehill.com/homenews/state-watch/6302316-winter-storms-disrupt-christmas-travel/",
+  "DW: https://www.dw.com/en/storms-spark-us-holiday-travel-chaos/a-80293334?maca=en-rss-en-all-1573-rdf"
+ ],
+ "image_queries": [
+  "Boston Logan International Airport",
+  "snow covered highway US"
+ ],
+ "footage_queries": [
+  "Boston Logan airport snow",
+  "New York LaGuardia airport",
+  "winter storm traffic US",
+  "snow plow highway US",
+  "Maine power outage repair",
+  "Chicago O'Hare snow",
+  "Newark Liberty airport",
+  "San Francisco mountain snow",
+  "Oregon snow storm",
+  "Seattle airport winter"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "Over 100 million Americans faced severe winter storms disrupting holiday travel on Christmas Eve and Christmas Day.",
+   "src": "DW",
+   "vis": {
+    "type": "headline",
+    "kicker": "TRAVEL CHAOS",
+    "big": "Storms Disrupt | Holiday Travel",
+    "sub": "Over 100 million Americans preparing to travel",
+    "subAt": "million",
+    "photo": "img-0.jpg",
+    "see": "Boston Logan International Airport",
+    "credit": "File photo: Sharon Hahn Darlin, CC BY 2.0"
+   }
+  },
+  {
+   "id": "01-number",
+   "text": "FlightAware reported more than 11,000 delays and over 800 cancellations by Friday across the country.",
+   "src": "The Hill",
+   "vis": {
+    "type": "number",
+    "title": "Flight Disruptions",
+    "items": [
+     {
+      "value": "11,000",
+      "label": "delays",
+      "at": "11,000"
+     },
+     {
+      "value": "800",
+      "label": "cancellations",
+      "at": "800"
+     }
+    ],
+    "bg": "clip-2.mp4",
+    "credit": "FILE FOOTAGE: NOAA, 2 Ma, Public domain"
+   }
+  },
+  {
+   "id": "02-photo",
+   "text": "Airports including LaGuardia, JFK, Newark, and Boston Logan saw major impacts as storms hit the northeast.",
+   "src": "The Hill",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-0.mp4",
+    "caption": "Major airport delays",
+    "see": "LaGuardia Airport",
+    "at": "Airports",
+    "credit": "FILE FOOTAGE: NOAA, 2 Ma, Public domain"
+   }
+  },
+  {
+   "id": "03-number",
+   "text": "Over 200,000 customers lost power on Friday, with Maine alone accounting for more than 100,000 outages.",
+   "src": "The Hill",
+   "vis": {
+    "type": "number",
+    "title": "Power Outages",
+    "items": [
+     {
+      "value": "200,000",
+      "label": "customers affected",
+      "at": "200,000"
+     },
+     {
+      "value": "100,000",
+      "label": "in Maine",
+      "at": "100,000"
+     }
+    ],
+    "bg": "clip-3.mp4",
+    "credit": "FILE FOOTAGE: Antigng, 2019, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "04-quote",
+   "text": "New Jersey Governor Mikie Sherrill urged drivers to stay off the roads during the storm if possible.",
+   "src": "DW",
+   "vis": {
+    "type": "quote",
+    "quote": "The safest option this Christmas Eve is to stay off the roads",
+    "who": "Mikie Sherrill, Governor",
+    "at": "Sherrill",
+    "bg": "clip-4.mp4",
+    "credit": "FILE FOOTAGE: BLM Oregon &amp; Washington, Take, Public domain"
+   },
+   "say": "New Jersey Governor Mikey Sherrill urged drivers to stay off the roads during the storm if possible."
+  },
+  {
+   "id": "05-photo",
+   "text": "Pacific storms are bringing heavy mountain snow to the West into next week as weather alerts continue.",
+   "src": "DW",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-1.mp4",
+    "caption": "Mountain snow in the West",
+    "see": "Cascade Range snow",
+    "at": "Pacific",
+    "credit": "FILE FOOTAGE: NOAA, 2 Ma, Public domain"
+   }
+  },
+  {
+   "id": "06-outro",
+   "text": "How can transportation networks better prepare for severe holiday storms? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How can networks better prepare for holiday storms?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Sharon Hahn Darlin, CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Logan_International_Airport_(BOS),_Boston,_Massachusetts_June_2024.jpg",
+   "title": "Logan International Airport (BOS), Boston, Massachusetts June 2024.jpg",
+   "q": "Boston Logan International Airport"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: Ptrump16, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LaGuardia_Airport_-_Piedmont_-_US_Airways_-_JetBlue.jpg",
+   "title": "LaGuardia Airport - Piedmont - US Airways - JetBlue.jpg",
+   "q": "LaGuardia Airport"
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: Jeff Schmaltz, MODIS Land Rapid Response Team, NASA GSFC, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Snow_covered_peaks_of_the_Cascade_Range_(MODIS_2015-06-21).jpg",
+   "title": "Snow covered peaks of the Cascade Range (MODIS 2015-06-21).jpg",
+   "q": "Cascade Range snow"
+  },
+  {
+   "file": "img-3.jpg",
+   "credit": "File photo: Oleg Yunakov, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:BOSTON_sign_located_inside_Boston_Logan_International_Airport_(BOS).jpg",
+   "title": "BOSTON sign located inside Boston Logan International Airport (BOS).jpg",
+   "q": "Boston Logan International Airport"
+  },
+  {
+   "file": "img-4.jpg",
+   "credit": "File photo: LassenNPS, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Snow-covered_Highway_(15851236107).jpg",
+   "title": "Snow-covered Highway (15851236107).jpg",
+   "q": "snow covered highway US"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: NOAA, 2 Ma, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Monumental_U_S_Storm_Brings_Severe_Winter_Weather_Coast_to_Coast_(NESDIS_2023-03-02_2023_03_03_Winter_Storm_Coast_to_Coast_NO_TEXT).webm",
+   "title": "Monumental U S Storm Brings Severe Winter Weather Coast to Coast (NESDIS 2023-03-02 2023 03 03 Winter Storm Coast to Coast NO TEXT).webm",
+   "q": "winter storm traffic US",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: NOAA, 2 Ma, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Monumental_U_S_Storm_Brings_Severe_Winter_Weather_Coast_to_Coast_(NESDIS_2023-03-02_2023_03_03_Winter_Storm_Coast_to_Coast_NO_TEXT).webm",
+   "title": "Monumental U S Storm Brings Severe Winter Weather Coast to Coast (NESDIS 2023-03-02 2023 03 03 Winter Storm Coast to Coast NO TEXT).webm",
+   "q": "winter storm traffic US",
+   "seg": 1
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "FILE FOOTAGE: NOAA, 2 Ma, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Monumental_U_S_Storm_Brings_Severe_Winter_Weather_Coast_to_Coast_(NESDIS_2023-03-02_2023_03_03_Winter_Storm_Coast_to_Coast_NO_TEXT).webm",
+   "title": "Monumental U S Storm Brings Severe Winter Weather Coast to Coast (NESDIS 2023-03-02 2023 03 03 Winter Storm Coast to Coast NO TEXT).webm",
+   "q": "winter storm traffic US",
+   "seg": 2
+  },
+  {
+   "file": "clip-3.mp4",
+   "credit": "FILE FOOTAGE: Antigng, 2019, CC BY-SA 4.0",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:A_westbound_Amtrak_train_passing_through_the_Newark_Airport_Station.webm",
+   "title": "A westbound Amtrak train passing through the Newark Airport Station.webm",
+   "q": "Newark Liberty airport",
+   "seg": 0
+  },
+  {
+   "file": "clip-4.mp4",
+   "credit": "FILE FOOTAGE: BLM Oregon &amp; Washington, Take, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Oregon_Coast_storm_from_Yaquina_Head_Lighthouse_(27948706519).webm",
+   "title": "Oregon Coast storm from Yaquina Head Lighthouse (27948706519).webm",
+   "q": "Oregon snow storm",
+   "seg": 0
+  },
+  {
+   "file": "clip-5.mp4",
+   "credit": "FILE FOOTAGE: BLM Oregon &amp; Washington, Take, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Oregon_Coast_storm_from_Yaquina_Head_Lighthouse_(27948706519).webm",
+   "title": "Oregon Coast storm from Yaquina Head Lighthouse (27948706519).webm",
+   "q": "Oregon snow storm",
+   "seg": 1
+  },
+  {
+   "file": "clip-6.mp4",
+   "credit": "FILE FOOTAGE: EgorovaSvetlana, 2023, CC BY-SA 4.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:George_Rhoads_Exercise_in_Fugality_Logan_Airport_Terminal_E_Boston_Massachusetts_2008.webm",
+   "title": "George Rhoads Exercise in Fugality Logan Airport Terminal E Boston Massachusetts 2008.webm",
+   "q": "Boston Logan International Airport",
+   "seg": 0
+  },
+  {
+   "file": "clip-7.mp4",
+   "credit": "FILE FOOTAGE: EgorovaSvetlana, 2023, CC BY-SA 4.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:George_Rhoads_Exercise_in_Fugality_Logan_Airport_Terminal_E_Boston_Massachusetts_2008.webm",
+   "title": "George Rhoads Exercise in Fugality Logan Airport Terminal E Boston Massachusetts 2008.webm",
+   "q": "Boston Logan International Airport",
+   "seg": 1
+  }
+ ],
+ "ipa": {
+  "Mikey": "ˈmaɪki"
+ },
+ "ms_voice": "en-US-Serena:DragonHDLatestNeural",
+ "ms_fallback": "en-US-SerenaMultilingualNeural",
+ "ms_rate": "+0%",
+ "ms_pitch": "+0Hz",
+ "ms_volume": "+0%",
+ "ms_punch": "soft"
+}
