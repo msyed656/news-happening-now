@@ -1,0 +1,196 @@
+{
+ "id": "1039-short",
+ "flavor": "news",
+ "format": "short",
+ "style": "collage",
+ "tone": "light",
+ "comp": "explainer",
+ "design": "chronicle",
+ "voice": "ms:en-US-SerenaMultilingualNeural",
+ "date": "Dec 26, 2026",
+ "region": "United States",
+ "title": "Mega Millions Christmas Drawing Reaches $90 Million Jackpot #shorts",
+ "story": "Mega Millions Christmas drawing: Did anyone win $90M?",
+ "sources": [
+  "MARCA: https://www.marca.com/en/lifestyle/us-news/personal-finance/2026/12/25/mega-millions-winning-numbers-results-for-this-friday-december-25-drawing-for-the-90-million-jackpot.html",
+  "Yahoo: https://www.yahoo.com/news/articles/mega-millions-winning-numbers-friday-040403894.html"
+ ],
+ "image_queries": [
+  "Mega Millions lottery logo",
+  "lottery ticket machine"
+ ],
+ "footage_queries": [
+  "lottery ticket",
+  "Mega Millions drawing",
+  "lottery numbers ball",
+  "Michigan Lottery",
+  "lottery machine",
+  "lottery store",
+  "shopping mall lottery",
+  "lottery win",
+  "cash money",
+  "calendar December"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "A Mega Millions drawing brought an estimated jackpot of $90 million on Christmas Day.",
+   "src": "MARCA",
+   "vis": {
+    "type": "headline",
+    "kicker": "CHRISTMAS DRAWING",
+    "big": "$90M Mega Millions | Jackpot Estimated",
+    "sub": "Drawing held on Christmas",
+    "subAt": "Christmas",
+    "photo": "clip-0.mp4",
+    "see": "Mega Millions logo",
+    "credit": "Footage: Ernest Wilson, Publ, CC BY 3.0"
+   }
+  },
+  {
+   "id": "01-list",
+   "text": "Yahoo reports the winning numbers for December 25 are 3, 18, 30, 42, and 65, with a Mega Ball of 6.",
+   "src": "Yahoo",
+   "vis": {
+    "type": "list",
+    "title": "Winning Numbers",
+    "items": [
+     {
+      "label": "3, 18, 30, 42, 65",
+      "at": "3"
+     },
+     {
+      "label": "Mega Ball 6",
+      "at": "Mega"
+     }
+    ],
+    "bg": "clip-0.mp4",
+    "credit": "Footage: Ernest Wilson, Publ, CC BY 3.0"
+   }
+  },
+  {
+   "id": "02-photo",
+   "text": "Yahoo notes players should check back to see if anyone won the Mega Millions jackpot.",
+   "src": "Yahoo",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-2.mp4",
+    "see": "lottery ticket",
+    "caption": "Check your tickets",
+    "at": "check",
+    "credit": "Footage: Ernest Wilson, Publ, CC BY 3.0"
+   }
+  },
+  {
+   "id": "03-number",
+   "text": "The cash option stands at $37.7 million.",
+   "src": "MARCA",
+   "vis": {
+    "type": "number",
+    "title": "Cash Option",
+    "items": [
+     {
+      "value": "$37.7M",
+      "label": "Cash option",
+      "at": "$37.7"
+     }
+    ],
+    "bg": "clip-2.mp4",
+    "credit": "Footage: Ernest Wilson, Publ, CC BY 3.0"
+   }
+  },
+  {
+   "id": "04-headline",
+   "text": "The next drawing is set for Tuesday, December 29, 2026, at 11 p.m. Eastern Time.",
+   "src": "MARCA",
+   "vis": {
+    "type": "headline",
+    "kicker": "NEXT DRAWING",
+    "big": "$100M Jackpot | December 29",
+    "sub": "Next drawing scheduled",
+    "subAt": "scheduled",
+    "photo": "img-1.jpg",
+    "see": "calendar December",
+    "credit": "File photo: Karen Arnold, CC0"
+   }
+  },
+  {
+   "text": "Marca details that a previous Tuesday drawing on December 22 featured winning numbers of 13, 17, 20, 32, and 50, with Mega Ball 20.",
+   "src": "Marca",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-1.mp4",
+    "caption": "December 22 Numbers",
+    "see": "Mega Millions lottery balls",
+    "credit": "Footage: Ernest Wilson, Publ, CC BY 3.0"
+   },
+   "id": "05-photo"
+  },
+  {
+   "id": "06-outro",
+   "vis": {
+    "type": "outro",
+    "q": "Will you play the next Mega Millions?",
+    "cta": "Follow for news every hour",
+    "bg": "clip-1.mp4",
+    "credit": "Footage: Ernest Wilson, Publ, CC BY 3.0"
+   },
+   "text": "Will you play the next Mega Millions? Tell us in the comments. Follow for news every hour.",
+   "src": ""
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Agathe Röstel (1833 - 1917), Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Agathe_Rostel_The_young_lottery_ticket_sellers.jpg",
+   "title": "Agathe Rostel The young lottery ticket sellers.jpg",
+   "q": "lottery ticket"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: Karen Arnold, CC0",
+   "page": "https://commons.wikimedia.org/wiki/File:December_25_-_calendar_sheet.jpg",
+   "title": "December 25 - calendar sheet.jpg",
+   "q": "calendar December"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "Footage: Ernest Wilson, Publ, CC BY 3.0",
+   "old": false,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Licenced_convenience_store_and_Post_office_with_lottery_in_Leeds_for_Sale._REF_557466._Ernest_Wilson.webm",
+   "title": "Licenced convenience store and Post office with lottery in Leeds for Sale. REF 557466. Ernest Wilson.webm",
+   "q": "lottery store",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "Footage: Ernest Wilson, Publ, CC BY 3.0",
+   "old": false,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Licenced_convenience_store_and_Post_office_with_lottery_in_Leeds_for_Sale._REF_557466._Ernest_Wilson.webm",
+   "title": "Licenced convenience store and Post office with lottery in Leeds for Sale. REF 557466. Ernest Wilson.webm",
+   "q": "lottery store",
+   "seg": 1
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "Footage: Ernest Wilson, Publ, CC BY 3.0",
+   "old": false,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Licenced_convenience_store_and_Post_office_with_lottery_in_Leeds_for_Sale._REF_557466._Ernest_Wilson.webm",
+   "title": "Licenced convenience store and Post office with lottery in Leeds for Sale. REF 557466. Ernest Wilson.webm",
+   "q": "lottery store",
+   "seg": 2
+  }
+ ],
+ "ms_voice": "en-US-Serena:DragonHDLatestNeural",
+ "ms_fallback": "en-US-SerenaMultilingualNeural",
+ "ms_rate": "+0%",
+ "ms_pitch": "+0Hz",
+ "ms_volume": "+0%",
+ "ms_punch": "soft"
+}
