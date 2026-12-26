@@ -1,19 +1,6 @@
 {
  "checks": [
   {
-   "at": "2026-12-21T06:43:08.183Z",
-   "ok": false,
-   "problems": [
-    {
-     "what": "Run 50725161760 failed",
-     "detail": "Azure voice failed: check AZURE_SPEECH_KEY / region, or the free monthly limit.",
-     "fix": "human",
-     "log": "make\tMake the video\t2026-12-21T06:06:09.6523690Z if (spec.pronunciation_hold?.length) throw new Error(`pronunciation still wrong for: ${spec.pronunciation_hold.join(', ')} (add a respelling to kit/qa/news-terms.tsv); not uploaded`);\nmake\tMake the video\t2026-12-21T06:06:09.6525904Z Error: pronunciation still wrong for: Ghebreyesus (add a respelling to kit/qa/news-terms.tsv); not uploaded\nmake\tMake the video\t2026-12-21T06:06:09.6580710Z UPLOAD FAILED: \nmake\tMake the video\t2026-12-21T06:06:09.7902205Z ##[error]Process completed with exit code 1."
-    }
-   ],
-   "actions": []
-  },
-  {
    "at": "2026-12-21T07:13:38.851Z",
    "ok": true,
    "problems": [],
@@ -8985,7 +8972,24 @@
     }
    ],
    "actions": []
+  },
+  {
+   "at": "2026-12-26T20:30:59.980Z",
+   "ok": false,
+   "problems": [
+    {
+     "what": "4-hourly long-form is late",
+     "detail": "last one uploaded 7.6 h ago: https://youtube.com/shorts/NgXqgUmSfuE"
+    },
+    {
+     "what": "Run 51991562844 failed",
+     "detail": "The script did not pass the format gate.",
+     "fix": "retry",
+     "log": "make\tMake the video\t2026-12-26T20:06:25.2367423Z if (!out) throw new Error('script failed the format gate');\nmake\tMake the video\t2026-12-26T20:06:25.2368736Z Error: script failed the format gate\nmake\tMake the video\t2026-12-26T20:06:25.2475935Z ##[error]Process completed with exit code 1."
+    }
+   ],
+   "actions": []
   }
  ],
- "status": "4-hourly long-form is late; Run 51991562844 failed; Run 51981883794 failed"
+ "status": "4-hourly long-form is late; Run 51991562844 failed"
 }
