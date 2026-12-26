@@ -1,0 +1,203 @@
+{
+ "id": "1508-short",
+ "flavor": "news",
+ "format": "short",
+ "style": "editorial",
+ "tone": "tragedy",
+ "comp": "studio",
+ "voice": "ms:en-US-BrianNeural",
+ "date": "Dec 26, 2026",
+ "region": "Ukraine",
+ "title": "Russian Strikes Hit Ukraine After Christmas Ceasefire Expires #shorts",
+ "story": "Russian strikes pummel Ukraine as Christmas ceasefire expires",
+ "sources": [
+  "France 24: https://www.france24.com/en/ukraine-several-russian-strikes-reported-after-christmas-truce-ends",
+  "Fox News: https://www.foxnews.com/world/russia-ukraine-trade-blame-over-drone-strikes-violating-christmas-ceasefire",
+  "Radio Free Europe/Radio Liberty: https://www.rferl.org/a/russia-ukraine-ceasefire-finland-airspace-violation-nato/33927967.html",
+  "New York Post: https://nypost.com/2026/12/25/world-news/two-killed-in-russian-attacks-on-ukraine-during-christmas-ceasefire-agreement-officials/",
+  "BBC: https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss"
+ ],
+ "image_queries": [
+  "Kyiv skyline",
+  "Zaporizhzhia Ukraine"
+ ],
+ "footage_queries": [
+  "Kyiv air raid",
+  "Kyiv damage",
+  "Zaporizhzhia building",
+  "Ukraine missile strikes",
+  "Kyiv street",
+  "Zaporizhzhia apartment",
+  "Ukraine conflict",
+  "Kyiv river",
+  "Ukraine military",
+  "Kyiv winter"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "Russia resumed missile and drone strikes across Ukraine shortly after a US-brokered 48-hour Christmas ceasefire expired, with ballistic missiles striking Kyiv and knocking out water supplies, according to France 24, Radio Free Europe/Radio Liberty, and the BBC.",
+   "src": "France 24, Radio Free Europe/Radio Liberty, BBC",
+   "vis": {
+    "type": "headline",
+    "kicker": "TRUCE ENDED",
+    "big": "Missiles Hit Kyiv | Water Lost",
+    "sub": "France 24 reports strikes",
+    "subAt": "reports",
+    "photo": "img-0.jpg",
+    "see": "Kyiv skyline",
+    "credit": "File photo: Sergey Galyonkin from Raleigh, USA, CC BY-SA 2.0"
+   },
+   "say": "Russia resumed missile and drone strikes across Ukraine shortly after a US-brokered 48-hour Christmas ceasefire expired, with ballistic missiles striking Keev and knocking out water supplies, according to France 24, Radio Free Europe/Radio Liberty, and the BBC."
+  },
+  {
+   "id": "01-number",
+   "text": "France 24 reports at least one person died and thirteen were wounded in the capital.",
+   "src": "France 24",
+   "vis": {
+    "type": "number",
+    "title": "Kyiv Casualties",
+    "items": [
+     {
+      "value": "13",
+      "label": "wounded",
+      "at": "thirteen"
+     }
+    ],
+    "bg": "clip-1.mp4",
+    "credit": "FILE FOOTAGE: EleNte, 2022, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "02-map",
+   "text": "Radio Free Europe reports overnight strikes also hit Zaporizhzhia, Sloviansk, and Odesa.",
+   "src": "Radio Free Europe/Radio Liberty",
+   "vis": {
+    "type": "headline",
+    "big": "Impact Zones"
+   },
+   "say": "Radio Free Europe reports overnight strikes also hit Zaporeezha, slow-vee-ahnsk, and Odesa."
+  },
+  {
+   "id": "03-versus",
+   "text": "During and around the ceasefire period, both Russia and Ukraine accused each other of violating the truce, according to Fox News, Radio Free Europe/Radio Liberty, the New York Post, and the BBC.",
+   "src": "Fox News, Radio Free Europe/Radio Liberty, New York Post, BBC",
+   "vis": {
+    "type": "versus",
+    "left": {
+     "label": "Ukraine",
+     "value": "7383 violations"
+    },
+    "right": {
+     "label": "Russia",
+     "value": "3210 violations",
+     "at": "ceasefire"
+    },
+    "bg": "clip-2.mp4",
+    "credit": "FILE FOOTAGE: EleNte, 2022, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "04-quote",
+   "text": "Ukrainian President Volodymyr Zelenskyy said, \"It would be even better not to return to war after these ceasefires.\"",
+   "src": "Fox News",
+   "vis": {
+    "type": "quote",
+    "quote": "It would be even better not to return to war after these ceasefires",
+    "who": "Volodymyr Zelenskyy, President",
+    "at": "Zelenskyy",
+    "bg": "clip-0.mp4",
+    "credit": "FILE FOOTAGE: EleNte, 2022, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "05-photo",
+   "text": "Two more holiday pauses are scheduled for New Year and Orthodox Christmas.",
+   "src": "New York Post",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-0.mp4",
+    "caption": "More pauses scheduled",
+    "at": "scheduled",
+    "see": "Volodymyr Zelenskyy",
+    "credit": "FILE FOOTAGE: EleNte, 2022, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "06-outro",
+   "text": "How can future holiday ceasefires actually hold? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How can holiday ceasefires hold?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Sergey Galyonkin from Raleigh, USA, CC BY-SA 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Kyiv_skyline_(15688086793).jpg",
+   "title": "Kyiv skyline (15688086793).jpg",
+   "q": "Kyiv skyline"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: Dati Bendo / European Union, 2026 / EC - Audiovisual Service, CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Volodymyr_Zelenskyy_speaking_during_the_2026_NATO_Summit_in_Ankara,_T%C3%BCrkiye.jpg",
+   "title": "Volodymyr Zelenskyy speaking during the 2026 NATO Summit in Ankara, Türkiye.jpg",
+   "q": "Volodymyr Zelenskyy"
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: Sergey Ashmarin, CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Railroad_near_Kakhovka_Reservoir_-_Zaporizhzhia,_Ukraine_-_panoramio.jpg",
+   "title": "Railroad near Kakhovka Reservoir - Zaporizhzhia, Ukraine - panoramio.jpg",
+   "q": "Zaporizhzhia Ukraine"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: EleNte, 2022, CC BY-SA 4.0",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Exhibition_Of_Destroyed_Russian_Military_Equipment_For_Independence_Day_Of_Ukraine_2022-08-21_By_Elente.webm",
+   "title": "Exhibition Of Destroyed Russian Military Equipment For Independence Day Of Ukraine 2022-08-21 By Elente.webm",
+   "q": "Ukraine military",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: EleNte, 2022, CC BY-SA 4.0",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Exhibition_Of_Destroyed_Russian_Military_Equipment_For_Independence_Day_Of_Ukraine_2022-08-21_By_Elente.webm",
+   "title": "Exhibition Of Destroyed Russian Military Equipment For Independence Day Of Ukraine 2022-08-21 By Elente.webm",
+   "q": "Ukraine military",
+   "seg": 1
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "FILE FOOTAGE: EleNte, 2022, CC BY-SA 4.0",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Exhibition_Of_Destroyed_Russian_Military_Equipment_For_Independence_Day_Of_Ukraine_2022-08-21_By_Elente.webm",
+   "title": "Exhibition Of Destroyed Russian Military Equipment For Independence Day Of Ukraine 2022-08-21 By Elente.webm",
+   "q": "Ukraine military",
+   "seg": 2
+  }
+ ],
+ "ipa": {
+  "Keev": "ˈkiːv",
+  "Zaporeezha": "ˌzæpoˈɹiːʒə",
+  "slow-vee-ahnsk": "sloʊˈvjɑːnsk"
+ },
+ "ms_voice": "en-US-Brian:DragonHDLatestNeural",
+ "ms_fallback": "en-US-BrianNeural",
+ "ms_rate": "+0%",
+ "ms_pitch": "+0Hz",
+ "ms_volume": "+0%",
+ "ms_punch": "soft"
+}
