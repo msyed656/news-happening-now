@@ -1,0 +1,195 @@
+{
+ "id": "1138-short",
+ "flavor": "care",
+ "format": "short",
+ "style": "editorial",
+ "tone": "serious",
+ "comp": "explainer",
+ "design": "storm",
+ "voice": "ms:en-US-BrianNeural",
+ "date": "Dec 26, 2026",
+ "region": "Malibu",
+ "title": "Pacific Coast Highway Closed by Malibu Landslide #shorts",
+ "story": "Landslide shuts down Pacific Coast Highway near Malibu",
+ "sources": [
+  "News Channel 3-12: https://keyt.com/news/ventura-county/2026/12/25/landslide-shuts-down-pacific-coast-highway-just-north-of-sycamore-canyon-road/",
+  "Santa Monica Observed: https://www.smobserved.com/story/2026/12/28/news/landslide-shuts-down-pch-near-malibu-on-christmas-day-closure-indefinite/10281.html",
+  "Yahoo: https://www.yahoo.com/news/videos/massive-christmas-landslide-shuts-down-083200898.html"
+ ],
+ "image_queries": [
+  "Pacific Coast Highway",
+  "Point Mugu State Park"
+ ],
+ "footage_queries": [
+  "Pacific Coast Highway landslide",
+  "Malibu highway closure",
+  "California mudslide debris",
+  "Pacific Coast Highway",
+  "Point Mugu California",
+  "Ventura County highway",
+  "Caltrans road crew",
+  "Sycamore Cove Beach",
+  "Malibu coastal road",
+  "US 101 California"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "A massive landslide blocked the Pacific Coast Highway near Malibu in both directions.",
+   "src": "Santa Monica Observed",
+   "vis": {
+    "type": "headline",
+    "kicker": "HIGHWAY CLOSED",
+    "big": "Malibu Landslide | Blocks PCH",
+    "sub": "Debris covers all lanes",
+    "subAt": "Malibu",
+    "photo": "img-0.jpg",
+    "see": "Pacific Coast Highway",
+    "credit": "File photo: METRO96, CC BY-SA 3.0",
+    "photo2": "img-3.jpg",
+    "credit2": "File photo: CaliforniaFoghorn, CC BY 4.0"
+   }
+  },
+  {
+   "id": "01-photo",
+   "text": "Rocks and dirt piled high from the cliff face to the ocean-side guardrail near Sycamore Cove Beach.",
+   "src": "News Channel 3-12",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-1.mp4",
+    "see": "Sycamore Cove Beach",
+    "caption": "Debris blocks all lanes",
+    "at": "Beach",
+    "credit": "FILE FOOTAGE: U.S. Army Corps of Engineers, Los Angeles District, 2025, Public domain (US government, DVIDS)",
+    "photo2": "img-4.jpg",
+    "credit2": "File photo: Photograph by Mike Peel (www.mikepeel.net)., CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "02-photo",
+   "text": "The emergency road closure forced motorists traveling between Ventura County and Malibu onto inland detours.",
+   "src": "Santa Monica Observed",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-2.mp4",
+    "see": "Point Mugu",
+    "caption": "Drivers forced onto detours",
+    "at": "detours",
+    "credit": "FILE FOOTAGE: U.S. Army Corps of Engineers, Los Angeles District, 2025, Public domain (US government, DVIDS)"
+   }
+  },
+  {
+   "id": "03-quote",
+   "text": "Caltrans officials say to avoid the area because the duration of the closure remains unknown.",
+   "src": "Santa Monica Observed",
+   "vis": {
+    "type": "quote",
+    "quote": "Please avoid the area",
+    "who": "Caltrans District 7",
+    "at": "area",
+    "bg": "clip-0.mp4",
+    "credit": "FILE FOOTAGE: U.S. Army Corps of Engineers, Los Angeles District, 2025, Public domain (US government, DVIDS)"
+   }
+  },
+  {
+   "id": "04-photo",
+   "text": "Geotechnical engineers are monitoring the slope to see when road crews can safely remove the debris.",
+   "src": "News Channel 3-12",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-0.mp4",
+    "see": "Caltrans road crew",
+    "caption": "Engineers monitor unstable slope",
+    "at": "slope",
+    "credit": "FILE FOOTAGE: U.S. Army Corps of Engineers, Los Angeles District, 2025, Public domain (US government, DVIDS)"
+   }
+  },
+  {
+   "id": "05-outro",
+   "text": "How can coastal highways stay safe from recurring landslides? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How can coastal highways stay safe from landslides?",
+    "cta": "Follow for news every hour",
+    "bg": "clip-1.mp4",
+    "credit": "FILE FOOTAGE: U.S. Army Corps of Engineers, Los Angeles District, 2025, Public domain (US government, DVIDS)"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: METRO96, CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Pacific_Coast_Highway_Line_450X_freeway_station.JPG",
+   "title": "Pacific Coast Highway Line 450X freeway station.JPG",
+   "q": "Pacific Coast Highway"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: Tony Webster, CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Sycamore_Cove_Beach_-_Malibu_-_Ventura_County_-_California.jpg",
+   "title": "Sycamore Cove Beach - Malibu - Ventura County - California.jpg",
+   "q": "Sycamore Cove Beach"
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: King of Hearts, CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Point_Mugu_September_2013_006.jpg",
+   "title": "Point Mugu September 2013 006.jpg",
+   "q": "Point Mugu"
+  },
+  {
+   "file": "img-3.jpg",
+   "credit": "File photo: CaliforniaFoghorn, CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Partial_view_of_Malibu_Feed_Bin_from_parking_lot_toward_intersection_of_Topanga_Canyon_Blvd_and_Pacific_Coast_Highway_2024.jpg",
+   "title": "Partial view of Malibu Feed Bin from parking lot toward intersection of Topanga Canyon Blvd and Pacific Coast Highway 2024.jpg",
+   "q": "Pacific Coast Highway"
+  },
+  {
+   "file": "img-4.jpg",
+   "credit": "File photo: Photograph by Mike Peel (www.mikepeel.net)., CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Highway_1,_Point_Mugu_State_Park_3.jpg",
+   "title": "Highway 1, Point Mugu State Park 3.jpg",
+   "q": "Point Mugu State Park"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: U.S. Army Corps of Engineers, Los Angeles District, 2025, Public domain (US government, DVIDS)",
+   "old": true,
+   "rel": true,
+   "page": "https://www.dvidshub.net/video/969541/b-roll-clearing-final-fema-assigned-parcel-pacific-coast-highway",
+   "title": "b-roll clearing final FEMA-assigned parcel on Pacific Coast Highway",
+   "q": "Pacific Coast Highway",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: U.S. Army Corps of Engineers, Los Angeles District, 2025, Public domain (US government, DVIDS)",
+   "old": true,
+   "rel": true,
+   "page": "https://www.dvidshub.net/video/968092/southern-california-wildfire-debris-removal",
+   "title": "Southern California Wildfire Debris Removal",
+   "q": "Pacific Coast Highway",
+   "seg": 0
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "FILE FOOTAGE: U.S. Army Corps of Engineers, Los Angeles District, 2025, Public domain (US government, DVIDS)",
+   "old": true,
+   "rel": true,
+   "page": "https://www.dvidshub.net/video/956367/wildfire-debris-removal-malibu",
+   "title": "Wildfire Debris Removal in Malibu",
+   "q": "Pacific Coast Highway",
+   "seg": 0
+  }
+ ],
+ "ms_voice": "en-US-Brian:DragonHDLatestNeural",
+ "ms_fallback": "en-US-BrianNeural",
+ "ms_rate": "+0%",
+ "ms_pitch": "+0Hz",
+ "ms_volume": "+0%",
+ "ms_punch": "soft"
+}
