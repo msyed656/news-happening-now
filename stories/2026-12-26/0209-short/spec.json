@@ -1,0 +1,220 @@
+{
+ "id": "0209-short",
+ "flavor": "mystery",
+ "format": "short",
+ "style": "journalism",
+ "tone": "conflict",
+ "comp": "studio",
+ "voice": "ms:en-US-SerenaMultilingualNeural",
+ "date": "Dec 26, 2026",
+ "region": "Japan",
+ "title": "Japan Approves Record Defense Budget with VLS Submarine Plans #shorts",
+ "story": "Japan Approves Record Draft Defense Budget with VLS Submarine Plans",
+ "sources": [
+  "Naval News: https://www.navalnews.com/naval-news/2026/12/japan-fy2027-draft-defense-budget-vls-submarine/",
+  "Fakti.bg: https://fakti.bg/en/biznes/1114712-japan-approves-record-15166-trillion-budget",
+  "Stars and Stripes: https://www.stripes.com/theaters/asia_pacific/2026-12-25/japan-defense-spending-record-us-forces-japan-23857284.html",
+  "Euronews: https://www.euronews.com/2026/12/25/japan-approves-a-record-773-billion-defence-budget",
+  "The Defense Post: https://thedefensepost.com/2026/12/25/japan-approves-record-82-7-billion-defense-budget-for-fiscal-2027/"
+ ],
+ "image_queries": [
+  "Prime Minister Sanae Takaichi",
+  "Japan Maritime Self-Defense Force submarine"
+ ],
+ "footage_queries": [
+  "Japan Prime Minister office",
+  "Japan Maritime Self-Defense Force submarine",
+  "Japan Ministry of Defense Tokyo",
+  "Japan Self Defense Forces",
+  "Yokosuka naval base",
+  "Mageshima Island",
+  "US Forces Japan",
+  "Japan submarine fleet",
+  "Tokyo Diet building",
+  "Japanese destroyer"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "Japan just approved a record 13.39 trillion yen defense budget for fiscal 2027.",
+   "src": "Naval News, Stars and Stripes",
+   "vis": {
+    "type": "headline",
+    "kicker": "RECORD BUDGET",
+    "big": "Japan Approves | Defense Budget",
+    "sub": "13.39 trillion yen for FY2027",
+    "subAt": "yen",
+    "photo": "clip-3.mp4",
+    "see": "Japan Prime Minister office",
+    "credit": "Footage: Commander, Submarine Group Seven, 2026, Public domain (US government, DVIDS)"
+   }
+  },
+  {
+   "id": "01-number",
+   "text": "The massive spending plan marks a nearly 50% increase from the initial budget.",
+   "src": "Naval News, Euronews",
+   "vis": {
+    "type": "number",
+    "title": "Defense Budget Increase",
+    "items": [
+     {
+      "value": "48.2%",
+      "label": "increase from current budget",
+      "at": "increase"
+     }
+    ],
+    "bg": "clip-2.mp4",
+    "credit": "FILE FOOTAGE: Somers Steelman, 2016, Public domain"
+   }
+  },
+  {
+   "id": "02-quote",
+   "text": "Prime Minister Sanae Takaichi described the budgetary framework as part of a policy for a \"strong and prosperous Japan.\"",
+   "src": "Fakti.bg",
+   "vis": {
+    "type": "quote",
+    "quote": "strong and prosperous Japan.",
+    "who": "Sanae Takaichi, Prime Minister",
+    "at": "Japan",
+    "bg": "clip-0.mp4",
+    "credit": "FILE FOOTAGE: Somers Steelman, 2016, Public domain"
+   },
+   "say": "Prime Minister Sah-nah-ay Tah-cah-ee-chee described the budgetary framework as part of a policy for a \"strong and prosperous Japan.\""
+  },
+  {
+   "id": "03-list",
+   "text": "Funding targets vertical launching system submarine plans, hypersonic guided missile development, and artificial intelligence integration.",
+   "src": "Naval News, The Defense Post",
+   "vis": {
+    "type": "list",
+    "title": "Key Allocations",
+    "items": [
+     {
+      "label": "VLS submarine plans",
+      "at": "submarine"
+     },
+     {
+      "label": "Hypersonic missiles",
+      "at": "development"
+     },
+     {
+      "label": "AI integration",
+      "at": "integration"
+     }
+    ],
+    "bg": "clip-2.mp4",
+    "credit": "FILE FOOTAGE: Somers Steelman, 2016, Public domain"
+   },
+   "say": "Funding targets vertical launching system submuhreen plans, hypersonic guided missile development, and artificial intelligence integration."
+  },
+  {
+   "id": "04-headline",
+   "text": "The budget document states that the spending plan focuses on \"combating 'new ways of warfare' and strengthening the capabilities to 'deter, counter, and eliminate invasion of our nation and to sustain such posture.'\"",
+   "src": "Stars and Stripes",
+   "vis": {
+    "type": "headline",
+    "kicker": "STRATEGY",
+    "big": "Deterring | Invasion",
+    "sub": "Combating new ways of warfare",
+    "subAt": "warfare",
+    "photo": "clip-0.mp4",
+    "see": "Japan Ministry of Defense Tokyo",
+    "credit": "FILE FOOTAGE: Somers Steelman, 2016, Public domain"
+   }
+  },
+  {
+   "id": "05-headline",
+   "text": "Parliamentary approval is still required before the fiscal year begins in April.",
+   "src": "Naval News, Fakti.bg",
+   "vis": {
+    "type": "headline",
+    "kicker": "NEXT STEPS",
+    "big": "Diet Approval | Still Required",
+    "sub": "Fiscal year begins in April",
+    "subAt": "April",
+    "photo": "clip-1.mp4",
+    "see": "Tokyo Diet building",
+    "credit": "FILE FOOTAGE: Somers Steelman, 2016, Public domain"
+   }
+  },
+  {
+   "id": "06-outro",
+   "text": "How will this historic spending shift regional security? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How will this shift regional security?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Immediate source: MOFA/Japanese Embassy to South Africa, pro, CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Official_portrait_of_Sanae_Takaichi,_Prime_Minister_of_Japan_(HD).jpg",
+   "title": "Official portrait of Sanae Takaichi, Prime Minister of Japan (HD).jpg",
+   "q": "Prime Minister Sanae Takaichi"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: MIKI Yoshihito from Sapporo City,Hokkaido., JAPAN, CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Nuclear_Submarine_%22SEIRYU%22_%3F_-_Japan_Maritime_Self-Defense_Force._(47978766136).jpg",
+   "title": "Nuclear Submarine \"SEIRYU\" ? - Japan Maritime Self-Defense Force. (47978766136).jpg",
+   "q": "Japan Maritime Self-Defense Force submarine"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: Somers Steelman, 2016, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Japan_Maritime_Self-Defense_Force_Destroyer_Helicopter_Ship_JS_Hyuga_(DDH_181)Departs_Joint_Base_Pearl_Harbor-Hickam_Following_the_Conclusion_of_RIMPAC_2016.ogv",
+   "title": "Japan Maritime Self-Defense Force Destroyer Helicopter Ship JS Hyuga (DDH 181)Departs Joint Base Pearl Harbor-Hickam Following the Conclusion of RIMPAC 2016.ogv",
+   "q": "Japan Maritime Self-Defense Force submarine",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: Somers Steelman, 2016, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Japan_Maritime_Self-Defense_Force_Destroyer_Helicopter_Ship_JS_Hyuga_(DDH_181)Departs_Joint_Base_Pearl_Harbor-Hickam_Following_the_Conclusion_of_RIMPAC_2016.ogv",
+   "title": "Japan Maritime Self-Defense Force Destroyer Helicopter Ship JS Hyuga (DDH 181)Departs Joint Base Pearl Harbor-Hickam Following the Conclusion of RIMPAC 2016.ogv",
+   "q": "Japan Maritime Self-Defense Force submarine",
+   "seg": 1
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "FILE FOOTAGE: Somers Steelman, 2016, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Japan_Maritime_Self-Defense_Force_Destroyer_Helicopter_Ship_JS_Hyuga_(DDH_181)Departs_Joint_Base_Pearl_Harbor-Hickam_Following_the_Conclusion_of_RIMPAC_2016.ogv",
+   "title": "Japan Maritime Self-Defense Force Destroyer Helicopter Ship JS Hyuga (DDH 181)Departs Joint Base Pearl Harbor-Hickam Following the Conclusion of RIMPAC 2016.ogv",
+   "q": "Japan Maritime Self-Defense Force submarine",
+   "seg": 2
+  },
+  {
+   "file": "clip-3.mp4",
+   "credit": "Footage: Commander, Submarine Group Seven, 2026, Public domain (US government, DVIDS)",
+   "old": false,
+   "rel": true,
+   "page": "https://www.dvidshub.net/video/1031503/uss-toledo-ssn-769-pulls-into-commander-fleet-activities-yokosuka",
+   "title": "USS Toledo (SSN 769) pulls into Commander, Fleet Activities Yokosuka",
+   "q": "Japan submarine fleet",
+   "seg": 0
+  }
+ ],
+ "ipa": {
+  "Sah-nah-ay": "sɑːnˈɑːeɪ",
+  "Tah-cah-ee-chee": "tɑːkˈɑːiːtʃi",
+  "submuhreen": "sʌbməɹˈiːn"
+ },
+ "ms_voice": "en-US-Serena:DragonHDLatestNeural",
+ "ms_fallback": "en-US-SerenaMultilingualNeural",
+ "ms_rate": "+0%",
+ "ms_pitch": "+0Hz",
+ "ms_volume": "+0%",
+ "ms_punch": "soft"
+}

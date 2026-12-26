@@ -1,0 +1,1031 @@
+{
+ "fps": 30,
+ "total": 57.966,
+ "width": 1080,
+ "height": 1920,
+ "style": "journalism",
+ "tone": "conflict",
+ "backdrop": "img-0.jpg",
+ "scenes": [
+  {
+   "id": "00-headline",
+   "start": 0,
+   "voStart": 0.55,
+   "dur": 7.561,
+   "text": "Japan just approved a record 13.39 trillion yen defense budget for fiscal 2027.",
+   "src": "Naval News, Stars and Stripes",
+   "file": "stories/2026-12-26/0209-short/vo/scene-0.wav",
+   "sentences": [
+    {
+     "text": "Japan just approved a record 13.39 trillion yen defense budget for fiscal 2027.",
+     "start": 0.55,
+     "end": 7.341
+    }
+   ],
+   "words": [
+    {
+     "w": "Japan",
+     "k": "japan",
+     "start": 0.55,
+     "end": 1.066
+    },
+    {
+     "w": "just",
+     "k": "just",
+     "start": 1.066,
+     "end": 1.496
+    },
+    {
+     "w": "approved",
+     "k": "approved",
+     "start": 1.496,
+     "end": 2.269
+    },
+    {
+     "w": "a",
+     "k": "a",
+     "start": 2.269,
+     "end": 2.441
+    },
+    {
+     "w": "record",
+     "k": "record",
+     "start": 2.441,
+     "end": 3.043
+    },
+    {
+     "w": "13.39",
+     "k": "1339",
+     "start": 3.043,
+     "end": 3.559
+    },
+    {
+     "w": "trillion",
+     "k": "trillion",
+     "start": 3.559,
+     "end": 4.332
+    },
+    {
+     "w": "yen",
+     "k": "yen",
+     "start": 4.332,
+     "end": 4.676
+    },
+    {
+     "w": "defense",
+     "k": "defense",
+     "start": 4.676,
+     "end": 5.364
+    },
+    {
+     "w": "budget",
+     "k": "budget",
+     "start": 5.364,
+     "end": 5.966
+    },
+    {
+     "w": "for",
+     "k": "for",
+     "start": 5.966,
+     "end": 6.309
+    },
+    {
+     "w": "fiscal",
+     "k": "fiscal",
+     "start": 6.309,
+     "end": 6.911
+    },
+    {
+     "w": "2027.",
+     "k": "2027",
+     "start": 6.911,
+     "end": 7.341
+    }
+   ],
+   "vis": {
+    "type": "headline",
+    "kicker": "RECORD BUDGET",
+    "big": "Japan Approves | Defense Budget",
+    "sub": "13.39 trillion yen for FY2027",
+    "subAt": "yen",
+    "photo": "clip-3.mp4",
+    "see": "Japan Prime Minister office",
+    "credit": "Footage: Commander, Submarine Group Seven, 2026, Public domain (US government, DVIDS)"
+   }
+  },
+  {
+   "id": "01-number",
+   "start": 7.561,
+   "voStart": 7.661,
+   "dur": 5.036,
+   "text": "The massive spending plan marks a nearly 50% increase from the initial budget.",
+   "src": "Naval News, Euronews",
+   "file": "stories/2026-12-26/0209-short/vo/scene-1.wav",
+   "sentences": [
+    {
+     "text": "The massive spending plan marks a nearly 50% increase from the initial budget.",
+     "start": 7.661,
+     "end": 12.377
+    }
+   ],
+   "words": [
+    {
+     "w": "The",
+     "k": "the",
+     "start": 7.661,
+     "end": 7.903
+    },
+    {
+     "w": "massive",
+     "k": "massive",
+     "start": 7.903,
+     "end": 8.387
+    },
+    {
+     "w": "spending",
+     "k": "spending",
+     "start": 8.387,
+     "end": 8.931
+    },
+    {
+     "w": "plan",
+     "k": "plan",
+     "start": 8.931,
+     "end": 9.233
+    },
+    {
+     "w": "marks",
+     "k": "marks",
+     "start": 9.233,
+     "end": 9.596
+    },
+    {
+     "w": "a",
+     "k": "a",
+     "start": 9.596,
+     "end": 9.717
+    },
+    {
+     "w": "nearly",
+     "k": "nearly",
+     "start": 9.717,
+     "end": 10.14
+    },
+    {
+     "w": "50%",
+     "k": "50",
+     "start": 10.14,
+     "end": 10.382
+    },
+    {
+     "w": "increase",
+     "k": "increase",
+     "start": 10.382,
+     "end": 10.926
+    },
+    {
+     "w": "from",
+     "k": "from",
+     "start": 10.926,
+     "end": 11.228
+    },
+    {
+     "w": "the",
+     "k": "the",
+     "start": 11.228,
+     "end": 11.47
+    },
+    {
+     "w": "initial",
+     "k": "initial",
+     "start": 11.47,
+     "end": 11.954
+    },
+    {
+     "w": "budget.",
+     "k": "budget",
+     "start": 11.954,
+     "end": 12.377
+    }
+   ],
+   "vis": {
+    "type": "number",
+    "title": "Defense Budget Increase",
+    "items": [
+     {
+      "value": "48.2%",
+      "label": "increase from current budget",
+      "at": "increase"
+     }
+    ],
+    "bg": "clip-2.mp4",
+    "credit": "FILE FOOTAGE: Somers Steelman, 2016, Public domain"
+   }
+  },
+  {
+   "id": "02-quote",
+   "start": 12.597,
+   "voStart": 12.697,
+   "dur": 7.598,
+   "text": "Prime Minister Sanae Takaichi described the budgetary framework as part of a policy for a \"strong and prosperous Japan.\"",
+   "src": "Fakti.bg",
+   "file": "stories/2026-12-26/0209-short/vo/scene-2.wav",
+   "sentences": [
+    {
+     "text": "Prime Minister Sanae Takaichi described the budgetary framework as part of a policy for a \"strong and prosperous Japan.\"",
+     "start": 12.697,
+     "end": 19.975
+    }
+   ],
+   "words": [
+    {
+     "w": "Prime",
+     "k": "prime",
+     "start": 12.697,
+     "end": 13.061
+    },
+    {
+     "w": "Minister",
+     "k": "minister",
+     "start": 13.061,
+     "end": 13.607
+    },
+    {
+     "w": "Sanae",
+     "k": "sanae",
+     "start": 13.607,
+     "end": 13.971
+    },
+    {
+     "w": "Takaichi",
+     "k": "takaichi",
+     "start": 13.971,
+     "end": 14.517
+    },
+    {
+     "w": "described",
+     "k": "described",
+     "start": 14.517,
+     "end": 15.123
+    },
+    {
+     "w": "the",
+     "k": "the",
+     "start": 15.123,
+     "end": 15.366
+    },
+    {
+     "w": "budgetary",
+     "k": "budgetary",
+     "start": 15.366,
+     "end": 15.972
+    },
+    {
+     "w": "framework",
+     "k": "framework",
+     "start": 15.972,
+     "end": 16.579
+    },
+    {
+     "w": "as",
+     "k": "as",
+     "start": 16.579,
+     "end": 16.761
+    },
+    {
+     "w": "part",
+     "k": "part",
+     "start": 16.761,
+     "end": 17.064
+    },
+    {
+     "w": "of",
+     "k": "of",
+     "start": 17.064,
+     "end": 17.246
+    },
+    {
+     "w": "a",
+     "k": "a",
+     "start": 17.246,
+     "end": 17.367
+    },
+    {
+     "w": "policy",
+     "k": "policy",
+     "start": 17.367,
+     "end": 17.792
+    },
+    {
+     "w": "for",
+     "k": "for",
+     "start": 17.792,
+     "end": 18.034
+    },
+    {
+     "w": "a",
+     "k": "a",
+     "start": 18.034,
+     "end": 18.156
+    },
+    {
+     "w": "\"strong",
+     "k": "strong",
+     "start": 18.156,
+     "end": 18.641
+    },
+    {
+     "w": "and",
+     "k": "and",
+     "start": 18.641,
+     "end": 18.883
+    },
+    {
+     "w": "prosperous",
+     "k": "prosperous",
+     "start": 18.883,
+     "end": 19.55
+    },
+    {
+     "w": "Japan.\"",
+     "k": "japan",
+     "start": 19.55,
+     "end": 19.975
+    }
+   ],
+   "vis": {
+    "type": "quote",
+    "quote": "strong and prosperous Japan.",
+    "who": "Sanae Takaichi, Prime Minister",
+    "at": "Japan",
+    "bg": "clip-0.mp4",
+    "credit": "FILE FOOTAGE: Somers Steelman, 2016, Public domain"
+   }
+  },
+  {
+   "id": "03-list",
+   "start": 20.195,
+   "voStart": 20.295,
+   "dur": 11.108,
+   "text": "Funding targets vertical launching system submarine plans, hypersonic guided missile development, and artificial intelligence integration.",
+   "src": "Naval News, The Defense Post",
+   "file": "stories/2026-12-26/0209-short/vo/scene-3.wav",
+   "sentences": [
+    {
+     "text": "Funding targets vertical launching system submarine plans, hypersonic guided missile development, and artificial intelligence integration.",
+     "start": 20.295,
+     "end": 31.083
+    }
+   ],
+   "words": [
+    {
+     "w": "Funding",
+     "k": "funding",
+     "start": 20.295,
+     "end": 20.92
+    },
+    {
+     "w": "targets",
+     "k": "targets",
+     "start": 20.92,
+     "end": 21.546
+    },
+    {
+     "w": "vertical",
+     "k": "vertical",
+     "start": 21.546,
+     "end": 22.249
+    },
+    {
+     "w": "launching",
+     "k": "launching",
+     "start": 22.249,
+     "end": 23.031
+    },
+    {
+     "w": "system",
+     "k": "system",
+     "start": 23.031,
+     "end": 23.578
+    },
+    {
+     "w": "submarine",
+     "k": "submarine",
+     "start": 23.578,
+     "end": 24.36
+    },
+    {
+     "w": "plans,",
+     "k": "plans",
+     "start": 24.36,
+     "end": 24.907
+    },
+    {
+     "w": "hypersonic",
+     "k": "hypersonic",
+     "start": 24.907,
+     "end": 25.767
+    },
+    {
+     "w": "guided",
+     "k": "guided",
+     "start": 25.767,
+     "end": 26.314
+    },
+    {
+     "w": "missile",
+     "k": "missile",
+     "start": 26.314,
+     "end": 26.94
+    },
+    {
+     "w": "development,",
+     "k": "development",
+     "start": 26.94,
+     "end": 27.956
+    },
+    {
+     "w": "and",
+     "k": "and",
+     "start": 27.956,
+     "end": 28.269
+    },
+    {
+     "w": "artificial",
+     "k": "artificial",
+     "start": 28.269,
+     "end": 29.129
+    },
+    {
+     "w": "intelligence",
+     "k": "intelligence",
+     "start": 29.129,
+     "end": 30.145
+    },
+    {
+     "w": "integration.",
+     "k": "integration",
+     "start": 30.145,
+     "end": 31.083
+    }
+   ],
+   "vis": {
+    "type": "list",
+    "title": "Key Allocations",
+    "items": [
+     {
+      "label": "VLS submarine plans",
+      "at": "submarine"
+     },
+     {
+      "label": "Hypersonic missiles",
+      "at": "development"
+     },
+     {
+      "label": "AI integration",
+      "at": "integration"
+     }
+    ],
+    "bg": "clip-2.mp4",
+    "credit": "FILE FOOTAGE: Somers Steelman, 2016, Public domain"
+   }
+  },
+  {
+   "id": "04-headline",
+   "start": 31.303,
+   "voStart": 31.403,
+   "dur": 13.659,
+   "text": "The budget document states that the spending plan focuses on \"combating 'new ways of warfare' and strengthening the capabilities to 'deter, counter, and eliminate invasion of our nation and to sustain such posture.'\"",
+   "src": "Stars and Stripes",
+   "file": "stories/2026-12-26/0209-short/vo/scene-4.wav",
+   "sentences": [
+    {
+     "text": "The budget document states that the spending plan focuses on \"combating 'new ways of warfare' and strengthening the capabilities to 'deter, counter, and eliminate invasion of our nation and to sustain such posture.'\"",
+     "start": 31.403,
+     "end": 44.742
+    }
+   ],
+   "words": [
+    {
+     "w": "The",
+     "k": "the",
+     "start": 31.403,
+     "end": 31.65
+    },
+    {
+     "w": "budget",
+     "k": "budget",
+     "start": 31.65,
+     "end": 32.082
+    },
+    {
+     "w": "document",
+     "k": "document",
+     "start": 32.082,
+     "end": 32.638
+    },
+    {
+     "w": "states",
+     "k": "states",
+     "start": 32.638,
+     "end": 33.07
+    },
+    {
+     "w": "that",
+     "k": "that",
+     "start": 33.07,
+     "end": 33.379
+    },
+    {
+     "w": "the",
+     "k": "the",
+     "start": 33.379,
+     "end": 33.626
+    },
+    {
+     "w": "spending",
+     "k": "spending",
+     "start": 33.626,
+     "end": 34.182
+    },
+    {
+     "w": "plan",
+     "k": "plan",
+     "start": 34.182,
+     "end": 34.491
+    },
+    {
+     "w": "focuses",
+     "k": "focuses",
+     "start": 34.491,
+     "end": 34.985
+    },
+    {
+     "w": "on",
+     "k": "on",
+     "start": 34.985,
+     "end": 35.17
+    },
+    {
+     "w": "\"combating",
+     "k": "combating",
+     "start": 35.17,
+     "end": 35.849
+    },
+    {
+     "w": "'new",
+     "k": "new",
+     "start": 35.849,
+     "end": 36.158
+    },
+    {
+     "w": "ways",
+     "k": "ways",
+     "start": 36.158,
+     "end": 36.467
+    },
+    {
+     "w": "of",
+     "k": "of",
+     "start": 36.467,
+     "end": 36.652
+    },
+    {
+     "w": "warfare'",
+     "k": "warfare",
+     "start": 36.652,
+     "end": 37.208
+    },
+    {
+     "w": "and",
+     "k": "and",
+     "start": 37.208,
+     "end": 37.455
+    },
+    {
+     "w": "strengthening",
+     "k": "strengthening",
+     "start": 37.455,
+     "end": 38.32
+    },
+    {
+     "w": "the",
+     "k": "the",
+     "start": 38.32,
+     "end": 38.567
+    },
+    {
+     "w": "capabilities",
+     "k": "capabilities",
+     "start": 38.567,
+     "end": 39.369
+    },
+    {
+     "w": "to",
+     "k": "to",
+     "start": 39.369,
+     "end": 39.555
+    },
+    {
+     "w": "'deter,",
+     "k": "deter",
+     "start": 39.555,
+     "end": 40.049
+    },
+    {
+     "w": "counter,",
+     "k": "counter",
+     "start": 40.049,
+     "end": 40.604
+    },
+    {
+     "w": "and",
+     "k": "and",
+     "start": 40.604,
+     "end": 40.851
+    },
+    {
+     "w": "eliminate",
+     "k": "eliminate",
+     "start": 40.851,
+     "end": 41.469
+    },
+    {
+     "w": "invasion",
+     "k": "invasion",
+     "start": 41.469,
+     "end": 42.025
+    },
+    {
+     "w": "of",
+     "k": "of",
+     "start": 42.025,
+     "end": 42.21
+    },
+    {
+     "w": "our",
+     "k": "our",
+     "start": 42.21,
+     "end": 42.457
+    },
+    {
+     "w": "nation",
+     "k": "nation",
+     "start": 42.457,
+     "end": 42.889
+    },
+    {
+     "w": "and",
+     "k": "and",
+     "start": 42.889,
+     "end": 43.136
+    },
+    {
+     "w": "to",
+     "k": "to",
+     "start": 43.136,
+     "end": 43.322
+    },
+    {
+     "w": "sustain",
+     "k": "sustain",
+     "start": 43.322,
+     "end": 43.816
+    },
+    {
+     "w": "such",
+     "k": "such",
+     "start": 43.816,
+     "end": 44.124
+    },
+    {
+     "w": "posture.'\"",
+     "k": "posture",
+     "start": 44.124,
+     "end": 44.742
+    }
+   ],
+   "vis": {
+    "type": "headline",
+    "kicker": "STRATEGY",
+    "big": "Deterring | Invasion",
+    "sub": "Combating new ways of warfare",
+    "subAt": "warfare",
+    "photo": "clip-0.mp4",
+    "see": "Japan Ministry of Defense Tokyo",
+    "credit": "FILE FOOTAGE: Somers Steelman, 2016, Public domain"
+   }
+  },
+  {
+   "id": "05-headline",
+   "start": 44.962,
+   "voStart": 45.062,
+   "dur": 4.165,
+   "text": "Parliamentary approval is still required before the fiscal year begins in April.",
+   "src": "Naval News, Fakti.bg",
+   "file": "stories/2026-12-26/0209-short/vo/scene-5.wav",
+   "sentences": [
+    {
+     "text": "Parliamentary approval is still required before the fiscal year begins in April.",
+     "start": 45.062,
+     "end": 48.907
+    }
+   ],
+   "words": [
+    {
+     "w": "Parliamentary",
+     "k": "parliamentary",
+     "start": 45.062,
+     "end": 45.735
+    },
+    {
+     "w": "approval",
+     "k": "approval",
+     "start": 45.735,
+     "end": 46.167
+    },
+    {
+     "w": "is",
+     "k": "is",
+     "start": 46.167,
+     "end": 46.312
+    },
+    {
+     "w": "still",
+     "k": "still",
+     "start": 46.312,
+     "end": 46.6
+    },
+    {
+     "w": "required",
+     "k": "required",
+     "start": 46.6,
+     "end": 47.033
+    },
+    {
+     "w": "before",
+     "k": "before",
+     "start": 47.033,
+     "end": 47.369
+    },
+    {
+     "w": "the",
+     "k": "the",
+     "start": 47.369,
+     "end": 47.561
+    },
+    {
+     "w": "fiscal",
+     "k": "fiscal",
+     "start": 47.561,
+     "end": 47.898
+    },
+    {
+     "w": "year",
+     "k": "year",
+     "start": 47.898,
+     "end": 48.138
+    },
+    {
+     "w": "begins",
+     "k": "begins",
+     "start": 48.138,
+     "end": 48.474
+    },
+    {
+     "w": "in",
+     "k": "in",
+     "start": 48.474,
+     "end": 48.619
+    },
+    {
+     "w": "April.",
+     "k": "april",
+     "start": 48.619,
+     "end": 48.907
+    }
+   ],
+   "vis": {
+    "type": "headline",
+    "kicker": "NEXT STEPS",
+    "big": "Diet Approval | Still Required",
+    "sub": "Fiscal year begins in April",
+    "subAt": "April",
+    "photo": "clip-1.mp4",
+    "see": "Tokyo Diet building",
+    "credit": "FILE FOOTAGE: Somers Steelman, 2016, Public domain"
+   }
+  },
+  {
+   "id": "06-outro",
+   "start": 49.127,
+   "voStart": 49.227,
+   "dur": 8.839,
+   "text": "How will this historic spending shift regional security? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "file": "stories/2026-12-26/0209-short/vo/scene-6.wav",
+   "sentences": [
+    {
+     "text": "How will this historic spending shift regional security? Tell us in the comments. Follow for news every hour.",
+     "start": 49.227,
+     "end": 56.866
+    }
+   ],
+   "words": [
+    {
+     "w": "How",
+     "k": "how",
+     "start": 49.227,
+     "end": 49.507
+    },
+    {
+     "w": "will",
+     "k": "will",
+     "start": 49.507,
+     "end": 49.858
+    },
+    {
+     "w": "this",
+     "k": "this",
+     "start": 49.858,
+     "end": 50.208
+    },
+    {
+     "w": "historic",
+     "k": "historic",
+     "start": 50.208,
+     "end": 50.839
+    },
+    {
+     "w": "spending",
+     "k": "spending",
+     "start": 50.839,
+     "end": 51.47
+    },
+    {
+     "w": "shift",
+     "k": "shift",
+     "start": 51.47,
+     "end": 51.89
+    },
+    {
+     "w": "regional",
+     "k": "regional",
+     "start": 51.89,
+     "end": 52.521
+    },
+    {
+     "w": "security?",
+     "k": "security",
+     "start": 52.521,
+     "end": 53.222
+    },
+    {
+     "w": "Tell",
+     "k": "tell",
+     "start": 53.222,
+     "end": 53.572
+    },
+    {
+     "w": "us",
+     "k": "us",
+     "start": 53.572,
+     "end": 53.782
+    },
+    {
+     "w": "in",
+     "k": "in",
+     "start": 53.782,
+     "end": 53.993
+    },
+    {
+     "w": "the",
+     "k": "the",
+     "start": 53.993,
+     "end": 54.273
+    },
+    {
+     "w": "comments.",
+     "k": "comments",
+     "start": 54.273,
+     "end": 54.974
+    },
+    {
+     "w": "Follow",
+     "k": "follow",
+     "start": 54.974,
+     "end": 55.464
+    },
+    {
+     "w": "for",
+     "k": "for",
+     "start": 55.464,
+     "end": 55.745
+    },
+    {
+     "w": "news",
+     "k": "news",
+     "start": 55.745,
+     "end": 56.095
+    },
+    {
+     "w": "every",
+     "k": "every",
+     "start": 56.095,
+     "end": 56.516
+    },
+    {
+     "w": "hour.",
+     "k": "hour",
+     "start": 56.516,
+     "end": 56.866
+    }
+   ],
+   "vis": {
+    "type": "outro",
+    "q": "How will this shift regional security?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "cues": {
+  "boom": {
+   "t": 0,
+   "sfx": "boom"
+  },
+  "01-number.in": {
+   "t": 7.561,
+   "sfx": "whoosh"
+  },
+  "01-number.n0": {
+   "t": 10.382,
+   "sfx": "ticks12"
+  },
+  "01-number.n0end": {
+   "t": 11.382,
+   "sfx": "stamp"
+  },
+  "02-quote.in": {
+   "t": 12.597,
+   "sfx": "whoosh"
+  },
+  "02-quote.q": {
+   "t": 19.55,
+   "sfx": "stamp"
+  },
+  "03-list.in": {
+   "t": 20.195,
+   "sfx": "whoosh"
+  },
+  "03-list.i0": {
+   "t": 23.578,
+   "sfx": "pop"
+  },
+  "03-list.i1": {
+   "t": 26.94,
+   "sfx": "pop"
+  },
+  "03-list.i2": {
+   "t": 30.145,
+   "sfx": "pop"
+  },
+  "04-headline.in": {
+   "t": 31.303,
+   "sfx": "whoosh"
+  },
+  "04-headline.big": {
+   "t": 31.353,
+   "sfx": "thud"
+  },
+  "05-headline.in": {
+   "t": 44.962,
+   "sfx": "whoosh"
+  },
+  "05-headline.big": {
+   "t": 45.012,
+   "sfx": "thud"
+  },
+  "06-outro.in": {
+   "t": 49.127,
+   "sfx": "whoosh"
+  },
+  "06-outro.q": {
+   "t": 49.227,
+   "sfx": "stamp"
+  },
+  "06-outro.cta": {
+   "t": 49.227,
+   "sfx": "pop"
+  }
+ },
+ "sources": [
+  "Naval News: https://www.navalnews.com/naval-news/2026/12/japan-fy2027-draft-defense-budget-vls-submarine/",
+  "Fakti.bg: https://fakti.bg/en/biznes/1114712-japan-approves-record-15166-trillion-budget",
+  "Stars and Stripes: https://www.stripes.com/theaters/asia_pacific/2026-12-25/japan-defense-spending-record-us-forces-japan-23857284.html",
+  "Euronews: https://www.euronews.com/2026/12/25/japan-approves-a-record-773-billion-defence-budget",
+  "The Defense Post: https://thedefensepost.com/2026/12/25/japan-approves-record-82-7-billion-defense-budget-for-fiscal-2027/"
+ ],
+ "date": "Dec 26, 2026",
+ "region": "Japan",
+ "tension": "03-list"
+}
