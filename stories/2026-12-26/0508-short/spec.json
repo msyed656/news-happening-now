@@ -1,0 +1,173 @@
+{
+ "id": "0508-short",
+ "flavor": "mystery",
+ "format": "short",
+ "style": "editorial",
+ "tone": "tragedy",
+ "comp": "studio",
+ "voice": "ms:en-US-SerenaMultilingualNeural",
+ "date": "Dec 26, 2026",
+ "region": "Kyiv",
+ "title": "Russia Attacks Kyiv With Missiles After Christmas Ceasefire Ends #shorts",
+ "story": "Russia attacks Kyiv with missiles after Christmas ceasefire ends, mayor says",
+ "sources": [
+  "CBS News: https://www.cbsnews.com/news/russia-ukraine-christmas-ceasefire-ends-attacks/",
+  "BBC: https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+  "The Independent: https://www.independent.co.uk/news/world/europe/ukraine-russia-war-live-christmas-truce-strikes-violation-trump-putin-zelensky-b3108333.html",
+  "Newsweek: https://www.newsweek.com/kyiv-mayor-warns-of-ballistic-missile-attack-as-russia-christmas-truce-ends-12874494",
+  "Yahoo: https://www.yahoo.com/news/world/articles/russia-launches-ballistic-missiles-kyiv-222148374.html"
+ ],
+ "image_queries": [
+  "Kyiv skyline",
+  "Vitali Klitschko"
+ ],
+ "footage_queries": [
+  "Kyiv missile strike",
+  "Kyiv damage",
+  "Kyiv residential building",
+  "Kyiv infrastructure",
+  "Kyiv water supply",
+  "Desnyanskyi district Kyiv",
+  "Dnipro River Kyiv",
+  "Kyiv street",
+  "Kyiv winter",
+  "Kyiv city"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "Explosions shook Kyiv as a ballistic missile attack hit the capital after the Christmas ceasefire expired.",
+   "src": "CBS News",
+   "vis": {
+    "type": "headline",
+    "kicker": "MISSILE ATTACK",
+    "big": "Explosions in Kyiv | Capital hit",
+    "sub": "Stay in shelters!",
+    "subAt": "capital",
+    "photo": "img-0.jpg",
+    "see": "Kyiv skyline",
+    "credit": "File photo: Sergey Galyonkin from Raleigh, USA, CC BY-SA 2.0"
+   },
+   "say": "Explosions shook Keev as a ballistic missile attack hit the capital after the Christmas ceasefire expired."
+  },
+  {
+   "id": "01-photo",
+   "text": "Kyiv Mayor Vitali Klitschko says an infrastructure facility and a residential building were hit in the Desnyanskyi district.",
+   "src": "BBC",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-0.mp4",
+    "caption": "Damage in Kyiv",
+    "at": "facility",
+    "see": "Vitali Klitschko",
+    "credit": "FILE FOOTAGE: not stated, 2022, CC BY 4.0"
+   },
+   "say": "Keev Mayor Vitali Klitschko says an infrastructure facility and a residential building were hit in the Des-yahn-skee district."
+  },
+  {
+   "id": "02-number",
+   "text": "At least 11 people were injured in the overnight attack, and water supplies were disrupted across parts of the city.",
+   "src": "The Independent",
+   "vis": {
+    "type": "number",
+    "title": "Reported injuries",
+    "items": [
+     {
+      "value": "11",
+      "label": "people injured",
+      "at": "11"
+     }
+    ],
+    "bg": "clip-0.mp4",
+    "credit": "FILE FOOTAGE: not stated, 2022, CC BY 4.0"
+   }
+  },
+  {
+   "id": "03-versus",
+   "text": "Russia claims Ukraine broke the ceasefire 3,210 times in 24 hours, while Ukraine reports more than 1,300 violations by Russia over two days.",
+   "src": "BBC",
+   "vis": {
+    "type": "versus",
+    "left": {
+     "label": "Russia",
+     "value": "3,210 violations",
+     "at": "3,210"
+    },
+    "right": {
+     "label": "Ukraine",
+     "value": "1,300 violations",
+     "at": "1,300"
+    }
+   }
+  },
+  {
+   "id": "04-photo",
+   "text": "Two further temporary ceasefires are scheduled over the holiday period for New Year and Orthodox Christmas. What do you think? Tell us in the comments. Follow for news every hour.",
+   "src": "Newsweek",
+   "vis": {
+    "type": "outro",
+    "photo": "img-2.jpg",
+    "caption": "Holiday ceasefires planned",
+    "at": "temporary",
+    "see": "Kyiv snow",
+    "q": "What do you think?",
+    "cta": "Follow for news every hour",
+    "credit": "File photo: DanilWikiUser, CC0"
+   },
+   "say": "Two further Tem-puh-reh-ree ceasefires are scheduled over the holiday period for New Year and Orthodox Christmas. What do you think? Tell us in the comments. Follow for news every hour."
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Sergey Galyonkin from Raleigh, USA, CC BY-SA 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Kyiv_skyline_(15688086793).jpg",
+   "title": "Kyiv skyline (15688086793).jpg",
+   "q": "Kyiv skyline"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: Sven Teschke, CC BY-SA 3.0 de",
+   "page": "https://commons.wikimedia.org/wiki/File:2014-09-12_-_Vitali_Klitschko_-_9019.jpg",
+   "title": "2014-09-12 - Vitali Klitschko - 9019.jpg",
+   "q": "Vitali Klitschko"
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: DanilWikiUser, CC0",
+   "page": "https://commons.wikimedia.org/wiki/File:20260215_Playground_in_Heavy_Snow_in_Kyiv,_Ukraine.jpg",
+   "title": "20260215 Playground in Heavy Snow in Kyiv, Ukraine.jpg",
+   "q": "Kyiv snow"
+  },
+  {
+   "file": "img-3.jpg",
+   "credit": "File photo: Sven Teschke, CC BY-SA 3.0 de",
+   "page": "https://commons.wikimedia.org/wiki/File:2014-09-12_-_Vitali_Klitschko_-_9019_(cropped).jpg",
+   "title": "2014-09-12 - Vitali Klitschko - 9019 (cropped).jpg",
+   "q": "Vitali Klitschko"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: not stated, 2022, CC BY 4.0",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Rocket_strike_on_Kyiv_TV_Tower,_1_March_2022.webm",
+   "title": "Rocket strike on Kyiv TV Tower, 1 March 2022.webm",
+   "q": "Kyiv missile strike",
+   "seg": 0
+  }
+ ],
+ "ipa": {
+  "Keev": "ˈkiːv",
+  "Des-yahn-skee": "dɛsnˈjɑːnski",
+  "Tem-puh-reh-ree": "ˈtɛmpəˌɹɛɹi"
+ },
+ "ms_voice": "en-US-Serena:DragonHDLatestNeural",
+ "ms_fallback": "en-US-SerenaMultilingualNeural",
+ "ms_rate": "+0%",
+ "ms_pitch": "+0Hz",
+ "ms_volume": "+0%",
+ "ms_punch": "soft"
+}
