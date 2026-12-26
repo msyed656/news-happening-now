@@ -1,0 +1,173 @@
+{
+ "id": "1338-short",
+ "flavor": "news",
+ "format": "short",
+ "style": "journalism",
+ "tone": "conflict",
+ "comp": "atlas",
+ "design": "atlas",
+ "voice": "ms:en-US-BrianNeural",
+ "date": "Dec 26, 2026",
+ "region": "Pakistan",
+ "title": "Pakistan Shuts Down Al Jazeera Islamabad Bureau And Stops Operations #shorts",
+ "story": "Pakistan Shuts Down Al Jazeera’s Islamabad Bureau",
+ "sources": [
+  "Global Village Space: https://www.globalvillagespace.com/pakistan-shuts-down-al-jazeeras-islamabad-bureau-network-condemns-ban/",
+  "The Guardian: https://www.theguardian.com/world/2026/dec/26/pakistan-shuts-al-jazeeras-islamabad-bureau-after-taking-issue-with-separatist-attack-coverage",
+  "Middle East Eye: https://www.middleeasteye.net/news/pakistan-bans-al-jazeera-footage-officials-close-islamabad-bureau",
+  "ABC News: https://abcnews.com/International/wireStory/pakistan-closes-al-jazeeras-islamabad-bureau-regulatory-issues-139181776",
+  "HuffPost: https://www.huffpost.com/entry/al-jazeera-pakistan_n_6b2fbfabe4b0a3316b866cec"
+ ],
+ "image_queries": [
+  "Islamabad skyline",
+  "Al Jazeera logo"
+ ],
+ "footage_queries": [
+  "Islamabad government buildings",
+  "Pakistan flag",
+  "Al Jazeera office",
+  "Islamabad streets",
+  "Pakistan Ministry of Information",
+  "Islamabad city",
+  "Pakistan security",
+  "Islamabad parliament",
+  "Pakistan capital",
+  "Islamabad buildings"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "Security officers entered Al Jazeera’s Islamabad bureau to shut it down.",
+   "src": "Global Village Space, The Guardian, Middle East Eye, ABC News",
+   "vis": {
+    "type": "headline",
+    "kicker": "BUREAU CLOSED",
+    "big": "Pakistan Shuts Down | Al Jazeera Bureau",
+    "sub": "Operations stopped in the country",
+    "subAt": "Bureau",
+    "photo": "img-0.jpg",
+    "see": "Islamabad skyline",
+    "credit": "File photo: Shahzada Hatim, CC BY-SA 2.0"
+   },
+   "say": "Security officers entered Al Jazeera’s Isluhmahbahd bureau to shut it down."
+  },
+  {
+   "id": "01-photo",
+   "text": "The network published CCTV footage of the event after journalists were stopped from working.",
+   "src": "Global Village Space, The Guardian, Middle East Eye, ABC News, HuffPost",
+   "vis": {
+    "type": "photo",
+    "photo": "img-2.jpg",
+    "caption": "CCTV footage of office entry",
+    "see": "Al Jazeera office",
+    "at": "CCTV",
+    "credit": "File photo: Kamranmangrio, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "02-headline",
+   "text": "Al Jazeera stated the closure is a serious escalation that undermines press freedom.",
+   "src": "Global Village Space, The Guardian, Middle East Eye, ABC News, HuffPost",
+   "vis": {
+    "type": "headline",
+    "kicker": "PRESS FREEDOM",
+    "big": "Serious Escalation | Says Network",
+    "sub": "Decision undermines journalism",
+    "subAt": "escalation",
+    "photo": "img-1.jpg",
+    "see": "Islamabad buildings",
+    "credit": "File photo: Usman.pg, CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "03-list",
+   "text": "The network demanded authorities immediately reverse the decision and lift platform restrictions.",
+   "src": "Middle East Eye",
+   "vis": {
+    "type": "list",
+    "title": "Demands",
+    "items": [
+     {
+      "label": "Reverse decision",
+      "at": "reverse"
+     },
+     {
+      "label": "Lift restrictions",
+      "at": "lift"
+     },
+     {
+      "label": "Enable journalists"
+     }
+    ]
+   }
+  },
+  {
+   "text": "ABC News reported that permits for Al Jazeera liaison offices were originally issued in 2016 and 2017 before the recent shutdown in Islamabad.",
+   "src": "ABC News",
+   "vis": {
+    "type": "photo",
+    "photo": "img-0.jpg",
+    "caption": "Office Permits Issued",
+    "see": "Permit documents",
+    "credit": "File photo: Shahzada Hatim, CC BY-SA 2.0"
+   },
+   "id": "04-photo",
+   "say": "ABC News reported that permits for Al Jazeera liaison offices were originally issued in 2016 and 2017 before the recent shutdown in Isluhmahbahd."
+  },
+  {
+   "text": "The Guardian noted that Pakistan is ranked 153 out of 180 countries on the Reporters Without Borders Press Freedom list.",
+   "src": "The Guardian",
+   "vis": {
+    "type": "photo",
+    "photo": "img-1.jpg",
+    "caption": "Press Freedom Ranking",
+    "see": "Press freedom list",
+    "credit": "File photo: Usman.pg, CC BY-SA 3.0"
+   },
+   "id": "05-photo"
+  },
+  {
+   "id": "06-outro",
+   "text": "How can governments balance national security with press freedom disputes? Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How to balance security and press freedom?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Shahzada Hatim, CC BY-SA 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Faisal_Mosque_and_hazy_Islamabad_skyline.jpg",
+   "title": "Faisal Mosque and hazy Islamabad skyline.jpg",
+   "q": "Islamabad skyline"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: Usman.pg, CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Pak_Secretariat_buildings,Islamabad_by_Usman_Ghani.jpg",
+   "title": "Pak Secretariat buildings,Islamabad by Usman Ghani.jpg",
+   "q": "Islamabad buildings"
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: Kamranmangrio, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Islamabad_skyline.jpg",
+   "title": "Islamabad skyline.jpg",
+   "q": "Islamabad skyline"
+  }
+ ],
+ "clips": [],
+ "ipa": {
+  "Isluhmahbahd": "ɪsləˈmɑːbɑːd"
+ },
+ "ms_voice": "en-US-Brian:DragonHDLatestNeural",
+ "ms_fallback": "en-US-BrianNeural",
+ "ms_rate": "+0%",
+ "ms_pitch": "+0Hz",
+ "ms_volume": "+0%",
+ "ms_punch": "soft"
+}
