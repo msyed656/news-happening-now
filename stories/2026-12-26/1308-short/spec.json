@@ -1,0 +1,182 @@
+{
+ "id": "1308-short",
+ "flavor": "care",
+ "format": "short",
+ "style": "editorial",
+ "tone": "tragedy",
+ "comp": "studio",
+ "voice": "ms:en-US-SerenaMultilingualNeural",
+ "date": "Dec 26, 2026",
+ "region": "Staten Island",
+ "title": "Missing 5-Year-Old Autistic Boy Found Dead In Staten Island Water On Christmas #shorts",
+ "story": "Autistic boy, 5, who vanished from Staten Island home on Christmas found dead: police sources",
+ "sources": [
+  "The Economic Times: https://economictimes.indiatimes.com/world/us/5-year-old-autistic-boy-vanished-from-home-in-new-york-citys-staten-island-found-dead-later-report/articleshow/137054625.cms",
+  "Daily Star: https://www.dailystar.co.uk/news/us-news/tragedy-boy-5-found-dead-38013636",
+  "International Business Times Singapore: https://www.ibtimes.sg/shawnelliot-caldwell-missing-5-year-old-autistic-boy-found-dead-new-york-waters-after-leaving-98074",
+  "Daily Jang: https://jang.com.pk/en/78287-staten-island-5-year-olds-body-recovered-from-water-after-vanishing-on-christmas-day-news"
+ ],
+ "image_queries": [
+  "Staten Island ferry terminal waterfront",
+  "Staten Island street"
+ ],
+ "footage_queries": [
+  "Staten Island waterfront",
+  "New York police car",
+  "Staten Island street",
+  "New York City harbor",
+  "Staten Island neighborhood",
+  "Staten Island pier",
+  "New York skyline",
+  "Staten Island map",
+  "New York water",
+  "Staten Island home"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "A 5-year-old autistic boy vanished from his Staten Island home on Christmas Day and was later found dead.",
+   "src": "The Economic Times",
+   "vis": {
+    "type": "headline",
+    "kicker": "TRAGIC NEWS",
+    "big": "Boy Vanishes | On Christmas",
+    "sub": "Staten Island search ends in tragedy",
+    "subAt": "tragedy",
+    "photo": "img-0.jpg",
+    "see": "Staten Island waterfront",
+    "credit": "File photo: Wil Blanche, Public domain"
+   }
+  },
+  {
+   "id": "01-photo",
+   "text": "Police say Shawnelliot Caldwell was last seen just after noon walking eastbound on Prospect Street wearing green Shrek pajamas.",
+   "src": "The Economic Times",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-0.mp4",
+    "see": "Staten Island street",
+    "caption": "Last seen on Prospect Street",
+    "credit": "FILE FOOTAGE: Kevin.B, 2011, CC BY-SA 3.0"
+   },
+   "say": "Police say Shawn-elliot Caldwell was last seen just after noon walking eastbound on Prospect Street wearing green Shrek pajamas."
+  },
+  {
+   "id": "02-quote",
+   "text": "Shawn Caldwell told Pix11 his son sings Wheels on the Bus and was asking for milk and juice.",
+   "src": "Daily Star",
+   "vis": {
+    "type": "headline",
+    "big": "Shawn Caldwell, father",
+    "sub": "",
+    "photo": "img-0.jpg",
+    "see": "Shawn Caldwell",
+    "credit": "File photo: Wil Blanche, Public domain"
+   }
+  },
+  {
+   "id": "03-list",
+   "text": "Local residents joined search efforts as temperatures dropped to a freezing feels like 28 degrees.",
+   "src": "Daily Star",
+   "vis": {
+    "type": "list",
+    "title": "Search Conditions",
+    "items": [
+     {
+      "label": "Freezing feels like 28",
+      "at": "freezing"
+     },
+     {
+      "label": "Flashlights used"
+     },
+     {
+      "label": "Local teachers helped"
+     }
+    ],
+    "bg": "clip-0.mp4",
+    "credit": "FILE FOOTAGE: Kevin.B, 2011, CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "04-number",
+   "text": "Police recovered his body at around 7:25 PM from the water near Navy Pier Court.",
+   "src": "International Business Times Singapore",
+   "vis": {
+    "type": "photo",
+    "photo": "img-1.jpg",
+    "caption": "Body Recovered",
+    "credit": "File photo: Christian David, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "05-photo",
+   "text": "Authorities have not publicly revealed how he entered the water, and the investigation remains ongoing.",
+   "src": "International Business Times Singapore",
+   "vis": {
+    "type": "photo",
+    "photo": "img-1.jpg",
+    "see": "New York City harbor",
+    "caption": "Investigation ongoing",
+    "at": "ongoing",
+    "credit": "File photo: Christian David, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "06-outro",
+   "text": "How do we better protect vulnerable children who wander off in winter? Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How do we better protect wandering children?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Wil Blanche, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:BATTERY_PARK_WATERFRONT,_LOWER_MANHATTAN._STATEN_ISLAND_FERRY_IN_BACKGROUND_-_NARA_-_549910.jpg",
+   "title": "BATTERY PARK WATERFRONT, LOWER MANHATTAN. STATEN ISLAND FERRY IN BACKGROUND - NARA - 549910.jpg",
+   "q": "Staten Island waterfront"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: Christian David, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:One_World_Trade_Center_from_New_York_Harbor,_New_York_City.jpg",
+   "title": "One World Trade Center from New York Harbor, New York City.jpg",
+   "q": "New York City harbor"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: Kevin.B, 2011, CC BY-SA 3.0",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Unmarked_police_automobiles_in_New_York_City,_2011.ogv",
+   "title": "Unmarked police automobiles in New York City, 2011.ogv",
+   "q": "New York police car",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: G F, 2014, CC BY 2.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Rev._Al_Sharpton_Leads_March,_Rally_Over_Eric_Garner%E2%80%99s_Death_On_Staten_Island_(1).webm",
+   "title": "Rev. Al Sharpton Leads March, Rally Over Eric Garner’s Death On Staten Island (1).webm",
+   "q": "Staten Island map",
+   "seg": 0
+  }
+ ],
+ "ipa": {
+  "Shawn-elliot": "ʃɔːnˈɛliət"
+ },
+ "ms_voice": "en-US-Serena:DragonHDLatestNeural",
+ "ms_fallback": "en-US-SerenaMultilingualNeural",
+ "ms_rate": "+0%",
+ "ms_pitch": "+0Hz",
+ "ms_volume": "+0%",
+ "ms_punch": "soft"
+}
