@@ -1,0 +1,158 @@
+{
+ "id": "0009-short",
+ "flavor": "news",
+ "format": "short",
+ "style": "poster",
+ "tone": "serious",
+ "comp": "studio",
+ "voice": "ms:en-US-SerenaMultilingualNeural",
+ "date": "Dec 26, 2026",
+ "region": "United States",
+ "title": "Winter Storm Snarls Holiday Travel Across US #shorts",
+ "story": "Winter storm leaves damage, flooding and a \"bumpy ride\" for holiday travelers",
+ "sources": [
+  "CBS News: https://www.cbsnews.com/news/winter-storm-damage-flooding-holiday-travel/",
+  "Fakti.bg: https://fakti.bg/en/world/1114571-winter-storm-leaves-thousands-without-power-in-the-us-before-christmas",
+  "bdnews24.com: https://bdnews24.com/world/americas/847a3md8m0"
+ ],
+ "image_queries": [
+  "New York City winter storm",
+  "Atlanta airport holiday travel"
+ ],
+ "footage_queries": [
+  "Central Park snow storm",
+  "Atlanta airport delays",
+  "Boston flooded streets",
+  "Minnesota snowy road",
+  "New York snow plows",
+  "Michigan winter storm",
+  "Tallahassee heavy rain",
+  "Georgia flooded road",
+  "Minneapolis airport runway",
+  "Buffalo snow accumulation"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "New York City recorded its highest Christmas Eve rainfall total in history at 3.03 inches in Central Park.",
+   "src": "CBS News",
+   "vis": {
+    "type": "headline",
+    "kicker": "RECORD RAIN",
+    "big": "NYC Records | Historic Rain",
+    "sub": "Central Park sees 3.03 inches",
+    "subAt": "recorded",
+    "photo": "img-0.jpg",
+    "see": "Central Park snow storm",
+    "credit": "File photo: Deans Charbal, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "01-photo",
+   "text": "A massive winter storm hit the United States on the eve of Christmas with heavy snow and flooding.",
+   "src": "CBS News, Fakti.bg",
+   "vis": {
+    "type": "photo",
+    "photo": "img-1.jpg",
+    "caption": "Massive winter storm hits U.S.",
+    "see": "Michigan winter storm",
+    "at": "massive",
+    "credit": "File photo: Deans Charbal, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "02-number",
+   "text": "Travelers faced severe delays as flights were grounded and rerouted across the country.",
+   "src": "CBS News, Fakti.bg, bdnews24.com",
+   "vis": {
+    "type": "number",
+    "title": "Flight Disruptions",
+    "items": [
+     {
+      "value": "425",
+      "label": "cancellations on Friday",
+      "at": "flights"
+     },
+     {
+      "value": "3,000",
+      "label": "delays by evening",
+      "at": "grounded"
+     }
+    ]
+   }
+  },
+  {
+   "id": "03-quote",
+   "text": "Shari Carr said this is one bumpy ride to say the least after her flight was rerouted.",
+   "src": "CBS News",
+   "vis": {
+    "type": "quote",
+    "quote": "This is one bumpy ride to say the least",
+    "who": "Shari Carr, traveler",
+    "at": "bumpy"
+   }
+  },
+  {
+   "id": "04-number",
+   "text": "High winds and falling trees knocked out power for more than one hundred thousand customers in the Northeast.",
+   "src": "CBS News, Fakti.bg",
+   "vis": {
+    "type": "number",
+    "title": "Power Outages",
+    "items": [
+     {
+      "value": "110,000",
+      "label": "customers without power",
+      "at": "hundred"
+     }
+    ]
+   }
+  },
+  {
+   "id": "05-photo",
+   "text": "Utility crews are working around the clock as slick roads and travel delays persist.",
+   "src": "bdnews24.com",
+   "vis": {
+    "type": "photo",
+    "photo": "img-0.jpg",
+    "caption": "Utility crews work around the clock",
+    "see": "New York snow plows",
+    "at": "working",
+    "credit": "File photo: Deans Charbal, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "06-outro",
+   "text": "How can airlines better handle severe holiday weather? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How can airlines better handle severe holiday weather?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Deans Charbal, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:January_25,_2026_Snow_Storm_in_Central_Park,_Bridle_Path_on_the_Upper_East_Side,_New_York_City_16.jpg",
+   "title": "January 25, 2026 Snow Storm in Central Park, Bridle Path on the Upper East Side, New York City 16.jpg",
+   "q": "Central Park snow storm"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: Deans Charbal, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:January_25,_2026_Winter_Storm_in_Manhattan_-_Skiers_in_Central_Park,_Bridle_Path,_Engineers%27_Gate,_Upper_East_Side,_New_York_City_07.jpg",
+   "title": "January 25, 2026 Winter Storm in Manhattan - Skiers in Central Park, Bridle Path, Engineers' Gate, Upper East Side, New York City 07.jpg",
+   "q": "New York City winter storm"
+  }
+ ],
+ "clips": [],
+ "ms_voice": "en-US-Serena:DragonHDLatestNeural",
+ "ms_fallback": "en-US-SerenaMultilingualNeural",
+ "ms_rate": "+0%",
+ "ms_pitch": "+0Hz",
+ "ms_volume": "+0%",
+ "ms_punch": "soft"
+}
