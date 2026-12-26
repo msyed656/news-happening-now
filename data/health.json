@@ -1,19 +1,6 @@
 {
  "checks": [
   {
-   "at": "2026-12-20T22:06:08.874Z",
-   "ok": false,
-   "problems": [
-    {
-     "what": "Run 50673699389 failed",
-     "detail": "Azure voice failed: check AZURE_SPEECH_KEY / region, or the free monthly limit.",
-     "fix": "human",
-     "log": "make\tUNKNOWN STEP\t2026-12-20T20:44:11.6769780Z Error: pronunciation still wrong for: Kerch (add a respelling to kit/qa/news-terms.tsv); not uploaded\nmake\tUNKNOWN STEP\t2026-12-20T20:44:11.6825335Z UPLOAD FAILED: \nmake\tUNKNOWN STEP\t2026-12-20T20:44:11.7249024Z ##[error]Process completed with exit code 1.\nmake\tUNKNOWN STEP\t2026-12-20T20:44:12.7613082Z (node:6954) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.\nmake\tUNKNOWN STEP\t2026-12-20T20:44:14.3573797Z ^[[36;1mgit commit -qm \"story: $(cat .last-story 2>/dev/null || echo failed run)\"^[[0m\nmake\tUNKNOWN STEP\t2026-12-20T20:44:14.3574380Z ^[[36;1m# several runs can finish together: retry, and on a clash keep this run's records (never fails the run)^[[0m"
-    }
-   ],
-   "actions": []
-  },
-  {
    "at": "2026-12-20T22:20:30.523Z",
    "ok": false,
    "problems": [
@@ -8784,7 +8771,13 @@
     }
    ],
    "actions": []
+  },
+  {
+   "at": "2026-12-26T12:48:13.124Z",
+   "ok": true,
+   "problems": [],
+   "actions": []
   }
  ],
- "status": "Run 51928444233 failed"
+ "status": "healthy"
 }
