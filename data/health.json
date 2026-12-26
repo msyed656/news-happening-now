@@ -1,19 +1,6 @@
 {
  "checks": [
   {
-   "at": "2026-12-20T23:18:02.359Z",
-   "ok": false,
-   "problems": [
-    {
-     "what": "Run 50686846784 failed",
-     "detail": "Render crashed (browser/memory).",
-     "fix": "retry",
-     "log": "make\tMake the video\t2026-12-20T22:42:43.0124126Z if (spec.pronunciation_hold?.length) throw new Error(`pronunciation still wrong for: ${spec.pronunciation_hold.join(', ')} (add a respelling to kit/qa/news-terms.tsv); not uploaded`);\nmake\tMake the video\t2026-12-20T22:42:43.0127455Z Error: pronunciation still wrong for: Yair (add a respelling to kit/qa/news-terms.tsv); not uploaded\nmake\tMake the video\t2026-12-20T22:42:43.0175382Z UPLOAD FAILED: \nmake\tMake the video\t2026-12-20T22:42:43.0596961Z ##[error]Process completed with exit code 1."
-    }
-   ],
-   "actions": []
-  },
-  {
    "at": "2026-12-20T23:23:02.755Z",
    "ok": false,
    "problems": [
@@ -8744,7 +8731,20 @@
    "ok": true,
    "problems": [],
    "actions": []
+  },
+  {
+   "at": "2026-12-26T13:26:15.731Z",
+   "ok": false,
+   "problems": [
+    {
+     "what": "Run 51944803512 failed",
+     "detail": "The script did not pass the format gate.",
+     "fix": "retry",
+     "log": "make\tMake the video\t2026-12-26T13:25:33.2472679Z if (!out) throw new Error('script failed the format gate');\nmake\tMake the video\t2026-12-26T13:25:33.2475347Z Error: script failed the format gate\nmake\tMake the video\t2026-12-26T13:25:33.2551683Z ##[error]Process completed with exit code 1."
+    }
+   ],
+   "actions": []
   }
  ],
- "status": "healthy"
+ "status": "Run 51944803512 failed"
 }
