@@ -1,12 +1,6 @@
 {
  "checks": [
   {
-   "at": "2026-12-20T17:15:29.985Z",
-   "ok": true,
-   "problems": [],
-   "actions": []
-  },
-  {
    "at": "2026-12-20T17:41:22.630Z",
    "ok": false,
    "problems": [
@@ -8646,6 +8640,35 @@
      "detail": "The script did not pass the format gate.",
      "fix": "retry",
      "log": "make\tMake the video\t2026-12-26T06:44:07.4548735Z   12.0  Japan defense minister admits communication failures as army death scandal widens - ABC News (ABC News - Breaking News, Latest News and Videos, Yahoo, Reuters, The Japan Times)\nmake\tMake the video\t2026-12-26T06:44:10.8792151Z research \"Japan defense minister admits communication failures as army death scandal widens - ABC News\": 3 independent articles (abcnews.com, bbc.co.uk, ua.news)\nmake\tMake the video\t2026-12-26T06:45:21.0059032Z if (!out) throw new Error('script failed the format gate');\nmake\tMake the video\t2026-12-26T06:45:21.0059877Z Error: script failed the format gate\nmake\tMake the video\t2026-12-26T06:45:21.0171179Z ##[error]Process completed with exit code 1."
+    },
+    {
+     "what": "Run 51900775233 failed",
+     "detail": "No story passed the fact check this hour (fewer than 2 independent outlets). Nothing was published, on purpose.",
+     "fix": "retry",
+     "log": "make\tUNKNOWN STEP\t2026-12-26T05:39:05.1981100Z (node:3695) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.\nmake\tUNKNOWN STEP\t2026-12-26T05:40:30.4553516Z if (!cands.length && !process.env.BRIEF) throw new Error('no new trending world story found');\nmake\tUNKNOWN STEP\t2026-12-26T05:40:30.4554224Z Error: no new trending world story found\nmake\tUNKNOWN STEP\t2026-12-26T05:40:30.4609978Z ##[error]Process completed with exit code 1.\nmake\tUNKNOWN STEP\t2026-12-26T05:40:30.9258586Z ^[[36;1mgit commit -qm \"story: $(cat .last-story 2>/dev/null || echo failed run)\"^[[0m\nmake\tUNKNOWN STEP\t2026-12-26T05:40:30.9259025Z ^[[36;1m# several runs can finish together: retry, and on a clash keep this run's records (never fails the run)^[[0m"
+    }
+   ],
+   "actions": []
+  },
+  {
+   "at": "2026-12-26T08:03:43.933Z",
+   "ok": false,
+   "problems": [
+    {
+     "what": "4-hourly long-form is late",
+     "detail": "last one uploaded 23.0 h ago: https://youtube.com/shorts/rUWpD8sm2pE"
+    },
+    {
+     "what": "Run 51907017758 failed",
+     "detail": "No story passed the fact check this hour (fewer than 2 independent outlets). Nothing was published, on purpose.",
+     "fix": "retry",
+     "log": "make\tUNKNOWN STEP\t2026-12-26T06:39:12.9151623Z (node:3627) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.\nmake\tUNKNOWN STEP\t2026-12-26T06:39:32.1711853Z if (!story) throw new Error('no candidate had 2+ independent sources; nothing made');\nmake\tUNKNOWN STEP\t2026-12-26T06:39:32.1712541Z Error: no candidate had 2+ independent sources; nothing made\nmake\tUNKNOWN STEP\t2026-12-26T06:39:32.1803597Z ##[error]Process completed with exit code 1.\nmake\tUNKNOWN STEP\t2026-12-26T06:39:32.6808469Z ^[[36;1mgit commit -qm \"story: $(cat .last-story 2>/dev/null || echo failed run)\"^[[0m\nmake\tUNKNOWN STEP\t2026-12-26T06:39:32.6808823Z ^[[36;1m# several runs can finish together: retry, and on a clash keep this run's records (never fails the run)^[[0m"
+    },
+    {
+     "what": "Run 51902365114 failed",
+     "detail": "The script did not pass the format gate.",
+     "fix": "retry",
+     "log": "make\tUNKNOWN STEP\t2026-12-26T06:44:10.8792194Z research \"Japan defense minister admits communication failures as army death scandal widens - ABC News\": 3 independent articles (abcnews.com, bbc.co.uk, ua.news)\nmake\tUNKNOWN STEP\t2026-12-26T06:45:21.0059038Z if (!out) throw new Error('script failed the format gate');\nmake\tUNKNOWN STEP\t2026-12-26T06:45:21.0059881Z Error: script failed the format gate\nmake\tUNKNOWN STEP\t2026-12-26T06:45:21.0171195Z ##[error]Process completed with exit code 1.\nmake\tUNKNOWN STEP\t2026-12-26T06:45:21.5936168Z ^[[36;1mgit commit -qm \"story: $(cat .last-story 2>/dev/null || echo failed run)\"^[[0m\nmake\tUNKNOWN STEP\t2026-12-26T06:45:21.5936663Z ^[[36;1m# several runs can finish together: retry, and on a clash keep this run's records (never fails the run)^[[0m"
     },
     {
      "what": "Run 51900775233 failed",
