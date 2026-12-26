@@ -1,12 +1,6 @@
 {
  "checks": [
   {
-   "at": "2026-12-20T12:12:24.413Z",
-   "ok": true,
-   "problems": [],
-   "actions": []
-  },
-  {
    "at": "2026-12-20T12:23:58.128Z",
    "ok": true,
    "problems": [],
@@ -8224,7 +8218,36 @@
     }
    ],
    "actions": []
+  },
+  {
+   "at": "2026-12-26T02:23:00.416Z",
+   "ok": false,
+   "problems": [
+    {
+     "what": "4-hourly long-form is late",
+     "detail": "last one uploaded 17.3 h ago: https://youtube.com/shorts/rUWpD8sm2pE"
+    },
+    {
+     "what": "Run 51881713895 failed",
+     "detail": "No story passed the fact check this hour (fewer than 2 independent outlets). Nothing was published, on purpose.",
+     "fix": "retry",
+     "log": "make\tMake the video\t2026-12-26T02:09:53.9067672Z if (!story) throw new Error('no candidate had 2+ independent sources; nothing made');\nmake\tMake the video\t2026-12-26T02:09:53.9068566Z Error: no candidate had 2+ independent sources; nothing made\nmake\tMake the video\t2026-12-26T02:09:53.9160309Z ##[error]Process completed with exit code 1."
+    },
+    {
+     "what": "Run 51868551299 failed",
+     "detail": "No story passed the fact check this hour (fewer than 2 independent outlets). Nothing was published, on purpose.",
+     "fix": "retry",
+     "log": "make\tUNKNOWN STEP\t2026-12-26T00:39:18.8576157Z (node:3584) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.\nmake\tUNKNOWN STEP\t2026-12-26T00:39:38.9927176Z if (!story) throw new Error('no candidate had 2+ independent sources; nothing made');\nmake\tUNKNOWN STEP\t2026-12-26T00:39:38.9927827Z Error: no candidate had 2+ independent sources; nothing made\nmake\tUNKNOWN STEP\t2026-12-26T00:39:39.0012103Z ##[error]Process completed with exit code 1.\nmake\tUNKNOWN STEP\t2026-12-26T00:39:39.6557064Z ^[[36;1mgit commit -qm \"story: $(cat .last-story 2>/dev/null || echo failed run)\"^[[0m\nmake\tUNKNOWN STEP\t2026-12-26T00:39:39.6557754Z ^[[36;1m# several runs can finish together: retry, and on a clash keep this run's records (never fails the run)^[[0m"
+    },
+    {
+     "what": "Run 51867994019 failed",
+     "detail": "The script did not pass the format gate.",
+     "fix": "retry",
+     "log": "make\tMake the video\t2026-12-26T01:25:48.9753042Z if (!out) throw new Error('script failed the format gate');\nmake\tMake the video\t2026-12-26T01:25:48.9753617Z Error: script failed the format gate\nmake\tMake the video\t2026-12-26T01:25:48.9850335Z ##[error]Process completed with exit code 1."
+    }
+   ],
+   "actions": []
   }
  ],
- "status": "4-hourly long-form is late; Run 51868551299 failed; Run 51867994019 failed"
+ "status": "4-hourly long-form is late; Run 51881713895 failed; Run 51868551299 failed; Run 51867994019 failed"
 }
