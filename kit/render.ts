@@ -16,7 +16,7 @@ const inputProps = { timeline };
 // WebGL map (remotion-maps skill): ANGLE + one tab
 const chromiumOptions = { gl: 'angle' as const };
 // the atlas globe is heavier to draw: use the cloud runner's spare cores (never on the operator's 8 GB PC)
-const CONC = process.env.GITHUB_ACTIONS && process.env.NN_COMP === 'atlas' ? 3 : 1;
+const CONC = process.env.GITHUB_ACTIONS && ['atlas', 'explainer'].includes(process.env.NN_COMP || '') ? 3 : 1;
 const composition = await selectComposition({ serveUrl, id: process.env.NN_COMP || 'poster', inputProps, chromiumOptions });
 if (mode === 'stills') {
   fs.mkdirSync(path.join(D, 'stills'), { recursive: true });

@@ -266,7 +266,7 @@ if (!LONG) { const cur = clips.filter((x) => usable(x, false)); let j = 0;
     if (g) { v.bg = g.file; taken.add(g.file); use(g.file); v.credit = g.credit; } } }
 // ATLAS look (operator 25 Dec: "keep using more videos and images when necessary"): finds that passed the checks above but
 // were not shown yet give long scenes a second picture, and the closing question some footage. Nothing off-topic is added.
-if (!LONG && spec.comp === 'atlas') { let n = 0;
+if (!LONG && spec.comp !== 'studio') { let n = 0;
   // photos are only matched by name: a London school ("The Pentagon Building") opened a Pentagon story on 25 Dec. An
   // extra photo must pass photosFit; no answer = no extra photo.
   const left = got.filter((x) => !taken.has(x.file)); const okP = await photosFit(left.map((x) => x.title)); const fine = new Set(left.filter((x, i) => okP.has(i)).map((x) => x.file));

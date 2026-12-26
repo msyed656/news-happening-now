@@ -6,19 +6,19 @@ import { AbsoluteFill, Img, OffthreadVideo, Sequence, continueRender, delayRende
 import { geoBounds, geoCentroid, geoDistance, geoGraticule10, geoInterpolate, geoOrthographic, geoPath, geoArea } from 'd3-geo';
 
 type Word = { w: string; k: string; start: number; end: number };
-type Scene = { id: string; start: number; voStart: number; dur: number; text: string; src: string; words: Word[]; vis: any };
-type TL = { total: number; scenes: Scene[]; date?: string; region?: string; tone?: string };
+export type Scene = { id: string; start: number; voStart: number; dur: number; text: string; src: string; words: Word[]; vis: any };
+export type TL = { design?: string; total: number; scenes: Scene[]; date?: string; region?: string; tone?: string };
 const C = { sea0: '#1C5160', sea1: '#0B2531', night: '#06141B', land: '#DBC39A', ink: '#1B1712', cream: '#F7EFDC', paper: '#F4EBD4', gold: '#FFDA36', red: '#FF4A32' };
-const clamp = (x: number) => Math.max(0, Math.min(1, x));
-const outExpo = (x: number) => (x >= 1 ? 1 : 1 - Math.pow(2, -10 * x));
-const inOut = (x: number) => (x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2);
+export const clamp = (x: number) => Math.max(0, Math.min(1, x));
+export const outExpo = (x: number) => (x >= 1 ? 1 : 1 - Math.pow(2, -10 * x));
+export const inOut = (x: number) => (x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2);
 const norm = (w: string) => String(w).toLowerCase().replace(/[^\p{L}\p{N}]/gu, '');
-const at = (sc: Scene, word?: string, fb = 0.35) => { const w = word && sc.words.find((x) => x.k === norm(word)); return w ? w.start : sc.voStart + fb; };
-const rnd = (n: number) => { const x = Math.sin(n * 127.1 + 11.7) * 43758.5453; return x - Math.floor(x); };
+export const at = (sc: Scene, word?: string, fb = 0.35) => { const w = word && sc.words.find((x) => x.k === norm(word)); return w ? w.start : sc.voStart + fb; };
+export const rnd = (n: number) => { const x = Math.sin(n * 127.1 + 11.7) * 43758.5453; return x - Math.floor(x); };
 
 // ---------- geography ----------
 const ALIAS: Record<string, string> = { us: 'United States of America', usa: 'United States of America', unitedstates: 'United States of America', washington: 'United States of America', uk: 'United Kingdom', britain: 'United Kingdom', drc: 'Dem. Rep. Congo', drcongo: 'Dem. Rep. Congo', democraticrepublicofcongo: 'Dem. Rep. Congo', gaza: 'Palestine', westbank: 'Palestine', palestinianterritories: 'Palestine', uae: 'United Arab Emirates', ivorycoast: "Côte d'Ivoire", beijing: 'China', moscow: 'Russia', kyiv: 'Ukraine', bethlehem: 'Palestine', tehran: 'Iran', jerusalem: 'Israel', london: 'United Kingdom', paris: 'France' };
-const key = (s: any) => String(s || '').toLowerCase().normalize('NFD').replace(/[^a-z]/g, '');
+export const key = (s: any) => String(s || '').toLowerCase().normalize('NFD').replace(/[^a-z]/g, '');
 type Place = { f: any; c: [number, number]; r: number; name: string };
 let world: any = null; const cache: Record<string, Place | null> = {};
 const place = (n: string): Place | null => {
@@ -47,8 +47,8 @@ const mentioned = (text: string): Place[] => {
   return out.sort((a, b) => a[0] - b[0]).map((x) => x[1]);
 };
 type Cam = { c: [number, number]; s: number };
-type Plan = { cam: Cam; hi: { p: Place; t0: number; label?: string }[] };
-const plan = (tl: TL, W: number): Plan[] => {
+export type Plan = { cam: Cam; hi: { p: Place; t0: number; label?: string }[] };
+export const plan = (tl: TL, W: number): Plan[] => {
   // the story's own country: its region (a state or city counts), else the first country on its maps or in its words
   const all = tl.scenes.map((x) => x.text).join(' '); const inRegion = mentioned(tl.region || '')[0]; const exact = SKIP.has(key(tl.region)) && key(tl.region) !== 'georgia' ? place(tl.region!) : null;
   const home = inRegion || exact || tl.scenes.flatMap((x) => (x.vis.type === 'map' ? x.vis.places || [] : [])).map((x: any) => place(x.name)).find(Boolean) || mentioned(all)[0] || null;
@@ -75,39 +75,43 @@ const camera = (tl: TL, P: Plan[], i: number, t: number, W: number): Cam => {
   return { c: [c[0] + Math.sin(t * 0.35) * 0.5, c[1]], s: Math.exp(Math.log(a.s * prev) * (1 - e) + Math.log(b.s) * e) * dip * (1 + (drift - 1) * e) };
 };
 
-const Globe: React.FC<{ tl: TL; P: Plan[]; i: number; t: number; W: number; H: number; tex: HTMLImageElement; dim: number }> = ({ tl, P, i, t, W, H, tex, dim }) => {
+// other designs draw the same globe in their own colours (pal), as a framed map without the full-screen shading
+export type GlobePal = { night: string; sea0: string; sea1: string; land: string; glow: string; hi: string };
+const PAL: GlobePal = { night: C.night, sea0: C.sea0, sea1: C.sea1, land: C.land, glow: '113,233,237', hi: '255,74,50' };
+export const Globe: React.FC<{ pal?: GlobePal; tl: TL; P: Plan[]; i: number; t: number; W: number; H: number; tex: HTMLImageElement; dim: number }> = ({ tl, P, i, t, W, H, tex, dim, pal }) => { const p0 = pal || PAL;
   const ref = React.useRef<HTMLCanvasElement>(null); const k0 = tl.scenes[i].vis.type === 'map' ? 1 : 2 / 3; // behind other scenes the globe is a dimmed backdrop: fewer pixels, half the render time
   React.useLayoutEffect(() => {
     const g = ref.current!.getContext('2d')!; g.setTransform(k0, 0, 0, k0, 0, 0); const cam = camera(tl, P, i, t, W); const cx = W / 2, cy = H * 0.44, R = cam.s;
     const pr = geoOrthographic().rotate([-cam.c[0], -cam.c[1], -4]).translate([cx, cy]).scale(R).clipAngle(90).clipExtent([[-40, -40], [W + 40, H + 40]]).precision(0.6);
     const path = geoPath(pr, g as any); const draw = (o: any) => { g.beginPath(); path(o); };
-    g.fillStyle = C.night; g.fillRect(0, 0, W, H);
+    g.fillStyle = p0.night; g.fillRect(0, 0, W, H);
     for (let k = 0; k < 90; k++) { g.fillStyle = `rgba(247,239,220,${0.12 + 0.3 * rnd(k)})`; g.fillRect(rnd(k + 200) * W, rnd(k + 400) * H, 2 + rnd(k + 9) * 2, 2 + rnd(k + 9) * 2); }
-    const halo = g.createRadialGradient(cx, cy, R * 0.96, cx, cy, R * 1.16); halo.addColorStop(0, 'rgba(113,233,237,0.42)'); halo.addColorStop(1, 'rgba(113,233,237,0)'); g.fillStyle = halo; g.beginPath(); g.arc(cx, cy, R * 1.16, 0, 7); g.fill();
+    const halo = g.createRadialGradient(cx, cy, R * 0.96, cx, cy, R * 1.16); halo.addColorStop(0, `rgba(${p0.glow},0.42)`); halo.addColorStop(1, `rgba(${p0.glow},0)`); g.fillStyle = halo; g.beginPath(); g.arc(cx, cy, R * 1.16, 0, 7); g.fill();
     g.save(); g.beginPath(); g.arc(cx, cy, R, 0, 7); g.clip();
-    const sea = g.createRadialGradient(cx - R * 0.35, cy - R * 0.4, R * 0.1, cx, cy, R * 1.05); sea.addColorStop(0, C.sea0); sea.addColorStop(1, C.sea1); g.fillStyle = sea; g.fillRect(0, 0, W, H);
+    const sea = g.createRadialGradient(cx - R * 0.35, cy - R * 0.4, R * 0.1, cx, cy, R * 1.05); sea.addColorStop(0, p0.sea0); sea.addColorStop(1, p0.sea1); g.fillStyle = sea; g.fillRect(0, 0, W, H);
     draw(geoGraticule10()); g.strokeStyle = 'rgba(247,239,220,0.10)'; g.lineWidth = 1.5; g.stroke();
     g.lineJoin = 'round'; draw(world); // shelf bands, then the raised sheet of paper
-    [[34, 0.10], [20, 0.14], [9, 0.24]].forEach(([w, a]) => { g.strokeStyle = `rgba(113,233,237,${a})`; g.lineWidth = w; g.stroke(); });
+    [[34, 0.10], [20, 0.14], [9, 0.24]].forEach(([w, a]) => { g.strokeStyle = `rgba(${p0.glow},${a})`; g.lineWidth = w; g.stroke(); });
     g.save(); g.translate(7, 11); g.fillStyle = 'rgba(2,10,14,0.55)'; draw(world); g.fill(); g.restore();
-    draw(world); g.fillStyle = C.land; g.fill(); g.strokeStyle = 'rgba(74,52,24,0.42)'; g.lineWidth = 1.6; g.stroke();
-    P[i].hi.forEach(({ p, t0 }) => { const a = outExpo(clamp((t - t0) / 0.6)); if (!a) return; draw(p.f); g.fillStyle = `rgba(255,74,50,${0.88 * a})`; g.fill(); g.strokeStyle = `rgba(255,246,226,${a})`; g.lineWidth = 4; g.stroke(); });
+    draw(world); g.fillStyle = p0.land; g.fill(); g.strokeStyle = 'rgba(74,52,24,0.42)'; g.lineWidth = 1.6; g.stroke();
+    P[i].hi.forEach(({ p, t0 }) => { const a = outExpo(clamp((t - t0) / 0.6)); if (!a) return; draw(p.f); g.fillStyle = `rgba(${p0.hi},${0.88 * a})`; g.fill(); g.strokeStyle = `rgba(255,246,226,${a})`; g.lineWidth = 4; g.stroke(); });
     // paper fibre that travels with the ground, then side light
     const q = pr([cam.c[0] - 3, cam.c[1] - 3]) || [0, 0]; g.globalCompositeOperation = 'multiply'; g.globalAlpha = 0.5; const T = 900; const ox = (((q[0] - cam.c[0] * R * 0.0175) % T) - T) % T, oy = (((q[1] + cam.c[1] * R * 0.0175) % T) - T) % T;
     for (let x = ox; x < W; x += T) for (let y = oy; y < H; y += T) g.drawImage(tex, x, y, T, T);
     g.globalAlpha = 1; const sh = g.createRadialGradient(cx - R * 0.4, cy - R * 0.45, R * 0.3, cx, cy, R * 1.02); sh.addColorStop(0, 'rgba(255,255,255,1)'); sh.addColorStop(0.7, 'rgba(190,200,205,1)'); sh.addColorStop(1, 'rgba(24,44,54,1)'); g.fillStyle = sh; g.fillRect(0, 0, W, H);
     g.restore(); g.globalCompositeOperation = 'source-over'; g.globalAlpha = 1;
     if (tl.scenes[i].vis.type === 'map') P[i].hi.forEach(({ p, t0 }) => { if (p.r > 0.06) return; /* a big country is highlighted, not pinned: its middle is not where the story is */ const a = clamp((t - t0) / 0.3); if (!a) return; const m = pr(p.c); if (!m) return;
-      for (let k = 0; k < 3; k++) { const u = (((t - t0) * 0.7 + k / 3) % 1); g.beginPath(); g.arc(m[0], m[1], 20 + u * 110, 0, 7); g.strokeStyle = `rgba(255,74,50,${(1 - u) * 0.85 * a})`; g.lineWidth = 6; g.stroke(); }
-      g.beginPath(); g.arc(m[0], m[1], 17 * outExpo(a), 0, 7); g.fillStyle = C.cream; g.fill(); g.lineWidth = 7; g.strokeStyle = C.red; g.stroke(); });
+      for (let k = 0; k < 3; k++) { const u = (((t - t0) * 0.7 + k / 3) % 1); g.beginPath(); g.arc(m[0], m[1], 20 + u * 110, 0, 7); g.strokeStyle = `rgba(${p0.hi},${(1 - u) * 0.85 * a})`; g.lineWidth = 6; g.stroke(); }
+      g.beginPath(); g.arc(m[0], m[1], 17 * outExpo(a), 0, 7); g.fillStyle = C.cream; g.fill(); g.lineWidth = 7; g.strokeStyle = `rgb(${p0.hi})`; g.stroke(); });
     if (dim) { g.fillStyle = `rgba(5,18,25,${dim})`; g.fillRect(0, 0, W, H); }
+    if (pal) return;
     const vg = g.createLinearGradient(0, 0, 0, H); vg.addColorStop(0, 'rgba(5,16,22,0.88)'); vg.addColorStop(0.2, 'rgba(5,16,22,0.12)'); vg.addColorStop(0.64, 'rgba(5,16,22,0)'); vg.addColorStop(0.8, 'rgba(5,16,22,0.9)'); vg.addColorStop(1, 'rgba(5,16,22,0.97)'); g.fillStyle = vg; g.fillRect(0, 0, W, H);
   });
   return <canvas ref={ref} width={Math.round(W * k0)} height={Math.round(H * k0)} style={{ position: 'absolute', left: 0, top: 0, width: W, height: H }} />;
 };
 
 // ---------- paper, marker, type ----------
-const torn = (seed: number) => { const n = 26; const pts: string[] = []; for (let k = 0; k <= n; k++) pts.push(`${(k / n) * 100}% ${rnd(seed + k) * 9}px`); for (let k = n; k >= 0; k--) pts.push(`${(k / n) * 100}% calc(100% - ${rnd(seed + 60 + k) * 11}px)`); return `polygon(${pts.join(',')})`; };
+export const torn = (seed: number) => { const n = 26; const pts: string[] = []; for (let k = 0; k <= n; k++) pts.push(`${(k / n) * 100}% ${rnd(seed + k) * 9}px`); for (let k = n; k >= 0; k--) pts.push(`${(k / n) * 100}% calc(100% - ${rnd(seed + 60 + k) * 11}px)`); return `polygon(${pts.join(',')})`; };
 const Slip: React.FC<{ t: number; t0: number; seed: number; rot?: number; style?: React.CSSProperties; pad?: string; children: React.ReactNode }> = ({ t, t0, seed, rot = -1.6, style, pad = '26px 40px 30px', children }) => {
   const p = outExpo(clamp((t - t0) / 0.5));
   return <div style={{ position: 'absolute', ...style, opacity: clamp(p * 3), transform: `translateY(${(1 - p) * -90}px) rotate(${rot + (1 - p) * 7}deg)`, filter: 'drop-shadow(0 16px 20px rgba(0,0,0,0.5))' }}>
@@ -117,7 +121,7 @@ const Marker: React.FC<{ p: number; seed?: number; h?: number }> = ({ p, seed = 
   <svg viewBox="0 0 1000 40" preserveAspectRatio="none" style={{ display: 'block', width: '100%', height: h, marginTop: 6 }}><path d={`M6 ${22 + rnd(seed) * 6} C 250 ${8 + rnd(seed + 1) * 10}, 620 ${26 + rnd(seed + 2) * 8}, 994 ${14 + rnd(seed + 3) * 8}`} fill="none" stroke={C.gold} strokeWidth={24} strokeDasharray={1010} strokeDashoffset={1010 * (1 - p)} /></svg>);
 const Rise: React.FC<{ t: number; t0: number; style?: React.CSSProperties; children: React.ReactNode }> = ({ t, t0, style, children }) => { const p = outExpo(clamp((t - t0) / 0.45)); return <div style={{ ...style, opacity: clamp(p * 2.5), transform: `translateY(${(1 - p) * 90}px)`, filter: p < 0.98 ? `blur(${(1 - p) * 14}px)` : undefined }}>{children}</div>; };
 const BIG: React.CSSProperties = { fontFamily: 'InterN', fontWeight: 900, color: C.cream, letterSpacing: -4, lineHeight: 0.98, textShadow: '0 6px 26px rgba(0,0,0,0.65)' };
-const fit = (s: string, max: number, w: number, k = 0.6) => Math.min(max, w / Math.max(1, s.length * k));
+export const fit = (s: string, max: number, w: number, k = 0.6) => Math.min(max, w / Math.max(1, s.length * k));
 
 const Print: React.FC<{ file: string; t: number; t0: number; box: [number, number, number, number]; rot?: number }> = ({ file, t, t0, box, rot = 1.4 }) => {
   const { fps } = useVideoConfig(); const [x, y, w, h] = box; const p = outExpo(clamp((t - t0) / 0.55)); if (t < t0) return null; const st: React.CSSProperties = { width: '100%', height: '100%', objectFit: 'cover', objectPosition: '50% 30%', transform: `scale(${1.03 + (t - t0) * 0.014})`, filter: 'contrast(1.06) saturate(1.05)' };
@@ -125,8 +129,8 @@ const Print: React.FC<{ file: string; t: number; t0: number; box: [number, numbe
     {/\.mp4$/.test(file) ? <Sequence from={Math.max(0, Math.round(t0 * fps))} layout="none"><OffthreadVideo src={staticFile(file)} muted style={st} /></Sequence> : <Img src={staticFile(file)} style={st} />}</div></div>;
 };
 
-const count = (v: string, p: number) => { const m = String(v).match(/^([^\d-]*)([\d,.]*\d)(.*)$/); if (!m) return v; const n = parseFloat(m[2].replace(/,/g, '')); const d = (m[2].split('.')[1] || '').length; return m[1] + (p >= 1 ? m[2] : d ? (n * p).toFixed(d) : Math.round(n * p).toLocaleString('en-US')) + m[3]; };
-const half = (sc: Scene) => sc.start + sc.dur * 0.52; // when a long scene's second picture lands on the first
+export const count = (v: string, p: number) => { const m = String(v).match(/^([^\d-]*)([\d,.]*\d)(.*)$/); if (!m) return v; const n = parseFloat(m[2].replace(/,/g, '')); const d = (m[2].split('.')[1] || '').length; return m[1] + (p >= 1 ? m[2] : d ? (n * p).toFixed(d) : Math.round(n * p).toLocaleString('en-US')) + m[3]; };
+export const half = (sc: Scene) => sc.start + sc.dur * 0.52; // when a long scene's second picture lands on the first
 type SP = { sc: Scene; t: number; W: number };
 const X = 76;
 const Headline: React.FC<SP> = ({ sc, t, W }) => {
@@ -171,7 +175,7 @@ const Captions: React.FC<{ sc: Scene; t: number; W: number }> = ({ sc, t, W }) =
 
 let ready: Promise<HTMLImageElement> | null = null;
 const FONTS: [string, string, string, string?][] = [['InterN', 'inter-800-normal.ttf', '800'], ['InterN', 'inter-900-normal.ttf', '900'], ['JBMono', 'jbmono-700-normal.ttf', '700'], ['Tinos', 'tinos-700-normal.ttf', '700'], ['Tinos', 'tinos-400-normal.ttf', '400'], ['Tinos', 'tinos-400-italic.ttf', '400', 'italic']];
-const load = () => (ready ??= Promise.all([
+export const load = () => (ready ??= Promise.all([
   new Promise<HTMLImageElement>((ok, no) => { const im = new Image(); im.onload = () => ok(im); im.onerror = no; im.src = staticFile('paper.png'); }),
   fetch(staticFile('world.geojson')).then((r) => r.json()).then((j) => { world = j; }),
   ...FONTS.map(([f, file, weight, style]) => new FontFace(f, `url(${staticFile(file)})`, { weight, style: style || 'normal' }).load().then((x) => (document as any).fonts.add(x))),
