@@ -1,0 +1,222 @@
+{
+ "id": "0909-short",
+ "flavor": "news",
+ "format": "short",
+ "style": "journalism",
+ "tone": "conflict",
+ "comp": "studio",
+ "voice": "ms:en-US-SerenaMultilingualNeural",
+ "date": "Dec 26, 2026",
+ "region": "United States",
+ "title": "China Warns Of Chaos Over US AI Chip Export Ban #shorts",
+ "story": "China warns of \"chaos\" if Trump signs chip exports bill",
+ "sources": [
+  "BBC: https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
+  "Gizmodo: https://gizmodo.com/trump-says-hell-sign-chip-export-bill-china-warns-of-countermeasures-2000856708",
+  "Interesting Engineering: https://interestingengineering.com/ai-robotics/trump-us-chip-export-bill-china-retaliation",
+  "Yahoo: https://www.yahoo.com/news/us/articles/china-warns-us-chip-law-213820200.html",
+  "Daily Jang: https://jang.com.pk/en/78234-china-warns-of-countermeasures-as-trump-plans-new-ai-chip-restrictions-news"
+ ],
+ "image_queries": [
+  "White House Washington DC",
+  "Beijing Ministry of Commerce"
+ ],
+ "footage_queries": [
+  "US Capitol building Washington",
+  "Beijing cityscape China",
+  "computer microchip manufacturing",
+  "AI semiconductor chips",
+  "White House Washington DC",
+  "US Congress chamber",
+  "Chinese Ministry of Commerce",
+  "cargo shipping port",
+  "Nvidia computer chips",
+  "Washington DC streets"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "China is warning of global chaos if President Donald Trump signs a new U.S. chip exports bill.",
+   "src": "BBC",
+   "vis": {
+    "type": "headline",
+    "kicker": "AI CHIPS",
+    "big": "China Warns Of Chaos | Over Chip Export Bill",
+    "sub": "Trump says he will sign",
+    "subAt": "Trump",
+    "photo": "clip-0.mp4",
+    "see": "Donald Trump",
+    "credit": "Footage: The White House, 2026, Public domain"
+   }
+  },
+  {
+   "id": "01-headline",
+   "text": "Both chambers of the U.S. Congress passed the legislation unanimously.",
+   "src": "Gizmodo",
+   "vis": {
+    "type": "headline",
+    "kicker": "CONGRESS VOTE",
+    "big": "Both Chambers Pass | Export Controls Act",
+    "sub": "Unanimous vote in Congress",
+    "subAt": "Congress",
+    "photo": "clip-5.mp4",
+    "see": "US Capitol building Washington",
+    "credit": "Footage: The White House, 2026, Public domain"
+   }
+  },
+  {
+   "id": "02-quote",
+   "text": "President Trump stated on Thursday, December 24, 2026, that he would sign the bill.",
+   "src": "Interesting Engineering",
+   "vis": {
+    "type": "quote",
+    "quote": "I'll sign it",
+    "who": "Donald Trump, U.S. President",
+    "at": "sign",
+    "photo": "clip-3.mp4",
+    "see": "Donald Trump",
+    "credit": "Footage: The White House, 2026, Public domain",
+    "bg": "clip-3.mp4"
+   }
+  },
+  {
+   "id": "03-quote",
+   "text": "The Chinese Commerce Ministry stated the law severely undermines the international economic order.",
+   "src": "Yahoo",
+   "vis": {
+    "type": "quote",
+    "quote": "severely undermines the international economic and trade order",
+    "who": "Chinese Commerce Ministry",
+    "at": "undermines",
+    "photo": "clip-1.mp4",
+    "see": "Beijing Ministry of Commerce",
+    "credit": "Footage: The White House, 2026, Public domain",
+    "bg": "clip-1.mp4"
+   }
+  },
+  {
+   "id": "04-headline",
+   "text": "The Chinese Commerce Ministry warned the legislation will trigger massive disruption in international supply chains.",
+   "src": "BBC",
+   "vis": {
+    "type": "headline",
+    "kicker": "SUPPLY CHAINS",
+    "big": "Beijing Warns Of | Massive Disruption",
+    "sub": "Global supply chains at risk",
+    "subAt": "disruption",
+    "photo": "clip-2.mp4",
+    "see": "cargo shipping port",
+    "credit": "Footage: The White House, 2026, Public domain"
+   }
+  },
+  {
+   "id": "05-headline",
+   "text": "China also threatened resolute countermeasures against the United States.",
+   "src": "Daily Jang",
+   "vis": {
+    "type": "headline",
+    "kicker": "COUNTERMEASURES",
+    "big": "China Threatens | Resolute Countermeasures",
+    "sub": "Response to U.S. export bill",
+    "subAt": "countermeasures",
+    "photo": "clip-4.mp4",
+    "see": "Beijing cityscape China",
+    "credit": "Footage: The White House, 2026, Public domain"
+   }
+  },
+  {
+   "id": "06-outro",
+   "text": "How will this chip export ban change global tech markets? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How will export bans change tech markets?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Unknown authorUnknown author, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Legislative_Building,_Washington_State_Capitol,_Olympia,_1927.jpg",
+   "title": "Legislative Building, Washington State Capitol, Olympia, 1927.jpg",
+   "q": "US Capitol building Washington"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: Vintage Fan 5678, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:The_White_House,_Washington_DC_(August_2015).jpg",
+   "title": "The White House, Washington DC (August 2015).jpg",
+   "q": "White House Washington DC"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "Footage: The White House, 2026, Public domain",
+   "old": false,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:President_Trump_Participates_in_a_Shenzhen,_China_Arrival_Ceremony.webm",
+   "title": "President Trump Participates in a Shenzhen, China Arrival Ceremony.webm",
+   "q": "Donald Trump",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "Footage: The White House, 2026, Public domain",
+   "old": false,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:President_Trump_Participates_in_a_Shenzhen,_China_Arrival_Ceremony.webm",
+   "title": "President Trump Participates in a Shenzhen, China Arrival Ceremony.webm",
+   "q": "Donald Trump",
+   "seg": 1
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "Footage: The White House, 2026, Public domain",
+   "old": false,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:President_Trump_Participates_in_a_Shenzhen,_China_Arrival_Ceremony.webm",
+   "title": "President Trump Participates in a Shenzhen, China Arrival Ceremony.webm",
+   "q": "Donald Trump",
+   "seg": 2
+  },
+  {
+   "file": "clip-3.mp4",
+   "credit": "Footage: The White House, 2026, Public domain",
+   "old": false,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:President_Trump_Participates_in_a_U.S._-_Thai_Trade_Deal_Signing.webm",
+   "title": "President Trump Participates in a U.S. - Thai Trade Deal Signing.webm",
+   "q": "Donald Trump",
+   "seg": 0
+  },
+  {
+   "file": "clip-4.mp4",
+   "credit": "Footage: The White House, 2026, Public domain",
+   "old": false,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:President_Trump_Participates_in_a_U.S._-_Thai_Trade_Deal_Signing.webm",
+   "title": "President Trump Participates in a U.S. - Thai Trade Deal Signing.webm",
+   "q": "Donald Trump",
+   "seg": 1
+  },
+  {
+   "file": "clip-5.mp4",
+   "credit": "Footage: The White House, 2026, Public domain",
+   "old": false,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:President_Trump_Participates_in_a_U.S._-_Thai_Trade_Deal_Signing.webm",
+   "title": "President Trump Participates in a U.S. - Thai Trade Deal Signing.webm",
+   "q": "Donald Trump",
+   "seg": 2
+  }
+ ],
+ "ms_voice": "en-US-Serena:DragonHDLatestNeural",
+ "ms_fallback": "en-US-SerenaMultilingualNeural",
+ "ms_rate": "+0%",
+ "ms_pitch": "+0Hz",
+ "ms_volume": "+0%",
+ "ms_punch": "soft"
+}
