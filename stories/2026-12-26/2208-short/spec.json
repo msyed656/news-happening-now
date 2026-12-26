@@ -1,0 +1,262 @@
+{
+ "id": "2208-short",
+ "flavor": "care",
+ "format": "short",
+ "style": "editorial",
+ "tone": "serious",
+ "comp": "studio",
+ "voice": "ms:en-US-BrianNeural",
+ "date": "Dec 26, 2026",
+ "region": "United States",
+ "title": "Nor'easter Threatens Post-Christmas Travel As Millions Face Flood Alerts #shorts",
+ "story": "Nor’easter threatens post-Christmas travel as 62 million face flood alerts",
+ "sources": [
+  "NBC New York: https://www.nbcnewyork.com/holidays/noreaster-post-christmas-travel-62-million-flood-alerts/6588772/",
+  "The Free Press Journal: https://www.freepressjournal.in/world/us-winter-storm-threatens-post-christmas-travel-as-3600-flights-disrupted-over-88000-homes-businesses-remain-without-power",
+  "The Hill: https://thehill.com/homenews/state-watch/6302316-winter-storms-disrupt-christmas-travel/"
+ ],
+ "image_queries": [
+  "East Coast flooding",
+  "snowstorm travel"
+ ],
+ "footage_queries": [
+  "US airport delays",
+  "East Coast snow",
+  "snowy highway United States",
+  "Maine power outage",
+  "Washington state storm",
+  "flooded street USA",
+  "winter storm travel",
+  "airport crowds holidays",
+  "utility workers storm",
+  "snow mountains US"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "About 62 million people face flood alerts as a powerful nor'easter threatens post-Christmas travel.",
+   "src": "NBC New York",
+   "vis": {
+    "type": "headline",
+    "kicker": "FLOOD ALERTS",
+    "big": "62 Million Face | Flood Alerts",
+    "sub": "Post-Christmas travel threatened",
+    "subAt": "threatens",
+    "photo": "img-0.jpg",
+    "see": "East Coast flooding",
+    "credit": "File photo: DS Pugh, CC BY-SA 2.0"
+   }
+  },
+  {
+   "id": "01-headline",
+   "text": "NBC New York reports thousands of flights were delayed and hundreds canceled on Christmas Day.",
+   "src": "NBC New York",
+   "vis": {
+    "type": "headline",
+    "kicker": "FLIGHT DELAYS",
+    "big": "Christmas Day | Flight Chaos",
+    "sub": "Thousands delayed",
+    "subAt": "delayed",
+    "photo": "clip-0.mp4",
+    "see": "US airport delays",
+    "credit": "FILE FOOTAGE: Defense VI Records Center, 2019, Public domain (US government, DVIDS)"
+   }
+  },
+  {
+   "id": "02-number",
+   "text": "And more than 123,000 utility customers lost power by Saturday morning.",
+   "src": "NBC New York",
+   "vis": {
+    "type": "number",
+    "title": "Power Outages",
+    "items": [
+     {
+      "value": "123,000",
+      "label": "customers without power",
+      "at": "123,000"
+     }
+    ],
+    "bg": "clip-3.mp4",
+    "credit": "FILE FOOTAGE: Voice of America - VOA, 2018, Public domain"
+   }
+  },
+  {
+   "id": "03-quote",
+   "text": "New York Governor Kathy Hochul says back-to-back storms pose serious risks for travelers.",
+   "src": "NBC New York",
+   "vis": {
+    "type": "quote",
+    "quote": "back-to-back storms pose their own risks that should be taken seriously",
+    "who": "Kathy Hochul, New York Governor",
+    "at": "serious",
+    "bg": "clip-4.mp4",
+    "credit": "FILE FOOTAGE: U.S. Army Corps of Engineers, Tulsa District, 2016, Public domain (US government, DVIDS)"
+   }
+  },
+  {
+   "id": "04-headline",
+   "text": "The storm will bring heavy rain, strong winds, and mountain snow before moving into Canada.",
+   "src": "The Free Press Journal",
+   "vis": {
+    "type": "headline",
+    "kicker": "STORM PATH",
+    "big": "Heavy Rain | And Mountain Snow",
+    "sub": "Moving toward Canada",
+    "subAt": "Canada",
+    "photo": "clip-1.mp4",
+    "see": "snow mountains US",
+    "credit": "FILE FOOTAGE: Voice of America - VOA, 2018, Public domain"
+   }
+  },
+  {
+   "text": "According to The Free Press Journal, AAA projected 121.46 million Americans traveling at least 50 miles between December 23 and January 3.",
+   "src": "The Free Press Journal",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-2.mp4",
+    "caption": "Holiday Travel Projections",
+    "see": "travelers on highway",
+    "credit": "FILE FOOTAGE: Voice of America - VOA, 2018, Public domain"
+   },
+   "id": "05-photo"
+  },
+  {
+   "id": "06-outro",
+   "text": "What steps should travelers take when severe weather disrupts holiday plans? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How should travelers handle severe holiday weather?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: DS Pugh, CC BY-SA 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Flooding_under_East_Coast_House_-_geograph.org.uk_-_7953829.jpg",
+   "title": "Flooding under East Coast House - geograph.org.uk - 7953829.jpg",
+   "q": "East Coast flooding"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: JPSS imagery: CSU/CIRA &amp; NOAA/NESDIS, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Western_US_Sees_Snow_Develop_on_Mountains_(CIRA_2023-10-05).png",
+   "title": "Western US Sees Snow Develop on Mountains (CIRA 2023-10-05).png",
+   "q": "snow mountains US"
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: Israël Henriet / Jacques Callot, CC0",
+   "page": "https://commons.wikimedia.org/wiki/File:Jacques_Callot,_Attacking_Travelers_on_the_Highway,_c._1633,_NGA_52051.jpg",
+   "title": "Jacques Callot, Attacking Travelers on the Highway, c. 1633, NGA 52051.jpg",
+   "q": "travelers on highway"
+  },
+  {
+   "file": "img-3.jpg",
+   "credit": "File photo: GOES imagery: CSU/CIRA &amp; NOAA, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Storms_Bring_Flooding_to_the_East_Coast_(CIRA_2025-07-15).png",
+   "title": "Storms Bring Flooding to the East Coast (CIRA 2025-07-15).png",
+   "q": "East Coast flooding"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: Defense VI Records Center, 2019, Public domain (US government, DVIDS)",
+   "old": true,
+   "rel": true,
+   "page": "https://www.dvidshub.net/video/758299/denver-street-north-east-flood",
+   "title": "Denver Street North East Flood",
+   "q": "East Coast flooding",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: Voice of America - VOA, 2018, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Heavy_snow_and_high_winds_pounded_the_U.S._East_Coast_along_a_front_stretchin....webm",
+   "title": "Heavy snow and high winds pounded the U.S. East Coast along a front stretchin....webm",
+   "q": "East Coast snow",
+   "seg": 0
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "FILE FOOTAGE: Voice of America - VOA, 2018, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Heavy_snow_and_high_winds_pounded_the_U.S._East_Coast_along_a_front_stretchin....webm",
+   "title": "Heavy snow and high winds pounded the U.S. East Coast along a front stretchin....webm",
+   "q": "East Coast snow",
+   "seg": 1
+  },
+  {
+   "file": "clip-3.mp4",
+   "credit": "FILE FOOTAGE: Voice of America - VOA, 2018, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Heavy_snow_and_high_winds_pounded_the_U.S._East_Coast_along_a_front_stretchin....webm",
+   "title": "Heavy snow and high winds pounded the U.S. East Coast along a front stretchin....webm",
+   "q": "East Coast snow",
+   "seg": 2
+  },
+  {
+   "file": "clip-4.mp4",
+   "credit": "FILE FOOTAGE: U.S. Army Corps of Engineers, Tulsa District, 2016, Public domain (US government, DVIDS)",
+   "old": true,
+   "rel": true,
+   "page": "https://www.dvidshub.net/video/444877/washington-irving-campground-flooding-keystone-lake-oklahoma",
+   "title": "Washington Irving Campground Flooding Keystone Lake, Oklahoma",
+   "q": "Washington state storm",
+   "seg": 0
+  },
+  {
+   "file": "clip-5.mp4",
+   "credit": "FILE FOOTAGE: Ayaosigodfrey, 2023, CC BY-SA 4.0",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Flooded_Street_of_Obiwali_road_in_Rumuigbo_Rivers_State_after_a_heavy_down_pour.webm",
+   "title": "Flooded Street of Obiwali road in Rumuigbo Rivers State after a heavy down pour.webm",
+   "q": "flooded street USA",
+   "seg": 0
+  },
+  {
+   "file": "clip-6.mp4",
+   "credit": "FILE FOOTAGE: Ayaosigodfrey, 2023, CC BY-SA 4.0",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Flooded_Street_of_Obiwali_road_in_Rumuigbo_Rivers_State_after_a_heavy_down_pour.webm",
+   "title": "Flooded Street of Obiwali road in Rumuigbo Rivers State after a heavy down pour.webm",
+   "q": "flooded street USA",
+   "seg": 1
+  },
+  {
+   "file": "clip-7.mp4",
+   "credit": "FILE FOOTAGE: Ayaosigodfrey, 2023, CC BY-SA 4.0",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Flooded_Street_of_Obiwali_road_in_Rumuigbo_Rivers_State_after_a_heavy_down_pour.webm",
+   "title": "Flooded Street of Obiwali road in Rumuigbo Rivers State after a heavy down pour.webm",
+   "q": "flooded street USA",
+   "seg": 2
+  },
+  {
+   "file": "clip-8.mp4",
+   "credit": "FILE FOOTAGE: 115th Fighter Wing, 2018, Public domain (US government, DVIDS)",
+   "old": true,
+   "rel": true,
+   "page": "https://www.dvidshub.net/video/629553/lakota-reconnaissance-and-assessment-mission",
+   "title": "Lakota Reconnaissance and Assessment Mission",
+   "q": "East Coast flooding",
+   "seg": 0
+  }
+ ],
+ "ms_voice": "en-US-Brian:DragonHDLatestNeural",
+ "ms_fallback": "en-US-BrianNeural",
+ "ms_rate": "+0%",
+ "ms_pitch": "+0Hz",
+ "ms_volume": "+0%",
+ "ms_punch": "soft"
+}
