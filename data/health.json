@@ -1,19 +1,6 @@
 {
  "checks": [
   {
-   "at": "2026-12-20T10:02:09.121Z",
-   "ok": false,
-   "problems": [
-    {
-     "what": "Run 50602771868 failed",
-     "detail": "Azure voice failed: check AZURE_SPEECH_KEY / region, or the free monthly limit.",
-     "fix": "human",
-     "log": "make\tMake the video\t2026-12-20T09:15:13.7877619Z if (spec.pronunciation_hold?.length) throw new Error(`pronunciation still wrong for: ${spec.pronunciation_hold.join(', ')} (add a respelling to kit/qa/news-terms.tsv); not uploaded`);\nmake\tMake the video\t2026-12-20T09:15:13.7879411Z Error: pronunciation still wrong for: Yair (add a respelling to kit/qa/news-terms.tsv); not uploaded\nmake\tMake the video\t2026-12-20T09:15:13.7959323Z UPLOAD FAILED: \nmake\tMake the video\t2026-12-20T09:15:13.8395908Z ##[error]Process completed with exit code 1."
-    }
-   ],
-   "actions": []
-  },
-  {
    "at": "2026-12-20T10:17:01.339Z",
    "ok": false,
    "problems": [
@@ -8143,7 +8130,30 @@
     }
    ],
    "actions": []
+  },
+  {
+   "at": "2026-12-26T00:08:20.580Z",
+   "ok": false,
+   "problems": [
+    {
+     "what": "4-hourly long-form is late",
+     "detail": "last one uploaded 15.1 h ago: https://youtube.com/shorts/rUWpD8sm2pE"
+    },
+    {
+     "what": "Run 51859055756 failed",
+     "detail": "Azure voice failed: check AZURE_SPEECH_KEY / region, or the free monthly limit.",
+     "fix": "human",
+     "log": "make\tMake the video\t2026-12-26T00:06:09.4317188Z if (!out) throw new Error('script failed the format gate');\nmake\tMake the video\t2026-12-26T00:06:09.4318493Z Error: script failed the format gate\nmake\tMake the video\t2026-12-26T00:06:09.4433845Z ##[error]Process completed with exit code 1."
+    },
+    {
+     "what": "Run 51849856470 failed",
+     "detail": "The script did not pass the format gate.",
+     "fix": "retry",
+     "log": "make\tUNKNOWN STEP\t2026-12-25T22:45:23.0583268Z if (!out) throw new Error('script failed the format gate');\nmake\tUNKNOWN STEP\t2026-12-25T22:45:23.0584256Z Error: script failed the format gate\nmake\tUNKNOWN STEP\t2026-12-25T22:45:23.0662261Z ##[error]Process completed with exit code 1.\nmake\tUNKNOWN STEP\t2026-12-25T22:45:23.7470156Z ^[[36;1mgit commit -qm \"story: $(cat .last-story 2>/dev/null || echo failed run)\"^[[0m\nmake\tUNKNOWN STEP\t2026-12-25T22:45:23.7470756Z ^[[36;1m# several runs can finish together: retry, and on a clash keep this run's records (never fails the run)^[[0m"
+    }
+   ],
+   "actions": []
   }
  ],
- "status": "4-hourly long-form is late; Run 51849856470 failed; Run 51848083318 failed"
+ "status": "4-hourly long-form is late; Run 51859055756 failed; Run 51849856470 failed"
 }
