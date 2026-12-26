@@ -1,0 +1,201 @@
+{
+ "id": "0213-short",
+ "flavor": "news",
+ "format": "short",
+ "style": "collage",
+ "tone": "light",
+ "comp": "explainer",
+ "design": "chronicle",
+ "voice": "ms:en-US-BrianNeural",
+ "date": "Dec 26, 2026",
+ "region": "United Kingdom",
+ "title": "King Charles Warns AI Must Not Eclipse Humanity In Christmas Speech #shorts",
+ "story": "King Charles, in Christmas speech, says technology must not eclipse humanity or compassion",
+ "sources": [
+  "CBS News: https://www.cbsnews.com/news/queen-camilla-british-royal-family-christmas-day-service-flu/",
+  "Yahoo: https://www.yahoo.com/news/world/articles/king-charles-iii-says-technology-172013067.html",
+  "The Express Tribune: https://tribune.com.pk/story/2647406/king-charles-warns-ai-must-not-eclipse-humanity-in-christmas-message",
+  "Insider: https://www.businessinsider.com/king-charles-ai-christmas-speech-2026-12",
+  "The Mirror: https://www.mirror.co.uk/news/royals/king-charles-christmas-speech-2026-38010672"
+ ],
+ "image_queries": [
+  "King Charles III",
+  "Highgrove House"
+ ],
+ "footage_queries": [
+  "King Charles III",
+  "Highgrove House",
+  "Sandringham Estate",
+  "St Mary Magdalene Church Sandringham",
+  "Prince William",
+  "Princess Catherine",
+  "Buckingham Palace",
+  "artificial intelligence technology",
+  "Gloucestershire countryside",
+  "Norfolk church"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "King Charles used his Christmas speech to warn that AI must not eclipse human compassion.",
+   "src": "CBS News",
+   "vis": {
+    "type": "headline",
+    "kicker": "ROYAL WARNING",
+    "big": "AI Must Not|Eclipse Humanity",
+    "sub": "warn",
+    "subAt": "warn",
+    "photo": "img-0.jpg",
+    "see": "King Charles III",
+    "credit": "File photo: SKINNYSODAQUEEN, CC BY-SA 4.0",
+    "photo2": "img-5.jpg",
+    "credit2": "File photo: WorldBossAST, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "01-photo",
+   "text": "The seventy eight year old monarch recorded the address from Highgrove House for the first time.",
+   "src": "Insider",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-0.mp4",
+    "see": "Highgrove House",
+    "caption": "Recorded at Highgrove House",
+    "at": "first",
+    "credit": "FILE FOOTAGE: Marine Barracks Washington, 2026, Public domain (US government, DVIDS)"
+   }
+  },
+  {
+   "id": "02-quote",
+   "text": "He said the white heat of technology burns ever brighter.",
+   "src": "Yahoo",
+   "vis": {
+    "type": "quote",
+    "quote": "As the white heat of technology burns ever brighter, we must therefore never allow it to eclipse the brightest flame",
+    "who": "King Charles III",
+    "at": "brighter",
+    "bg": "clip-0.mp4",
+    "credit": "FILE FOOTAGE: Marine Barracks Washington, 2026, Public domain (US government, DVIDS)"
+   }
+  },
+  {
+   "id": "03-photo",
+   "text": "Prince William and Princess Catherine attended the church service in Norfolk with their three children.",
+   "src": "The Express Tribune",
+   "vis": {
+    "type": "photo",
+    "photo": "img-2.jpg",
+    "see": "Sandringham Estate",
+    "caption": "Service at Sandringham",
+    "at": "Norfolk",
+    "credit": "File photo: Peter Jeffery, CC BY-SA 2.0"
+   }
+  },
+  {
+   "id": "04-headline",
+   "text": "Officials say Queen Camilla missed the service because she caught the flu.",
+   "src": "CBS News",
+   "vis": {
+    "type": "headline",
+    "kicker": "ROYAL ABSENTEE",
+    "big": "Queen Camilla|Misses Service",
+    "sub": "flu",
+    "subAt": "flu",
+    "photo": "img-3.jpg",
+    "see": "Queen Camilla",
+    "credit": "File photo: Roger Harris, CC BY 3.0"
+   }
+  },
+  {
+   "text": "Prince Harry and Meghan Markle spent Christmas in Los Angeles while other family members gathered for the holiday.",
+   "src": "CBS News",
+   "vis": {
+    "type": "photo",
+    "photo": "img-4.jpg",
+    "caption": "Holiday Absentees",
+    "see": "Los Angeles",
+    "credit": "File photo: Dietmar Rabich, CC BY-SA 4.0"
+   },
+   "id": "05-photo"
+  },
+  {
+   "id": "06-outro",
+   "text": "How can humanity keep control over rapidly advancing technology? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How can humanity keep control over technology?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: SKINNYSODAQUEEN, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:King_Charles_III_and_Queen_Camilla_Garter_Day_2024.jpg",
+   "title": "King Charles III and Queen Camilla Garter Day 2024.jpg",
+   "q": "King Charles III"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: Alan Reid, CC BY-SA 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Grounds_of_%27Highgrove_House%27_hotel_-_geograph.org.uk_-_6933239.jpg",
+   "title": "Grounds of 'Highgrove House' hotel - geograph.org.uk - 6933239.jpg",
+   "q": "Highgrove House"
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: Peter Jeffery, CC BY-SA 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Sandringham_Estate_Gardens_-_geograph.org.uk_-_6768483.jpg",
+   "title": "Sandringham Estate Gardens - geograph.org.uk - 6768483.jpg",
+   "q": "Sandringham Estate"
+  },
+  {
+   "file": "img-3.jpg",
+   "credit": "File photo: Roger Harris, CC BY 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Queen_Camilla_(enthroned)_2024.jpg",
+   "title": "Queen Camilla (enthroned) 2024.jpg",
+   "q": "Queen Camilla"
+  },
+  {
+   "file": "img-4.jpg",
+   "credit": "File photo: Dietmar Rabich, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Los_Angeles_(California,_USA),_South_Olive_Street_--_2012_--_4847.jpg",
+   "title": "Los Angeles (California, USA), South Olive Street -- 2012 -- 4847.jpg",
+   "q": "Los Angeles"
+  },
+  {
+   "file": "img-5.jpg",
+   "credit": "File photo: WorldBossAST, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:The_King_Charles_III_and_Queen_Camilla_Visit_Medal.jpg",
+   "title": "The King Charles III and Queen Camilla Visit Medal.jpg",
+   "q": "King Charles III"
+  },
+  {
+   "file": "img-6.jpg",
+   "credit": "File photo: Malcolm Neal, CC BY-SA 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:The_view_from_Highgrove_House_(Hotel)_-_geograph.org.uk_-_7498019.jpg",
+   "title": "The view from Highgrove House (Hotel) - geograph.org.uk - 7498019.jpg",
+   "q": "Highgrove House"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: Marine Barracks Washington, 2026, Public domain (US government, DVIDS)",
+   "old": true,
+   "rel": true,
+   "page": "https://www.dvidshub.net/video/1012069/b-roll-royal-welcome-commandants-own",
+   "title": "B-Roll: A Royal Welcome from \"The Commandant's Own\"",
+   "q": "King Charles III",
+   "seg": 0
+  }
+ ],
+ "ms_voice": "en-US-Brian:DragonHDLatestNeural",
+ "ms_fallback": "en-US-BrianNeural",
+ "ms_rate": "+0%",
+ "ms_pitch": "+0Hz",
+ "ms_volume": "+0%",
+ "ms_punch": "soft"
+}
