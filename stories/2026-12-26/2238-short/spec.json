@@ -1,0 +1,192 @@
+{
+ "id": "2238-short",
+ "flavor": "news",
+ "format": "short",
+ "style": "journalism",
+ "tone": "tragedy",
+ "comp": "explainer",
+ "design": "casefile",
+ "voice": "ms:en-US-SerenaMultilingualNeural",
+ "date": "Dec 26, 2026",
+ "region": "Lebanon",
+ "title": "IDF Strikes Hideout Targeting Hezbollah Chief Of Staff Bilal Abu Issa #shorts",
+ "story": "IDF targets Hezbollah's top military commander, Israeli officials say",
+ "sources": [
+  "BBC: https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+  "The Independent: https://www.independent.co.uk/news/world/middle-east/lebabon-israel-strikes-hezbollah-beirut-b3108719.html"
+ ],
+ "image_queries": [
+  "Beirut skyline",
+  "Israeli flag"
+ ],
+ "footage_queries": [
+  "Beirut streets",
+  "Lebanon mountains",
+  "IDF soldiers",
+  "Israeli military",
+  "Hezbollah flag",
+  "Beirut suburbs",
+  "Lebanon map",
+  "Israel border",
+  "Israeli air force",
+  "Beirut harbor"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "The Israeli military carried out an air strike south of Beirut targeting Hezbollah chief of staff Bilal Abu Issa.",
+   "src": "BBC",
+   "vis": {
+    "type": "headline",
+    "kicker": "AIR STRIKE",
+    "big": "Hezbollah Chief | Targeted By IDF",
+    "sub": "Strike hits Mount Lebanon",
+    "subAt": "Mount",
+    "photo": "img-0.jpg",
+    "see": "Beirut skyline",
+    "credit": "File photo: Laura C Ellis, CC BY-SA 4.0"
+   },
+   "say": "The Israeli military carried out an air strike south of Beirut targeting Hezbollah chief of staff Bih-lahl Abu Issa."
+  },
+  {
+   "id": "01-photo",
+   "text": "The army says they struck an apartment building in the Dohet al-Hoss area to remove an immediate threat.",
+   "src": "The Independent",
+   "vis": {
+    "type": "photo",
+    "photo": "img-2.jpg",
+    "see": "Lebanon mountains",
+    "caption": "Dohet al-Hoss area",
+    "at": "area",
+    "credit": "File photo: Laura C Ellis, CC BY-SA 4.0"
+   },
+   "say": "The army says they struck an apartment building in the Doh-het al-Hoss area to remove an immediate threat."
+  },
+  {
+   "id": "02-quote",
+   "text": "An Israeli military official stated at a press conference that Bilal Abu Issa was the engine behind efforts to rebuild military capabilities.",
+   "src": "The Independent",
+   "vis": {
+    "type": "quote",
+    "quote": "Bilal Abu Issa was, of course, the engine behind those efforts.",
+    "who": "Israeli military official",
+    "at": "engine"
+   },
+   "say": "An Israeli military official stated at a press conference that Bih-lahl Abu Issa was the engine behind efforts to rebuild military capabilities."
+  },
+  {
+   "id": "03-headline",
+   "text": "Officials also noted it was not immediately clear whether the strike had actually killed Abu Issa.",
+   "src": "The Independent",
+   "vis": {
+    "type": "headline",
+    "kicker": "STATUS UNKNOWN",
+    "big": "Outcome Not | Yet Confirmed",
+    "sub": "Awaiting more details",
+    "subAt": "Confirmed",
+    "photo": "img-1.jpg",
+    "see": "IDF soldiers",
+    "credit": "File photo: IDF Spokesperson's Unit photographer, CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "04-number",
+   "text": "If his death is confirmed, Abu Issa would be the third Hezbollah military chief killed by Israel since October 2023.",
+   "src": "BBC",
+   "vis": {
+    "type": "number",
+    "title": "Military Chiefs Targeted",
+    "items": [
+     {
+      "value": "3",
+      "label": "Hezbollah chiefs",
+      "at": "third"
+     }
+    ]
+   }
+  },
+  {
+   "id": "05-outro",
+   "text": "So how will this strike change the fragile ceasefire between Israel and Hezbollah? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How will this strike change the ceasefire?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Laura C Ellis, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Beirut_skylines.jpg",
+   "title": "Beirut skylines.jpg",
+   "q": "Beirut skyline"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: IDF Spokesperson's Unit photographer, CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:IDF_soldiers_with_lasers.jpg",
+   "title": "IDF soldiers with lasers.jpg",
+   "q": "IDF soldiers"
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: Laura C Ellis, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Beirut_skylines_2019.jpg",
+   "title": "Beirut skylines 2019.jpg",
+   "q": "Beirut skyline"
+  },
+  {
+   "file": "img-3.jpg",
+   "credit": "File photo: דוד שי, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Israeli_Declaration_of_Independence_and_flag,_2023.jpg",
+   "title": "Israeli Declaration of Independence and flag, 2023.jpg",
+   "q": "Israeli flag"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: DaTechGuyBlog, Take, CC BY 3.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Analysis_after_the_Trump_Banner_%26_Israeli_Flag_guy_driven_out.webm",
+   "title": "Analysis after the Trump Banner & Israeli Flag guy driven out.webm",
+   "q": "Israeli flag",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: DaTechGuyBlog, Take, CC BY 3.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Analysis_after_the_Trump_Banner_%26_Israeli_Flag_guy_driven_out.webm",
+   "title": "Analysis after the Trump Banner & Israeli Flag guy driven out.webm",
+   "q": "Israeli flag",
+   "seg": 1
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "FILE FOOTAGE: DaTechGuyBlog, Take, CC BY 3.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Analysis_after_the_Trump_Banner_%26_Israeli_Flag_guy_driven_out.webm",
+   "title": "Analysis after the Trump Banner & Israeli Flag guy driven out.webm",
+   "q": "Israeli flag",
+   "seg": 2
+  }
+ ],
+ "ipa": {
+  "Hezbollah": "ˌhɛzbəˈlɑː",
+  "Bih-lahl": "bɪˈlɑːl",
+  "Doh-het": "doʊˈhɛt"
+ },
+ "ms_voice": "en-US-Serena:DragonHDLatestNeural",
+ "ms_fallback": "en-US-SerenaMultilingualNeural",
+ "ms_rate": "+0%",
+ "ms_pitch": "+0Hz",
+ "ms_volume": "+0%",
+ "ms_punch": "soft"
+}
