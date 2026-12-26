@@ -1,0 +1,186 @@
+{
+ "id": "2108-short",
+ "flavor": "news",
+ "format": "short",
+ "style": "editorial",
+ "tone": "tragedy",
+ "comp": "studio",
+ "voice": "ms:en-US-SerenaMultilingualNeural",
+ "date": "Dec 26, 2026",
+ "region": "Riyadh",
+ "title": "Two Killed in Riyadh by Intercepted Houthi Missile #shorts",
+ "story": "Two women killed in Riyadh by shrapnel from intercepted Houthi missile",
+ "sources": [
+  "Arab Times: https://www.arabtimesonline.com/news/two-women-killed-24-injured-by-falling-shrapnel-from-intercepted-iran-backed-houthi-missile-in-riyadh/",
+  "The Straits Times: https://www.straitstimes.com/world/middle-east/two-women-killed-by-shrapnel-from-intercepted-houthi-missile-in-riyadh-region-saudi-authorities-say",
+  "Egyptian Streets: https://egyptianstreets.com/2026/12/26/egyptian-woman-killed-houthi-missile-debris-riyadh/",
+  "DW: https://www.dw.com/en/two-women-killed-in-riyadh-as-yemen-fighting-escalates/a-80298718?maca=en-rss-en-all-1573-rdf"
+ ],
+ "image_queries": [
+  "Riyadh skyline",
+  "Kingdom Centre Riyadh"
+ ],
+ "footage_queries": [
+  "Riyadh city",
+  "Saudi Arabia city",
+  "Riyadh skyline",
+  "Riyadh buildings",
+  "Saudi Arabia flag",
+  "Riyadh street",
+  "Kingdom Centre Riyadh",
+  "Riyadh traffic",
+  "Riyadh night",
+  "Saudi Arabia landscape"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "Two women died in Riyadh after an intercepted Houthi cruise missile scattered falling shrapnel.",
+   "src": "Arab Times",
+   "vis": {
+    "type": "headline",
+    "kicker": "RIYADH ATTACK",
+    "big": "Two Women Killed | By Missile Shrapnel",
+    "sub": "Debris falls in Saudi Arabia",
+    "subAt": "Shrapnel",
+    "photo": "img-0.jpg",
+    "see": "Riyadh skyline",
+    "credit": "File photo: B.alotaby, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "01-photo",
+   "text": "Egyptian Streets reports the victims include an Egyptian mother of three and a Syrian woman.",
+   "src": "Egyptian Streets",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-1.mp4",
+    "caption": "Victims identified by officials",
+    "at": "victims",
+    "see": "Egyptian flag",
+    "credit": "FILE FOOTAGE: United States Air Forces Central, 2025, Public domain (US government, DVIDS)"
+   }
+  },
+  {
+   "id": "02-number",
+   "text": "The Straits Times says 24 other people were injured, including eight Saudi citizens and sixteen expatriates.",
+   "src": "The Straits Times",
+   "vis": {
+    "type": "number",
+    "title": "Total Injured",
+    "items": [
+     {
+      "value": "24",
+      "label": "people hurt",
+      "at": "24"
+     }
+    ],
+    "bg": "clip-0.mp4",
+    "credit": "FILE FOOTAGE: Nellis Air Force Base, 2022, Public domain (US government, DVIDS)"
+   }
+  },
+  {
+   "id": "03-headline",
+   "text": "Houthi military spokesman Yahya Saree threatened further escalation until Saudi Arabia ends its attacks and blockade.",
+   "src": "The Straits Times",
+   "vis": {
+    "type": "headline",
+    "kicker": "HOUTHI STATEMENT",
+    "big": "Threatens Further | Escalation",
+    "sub": "Demands end to blockade",
+    "subAt": "escalation",
+    "photo": "clip-0.mp4",
+    "see": "Yemen flag",
+    "credit": "FILE FOOTAGE: Nellis Air Force Base, 2022, Public domain (US government, DVIDS)"
+   }
+  },
+  {
+   "id": "04-photo",
+   "text": "Egypt condemned the attacks and directed its embassy to support the family and assist with burial procedures.",
+   "src": "Egyptian Streets",
+   "vis": {
+    "type": "photo",
+    "photo": "img-2.jpg",
+    "caption": "Embassy assists family",
+    "at": "embassy",
+    "see": "Cairo skyline",
+    "credit": "File photo: Vyacheslav Argenberg, CC BY 4.0"
+   }
+  },
+  {
+   "id": "05-outro",
+   "text": "How can regional missile defenses better protect civilians in capital cities? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How can missile defenses better protect civilians?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: B.alotaby, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Riyadh_Skyline.jpg",
+   "title": "Riyadh Skyline.jpg",
+   "q": "Riyadh skyline"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: Tripixxxx, CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Egyptian_flag.png",
+   "title": "Egyptian flag.png",
+   "q": "Egyptian flag"
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: Vyacheslav Argenberg, CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Cairo_skyline,_Panoramic_view,_Egypt.jpg",
+   "title": "Cairo skyline, Panoramic view, Egypt.jpg",
+   "q": "Cairo skyline"
+  },
+  {
+   "file": "img-3.jpg",
+   "credit": "File photo: Thesadcactus, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Riyadh_skyline.jpg",
+   "title": "Riyadh skyline.jpg",
+   "q": "Riyadh skyline"
+  },
+  {
+   "file": "img-4.jpg",
+   "credit": "File photo: Hamza A. Durrani, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Kingdom_Centre_Riyadh_2024.jpeg",
+   "title": "Kingdom Centre Riyadh 2024.jpeg",
+   "q": "Kingdom Centre Riyadh"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: Nellis Air Force Base, 2022, Public domain (US government, DVIDS)",
+   "old": true,
+   "rel": true,
+   "page": "https://www.dvidshub.net/video/834405/red-flag-nellis-22-2-royal-saudi-air-force-night-operations",
+   "title": "Red Flag-Nellis 22-2 Royal Saudi Air Force night operations",
+   "q": "Saudi Arabia flag",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: United States Air Forces Central, 2025, Public domain (US government, DVIDS)",
+   "old": true,
+   "rel": true,
+   "page": "https://www.dvidshub.net/video/952471/spears-victory-2025-drone-footage",
+   "title": "Spears of Victory 2025 Drone Footage",
+   "q": "Saudi Arabia landscape",
+   "seg": 0
+  }
+ ],
+ "ms_voice": "en-US-Serena:DragonHDLatestNeural",
+ "ms_fallback": "en-US-SerenaMultilingualNeural",
+ "ms_rate": "+0%",
+ "ms_pitch": "+0Hz",
+ "ms_volume": "+0%",
+ "ms_punch": "soft"
+}
