@@ -1,25 +1,6 @@
 {
  "checks": [
   {
-   "at": "2026-12-20T21:17:47.509Z",
-   "ok": false,
-   "problems": [
-    {
-     "what": "Run 50673699389 failed",
-     "detail": "Azure voice failed: check AZURE_SPEECH_KEY / region, or the free monthly limit.",
-     "fix": "human",
-     "log": "make\tMake the video\t2026-12-20T20:44:11.6767469Z if (spec.pronunciation_hold?.length) throw new Error(`pronunciation still wrong for: ${spec.pronunciation_hold.join(', ')} (add a respelling to kit/qa/news-terms.tsv); not uploaded`);\nmake\tMake the video\t2026-12-20T20:44:11.6769775Z Error: pronunciation still wrong for: Kerch (add a respelling to kit/qa/news-terms.tsv); not uploaded\nmake\tMake the video\t2026-12-20T20:44:11.6825289Z UPLOAD FAILED: \nmake\tMake the video\t2026-12-20T20:44:11.7248984Z ##[error]Process completed with exit code 1."
-    },
-    {
-     "what": "Run 50664725404 failed",
-     "detail": "Azure voice failed: check AZURE_SPEECH_KEY / region, or the free monthly limit.",
-     "fix": "human",
-     "log": "make\tMake the video\t2026-12-20T20:45:24.0579144Z if (spec.pronunciation_hold?.length) throw new Error(`pronunciation still wrong for: ${spec.pronunciation_hold.join(', ')} (add a respelling to kit/qa/news-terms.tsv); not uploaded`);\nmake\tMake the video\t2026-12-20T20:45:24.0580786Z Error: pronunciation still wrong for: Khmara, Khusnullin, Jermalavicius (add a respelling to kit/qa/news-terms.tsv); not uploaded\nmake\tMake the video\t2026-12-20T20:45:24.0621958Z UPLOAD FAILED: \nmake\tMake the video\t2026-12-20T20:45:24.1774522Z ##[error]Process completed with exit code 1."
-    }
-   ],
-   "actions": []
-  },
-  {
    "at": "2026-12-20T21:46:43.887Z",
    "ok": false,
    "problems": [
@@ -8772,7 +8753,26 @@
     }
    ],
    "actions": []
+  },
+  {
+   "at": "2026-12-26T11:21:49.195Z",
+   "ok": false,
+   "problems": [
+    {
+     "what": "Run 51928444233 failed",
+     "detail": "Network or Gemini rate-limit hiccup.",
+     "fix": "retry",
+     "log": "make\tMake the video\t2026-12-26T10:47:04.6968973Z   throw new Error('Gemini kept failing');\nmake\tMake the video\t2026-12-26T10:47:04.6969355Z Error: Gemini kept failing\nmake\tMake the video\t2026-12-26T10:47:04.7072428Z ##[error]Process completed with exit code 1."
+    },
+    {
+     "what": "Run 51925937959 failed",
+     "detail": "Network or Gemini rate-limit hiccup.",
+     "fix": "retry",
+     "log": "make\tUNKNOWN STEP\t2026-12-26T09:40:42.8266458Z research \"Japan defense minister admits communication failures as army death scandal widens\": 4 independent articles (abcnews.com, bbc.co.uk, ua.news, kenya-today.com)\nmake\tUNKNOWN STEP\t2026-12-26T09:42:41.3444792Z   throw new Error('Gemini kept failing');\nmake\tUNKNOWN STEP\t2026-12-26T09:42:41.3445728Z Error: Gemini kept failing\nmake\tUNKNOWN STEP\t2026-12-26T09:42:41.3555912Z ##[error]Process completed with exit code 1.\nmake\tUNKNOWN STEP\t2026-12-26T09:42:42.1387018Z ^[[36;1mgit commit -qm \"story: $(cat .last-story 2>/dev/null || echo failed run)\"^[[0m\nmake\tUNKNOWN STEP\t2026-12-26T09:42:42.1388161Z ^[[36;1m# several runs can finish together: retry, and on a clash keep this run's records (never fails the run)^[[0m"
+    }
+   ],
+   "actions": []
   }
  ],
- "status": "Run 51928444233 failed; Run 51925937959 failed; Run 51919037061 failed"
+ "status": "Run 51928444233 failed; Run 51925937959 failed"
 }
