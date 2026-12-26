@@ -1,0 +1,171 @@
+{
+ "id": "1738-short",
+ "flavor": "care",
+ "format": "short",
+ "style": "journalism",
+ "tone": "tragedy",
+ "comp": "explainer",
+ "design": "casefile",
+ "voice": "ms:en-US-BrianNeural",
+ "date": "Dec 26, 2026",
+ "region": "New York",
+ "title": "Wrongfully Accused Man Dies In Crash Hours After Release #shorts",
+ "story": "Wrongfully accused man killed in NY car crash, hours after being freed",
+ "sources": [
+  "AZ Family: https://www.azfamily.com/2026/12/26/wrongly-accused-man-his-parents-brother-killed-crash-they-drove-him-home-jail/",
+  "New York Post: https://nypost.com/2026/12/25/us-news/tragic-twist-for-wrongly-accused-nyc-man-killed-with-kin-in-crash-on-way-home-from-jail/",
+  "AOL: https://www.aol.com/articles/wrongly-accused-man-freed-time-014350000.html"
+ ],
+ "image_queries": [
+  "New York State Thruway",
+  "Saugerties New York"
+ ],
+ "footage_queries": [
+  "New York State Police car",
+  "Interstate 87 highway",
+  "Saugerties New York road",
+  "New York State Thruway",
+  "police lights night",
+  "highway accident scene",
+  "box truck",
+  "hospital ambulance New York",
+  "Brooklyn New York street",
+  "Lewis County New York"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "A wrongly accused New York man died in a fiery crash hours after being freed from jail.",
+   "src": "AOL",
+   "vis": {
+    "type": "headline",
+    "kicker": "TRAGIC CRASH",
+    "big": "Wrongfully Freed Man | Dies In Crash",
+    "sub": "Hours after release",
+    "subAt": "hours",
+    "photo": "img-1.jpg",
+    "see": "New York State Thruway",
+    "credit": "File photo: Andre Carrotflower, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "01-photo",
+   "text": "Police say Jordy Lopez was arrested Monday for an alleged rape in October 2025.",
+   "src": "AOL",
+   "vis": {
+    "type": "photo",
+    "photo": "img-2.jpg",
+    "caption": "Arrested on Monday",
+    "at": "Monday",
+    "see": "Lewis County New York",
+    "credit": "File photo: Daniel Case, CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "02-headline",
+   "text": "Prosecutors dropped the charges Wednesday after discovering he was in the Dominican Republic.",
+   "src": "AZ Family",
+   "vis": {
+    "type": "headline",
+    "kicker": "CHARGES DROPPED",
+    "big": "Proved He Was | In Dominican Republic",
+    "sub": "Actual suspect impersonated him",
+    "subAt": "suspect",
+    "photo": "img-0.jpg",
+    "see": "Dominican Republic flag",
+    "credit": "File photo: Dougtone, CC BY-SA 2.0"
+   }
+  },
+  {
+   "id": "03-photo",
+   "text": "On their way home, their car suffered a flat tire on Interstate 87 in Saugerties.",
+   "src": "AZ Family",
+   "vis": {
+    "type": "photo",
+    "photo": "img-0.jpg",
+    "caption": "Flat tire on Interstate 87",
+    "at": "Interstate",
+    "see": "Interstate 87",
+    "credit": "File photo: Dougtone, CC BY-SA 2.0"
+   },
+   "say": "On their way home, their car suffered a flat tire on Interstate 87 in Sawgurtis."
+  },
+  {
+   "id": "04-photo",
+   "text": "State police say a box truck struck the rear of their Honda Accord.",
+   "src": "AOL",
+   "vis": {
+    "type": "photo",
+    "photo": "img-1.jpg",
+    "caption": "Box truck struck car",
+    "at": "truck",
+    "see": "freightliner truck",
+    "credit": "File photo: Andre Carrotflower, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "05-number",
+   "text": "Four family members died in the crash, while a fifth occupant and the truck driver were injured.",
+   "src": "AOL",
+   "vis": {
+    "type": "number",
+    "title": "Casualties and survivors",
+    "items": [
+     {
+      "value": "4",
+      "label": "family members died",
+      "at": "Four"
+     },
+     {
+      "value": "5",
+      "label": "occupants in total",
+      "at": "occupant"
+     }
+    ]
+   }
+  },
+  {
+   "id": "06-outro",
+   "text": "How could such a tragic failure of justice happen? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How could such a tragic failure happen?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Dougtone, CC BY-SA 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Interstate_85_011308_1383_87.jpg",
+   "title": "Interstate 85 011308 1383 87.jpg",
+   "q": "Interstate 87"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: Andre Carrotflower, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Interior_of_the_New_York_State_Thruway_Pembroke_Service_Area,_Pembroke,_New_York_-_20210710.jpg",
+   "title": "Interior of the New York State Thruway Pembroke Service Area, Pembroke, New York - 20210710.jpg",
+   "q": "New York State Thruway"
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: Daniel Case, CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Saugerties_and_New_York_Steamboat_Company_Warehouses,_Saugerties,_NY.jpg",
+   "title": "Saugerties and New York Steamboat Company Warehouses, Saugerties, NY.jpg",
+   "q": "Saugerties New York"
+  }
+ ],
+ "clips": [],
+ "ipa": {
+  "Sawgurtis": "sˈɔːɡɚtiz"
+ },
+ "ms_voice": "en-US-Brian:DragonHDLatestNeural",
+ "ms_fallback": "en-US-BrianNeural",
+ "ms_rate": "+0%",
+ "ms_pitch": "+0Hz",
+ "ms_volume": "+0%",
+ "ms_punch": "soft"
+}
