@@ -1,0 +1,209 @@
+{
+ "id": "0945-short",
+ "flavor": "mystery",
+ "format": "short",
+ "style": "journalism",
+ "tone": "tragedy",
+ "comp": "explainer",
+ "design": "casefile",
+ "voice": "ms:en-US-SerenaMultilingualNeural",
+ "date": "Dec 26, 2026",
+ "region": "Japan",
+ "title": "Japan Defense Minister Admits Communication Failures Over Army Death #shorts",
+ "story": "Japan defense minister admits communication failures as army death scandal widens",
+ "sources": [
+  "ABC News: https://abcnews.com/International/wireStory/japan-defense-minister-admits-communication-failures-army-death-139180409",
+  "BBC: https://www.bbc.co.uk/news/articles/cwy88y54lv9jo?at_medium=RSS&at_campaign=rss",
+  "UA.NEWS: https://ua.news/en/dovkolo-svitu/ministr-oboroni-iaponiyi-viznav-pomilki-u-spravi-pro-smert-viiskovogo-abc-news",
+  "Kenya Today: https://kenya-today.com/report-japans-defence-minister-admits-communication-lapses-in-soldiers-death-47856/"
+ ],
+ "image_queries": [
+  "Shinjiro Koizumi",
+  "Japan Ministry of Defense"
+ ],
+ "footage_queries": [
+  "Japan Ministry of Defense Tokyo",
+  "Japanese Self Defence Force",
+  "Tokyo press conference",
+  "Matsumoto mountains",
+  "Japan police arrest"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "A 25-year-old soldier died after a four-day private training session in the mountains.",
+   "src": "BBC, Kenya Today",
+   "vis": {
+    "type": "headline",
+    "kicker": "ARMY DEATH",
+    "big": "Soldier Dies After | Mountain Training",
+    "sub": "Private session ends in tragedy",
+    "subAt": "tragedy",
+    "photo": "img-0.jpg",
+    "see": "Matsumoto Nagano",
+    "credit": "File photo: 663highland, CC BY 2.5",
+    "photo2": "img-5.jpg",
+    "credit2": "File photo: くーさん, CC BY 2.0"
+   }
+  },
+  {
+   "id": "01-number",
+   "text": "BBC and Kenya Today say he was beaten with bamboo swords and shocked with a stun gun over 4 days.",
+   "src": "ABC News, BBC, Kenya Today",
+   "vis": {
+    "type": "number",
+    "title": "Training duration",
+    "items": [
+     {
+      "value": "4",
+      "label": "days of assault",
+      "at": "days"
+     }
+    ],
+    "bg": "clip-0.mp4",
+    "credit": "FILE FOOTAGE: Regional Media Center - Japan, 2022, Public domain (US government, DVIDS)"
+   }
+  },
+  {
+   "id": "02-headline",
+   "text": "Police arrested a 35-year-old former soldier and four active-duty personnel who acted as instructors.",
+   "src": "ABC News, UA.News",
+   "vis": {
+    "type": "headline",
+    "kicker": "ARRESTS MADE",
+    "big": "Five Arrested | In Death Case",
+    "sub": "Former and active service members",
+    "subAt": "Five",
+    "photo": "clip-0.mp4",
+    "see": "Japan police",
+    "credit": "FILE FOOTAGE: Regional Media Center - Japan, 2022, Public domain (US government, DVIDS)"
+   }
+  },
+  {
+   "id": "03-quote",
+   "text": "Defense Minister Shinjiro Koizumi admitted communication failures and took ultimate responsibility for the case.",
+   "src": "ABC News, BBC",
+   "vis": {
+    "type": "quote",
+    "quote": "I seriously take the criticism that I should have actively reached out for information",
+    "who": "Shinjiro Koizumi, Defense Minister",
+    "at": "admitted",
+    "photo": "img-2.jpg",
+    "see": "Shinjiro Koizumi",
+    "credit": "File photo: Syced, CC0"
+   },
+   "say": "Defense Minister Shinjiro Koy-zoo-mee admitted communication failures and took ultimate responsibility for the case."
+  },
+  {
+   "id": "04-headline",
+   "text": "Prime Minister Sanae Takaichi criticized the minister for taking two months to disclose the incident.",
+   "src": "BBC, Kenya Today",
+   "vis": {
+    "type": "headline",
+    "kicker": "DELAYED REPORT",
+    "big": "Two Months | Without Disclosure",
+    "sub": "Prime Minister criticizes delay",
+    "subAt": "Months",
+    "photo": "img-3.jpg",
+    "see": "Sanae Takaichi",
+    "credit": "File photo: 内閣府, CC BY 4.0"
+   },
+   "say": "Prime Minister Suh-nah-ay Tahka-eechee criticized the minister for taking two months to disclose the incident."
+  },
+  {
+   "id": "05-list",
+   "text": "The BBC and Kenya Today say all Self-Defence Force deaths inside and outside official duties (excluding illness) will be directly reported to the defense minister.",
+   "src": "BBC, Kenya Today",
+   "vis": {
+    "type": "list",
+    "title": "Next steps",
+    "items": [
+     {
+      "label": "Direct reports to minister",
+      "at": "reported"
+     },
+     {
+      "label": "Suspended outside training"
+     }
+    ]
+   }
+  },
+  {
+   "id": "06-outro",
+   "text": "How can military oversight prevent such hidden training tragedies? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How can military oversight prevent such tragedies?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: 663highland, CC BY 2.5",
+   "page": "https://commons.wikimedia.org/wiki/File:130608_Matsumoto_Castle_Matsumoto_Nagano_pref_Japan02bs4.jpg",
+   "title": "130608 Matsumoto Castle Matsumoto Nagano pref Japan02bs4.jpg",
+   "q": "Matsumoto Nagano"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: ジョンドウ, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Japan_Police_rider.jpg",
+   "title": "Japan Police rider.jpg",
+   "q": "Japan police"
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: Syced, CC0",
+   "page": "https://commons.wikimedia.org/wiki/File:Few_people_gathered_in_front_of_Sakuragich%C5%8D_Station_for_Koizumi_Shinjiro%27s_speech.jpg",
+   "title": "Few people gathered in front of Sakuragichō Station for Koizumi Shinjiro's speech.jpg",
+   "q": "Shinjiro Koizumi"
+  },
+  {
+   "file": "img-3.jpg",
+   "credit": "File photo: 内閣府, CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Sanae_Takaichi_20190617.jpg",
+   "title": "Sanae Takaichi 20190617.jpg",
+   "q": "Sanae Takaichi"
+  },
+  {
+   "file": "img-4.jpg",
+   "credit": "File photo: Syced, CC0",
+   "page": "https://commons.wikimedia.org/wiki/File:Few_people_gathered_in_front_of_Sakuragich%C5%8D_Station_for_Koizumi_Shinjiro%27s_speech_2.jpg",
+   "title": "Few people gathered in front of Sakuragichō Station for Koizumi Shinjiro's speech 2.jpg",
+   "q": "Shinjiro Koizumi"
+  },
+  {
+   "file": "img-5.jpg",
+   "credit": "File photo: くーさん, CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Japan_Ministry_of_Defense_Temporary_Plaque_2007.png",
+   "title": "Japan Ministry of Defense Temporary Plaque 2007.png",
+   "q": "Japan Ministry of Defense"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: Regional Media Center - Japan, 2022, Public domain (US government, DVIDS)",
+   "old": true,
+   "rel": true,
+   "page": "https://www.dvidshub.net/video/859889/ussf-gen-john-w-raymond-visits-ministry-defense",
+   "title": "USSF Gen. John W. Raymond visits Ministry of Defense",
+   "q": "Japan Ministry of Defense Tokyo",
+   "seg": 0
+  }
+ ],
+ "ipa": {
+  "Koy-zoo-mee": "koʊɪzˈuːmi",
+  "Suh-nah-ay": "sənˈɑːeɪ",
+  "Tahka-eechee": "tɑːkɑːˈiːtʃi"
+ },
+ "ms_voice": "en-US-Serena:DragonHDLatestNeural",
+ "ms_fallback": "en-US-SerenaMultilingualNeural",
+ "ms_rate": "+0%",
+ "ms_pitch": "+0Hz",
+ "ms_volume": "+0%",
+ "ms_punch": "soft"
+}
