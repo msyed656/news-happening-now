@@ -1,19 +1,6 @@
 {
  "checks": [
   {
-   "at": "2026-12-21T20:20:37.402Z",
-   "ok": false,
-   "problems": [
-    {
-     "what": "Run 50882345801 failed",
-     "detail": "Azure voice failed: check AZURE_SPEECH_KEY / region, or the free monthly limit.",
-     "fix": "human",
-     "log": "make\tMake the video\t2026-12-21T20:14:24.7966784Z if (spec.pronunciation_hold?.length) throw new Error(`pronunciation still wrong for: ${spec.pronunciation_hold.join(', ')} (add a respelling to kit/qa/news-terms.tsv); not uploaded`);\nmake\tMake the video\t2026-12-21T20:14:24.7968651Z Error: pronunciation still wrong for: Yair (add a respelling to kit/qa/news-terms.tsv); not uploaded\nmake\tMake the video\t2026-12-21T20:14:24.8027232Z UPLOAD FAILED: \nmake\tMake the video\t2026-12-21T20:14:24.8405713Z ##[error]Process completed with exit code 1."
-    }
-   ],
-   "actions": []
-  },
-  {
    "at": "2026-12-21T20:43:08.059Z",
    "ok": false,
    "problems": [
@@ -9361,6 +9348,25 @@
   },
   {
    "at": "2026-12-27T11:09:40.710Z",
+   "ok": false,
+   "problems": [
+    {
+     "what": "Run 52095952787 failed",
+     "detail": "No story passed the fact check this hour (fewer than 2 independent outlets). Nothing was published, on purpose.",
+     "fix": "retry",
+     "log": "make\tMake the video\t2026-12-27T11:08:34.9315403Z if (!story) throw new Error('no candidate had 2+ independent sources; nothing made');\nmake\tMake the video\t2026-12-27T11:08:34.9315949Z Error: no candidate had 2+ independent sources; nothing made\nmake\tMake the video\t2026-12-27T11:08:34.9409452Z ##[error]Process completed with exit code 1."
+    },
+    {
+     "what": "Run 52085725010 failed",
+     "detail": "The script did not pass the format gate.",
+     "fix": "retry",
+     "log": "make\tUNKNOWN STEP\t2026-12-27T09:38:14.0636257Z (node:3720) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.\nmake\tUNKNOWN STEP\t2026-12-27T09:39:12.6161860Z if (!out) throw new Error('script failed the format gate');\nmake\tUNKNOWN STEP\t2026-12-27T09:39:12.6163288Z Error: script failed the format gate\nmake\tUNKNOWN STEP\t2026-12-27T09:39:12.6270566Z ##[error]Process completed with exit code 1.\nmake\tUNKNOWN STEP\t2026-12-27T09:39:13.5552052Z ^[[36;1mgit commit -qm \"story: $(cat .last-story 2>/dev/null || echo failed run)\"^[[0m\nmake\tUNKNOWN STEP\t2026-12-27T09:39:13.5552974Z ^[[36;1m# several runs can finish together: retry, and on a clash keep this run's records (never fails the run)^[[0m"
+    }
+   ],
+   "actions": []
+  },
+  {
+   "at": "2026-12-27T11:21:14.846Z",
    "ok": false,
    "problems": [
     {
