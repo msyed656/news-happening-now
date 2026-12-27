@@ -1,0 +1,225 @@
+{
+ "id": "1955-short",
+ "flavor": "mystery",
+ "format": "short",
+ "style": "editorial",
+ "tone": "tragedy",
+ "comp": "atlas",
+ "design": "atlas",
+ "voice": "ms:en-US-SerenaMultilingualNeural",
+ "date": "Dec 27, 2026",
+ "region": "Lebanon",
+ "title": "Israel Kills Hezbollah Commander in Mount Lebanon Airstrike #shorts",
+ "story": "Israel Kills Hezbollah Commander as Mideast Tensions Flare",
+ "sources": [
+  "Yahoo: https://www.yahoo.com/news/world/articles/israel-kills-hezbollah-commander-lebanon-091520393.html",
+  "Herald Business: https://biz.heraldcorp.com/article/10980959",
+  "The Mirror: https://www.mirror.co.uk/news/world-news/middle-east-conflict-israel-hezbollah-38015365",
+  "France 24: https://www.france24.com/en/hezbollah-commander-killed-near-beirut"
+ ],
+ "image_queries": [
+  "Beirut skyline",
+  "Mount Lebanon"
+ ],
+ "footage_queries": [
+  "Beirut airport",
+  "Mount Lebanon",
+  "Hezbollah flag",
+  "Israeli flag",
+  "Beirut street",
+  "Lebanon protest",
+  "Middle East Airlines",
+  "Beirut road",
+  "Lebanese flag",
+  "Beirut traffic"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "An Israeli airstrike hit an apartment building in Mount Lebanon and killed a senior Hezbollah commander.",
+   "src": "Yahoo",
+   "vis": {
+    "type": "headline",
+    "kicker": "AIRSTRIKE HITS",
+    "big": "Hezbollah Commander | Killed in Strike",
+    "sub": "Mount Lebanon area hit",
+    "subAt": "Mount",
+    "photo": "img-0.jpg",
+    "see": "Mount Lebanon",
+    "credit": "File photo: Vyacheslav Argenberg, CC BY 4.0",
+    "photo2": "img-2.jpg",
+    "credit2": "File photo: Evilscaught, CC BY 3.0"
+   },
+   "say": "An Israeli airstrike hit an apartment building in Mount Lebanon and killed a senior Hez-buh-lah commander."
+  },
+  {
+   "id": "01-photo",
+   "text": "Hajj Abu Issa was killed on Saturday in the Dawhat al-Hoss area.",
+   "src": "France 24",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-2.mp4",
+    "caption": "Commander Hajj Abu Issa",
+    "see": "Beirut skyline",
+    "credit": "FILE FOOTAGE: Tasnim News Agency, 2023, CC BY 4.0"
+   }
+  },
+  {
+   "id": "02-quote",
+   "text": "The Israeli military stated that the strike was carried out to remove an immediate threat.",
+   "src": "Yahoo",
+   "vis": {
+    "type": "quote",
+    "quote": "His activities pose a direct threat to Israeli civilians",
+    "who": "Israeli military official",
+    "at": "threat",
+    "see": "Benjamin Netanyahu",
+    "bg": "clip-3.mp4",
+    "credit": "FILE FOOTAGE: 386th Air Expeditionary Wing, 2020, Public domain (US government, DVIDS)"
+   }
+  },
+  {
+   "id": "03-headline",
+   "text": "Hezbollah confirmed the death and stated that Abu Issa dedicated his life to the resistance movement.",
+   "src": "Yahoo",
+   "vis": {
+    "type": "headline",
+    "kicker": "HEZBOLLAH CONFIRMS",
+    "big": "Leader Martyred | In Aggression",
+    "sub": "Funeral held on Sunday",
+    "subAt": "Funeral",
+    "photo": "clip-0.mp4",
+    "see": "Hezbollah",
+    "credit": "FILE FOOTAGE: Tasnim News Agency, 2023, CC BY 4.0",
+    "photo2": "img-3.jpg",
+    "credit2": "File photo: Karensa311, CC BY-SA 4.0"
+   },
+   "say": "Hez-buh-lah confirmed the death and stated that Abu Issa dedicated his life to the resistance movement."
+  },
+  {
+   "id": "04-number",
+   "text": "Protests and road blockades near Beirut's airport led to thirty six flight cancellations.",
+   "src": "Yahoo",
+   "vis": {
+    "type": "number",
+    "title": "Cancelled Flights",
+    "items": [
+     {
+      "value": "36",
+      "label": "flights cancelled",
+      "at": "thirty"
+     }
+    ],
+    "bg": "clip-0.mp4",
+    "credit": "FILE FOOTAGE: Tasnim News Agency, 2023, CC BY 4.0"
+   }
+  },
+  {
+   "id": "05-photo",
+   "text": "Hezbollah suspended those road blockades on Sunday so supporters could attend the commander funeral.",
+   "src": "Yahoo",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-1.mp4",
+    "caption": "Airport road blockades suspended",
+    "at": "suspended",
+    "see": "Beirut international airport",
+    "credit": "FILE FOOTAGE: Tasnim News Agency, 2023, CC BY 4.0"
+   },
+   "say": "Hez-buh-lah suspended those road blockades on Sunday so supporters could attend the commander funeral."
+  },
+  {
+   "id": "06-outro",
+   "text": "How can diplomatic talks prevent further escalation in the region? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How can diplomatic talks prevent further escalation?",
+    "cta": "Follow for news every hour",
+    "bg": "clip-1.mp4",
+    "credit": "FILE FOOTAGE: Tasnim News Agency, 2023, CC BY 4.0"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Vyacheslav Argenberg, CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:On_the_way_to_Cedars_of_God,_Mount_Lebanon,_Kadisha_Valley,_Lebanon.jpg",
+   "title": "On the way to Cedars of God, Mount Lebanon, Kadisha Valley, Lebanon.jpg",
+   "q": "Mount Lebanon"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: Laura C Ellis, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Beirut_skyline_view.jpg",
+   "title": "Beirut skyline view.jpg",
+   "q": "Beirut skyline"
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: Evilscaught, CC BY 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Beirut_Skyline_-_panoramio.jpg",
+   "title": "Beirut Skyline - panoramio.jpg",
+   "q": "Beirut skyline"
+  },
+  {
+   "file": "img-3.jpg",
+   "credit": "File photo: Karensa311, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Mount_lebanon_spring_time.jpg",
+   "title": "Mount lebanon spring time.jpg",
+   "q": "Mount Lebanon"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: Tasnim News Agency, 2023, CC BY 4.0",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Tasnim_News_Agency_-_Report_from_the_2023_Hezbollah_drill_in_Aaramta_(Persian_voiceover).webm",
+   "title": "Tasnim News Agency - Report from the 2023 Hezbollah drill in Aaramta (Persian voiceover).webm",
+   "q": "Hezbollah",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: Tasnim News Agency, 2023, CC BY 4.0",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Tasnim_News_Agency_-_Report_from_the_2023_Hezbollah_drill_in_Aaramta_(Persian_voiceover).webm",
+   "title": "Tasnim News Agency - Report from the 2023 Hezbollah drill in Aaramta (Persian voiceover).webm",
+   "q": "Hezbollah",
+   "seg": 1
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "FILE FOOTAGE: Tasnim News Agency, 2023, CC BY 4.0",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Tasnim_News_Agency_-_Report_from_the_2023_Hezbollah_drill_in_Aaramta_(Persian_voiceover).webm",
+   "title": "Tasnim News Agency - Report from the 2023 Hezbollah drill in Aaramta (Persian voiceover).webm",
+   "q": "Hezbollah",
+   "seg": 2
+  },
+  {
+   "file": "clip-3.mp4",
+   "credit": "FILE FOOTAGE: 386th Air Expeditionary Wing, 2020, Public domain (US government, DVIDS)",
+   "old": true,
+   "rel": true,
+   "page": "https://www.dvidshub.net/video/762633/us-delivers-humanitarian-aid-lebanon",
+   "title": "U.S. delivers humanitarian aid to Lebanon",
+   "q": "Beirut airport",
+   "seg": 0
+  }
+ ],
+ "ipa": {
+  "Hez-buh-lah": "hˌɛzbəʊlˈɑː"
+ },
+ "ms_voice": "en-US-Serena:DragonHDLatestNeural",
+ "ms_fallback": "en-US-SerenaMultilingualNeural",
+ "ms_rate": "+0%",
+ "ms_pitch": "+0Hz",
+ "ms_volume": "+0%",
+ "ms_punch": "soft"
+}
