@@ -1,0 +1,160 @@
+{
+ "id": "1708-short",
+ "flavor": "mystery",
+ "format": "short",
+ "style": "journalism",
+ "tone": "tragedy",
+ "comp": "explainer",
+ "design": "casefile",
+ "voice": "ms:en-US-SerenaMultilingualNeural",
+ "date": "Dec 27, 2026",
+ "region": "Lebanon",
+ "title": "Israel Launches Strikes On Lebanon After Commander Killed #shorts",
+ "story": "Israel launches wave of strikes on eastern Lebanon, after killing Hezbollah military commander",
+ "sources": [
+  "HuffPost: https://www.huffpost.com/entry/israel-strikes-eastern-lebanon-hezbollah-commander_n_6b3132a0e4b08783e27793de",
+  "The Epoch Times: https://www.theepochtimes.com/world/israel-launches-new-strikes-in-lebanon-after-killing-hezbollah-military-chief-6141693",
+  "France 24: https://www.france24.com/en/middle-east/20261227-live-hezbollah-confirms-senior-commander-killed-in-israeli-strike-near-beirut",
+  "NBC News: https://www.nbcnews.com/world/israel/israel-kills-hezbollah-commander-lebanon-eisenkot-protests-netanyahu-rcna616570"
+ ],
+ "image_queries": [
+  "Bekaa Valley",
+  "Hezbollah flag"
+ ],
+ "footage_queries": [
+  "Lebanon airstrikes",
+  "Bekaa Valley Lebanon",
+  "Beirut southern suburbs",
+  "Hezbollah funeral",
+  "Nabi Sheet Lebanon",
+  "Israel military",
+  "Lebanese army",
+  "Gaza airstrikes",
+  "Quneitra Syria",
+  "Tel Aviv protests"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "Hezbollah suspended an airport sit-in to hold a funeral for its military commander Mohammed Ali Sharf.",
+   "src": "HuffPost",
+   "vis": {
+    "type": "headline",
+    "kicker": "COMMANDER KILLED",
+    "big": "Hezbollah Commander | Killed In Strike",
+    "sub": "Funeral held in Beirut",
+    "subAt": "Sharif",
+    "photo": "img-0.jpg",
+    "see": "Hezbollah funeral",
+    "credit": "File photo: Cksaad, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "01-number",
+   "text": "Israel carried out twenty one airstrikes on the Shaara Heights after an evacuation warning.",
+   "src": "HuffPost",
+   "vis": {
+    "type": "number",
+    "title": "Airstrikes",
+    "items": [
+     {
+      "value": "21",
+      "label": "Airstrikes on Shaara Heights",
+      "at": "twenty"
+     }
+    ],
+    "bg": "clip-0.mp4",
+    "credit": "FILE FOOTAGE: 24th Marine Expeditionary Unit, 2012, Public domain (US government, DVIDS)"
+   }
+  },
+  {
+   "id": "02-headline",
+   "text": "The army says strikes in Nabi Sheet hit civilian residential homes belonging to an army member and his retired brother.",
+   "src": "France 24",
+   "vis": {
+    "type": "headline",
+    "kicker": "RESIDENTIAL STRIKES",
+    "big": "Homes Hit In | Nabi Sheet",
+    "sub": "Army denies military use",
+    "subAt": "Sheet",
+    "photo": "clip-0.mp4",
+    "see": "Nabi Sheet Lebanon",
+    "credit": "FILE FOOTAGE: 24th Marine Expeditionary Unit, 2012, Public domain (US government, DVIDS)"
+   },
+   "say": "The army says strikes in nah-bee Sheet hit civilian residential homes belonging to an army member and his retired brother."
+  },
+  {
+   "id": "03-quote",
+   "text": "U.S.-backed Lebanese President Joseph Aoun called the attacks a dangerous escalation and a flagrant violation of Lebanon’s sovereignty and territorial integrity.",
+   "src": "HuffPost, ABC, NBC News",
+   "vis": {
+    "type": "quote",
+    "quote": "A dangerous escalation and a flagrant violation of Lebanon’s sovereignty and territorial integrity",
+    "who": "Joseph Aoun, Lebanese President",
+    "at": "Aoun"
+   },
+   "say": "U.S.-backed Lebanese President Joseph awn called the attacks a dangerous escalation and a flagrant violation of Lebanon’s sovereignty and territorial integrity."
+  },
+  {
+   "id": "04-versus",
+   "text": "Hezbollah stated it is keeping all options on the table while Israeli leaders signaled further military operations.",
+   "src": "HuffPost",
+   "vis": {
+    "type": "versus",
+    "left": {
+     "label": "Hezbollah",
+     "value": "All options on the table",
+     "at": "table"
+    },
+    "right": {
+     "label": "Israel",
+     "value": "Operations will continue"
+    }
+   }
+  },
+  {
+   "id": "05-outro",
+   "text": "How can diplomatic efforts protect Lebanon's sovereignty now? Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How can diplomatic efforts protect Lebanon's sovereignty now?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Cksaad, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Insta360_Pro_2_camera_on_top_of_Pau_Saad%27s_Car_at_Bekaa_Valley.jpg",
+   "title": "Insta360 Pro 2 camera on top of Pau Saad's Car at Bekaa Valley.jpg",
+   "q": "Bekaa Valley"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: Unknown authorUnknown author, CC0",
+   "page": "https://commons.wikimedia.org/wiki/File:Kurdish_Hezbollah_Flag_Green.png",
+   "title": "Kurdish Hezbollah Flag Green.png",
+   "q": "Hezbollah flag"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: 24th Marine Expeditionary Unit, 2012, Public domain (US government, DVIDS)",
+   "old": true,
+   "rel": true,
+   "page": "https://www.dvidshub.net/video/146144/final-field-training-evolution-exercise-eager-lion-12",
+   "title": "Final Field Training Evolution Exercise Eager Lion 12",
+   "q": "Lebanese army",
+   "seg": 0
+  }
+ ],
+ "ms_voice": "en-US-Serena:DragonHDLatestNeural",
+ "ms_fallback": "en-US-SerenaMultilingualNeural",
+ "ms_rate": "+0%",
+ "ms_pitch": "+0Hz",
+ "ms_volume": "+0%",
+ "ms_punch": "soft"
+}
