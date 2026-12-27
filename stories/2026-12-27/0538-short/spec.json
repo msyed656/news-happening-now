@@ -1,0 +1,148 @@
+{
+ "id": "0538-short",
+ "flavor": "care",
+ "format": "short",
+ "style": "journalism",
+ "tone": "serious",
+ "comp": "studio",
+ "voice": "ms:en-US-SerenaMultilingualNeural",
+ "date": "Dec 27, 2026",
+ "region": "East Rutherford",
+ "title": "Police Search American Dream Mall After Reports Of Shots Fired #shorts",
+ "story": "American Dream Mall shooting in East Rutherford, NJ",
+ "sources": [
+  "ABC7 New York: https://abc7ny.com/post/disturbance-brings-police-american-dream-mall-east-rutherford-nj/20198509/",
+  "NBC10 Philadelphia: https://www.nbcphiladelphia.com/news/local/large-police-presence-at-american-dream-mall-in-new-jersey/4517739/",
+  "The Economic Times: https://economictimes.indiatimes.com/world/us/what-happened-at-american-dream-mall-shopping-center-in-new-jersey-evacuated-after-reported-shooting-shoppers-shelter-in-stores-as-police-swarm-the-mall/articleshow/137074365.cms",
+  "Times Now: https://www.timesnownews.com/world/us/us-news/american-dream-mall-new-jersey-east-rutherford-police-all-clear-updates-article-156728753",
+  "New York Post: https://nypost.com/2026/12/26/us-news/chaos-erupts-as-possible-shooting-reported-at-american-dream-mall-in-nj/"
+ ],
+ "image_queries": [
+  "American Dream Mall",
+  "East Rutherford police cars"
+ ],
+ "footage_queries": [
+  "American Dream Mall exterior",
+  "East Rutherford police cars",
+  "New Jersey State Police cruisers",
+  "American Dream Mall entrance",
+  "police tape at mall",
+  "shoppers evacuating mall",
+  "mall security response",
+  "East Rutherford NJ street",
+  "police lights at night",
+  "MetLife Stadium near mall"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "Shoppers and employees hid in stockrooms after reports of gunshots at the American Dream Mall.",
+   "src": "New York Post",
+   "vis": {
+    "type": "headline",
+    "kicker": "MALL PANIC",
+    "big": "Shots Reported At | American Dream Mall",
+    "sub": "Shoppers hid in stockrooms",
+    "subAt": "stockrooms",
+    "photo": "img-0.jpg",
+    "see": "American Dream Mall",
+    "credit": "File photo: MiracleMiles, CC BY 4.0"
+   }
+  },
+  {
+   "id": "01-photo",
+   "text": "East Rutherford Police and the New Jersey State Police rushed to the scene on Saturday night.",
+   "src": "NBC10 Philadelphia",
+   "vis": {
+    "type": "photo",
+    "photo": "img-1.jpg",
+    "caption": "Massive police response",
+    "at": "night",
+    "see": "East Rutherford police cars",
+    "credit": "File photo: Anthony Quintano from Mount Laurel, United States, CC BY 2.0"
+   }
+  },
+  {
+   "id": "02-quote",
+   "text": "Mayor Jeffrey Lahullier said there are no reports of anyone injured in the early investigation.",
+   "src": "NBC10 Philadelphia",
+   "vis": {
+    "type": "quote",
+    "quote": "I have no reports of anyone injured",
+    "who": "Mayor Jeffrey Lahullier",
+    "at": "injured",
+    "see": "Jeffrey Lahullier"
+   },
+   "say": "Mayor Jeffrey luh-HOOL-yay said there are no reports of anyone injured in the early investigation."
+  },
+  {
+   "id": "03-number",
+   "text": "Police issued an all clear after searching the massive three million square foot shopping center.",
+   "src": "Times Now",
+   "vis": {
+    "type": "number",
+    "title": "Mall Size",
+    "items": [
+     {
+      "value": "3 million",
+      "label": "square feet",
+      "at": "million"
+     }
+    ]
+   }
+  },
+  {
+   "text": "The Economic Times reported shoppers were told it was safe to leave the sprawling facility by 8:00 p.m. during the chaotic incident.",
+   "src": "The Economic Times",
+   "vis": {
+    "type": "photo",
+    "photo": "img-0.jpg",
+    "caption": "Shoppers Told Safe",
+    "see": "Shoppers leaving mall",
+    "credit": "File photo: MiracleMiles, CC BY 4.0"
+   },
+   "id": "04-photo"
+  },
+  {
+   "id": "05-photo",
+   "text": "Transit bus routes resumed service just after 10:30 p.m. as the area reopened to the public. What do you think? Tell us in the comments. Follow for news every hour.",
+   "src": "New York Post",
+   "vis": {
+    "type": "outro",
+    "photo": "img-1.jpg",
+    "caption": "Transit routes resumed",
+    "at": "service",
+    "see": "NJ Transit bus",
+    "q": "What do you think?",
+    "cta": "Follow for news every hour",
+    "credit": "File photo: Anthony Quintano from Mount Laurel, United States, CC BY 2.0"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: MiracleMiles, CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:American_Dream_Mall,_Drone_Aerial_at_NJ-3_(May_2026).jpg",
+   "title": "American Dream Mall, Drone Aerial at NJ-3 (May 2026).jpg",
+   "q": "American Dream Mall"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: Anthony Quintano from Mount Laurel, United States, CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Oreo_Cafe_American_Dream_Mall_(52713257780).jpg",
+   "title": "Oreo Cafe American Dream Mall (52713257780).jpg",
+   "q": "American Dream Mall"
+  }
+ ],
+ "clips": [],
+ "ipa": {
+  "luh-HOOL-yay": "ləhˈuːljeɪ"
+ },
+ "ms_voice": "en-US-Serena:DragonHDLatestNeural",
+ "ms_fallback": "en-US-SerenaMultilingualNeural",
+ "ms_rate": "+0%",
+ "ms_pitch": "+0Hz",
+ "ms_volume": "+0%",
+ "ms_punch": "soft"
+}
