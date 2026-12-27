@@ -1,12 +1,6 @@
 {
  "checks": [
   {
-   "at": "2026-12-22T08:15:33.626Z",
-   "ok": true,
-   "problems": [],
-   "actions": []
-  },
-  {
    "at": "2026-12-22T08:32:00.130Z",
    "ok": true,
    "problems": [],
@@ -9347,7 +9341,32 @@
     }
    ],
    "actions": []
+  },
+  {
+   "at": "2026-12-27T22:47:22.421Z",
+   "ok": false,
+   "problems": [
+    {
+     "what": "Run 52173404042 failed",
+     "detail": "The script did not pass the format gate.",
+     "fix": "retry",
+     "log": "make\tMake the video\t2026-12-27T22:45:28.8923408Z if (!out) throw new Error('script failed the format gate');\nmake\tMake the video\t2026-12-27T22:45:28.8924165Z Error: script failed the format gate\nmake\tMake the video\t2026-12-27T22:45:28.9026307Z ##[error]Process completed with exit code 1."
+    },
+    {
+     "what": "Run 52163774570 failed",
+     "detail": "The script did not pass the format gate.",
+     "fix": "retry",
+     "log": "make\tUNKNOWN STEP\t2026-12-27T21:24:13.9026486Z research \"Trump banning money transfers from US to Somalia as he blasts 'scammers' funding terror overseas\": 5 independent articles (nypost.com, yahoo.com, euronews.com, riotimesonline.com, thehill.com)\nmake\tUNKNOWN STEP\t2026-12-27T21:25:00.3130649Z if (!out) throw new Error('script failed the format gate');\nmake\tUNKNOWN STEP\t2026-12-27T21:25:00.3131807Z Error: script failed the format gate\nmake\tUNKNOWN STEP\t2026-12-27T21:25:00.3211778Z ##[error]Process completed with exit code 1.\nmake\tUNKNOWN STEP\t2026-12-27T21:25:01.0673624Z ^[[36;1mgit commit -qm \"story: $(cat .last-story 2>/dev/null || echo failed run)\"^[[0m\nmake\tUNKNOWN STEP\t2026-12-27T21:25:01.0674668Z ^[[36;1m# several runs can finish together: retry, and on a clash keep this run's records (never fails the run)^[[0m"
+    },
+    {
+     "what": "Run 52162808667 failed",
+     "detail": "No story passed the fact check this hour (fewer than 2 independent outlets). Nothing was published, on purpose.",
+     "fix": "retry",
+     "log": "make\tUNKNOWN STEP\t2026-12-27T20:09:12.0598809Z (node:3522) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.\nmake\tUNKNOWN STEP\t2026-12-27T20:09:33.6910260Z if (!story) throw new Error('no candidate had 2+ independent sources; nothing made');\nmake\tUNKNOWN STEP\t2026-12-27T20:09:33.6911167Z Error: no candidate had 2+ independent sources; nothing made\nmake\tUNKNOWN STEP\t2026-12-27T20:09:33.6993143Z ##[error]Process completed with exit code 1.\nmake\tUNKNOWN STEP\t2026-12-27T20:09:34.2234966Z ^[[36;1mgit commit -qm \"story: $(cat .last-story 2>/dev/null || echo failed run)\"^[[0m\nmake\tUNKNOWN STEP\t2026-12-27T20:09:34.2235602Z ^[[36;1m# several runs can finish together: retry, and on a clash keep this run's records (never fails the run)^[[0m"
+    }
+   ],
+   "actions": []
   }
  ],
- "status": "Run 52163774570 failed; Run 52162808667 failed"
+ "status": "Run 52173404042 failed; Run 52163774570 failed; Run 52162808667 failed"
 }
