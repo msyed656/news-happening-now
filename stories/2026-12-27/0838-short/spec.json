@@ -1,0 +1,137 @@
+{
+ "id": "0838-short",
+ "flavor": "care",
+ "format": "short",
+ "style": "journalism",
+ "tone": "tragedy",
+ "comp": "studio",
+ "voice": "ms:en-US-SerenaMultilingualNeural",
+ "date": "Dec 27, 2026",
+ "region": "Minnetonka",
+ "title": "Minnetonka Police Arrest Richard Earl Leary In Road Rage Homicide #shorts",
+ "story": "Minnetonka police arrest suspect in apparent road-rage homicide",
+ "sources": [
+  "CBS News: https://www.cbsnews.com/minnesota/news/police-identify-person-wanted-in-death-of-zumbrota-teenager/",
+  "KAAL TV: https://www.kaaltv.com/news/minnetonka-police-identify-suspect-in-road-rage-shooting-that-killed-zumbrota-teen/",
+  "Eden Prairie Local News: https://eplocalnews.org/2026/12/26/suspect-arrested-in-fatal-minnetonka-shooting/"
+ ],
+ "image_queries": [
+  "Minnetonka police",
+  "Eden Prairie Road"
+ ],
+ "footage_queries": [
+  "Minnetonka police car",
+  "Minnesota police badge",
+  "Eden Prairie road sign",
+  "Minnetonka squad car",
+  "Minnesota courtroom",
+  "police tape Minnesota",
+  "minnesota police officer",
+  "squad car lights",
+  "police station sign",
+  "crime scene tape"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "A 19-year-old man was shot and killed during an apparent road rage incident in Minnetonka.",
+   "src": "CBS News",
+   "vis": {
+    "type": "headline",
+    "kicker": "ROAD RAGE",
+    "big": "19-Year-Old Killed | In Minnetonka",
+    "sub": "Witnesses reported a roadside argument",
+    "subAt": "roadside",
+    "photo": "img-0.jpg",
+    "see": "Minnetonka police",
+    "credit": "File photo: TheRoadDudeMN, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "01-headline",
+   "text": "Police say the victim was Oliver Vieths of Zumbrota, who was on his way to work.",
+   "src": "KAAL TV",
+   "vis": {
+    "type": "headline",
+    "kicker": "VICTIM NAMED",
+    "big": "Oliver Vieths | Zumbrota Resident",
+    "sub": "Found on Eden Prairie Road",
+    "subAt": "Found",
+    "photo": "img-0.jpg",
+    "see": "Eden Prairie Road",
+    "credit": "File photo: TheRoadDudeMN, CC BY-SA 4.0"
+   },
+   "say": "Police say the victim was Oliver Veets of Zumbrota, who was on his way to work."
+  },
+  {
+   "id": "02-headline",
+   "text": "Witnesses saw two drivers stopped on the side of the road arguing before gunfire erupted.",
+   "src": "Eden Prairie Local News",
+   "vis": {
+    "type": "headline",
+    "kicker": "WITNESSES",
+    "big": "Drivers Argued | On Roadside",
+    "sub": "Shots fired after dispute",
+    "subAt": "dispute",
+    "photo": "img-0.jpg",
+    "see": "Minnetonka police car",
+    "credit": "File photo: TheRoadDudeMN, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "03-number",
+   "text": "Officers found him lying in the middle of Eden Prairie Road early on Wednesday morning.",
+   "src": "KAAL TV",
+   "vis": {
+    "type": "photo",
+    "photo": "img-0.jpg",
+    "caption": "Incident Time",
+    "credit": "File photo: TheRoadDudeMN, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "04-headline",
+   "text": "Police announced the arrest of Richard Earl Leary on Saturday evening following a public appeal.",
+   "src": "CBS News",
+   "vis": {
+    "type": "headline",
+    "kicker": "ARREST MADE",
+    "big": "Richard Earl Leary | Taken Into Custody",
+    "sub": "Saturday evening announcement",
+    "subAt": "Saturday",
+    "photo": "img-0.jpg",
+    "see": "Minnesota police badge",
+    "credit": "File photo: TheRoadDudeMN, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "05-outro",
+   "text": "How can drivers de-escalate road rage disputes before they turn deadly? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How can drivers de-escalate road rage disputes?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: TheRoadDudeMN, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Eden_Prairie_Road_into_the_valley.jpg",
+   "title": "Eden Prairie Road into the valley.jpg",
+   "q": "Eden Prairie Road"
+  }
+ ],
+ "clips": [],
+ "ipa": {
+  "Veets": "vˈiːts"
+ },
+ "ms_voice": "en-US-Serena:DragonHDLatestNeural",
+ "ms_fallback": "en-US-SerenaMultilingualNeural",
+ "ms_rate": "+0%",
+ "ms_pitch": "+0Hz",
+ "ms_volume": "+0%",
+ "ms_punch": "soft"
+}
