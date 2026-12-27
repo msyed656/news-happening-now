@@ -1,0 +1,938 @@
+{
+ "fps": 30,
+ "total": 49.093,
+ "width": 1080,
+ "height": 1920,
+ "style": "editorial",
+ "tone": "tragedy",
+ "backdrop": "img-0.jpg",
+ "scenes": [
+  {
+   "id": "00-headline",
+   "start": 0,
+   "voStart": 0.55,
+   "dur": 6.788,
+   "text": "A road rage argument left a 19-year-old dead and sparked a four-day manhunt in Minnesota.",
+   "src": "Yahoo",
+   "file": "stories/2026-12-27/2338-short/vo/scene-0.wav",
+   "sentences": [
+    {
+     "text": "A road rage argument left a 19-year-old dead and sparked a four-day manhunt in Minnesota.",
+     "start": 0.55,
+     "end": 6.568
+    }
+   ],
+   "words": [
+    {
+     "w": "A",
+     "k": "a",
+     "start": 0.55,
+     "end": 0.685
+    },
+    {
+     "w": "road",
+     "k": "road",
+     "start": 0.685,
+     "end": 1.023
+    },
+    {
+     "w": "rage",
+     "k": "rage",
+     "start": 1.023,
+     "end": 1.361
+    },
+    {
+     "w": "argument",
+     "k": "argument",
+     "start": 1.361,
+     "end": 1.97
+    },
+    {
+     "w": "left",
+     "k": "left",
+     "start": 1.97,
+     "end": 2.308
+    },
+    {
+     "w": "a",
+     "k": "a",
+     "start": 2.308,
+     "end": 2.443
+    },
+    {
+     "w": "19-year-old",
+     "k": "19yearold",
+     "start": 2.443,
+     "end": 3.255
+    },
+    {
+     "w": "dead",
+     "k": "dead",
+     "start": 3.255,
+     "end": 3.593
+    },
+    {
+     "w": "and",
+     "k": "and",
+     "start": 3.593,
+     "end": 3.863
+    },
+    {
+     "w": "sparked",
+     "k": "sparked",
+     "start": 3.863,
+     "end": 4.404
+    },
+    {
+     "w": "a",
+     "k": "a",
+     "start": 4.404,
+     "end": 4.539
+    },
+    {
+     "w": "four-day",
+     "k": "fourday",
+     "start": 4.539,
+     "end": 5.148
+    },
+    {
+     "w": "manhunt",
+     "k": "manhunt",
+     "start": 5.148,
+     "end": 5.689
+    },
+    {
+     "w": "in",
+     "k": "in",
+     "start": 5.689,
+     "end": 5.892
+    },
+    {
+     "w": "Minnesota.",
+     "k": "minnesota",
+     "start": 5.892,
+     "end": 6.568
+    }
+   ],
+   "vis": {
+    "type": "headline",
+    "kicker": "ROAD RAGE",
+    "big": "19-Year-Old | Killed in Dispute",
+    "sub": "Four-day manhunt ends in arrests",
+    "subAt": "four-day",
+    "photo": "img-2.jpg",
+    "see": "Minnetonka Minnesota",
+    "credit": "File photo: Ibboh, CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "01-quote",
+   "start": 6.788,
+   "voStart": 6.888,
+   "dur": 5.573,
+   "text": "Minnetonka police say the suspect fired multiple rounds at Oliver Vieths on Wednesday morning.",
+   "src": "The Guardian",
+   "file": "stories/2026-12-27/2338-short/vo/scene-1.wav",
+   "sentences": [
+    {
+     "text": "Minnetonka police say the suspect fired multiple rounds at Oliver Vieths on Wednesday morning.",
+     "start": 6.888,
+     "end": 12.141
+    }
+   ],
+   "words": [
+    {
+     "w": "Minnetonka",
+     "k": "minnetonka",
+     "start": 6.888,
+     "end": 7.503
+    },
+    {
+     "w": "police",
+     "k": "police",
+     "start": 7.503,
+     "end": 7.894
+    },
+    {
+     "w": "say",
+     "k": "say",
+     "start": 7.894,
+     "end": 8.117
+    },
+    {
+     "w": "the",
+     "k": "the",
+     "start": 8.117,
+     "end": 8.341
+    },
+    {
+     "w": "suspect",
+     "k": "suspect",
+     "start": 8.341,
+     "end": 8.788
+    },
+    {
+     "w": "fired",
+     "k": "fired",
+     "start": 8.788,
+     "end": 9.123
+    },
+    {
+     "w": "multiple",
+     "k": "multiple",
+     "start": 9.123,
+     "end": 9.626
+    },
+    {
+     "w": "rounds",
+     "k": "rounds",
+     "start": 9.626,
+     "end": 10.017
+    },
+    {
+     "w": "at",
+     "k": "at",
+     "start": 10.017,
+     "end": 10.185
+    },
+    {
+     "w": "Oliver",
+     "k": "oliver",
+     "start": 10.185,
+     "end": 10.576
+    },
+    {
+     "w": "Vieths",
+     "k": "vieths",
+     "start": 10.576,
+     "end": 10.967
+    },
+    {
+     "w": "on",
+     "k": "on",
+     "start": 10.967,
+     "end": 11.135
+    },
+    {
+     "w": "Wednesday",
+     "k": "wednesday",
+     "start": 11.135,
+     "end": 11.694
+    },
+    {
+     "w": "morning.",
+     "k": "morning",
+     "start": 11.694,
+     "end": 12.141
+    }
+   ],
+   "vis": {
+    "type": "quote",
+    "quote": "The suspect fired multiple rounds at the victim, got in their vehicle and left the scene.",
+    "who": "Minnetonka Police",
+    "at": "rounds",
+    "photo": "img-0.jpg",
+    "see": "Minnetonka Minnesota",
+    "credit": "File photo: Tony Webster from Minneapolis, Minnesota, United States, CC BY-SA 2.0"
+   }
+  },
+  {
+   "id": "02-photo",
+   "start": 12.361,
+   "voStart": 12.461,
+   "dur": 9.516,
+   "text": "The Guardian, KSTP, Yahoo, and KAAL TV report Vieths was headed to work when the shooting happened near County Road 62.",
+   "src": "KSTP",
+   "file": "stories/2026-12-27/2338-short/vo/scene-2.wav",
+   "sentences": [
+    {
+     "text": "The Guardian, KSTP, Yahoo, and KAAL TV report Vieths was headed to work when the shooting happened near County Road 62.",
+     "start": 12.461,
+     "end": 21.657
+    }
+   ],
+   "words": [
+    {
+     "w": "The",
+     "k": "the",
+     "start": 12.461,
+     "end": 12.77
+    },
+    {
+     "w": "Guardian,",
+     "k": "guardian",
+     "start": 12.77,
+     "end": 13.543
+    },
+    {
+     "w": "KSTP,",
+     "k": "kstp",
+     "start": 13.543,
+     "end": 14.007
+    },
+    {
+     "w": "Yahoo,",
+     "k": "yahoo",
+     "start": 14.007,
+     "end": 14.547
+    },
+    {
+     "w": "and",
+     "k": "and",
+     "start": 14.547,
+     "end": 14.857
+    },
+    {
+     "w": "KAAL",
+     "k": "kaal",
+     "start": 14.857,
+     "end": 15.243
+    },
+    {
+     "w": "TV",
+     "k": "tv",
+     "start": 15.243,
+     "end": 15.475
+    },
+    {
+     "w": "report",
+     "k": "report",
+     "start": 15.475,
+     "end": 16.016
+    },
+    {
+     "w": "Vieths",
+     "k": "vieths",
+     "start": 16.016,
+     "end": 16.557
+    },
+    {
+     "w": "was",
+     "k": "was",
+     "start": 16.557,
+     "end": 16.866
+    },
+    {
+     "w": "headed",
+     "k": "headed",
+     "start": 16.866,
+     "end": 17.407
+    },
+    {
+     "w": "to",
+     "k": "to",
+     "start": 17.407,
+     "end": 17.639
+    },
+    {
+     "w": "work",
+     "k": "work",
+     "start": 17.639,
+     "end": 18.025
+    },
+    {
+     "w": "when",
+     "k": "when",
+     "start": 18.025,
+     "end": 18.411
+    },
+    {
+     "w": "the",
+     "k": "the",
+     "start": 18.411,
+     "end": 18.72
+    },
+    {
+     "w": "shooting",
+     "k": "shooting",
+     "start": 18.72,
+     "end": 19.416
+    },
+    {
+     "w": "happened",
+     "k": "happened",
+     "start": 19.416,
+     "end": 20.111
+    },
+    {
+     "w": "near",
+     "k": "near",
+     "start": 20.111,
+     "end": 20.498
+    },
+    {
+     "w": "County",
+     "k": "county",
+     "start": 20.498,
+     "end": 21.039
+    },
+    {
+     "w": "Road",
+     "k": "road",
+     "start": 21.039,
+     "end": 21.425
+    },
+    {
+     "w": "62.",
+     "k": "62",
+     "start": 21.425,
+     "end": 21.657
+    }
+   ],
+   "vis": {
+    "type": "photo",
+    "photo": "img-1.jpg",
+    "caption": "Incident site in Minnetonka",
+    "see": "Minnetonka Minnesota",
+    "credit": "File photo: Tony Webster from Minneapolis, Minnesota, United States, CC BY 2.0"
+   }
+  },
+  {
+   "id": "03-photo",
+   "start": 21.877,
+   "voStart": 21.977,
+   "dur": 6.272,
+   "text": "Police say Richard Earl Leary was captured in Welch along with his mother after a massive operation.",
+   "src": "KSTP",
+   "file": "stories/2026-12-27/2338-short/vo/scene-3.wav",
+   "sentences": [
+    {
+     "text": "Police say Richard Earl Leary was captured in Welch along with his mother after a massive operation.",
+     "start": 21.977,
+     "end": 27.929
+    }
+   ],
+   "words": [
+    {
+     "w": "Police",
+     "k": "police",
+     "start": 21.977,
+     "end": 22.394
+    },
+    {
+     "w": "say",
+     "k": "say",
+     "start": 22.394,
+     "end": 22.632
+    },
+    {
+     "w": "Richard",
+     "k": "richard",
+     "start": 22.632,
+     "end": 23.108
+    },
+    {
+     "w": "Earl",
+     "k": "earl",
+     "start": 23.108,
+     "end": 23.405
+    },
+    {
+     "w": "Leary",
+     "k": "leary",
+     "start": 23.405,
+     "end": 23.763
+    },
+    {
+     "w": "was",
+     "k": "was",
+     "start": 23.763,
+     "end": 24.001
+    },
+    {
+     "w": "captured",
+     "k": "captured",
+     "start": 24.001,
+     "end": 24.536
+    },
+    {
+     "w": "in",
+     "k": "in",
+     "start": 24.536,
+     "end": 24.715
+    },
+    {
+     "w": "Welch",
+     "k": "welch",
+     "start": 24.715,
+     "end": 25.072
+    },
+    {
+     "w": "along",
+     "k": "along",
+     "start": 25.072,
+     "end": 25.429
+    },
+    {
+     "w": "with",
+     "k": "with",
+     "start": 25.429,
+     "end": 25.727
+    },
+    {
+     "w": "his",
+     "k": "his",
+     "start": 25.727,
+     "end": 25.965
+    },
+    {
+     "w": "mother",
+     "k": "mother",
+     "start": 25.965,
+     "end": 26.381
+    },
+    {
+     "w": "after",
+     "k": "after",
+     "start": 26.381,
+     "end": 26.739
+    },
+    {
+     "w": "a",
+     "k": "a",
+     "start": 26.739,
+     "end": 26.858
+    },
+    {
+     "w": "massive",
+     "k": "massive",
+     "start": 26.858,
+     "end": 27.334
+    },
+    {
+     "w": "operation.",
+     "k": "operation",
+     "start": 27.334,
+     "end": 27.929
+    }
+   ],
+   "vis": {
+    "type": "photo",
+    "photo": "img-3.jpg",
+    "caption": "Suspect captured in Welch",
+    "at": "Welch",
+    "see": "Welch Minnesota",
+    "credit": "File photo: Tony Webster from Minneapolis, Minnesota, United States, CC BY-SA 2.0"
+   }
+  },
+  {
+   "id": "04-number",
+   "start": 28.149,
+   "voStart": 28.249,
+   "dur": 5.668,
+   "text": "Tim and Peggy Erie state there were at least 20 police cars present during the operation in Welch.",
+   "src": "KSTP",
+   "file": "stories/2026-12-27/2338-short/vo/scene-4.wav",
+   "sentences": [
+    {
+     "text": "Tim and Peggy Erie state there were at least 20 police cars present during the operation in Welch.",
+     "start": 28.249,
+     "end": 33.597
+    }
+   ],
+   "words": [
+    {
+     "w": "Tim",
+     "k": "tim",
+     "start": 28.249,
+     "end": 28.467
+    },
+    {
+     "w": "and",
+     "k": "and",
+     "start": 28.467,
+     "end": 28.686
+    },
+    {
+     "w": "Peggy",
+     "k": "peggy",
+     "start": 28.686,
+     "end": 29.013
+    },
+    {
+     "w": "Erie",
+     "k": "erie",
+     "start": 29.013,
+     "end": 29.286
+    },
+    {
+     "w": "state",
+     "k": "state",
+     "start": 29.286,
+     "end": 29.613
+    },
+    {
+     "w": "there",
+     "k": "there",
+     "start": 29.613,
+     "end": 29.941
+    },
+    {
+     "w": "were",
+     "k": "were",
+     "start": 29.941,
+     "end": 30.214
+    },
+    {
+     "w": "at",
+     "k": "at",
+     "start": 30.214,
+     "end": 30.377
+    },
+    {
+     "w": "least",
+     "k": "least",
+     "start": 30.377,
+     "end": 30.705
+    },
+    {
+     "w": "20",
+     "k": "20",
+     "start": 30.705,
+     "end": 30.868
+    },
+    {
+     "w": "police",
+     "k": "police",
+     "start": 30.868,
+     "end": 31.25
+    },
+    {
+     "w": "cars",
+     "k": "cars",
+     "start": 31.25,
+     "end": 31.523
+    },
+    {
+     "w": "present",
+     "k": "present",
+     "start": 31.523,
+     "end": 31.96
+    },
+    {
+     "w": "during",
+     "k": "during",
+     "start": 31.96,
+     "end": 32.342
+    },
+    {
+     "w": "the",
+     "k": "the",
+     "start": 32.342,
+     "end": 32.56
+    },
+    {
+     "w": "operation",
+     "k": "operation",
+     "start": 32.56,
+     "end": 33.106
+    },
+    {
+     "w": "in",
+     "k": "in",
+     "start": 33.106,
+     "end": 33.27
+    },
+    {
+     "w": "Welch.",
+     "k": "welch",
+     "start": 33.27,
+     "end": 33.597
+    }
+   ],
+   "vis": {
+    "type": "number",
+    "title": "Police Response",
+    "items": [
+     {
+      "value": "20",
+      "label": "police cars present",
+      "at": "20"
+     }
+    ]
+   }
+  },
+  {
+   "id": "05-outro",
+   "start": 33.817,
+   "voStart": 33.917,
+   "dur": 15.276,
+   "text": "Investigators are still working to determine the exact motive behind the shooting. How do we stop minor traffic disputes from turning into deadly shootings? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "file": "stories/2026-12-27/2338-short/vo/scene-5.wav",
+   "sentences": [
+    {
+     "text": "Investigators are still working to determine the exact motive behind the shooting. How do we stop minor traffic disputes from turning into deadly shootings? Tell us in the comments. Follow for news every hour.",
+     "start": 33.917,
+     "end": 47.993
+    }
+   ],
+   "words": [
+    {
+     "w": "Investigators",
+     "k": "investigators",
+     "start": 33.917,
+     "end": 34.86
+    },
+    {
+     "w": "are",
+     "k": "are",
+     "start": 34.86,
+     "end": 35.129
+    },
+    {
+     "w": "still",
+     "k": "still",
+     "start": 35.129,
+     "end": 35.533
+    },
+    {
+     "w": "working",
+     "k": "working",
+     "start": 35.533,
+     "end": 36.072
+    },
+    {
+     "w": "to",
+     "k": "to",
+     "start": 36.072,
+     "end": 36.274
+    },
+    {
+     "w": "determine",
+     "k": "determine",
+     "start": 36.274,
+     "end": 36.948
+    },
+    {
+     "w": "the",
+     "k": "the",
+     "start": 36.948,
+     "end": 37.217
+    },
+    {
+     "w": "exact",
+     "k": "exact",
+     "start": 37.217,
+     "end": 37.621
+    },
+    {
+     "w": "motive",
+     "k": "motive",
+     "start": 37.621,
+     "end": 38.093
+    },
+    {
+     "w": "behind",
+     "k": "behind",
+     "start": 38.093,
+     "end": 38.564
+    },
+    {
+     "w": "the",
+     "k": "the",
+     "start": 38.564,
+     "end": 38.833
+    },
+    {
+     "w": "shooting.",
+     "k": "shooting",
+     "start": 38.833,
+     "end": 39.507
+    },
+    {
+     "w": "How",
+     "k": "how",
+     "start": 39.507,
+     "end": 39.776
+    },
+    {
+     "w": "do",
+     "k": "do",
+     "start": 39.776,
+     "end": 39.978
+    },
+    {
+     "w": "we",
+     "k": "we",
+     "start": 39.978,
+     "end": 40.18
+    },
+    {
+     "w": "stop",
+     "k": "stop",
+     "start": 40.18,
+     "end": 40.517
+    },
+    {
+     "w": "minor",
+     "k": "minor",
+     "start": 40.517,
+     "end": 40.921
+    },
+    {
+     "w": "traffic",
+     "k": "traffic",
+     "start": 40.921,
+     "end": 41.46
+    },
+    {
+     "w": "disputes",
+     "k": "disputes",
+     "start": 41.46,
+     "end": 42.066
+    },
+    {
+     "w": "from",
+     "k": "from",
+     "start": 42.066,
+     "end": 42.403
+    },
+    {
+     "w": "turning",
+     "k": "turning",
+     "start": 42.403,
+     "end": 42.942
+    },
+    {
+     "w": "into",
+     "k": "into",
+     "start": 42.942,
+     "end": 43.279
+    },
+    {
+     "w": "deadly",
+     "k": "deadly",
+     "start": 43.279,
+     "end": 43.75
+    },
+    {
+     "w": "shootings?",
+     "k": "shootings",
+     "start": 43.75,
+     "end": 44.491
+    },
+    {
+     "w": "Tell",
+     "k": "tell",
+     "start": 44.491,
+     "end": 44.828
+    },
+    {
+     "w": "us",
+     "k": "us",
+     "start": 44.828,
+     "end": 45.03
+    },
+    {
+     "w": "in",
+     "k": "in",
+     "start": 45.03,
+     "end": 45.232
+    },
+    {
+     "w": "the",
+     "k": "the",
+     "start": 45.232,
+     "end": 45.501
+    },
+    {
+     "w": "comments.",
+     "k": "comments",
+     "start": 45.501,
+     "end": 46.175
+    },
+    {
+     "w": "Follow",
+     "k": "follow",
+     "start": 46.175,
+     "end": 46.646
+    },
+    {
+     "w": "for",
+     "k": "for",
+     "start": 46.646,
+     "end": 46.915
+    },
+    {
+     "w": "news",
+     "k": "news",
+     "start": 46.915,
+     "end": 47.252
+    },
+    {
+     "w": "every",
+     "k": "every",
+     "start": 47.252,
+     "end": 47.656
+    },
+    {
+     "w": "hour.",
+     "k": "hour",
+     "start": 47.656,
+     "end": 47.993
+    }
+   ],
+   "vis": {
+    "type": "outro",
+    "q": "How to stop traffic disputes turning deadly?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "cues": {
+  "boom": {
+   "t": 0,
+   "sfx": "boom"
+  },
+  "01-quote.in": {
+   "t": 6.788,
+   "sfx": "whoosh"
+  },
+  "01-quote.q": {
+   "t": 9.626,
+   "sfx": "stamp"
+  },
+  "02-photo.in": {
+   "t": 12.361,
+   "sfx": "whoosh"
+  },
+  "03-photo.in": {
+   "t": 21.877,
+   "sfx": "whoosh"
+  },
+  "04-number.in": {
+   "t": 28.149,
+   "sfx": "whoosh"
+  },
+  "04-number.n0": {
+   "t": 30.705,
+   "sfx": "ticks12"
+  },
+  "04-number.n0end": {
+   "t": 31.705,
+   "sfx": "stamp"
+  },
+  "05-outro.in": {
+   "t": 33.817,
+   "sfx": "whoosh"
+  },
+  "05-outro.q": {
+   "t": 33.917,
+   "sfx": "stamp"
+  },
+  "05-outro.cta": {
+   "t": 33.917,
+   "sfx": "pop"
+  }
+ },
+ "sources": [
+  "The Guardian: https://www.theguardian.com/us-news/2026/dec/27/minnesota-road-rage-arrest-fatal-shooting",
+  "KSTP: https://kstp.com/kstp-news/top-news/minnetonka-police-identify-suspect-in-deadly-road-rage-shooting/",
+  "Yahoo: https://www.yahoo.com/news/us/articles/arrest-made-suspected-minnesota-road-183124361.html",
+  "KAAL TV: https://www.kaaltv.com/news/minnetonka-police-identify-suspect-in-road-rage-shooting-that-killed-zumbrota-teen/"
+ ],
+ "date": "Dec 27, 2026",
+ "region": "Minnesota",
+ "tension": "03-photo"
+}
