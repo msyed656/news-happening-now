@@ -1,0 +1,189 @@
+{
+ "id": "1508-short",
+ "flavor": "news",
+ "format": "short",
+ "style": "editorial",
+ "tone": "tragedy",
+ "comp": "atlas",
+ "design": "atlas",
+ "voice": "ms:en-US-BrianNeural",
+ "date": "Dec 27, 2026",
+ "region": "Israel",
+ "title": "Eisenkot Vows Firm Hand After Tel Aviv Protests Turn Violent #shorts",
+ "story": "Eisenkot vows a ‘firm hand’ after violent anti-government protests, and other Mideast news",
+ "sources": [
+  "The Economic Times: https://economictimes.indiatimes.com/news/international/world-news/israel-protests-turn-violent-as-eisenkot-vows-crackdown-hezbollah-cancels-beirut-airport-rally-after-commanders-death/articleshow/137080107.cms",
+  "The Boston Globe: https://www.bostonglobe.com/2026/12/27/world/israel-strikes-lebanon-syria-eisenkot-anti-government-protests/",
+  "CBS News: https://www.cbsnews.com/news/tel-aviv-israel-protest-netanyahu-anti-government-eisenkot/",
+  "News24: https://news24online.com/world/gadi-eisenkot-vows-tough-response-to-violence-at-anti-government-protests-in-israel/966468/"
+ ],
+ "image_queries": [
+  "Tel Aviv highway",
+  "Gadi Eisenkot"
+ ],
+ "footage_queries": [
+  "Tel Aviv protests",
+  "Ayalon highway Tel Aviv",
+  "Israel police water cannon",
+  "Beirut Lebanon strike",
+  "Dohet al-Hoss Lebanon",
+  "southern Syria border",
+  "Red Sea ship",
+  "Strait of Hormuz tanker",
+  "Hezbollah flag Beirut",
+  "Gadi Eisenkot Jerusalem"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "Tens of thousands of demonstrators spilled onto Tel Aviv's main highway, shutting it for around seven hours.",
+   "src": "The Economic Times, The Boston Globe, CBS News, News24",
+   "vis": {
+    "type": "headline",
+    "kicker": "TEL AVIV PROTESTS",
+    "big": "Main Highway Shut | For Seven Hours",
+    "sub": "Tens of thousands of demonstrators",
+    "subAt": "Tens",
+    "photo": "img-0.jpg",
+    "see": "Ayalon Highway Tel Aviv",
+    "credit": "File photo: Chenspec, CC BY-SA 4.0",
+    "photo2": "img-4.jpg",
+    "credit2": "File photo: Israel Defense Forces, CC BY 2.0"
+   },
+   "say": "Tens of thousands of demonstrators spilled onto Tel uh-veev's main highway, shutting it for around seven hours."
+  },
+  {
+   "id": "01-number",
+   "text": "Police deployed nearly 2,000 police officers in Tel Aviv.",
+   "src": "CBS News",
+   "vis": {
+    "type": "number",
+    "title": "Police Deployed",
+    "items": [
+     {
+      "value": "2,000",
+      "label": "officers deployed",
+      "at": "2,000"
+     }
+    ]
+   },
+   "say": "Police deployed nearly 2,000 police officers in Tel uh-veev."
+  },
+  {
+   "id": "02-photo",
+   "text": "Israeli Prime Minister Gadi Eisenkot vowed a firm hand after the protests turned violent.",
+   "src": "The Economic Times, The Boston Globe, News24",
+   "vis": {
+    "type": "photo",
+    "photo": "img-1.jpg",
+    "see": "Gadi Eisenkot",
+    "caption": "Israeli Prime Minister Gadi Eisenkot",
+    "at": "Eisenkot",
+    "credit": "File photo: IDF Spokesperson's Unit photographer, CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "03-number",
+   "text": "Rescue services evacuated more than 70 people to the hospital.",
+   "src": "The Economic Times, The Boston Globe, CBS News, News24",
+   "vis": {
+    "type": "number",
+    "title": "Hospitalizations",
+    "items": [
+     {
+      "value": "70",
+      "label": "people evacuated",
+      "at": "70"
+     }
+    ]
+   }
+  },
+  {
+   "id": "04-headline",
+   "text": "An Israeli strike in Lebanon killed three people and wounded others.",
+   "src": "The Economic Times, The Boston Globe, News24",
+   "vis": {
+    "type": "headline",
+    "kicker": "LEBANON STRIKES",
+    "big": "Three Killed | In Dohet al-Hoss",
+    "sub": "Israeli strike hits area",
+    "subAt": "strike",
+    "photo": "img-2.jpg",
+    "see": "Beirut skyline",
+    "credit": "File photo: Laura C Ellis, CC BY-SA 4.0"
+   }
+  },
+  {
+   "text": "The Saudi-led coalition intercepted four ships allegedly carrying weapons for Yemen's Houthi militant group in the Red Sea.",
+   "src": "The Boston Globe",
+   "vis": {
+    "type": "photo",
+    "photo": "img-3.jpg",
+    "caption": "Red Sea Interception",
+    "see": "Intercepted ships in Red Sea",
+    "credit": "File photo: Chenspec, CC BY-SA 4.0"
+   },
+   "id": "05-photo",
+   "say": "The Saudi-led coalition intercepted four ships allegedly carrying weapons for Yemen's hootee militant group in the Red Sea."
+  },
+  {
+   "id": "06-outro",
+   "text": "How can governments balance public safety and the right to protest during major unrest? Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How can governments balance safety and protest?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Chenspec, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Ayalon_Highway_-_Tel_Aviv,_January_2025_08.jpg",
+   "title": "Ayalon Highway - Tel Aviv, January 2025 08.jpg",
+   "q": "Ayalon Highway Tel Aviv"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: IDF Spokesperson's Unit photographer, CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Chief_of_the_General_Staff,_Lt._Gen._Gadi_Eisenkot,_October_2017.jpg",
+   "title": "Chief of the General Staff, Lt. Gen. Gadi Eisenkot, October 2017.jpg",
+   "q": "Gadi Eisenkot"
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: Laura C Ellis, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Beirut_skyline.jpg",
+   "title": "Beirut skyline.jpg",
+   "q": "Beirut skyline"
+  },
+  {
+   "file": "img-3.jpg",
+   "credit": "File photo: Chenspec, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Ayalon_Highway_-_Tel_Aviv,_January_2025_09.jpg",
+   "title": "Ayalon Highway - Tel Aviv, January 2025 09.jpg",
+   "q": "Tel Aviv highway"
+  },
+  {
+   "file": "img-4.jpg",
+   "credit": "File photo: Israel Defense Forces, CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Flickr_-_Israel_Defense_Forces_-_Maj._Gen._Gadi_Eisenkot_of_North._Cmd._and_Brig._Gen_Eyal_Zamir_of_Division_36_this_morning_at_Hila_Lookout..jpg",
+   "title": "Flickr - Israel Defense Forces - Maj. Gen. Gadi Eisenkot of North. Cmd. and Brig. Gen Eyal Zamir of Division 36 this morning at Hila Lookout..jpg",
+   "q": "Gadi Eisenkot"
+  }
+ ],
+ "clips": [],
+ "ipa": {
+  "uh-veev": "əvˈiːv",
+  "Saudi-led": "sˈɔːdilehd",
+  "hootee": "hˈuːti"
+ },
+ "ms_voice": "en-US-Brian:DragonHDLatestNeural",
+ "ms_fallback": "en-US-BrianNeural",
+ "ms_rate": "+0%",
+ "ms_pitch": "+0Hz",
+ "ms_volume": "+0%",
+ "ms_punch": "soft"
+}
