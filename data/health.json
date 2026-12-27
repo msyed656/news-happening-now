@@ -1,25 +1,6 @@
 {
  "checks": [
   {
-   "at": "2026-12-21T12:14:57.938Z",
-   "ok": false,
-   "problems": [
-    {
-     "what": "Run 50786931065 failed",
-     "detail": "No story passed the fact check this hour (fewer than 2 independent outlets). Nothing was published, on purpose.",
-     "fix": "retry",
-     "log": "make\tMake the video\t2026-12-21T11:39:39.3785095Z if (!cands.length && !process.env.BRIEF) throw new Error('no new trending world story found');\nmake\tMake the video\t2026-12-21T11:39:39.3785775Z Error: no new trending world story found\nmake\tMake the video\t2026-12-21T11:39:39.3834411Z ##[error]Process completed with exit code 1."
-    },
-    {
-     "what": "Run 50782771393 failed",
-     "detail": "No story passed the fact check this hour (fewer than 2 independent outlets). Nothing was published, on purpose.",
-     "fix": "retry",
-     "log": "make\tMake the video\t2026-12-21T12:04:35.6097262Z if (!cands.length && !process.env.BRIEF) throw new Error('no new trending world story found');\nmake\tMake the video\t2026-12-21T12:04:35.6097951Z Error: no new trending world story found\nmake\tMake the video\t2026-12-21T12:04:35.6147792Z ##[error]Process completed with exit code 1."
-    }
-   ],
-   "actions": []
-  },
-  {
    "at": "2026-12-21T12:45:46.307Z",
    "ok": false,
    "problems": [
@@ -9132,7 +9113,26 @@
     }
    ],
    "actions": []
+  },
+  {
+   "at": "2026-12-27T03:10:25.489Z",
+   "ok": false,
+   "problems": [
+    {
+     "what": "Run 52045380427 failed",
+     "detail": "No story passed the fact check this hour (fewer than 2 independent outlets). Nothing was published, on purpose.",
+     "fix": "retry",
+     "log": "make\tMake the video\t2026-12-27T03:09:18.9230816Z if (!cands.length && !process.env.BRIEF) throw new Error('no new trending world story found');\nmake\tMake the video\t2026-12-27T03:09:18.9231521Z Error: no new trending world story found\nmake\tMake the video\t2026-12-27T03:09:18.9277987Z ##[error]Process completed with exit code 1."
+    },
+    {
+     "what": "Run 52037437087 failed",
+     "detail": "The script did not pass the format gate.",
+     "fix": "retry",
+     "log": "make\tMake the video\t2026-12-27T02:44:13.7540464Z if (!out) throw new Error('script failed the format gate');\nmake\tMake the video\t2026-12-27T02:44:13.7542598Z Error: script failed the format gate\nmake\tMake the video\t2026-12-27T02:44:13.7643850Z ##[error]Process completed with exit code 1."
+    }
+   ],
+   "actions": []
   }
  ],
- "status": "Run 52037437087 failed; Run 52029243001 failed; Run 52028679848 failed"
+ "status": "Run 52045380427 failed; Run 52037437087 failed"
 }
