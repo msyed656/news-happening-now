@@ -1,0 +1,224 @@
+{
+ "id": "2239-short",
+ "flavor": "news",
+ "format": "short",
+ "style": "editorial",
+ "tone": "serious",
+ "comp": "studio",
+ "voice": "ms:en-US-BrianNeural",
+ "date": "Dec 27, 2026",
+ "region": "Dominican Republic",
+ "title": "Dominican Republic Seizes 70,000 Gallons of Diesel Bound For Cuba #shorts",
+ "story": "Dominican Republic seizes 70,000 gallons of diesel from ship headed to Cuba",
+ "sources": [
+  "ABC News: https://abcnews.com/International/wireStory/dominican-republic-seizes-70000-gallons-diesel-ship-headed-139190524",
+  "The Epoch Times: https://www.theepochtimes.com/world/dominican-republic-seizes-70000-gallons-of-diesel-headed-for-cuba-6141556",
+  "The Rio Times: https://www.riotimesonline.com/dominican-republic-seizes-cuba-bound-diesel/",
+  "The Gateway Pundit: https://www.thegatewaypundit.com/2026/12/another-blow-communist-cuba-dominican-republic-seizes-70200/",
+  "The Defense Post: https://thedefensepost.com/2026/12/27/dominican-republic-seizes-cuba-bound-diesel-shipment-with-us-help/"
+ ],
+ "image_queries": [
+  "Port of Haina",
+  "MV Grace ship"
+ ],
+ "footage_queries": [
+  "Port of Haina Dominican Republic",
+  "Dominican Republic Navy",
+  "Dominican Republic customs",
+  "US Customs and Border Protection",
+  "Homeland Security Investigations",
+  "Comoros flag ship",
+  "diesel fuel barrels",
+  "cargo ship containers",
+  "Santo Domingo harbor",
+  "Caribbean cargo port"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "Authorities in the Dominican Republic seized a shipment of diesel from a ship headed to Cuba.",
+   "src": "ABC News",
+   "vis": {
+    "type": "headline",
+    "kicker": "FUEL SEIZED",
+    "big": "70,000 Gallons | Bound For Cuba",
+    "sub": "Seized in the Dominican Republic",
+    "subAt": "Dominican",
+    "photo": "img-0.jpg",
+    "see": "Port of Haina",
+    "credit": "File photo: CBP Photography, Public domain"
+   }
+  },
+  {
+   "id": "01-photo",
+   "text": "The MV Grace was boarded at the port of Haina on the southern coast.",
+   "src": "The Rio Times",
+   "vis": {
+    "type": "photo",
+    "photo": "img-0.jpg",
+    "see": "MV Grace ship",
+    "caption": "MV Grace at port",
+    "at": "Grace",
+    "credit": "File photo: CBP Photography, Public domain"
+   }
+  },
+  {
+   "id": "02-headline",
+   "text": "U.S. agencies including Customs and Border Protection helped with the operation.",
+   "src": "The Defense Post",
+   "vis": {
+    "type": "headline",
+    "kicker": "U.S. AGENCIES",
+    "big": "CBP And HSI | Assisted Operation",
+    "sub": "Joint federal effort",
+    "subAt": "Federal",
+    "photo": "img-0.jpg",
+    "see": "US Customs and Border Protection",
+    "credit": "File photo: CBP Photography, Public domain"
+   }
+  },
+  {
+   "id": "03-number",
+   "text": "Investigators valued the fuel at about $520,000.",
+   "src": "The Epoch Times",
+   "vis": {
+    "type": "number",
+    "title": "Fuel Valuation",
+    "items": [
+     {
+      "value": "$520,000",
+      "label": "Seized diesel value",
+      "at": "$520,000"
+     }
+    ],
+    "bg": "clip-0.mp4",
+    "credit": "FILE FOOTAGE: USS Nimitz (CVN 68), 2026, Public domain (US government, DVIDS)"
+   }
+  },
+  {
+   "id": "04-headline",
+   "text": "Authorities are now interviewing those involved to establish responsibilities and sanctions.",
+   "src": "The Rio Times",
+   "vis": {
+    "type": "headline",
+    "kicker": "NEXT STEPS",
+    "big": "Investigation | Underway",
+    "sub": "Establishing responsibilities",
+    "subAt": "Investigation",
+    "photo": "clip-0.mp4",
+    "see": "Dominican Republic Navy",
+    "credit": "FILE FOOTAGE: USS Nimitz (CVN 68), 2026, Public domain (US government, DVIDS)"
+   }
+  },
+  {
+   "text": "According to The Epoch Times, the shipment consisted of seventy thousand gallons of diesel contained within ten containers aboard the vessel.",
+   "src": "The Epoch Times",
+   "vis": {
+    "type": "photo",
+    "photo": "img-0.jpg",
+    "caption": "Diesel Shipment Seized",
+    "see": "MV Grace cargo containers",
+    "credit": "File photo: CBP Photography, Public domain"
+   },
+   "id": "05-photo",
+   "say": "According to The ep uk Times, the shipment consisted of seventy thousand gallons of diesel contained within ten containers aboard the vessel."
+  },
+  {
+   "id": "06-outro",
+   "text": "How do international authorities prevent illegal fuel smuggling across the Caribbean? Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How do authorities stop illegal fuel smuggling?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: CBP Photography, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Deconstruction_of_U.S._Customs_and_Border_Protection_soft-sided_facilities_near_Tucson,_Arizona_on_March_13,_2025_-_18.jpg",
+   "title": "Deconstruction of U.S. Customs and Border Protection soft-sided facilities near Tucson, Arizona on March 13, 2025 - 18.jpg",
+   "q": "US Customs and Border Protection"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: USS Nimitz (CVN 68), 2026, Public domain (US government, DVIDS)",
+   "old": true,
+   "rel": true,
+   "page": "https://www.dvidshub.net/video/1009734/nimitz-hosts-dominican-republic-delegation",
+   "title": "Nimitz Hosts Dominican Republic Delegation",
+   "q": "Dominican Republic Navy",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: USFWS Pacific Southwest Region, Take, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:David_Shaw,_Homeland_Security_Investigations,_Special_Agent_in_Charge,_San_Diego,_CA_(29810726488).webm",
+   "title": "David Shaw, Homeland Security Investigations, Special Agent in Charge, San Diego, CA (29810726488).webm",
+   "q": "Homeland Security Investigations",
+   "seg": 0
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "FILE FOOTAGE: USFWS Pacific Southwest Region, Take, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:David_Shaw,_Homeland_Security_Investigations,_Special_Agent_in_Charge,_San_Diego,_CA_(29810726488).webm",
+   "title": "David Shaw, Homeland Security Investigations, Special Agent in Charge, San Diego, CA (29810726488).webm",
+   "q": "Homeland Security Investigations",
+   "seg": 1
+  },
+  {
+   "file": "clip-3.mp4",
+   "credit": "FILE FOOTAGE: USFWS Pacific Southwest Region, Take, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:David_Shaw,_Homeland_Security_Investigations,_Special_Agent_in_Charge,_San_Diego,_CA_(29810726488).webm",
+   "title": "David Shaw, Homeland Security Investigations, Special Agent in Charge, San Diego, CA (29810726488).webm",
+   "q": "Homeland Security Investigations",
+   "seg": 2
+  },
+  {
+   "file": "clip-4.mp4",
+   "credit": "FILE FOOTAGE: NOAA, 2 Ap, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Earth_from_Orbit-_Cargo_Ship_Backup_Seen_from_Space_(NESDIS_2021-04-02).webm",
+   "title": "Earth from Orbit- Cargo Ship Backup Seen from Space (NESDIS 2021-04-02).webm",
+   "q": "cargo ship containers",
+   "seg": 0
+  },
+  {
+   "file": "clip-5.mp4",
+   "credit": "FILE FOOTAGE: NOAA, 2 Ap, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Earth_from_Orbit-_Cargo_Ship_Backup_Seen_from_Space_(NESDIS_2021-04-02).webm",
+   "title": "Earth from Orbit- Cargo Ship Backup Seen from Space (NESDIS 2021-04-02).webm",
+   "q": "cargo ship containers",
+   "seg": 1
+  },
+  {
+   "file": "clip-6.mp4",
+   "credit": "FILE FOOTAGE: NOAA, 2 Ap, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Earth_from_Orbit-_Cargo_Ship_Backup_Seen_from_Space_(NESDIS_2021-04-02).webm",
+   "title": "Earth from Orbit- Cargo Ship Backup Seen from Space (NESDIS 2021-04-02).webm",
+   "q": "cargo ship containers",
+   "seg": 2
+  }
+ ],
+ "ms_voice": "en-US-Brian:DragonHDLatestNeural",
+ "ms_fallback": "en-US-BrianNeural",
+ "ms_rate": "+0%",
+ "ms_pitch": "+0Hz",
+ "ms_volume": "+0%",
+ "ms_punch": "soft"
+}
