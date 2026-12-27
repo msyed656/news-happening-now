@@ -1,0 +1,196 @@
+{
+ "id": "1038-short",
+ "flavor": "news",
+ "format": "short",
+ "style": "journalism",
+ "tone": "tragedy",
+ "comp": "studio",
+ "voice": "ms:en-US-SerenaMultilingualNeural",
+ "date": "Dec 27, 2026",
+ "region": "Serbia",
+ "title": "Serbia Votes In Presidential Election Following Deadly Factory Blasts #shorts",
+ "story": "Serbia votes in presidential election in the wake of deadly factory blasts",
+ "sources": [
+  "ABC News: https://abcnews.com/International/wireStory/serbia-votes-presidential-election-wake-deadly-factory-blasts-139192629",
+  "France 24: https://www.france24.com/en/serbia-to-hold-presidential-election",
+  "DW: https://www.dw.com/en/serbia-votes-for-president-in-shadow-of-factory-blasts/a-80299723?maca=en-rss-en-all-1573-rdf",
+  "Euronews: https://www.euronews.com/2026/12/26/serbia-holds-presidential-elections-after-factory-blast-and-political-shift",
+  "Fox News: https://www.foxnews.com/us/serbian-presidential-frontrunner-says-too-soon-blame-russia-deadly-blasts"
+ ],
+ "image_queries": [
+  "Belgrade Serbia",
+  "Prva Iskra Baric"
+ ],
+ "footage_queries": [
+  "Serbia flag",
+  "Belgrade street",
+  "Belgrade parliament",
+  "Baric factory",
+  "Serbia voters",
+  "Novi Sad station",
+  "Aleksandar Vucic",
+  "Radomir Saicic",
+  "Ivica Dacic",
+  "Belgrade university"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "Twenty people were killed and over 1,700 injured in factory blasts in Serbia.",
+   "src": "ABC News, DW, Euronews",
+   "vis": {
+    "type": "headline",
+    "kicker": "FACTORY BLASTS",
+    "big": "20 Killed In | Serbia Blasts",
+    "sub": "Explosions hit the Prva Iskra factory",
+    "subAt": "factory",
+    "photo": "img-4.jpg",
+    "see": "Prva Iskra Baric",
+    "credit": "File photo: Petar Milošević, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "01-headline",
+   "text": "Voting is underway today in Serbia's presidential election after a major political shift.",
+   "src": "ABC News, France 24, DW",
+   "vis": {
+    "type": "headline",
+    "kicker": "PRESIDENTIAL ELECTION",
+    "big": "Serbians Vote | In Election",
+    "sub": "Polls opened on December 27",
+    "subAt": "election",
+    "photo": "img-0.jpg",
+    "see": "Belgrade Serbia",
+    "credit": "File photo: Petar Milošević, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "02-headline",
+   "text": "The student movement won October's parliamentary elections and toppled former president Aleksandar Vucic.",
+   "src": "France 24, DW, Euronews",
+   "vis": {
+    "type": "headline",
+    "kicker": "POLITICAL SHIFT",
+    "big": "Students Win | Parliamentary Vote",
+    "sub": "Ending 14 years of rule",
+    "subAt": "parliamentary",
+    "photo": "img-1.jpg",
+    "see": "Aleksandar Vucic",
+    "credit": "File photo: Medija Centar Beograd, CC BY-SA 3.0"
+   },
+   "say": "The student movement won October's parliamentary elections and toppled former president Ah-lek-sahn-dar Vootchitch."
+  },
+  {
+   "id": "03-headline",
+   "text": "Chemistry academic Radomir Saičić is the front runner running for the student movement.",
+   "src": "ABC News, France 24, DW",
+   "vis": {
+    "type": "headline",
+    "kicker": "FRONT RUNNER",
+    "big": "Academic Leads | Student List",
+    "sub": "Radomir Saičić runs for president",
+    "subAt": "academic",
+    "photo": "img-2.jpg",
+    "see": "Belgrade University",
+    "credit": "File photo: Vano111ru, CC BY 4.0"
+   }
+  },
+  {
+   "id": "04-headline",
+   "text": "Polling stations close at 8 p.m. local time with first results expected after 9 p.m.",
+   "src": "DW",
+   "vis": {
+    "type": "headline",
+    "kicker": "VOTING HOURS",
+    "big": "Polls Close | At 8 PM",
+    "sub": "First results expected soon",
+    "subAt": "close",
+    "photo": "img-3.jpg",
+    "see": "Belgrade street",
+    "credit": "File photo: Андрей Романенко, CC BY-SA 4.0"
+   }
+  },
+  {
+   "text": "According to ABC News, more than six million eligible voters can cast ballots at approximately 8,300 polling stations across the country today.",
+   "src": "ABC News",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-0.mp4",
+    "caption": "Voter Turnout",
+    "see": "polling stations",
+    "credit": "FILE FOOTAGE: U.S. Department of State, 2018, Public domain (US government, DVIDS)"
+   },
+   "id": "05-photo"
+  },
+  {
+   "id": "06-outro",
+   "text": "How can democratic institutions better protect critical defense facilities? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How can facilities better protect critical infrastructure?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Petar Milošević, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:%D0%91%D0%B5%D0%BE%D0%B3%D1%80%D0%B0%D0%B4%D1%81%D0%BA%D0%B8_%D1%81%D0%B0%D1%98%D0%B0%D0%BC_%D0%A5%D0%B0%D0%BB%D0%B0_1,_%D0%91%D0%B5%D0%BE%D0%B3%D1%80%D0%B0%D0%B4_(Belgrade_Fair_%E2%80%93_Hall_1,_Serbia).jpg",
+   "title": "Београдски сајам Хала 1, Београд (Belgrade Fair – Hall 1, Serbia).jpg",
+   "q": "Belgrade Serbia"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: Medija Centar Beograd, CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Tomislav_Nikolic,_Rudy_Giuliani,_Aleksandar_Vucic-mc.rs.jpg",
+   "title": "Tomislav Nikolic, Rudy Giuliani, Aleksandar Vucic-mc.rs.jpg",
+   "q": "Aleksandar Vucic"
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: Vano111ru, CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Physics_Faculty,_University_of_Belgrade.jpg",
+   "title": "Physics Faculty, University of Belgrade.jpg",
+   "q": "Belgrade University"
+  },
+  {
+   "file": "img-3.jpg",
+   "credit": "File photo: Андрей Романенко, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Beogradska_street_(Belgrade).jpg",
+   "title": "Beogradska street (Belgrade).jpg",
+   "q": "Belgrade street"
+  },
+  {
+   "file": "img-4.jpg",
+   "credit": "File photo: Petar Milošević, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Statue_of_Karl_Malden_in_Belgrade,_Serbia_(2026).jpg",
+   "title": "Statue of Karl Malden in Belgrade, Serbia (2026).jpg",
+   "q": "Belgrade Serbia"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: U.S. Department of State, 2018, Public domain (US government, DVIDS)",
+   "old": true,
+   "rel": true,
+   "page": "https://www.dvidshub.net/video/583990/secretary-state-meets-with-serbian-first-deputy-prime-minister",
+   "title": "Secretary of State meets with Serbian First Deputy Prime Minister",
+   "q": "Ivica Dacic",
+   "seg": 0
+  }
+ ],
+ "ipa": {
+  "Ah-lek-sahn-dar": "ˌɑːlɛkˈsɑːndɑːɹ",
+  "Vootchitch": "ˈvuːtʃɪtʃ",
+  "Radomir": "ˈɹɑːdəmɪəɹ"
+ },
+ "ms_voice": "en-US-Serena:DragonHDLatestNeural",
+ "ms_fallback": "en-US-SerenaMultilingualNeural",
+ "ms_rate": "+0%",
+ "ms_pitch": "+0Hz",
+ "ms_volume": "+0%",
+ "ms_punch": "soft"
+}
