@@ -1,0 +1,271 @@
+{
+ "id": "0109-short",
+ "flavor": "care",
+ "format": "short",
+ "style": "journalism",
+ "tone": "conflict",
+ "comp": "atlas",
+ "design": "atlas",
+ "voice": "ms:en-US-BrianNeural",
+ "date": "Dec 27, 2026",
+ "region": "Iraq",
+ "title": "Iraq Deploys Forces After Militia Threatens US Embassy #shorts",
+ "story": "Iraq deploys security forces after Iran-backed militia threatens to target US embassy in Baghdad",
+ "sources": [
+  "Al-Monitor: https://www.al-monitor.com/originals/2026/12/iran-backed-iraq-militia-says-it-attacked-us-base-kuwait",
+  "DW: https://www.dw.com/en/iraq-vows-iron-fist-response-as-militia-threatens-us-embassy/a-80298358?maca=en-rss-en-all-1573-rdf",
+  "Townhall: https://townhall.com/news/amy-curtis/2026/12/26/iraqi-security-forces-around-iran-n2688689"
+ ],
+ "image_queries": [
+  "Baghdad Green Zone",
+  "US Embassy Baghdad"
+ ],
+ "footage_queries": [
+  "Baghdad Green Zone",
+  "Iraqi security forces",
+  "US Embassy Baghdad",
+  "Iranian Embassy Baghdad",
+  "Basra Iraq",
+  "Kuwait military base",
+  "Jurf al-Sakhar",
+  "Al-Janoub Bank"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "The Iran-backed militia Kataib Hezbollah stated it attacked a US base in Kuwait.",
+   "src": "Al-Monitor",
+   "vis": {
+    "type": "headline",
+    "kicker": "MILITIA ATTACK",
+    "big": "US Base | In Kuwait",
+    "sub": "Kataib Hezbollah claims responsibility",
+    "subAt": "stated",
+    "photo": "img-0.jpg",
+    "see": "Kuwait military",
+    "credit": "File photo: Dr Mohammad Akbar, CC BY-SA 4.0",
+    "photo2": "img-3.jpg",
+    "credit2": "File photo: MohammadHuzam, CC BY-SA 4.0"
+   },
+   "say": "The Iran-backed militia cah-tah-eeb Hez-buh-lo stated it attacked a US base in Kuwait."
+  },
+  {
+   "id": "01-headline",
+   "text": "Townhall states Iraqi security forces locked down the area around the Iranian embassy in central Baghdad, the Green Zone, and deployed heavy convoys of security vehicles.",
+   "src": "Townhall",
+   "vis": {
+    "type": "headline",
+    "kicker": "BAGHDAD LOCKDOWN",
+    "big": "Green Zone | Secured",
+    "sub": "Heavy security convoys deployed",
+    "subAt": "locked",
+    "photo": "clip-3.mp4",
+    "see": "Baghdad Green Zone",
+    "credit": "FILE FOOTAGE: US Army, 2004, Public domain",
+    "photo2": "clip-4.mp4",
+    "credit2": "FILE FOOTAGE: US Army, 2004, Public domain"
+   },
+   "say": "Townhall states Iraqi security forces locked down the area around the Irahneeun embassy in central Bagdad, the Green Zone, and deployed heavy convoys of security vehicles."
+  },
+  {
+   "id": "02-headline",
+   "text": "DW says the militia warned residents to stay away from the US embassy.",
+   "src": "DW",
+   "vis": {
+    "type": "headline",
+    "kicker": "EMBASSY THREAT",
+    "big": "Stay Away | From US Embassy",
+    "sub": "Deadline set for 6 PM",
+    "subAt": "warned",
+    "photo": "clip-0.mp4",
+    "see": "US Embassy Baghdad",
+    "credit": "FILE FOOTAGE: Video by Thomas Gagnier, 2019, Public domain",
+    "photo2": "clip-5.mp4",
+    "credit2": "FILE FOOTAGE: US Army, 2004, Public domain"
+   }
+  },
+  {
+   "id": "03-headline",
+   "text": "The Counter-Terrorism Service began a campaign of arrests targeting militia leaders.",
+   "src": "DW",
+   "vis": {
+    "type": "headline",
+    "kicker": "STATE RESPONSE",
+    "big": "Arrests | Of Militia Leaders",
+    "sub": "Authorities vow tough action",
+    "subAt": "campaign",
+    "photo": "clip-1.mp4",
+    "see": "Iraqi Counter-Terrorism Service",
+    "credit": "FILE FOOTAGE: Video by Thomas Gagnier, 2019, Public domain"
+   }
+  },
+  {
+   "id": "04-quote",
+   "text": "Iran called for calm and restraint as tensions rise across the region.",
+   "src": "DW",
+   "vis": {
+    "type": "quote",
+    "quote": "exercise restraint, avoid escalating their differences",
+    "who": "Abbas Araghchi, Iranian Foreign Minister",
+    "at": "restraint",
+    "photo": "clip-2.mp4",
+    "see": "Abbas Araghchi",
+    "credit": "FILE FOOTAGE: Video by Thomas Gagnier, 2019, Public domain",
+    "bg": "clip-2.mp4"
+   }
+  },
+  {
+   "id": "05-outro",
+   "text": "How can Iraq stop militia groups from overriding state authority? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How can Iraq stop militia groups from overriding state authority?",
+    "cta": "Follow for news every hour",
+    "bg": "img-4.jpg",
+    "credit": "File photo: Army Spc. Khalil Jenkins, Public domain"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Dr Mohammad Akbar, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Military_Aircraft_Display_in_Kuwait_for_National_day.jpg",
+   "title": "Military Aircraft Display in Kuwait for National day.jpg",
+   "q": "Kuwait military"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: User:Bobsmith040689, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Baghdad_Green_Zone_(cropped).jpg",
+   "title": "Baghdad Green Zone (cropped).jpg",
+   "q": "Baghdad Green Zone"
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: IAEA Imagebank, CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Meeting_Dr._Seyed_Abbas_Araghchi_(01911592)_(51161561281).jpg",
+   "title": "Meeting Dr. Seyed Abbas Araghchi (01911592) (51161561281).jpg",
+   "q": "Abbas Araghchi"
+  },
+  {
+   "file": "img-3.jpg",
+   "credit": "File photo: MohammadHuzam, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:View_on_Green_zone,_Baghdad.jpg",
+   "title": "View on Green zone, Baghdad.jpg",
+   "q": "Baghdad Green Zone"
+  },
+  {
+   "file": "img-4.jpg",
+   "credit": "File photo: Army Spc. Khalil Jenkins, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:AH-64_Apache_helicopters,_1st_Battalion,_227th_Aviation_Regiment,_conduct_overflights_of_the_U.S._Embassy_in_Baghdad,_Dec._31,_2019.jpg",
+   "title": "AH-64 Apache helicopters, 1st Battalion, 227th Aviation Regiment, conduct overflights of the U.S. Embassy in Baghdad, Dec. 31, 2019.jpg",
+   "q": "US Embassy Baghdad"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: Video by Thomas Gagnier, 2019, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:DVIDS_-_Video_-_Marines_landing_at_Baghdad_Embassy_Compound.webm",
+   "title": "DVIDS - Video - Marines landing at Baghdad Embassy Compound.webm",
+   "q": "US Embassy Baghdad",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: Video by Thomas Gagnier, 2019, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:DVIDS_-_Video_-_Marines_landing_at_Baghdad_Embassy_Compound.webm",
+   "title": "DVIDS - Video - Marines landing at Baghdad Embassy Compound.webm",
+   "q": "US Embassy Baghdad",
+   "seg": 1
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "FILE FOOTAGE: Video by Thomas Gagnier, 2019, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:DVIDS_-_Video_-_Marines_landing_at_Baghdad_Embassy_Compound.webm",
+   "title": "DVIDS - Video - Marines landing at Baghdad Embassy Compound.webm",
+   "q": "US Embassy Baghdad",
+   "seg": 2
+  },
+  {
+   "file": "clip-3.mp4",
+   "credit": "FILE FOOTAGE: US Army, 2004, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:U.S._soldiers_explore_the_Monument_to_the_Unknown_Soldier_in_the_Green_Zone,_Baghdad_(2004).webm",
+   "title": "U.S. soldiers explore the Monument to the Unknown Soldier in the Green Zone, Baghdad (2004).webm",
+   "q": "Baghdad Green Zone",
+   "seg": 0
+  },
+  {
+   "file": "clip-4.mp4",
+   "credit": "FILE FOOTAGE: US Army, 2004, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:U.S._soldiers_explore_the_Monument_to_the_Unknown_Soldier_in_the_Green_Zone,_Baghdad_(2004).webm",
+   "title": "U.S. soldiers explore the Monument to the Unknown Soldier in the Green Zone, Baghdad (2004).webm",
+   "q": "Baghdad Green Zone",
+   "seg": 1
+  },
+  {
+   "file": "clip-5.mp4",
+   "credit": "FILE FOOTAGE: US Army, 2004, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:U.S._soldiers_explore_the_Monument_to_the_Unknown_Soldier_in_the_Green_Zone,_Baghdad_(2004).webm",
+   "title": "U.S. soldiers explore the Monument to the Unknown Soldier in the Green Zone, Baghdad (2004).webm",
+   "q": "Baghdad Green Zone",
+   "seg": 2
+  },
+  {
+   "file": "clip-6.mp4",
+   "credit": "FILE FOOTAGE: Voice of America, 2019, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Pro-Iranian_Protesters_Storm_US_Embassy_in_Baghdad,_Iraq.webm",
+   "title": "Pro-Iranian Protesters Storm US Embassy in Baghdad, Iraq.webm",
+   "q": "US Embassy Baghdad",
+   "seg": 0
+  },
+  {
+   "file": "clip-7.mp4",
+   "credit": "FILE FOOTAGE: Voice of America, 2019, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Pro-Iranian_Protesters_Storm_US_Embassy_in_Baghdad,_Iraq.webm",
+   "title": "Pro-Iranian Protesters Storm US Embassy in Baghdad, Iraq.webm",
+   "q": "US Embassy Baghdad",
+   "seg": 1
+  },
+  {
+   "file": "clip-8.mp4",
+   "credit": "FILE FOOTAGE: Voice of America, 2019, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Pro-Iranian_Protesters_Storm_US_Embassy_in_Baghdad,_Iraq.webm",
+   "title": "Pro-Iranian Protesters Storm US Embassy in Baghdad, Iraq.webm",
+   "q": "US Embassy Baghdad",
+   "seg": 2
+  }
+ ],
+ "ipa": {
+  "cah-tah-eeb": "kɑːtˈɑːɪb",
+  "Hez-buh-lo": "hˈɛzbəloʊ",
+  "Irahneeun": "ɪɹˈɑːniən",
+  "Bagdad": "bˈæɡdæd"
+ },
+ "ms_voice": "en-US-Brian:DragonHDLatestNeural",
+ "ms_fallback": "en-US-BrianNeural",
+ "ms_rate": "+0%",
+ "ms_pitch": "+0Hz",
+ "ms_volume": "+0%",
+ "ms_punch": "soft"
+}
