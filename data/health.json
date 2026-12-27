@@ -1,19 +1,6 @@
 {
  "checks": [
   {
-   "at": "2026-12-21T18:14:55.378Z",
-   "ok": false,
-   "problems": [
-    {
-     "what": "Run 50848017728 failed",
-     "detail": "Azure voice failed: check AZURE_SPEECH_KEY / region, or the free monthly limit.",
-     "fix": "human",
-     "log": "make\tMake the video\t2026-12-21T17:15:48.9871581Z if (spec.pronunciation_hold?.length) throw new Error(`pronunciation still wrong for: ${spec.pronunciation_hold.join(', ')} (add a respelling to kit/qa/news-terms.tsv); not uploaded`);\nmake\tMake the video\t2026-12-21T17:15:48.9873343Z Error: pronunciation still wrong for: Yair (add a respelling to kit/qa/news-terms.tsv); not uploaded\nmake\tMake the video\t2026-12-21T17:15:48.9933661Z UPLOAD FAILED: \nmake\tMake the video\t2026-12-21T17:15:49.0312860Z ##[error]Process completed with exit code 1."
-    }
-   ],
-   "actions": []
-  },
-  {
    "at": "2026-12-21T18:17:01.600Z",
    "ok": false,
    "problems": [
@@ -9338,7 +9325,24 @@
     }
    ],
    "actions": []
+  },
+  {
+   "at": "2026-12-27T09:21:40.242Z",
+   "ok": false,
+   "problems": [
+    {
+     "what": "4-hourly long-form is late",
+     "detail": "last one uploaded 9.4 h ago: https://youtube.com/shorts/g64-UtsWJeE"
+    },
+    {
+     "what": "Run 52070361672 failed",
+     "detail": "No story passed the fact check this hour (fewer than 2 independent outlets). Nothing was published, on purpose.",
+     "fix": "retry",
+     "log": "make\tUNKNOWN STEP\t2026-12-27T08:03:16.0076379Z (node:4065) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.\nmake\tUNKNOWN STEP\t2026-12-27T08:03:59.7512679Z if (!story) throw new Error('no candidate had 2+ independent sources; nothing made');\nmake\tUNKNOWN STEP\t2026-12-27T08:03:59.7513794Z Error: no candidate had 2+ independent sources; nothing made\nmake\tUNKNOWN STEP\t2026-12-27T08:03:59.7616477Z ##[error]Process completed with exit code 1.\nmake\tUNKNOWN STEP\t2026-12-27T08:04:00.5220805Z ^[[36;1mgit commit -qm \"story: $(cat .last-story 2>/dev/null || echo failed run)\"^[[0m\nmake\tUNKNOWN STEP\t2026-12-27T08:04:00.5221467Z ^[[36;1m# several runs can finish together: retry, and on a clash keep this run's records (never fails the run)^[[0m"
+    }
+   ],
+   "actions": []
   }
  ],
- "status": "4-hourly long-form is late; Run 52070361672 failed; Run 52066935705 failed"
+ "status": "4-hourly long-form is late; Run 52070361672 failed"
 }
