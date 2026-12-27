@@ -1,0 +1,168 @@
+{
+ "id": "1521-short",
+ "flavor": "news",
+ "format": "short",
+ "style": "journalism",
+ "tone": "tragedy",
+ "comp": "explainer",
+ "design": "casefile",
+ "voice": "ms:en-US-SerenaMultilingualNeural",
+ "date": "Dec 27, 2026",
+ "region": "Cameroon",
+ "title": "At Least Nine Killed in Stadium Crush at Tiakola Concert in Cameroon #shorts",
+ "story": "At least nine killed in stadium crush before French rapper's Cameroon concert",
+ "sources": [
+  "France 24: https://www.france24.com/en/africa/20261227-at-least-nine-people-killed-in-stadium-crush-before-french-rapper-s-cameroon-concert",
+  "BBC: https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss",
+  "Tuko News: https://www.tuko.co.ke/world/africa/651018-tiakola-concert-killed-crush-cameroon-stadium-event/",
+  "ABC News: https://abcnews.com/International/wireStory/killed-stampede-ahead-french-rapper-tiakolas-concert-cameroon-139193605",
+  "The Rio Times: https://www.riotimesonline.com/tiakola-concert-crush-yaounde-cameroon/"
+ ],
+ "image_queries": [
+  "Ngoa-Ekelle military stadium",
+  "Yaoundé Central Hospital"
+ ],
+ "footage_queries": [
+  "Yaoundé stadium",
+  "Cameroon stadium",
+  "Yaoundé Central Hospital",
+  "Ngoa-Ekelle stadium",
+  "Cameroon police",
+  "Yaoundé street",
+  "Cameroon capital",
+  "stadium entrance",
+  "Cameroon crowd",
+  "Yaoundé city"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "At least nine people died in a stadium crush in Cameroon before a concert.",
+   "src": "BBC",
+   "vis": {
+    "type": "headline",
+    "kicker": "CAMEROON CRUSH",
+    "big": "Nine Killed | At Stadium",
+    "sub": "Crush hits venue entrance",
+    "subAt": "Crush",
+    "photo": "img-0.jpg",
+    "see": "Ngoa-Ekelle military stadium",
+    "credit": "File photo: Ryanvanhuyssteen, CC BY-SA 4.0"
+   },
+   "say": "At least nine people died in a stadium crush in Kamahroon before a concert."
+  },
+  {
+   "id": "01-photo",
+   "text": "Thousands of fans queued outside the Ngoa-Ekelle military stadium in Yaoundé on Saturday night.",
+   "src": "France 24",
+   "vis": {
+    "type": "photo",
+    "photo": "img-0.jpg",
+    "see": "Yaoundé Cameroon",
+    "caption": "Fans queued outside",
+    "at": "Yaoundé",
+    "credit": "File photo: Ryanvanhuyssteen, CC BY-SA 4.0"
+   },
+   "say": "Thousands of fans queued outside the Ngoa-Ekelle military stadium in Yah-oondayé on Saturday night."
+  },
+  {
+   "id": "02-headline",
+   "text": "French-Congolese rapper Tiakola never went on stage after the deadly surge occurred.",
+   "src": "The Rio Times",
+   "vis": {
+    "type": "headline",
+    "kicker": "ARTIST STAYS OFF",
+    "big": "Tiakola Show | Not Performed",
+    "sub": "Artist never took stage",
+    "subAt": "Tiakola",
+    "photo": "img-1.jpg",
+    "see": "Tiakola rapper",
+    "credit": "File photo: simon butler from halesowen, uk, CC BY 2.0"
+   },
+   "say": "French-Congolese rapper tee-ah-cohl-uh never went on stage after the deadly surge occurred."
+  },
+  {
+   "id": "03-quote",
+   "text": "A doctor at Yaoundé Central Hospital stated they took in the bodies of nine young women and girls.",
+   "src": "Tuko News",
+   "vis": {
+    "type": "quote",
+    "quote": "received the bodies of nine women",
+    "who": "Hospital doctor",
+    "at": "women"
+   },
+   "say": "A doctor at Yah-oondayé Central Hospital stated they took in the bodies of nine young women and girls."
+  },
+  {
+   "id": "04-headline",
+   "text": "Cameroon Minister Paul Atanga Nji spoke about tragic events at an emergency news conference.",
+   "src": "ABC News",
+   "vis": {
+    "type": "headline",
+    "kicker": "OFFICIAL RESPONSE",
+    "big": "Casualties | Recorded",
+    "sub": "Minister holds briefing",
+    "subAt": "Recorded",
+    "photo": "img-0.jpg",
+    "see": "Paul Atanga Nji",
+    "credit": "File photo: Ryanvanhuyssteen, CC BY-SA 4.0"
+   },
+   "say": "Kamahroon Minister Paul Ah-tahnguh Nji spoke about tragic events at an emergency news conference."
+  },
+  {
+   "id": "05-headline",
+   "text": "The government promised to urgently release the official death toll and exact circumstances.",
+   "src": "The Rio Times",
+   "vis": {
+    "type": "headline",
+    "kicker": "INVESTIGATION",
+    "big": "Full Assessment | Promised Soon",
+    "sub": "Details coming",
+    "subAt": "Promised",
+    "photo": "img-1.jpg",
+    "see": "Cameroon government",
+    "credit": "File photo: simon butler from halesowen, uk, CC BY 2.0"
+   }
+  },
+  {
+   "id": "06-outro",
+   "text": "How can stadium crowd management be improved to prevent future tragedies? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How can stadium crowd management be improved?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Ryanvanhuyssteen, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:The_Star_Building,_Yaound%C3%A9,_Cameroon.jpg",
+   "title": "The Star Building, Yaoundé, Cameroon.jpg",
+   "q": "Yaoundé Cameroon"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: simon butler from halesowen, uk, CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:GENEVA_MAY_2006_CAMEROON_GOVERNMENT_GULFSTREAM_G3_TJ-AAW_(9477377073).jpg",
+   "title": "GENEVA MAY 2006 CAMEROON GOVERNMENT GULFSTREAM G3 TJ-AAW (9477377073).jpg",
+   "q": "Cameroon government"
+  }
+ ],
+ "clips": [],
+ "ipa": {
+  "Kamahroon": "kæməˈɹuːn",
+  "Ngoa-Ekelle": "ŋɡwɑːɛˈkɛl",
+  "Yah-oonday": "jɑːˈuːndeɪ",
+  "tee-ah-cohl-uh": "tiːɑːˈkoʊlə",
+  "Ah-tahnguh": "əˈtɑːŋɡə"
+ },
+ "ms_voice": "en-US-Serena:DragonHDLatestNeural",
+ "ms_fallback": "en-US-SerenaMultilingualNeural",
+ "ms_rate": "+0%",
+ "ms_pitch": "+0Hz",
+ "ms_volume": "+0%",
+ "ms_punch": "soft"
+}
