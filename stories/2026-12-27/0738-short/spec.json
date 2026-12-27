@@ -1,0 +1,159 @@
+{
+ "id": "0738-short",
+ "flavor": "news",
+ "format": "short",
+ "style": "editorial",
+ "tone": "serious",
+ "comp": "studio",
+ "voice": "ms:en-US-BrianNeural",
+ "date": "Dec 27, 2026",
+ "region": "Cuba",
+ "title": "US Raises Pressure On Cuba Amid Signs Of Possible Military Action #shorts",
+ "story": "US raises pressure on Cuba amid signs of possible military action",
+ "sources": [
+  "The Hill: https://thehill.com/policy/defense/6302868-trump-signals-cuba-military-action/",
+  "Fox News: https://www.foxnews.com/world/cuba-braces-possible-us-military-strike-air-raid-drills-school-exercises"
+ ],
+ "image_queries": [
+  "Havana skyline",
+  "Naval Station Guantanamo Bay"
+ ],
+ "footage_queries": [
+  "US Navy warship",
+  "US Air Force KC-135",
+  "Guantanamo Bay naval base",
+  "Havana street Cuba",
+  "US Capitol building",
+  "Dominican Republic port",
+  "White House Washington DC",
+  "US military aircraft",
+  "Havana military parade",
+  "Caribbean Sea"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "Over a dozen US Air Force tankers flew to Florida as pressure mounts on Cuba.",
+   "src": "The Hill",
+   "vis": {
+    "type": "headline",
+    "kicker": "MILITARY BUILDUP",
+    "big": "US Tankers Fly | To Florida",
+    "sub": "Over a dozen planes arrive",
+    "subAt": "dozen",
+    "photo": "img-1.jpg",
+    "see": "MacDill Air Force Base",
+    "credit": "File photo: Elizabeth K. Joseph from San Francisco, United States, CC BY 2.0"
+   }
+  },
+  {
+   "id": "01-photo",
+   "text": "The Hill reports a US Navy warship was spotted off the coast of Cuba on Thursday.",
+   "src": "The Hill",
+   "vis": {
+    "type": "photo",
+    "photo": "img-0.jpg",
+    "caption": "Warship spotted off Cuba",
+    "at": "warship",
+    "see": "USS Hershel Woody Williams",
+    "credit": "File photo: U.S. Navy photo by Bill Mesta, Public domain"
+   }
+  },
+  {
+   "id": "02-list",
+   "text": "Fox News says Cuba is stepping up military preparations with air-raid drills and sheltering schoolchildren.",
+   "src": "Fox News",
+   "vis": {
+    "type": "list",
+    "title": "Cuban Preparations",
+    "items": [
+     {
+      "label": "Air-raid drills",
+      "at": "drills"
+     },
+     {
+      "label": "Sheltering children",
+      "at": "schoolchildren"
+     }
+    ]
+   }
+  },
+  {
+   "id": "03-quote",
+   "text": "Donald Trump stated that if they do not behave, they will not be around very long.",
+   "src": "The Hill",
+   "vis": {
+    "type": "quote",
+    "quote": "If they don't behave, they're not going to be around too long.",
+    "who": "Donald Trump, U.S. President",
+    "at": "behave"
+   }
+  },
+  {
+   "id": "04-quote",
+   "text": "Miguel Diaz-Canel warned that Cuba would be hell on earth for any invader.",
+   "src": "The Hill",
+   "vis": {
+    "type": "quote",
+    "quote": "hell on earth for any invader",
+    "who": "Miguel Diaz-Canel, Cuban President",
+    "at": "invader"
+   }
+  },
+  {
+   "id": "05-number",
+   "text": "The Pentagon is dispatching hundreds of Marines to Naval Station Guantanamo Bay for training exercises.",
+   "src": "The Hill",
+   "vis": {
+    "type": "photo",
+    "photo": "img-2.jpg",
+    "caption": "Marines Dispatched",
+    "credit": "File photo: Unknown author, Public domain"
+   },
+   "say": "The Pentagahn is dispatching hundreds of Marines to Naval Station Guantanamo Bay for training exercises."
+  },
+  {
+   "id": "06-outro",
+   "text": "How can diplomatic talks de-escalate tensions in the region before conflict breaks out? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How can diplomatic talks de-escalate tensions?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: U.S. Navy photo by Bill Mesta, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:USNS_Hershel_Woody_Williams_(T-ESB-4)_at_anchor_in_the_Chesapeake_Bay_on_15_September_2019_(190915-N-OH262-0709).JPG",
+   "title": "USNS Hershel Woody Williams (T-ESB-4) at anchor in the Chesapeake Bay on 15 September 2019 (190915-N-OH262-0709).JPG",
+   "q": "USS Hershel Woody Williams"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: Elizabeth K. Joseph from San Francisco, United States, CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Skyline_of_Havana_DSC01713_(26560938869).jpg",
+   "title": "Skyline of Havana DSC01713 (26560938869).jpg",
+   "q": "Havana skyline"
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: Unknown author, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Guantanamo_Bay_-_U.S._Naval_Station.jpg",
+   "title": "Guantanamo Bay - U.S. Naval Station.jpg",
+   "q": "Naval Station Guantanamo Bay"
+  }
+ ],
+ "clips": [],
+ "ipa": {
+  "Pentagahn": "ˈpɛntəˌɡɑn"
+ },
+ "ms_voice": "en-US-Brian:DragonHDLatestNeural",
+ "ms_fallback": "en-US-BrianNeural",
+ "ms_rate": "+0%",
+ "ms_pitch": "+0Hz",
+ "ms_volume": "+0%",
+ "ms_punch": "soft"
+}
