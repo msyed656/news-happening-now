@@ -1,19 +1,6 @@
 {
  "checks": [
   {
-   "at": "2026-12-21T15:21:29.175Z",
-   "ok": false,
-   "problems": [
-    {
-     "what": "Run 50802157448 failed",
-     "detail": "Azure voice failed: check AZURE_SPEECH_KEY / region, or the free monthly limit.",
-     "fix": "human",
-     "log": "make\tUNKNOWN STEP\t2026-12-21T13:13:12.7036805Z Error: pronunciation still wrong for: Aksyonov (add a respelling to kit/qa/news-terms.tsv); not uploaded\nmake\tUNKNOWN STEP\t2026-12-21T13:13:12.7084576Z UPLOAD FAILED: \nmake\tUNKNOWN STEP\t2026-12-21T13:13:12.7517889Z ##[error]Process completed with exit code 1.\nmake\tUNKNOWN STEP\t2026-12-21T13:13:13.6643425Z (node:8048) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.\nmake\tUNKNOWN STEP\t2026-12-21T13:13:15.0995540Z ^[[36;1mgit commit -qm \"story: $(cat .last-story 2>/dev/null || echo failed run)\"^[[0m\nmake\tUNKNOWN STEP\t2026-12-21T13:13:15.0996292Z ^[[36;1m# several runs can finish together: retry, and on a clash keep this run's records (never fails the run)^[[0m"
-    }
-   ],
-   "actions": []
-  },
-  {
    "at": "2026-12-21T15:40:08.213Z",
    "ok": false,
    "problems": [
@@ -9199,6 +9186,29 @@
     {
      "what": "4-hourly long-form is late",
      "detail": "last one uploaded 5.8 h ago: https://youtube.com/shorts/g64-UtsWJeE"
+    },
+    {
+     "what": "Run 52054107586 failed",
+     "detail": "Azure voice failed: check AZURE_SPEECH_KEY / region, or the free monthly limit.",
+     "fix": "human",
+     "log": "make\tMake the video\t2026-12-27T05:24:38.3673405Z if (!out) throw new Error('script failed the format gate');\nmake\tMake the video\t2026-12-27T05:24:38.3674500Z Error: script failed the format gate\nmake\tMake the video\t2026-12-27T05:24:38.3754669Z ##[error]Process completed with exit code 1."
+    },
+    {
+     "what": "Run 52048454980 failed",
+     "detail": "No story passed the fact check this hour (fewer than 2 independent outlets). Nothing was published, on purpose.",
+     "fix": "retry",
+     "log": "make\tUNKNOWN STEP\t2026-12-27T03:38:13.2144798Z (node:3667) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.\nmake\tUNKNOWN STEP\t2026-12-27T03:38:31.1873753Z if (!story) throw new Error('no candidate had 2+ independent sources; nothing made');\nmake\tUNKNOWN STEP\t2026-12-27T03:38:31.1874876Z Error: no candidate had 2+ independent sources; nothing made\nmake\tUNKNOWN STEP\t2026-12-27T03:38:31.1997762Z ##[error]Process completed with exit code 1.\nmake\tUNKNOWN STEP\t2026-12-27T03:38:31.9572017Z ^[[36;1mgit commit -qm \"story: $(cat .last-story 2>/dev/null || echo failed run)\"^[[0m\nmake\tUNKNOWN STEP\t2026-12-27T03:38:31.9572560Z ^[[36;1m# several runs can finish together: retry, and on a clash keep this run's records (never fails the run)^[[0m"
+    }
+   ],
+   "actions": []
+  },
+  {
+   "at": "2026-12-27T05:49:22.286Z",
+   "ok": false,
+   "problems": [
+    {
+     "what": "4-hourly long-form is late",
+     "detail": "last one uploaded 5.9 h ago: https://youtube.com/shorts/g64-UtsWJeE"
     },
     {
      "what": "Run 52054107586 failed",
