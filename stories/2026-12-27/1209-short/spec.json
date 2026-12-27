@@ -1,0 +1,210 @@
+{
+ "id": "1209-short",
+ "flavor": "news",
+ "format": "short",
+ "style": "journalism",
+ "tone": "tragedy",
+ "comp": "explainer",
+ "design": "casefile",
+ "voice": "ms:en-US-SerenaMultilingualNeural",
+ "date": "Dec 27, 2026",
+ "region": "Dolakha Nepal",
+ "title": "Four Killed After Simrik Air Helicopter Crashes In Nepal #shorts",
+ "story": "Four killed in Nepal helicopter crash",
+ "sources": [
+  "DW: https://www.dw.com/en/four-killed-in-helicopter-crash-in-nepal/a-80299941?maca=en-rss-en-all-1573-rdf",
+  "The Morung Express: https://www.morungexpress.com/four-killed-in-helicopter-crash-in-nepals-dolakha-district",
+  "Rediff.com: https://www.rediff.com/news/report/pilot-among-four-killed-in-nepal-helicopter-crash/20261227.htm",
+  "Pajhwok Afghan News: https://pajhwok.com/2026/12/27/4-killed-in-helicopter-crash-in-nepal/",
+  "ABP News: https://news.abplive.com/news/world/nepal-helicopter-crash-four-killed-after-simrik-air-chopper-hits-zipline-cable-1881893"
+ ],
+ "image_queries": [
+  "Dolakha district Nepal",
+  "Simrik Air helicopter"
+ ],
+ "footage_queries": [
+  "Nepal helicopter crash",
+  "Simrik Air",
+  "Dolakha Nepal",
+  "Nepal police rescue",
+  "Tamakoshi River Nepal",
+  "Kathmandu airport",
+  "Nepal mountains",
+  "Nepal forest",
+  "Nepal rescue operations",
+  "Nepal aviation"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "Four people on board died after a helicopter crashed in Nepal on Sunday morning.",
+   "src": "The Morung Express",
+   "vis": {
+    "type": "headline",
+    "kicker": "NEPAL CRASH",
+    "big": "Four Killed In | Helicopter Crash",
+    "sub": "Simrik Air flight goes down",
+    "subAt": "down",
+    "photo": "img-0.jpg",
+    "see": "Dolakha district Nepal",
+    "credit": "File photo: Rajesh Dhungana, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "01-photo",
+   "text": "Nepal Police say the aircraft hit a cable bridge and was found completely burnt.",
+   "src": "DW",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-1.mp4",
+    "caption": "Helicopter found completely burnt",
+    "subAt": "burnt",
+    "see": "Simrik Air helicopter",
+    "credit": "FILE FOOTAGE: Afsheen Nomai, 2012, CC BY 3.0"
+   }
+  },
+  {
+   "id": "02-photo",
+   "text": "Officials say the flight was carrying equipment for a hydropower project in Dolakha.",
+   "src": "ABP News",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-0.mp4",
+    "caption": "Hydropower project equipment transport",
+    "subAt": "Dolakha",
+    "see": "Dolakha district Nepal",
+    "credit": "FILE FOOTAGE: Marine Corps Installations Pacific, 2015, Public domain (US government, DVIDS)"
+   },
+   "say": "Officials say the flight was carrying equipment for a hydropower project in Doh-lah-kuh."
+  },
+  {
+   "id": "03-number",
+   "text": "The victims include the pilot, a technician and two hydropower plant workers.",
+   "src": "Pajhwok Afghan News",
+   "vis": {
+    "type": "number",
+    "title": "Fatalities",
+    "items": [
+     {
+      "value": "4",
+      "label": "people on board killed",
+      "at": "include"
+     }
+    ],
+    "bg": "clip-0.mp4",
+    "credit": "FILE FOOTAGE: Marine Corps Installations Pacific, 2015, Public domain (US government, DVIDS)"
+   }
+  },
+  {
+   "id": "04-photo",
+   "text": "Police and army teams were sent to carry out rescue and investigation operations.",
+   "src": "Rediff.com",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-2.mp4",
+    "caption": "Rescue teams deployed to crash site",
+    "subAt": "operations",
+    "see": "Nepal police rescue",
+    "credit": "FILE FOOTAGE: Afsheen Nomai, 2012, CC BY 3.0"
+   }
+  },
+  {
+   "text": "Rediff.com reported the call sign of the aircraft was 9N-AKD, operated by the private company Simrik Air in northeastern Nepal.",
+   "src": "Rediff.com",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-3.mp4",
+    "caption": "Aircraft Details",
+    "see": "helicopter call sign",
+    "credit": "FILE FOOTAGE: Afsheen Nomai, 2012, CC BY 3.0"
+   },
+   "id": "05-photo"
+  },
+  {
+   "id": "06-outro",
+   "text": "How do we stop simple mistakes like this costing lives? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How do we stop simple mistakes like this costing lives?",
+    "cta": "Follow for news every hour",
+    "bg": "clip-1.mp4",
+    "credit": "FILE FOOTAGE: Afsheen Nomai, 2012, CC BY 3.0"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Rajesh Dhungana, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Stupa_Park_in_Lambagar,_Dolakha_District_Dolakha_Nepal_Rajesh_Dhungana_(2).jpg",
+   "title": "Stupa Park in Lambagar, Dolakha District Dolakha Nepal Rajesh Dhungana (2).jpg",
+   "q": "Dolakha district Nepal"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: Pjotr Mahhonin, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:ES-PMC_Call_Sign_on_the_Tail_Boom_of_the_Helicopter_Estonian_Maritime_Museum_20_May_2017.jpg",
+   "title": "ES-PMC Call Sign on the Tail Boom of the Helicopter Estonian Maritime Museum 20 May 2017.jpg",
+   "q": "helicopter call sign"
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: Rajesh Dhungana, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Stupa_Park_in_Lambagar,_Dolakha_District_Dolakha_Nepal_Rajesh_Dhungana_(7).jpg",
+   "title": "Stupa Park in Lambagar, Dolakha District Dolakha Nepal Rajesh Dhungana (7).jpg",
+   "q": "Dolakha district Nepal"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: Marine Corps Installations Pacific, 2015, Public domain (US government, DVIDS)",
+   "old": true,
+   "rel": true,
+   "page": "https://www.dvidshub.net/video/403198/us-forces-deliver-supplies-nepal",
+   "title": "US Forces Deliver Supplies in Nepal",
+   "q": "Dolakha district Nepal",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: Afsheen Nomai, 2012, CC BY 3.0",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Names_of_various_mountains_in_Nepal.webm",
+   "title": "Names of various mountains in Nepal.webm",
+   "q": "Nepal mountains",
+   "seg": 0
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "FILE FOOTAGE: Afsheen Nomai, 2012, CC BY 3.0",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Names_of_various_mountains_in_Nepal.webm",
+   "title": "Names of various mountains in Nepal.webm",
+   "q": "Nepal mountains",
+   "seg": 1
+  },
+  {
+   "file": "clip-3.mp4",
+   "credit": "FILE FOOTAGE: Afsheen Nomai, 2012, CC BY 3.0",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Names_of_various_mountains_in_Nepal.webm",
+   "title": "Names of various mountains in Nepal.webm",
+   "q": "Nepal mountains",
+   "seg": 2
+  }
+ ],
+ "ipa": {
+  "Doh-lah-kuh": "doʊlˈɑːkə"
+ },
+ "ms_voice": "en-US-Serena:DragonHDLatestNeural",
+ "ms_fallback": "en-US-SerenaMultilingualNeural",
+ "ms_rate": "+0%",
+ "ms_pitch": "+0Hz",
+ "ms_volume": "+0%",
+ "ms_punch": "soft"
+}
