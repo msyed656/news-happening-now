@@ -1,0 +1,828 @@
+{
+ "fps": 30,
+ "total": 47.452,
+ "width": 1080,
+ "height": 1920,
+ "style": "editorial",
+ "design": "casefile",
+ "tone": "tragedy",
+ "backdrop": "img-0.jpg",
+ "scenes": [
+  {
+   "id": "00-headline",
+   "start": 0,
+   "voStart": 0.55,
+   "dur": 7.196,
+   "text": "The Hill reports explosions at a Serbian explosives factory killed at least 14 people.",
+   "src": "The Hill",
+   "file": "stories/2026-12-27/0908-short/vo/scene-0.wav",
+   "sentences": [
+    {
+     "text": "The Hill reports explosions at a Serbian explosives factory killed at least 14 people.",
+     "start": 0.55,
+     "end": 6.976
+    }
+   ],
+   "words": [
+    {
+     "w": "The",
+     "k": "the",
+     "start": 0.55,
+     "end": 0.849
+    },
+    {
+     "w": "Hill",
+     "k": "hill",
+     "start": 0.849,
+     "end": 1.222
+    },
+    {
+     "w": "reports",
+     "k": "reports",
+     "start": 1.222,
+     "end": 1.82
+    },
+    {
+     "w": "explosions",
+     "k": "explosions",
+     "start": 1.82,
+     "end": 2.642
+    },
+    {
+     "w": "at",
+     "k": "at",
+     "start": 2.642,
+     "end": 2.866
+    },
+    {
+     "w": "a",
+     "k": "a",
+     "start": 2.866,
+     "end": 3.016
+    },
+    {
+     "w": "Serbian",
+     "k": "serbian",
+     "start": 3.016,
+     "end": 3.614
+    },
+    {
+     "w": "explosives",
+     "k": "explosives",
+     "start": 3.614,
+     "end": 4.435
+    },
+    {
+     "w": "factory",
+     "k": "factory",
+     "start": 4.435,
+     "end": 5.033
+    },
+    {
+     "w": "killed",
+     "k": "killed",
+     "start": 5.033,
+     "end": 5.556
+    },
+    {
+     "w": "at",
+     "k": "at",
+     "start": 5.556,
+     "end": 5.78
+    },
+    {
+     "w": "least",
+     "k": "least",
+     "start": 5.78,
+     "end": 6.229
+    },
+    {
+     "w": "14",
+     "k": "14",
+     "start": 6.229,
+     "end": 6.453
+    },
+    {
+     "w": "people.",
+     "k": "people",
+     "start": 6.453,
+     "end": 6.976
+    }
+   ],
+   "vis": {
+    "type": "headline",
+    "kicker": "FACTORY BLAST",
+    "big": "At Least 14 Killed | In Serbian Explosions",
+    "sub": "The Hill reports",
+    "subAt": "Hill",
+    "photo": "img-0.jpg",
+    "see": "Prva Iskra",
+    "credit": "File photo: Bjoertvedt, CC BY 4.0"
+   }
+  },
+  {
+   "id": "01-headline",
+   "start": 7.196,
+   "voStart": 7.296,
+   "dur": 13.734,
+   "text": "Intelligence & Sabotage Assessments stated that U.S. and allied intelligence assessed that Russia's military intelligence branch (GRU) was behind the blasts as an act of sabotage.",
+   "src": "The Hill, The Philadelphia Inquirer",
+   "file": "stories/2026-12-27/0908-short/vo/scene-1.wav",
+   "sentences": [
+    {
+     "text": "Intelligence & Sabotage Assessments stated that U.S. and allied intelligence assessed that Russia's military intelligence branch (GRU) was behind the blasts as an act of sabotage.",
+     "start": 7.296,
+     "end": 20.71
+    }
+   ],
+   "words": [
+    {
+     "w": "Intelligence",
+     "k": "intelligence",
+     "start": 7.296,
+     "end": 8.27
+    },
+    {
+     "w": "&",
+     "k": "",
+     "start": 8.27,
+     "end": 8.42
+    },
+    {
+     "w": "Sabotage",
+     "k": "sabotage",
+     "start": 8.42,
+     "end": 9.095
+    },
+    {
+     "w": "Assessments",
+     "k": "assessments",
+     "start": 9.095,
+     "end": 9.994
+    },
+    {
+     "w": "stated",
+     "k": "stated",
+     "start": 9.994,
+     "end": 10.518
+    },
+    {
+     "w": "that",
+     "k": "that",
+     "start": 10.518,
+     "end": 10.893
+    },
+    {
+     "w": "U.S.",
+     "k": "us",
+     "start": 10.893,
+     "end": 11.268
+    },
+    {
+     "w": "and",
+     "k": "and",
+     "start": 11.268,
+     "end": 11.567
+    },
+    {
+     "w": "allied",
+     "k": "allied",
+     "start": 11.567,
+     "end": 12.092
+    },
+    {
+     "w": "intelligence",
+     "k": "intelligence",
+     "start": 12.092,
+     "end": 13.066
+    },
+    {
+     "w": "assessed",
+     "k": "assessed",
+     "start": 13.066,
+     "end": 13.741
+    },
+    {
+     "w": "that",
+     "k": "that",
+     "start": 13.741,
+     "end": 14.115
+    },
+    {
+     "w": "Russia's",
+     "k": "russias",
+     "start": 14.115,
+     "end": 14.79
+    },
+    {
+     "w": "military",
+     "k": "military",
+     "start": 14.79,
+     "end": 15.464
+    },
+    {
+     "w": "intelligence",
+     "k": "intelligence",
+     "start": 15.464,
+     "end": 16.439
+    },
+    {
+     "w": "branch",
+     "k": "branch",
+     "start": 16.439,
+     "end": 16.963
+    },
+    {
+     "w": "(GRU)",
+     "k": "gru",
+     "start": 16.963,
+     "end": 17.413
+    },
+    {
+     "w": "was",
+     "k": "was",
+     "start": 17.413,
+     "end": 17.712
+    },
+    {
+     "w": "behind",
+     "k": "behind",
+     "start": 17.712,
+     "end": 18.237
+    },
+    {
+     "w": "the",
+     "k": "the",
+     "start": 18.237,
+     "end": 18.537
+    },
+    {
+     "w": "blasts",
+     "k": "blasts",
+     "start": 18.537,
+     "end": 19.061
+    },
+    {
+     "w": "as",
+     "k": "as",
+     "start": 19.061,
+     "end": 19.286
+    },
+    {
+     "w": "an",
+     "k": "an",
+     "start": 19.286,
+     "end": 19.511
+    },
+    {
+     "w": "act",
+     "k": "act",
+     "start": 19.511,
+     "end": 19.811
+    },
+    {
+     "w": "of",
+     "k": "of",
+     "start": 19.811,
+     "end": 20.036
+    },
+    {
+     "w": "sabotage.",
+     "k": "sabotage",
+     "start": 20.036,
+     "end": 20.71
+    }
+   ],
+   "vis": {
+    "type": "headline",
+    "kicker": "SABOTAGE ASSESSMENT",
+    "big": "Intelligence Points | To Russia",
+    "sub": "Officials say",
+    "subAt": "intelligence",
+    "photo": "img-2.jpg",
+    "see": "Russian military intelligence",
+    "credit": "File photo: Petar Milošević, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "02-headline",
+   "start": 20.93,
+   "voStart": 21.03,
+   "dur": 5.67,
+   "text": "Russia denied any role, calling suggestions of its involvement a Western information attack.",
+   "src": "The Philadelphia Inquirer",
+   "file": "stories/2026-12-27/0908-short/vo/scene-2.wav",
+   "sentences": [
+    {
+     "text": "Russia denied any role, calling suggestions of its involvement a Western information attack.",
+     "start": 21.03,
+     "end": 26.38
+    }
+   ],
+   "words": [
+    {
+     "w": "Russia",
+     "k": "russia",
+     "start": 21.03,
+     "end": 21.437
+    },
+    {
+     "w": "denied",
+     "k": "denied",
+     "start": 21.437,
+     "end": 21.844
+    },
+    {
+     "w": "any",
+     "k": "any",
+     "start": 21.844,
+     "end": 22.077
+    },
+    {
+     "w": "role,",
+     "k": "role",
+     "start": 22.077,
+     "end": 22.426
+    },
+    {
+     "w": "calling",
+     "k": "calling",
+     "start": 22.426,
+     "end": 22.891
+    },
+    {
+     "w": "suggestions",
+     "k": "suggestions",
+     "start": 22.891,
+     "end": 23.589
+    },
+    {
+     "w": "of",
+     "k": "of",
+     "start": 23.589,
+     "end": 23.763
+    },
+    {
+     "w": "its",
+     "k": "its",
+     "start": 23.763,
+     "end": 23.996
+    },
+    {
+     "w": "involvement",
+     "k": "involvement",
+     "start": 23.996,
+     "end": 24.694
+    },
+    {
+     "w": "a",
+     "k": "a",
+     "start": 24.694,
+     "end": 24.81
+    },
+    {
+     "w": "Western",
+     "k": "western",
+     "start": 24.81,
+     "end": 25.275
+    },
+    {
+     "w": "information",
+     "k": "information",
+     "start": 25.275,
+     "end": 25.973
+    },
+    {
+     "w": "attack.",
+     "k": "attack",
+     "start": 25.973,
+     "end": 26.38
+    }
+   ],
+   "vis": {
+    "type": "headline",
+    "kicker": "MOSCOW RESPONDS",
+    "big": "Russia Denies Role | In Blasts",
+    "sub": "Officials say",
+    "subAt": "denied",
+    "photo": "img-1.jpg",
+    "see": "Moscow Kremlin",
+    "credit": "File photo: Alexxx1979, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "03-quote",
+   "start": 26.6,
+   "voStart": 26.7,
+   "dur": 5.729,
+   "text": "President Trump questioned whether Russia was responsible, stating nobody knows if it was an accident.",
+   "src": "The Hill",
+   "file": "stories/2026-12-27/0908-short/vo/scene-3.wav",
+   "sentences": [
+    {
+     "text": "President Trump questioned whether Russia was responsible, stating nobody knows if it was an accident.",
+     "start": 26.7,
+     "end": 32.109
+    }
+   ],
+   "words": [
+    {
+     "w": "President",
+     "k": "president",
+     "start": 26.7,
+     "end": 27.23
+    },
+    {
+     "w": "Trump",
+     "k": "trump",
+     "start": 27.23,
+     "end": 27.548
+    },
+    {
+     "w": "questioned",
+     "k": "questioned",
+     "start": 27.548,
+     "end": 28.132
+    },
+    {
+     "w": "whether",
+     "k": "whether",
+     "start": 28.132,
+     "end": 28.556
+    },
+    {
+     "w": "Russia",
+     "k": "russia",
+     "start": 28.556,
+     "end": 28.927
+    },
+    {
+     "w": "was",
+     "k": "was",
+     "start": 28.927,
+     "end": 29.139
+    },
+    {
+     "w": "responsible,",
+     "k": "responsible",
+     "start": 29.139,
+     "end": 29.829
+    },
+    {
+     "w": "stating",
+     "k": "stating",
+     "start": 29.829,
+     "end": 30.253
+    },
+    {
+     "w": "nobody",
+     "k": "nobody",
+     "start": 30.253,
+     "end": 30.624
+    },
+    {
+     "w": "knows",
+     "k": "knows",
+     "start": 30.624,
+     "end": 30.942
+    },
+    {
+     "w": "if",
+     "k": "if",
+     "start": 30.942,
+     "end": 31.101
+    },
+    {
+     "w": "it",
+     "k": "it",
+     "start": 31.101,
+     "end": 31.261
+    },
+    {
+     "w": "was",
+     "k": "was",
+     "start": 31.261,
+     "end": 31.473
+    },
+    {
+     "w": "an",
+     "k": "an",
+     "start": 31.473,
+     "end": 31.632
+    },
+    {
+     "w": "accident.",
+     "k": "accident",
+     "start": 31.632,
+     "end": 32.109
+    }
+   ],
+   "vis": {
+    "type": "quote",
+    "quote": "Was it a blast that maybe was an accident? Nobody knows.",
+    "who": "Donald Trump, U.S. President",
+    "at": "accident"
+   }
+  },
+  {
+   "id": "04-headline",
+   "start": 32.329,
+   "voStart": 32.429,
+   "dur": 7.441,
+   "text": "European investigators and Russian Economic Development Minister Maxim Reshetnikov arrived on a Monday.",
+   "src": "The Hill",
+   "file": "stories/2026-12-27/0908-short/vo/scene-4.wav",
+   "sentences": [
+    {
+     "text": "European investigators and Russian Economic Development Minister Maxim Reshetnikov arrived on a Monday.",
+     "start": 32.429,
+     "end": 39.55
+    }
+   ],
+   "words": [
+    {
+     "w": "European",
+     "k": "european",
+     "start": 32.429,
+     "end": 33.051
+    },
+    {
+     "w": "investigators",
+     "k": "investigators",
+     "start": 33.051,
+     "end": 34.019
+    },
+    {
+     "w": "and",
+     "k": "and",
+     "start": 34.019,
+     "end": 34.296
+    },
+    {
+     "w": "Russian",
+     "k": "russian",
+     "start": 34.296,
+     "end": 34.849
+    },
+    {
+     "w": "Economic",
+     "k": "economic",
+     "start": 34.849,
+     "end": 35.471
+    },
+    {
+     "w": "Development",
+     "k": "development",
+     "start": 35.471,
+     "end": 36.301
+    },
+    {
+     "w": "Minister",
+     "k": "minister",
+     "start": 36.301,
+     "end": 36.923
+    },
+    {
+     "w": "Maxim",
+     "k": "maxim",
+     "start": 36.923,
+     "end": 37.338
+    },
+    {
+     "w": "Reshetnikov",
+     "k": "reshetnikov",
+     "start": 37.338,
+     "end": 38.167
+    },
+    {
+     "w": "arrived",
+     "k": "arrived",
+     "start": 38.167,
+     "end": 38.72
+    },
+    {
+     "w": "on",
+     "k": "on",
+     "start": 38.72,
+     "end": 38.928
+    },
+    {
+     "w": "a",
+     "k": "a",
+     "start": 38.928,
+     "end": 39.066
+    },
+    {
+     "w": "Monday.",
+     "k": "monday",
+     "start": 39.066,
+     "end": 39.55
+    }
+   ],
+   "vis": {
+    "type": "headline",
+    "kicker": "INVESTIGATION",
+    "big": "Investigators Arrive | In Serbia",
+    "sub": "Reports say",
+    "subAt": "investigators",
+    "photo": "img-3.jpg",
+    "see": "Belgrade",
+    "credit": "File photo: Gage Skidmore, CC BY-SA 2.5"
+   }
+  },
+  {
+   "id": "05-outro",
+   "start": 39.77,
+   "voStart": 39.87,
+   "dur": 7.682,
+   "text": "What should Europe do now that sabotage is suspected? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "file": "stories/2026-12-27/0908-short/vo/scene-5.wav",
+   "sentences": [
+    {
+     "text": "What should Europe do now that sabotage is suspected? Tell us in the comments. Follow for news every hour.",
+     "start": 39.87,
+     "end": 46.352
+    }
+   ],
+   "words": [
+    {
+     "w": "What",
+     "k": "what",
+     "start": 39.87,
+     "end": 40.176
+    },
+    {
+     "w": "should",
+     "k": "should",
+     "start": 40.176,
+     "end": 40.604
+    },
+    {
+     "w": "Europe",
+     "k": "europe",
+     "start": 40.604,
+     "end": 41.032
+    },
+    {
+     "w": "do",
+     "k": "do",
+     "start": 41.032,
+     "end": 41.215
+    },
+    {
+     "w": "now",
+     "k": "now",
+     "start": 41.215,
+     "end": 41.46
+    },
+    {
+     "w": "that",
+     "k": "that",
+     "start": 41.46,
+     "end": 41.766
+    },
+    {
+     "w": "sabotage",
+     "k": "sabotage",
+     "start": 41.766,
+     "end": 42.316
+    },
+    {
+     "w": "is",
+     "k": "is",
+     "start": 42.316,
+     "end": 42.499
+    },
+    {
+     "w": "suspected?",
+     "k": "suspected",
+     "start": 42.499,
+     "end": 43.172
+    },
+    {
+     "w": "Tell",
+     "k": "tell",
+     "start": 43.172,
+     "end": 43.478
+    },
+    {
+     "w": "us",
+     "k": "us",
+     "start": 43.478,
+     "end": 43.661
+    },
+    {
+     "w": "in",
+     "k": "in",
+     "start": 43.661,
+     "end": 43.845
+    },
+    {
+     "w": "the",
+     "k": "the",
+     "start": 43.845,
+     "end": 44.089
+    },
+    {
+     "w": "comments.",
+     "k": "comments",
+     "start": 44.089,
+     "end": 44.701
+    },
+    {
+     "w": "Follow",
+     "k": "follow",
+     "start": 44.701,
+     "end": 45.129
+    },
+    {
+     "w": "for",
+     "k": "for",
+     "start": 45.129,
+     "end": 45.374
+    },
+    {
+     "w": "news",
+     "k": "news",
+     "start": 45.374,
+     "end": 45.679
+    },
+    {
+     "w": "every",
+     "k": "every",
+     "start": 45.679,
+     "end": 46.046
+    },
+    {
+     "w": "hour.",
+     "k": "hour",
+     "start": 46.046,
+     "end": 46.352
+    }
+   ],
+   "vis": {
+    "type": "outro",
+    "q": "What should Europe do now?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "cues": {
+  "boom": {
+   "t": 0,
+   "sfx": "boom"
+  },
+  "01-headline.in": {
+   "t": 7.196,
+   "sfx": "whoosh"
+  },
+  "01-headline.big": {
+   "t": 7.246,
+   "sfx": "thud"
+  },
+  "02-headline.in": {
+   "t": 20.93,
+   "sfx": "whoosh"
+  },
+  "02-headline.big": {
+   "t": 20.98,
+   "sfx": "thud"
+  },
+  "03-quote.in": {
+   "t": 26.6,
+   "sfx": "whoosh"
+  },
+  "03-quote.q": {
+   "t": 31.632,
+   "sfx": "stamp"
+  },
+  "04-headline.in": {
+   "t": 32.329,
+   "sfx": "whoosh"
+  },
+  "04-headline.big": {
+   "t": 32.379,
+   "sfx": "thud"
+  },
+  "05-outro.in": {
+   "t": 39.77,
+   "sfx": "whoosh"
+  },
+  "05-outro.q": {
+   "t": 39.87,
+   "sfx": "stamp"
+  },
+  "05-outro.cta": {
+   "t": 39.87,
+   "sfx": "pop"
+  }
+ },
+ "sources": [
+  "The Hill: https://thehill.com/homenews/administration/6302356-trump-serbia-explosions-russia-involvement/",
+  "The Philadelphia Inquirer: https://www.inquirer.com/news/nation-world/russia-serbia-armenia-moldova-pressure-align-ukraine-europe-nato-20261225.html"
+ ],
+ "date": "Dec 27, 2026",
+ "region": "Serbia",
+ "tension": "03-quote"
+}

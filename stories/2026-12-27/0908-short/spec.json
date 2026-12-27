@@ -1,0 +1,249 @@
+{
+ "id": "0908-short",
+ "flavor": "news",
+ "format": "short",
+ "style": "editorial",
+ "tone": "tragedy",
+ "comp": "explainer",
+ "design": "casefile",
+ "voice": "ms:en-US-BrianNeural",
+ "date": "Dec 27, 2026",
+ "region": "Serbia",
+ "title": "Explosions Kill At Least 14 At Serbian Factory As Intelligence Points To Russia #shorts",
+ "story": "Will Serbia’s New Government Take On Russia?",
+ "sources": [
+  "The Hill: https://thehill.com/homenews/administration/6302356-trump-serbia-explosions-russia-involvement/",
+  "The Philadelphia Inquirer: https://www.inquirer.com/news/nation-world/russia-serbia-armenia-moldova-pressure-align-ukraine-europe-nato-20261225.html"
+ ],
+ "image_queries": [
+  "Belgrade Serbia",
+  "Donald Trump"
+ ],
+ "footage_queries": [
+  "Belgrade Serbia",
+  "Serbia flag",
+  "Donald Trump",
+  "Russian flag",
+  "factory explosion",
+  "emergency services",
+  "Serbian government",
+  "investigation",
+  "European Union flags",
+  "military intelligence"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "The Hill reports explosions at a Serbian explosives factory killed at least 14 people.",
+   "src": "The Hill",
+   "vis": {
+    "type": "headline",
+    "kicker": "FACTORY BLAST",
+    "big": "At Least 14 Killed | In Serbian Explosions",
+    "sub": "The Hill reports",
+    "subAt": "Hill",
+    "photo": "img-0.jpg",
+    "see": "Prva Iskra",
+    "credit": "File photo: Bjoertvedt, CC BY 4.0"
+   }
+  },
+  {
+   "id": "01-headline",
+   "text": "Intelligence & Sabotage Assessments stated that U.S. and allied intelligence assessed that Russia's military intelligence branch (GRU) was behind the blasts as an act of sabotage.",
+   "src": "The Hill, The Philadelphia Inquirer",
+   "vis": {
+    "type": "headline",
+    "kicker": "SABOTAGE ASSESSMENT",
+    "big": "Intelligence Points | To Russia",
+    "sub": "Officials say",
+    "subAt": "intelligence",
+    "photo": "img-2.jpg",
+    "see": "Russian military intelligence",
+    "credit": "File photo: Petar Milošević, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "02-headline",
+   "text": "Russia denied any role, calling suggestions of its involvement a Western information attack.",
+   "src": "The Philadelphia Inquirer",
+   "vis": {
+    "type": "headline",
+    "kicker": "MOSCOW RESPONDS",
+    "big": "Russia Denies Role | In Blasts",
+    "sub": "Officials say",
+    "subAt": "denied",
+    "photo": "img-1.jpg",
+    "see": "Moscow Kremlin",
+    "credit": "File photo: Alexxx1979, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "03-quote",
+   "text": "President Trump questioned whether Russia was responsible, stating nobody knows if it was an accident.",
+   "src": "The Hill",
+   "vis": {
+    "type": "quote",
+    "quote": "Was it a blast that maybe was an accident? Nobody knows.",
+    "who": "Donald Trump, U.S. President",
+    "at": "accident"
+   }
+  },
+  {
+   "id": "04-headline",
+   "text": "European investigators and Russian Economic Development Minister Maxim Reshetnikov arrived on a Monday.",
+   "src": "The Hill",
+   "vis": {
+    "type": "headline",
+    "kicker": "INVESTIGATION",
+    "big": "Investigators Arrive | In Serbia",
+    "sub": "Reports say",
+    "subAt": "investigators",
+    "photo": "img-3.jpg",
+    "see": "Belgrade",
+    "credit": "File photo: Gage Skidmore, CC BY-SA 2.5"
+   },
+   "say": "European investigators and Russian Economic Development Minister Maxim resh-etnikoff arrived on a Monday."
+  },
+  {
+   "id": "05-outro",
+   "text": "What should Europe do now that sabotage is suspected? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "What should Europe do now?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Bjoertvedt, CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Explosives_factory_Prva_Iskra_in_Bari%C4%8D_2015.jpg",
+   "title": "Explosives factory Prva Iskra in Barič 2015.jpg",
+   "q": "Prva Iskra"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: Alexxx1979, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Moscow._Kremlin_P5162617_2600.jpg",
+   "title": "Moscow. Kremlin P5162617 2600.jpg",
+   "q": "Moscow Kremlin"
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: Petar Milošević, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:%D0%9F%D0%BE%D0%B1%D0%B5%D0%B4%D0%BD%D0%B8%D0%BA,_%D0%91%D0%B5%D0%BE%D0%B3%D1%80%D0%B0%D0%B4_(The_Victor,_Belgrade,_Serbia).jpg",
+   "title": "Победник, Београд (The Victor, Belgrade, Serbia).jpg",
+   "q": "Belgrade Serbia"
+  },
+  {
+   "file": "img-3.jpg",
+   "credit": "File photo: Gage Skidmore, CC BY-SA 2.5",
+   "page": "https://commons.wikimedia.org/wiki/File:Donald_Trump_(53299882370)_cropped.png",
+   "title": "Donald Trump (53299882370) cropped.png",
+   "q": "Donald Trump"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: FBI, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Unabomber_Cabin_-_Federal_Bureau_of_Investigation_(1).webm",
+   "title": "Unabomber Cabin - Federal Bureau of Investigation (1).webm",
+   "q": "investigation",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: FBI, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Unabomber_Cabin_-_Federal_Bureau_of_Investigation_(1).webm",
+   "title": "Unabomber Cabin - Federal Bureau of Investigation (1).webm",
+   "q": "investigation",
+   "seg": 1
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "FILE FOOTAGE: FBI, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Unabomber_Cabin_-_Federal_Bureau_of_Investigation_(1).webm",
+   "title": "Unabomber Cabin - Federal Bureau of Investigation (1).webm",
+   "q": "investigation",
+   "seg": 2
+  },
+  {
+   "file": "clip-3.mp4",
+   "credit": "FILE FOOTAGE: U.S. Army 207-MI-BDE by Sgt. Joaquin Vasquez Duran, Take, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:207th_Military_Intelligence_Brigade_-_Theatre,_participates_in_their_Best_Squad_Competition_(955445).webm",
+   "title": "207th Military Intelligence Brigade - Theatre, participates in their Best Squad Competition (955445).webm",
+   "q": "military intelligence",
+   "seg": 0
+  },
+  {
+   "file": "clip-4.mp4",
+   "credit": "FILE FOOTAGE: U.S. Army 207-MI-BDE by Sgt. Joaquin Vasquez Duran, Take, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:207th_Military_Intelligence_Brigade_-_Theatre,_participates_in_their_Best_Squad_Competition_(955445).webm",
+   "title": "207th Military Intelligence Brigade - Theatre, participates in their Best Squad Competition (955445).webm",
+   "q": "military intelligence",
+   "seg": 1
+  },
+  {
+   "file": "clip-5.mp4",
+   "credit": "FILE FOOTAGE: U.S. Army 207-MI-BDE by Sgt. Joaquin Vasquez Duran, Take, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:207th_Military_Intelligence_Brigade_-_Theatre,_participates_in_their_Best_Squad_Competition_(955445).webm",
+   "title": "207th Military Intelligence Brigade - Theatre, participates in their Best Squad Competition (955445).webm",
+   "q": "military intelligence",
+   "seg": 2
+  },
+  {
+   "file": "clip-6.mp4",
+   "credit": "FILE FOOTAGE: NBC News, 2025, CC BY 3.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Trump_announces_Stargate,_a_$500B_AI_infrastructure_investment_backed_by_Oracle,_OpenAI_and_Softbank.webm",
+   "title": "Trump announces Stargate, a $500B AI infrastructure investment backed by Oracle, OpenAI and Softbank.webm",
+   "q": "Donald Trump",
+   "seg": 0
+  },
+  {
+   "file": "clip-7.mp4",
+   "credit": "FILE FOOTAGE: NBC News, 2025, CC BY 3.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Trump_announces_Stargate,_a_$500B_AI_infrastructure_investment_backed_by_Oracle,_OpenAI_and_Softbank.webm",
+   "title": "Trump announces Stargate, a $500B AI infrastructure investment backed by Oracle, OpenAI and Softbank.webm",
+   "q": "Donald Trump",
+   "seg": 1
+  },
+  {
+   "file": "clip-8.mp4",
+   "credit": "FILE FOOTAGE: NBC News, 2025, CC BY 3.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Trump_announces_Stargate,_a_$500B_AI_infrastructure_investment_backed_by_Oracle,_OpenAI_and_Softbank.webm",
+   "title": "Trump announces Stargate, a $500B AI infrastructure investment backed by Oracle, OpenAI and Softbank.webm",
+   "q": "Donald Trump",
+   "seg": 2
+  }
+ ],
+ "ipa": {
+  "resh-etnikoff": "ɹɛʃˈɛtnɪkɔːf"
+ },
+ "ms_voice": "en-US-Brian:DragonHDLatestNeural",
+ "ms_fallback": "en-US-BrianNeural",
+ "ms_rate": "+0%",
+ "ms_pitch": "+0Hz",
+ "ms_volume": "+0%",
+ "ms_punch": "soft"
+}
