@@ -1,0 +1,207 @@
+{
+ "id": "1008-short",
+ "flavor": "care",
+ "format": "short",
+ "style": "journalism",
+ "tone": "serious",
+ "comp": "explainer",
+ "design": "casefile",
+ "voice": "ms:en-US-SerenaMultilingualNeural",
+ "date": "Dec 27, 2026",
+ "region": "Washington, D.C.",
+ "title": "At Least 80 Subpoenas Issued In Ilhan Omar Investigation #shorts",
+ "story": "At Least 80 Subpoenas Issued in Sweeping Ilhan Omar Immigration Investigation",
+ "sources": [
+  "MEAWW News: https://news.meaww.com/at-least-80-subpoenas-issued-in-investigation-into-ilhan-omars-immigration-history",
+  "uPolitics: https://upolitics.com/news/justice-department-issues-80-subpoenas-in-criminal-probe-of-rep-ilhan-omars-immigration-marital-history/"
+ ],
+ "image_queries": [
+  "Ilhan Omar",
+  "Minnesota State Capitol"
+ ],
+ "footage_queries": [
+  "US Capitol building Washington DC",
+  "Department of Justice Washington DC",
+  "Minnesota Capitol building",
+  "federal courthouse Minnesota",
+  "Washington DC street view",
+  "protest sign crowd Washington",
+  "US flag government building",
+  "newspapers pile macro",
+  "law enforcement badge",
+  "federal investigators office"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "Federal prosecutors have issued at least 80 subpoenas in a sweeping criminal investigation into Representative Ilhan Omar.",
+   "src": "MEAWW News",
+   "vis": {
+    "type": "headline",
+    "kicker": "80 SUBPOENAS",
+    "big": "FEDERAL PROSECUTORS | TARGET ILHAN OMAR",
+    "sub": "Investigation intensifies",
+    "subAt": "Omar",
+    "photo": "img-2.jpg",
+    "see": "Ilhan Omar",
+    "credit": "File photo: Kristie Boyd; U.S. House Office of Photoraphy, Public domain"
+   }
+  },
+  {
+   "id": "01-photo",
+   "text": "Federal agents previously searched her Washington, D.C. home and seized her phone on October 12.",
+   "src": "uPolitics",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-1.mp4",
+    "caption": "Home searched in October",
+    "at": "October",
+    "see": "Washington DC skyline",
+    "credit": "FILE FOOTAGE: C-SPAN, 2019, Public domain"
+   }
+  },
+  {
+   "id": "02-list",
+   "text": "Investigators are examining her immigration history, marital history, and whether she entered into a sham marriage in 2009.",
+   "src": "MEAWW News",
+   "vis": {
+    "type": "list",
+    "title": "Probe Focuses On",
+    "items": [
+     {
+      "label": "Immigration history",
+      "at": "immigration"
+     },
+     {
+      "label": "Marital history",
+      "at": "marital"
+     },
+     {
+      "label": "2009 marriage",
+      "at": "2009"
+     }
+    ],
+    "bg": "clip-0.mp4",
+    "credit": "FILE FOOTAGE: C-SPAN, 2019, Public domain"
+   }
+  },
+  {
+   "id": "03-quote",
+   "text": "Representative Ilhan Omar called the investigation political persecution and weaponization of the Department of Justice.",
+   "src": "MEAWW News",
+   "vis": {
+    "type": "headline",
+    "big": "Ilhan Omar, US Representative",
+    "sub": "",
+    "photo": "clip-0.mp4",
+    "see": "Ilhan Omar",
+    "credit": "FILE FOOTAGE: C-SPAN, 2019, Public domain"
+   }
+  },
+  {
+   "id": "04-headline",
+   "text": "Department of Homeland Security Secretary Markwayne Mullin confirmed the criminal probe involves multiple people.",
+   "src": "uPolitics",
+   "vis": {
+    "type": "headline",
+    "kicker": "DHS CONFIRMS",
+    "big": "MULTIPLE PEOPLE | UNDER INVESTIGATION",
+    "sub": "Probe confirmed by DHS",
+    "subAt": "Mullin",
+    "photo": "clip-2.mp4",
+    "see": "Markwayne Mullin",
+    "credit": "FILE FOOTAGE: C-SPAN, 2019, Public domain"
+   }
+  },
+  {
+   "id": "05-outro",
+   "text": "What should investigators prioritize when reviewing complex immigration and marital history cases? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "What should investigators prioritize in complex cases?",
+    "cta": "Follow for news every hour",
+    "bg": "clip-1.mp4",
+    "credit": "FILE FOOTAGE: C-SPAN, 2019, Public domain"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Another Believer, CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Capitol_Skyline_Hotel,_Washington,_D.C._(2013).jpg",
+   "title": "Capitol Skyline Hotel, Washington, D.C. (2013).jpg",
+   "q": "Washington DC skyline"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: United States Congress, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Markwayne_Mullin,_official_portrait,_113th_Congress.jpg",
+   "title": "Markwayne Mullin, official portrait, 113th Congress.jpg",
+   "q": "Markwayne Mullin"
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: Kristie Boyd; U.S. House Office of Photoraphy, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Ilhan_Omar,_official_portrait,_116th_Congress.jpg",
+   "title": "Ilhan Omar, official portrait, 116th Congress.jpg",
+   "q": "Ilhan Omar"
+  },
+  {
+   "file": "img-3.jpg",
+   "credit": "File photo: xiquinhosilva, CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Minnesota_State_Capitol_-_54147528679.jpg",
+   "title": "Minnesota State Capitol - 54147528679.jpg",
+   "q": "Minnesota State Capitol"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: C-SPAN, 2019, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Exchange_between_Rep._Ilhan_Omar_and_Elliott_Abrams.webm",
+   "title": "Exchange between Rep. Ilhan Omar and Elliott Abrams.webm",
+   "q": "Ilhan Omar",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: C-SPAN, 2019, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Exchange_between_Rep._Ilhan_Omar_and_Elliott_Abrams.webm",
+   "title": "Exchange between Rep. Ilhan Omar and Elliott Abrams.webm",
+   "q": "Ilhan Omar",
+   "seg": 1
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "FILE FOOTAGE: C-SPAN, 2019, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Exchange_between_Rep._Ilhan_Omar_and_Elliott_Abrams.webm",
+   "title": "Exchange between Rep. Ilhan Omar and Elliott Abrams.webm",
+   "q": "Ilhan Omar",
+   "seg": 2
+  },
+  {
+   "file": "clip-3.mp4",
+   "credit": "FILE FOOTAGE: [1], 2013, CC BY 2.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:VIDEO-_Rally_for_the_same_sex_marriage_in_the_Minnesota_capitol.webm",
+   "title": "VIDEO- Rally for the same sex marriage in the Minnesota capitol.webm",
+   "q": "Minnesota State Capitol",
+   "seg": 0
+  }
+ ],
+ "ms_voice": "en-US-Serena:DragonHDLatestNeural",
+ "ms_fallback": "en-US-SerenaMultilingualNeural",
+ "ms_rate": "+0%",
+ "ms_pitch": "+0Hz",
+ "ms_volume": "+0%",
+ "ms_punch": "soft"
+}
