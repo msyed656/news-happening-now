@@ -1,0 +1,166 @@
+{
+ "id": "0439-short",
+ "flavor": "news",
+ "format": "short",
+ "style": "editorial",
+ "tone": "tragedy",
+ "comp": "studio",
+ "voice": "ms:en-US-BrianNeural",
+ "date": "Dec 27, 2026",
+ "region": "Gaza",
+ "title": "Israeli Fire Kills 10 People In Gaza As Ceasefire Tension Grows #shorts",
+ "story": "Israeli fire kills at least 10 people in Gaza, and other Mideast news",
+ "sources": [
+  "The Shillong Times: https://theshillongtimes.com/2026/12/27/israeli-fire-kills-four-in-gaza/",
+  "France 24: https://www.france24.com/en/middle-east/20261226-israeli-forces-kill-11-including-child-in-gaza-civil-defence"
+ ],
+ "image_queries": [
+  "Gaza Strip rubble",
+  "Gaza City street"
+ ],
+ "footage_queries": [
+  "Gaza Strip destruction",
+  "Gaza medical aid",
+  "Beit Lahiya damage",
+  "Khan Younis damage",
+  "Jabalia refugee camp",
+  "Gaza City street",
+  "Gaza rubble",
+  "Gaza emergency workers",
+  "Gaza tents",
+  "Gaza smoke"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "France 24 reports at least 11 people were killed by Israeli strikes in Gaza.",
+   "src": "France 24",
+   "vis": {
+    "type": "headline",
+    "kicker": "GAZA STRIKES",
+    "big": "11 Killed In Gaza | Strike By Israel",
+    "sub": "France 24 reports",
+    "subAt": "France",
+    "photo": "img-0.jpg",
+    "see": "Gaza Strip destruction",
+    "credit": "File photo: Ashraf Amra, CC BY-SA 3.0 igo"
+   }
+  },
+  {
+   "id": "01-headline",
+   "text": "The Shillong Times says at least four Palestinians died from gunfire on Saturday.",
+   "src": "The Shillong Times",
+   "vis": {
+    "type": "headline",
+    "kicker": "SATURDAY ATTACK",
+    "big": "Four Killed By | Gunfire In Gaza",
+    "sub": "The Shillong Times",
+    "subAt": "Shillong",
+    "photo": "clip-0.mp4",
+    "see": "Gaza City street",
+    "credit": "FILE FOOTAGE: Tasnim News, 2026, CC BY 4.0"
+   }
+  },
+  {
+   "id": "02-quote",
+   "text": "The Israeli military says, \"Immediately following the identification, the troops eliminated both terrorists,\" according to France 24.",
+   "src": "France 24",
+   "vis": {
+    "type": "quote",
+    "quote": "Immediately following the identification, the troops eliminated both terrorists",
+    "who": "Israeli military",
+    "at": "eliminated",
+    "bg": "clip-1.mp4",
+    "credit": "FILE FOOTAGE: Tasnim News, 2026, CC BY 4.0"
+   }
+  },
+  {
+   "id": "03-quote",
+   "text": "Youssef Salah, resident, says, \"We were in our homes and tents when suddenly shooting and shelling broke out,\" according to France 24.",
+   "src": "France 24",
+   "vis": {
+    "type": "quote",
+    "quote": "We were in our homes and tents when suddenly shooting and shelling broke out",
+    "who": "Youssef Salah, resident",
+    "at": "shooting",
+    "bg": "clip-2.mp4",
+    "credit": "FILE FOOTAGE: Tasnim News, 2026, CC BY 4.0"
+   }
+  },
+  {
+   "id": "04-number",
+   "text": "France 24 reports over 74,000 Palestinians died throughout the entire war.",
+   "src": "France 24",
+   "vis": {
+    "type": "number",
+    "title": "Total War Casualties",
+    "items": [
+     {
+      "value": "74,000",
+      "label": "Palestinians killed",
+      "at": "74,000"
+     }
+    ],
+    "bg": "clip-0.mp4",
+    "credit": "FILE FOOTAGE: Tasnim News, 2026, CC BY 4.0"
+   }
+  },
+  {
+   "id": "05-outro",
+   "text": "How can officials protect civilians while targeting threats? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How can officials protect civilians while targeting threats?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Ashraf Amra, CC BY-SA 3.0 igo",
+   "page": "https://commons.wikimedia.org/wiki/File:The_destruction_caused_by_the_Israeli_airstrike_of_Hassan_el-Banna_Mosque_and_the_surrounding_area,_Gaza_Strip..jpg",
+   "title": "The destruction caused by the Israeli airstrike of Hassan el-Banna Mosque and the surrounding area, Gaza Strip..jpg",
+   "q": "Gaza Strip destruction"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: Tasnim News, 2026, CC BY 4.0",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:%D8%A7%D9%84%D9%85%D8%B9%D8%A7%D9%86%D8%A7%D8%A9_%D9%85%D8%B3%D8%AA%D9%85%D8%B1%D8%A9.._%D8%BA%D8%B2%D8%A9_%D8%AA%D9%81%D8%AA%D9%82%D8%AF_%D9%84%D9%84%D8%A3%D9%85%D8%A7%D9%86_%D9%88%D9%85%D9%82%D9%88%D9%85%D8%A7%D8%AA_%D8%A7%D9%84%D8%AD%D9%8A%D8%A7%D8%A9_-_Jabalia_Refugee_Camp_-_Yousef_al-Firi_disappeared.webm",
+   "title": "المعاناة مستمرة.. غزة تفتقد للأمان ومقومات الحياة - Jabalia Refugee Camp - Yousef al-Firi disappeared.webm",
+   "q": "Jabalia refugee camp",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: Tasnim News, 2026, CC BY 4.0",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:%D8%A7%D9%84%D9%85%D8%B9%D8%A7%D9%86%D8%A7%D8%A9_%D9%85%D8%B3%D8%AA%D9%85%D8%B1%D8%A9.._%D8%BA%D8%B2%D8%A9_%D8%AA%D9%81%D8%AA%D9%82%D8%AF_%D9%84%D9%84%D8%A3%D9%85%D8%A7%D9%86_%D9%88%D9%85%D9%82%D9%88%D9%85%D8%A7%D8%AA_%D8%A7%D9%84%D8%AD%D9%8A%D8%A7%D8%A9_-_Jabalia_Refugee_Camp_-_Yousef_al-Firi_disappeared.webm",
+   "title": "المعاناة مستمرة.. غزة تفتقد للأمان ومقومات الحياة - Jabalia Refugee Camp - Yousef al-Firi disappeared.webm",
+   "q": "Jabalia refugee camp",
+   "seg": 1
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "FILE FOOTAGE: Tasnim News, 2026, CC BY 4.0",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:%D8%A7%D9%84%D9%85%D8%B9%D8%A7%D9%86%D8%A7%D8%A9_%D9%85%D8%B3%D8%AA%D9%85%D8%B1%D8%A9.._%D8%BA%D8%B2%D8%A9_%D8%AA%D9%81%D8%AA%D9%82%D8%AF_%D9%84%D9%84%D8%A3%D9%85%D8%A7%D9%86_%D9%88%D9%85%D9%82%D9%88%D9%85%D8%A7%D8%AA_%D8%A7%D9%84%D8%AD%D9%8A%D8%A7%D8%A9_-_Jabalia_Refugee_Camp_-_Yousef_al-Firi_disappeared.webm",
+   "title": "المعاناة مستمرة.. غزة تفتقد للأمان ومقومات الحياة - Jabalia Refugee Camp - Yousef al-Firi disappeared.webm",
+   "q": "Jabalia refugee camp",
+   "seg": 2
+  }
+ ],
+ "ms_voice": "en-US-Brian:DragonHDLatestNeural",
+ "ms_fallback": "en-US-BrianNeural",
+ "ms_rate": "+0%",
+ "ms_pitch": "+0Hz",
+ "ms_volume": "+0%",
+ "ms_punch": "soft"
+}
