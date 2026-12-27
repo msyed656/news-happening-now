@@ -1,0 +1,176 @@
+{
+ "id": "0508-short",
+ "flavor": "mystery",
+ "format": "short",
+ "style": "collage",
+ "tone": "light",
+ "comp": "explainer",
+ "design": "casefile",
+ "voice": "ms:en-US-SerenaMultilingualNeural",
+ "date": "Dec 27, 2026",
+ "region": "Boston",
+ "title": "Fenway Bowl Ends in Bizarre Brawl With Jumping Slap #shorts",
+ "story": "Fenway Bowl: James Madison-Pitt ends with 3 ejections after bizarre brawl that included freshman's jumping slap",
+ "sources": [
+  "Yahoo Sports: https://sports.yahoo.com/college-football/articles/fenway-bowl-takeaways-james-madison-011836847.html",
+  "Pittsburgh Post-Gazette: https://www.post-gazette.com/sports/colleges/pitt/pitt-football-fenway-bowl-james-madison-score-43XCERB2HNC65JWOJRYBJBP2EI/",
+  "Sports Illustrated: https://www.si.com/betting/james-madison-vs-pitt-prediction-odds-and-key-players-for-college-football-fenway-bowl-2026",
+  "Covers.com: https://www.covers.com/ncaaf/james-madison-vs-pitt-prediction-picks-odds-best-bets-today-dec-26-2026",
+  "Boston.com: https://www.boston.com/sports/college-sports/2026/12/26/wasabi-fenway-bowl-james-madison-pittsburgh/"
+ ],
+ "image_queries": [
+  "Fenway Park",
+  "James Madison Dukes football"
+ ],
+ "footage_queries": [
+  "Fenway Park Boston",
+  "Fenway Park stadium",
+  "Boston Massachusetts",
+  "college football game",
+  "football stadium lights",
+  "American football field",
+  "Boston skyline",
+  "Fenway Park aerial",
+  "football players on field",
+  "sports stadium interior"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "A freshman delivered a jumping slap during a bizarre brawl as time expired.",
+   "src": "Pittsburgh Post-Gazette",
+   "vis": {
+    "type": "headline",
+    "kicker": "FENWAY BOWL",
+    "big": "Jumping Slap | Ends Game",
+    "sub": "bizarre brawl",
+    "subAt": "brawl",
+    "photo": "img-0.jpg",
+    "see": "Fenway Park",
+    "credit": "File photo: Bernard Gagnon, CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "01-number",
+   "text": "James Madison defeated Pitt 31 to 17 at Fenway Park in Boston.",
+   "src": "Yahoo Sports",
+   "vis": {
+    "type": "photo",
+    "photo": "img-3.jpg",
+    "caption": "Final Score",
+    "credit": "File photo: Waz8, CC0"
+   }
+  },
+  {
+   "id": "02-photo",
+   "text": "The Pittsburgh Post-Gazette says linebacker Josh Pittman jumped and punched a James Madison player.",
+   "src": "Pittsburgh Post-Gazette",
+   "vis": {
+    "type": "photo",
+    "photo": "img-1.jpg",
+    "caption": "Josh Pittman jumped and punched",
+    "see": "Fenway Park",
+    "at": "Pittman",
+    "credit": "File photo: EgorovaSvetlana, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "03-number",
+   "text": "The incident resulted in three ejections including Josh Pittman and Josh Guerrier.",
+   "src": "Pittsburgh Post-Gazette",
+   "vis": {
+    "type": "number",
+    "title": "Ejections",
+    "items": [
+     {
+      "value": "3",
+      "label": "players ejected",
+      "at": "three"
+     }
+    ]
+   }
+  },
+  {
+   "id": "04-photo",
+   "text": "Quarterback JC Evans led James Madison with three passing touchdowns and one rushing score.",
+   "src": "Yahoo Sports",
+   "vis": {
+    "type": "photo",
+    "photo": "img-2.jpg",
+    "caption": "JC Evans stats",
+    "see": "James Madison University",
+    "at": "Evans",
+    "credit": "File photo: Alma mater, CC BY-SA 3.0"
+   }
+  },
+  {
+   "text": "Yahoo Sports notes that James Madison outrushed Pitt 159 yards to 71 yards during the matchup on Saturday, December 26, 2026.",
+   "src": "Yahoo Sports",
+   "vis": {
+    "type": "photo",
+    "photo": "img-4.jpg",
+    "caption": "Rushing Yardage",
+    "see": "Rushing Yards",
+    "credit": "File photo: U.S. Air Force photo/Rayna Grace, Public domain"
+   },
+   "id": "05-photo"
+  },
+  {
+   "id": "06-outro",
+   "text": "How should sports leagues handle end of game brawls? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How should sports leagues handle end of game brawls?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Bernard Gagnon, CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Fenway_Park01.jpg",
+   "title": "Fenway Park01.jpg",
+   "q": "Fenway Park"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: EgorovaSvetlana, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Fenway_Park_John_Hancock.jpg",
+   "title": "Fenway Park John Hancock.jpg",
+   "q": "Fenway Park"
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: Alma mater, CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:James_Madison_University_2.jpeg",
+   "title": "James Madison University 2.jpeg",
+   "q": "James Madison University"
+  },
+  {
+   "file": "img-3.jpg",
+   "credit": "File photo: Waz8, CC0",
+   "page": "https://commons.wikimedia.org/wiki/File:Fenway_Park_-_Monster_Dog.jpg",
+   "title": "Fenway Park - Monster Dog.jpg",
+   "q": "Fenway Park"
+  },
+  {
+   "file": "img-4.jpg",
+   "credit": "File photo: U.S. Air Force photo/Rayna Grace, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:James_Madison_Dukes_football_uniforms,_2023_season.jpg",
+   "title": "James Madison Dukes football uniforms, 2023 season.jpg",
+   "q": "James Madison Dukes football"
+  }
+ ],
+ "clips": [],
+ "ipa": {
+  "Guerrier": "ɡɛɹiˈeɪ"
+ },
+ "ms_voice": "en-US-Serena:DragonHDLatestNeural",
+ "ms_fallback": "en-US-SerenaMultilingualNeural",
+ "ms_rate": "+0%",
+ "ms_pitch": "+0Hz",
+ "ms_volume": "+0%",
+ "ms_punch": "soft"
+}
