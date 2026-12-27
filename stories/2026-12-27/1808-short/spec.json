@@ -1,0 +1,288 @@
+{
+ "id": "1808-short",
+ "flavor": "news",
+ "format": "short",
+ "style": "journalism",
+ "tone": "serious",
+ "comp": "explainer",
+ "design": "storm",
+ "voice": "ms:en-US-BrianNeural",
+ "date": "Dec 27, 2026",
+ "region": "United States",
+ "title": "Super El Niño Nor'easter Threatens 60M With Floods And Snow #shorts",
+ "story": "Super El Niño-fueled nor'easter threatens 60M+ with rain, snow as bomb cyclone potential looms",
+ "sources": [
+  "AOL: https://www.aol.com/articles/super-el-ni-o-fueled-161155000.html",
+  "Yahoo: https://www.yahoo.com/news/videos/super-el-ni-o-fueled-153804797.html",
+  "UNILAD: https://www.unilad.com/news/us-news/super-el-nino-weather-warning-america-613281-20261227"
+ ],
+ "image_queries": [
+  "Nor'easter winter storm",
+  "National Weather Service US"
+ ],
+ "footage_queries": [
+  "US winter storm",
+  "heavy rain flooding",
+  "snowstorm United States",
+  "New York snow",
+  "Boston weather",
+  "Washington DC rain",
+  "coastal storm waves",
+  "highway snow traffic",
+  "tree damage wind",
+  "emergency response truck"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "A Super El Niño nor'easter threatens over 60 million people with flash floods and snow.",
+   "src": "AOL, Yahoo, UNILAD",
+   "vis": {
+    "type": "headline",
+    "kicker": "SEVERE WEATHER",
+    "big": "60M Threatened | By Massive Storm",
+    "sub": "Super El Niño fuels major nor'easter",
+    "subAt": "storm",
+    "photo": "img-1.jpg",
+    "see": "Nor'easter winter storm",
+    "credit": "File photo: NASA, Public domain",
+    "photo2": "img-2.jpg",
+    "credit2": "File photo: Pierre cb, CC BY 3.0"
+   },
+   "say": "A Super El Niño nor-easter threatens over 60 million people with flash floods and snow."
+  },
+  {
+   "id": "01-photo",
+   "text": "The storm brings heavy rain and strong wind gusts starting Sunday, while snow falls across the interior.",
+   "src": "AOL",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-0.mp4",
+    "caption": "Heavy rain and snow expected",
+    "at": "snow",
+    "see": "heavy rain flooding",
+    "credit": "FILE FOOTAGE: 403rd Wing, 2025, Public domain (US government, DVIDS)",
+    "photo2": "clip-8.mp4",
+    "credit2": "FILE FOOTAGE: U.S. Coast Guard Northeast, 2012, Public domain (US government, DVIDS)"
+   }
+  },
+  {
+   "id": "02-headline",
+   "text": "Yahoo notes the storm could become a bomb cyclone.",
+   "src": "Yahoo",
+   "vis": {
+    "type": "headline",
+    "kicker": "STORM INTENSITY",
+    "big": "Bomb Cyclone | Potential Looms",
+    "sub": "System could rapidly strengthen",
+    "subAt": "strengthen",
+    "photo": "clip-1.mp4",
+    "see": "coastal storm waves",
+    "credit": "FILE FOOTAGE: Sanchez-Vidal A, Canals M, Calafat A, Lastras G, Pedrosa-Pàm, 2012, CC BY 2.5"
+   }
+  },
+  {
+   "id": "03-number",
+   "text": "Flood watches cover more than 500 miles from Washington, D.C., to Boston.",
+   "src": "AOL",
+   "vis": {
+    "type": "number",
+    "title": "Flood Watch Range",
+    "items": [
+     {
+      "value": "500",
+      "label": "miles covered",
+      "at": "500"
+     }
+    ],
+    "bg": "clip-4.mp4",
+    "credit": "FILE FOOTAGE: 403rd Wing, 2025, Public domain (US government, DVIDS)"
+   }
+  },
+  {
+   "id": "04-photo",
+   "text": "The storm is expected to fade away by Tuesday morning as low pressure moves onshore.",
+   "src": "AOL",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-2.mp4",
+    "caption": "Clearing out by Tuesday",
+    "at": "Tuesday",
+    "see": "US winter storm",
+    "credit": "FILE FOOTAGE: GOES imagery: CSU/CIRA &amp; NOAA, Take, Public domain",
+    "photo2": "clip-9.mp4",
+    "credit2": "FILE FOOTAGE: Joint Force Headquarters - Maine National Guard, 2026, Public domain (US government, DVIDS)"
+   }
+  },
+  {
+   "text": "AOL reports a Flood Watch covers more than 500 miles from Washington, D.C., to Boston for over 60 million people.",
+   "src": "AOL",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-3.mp4",
+    "caption": "Flood Watches Issued",
+    "see": "Washington to Boston",
+    "credit": "FILE FOOTAGE: GOES imagery: CSU/CIRA &amp; NOAA, Take, Public domain",
+    "photo2": "clip-10.mp4",
+    "credit2": "FILE FOOTAGE: 148th Fighter Wing, 2025, Public domain (US government, DVIDS)"
+   },
+   "id": "05-photo"
+  },
+  {
+   "id": "06-outro",
+   "text": "How can cities better prepare for severe winter storms? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How can cities better prepare for severe winter storms?",
+    "cta": "Follow for news every hour",
+    "bg": "clip-0.mp4",
+    "credit": "FILE FOOTAGE: 403rd Wing, 2025, Public domain (US government, DVIDS)"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Daderot, CC0",
+   "page": "https://commons.wikimedia.org/wiki/File:George_Washington_statue_in_the_Boston_Public_Garden_-_DSC08196.JPG",
+   "title": "George Washington statue in the Boston Public Garden - DSC08196.JPG",
+   "q": "Washington to Boston"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: NASA, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Winter_Storm_Saturn_(2013)_as_a_nor%27easter,_on_March_6.jpg",
+   "title": "Winter Storm Saturn (2013) as a nor'easter, on March 6.jpg",
+   "q": "Nor'easter winter storm"
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: Pierre cb, CC BY 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:US_National_Weather_Service_office_and_radar_in_Negaunee_Township_Michigan.jpg",
+   "title": "US National Weather Service office and radar in Negaunee Township Michigan.jpg",
+   "q": "National Weather Service US"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: 403rd Wing, 2025, Public domain (US government, DVIDS)",
+   "old": true,
+   "rel": true,
+   "page": "https://www.dvidshub.net/video/994171/hurricane-hunters-fly-atmospheric-river-mission-february-2025",
+   "title": "Hurricane Hunters fly atmospheric river mission February 2025",
+   "q": "heavy rain flooding",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: Sanchez-Vidal A, Canals M, Calafat A, Lastras G, Pedrosa-Pàm, 2012, CC BY 2.5",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Impacts-on-the-Deep-Sea-Ecosystem-by-a-Severe-Coastal-Storm-pone.0030395.s003.ogv",
+   "title": "Impacts-on-the-Deep-Sea-Ecosystem-by-a-Severe-Coastal-Storm-pone.0030395.s003.ogv",
+   "q": "coastal storm waves",
+   "seg": 0
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "FILE FOOTAGE: GOES imagery: CSU/CIRA &amp; NOAA, Take, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Strong_Winter_Storm_for_Southcentral_Alaska_(CIRA_2024-01-29_-_labels).webm",
+   "title": "Strong Winter Storm for Southcentral Alaska (CIRA 2024-01-29 - labels).webm",
+   "q": "US winter storm",
+   "seg": 0
+  },
+  {
+   "file": "clip-3.mp4",
+   "credit": "FILE FOOTAGE: GOES imagery: CSU/CIRA &amp; NOAA, Take, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Strong_Winter_Storm_for_Southcentral_Alaska_(CIRA_2024-01-29_-_portrait).webm",
+   "title": "Strong Winter Storm for Southcentral Alaska (CIRA 2024-01-29 - portrait).webm",
+   "q": "US winter storm",
+   "seg": 0
+  },
+  {
+   "file": "clip-4.mp4",
+   "credit": "FILE FOOTAGE: 403rd Wing, 2025, Public domain (US government, DVIDS)",
+   "old": true,
+   "rel": true,
+   "page": "https://www.dvidshub.net/video/994174/hurricane-hunters-atmospheric-river-mission-february-2025",
+   "title": "Hurricane Hunters atmospheric river mission February 2025",
+   "q": "heavy rain flooding",
+   "seg": 0
+  },
+  {
+   "file": "clip-5.mp4",
+   "credit": "FILE FOOTAGE: Voice of America, 2018, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:New_York_Battles_Snow_(Bomb_Cyclone_2018).webm",
+   "title": "New York Battles Snow (Bomb Cyclone 2018).webm",
+   "q": "New York snow",
+   "seg": 0
+  },
+  {
+   "file": "clip-6.mp4",
+   "credit": "FILE FOOTAGE: Voice of America, 2018, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:New_York_Battles_Snow_(Bomb_Cyclone_2018).webm",
+   "title": "New York Battles Snow (Bomb Cyclone 2018).webm",
+   "q": "New York snow",
+   "seg": 1
+  },
+  {
+   "file": "clip-7.mp4",
+   "credit": "FILE FOOTAGE: Voice of America, 2018, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:New_York_Battles_Snow_(Bomb_Cyclone_2018).webm",
+   "title": "New York Battles Snow (Bomb Cyclone 2018).webm",
+   "q": "New York snow",
+   "seg": 2
+  },
+  {
+   "file": "clip-8.mp4",
+   "credit": "FILE FOOTAGE: U.S. Coast Guard Northeast, 2012, Public domain (US government, DVIDS)",
+   "old": true,
+   "rel": true,
+   "page": "https://www.dvidshub.net/video/159431/coast-guard-air-station-cape-cod-hurricane-sandy",
+   "title": "Coast Guard Air Station Cape Cod Hurricane Sandy",
+   "q": "Boston weather",
+   "seg": 0
+  },
+  {
+   "file": "clip-9.mp4",
+   "credit": "FILE FOOTAGE: Joint Force Headquarters - Maine National Guard, 2026, Public domain (US government, DVIDS)",
+   "old": true,
+   "rel": true,
+   "page": "https://www.dvidshub.net/video/997501/maine-national-guard-mobilizes-support-rhode-island-blizzard-response-efforts",
+   "title": "Maine National Guard mobilizes to support Rhode Island blizzard response efforts",
+   "q": "emergency response truck",
+   "seg": 0
+  },
+  {
+   "file": "clip-10.mp4",
+   "credit": "FILE FOOTAGE: 148th Fighter Wing, 2025, Public domain (US government, DVIDS)",
+   "old": true,
+   "rel": true,
+   "page": "https://www.dvidshub.net/video/951991/air-national-guard-arctic-training-cold-weather-operations-course",
+   "title": "Air National Guard Arctic Training - Cold Weather Operations Course",
+   "q": "National Weather Service US",
+   "seg": 0
+  }
+ ],
+ "ipa": {
+  "nor-easter": "nɔɹˈiːstɚ"
+ },
+ "ms_voice": "en-US-Brian:DragonHDLatestNeural",
+ "ms_fallback": "en-US-BrianNeural",
+ "ms_rate": "+0%",
+ "ms_pitch": "+0Hz",
+ "ms_volume": "+0%",
+ "ms_punch": "soft"
+}
