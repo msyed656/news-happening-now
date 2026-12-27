@@ -1,12 +1,6 @@
 {
  "checks": [
   {
-   "at": "2026-12-21T16:16:55.795Z",
-   "ok": true,
-   "problems": [],
-   "actions": []
-  },
-  {
    "at": "2026-12-21T16:36:05.951Z",
    "ok": true,
    "problems": [],
@@ -9247,7 +9241,36 @@
     }
    ],
    "actions": []
+  },
+  {
+   "at": "2026-12-27T06:45:13.393Z",
+   "ok": false,
+   "problems": [
+    {
+     "what": "4-hourly long-form is late",
+     "detail": "last one uploaded 6.8 h ago: https://youtube.com/shorts/g64-UtsWJeE"
+    },
+    {
+     "what": "Run 52066935705 failed",
+     "detail": "No story passed the fact check this hour (fewer than 2 independent outlets). Nothing was published, on purpose.",
+     "fix": "retry",
+     "log": "make\tMake the video\t2026-12-27T06:38:44.2874330Z if (!story) throw new Error('no candidate had 2+ independent sources; nothing made');\nmake\tMake the video\t2026-12-27T06:38:44.2875793Z Error: no candidate had 2+ independent sources; nothing made\nmake\tMake the video\t2026-12-27T06:38:44.2981322Z ##[error]Process completed with exit code 1."
+    },
+    {
+     "what": "Run 52062223891 failed",
+     "detail": "Render crashed (browser/memory).",
+     "fix": "retry",
+     "log": "make\tMake the video\t2026-12-27T06:44:15.1903629Z if (!out) throw new Error('script failed the format gate');\nmake\tMake the video\t2026-12-27T06:44:15.1904378Z Error: script failed the format gate\nmake\tMake the video\t2026-12-27T06:44:15.2004654Z ##[error]Process completed with exit code 1."
+    },
+    {
+     "what": "Run 52054107586 failed",
+     "detail": "Azure voice failed: check AZURE_SPEECH_KEY / region, or the free monthly limit.",
+     "fix": "human",
+     "log": "make\tUNKNOWN STEP\t2026-12-27T05:23:18.0669868Z (node:4389) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.\nmake\tUNKNOWN STEP\t2026-12-27T05:24:38.3673410Z if (!out) throw new Error('script failed the format gate');\nmake\tUNKNOWN STEP\t2026-12-27T05:24:38.3675129Z Error: script failed the format gate\nmake\tUNKNOWN STEP\t2026-12-27T05:24:38.3754699Z ##[error]Process completed with exit code 1.\nmake\tUNKNOWN STEP\t2026-12-27T05:24:39.2007327Z ^[[36;1mgit commit -qm \"story: $(cat .last-story 2>/dev/null || echo failed run)\"^[[0m\nmake\tUNKNOWN STEP\t2026-12-27T05:24:39.2008214Z ^[[36;1m# several runs can finish together: retry, and on a clash keep this run's records (never fails the run)^[[0m"
+    }
+   ],
+   "actions": []
   }
  ],
- "status": "4-hourly long-form is late; Run 52066935705 failed; Run 52054107586 failed"
+ "status": "4-hourly long-form is late; Run 52066935705 failed; Run 52062223891 failed; Run 52054107586 failed"
 }
