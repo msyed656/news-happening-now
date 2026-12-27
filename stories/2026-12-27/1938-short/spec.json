@@ -1,0 +1,193 @@
+{
+ "id": "1938-short",
+ "flavor": "news",
+ "format": "short",
+ "style": "journalism",
+ "tone": "conflict",
+ "comp": "studio",
+ "voice": "ms:en-US-BrianNeural",
+ "date": "Dec 27, 2026",
+ "region": "Israel",
+ "title": "Eisenkot Promises Firm Action After Violent Tel Aviv Protests #shorts",
+ "story": "Eisenkot promises ‘firm action’ after more violent protests by Netanyahu supporters",
+ "sources": [
+  "The Guardian: https://www.theguardian.com/world/2026/dec/27/protest-eisenkot-government-israel-violent",
+  "PBS News: https://www.pbs.org/newshour/world/eisenkot-vows-a-firm-hand-after-violent-anti-government-protests-and-other-middle-east-news",
+  "France 24: https://www.france24.com/en/pro-netanyahu-supporters-clash-with-police-set-fires",
+  "The Independent: https://www.independent.co.uk/news/world/middle-east/israel-anti-arab-protests-eisenkot-netanyahu-tel-aviv-b3108754.html"
+ ],
+ "image_queries": [
+  "Tel Aviv skyline",
+  "Gadi Eisenkot"
+ ],
+ "footage_queries": [
+  "Tel Aviv highway",
+  "Tel Aviv protest",
+  "Israel police",
+  "Benjamin Netanyahu",
+  "Gadi Eisenkot",
+  "Yair Golan",
+  "Tel Aviv streets",
+  "Israel police horse",
+  "Tel Aviv traffic",
+  "Israel government"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "Supporters of Benjamin Netanyahu clashed with police in Tel Aviv during violent anti-government protests.",
+   "src": "France 24",
+   "vis": {
+    "type": "headline",
+    "kicker": "TEL AVIV CLASHES",
+    "big": "Protesters Fight | With Police",
+    "sub": "Supporters of Benjamin Netanyahu clash in Tel Aviv",
+    "subAt": "Netanyahu",
+    "photo": "img-2.jpg",
+    "see": "Tel Aviv",
+    "credit": "File photo: Ynhockey, CC BY-SA 4.0"
+   },
+   "say": "Supporters of Benjamin Net-uhn-yah-hoo clashed with police in Tel A-veev during violent Antigovernment protests."
+  },
+  {
+   "id": "01-photo",
+   "text": "Demonstrators threw metal barricades at officers on horseback, lit bonfires, and blocked a major highway.",
+   "src": "The Guardian",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-0.mp4",
+    "see": "Tel Aviv highway",
+    "caption": "Highway blocked by protesters",
+    "at": "highway",
+    "credit": "FILE FOOTAGE: Deror_avi, CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "02-number",
+   "text": "Police say more than 100 people were arrested and 31 officers were wounded in the overnight violence.",
+   "src": "The Guardian",
+   "vis": {
+    "type": "number",
+    "title": "Casualties and Arrests",
+    "items": [
+     {
+      "value": "100",
+      "label": "people arrested",
+      "at": "arrested"
+     },
+     {
+      "value": "31",
+      "label": "officers wounded",
+      "at": "wounded"
+     }
+    ],
+    "bg": "clip-0.mp4",
+    "credit": "FILE FOOTAGE: Deror_avi, CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "03-quote",
+   "text": "Prime Minister Gadi Eisenkot promised firm action against those who resort to violence and dangerous incitement.",
+   "src": "The Guardian",
+   "vis": {
+    "type": "quote",
+    "quote": "firm action against those who resort to violence",
+    "who": "Gadi Eisenkot, Prime Minister",
+    "at": "Eisenkot"
+   }
+  },
+  {
+   "id": "04-headline",
+   "text": "Benjamin Netanyahu accused the new government of cooperating with terror supporters and seeking a Soviet-style dictatorial regime.",
+   "src": "The Guardian",
+   "vis": {
+    "type": "headline",
+    "kicker": "NETANYAHU ACCUSES",
+    "big": "Dictatorial Regime | Accusation Made",
+    "sub": "Netanyahu speaks out against the government",
+    "subAt": "Netanyahu",
+    "photo": "img-0.jpg",
+    "see": "Benjamin Netanyahu",
+    "credit": "File photo: Rick Gilbert/Hudson Institute, CC BY 2.0"
+   },
+   "say": "Benjamin Net-uhn-yah-hoo accused the new government of cooperating with terror supporters and seeking a Soviet-style dictatorial regime."
+  },
+  {
+   "id": "05-photo",
+   "text": "National Security Minister Yair Golan said a meeting would address the escalation in violent incidents.",
+   "src": "The Guardian",
+   "vis": {
+    "type": "photo",
+    "photo": "img-1.jpg",
+    "see": "Yair Golan",
+    "caption": "Emergency security meetings called",
+    "at": "Golan",
+    "credit": "File photo: IDF Spokesperson's Unit photographer, CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "06-outro",
+   "text": "What should the government do to stop this violence? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How can officials stop political violence?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Rick Gilbert/Hudson Institute, CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Benjamin_Netanyahu_30287429620.jpg",
+   "title": "Benjamin Netanyahu 30287429620.jpg",
+   "q": "Benjamin Netanyahu"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: IDF Spokesperson's Unit photographer, CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Yair_Golan_2008.jpg",
+   "title": "Yair Golan 2008.jpg",
+   "q": "Yair Golan"
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: Ynhockey, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Tel_Aviv_Skyline_03.jpg",
+   "title": "Tel Aviv Skyline 03.jpg",
+   "q": "Tel Aviv skyline"
+  },
+  {
+   "file": "img-3.jpg",
+   "credit": "File photo: JesusGY, CC0",
+   "page": "https://commons.wikimedia.org/wiki/File:Gadi_Eisenkot_IMG_8003.png",
+   "title": "Gadi Eisenkot IMG 8003.png",
+   "q": "Gadi Eisenkot"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: Deror_avi, CC BY-SA 3.0",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Beaches_of_Tel_Aviv_P1140155.ogv",
+   "title": "Beaches of Tel Aviv P1140155.ogv",
+   "q": "Tel Aviv",
+   "seg": 0
+  }
+ ],
+ "ipa": {
+  "Net-uhn-yah-hoo": "ˌnɛtənˈjɑːhuː",
+  "A-veev": "əˈviːv",
+  "Antigovernment": "ˈæntiˌɡʌvɚnmənt",
+  "Yair": "jɑːˈɪəɹ"
+ },
+ "ms_voice": "en-US-Brian:DragonHDLatestNeural",
+ "ms_fallback": "en-US-BrianNeural",
+ "ms_rate": "+0%",
+ "ms_pitch": "+0Hz",
+ "ms_volume": "+0%",
+ "ms_punch": "soft"
+}
