@@ -1,0 +1,231 @@
+{
+ "id": "0016-short",
+ "flavor": "news",
+ "format": "short",
+ "style": "editorial",
+ "tone": "tragedy",
+ "comp": "explainer",
+ "design": "casefile",
+ "voice": "ms:en-US-SerenaMultilingualNeural",
+ "date": "Dec 27, 2026",
+ "region": "St. Petersburg, Florida",
+ "title": "Four Killed in Florida Apartment Stabbing #shorts",
+ "story": "Three children are among 4 killed in a stabbing at an apartment in Florida - ABC News",
+ "sources": [
+  "The Tribune-Democrat: https://www.tribdem.com/news/three-children-among-4-killed-in-stabbing-at-apartment-in-florida/article_97351983-622b-56a0-9c73-28a921649953.html",
+  "TRT World: https://www.trtworld.com/article/9ec493fef37b",
+  "HuffPost: https://www.huffpost.com/entry/florida-mass-stabbing_n_6b3011ace4b08783e2776032",
+  "CNN: https://www.cnn.com/2026/12/26/us/st-petersburg-florida-apartment-stabbing",
+  "The Independent: https://www.independent.co.uk/news/world/americas/four-dead-christmas-stabbing-family-children-b3108678.html"
+ ],
+ "image_queries": [
+  "St. Petersburg Florida apartment building",
+  "police tape crime scene"
+ ],
+ "footage_queries": [
+  "Florida police cars",
+  "St Petersburg police department",
+  "crime scene tape",
+  "ambulance lights flashing",
+  "police officers investigating",
+  "apartment building exterior",
+  "police lights at night",
+  "investigators at scene",
+  "emergency vehicles Florida",
+  "police tape residential"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "Four people were killed in a stabbing at a Florida apartment.",
+   "src": "CNN",
+   "vis": {
+    "type": "headline",
+    "kicker": "FLORIDA ATTACK",
+    "big": "Four Killed | in Apartment",
+    "sub": "St. Petersburg stabbing",
+    "subAt": "Florida",
+    "photo": "img-0.jpg",
+    "see": "St. Petersburg Florida",
+    "credit": "File photo: pasa47, CC BY 2.0"
+   }
+  },
+  {
+   "id": "01-photo",
+   "text": "HuffPost reports a woman and three children died in the attack.",
+   "src": "HuffPost",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-3.mp4",
+    "caption": "Three children among victims",
+    "at": "children",
+    "see": "police tape",
+    "credit": "FILE FOOTAGE: Space Systems Command, 2026, Public domain (US government, DVIDS)"
+   }
+  },
+  {
+   "id": "02-number",
+   "text": "Two other children were wounded and taken to the hospital.",
+   "src": "The Tribune-Democrat",
+   "vis": {
+    "type": "number",
+    "title": "Injured Children",
+    "items": [
+     {
+      "value": "2",
+      "label": "children wounded",
+      "at": "Two"
+     }
+    ],
+    "bg": "clip-3.mp4",
+    "credit": "FILE FOOTAGE: Space Systems Command, 2026, Public domain (US government, DVIDS)"
+   }
+  },
+  {
+   "id": "03-headline",
+   "text": "Officials call the incident one of the most horrific they have handled.",
+   "src": "TRT World",
+   "vis": {
+    "type": "headline",
+    "kicker": "OFFICIAL STATEMENT",
+    "big": "Horrific Scene | Says Police",
+    "sub": "Investigation continues",
+    "subAt": "horrific",
+    "photo": "clip-4.mp4",
+    "see": "police officer",
+    "credit": "FILE FOOTAGE: U.S. Army South, 2024, Public domain (US government, DVIDS)"
+   }
+  },
+  {
+   "text": "CNN reports that responding officers were let into the St Petersburg apartment by a child just after 6 a.m.",
+   "src": "CNN",
+   "vis": {
+    "type": "photo",
+    "photo": "img-3.jpg",
+    "caption": "Police Response",
+    "see": "apartment door",
+    "credit": "File photo: Downtowngal, CC BY-SA 4.0"
+   },
+   "id": "04-photo"
+  },
+  {
+   "text": "The Independent notes that investigators have not yet released the precise relationships between the victims and the suspect.",
+   "src": "The Independent",
+   "vis": {
+    "type": "photo",
+    "photo": "img-4.jpg",
+    "caption": "Active Investigation",
+    "see": "police tape",
+    "credit": "File photo: J03098, CC BY 4.0"
+   },
+   "id": "05-photo"
+  },
+  {
+   "id": "06-outro",
+   "text": "What support systems are needed to prevent holiday tragedies? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "What support systems prevent holiday tragedies?",
+    "cta": "Follow for news every hour",
+    "bg": "clip-4.mp4",
+    "credit": "FILE FOOTAGE: U.S. Army South, 2024, Public domain (US government, DVIDS)"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: pasa47, CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Downtown_St._Petersburg,_Florida_2019.jpg",
+   "title": "Downtown St. Petersburg, Florida 2019.jpg",
+   "q": "St. Petersburg Florida"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: JankoGranko, CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Slovak_Police_Tape_Texture_-_POL%C3%8DCIA_VSTUP_ZAK%C3%81ZAN%C3%9D.png",
+   "title": "Slovak Police Tape Texture - POLÍCIA VSTUP ZAKÁZANÝ.png",
+   "q": "police tape"
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: Daniel Lu (User:dllu), CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:San_Francisco_Police_Department_motorcycle_officers_line_scan_2026_dllu.jpg",
+   "title": "San Francisco Police Department motorcycle officers line scan 2026 dllu.jpg",
+   "q": "police officer"
+  },
+  {
+   "file": "img-3.jpg",
+   "credit": "File photo: Downtowngal, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Apartment_doors.jpg",
+   "title": "Apartment doors.jpg",
+   "q": "apartment door"
+  },
+  {
+   "file": "img-4.jpg",
+   "credit": "File photo: J03098, CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:NSW_Police_tape_in_Sydenham.jpg",
+   "title": "NSW Police tape in Sydenham.jpg",
+   "q": "police tape"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: VSO, 2021, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Florida_Man_Steals_Two_Police_Cars_During_Chase.webm",
+   "title": "Florida Man Steals Two Police Cars During Chase.webm",
+   "q": "Florida police cars",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: VSO, 2021, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Florida_Man_Steals_Two_Police_Cars_During_Chase.webm",
+   "title": "Florida Man Steals Two Police Cars During Chase.webm",
+   "q": "Florida police cars",
+   "seg": 1
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "FILE FOOTAGE: VSO, 2021, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Florida_Man_Steals_Two_Police_Cars_During_Chase.webm",
+   "title": "Florida Man Steals Two Police Cars During Chase.webm",
+   "q": "Florida police cars",
+   "seg": 2
+  },
+  {
+   "file": "clip-3.mp4",
+   "credit": "FILE FOOTAGE: Space Systems Command, 2026, Public domain (US government, DVIDS)",
+   "old": true,
+   "rel": true,
+   "page": "https://www.dvidshub.net/video/996172/b-roll-61st-security-forces-lapd-swat-osi-training-fort-mcarthur",
+   "title": "B-Roll: 61st Security Forces, LAPD SWAT, OSI training at Fort McArthur",
+   "q": "police officers investigating",
+   "seg": 0
+  },
+  {
+   "file": "clip-4.mp4",
+   "credit": "FILE FOOTAGE: U.S. Army South, 2024, Public domain (US government, DVIDS)",
+   "old": true,
+   "rel": true,
+   "page": "https://www.dvidshub.net/video/923153/fbi-evidence-response-team-instructs-crime-scene-evidence-gathering-techniques-colombian-guatemalan-dominican-republic-police-officers",
+   "title": "FBI Evidence Response Team instructs crime scene evidence gathering techniques to Colombian, Guatemalan, Dominican Republic police officers",
+   "q": "investigators at scene",
+   "seg": 0
+  }
+ ],
+ "ms_voice": "en-US-Serena:DragonHDLatestNeural",
+ "ms_fallback": "en-US-SerenaMultilingualNeural",
+ "ms_rate": "+0%",
+ "ms_pitch": "+0Hz",
+ "ms_volume": "+0%",
+ "ms_punch": "soft"
+}
