@@ -1,0 +1,188 @@
+{
+ "id": "1538-short",
+ "flavor": "mystery",
+ "format": "short",
+ "style": "editorial",
+ "tone": "conflict",
+ "comp": "studio",
+ "voice": "ms:en-US-SerenaMultilingualNeural",
+ "date": "Dec 27, 2026",
+ "region": "Cuba",
+ "title": "US Lawmakers Warn Trump Over Cuba Military Threat #shorts",
+ "story": "Why have US lawmakers warned Trump over attacking Cuba?",
+ "sources": [
+  "The Hill: https://thehill.com/homenews/sunday-talk-shows/6302783-sunday-shows-cuba-trump-congress/",
+  "The Rio Times: https://www.riotimesonline.com/us-lawmakers-warn-trump-against-cuba-attack/",
+  "CBS News: https://www.cbsnews.com/news/lawmakers-warn-trump-cuba-military-operation/",
+  "Fakti.bg: https://fakti.bg/en/world/1115008-american-lawmakers-warn-trump-against-war-with-cuba",
+  "National Herald: https://www.nationalheraldindia.com/international/bipartisan-us-lawmakers-warn-donald-trump-against-military-action-on-cuba"
+ ],
+ "image_queries": [
+  "Havana skyline",
+  "US Capitol building Washington DC"
+ ],
+ "footage_queries": [
+  "Guantanamo Bay Naval Base",
+  "US Navy warship at sea",
+  "US Capitol building",
+  "Havana Cuba street",
+  "Marines military training",
+  "White House Washington DC",
+  "Caribbean Sea",
+  "US Congress chamber",
+  "Florida Keys coast",
+  "Cuban flag"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "A U.S. Navy warship was spotted just twelve kilometers off the coast of Cuba.",
+   "src": "Fakti.bg",
+   "vis": {
+    "type": "headline",
+    "kicker": "RARE SIGHTING",
+    "big": "Warship Spotted | Off Cuba Coast",
+    "sub": "Spotted near the island",
+    "subAt": "spotted",
+    "see": "USS Hershel Woody Williams"
+   },
+   "say": "AU.S. Navy warship was spotted just twelve kilometers off the coast of Cuba."
+  },
+  {
+   "id": "01-headline",
+   "text": "The Pentagon is sending hundreds of Marines to Guantanamo Bay for training exercises.",
+   "src": "The Hill",
+   "vis": {
+    "type": "headline",
+    "kicker": "PENTAGON MOVES",
+    "big": "Marines Head | To Guantanamo",
+    "sub": "Hundreds dispatched for exercises",
+    "subAt": "hundreds",
+    "photo": "clip-0.mp4",
+    "see": "Guantanamo Bay Naval Base",
+    "credit": "FILE FOOTAGE: 113th Wing D.C. Air National Guard, 2022, Public domain (US government, DVIDS)"
+   },
+   "say": "The Pentagahn is sending hundreds of Marines to Gwan-tap-noh Bay for training exercises."
+  },
+  {
+   "id": "02-headline",
+   "text": "President Trump stated he will decide on military action over the next couple of weeks.",
+   "src": "The Rio Times",
+   "vis": {
+    "type": "headline",
+    "kicker": "WHITE HOUSE",
+    "big": "Trump To Decide | In Coming Weeks",
+    "sub": "Action remains unconfirmed",
+    "subAt": "decide",
+    "photo": "clip-1.mp4",
+    "see": "Donald Trump",
+    "credit": "FILE FOOTAGE: NBC News, 2025, CC BY 3.0"
+   }
+  },
+  {
+   "id": "03-versus",
+   "text": "Senators argue that Cuba poses zero national security risk and no imminent threat to the U.S.",
+   "src": "The Hill",
+   "vis": {
+    "type": "versus",
+    "left": {
+     "label": "Lawmakers",
+     "value": "Zero imminent threat",
+     "at": "threat"
+    },
+    "right": {
+     "label": "Administration",
+     "value": "Weakened state",
+     "at": "U.S."
+    },
+    "bg": "clip-1.mp4",
+    "credit": "FILE FOOTAGE: NBC News, 2025, CC BY 3.0"
+   }
+  },
+  {
+   "text": "As reported by CBS News, the United States Senate previously voted fifty-one to forty-seven on April twenty-eighth, twenty twenty-six, to dismiss a war powers resolution regarding Cuba.",
+   "src": "CBS News",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-2.mp4",
+    "caption": "Senate War Powers Vote",
+    "see": "U.S. Capitol building",
+    "credit": "FILE FOOTAGE: NBC News, 2025, CC BY 3.0"
+   },
+   "id": "04-photo"
+  },
+  {
+   "id": "05-outro",
+   "text": "What steps should Congress take to prevent unauthorized military action? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How can Congress stop unauthorized military action?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: 113th Wing D.C. Air National Guard, 2022, Public domain (US government, DVIDS)",
+   "old": true,
+   "rel": true,
+   "page": "https://www.dvidshub.net/video/832498/276th-military-police-company-returns-10-month-deployment",
+   "title": "276th Military Police Company returns from 10-month deployment",
+   "q": "Guantanamo Bay Naval Base",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: NBC News, 2025, CC BY 3.0",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Trump_declares_there_to_be_%27only_two_genders,_male_and_female%27.webm",
+   "title": "Trump declares there to be 'only two genders, male and female'.webm",
+   "q": "Donald Trump",
+   "seg": 0
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "FILE FOOTAGE: NBC News, 2025, CC BY 3.0",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Trump_declares_there_to_be_%27only_two_genders,_male_and_female%27.webm",
+   "title": "Trump declares there to be 'only two genders, male and female'.webm",
+   "q": "Donald Trump",
+   "seg": 1
+  },
+  {
+   "file": "clip-3.mp4",
+   "credit": "FILE FOOTAGE: The Trump White House, 2025, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:2025_White_House_Easter_Egg_Roll.webm",
+   "title": "2025 White House Easter Egg Roll.webm",
+   "q": "White House Washington DC",
+   "seg": 0
+  },
+  {
+   "file": "clip-4.mp4",
+   "credit": "FILE FOOTAGE: The Trump White House, 2025, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:2025_White_House_Easter_Egg_Roll.webm",
+   "title": "2025 White House Easter Egg Roll.webm",
+   "q": "White House Washington DC",
+   "seg": 1
+  }
+ ],
+ "ipa": {
+  "Pentagahn": "ˈpɛntəˌɡɑn",
+  "Gwan-tap-noh": "ɡwɑːnˈtæpnoʊ"
+ },
+ "ms_voice": "en-US-Serena:DragonHDLatestNeural",
+ "ms_fallback": "en-US-SerenaMultilingualNeural",
+ "ms_rate": "+0%",
+ "ms_pitch": "+0Hz",
+ "ms_volume": "+0%",
+ "ms_punch": "soft"
+}
