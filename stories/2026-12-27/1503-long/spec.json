@@ -1,0 +1,1104 @@
+{
+ "id": "1503-long",
+ "flavor": "news",
+ "format": "long",
+ "style": "editorial",
+ "tone": "conflict",
+ "comp": "studio",
+ "voice": "am_puck",
+ "date": "Dec 27, 2026",
+ "region": "Washington, D.C.",
+ "title": "US Lawmakers Warn Trump Over Military Threats Against Cuba",
+ "story": "Why have US lawmakers warned Trump over attacking Cuba?",
+ "sources": [
+  "The Rio Times: https://www.riotimesonline.com/us-lawmakers-warn-trump-against-cuba-attack/",
+  "CBS News: https://www.cbsnews.com/news/lawmakers-warn-trump-cuba-military-operation/",
+  "Fakti.bg: https://fakti.bg/en/world/1115008-american-lawmakers-warn-trump-against-war-with-cuba",
+  "National Herald: https://www.nationalheraldindia.com/international/bipartisan-us-lawmakers-warn-donald-trump-against-military-action-on-cuba",
+  "The Guardian: https://www.theguardian.com/us-news/2026/dec/26/cuba-trump-attack-us-lawmakers",
+  "The Independent: https://www.independent.co.uk/news/world/americas/us-politics/vance-trump-wars-post-cuba-b3108712.html",
+  "NOLA.com: https://www.nola.com/ap/politics/lawmakers-against-cuba-attack/article_38973cde-22b6-4ded-a334-e7c0c726efa7.html",
+  "SBS: https://www.sbs.com.au/news/article/us-cuba-tensions-guantanamo-bay-drills-trump-maduro-anniversary/9qema810f"
+ ],
+ "image_queries": [
+  "Donald Trump",
+  "Guantanamo Bay naval base",
+  "USS Hershel Woody Williams",
+  "Miguel Diaz-Canel"
+ ],
+ "footage_queries": [
+  "Guantanamo Bay naval base",
+  "US warship Caribbean",
+  "US Capitol building Washington DC",
+  "Mar-a-Lago resort Florida",
+  "Havana street Cuba"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "US lawmakers warned President Donald Trump against launching a military operation against Cuba without congressional approval, as CBS News reports.",
+   "src": "CBS News",
+   "vis": {
+    "type": "headline",
+    "kicker": "CUBA WARNING",
+    "big": "Lawmakers Warn Trump | Over Cuba Attack",
+    "sub": "No imminent threat cited",
+    "subAt": "threat",
+    "photo": "clip-2.mp4",
+    "see": "Donald Trump",
+    "credit": "Footage: The White House, 2026, Public domain"
+   }
+  },
+  {
+   "id": "01-photo",
+   "text": "Tensions have risen amid an ongoing US economic pressure campaign and increased US military activity in the Caribbean, reports The Rio Times.",
+   "src": "The Rio Times",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-3.mp4",
+    "caption": "Caribbean military activity",
+    "at": "Caribbean",
+    "see": "Caribbean Sea",
+    "credit": "Footage: The White House, 2026, Public domain"
+   }
+  },
+  {
+   "id": "02-photo",
+   "text": "The U.S. Southern Command confirmed maritime and amphibious training exercises near the Guantánamo Bay naval base, according to CBS News.",
+   "src": "CBS News",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-5.mp4",
+    "caption": "Guantanamo Bay exercises",
+    "at": "Guantánamo",
+    "see": "Guantánamo Bay naval base",
+    "credit": "Footage: The White House, 2026, Public domain"
+   }
+  },
+  {
+   "id": "03-photo",
+   "text": "A U.S. warship was sighted off the coast by cruise ship passengers, as The Guardian reports.",
+   "src": "The Guardian",
+   "vis": {
+    "type": "photo",
+    "photo": "img-0.jpg",
+    "caption": "USS Hershel Woody Williams",
+    "see": "USS Hershel Woody Williams",
+    "credit": "File photo: Sgt. Megan Roses, II MEF Information Group, Public domain"
+   },
+   "say": "AU.S. warship was sighted off the coast by cruise ship passengers, as The Guardian reports."
+  },
+  {
+   "id": "04-quote",
+   "text": "President Donald Trump suggested potential military action, noting that Washington needs to establish whether Cuba is producing weapons, reports CBS News.",
+   "src": "CBS News",
+   "vis": {
+    "type": "quote",
+    "quote": "We don’t want them to have weapons. We don’t want them to have military, where there’s any threat.",
+    "who": "Donald Trump",
+    "at": "weapons",
+    "see": "Donald Trump"
+   }
+  },
+  {
+   "id": "05-photo",
+   "text": "Trump stated that we have Cuba in a very weakened state and we have taken over Venezuela, according to The Rio Times.",
+   "src": "The Rio Times",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-0.mp4",
+    "caption": "President Donald Trump",
+    "at": "stated",
+    "see": "Donald Trump",
+    "credit": "FILE FOOTAGE: NBC News, 2025, CC BY 3.0"
+   }
+  },
+  {
+   "id": "06-photo",
+   "text": "Trump also remarked in an interview with NBC News that he will decide whether military action is necessary over the next couple of weeks, reports National Herald.",
+   "src": "National Herald",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-0.mp4",
+    "caption": "NBC News interview",
+    "at": "weeks",
+    "see": "Donald Trump",
+    "credit": "FILE FOOTAGE: NBC News, 2025, CC BY 3.0"
+   }
+  },
+  {
+   "id": "07-number",
+   "text": "Cuba is just 90 miles from the Florida Keys, as The Rio Times notes.",
+   "src": "The Rio Times",
+   "vis": {
+    "type": "number",
+    "title": "Distance to US",
+    "items": [
+     {
+      "value": "90 miles",
+      "label": "Distance to Florida Keys",
+      "at": "miles"
+     }
+    ],
+    "photo": "img-1.jpg",
+    "see": "Florida Keys",
+    "credit": "File photo: EdoDodo, CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "08-number",
+   "text": "The Guantánamo Bay naval base covers an area of 116 square kilometres, according to SBS.",
+   "src": "SBS",
+   "vis": {
+    "type": "number",
+    "title": "Base Area",
+    "items": [
+     {
+      "value": "116 sq km",
+      "label": "Guantánamo Bay area",
+      "at": "square"
+     }
+    ],
+    "photo": "clip-6.mp4",
+    "see": "Guantánamo Bay naval base",
+    "credit": "Footage: The White House, 2026, Public domain"
+   }
+  },
+  {
+   "id": "09-number",
+   "text": "Cuba's gross domestic product is projected to contract by 12 per cent in 2026, reports SBS.",
+   "src": "SBS",
+   "vis": {
+    "type": "number",
+    "title": "Economic Contraction",
+    "items": [
+     {
+      "value": "12 per cent",
+      "label": "Projected GDP contraction",
+      "at": "per"
+     }
+    ],
+    "photo": "img-2.jpg",
+    "see": "Miguel Díaz-Canel",
+    "credit": "File photo: Пресс-служба Президента России, CC BY 4.0"
+   }
+  },
+  {
+   "id": "10-number",
+   "text": "Cuba's annual inflation rate stood at 38 per cent in November, according to SBS.",
+   "src": "SBS",
+   "vis": {
+    "type": "number",
+    "title": "Inflation Rate",
+    "items": [
+     {
+      "value": "38 per cent",
+      "label": "Annual inflation in November",
+      "at": "per"
+     }
+    ],
+    "photo": "img-3.jpg",
+    "see": "Miguel Díaz-Canel",
+    "credit": "File photo: Presidential Press and Information Office, CC BY 4.0"
+   }
+  },
+  {
+   "id": "11-number",
+   "text": "Prediction markets on Polymarket on December 26 put a US strike on Cuba by December 31 at 15.7 per cent, with 9.9 million dollars traded, reports The Rio Times.",
+   "src": "The Rio Times",
+   "vis": {
+    "type": "number",
+    "title": "Polymarket Odds",
+    "items": [
+     {
+      "value": "15.7%",
+      "label": "Strike by Dec 31 odds",
+      "at": "cent"
+     }
+    ],
+    "photo": "clip-1.mp4",
+    "see": "Donald Trump",
+    "credit": "Footage: The White House, 2026, Public domain"
+   }
+  },
+  {
+   "id": "12-number",
+   "text": "The prediction market for a US invasion of Cuba in 2026 stood at 6.8 per cent, with 6.1 million dollars traded, according to The Rio Times.",
+   "src": "The Rio Times",
+   "vis": {
+    "type": "number",
+    "title": "Invasion Odds",
+    "items": [
+     {
+      "value": "6.8%",
+      "label": "Invasion in 2026 odds",
+      "at": "cent"
+     }
+    ],
+    "photo": "clip-4.mp4",
+    "see": "Donald Trump",
+    "credit": "Footage: The White House, 2026, Public domain"
+   }
+  },
+  {
+   "id": "13-photo",
+   "text": "The timeline of recent tensions began on December 15 with a Trump press conference at his Doral resort, reports The Rio Times.",
+   "src": "The Rio Times",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-9.mp4",
+    "caption": "Doral resort press conference",
+    "at": "resort",
+    "see": "Doral",
+    "credit": "Footage: The White House, 2026, Public domain"
+   }
+  },
+  {
+   "id": "14-versus",
+   "text": "On December 19, Secretary of State Marco Rubio called Cuba a failed state, while Cuban President Miguel Díaz-Canel warned of hell on earth, according to The Rio Times.",
+   "src": "The Rio Times",
+   "vis": {
+    "type": "versus",
+    "left": {
+     "label": "Marco Rubio",
+     "value": "Called Cuba a failed state",
+     "at": "state"
+    },
+    "right": {
+     "label": "Miguel Díaz-Canel",
+     "value": "Warned of hell on earth",
+     "at": "earth"
+    },
+    "photo": "img-4.jpg",
+    "see": "Miguel Díaz-Canel",
+    "credit": "File photo: Presidential Press and Information Office, CC BY 4.0"
+   }
+  },
+  {
+   "id": "15-photo",
+   "text": "On December 20, Senator Jack Reed warned of a constitutional violation and guerrilla warfare in an interview, reports The Rio Times.",
+   "src": "The Rio Times",
+   "vis": {
+    "type": "photo",
+    "photo": "img-5.jpg",
+    "caption": "Senator Jack Reed",
+    "at": "interview",
+    "see": "Jack Reed",
+    "credit": "File photo: United States Senate, Public domain"
+   }
+  },
+  {
+   "id": "16-photo",
+   "text": "On December 21, the U.S. Southern Command confirmed military exercises, as CBS News reports.",
+   "src": "CBS News",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-7.mp4",
+    "caption": "US Southern Command exercises",
+    "at": "exercises",
+    "see": "United States Southern Command",
+    "credit": "FILE FOOTAGE: U.S. Naval Forces Southern Command / U.S. 4th Fleet, 2026, Public domain (US government, DVIDS)"
+   }
+  },
+  {
+   "id": "17-photo",
+   "text": "On December 22, Senator Jerry Moran posted a statement on X, while Democratic Congressman Jonathan Jackson held a press conference, according to The Rio Times.",
+   "src": "The Rio Times",
+   "vis": {
+    "type": "photo",
+    "photo": "img-6.jpg",
+    "caption": "Senator Jerry Moran",
+    "at": "statement",
+    "see": "Jerry Moran",
+    "credit": "File photo: United States Senate, Public domain"
+   }
+  },
+  {
+   "id": "18-photo",
+   "text": "On December 24, a cruise ship passenger captured the U.S. warship USS Hershel Woody Williams off the coast of Cuba, reports CBS News.",
+   "src": "CBS News",
+   "vis": {
+    "type": "photo",
+    "photo": "img-7.jpg",
+    "caption": "USS Hershel Woody Williams sighted",
+    "at": "Williams",
+    "see": "USS Hershel Woody Williams",
+    "credit": "File photo: Sgt. Megan Roses, II MEF Information Group, Public domain"
+   }
+  },
+  {
+   "id": "19-list",
+   "text": "On December 25, Senator Bill Cassidy and Representative Jim Himes posted statements on X, according to The Rio Times.",
+   "src": "The Rio Times",
+   "vis": {
+    "type": "list",
+    "title": "Statements Issued",
+    "items": [
+     {
+      "label": "Senator Bill Cassidy posted",
+      "at": "Cassidy"
+     },
+     {
+      "label": "Representative Jim Himes posted",
+      "at": "Himes"
+     }
+    ],
+    "photo": "img-8.jpg",
+    "see": "Bill Cassidy",
+    "credit": "File photo: United States Congress, Public domain"
+   }
+  },
+  {
+   "id": "20-list",
+   "text": "On December 26, Vice President JD Vance posted a cryptic message on X, and UN Ambassador Mike Waltz posted a video statement, reports CBS News.",
+   "src": "CBS News",
+   "vis": {
+    "type": "list",
+    "title": "Dec 26 Statements",
+    "items": [
+     {
+      "label": "JD Vance cryptic post",
+      "at": "Vance"
+     },
+     {
+      "label": "Mike Waltz video statement",
+      "at": "Waltz"
+     }
+    ],
+    "photo": "img-9.jpg",
+    "see": "JD Vance",
+    "credit": "File photo: Elekes Andor, CC BY 4.0"
+   }
+  },
+  {
+   "id": "21-photo",
+   "text": "Also on December 26, statements were issued by Hakeem Jeffries, Abdul El-Sayed, Pramila Jayapal, Ruben Gallego, Troy Carter, and Miguel Díaz-Canel, according to The Rio Times.",
+   "src": "The Rio Times",
+   "vis": {
+    "type": "photo",
+    "photo": "img-10.jpg",
+    "caption": "Hakeem Jeffries statement",
+    "at": "Jeffries",
+    "see": "Hakeem Jeffries",
+    "credit": "File photo: Office of Representative Hakeem Jeffries, Public domain"
+   }
+  },
+  {
+   "id": "22-photo",
+   "text": "Looking further back in 2026, U.S. forces captured Venezuelan President Nicolás Maduro on January 3, reports CBS News.",
+   "src": "CBS News",
+   "vis": {
+    "type": "photo",
+    "photo": "img-11.jpg",
+    "caption": "Capture of Nicolás Maduro",
+    "at": "Maduro",
+    "see": "Nicolás Maduro",
+    "credit": "File photo: Eneas De Troya, CC BY 2.0"
+   }
+  },
+  {
+   "id": "23-number",
+   "text": "On April 28, the Senate voted 51 to 47 to dismiss Senator Tim Kaine's Cuba war powers resolution, as The Rio Times notes.",
+   "src": "The Rio Times",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-10.mp4",
+    "caption": "Senate Vote",
+    "see": "Tim Kaine",
+    "credit": "Footage: The White House, 2026, Public domain"
+   }
+  },
+  {
+   "id": "24-photo",
+   "text": "In May, Senator Bill Cassidy lost his primary to a Trump-backed rival, reports The Rio Times.",
+   "src": "The Rio Times",
+   "vis": {
+    "type": "photo",
+    "photo": "img-12.jpg",
+    "caption": "Senator Bill Cassidy",
+    "at": "primary",
+    "see": "Bill Cassidy",
+    "credit": "File photo: United States Congress, Public domain"
+   }
+  },
+  {
+   "id": "25-list",
+   "text": "On May 27, a House resolution was introduced by Representatives Gregory Meeks and Nydia Velázquez, according to The Rio Times.",
+   "src": "The Rio Times",
+   "vis": {
+    "type": "list",
+    "title": "House Resolution",
+    "items": [
+     {
+      "label": "Introduced by Meeks",
+      "at": "Meeks"
+     },
+     {
+      "label": "Introduced by Velázquez",
+      "at": "Velázquez"
+     }
+    ],
+    "photo": "clip-11.mp4",
+    "see": "Gregory Meeks",
+    "credit": "Footage: The White House, 2026, Public domain"
+   }
+  },
+  {
+   "id": "26-photo",
+   "text": "In the November 3 midterm elections, Democrats won majorities in both the House and the Senate, reports The Rio Times.",
+   "src": "The Rio Times",
+   "vis": {
+    "type": "photo",
+    "photo": "img-13.jpg",
+    "caption": "US midterm elections",
+    "at": "midterm",
+    "see": "United States Congress",
+    "credit": "File photo: Aviation poseidon, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "27-quote",
+   "text": "Senator Jerry Moran stated that there is no indication that Cuba poses an imminent threat to the U.S., according to The Guardian.",
+   "src": "The Guardian",
+   "vis": {
+    "type": "quote",
+    "quote": "There is no indication that Cuba poses an imminent threat to the U.S.",
+    "who": "Jerry Moran, Senator",
+    "at": "threat",
+    "see": "Jerry Moran"
+   }
+  },
+  {
+   "id": "28-quote",
+   "text": "Senator Moran added that until a case has been made, military action should not occur without congressional authorization, reports The Rio Times.",
+   "src": "The Rio Times",
+   "vis": {
+    "type": "quote",
+    "quote": "Until a case has been made that Cuba directly threatens the safety of Americans, military action should not occur.",
+    "who": "Jerry Moran, Senator",
+    "at": "authorization",
+    "see": "Jerry Moran"
+   }
+  },
+  {
+   "id": "29-quote",
+   "text": "Senator Bill Cassidy stated that a preemptive attack should be approved by Congress unless there is an imminent threat, according to CBS News.",
+   "src": "CBS News",
+   "vis": {
+    "type": "quote",
+    "quote": "A preemptive attack on Cuba should be approved by Congress unless there is an imminent threat to the United States.",
+    "who": "Bill Cassidy, Senator",
+    "at": "Congress",
+    "see": "Bill Cassidy"
+   }
+  },
+  {
+   "id": "30-quote",
+   "text": "Cassidy added that there has been zero effort to make the case that Cuba represents a significant national security risk, reports National Herald.",
+   "src": "National Herald",
+   "vis": {
+    "type": "quote",
+    "quote": "There has been zero effort to make the case that Cuba represents a significant national security risk to the US.",
+    "who": "Bill Cassidy, Senator",
+    "at": "risk",
+    "see": "Bill Cassidy"
+   }
+  },
+  {
+   "id": "31-quote",
+   "text": "Representative Jim Himes called Cuba no security threat to the U.S. and described potential action as blatantly illegal and profoundly unwise, reports Fakti.bg.",
+   "src": "Fakti.bg",
+   "vis": {
+    "type": "quote",
+    "quote": "Cuba has an awful regime, but is NO security threat to the US.",
+    "who": "Jim Himes, Representative",
+    "at": "threat",
+    "see": "Jim Himes"
+   }
+  },
+  {
+   "id": "32-photo",
+   "text": "Himes added that Congress had not authorized military action or been informed of any change in threat assessment, according to The Guardian.",
+   "src": "The Guardian",
+   "vis": {
+    "type": "photo",
+    "photo": "img-14.jpg",
+    "caption": "Representative Jim Himes",
+    "at": "assessment",
+    "see": "Jim Himes",
+    "credit": "File photo: U.S. Congress, Public domain"
+   }
+  },
+  {
+   "id": "33-quote",
+   "text": "Senator Jack Reed called military action a disaster that would violate the Constitution, according to The Rio Times.",
+   "src": "The Rio Times",
+   "vis": {
+    "type": "quote",
+    "quote": "some type of guerrilla warfare afterwards.",
+    "who": "Jack Reed, Senator",
+    "at": "disaster",
+    "see": "Jack Reed"
+   }
+  },
+  {
+   "id": "34-quote",
+   "text": "Senator-elect Abdul El-Sayed stated that military action is unwarranted, unjustified, and would be illegal, reports CBS News.",
+   "src": "CBS News",
+   "vis": {
+    "type": "quote",
+    "quote": "Military action is unwarranted and unjustified and would be illegal.",
+    "who": "Abdul El-Sayed, Senator-elect",
+    "at": "illegal",
+    "see": "Abdul El-Sayed"
+   }
+  },
+  {
+   "id": "35-quote",
+   "text": "Incoming White House Press Secretary and UN Ambassador Mike Waltz stated that the Cuban regime is losing its footing and is the most diplomatically isolated ever, reports CBS News.",
+   "src": "CBS News",
+   "vis": {
+    "type": "quote",
+    "quote": "The regime is losing its footing. It's shaky. It's the most diplomatically isolated than it has ever been.",
+    "who": "Mike Waltz, UN Ambassador",
+    "at": "footing",
+    "see": "Mike Waltz"
+   }
+  },
+  {
+   "id": "36-photo",
+   "text": "Waltz added that the propaganda sustaining the regime for nearly seven decades is crumbling before the world, according to The Independent.",
+   "src": "The Independent",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-12.mp4",
+    "caption": "Mike Waltz statements",
+    "at": "crumbling",
+    "see": "Mike Waltz",
+    "credit": "Footage: The White House, 2026, Public domain"
+   }
+  },
+  {
+   "id": "37-quote",
+   "text": "Cuban President Miguel Díaz-Canel warned that an attack would turn Cuba into hell on earth for any invader, reports Fakti.bg.",
+   "src": "Fakti.bg",
+   "vis": {
+    "type": "quote",
+    "quote": "hell on earth for any invader",
+    "who": "Miguel Díaz-Canel, Cuban President",
+    "at": "invader",
+    "see": "Miguel Díaz-Canel"
+   }
+  },
+  {
+   "id": "38-quote",
+   "text": "Díaz-Canel also declared that there will be no surrender and no surprises here, according to SBS.",
+   "src": "SBS",
+   "vis": {
+    "type": "quote",
+    "quote": "there will be no surrender and no surprises here.",
+    "who": "Miguel Díaz-Canel, Cuban President",
+    "at": "surrender",
+    "see": "Miguel Díaz-Canel"
+   }
+  },
+  {
+   "id": "39-quote",
+   "text": "Cuban Ambassador to the UN Ernesto Soberón Guzmán stated that no one in Cuba is thinking to surrender or run away, reports CBS News.",
+   "src": "CBS News",
+   "vis": {
+    "type": "quote",
+    "quote": "No one in Cuba is thinking to surrender. No one in Cuba is thinking to run away.",
+    "who": "Ernesto Soberón Guzmán, UN Ambassador",
+    "at": "surrender",
+    "see": "Ernesto Soberón Guzmán"
+   }
+  },
+  {
+   "id": "40-photo",
+   "text": "Ambassador Soberón Guzmán added that military intervention would violate international law, according to National Herald.",
+   "src": "National Herald",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-13.mp4",
+    "caption": "Ernesto Soberón Guzmán",
+    "at": "law",
+    "see": "Ernesto Soberón Guzmán",
+    "credit": "Footage: The White House, 2026, Public domain"
+   }
+  },
+  {
+   "id": "41-list",
+   "text": "Confirmed facts include U.S. military training exercises in the Caribbean and warship sightings off the coast, as The Guardian reports.",
+   "src": "The Guardian",
+   "vis": {
+    "type": "list",
+    "title": "Confirmed Actions",
+    "items": [
+     {
+      "label": "Training exercises in Caribbean",
+      "at": "exercises"
+     },
+     {
+      "label": "Warships sighted off coast",
+      "at": "sightings"
+     }
+    ],
+    "photo": "img-15.jpg",
+    "see": "Caribbean Sea",
+    "credit": "File photo: Martin Falbisoner, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "42-list",
+   "text": "Confirmed facts also include President Trump's aggressive rhetoric and an oil blockade alongside economic pressure, according to SBS.",
+   "src": "SBS",
+   "vis": {
+    "type": "list",
+    "title": "Economic Pressure",
+    "items": [
+     {
+      "label": "Oil blockade in place",
+      "at": "blockade"
+     },
+     {
+      "label": "Aggressive rhetoric",
+      "at": "rhetoric"
+     }
+    ],
+    "photo": "clip-8.mp4",
+    "see": "Donald Trump",
+    "credit": "Footage: The White House, 2026, Public domain"
+   }
+  },
+  {
+   "id": "43-photo",
+   "text": "Not yet confirmed is whether President Trump will ultimately order a military strike or invasion against Cuba, reports Fakti.bg.",
+   "src": "Fakti.bg",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-1.mp4",
+    "caption": "Unconfirmed military strike",
+    "at": "strike",
+    "see": "Donald Trump",
+    "credit": "Footage: The White House, 2026, Public domain"
+   }
+  },
+  {
+   "id": "44-photo",
+   "text": "It is also unconfirmed whether the White House will seek congressional approval or what legal basis would be cited, according to SBS.",
+   "src": "SBS",
+   "vis": {
+    "type": "photo",
+    "photo": "img-16.jpg",
+    "caption": "White House discussions",
+    "at": "approval",
+    "see": "White House",
+    "credit": "File photo: Daniel Schwen, CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "45-quote",
+   "text": "James Trapani from Western Sydney University stated that U.S. drills are extremely provocative and present an enormous strategic gamble, reports SBS.",
+   "src": "SBS",
+   "vis": {
+    "type": "quote",
+    "quote": "no guarantee ... that the outcome is going to be better for the Cuban people.",
+    "who": "James Trapani, Expert",
+    "at": "provocative",
+    "see": "James Trapani"
+   }
+  },
+  {
+   "id": "46-photo",
+   "text": "Hearn noted that Cuba does not have a single cult of personality that would cause the government to collapse upon removal, reports SBS.",
+   "src": "SBS",
+   "vis": {
+    "type": "photo",
+    "photo": "img-19.jpg",
+    "caption": "Adrian Hearn analysis",
+    "at": "collapse",
+    "see": "Adrian Hearn",
+    "credit": "File photo: Unknown author, Public domain"
+   }
+  },
+  {
+   "id": "47-list",
+   "text": "Hearn also pointed to China's vow to protect its interests in Cuba and the circulation of deepfake protest videos as new complications, according to SBS.",
+   "src": "SBS",
+   "vis": {
+    "type": "list",
+    "title": "New Complications",
+    "items": [
+     {
+      "label": "China vows to protect interests"
+     },
+     {
+      "label": "Deepfake protest videos circulating",
+      "at": "deepfake"
+     }
+    ],
+    "photo": "img-20.jpg",
+    "see": "Adrian Hearn",
+    "credit": "File photo: Daniel Capilla, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "48-photo",
+   "text": "President Trump stated he will decide on a course of action over the next couple of weeks, reports National Herald.",
+   "src": "National Herald",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-1.mp4",
+    "caption": "President Donald Trump",
+    "at": "weeks",
+    "see": "Donald Trump",
+    "credit": "Footage: The White House, 2026, Public domain"
+   }
+  },
+  {
+   "id": "49-photo",
+   "text": "The new Congress takes office on January 3, 2027, with Democratic majorities in both the House and Senate, according to NOLA.com.",
+   "src": "NOLA.com",
+   "vis": {
+    "type": "photo",
+    "photo": "img-17.jpg",
+    "caption": "New US Congress taking office",
+    "at": "Congress",
+    "see": "United States Congress",
+    "credit": "File photo: Harris &amp; Ewing, photographer, Public domain"
+   }
+  },
+  {
+   "id": "50-list",
+   "text": "Jack Reed will take over the Senate Armed Services Committee and Jim Himes will chair the House Intelligence Committee, raising the prospect of war powers votes, reports The Rio Times.",
+   "src": "The Rio Times",
+   "vis": {
+    "type": "list",
+    "title": "Key Committee Roles",
+    "items": [
+     {
+      "label": "Reed leads Armed Services",
+      "at": "Reed"
+     },
+     {
+      "label": "Himes chairs Intelligence",
+      "at": "Himes"
+     }
+    ],
+    "photo": "img-18.jpg",
+    "see": "Jack Reed",
+    "credit": "File photo: United States Senate, Public domain"
+   }
+  },
+  {
+   "id": "51-outro",
+   "text": "Cuba continues its defense preparations and resistance stance while remaining open to dialogue, according to SBS.  What do you think lawmakers should do to prevent another war of choice? Tell us in the comments. Follow for news every hour.",
+   "src": "SBS",
+   "vis": {
+    "type": "outro",
+    "q": "How can lawmakers prevent another war of choice?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Sgt. Megan Roses, II MEF Information Group, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Aerosonde_UAS_to_launch_from_USS_Hershel_%E2%80%9CWoody%E2%80%9D_Williams_6371728.jpg",
+   "title": "Aerosonde UAS to launch from USS Hershel “Woody” Williams 6371728.jpg",
+   "q": "USS Hershel Woody Williams"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: EdoDodo, CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:HDR_of_Bridge_in_Florida_Keys.jpg",
+   "title": "HDR of Bridge in Florida Keys.jpg",
+   "q": "Florida Keys"
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: Пресс-служба Президента России, CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Vladimir_Putin_and_Miguel_D%C3%ADaz-Canel,_2016-2.jpg",
+   "title": "Vladimir Putin and Miguel Díaz-Canel, 2016-2.jpg",
+   "q": "Miguel Díaz-Canel"
+  },
+  {
+   "file": "img-3.jpg",
+   "credit": "File photo: Presidential Press and Information Office, CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Vladimir_Putin_and_Miguel_D%C3%ADaz-Canel_(29-10-2019)_01.jpg",
+   "title": "Vladimir Putin and Miguel Díaz-Canel (29-10-2019) 01.jpg",
+   "q": "Miguel Díaz-Canel"
+  },
+  {
+   "file": "img-4.jpg",
+   "credit": "File photo: Presidential Press and Information Office, CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Vladimir_Putin_and_Miguel_D%C3%ADaz-Canel_(29-10-2019)_05.jpg",
+   "title": "Vladimir Putin and Miguel Díaz-Canel (29-10-2019) 05.jpg",
+   "q": "Miguel Díaz-Canel"
+  },
+  {
+   "file": "img-5.jpg",
+   "credit": "File photo: United States Senate, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Jack_Reed,_official_portrait,_112th_Congress.jpg",
+   "title": "Jack Reed, official portrait, 112th Congress.jpg",
+   "q": "Jack Reed"
+  },
+  {
+   "file": "img-6.jpg",
+   "credit": "File photo: United States Senate, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Jerry_Moran,_official_portrait,_112th_Congress.jpg",
+   "title": "Jerry Moran, official portrait, 112th Congress.jpg",
+   "q": "Jerry Moran"
+  },
+  {
+   "file": "img-7.jpg",
+   "credit": "File photo: Sgt. Megan Roses, II MEF Information Group, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Aerosonde_UAS_returns_to_USS_Hershel_%E2%80%9CWoody%E2%80%9D_Williams_6371732.jpg",
+   "title": "Aerosonde UAS returns to USS Hershel “Woody” Williams 6371732.jpg",
+   "q": "USS Hershel Woody Williams"
+  },
+  {
+   "file": "img-8.jpg",
+   "credit": "File photo: United States Congress, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Bill_Cassidy,_official_portrait,_112th_Congress.jpg",
+   "title": "Bill Cassidy, official portrait, 112th Congress.jpg",
+   "q": "Bill Cassidy"
+  },
+  {
+   "file": "img-9.jpg",
+   "credit": "File photo: Elekes Andor, CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:JD_Vance_-_Budapest,_2026.04.07.png",
+   "title": "JD Vance - Budapest, 2026.04.07.png",
+   "q": "JD Vance"
+  },
+  {
+   "file": "img-10.jpg",
+   "credit": "File photo: Office of Representative Hakeem Jeffries, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Rep-Hakeem-Jeffries-Official-Portrait_(cropped).jpg",
+   "title": "Rep-Hakeem-Jeffries-Official-Portrait (cropped).jpg",
+   "q": "Hakeem Jeffries"
+  },
+  {
+   "file": "img-11.jpg",
+   "credit": "File photo: Eneas De Troya, CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Nicol%C3%A1s_Maduro_en_2016.jpg",
+   "title": "Nicolás Maduro en 2016.jpg",
+   "q": "Nicolás Maduro"
+  },
+  {
+   "file": "img-12.jpg",
+   "credit": "File photo: United States Congress, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Bill_Cassidy,_official_111th_Congress_photo_portrait.JPG",
+   "title": "Bill Cassidy, official 111th Congress photo portrait.JPG",
+   "q": "Bill Cassidy"
+  },
+  {
+   "file": "img-13.jpg",
+   "credit": "File photo: Aviation poseidon, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:This_is_the_United_States_congress_building.jpg",
+   "title": "This is the United States congress building.jpg",
+   "q": "United States Congress"
+  },
+  {
+   "file": "img-14.jpg",
+   "credit": "File photo: U.S. Congress, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Jim_Himes.jpg",
+   "title": "Jim Himes.jpg",
+   "q": "Jim Himes"
+  },
+  {
+   "file": "img-15.jpg",
+   "credit": "File photo: Martin Falbisoner, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Caribbean_Sea_-_Long_Exposure.jpg",
+   "title": "Caribbean Sea - Long Exposure.jpg",
+   "q": "Caribbean Sea"
+  },
+  {
+   "file": "img-16.jpg",
+   "credit": "File photo: Daniel Schwen, CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:White_House_lawn.jpg",
+   "title": "White House lawn.jpg",
+   "q": "White House"
+  },
+  {
+   "file": "img-17.jpg",
+   "credit": "File photo: Harris &amp; Ewing, photographer, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:United_States_Congress_circa_1915.jpeg",
+   "title": "United States Congress circa 1915.jpeg",
+   "q": "United States Congress"
+  },
+  {
+   "file": "img-18.jpg",
+   "credit": "File photo: United States Senate, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Sen._Jack_Reed_(D-RI),_Official_Portrait,_119th_Congress_(2).jpg",
+   "title": "Sen. Jack Reed (D-RI), Official Portrait, 119th Congress (2).jpg",
+   "q": "Jack Reed"
+  },
+  {
+   "file": "img-19.jpg",
+   "credit": "File photo: Unknown author, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Guantanamo_Bay_-_Recreation_Building,_U.S._Naval_Base.jpg",
+   "title": "Guantanamo Bay - Recreation Building, U.S. Naval Base.jpg",
+   "q": "Guantanamo Bay naval base"
+  },
+  {
+   "file": "img-20.jpg",
+   "credit": "File photo: Daniel Capilla, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:USS_Hershel_%22Woody%22_Williams_in_Malaga_(2024)_02.jpg",
+   "title": "USS Hershel \"Woody\" Williams in Malaga (2024) 02.jpg",
+   "q": "USS Hershel Woody Williams"
+  },
+  {
+   "file": "img-21.jpg",
+   "credit": "File photo: UNASUR SG, CC BY-SA 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Miguel_Diaz-Canel_en_UNASUR.jpg",
+   "title": "Miguel Diaz-Canel en UNASUR.jpg",
+   "q": "Miguel Diaz-Canel"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: NBC News, 2025, CC BY 3.0",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Trump_declares_there_to_be_%27only_two_genders,_male_and_female%27.webm",
+   "title": "Trump declares there to be 'only two genders, male and female'.webm",
+   "q": "Donald Trump",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "Footage: The White House, 2026, Public domain",
+   "old": false,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:President_Trump_Participates_in_a_Bilateral_Meeting,_Nov._17,_2026.webm",
+   "title": "President Trump Participates in a Bilateral Meeting, Nov. 17, 2026.webm",
+   "q": "Donald Trump",
+   "seg": 0
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "Footage: The White House, 2026, Public domain",
+   "old": false,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:President_Trump_Participates_in_a_Bilateral_Meeting,_Nov._17,_2026.webm",
+   "title": "President Trump Participates in a Bilateral Meeting, Nov. 17, 2026.webm",
+   "q": "Donald Trump",
+   "seg": 1
+  },
+  {
+   "file": "clip-3.mp4",
+   "credit": "Footage: The White House, 2026, Public domain",
+   "old": false,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:President_Trump_Participates_in_a_Bilateral_Meeting,_Nov._17,_2026.webm",
+   "title": "President Trump Participates in a Bilateral Meeting, Nov. 17, 2026.webm",
+   "q": "Donald Trump",
+   "seg": 2
+  },
+  {
+   "file": "clip-4.mp4",
+   "credit": "Footage: The White House, 2026, Public domain",
+   "old": false,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:President_Trump_Participates_in_a_U.S._-_ASEAN_Dinner.webm",
+   "title": "President Trump Participates in a U.S. - ASEAN Dinner.webm",
+   "q": "Donald Trump",
+   "seg": 0
+  },
+  {
+   "file": "clip-5.mp4",
+   "credit": "Footage: The White House, 2026, Public domain",
+   "old": false,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:President_Trump_Participates_in_a_U.S._-_ASEAN_Dinner.webm",
+   "title": "President Trump Participates in a U.S. - ASEAN Dinner.webm",
+   "q": "Donald Trump",
+   "seg": 1
+  },
+  {
+   "file": "clip-6.mp4",
+   "credit": "Footage: The White House, 2026, Public domain",
+   "old": false,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:President_Trump_Participates_in_a_U.S._-_ASEAN_Dinner.webm",
+   "title": "President Trump Participates in a U.S. - ASEAN Dinner.webm",
+   "q": "Donald Trump",
+   "seg": 2
+  },
+  {
+   "file": "clip-7.mp4",
+   "credit": "FILE FOOTAGE: U.S. Naval Forces Southern Command / U.S. 4th Fleet, 2026, Public domain (US government, DVIDS)",
+   "old": true,
+   "rel": true,
+   "page": "https://www.dvidshub.net/video/1012669/260627-n-n3764-2001",
+   "title": "260627-N-N3764-2001",
+   "q": "United States Southern Command",
+   "seg": 0
+  },
+  {
+   "file": "clip-8.mp4",
+   "credit": "Footage: The White House, 2026, Public domain",
+   "old": false,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:President_Trump_Participates_in_a_Multilateral_Meeting_with_Quad_Leaders.webm",
+   "title": "President Trump Participates in a Multilateral Meeting with Quad Leaders.webm",
+   "q": "Donald Trump",
+   "seg": 0
+  },
+  {
+   "file": "clip-9.mp4",
+   "credit": "Footage: The White House, 2026, Public domain",
+   "old": false,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:President_Trump_Participates_in_a_Multilateral_Meeting_with_Quad_Leaders.webm",
+   "title": "President Trump Participates in a Multilateral Meeting with Quad Leaders.webm",
+   "q": "Donald Trump",
+   "seg": 1
+  },
+  {
+   "file": "clip-10.mp4",
+   "credit": "Footage: The White House, 2026, Public domain",
+   "old": false,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:President_Trump_Participates_in_a_Multilateral_Meeting_with_Quad_Leaders.webm",
+   "title": "President Trump Participates in a Multilateral Meeting with Quad Leaders.webm",
+   "q": "Donald Trump",
+   "seg": 2
+  },
+  {
+   "file": "clip-11.mp4",
+   "credit": "Footage: The White House, 2026, Public domain",
+   "old": false,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:President_Trump_Participates_in_a_U.S._-_ASEAN_Photo_Opportunity.webm",
+   "title": "President Trump Participates in a U.S. - ASEAN Photo Opportunity.webm",
+   "q": "Donald Trump",
+   "seg": 0
+  },
+  {
+   "file": "clip-12.mp4",
+   "credit": "Footage: The White House, 2026, Public domain",
+   "old": false,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:President_Trump_Participates_in_a_U.S._-_ASEAN_Photo_Opportunity.webm",
+   "title": "President Trump Participates in a U.S. - ASEAN Photo Opportunity.webm",
+   "q": "Donald Trump",
+   "seg": 1
+  },
+  {
+   "file": "clip-13.mp4",
+   "credit": "Footage: The White House, 2026, Public domain",
+   "old": false,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:President_Trump_Participates_in_a_U.S._-_ASEAN_Photo_Opportunity.webm",
+   "title": "President Trump Participates in a U.S. - ASEAN Photo Opportunity.webm",
+   "q": "Donald Trump",
+   "seg": 2
+  }
+ ],
+ "speed": 0.92
+}
