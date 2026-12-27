@@ -1,12 +1,6 @@
 {
  "checks": [
   {
-   "at": "2026-12-21T19:43:57.897Z",
-   "ok": true,
-   "problems": [],
-   "actions": []
-  },
-  {
    "at": "2026-12-21T20:15:40.716Z",
    "ok": false,
    "problems": [
@@ -9361,6 +9355,19 @@
      "detail": "The script did not pass the format gate.",
      "fix": "retry",
      "log": "make\tMake the video\t2026-12-27T09:39:12.6161853Z if (!out) throw new Error('script failed the format gate');\nmake\tMake the video\t2026-12-27T09:39:12.6163284Z Error: script failed the format gate\nmake\tMake the video\t2026-12-27T09:39:12.6270552Z ##[error]Process completed with exit code 1."
+    }
+   ],
+   "actions": []
+  },
+  {
+   "at": "2026-12-27T10:50:48.959Z",
+   "ok": false,
+   "problems": [
+    {
+     "what": "Run 52085725010 failed",
+     "detail": "The script did not pass the format gate.",
+     "fix": "retry",
+     "log": "make\tUNKNOWN STEP\t2026-12-27T09:38:14.0636257Z (node:3720) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.\nmake\tUNKNOWN STEP\t2026-12-27T09:39:12.6161860Z if (!out) throw new Error('script failed the format gate');\nmake\tUNKNOWN STEP\t2026-12-27T09:39:12.6163288Z Error: script failed the format gate\nmake\tUNKNOWN STEP\t2026-12-27T09:39:12.6270566Z ##[error]Process completed with exit code 1.\nmake\tUNKNOWN STEP\t2026-12-27T09:39:13.5552052Z ^[[36;1mgit commit -qm \"story: $(cat .last-story 2>/dev/null || echo failed run)\"^[[0m\nmake\tUNKNOWN STEP\t2026-12-27T09:39:13.5552974Z ^[[36;1m# several runs can finish together: retry, and on a clash keep this run's records (never fails the run)^[[0m"
     }
    ],
    "actions": []
