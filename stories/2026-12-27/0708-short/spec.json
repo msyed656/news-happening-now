@@ -1,0 +1,223 @@
+{
+ "id": "0708-short",
+ "flavor": "care",
+ "format": "short",
+ "style": "journalism",
+ "tone": "conflict",
+ "comp": "explainer",
+ "design": "casefile",
+ "voice": "ms:en-US-SerenaMultilingualNeural",
+ "date": "Dec 27, 2026",
+ "region": "Israel",
+ "title": "Pro-Netanyahu Protesters Clash With Police In Tel Aviv #shorts",
+ "story": "Pro-Netanyahu protesters clash with Israeli police, set fires",
+ "sources": [
+  "BBC: https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
+  "The Independent: https://www.independent.co.uk/news/world/middle-east/israel-anti-arab-protests-eisenkot-netanyahu-tel-aviv-b3108754.html",
+  "Middle East Eye: https://www.middleeasteye.net/live-blog/live-blog-update/pro-netanyahu-protesters-clash-israeli-police-set-fire"
+ ],
+ "image_queries": [
+  "Tel Aviv Ayalon Highway",
+  "Benjamin Netanyahu"
+ ],
+ "footage_queries": [
+  "Tel Aviv highway",
+  "Israeli police Tel Aviv",
+  "Tel Aviv protests",
+  "Benjamin Netanyahu",
+  "Gadi Eisenkot",
+  "Tel Aviv clashes",
+  "Israeli police",
+  "Tel Aviv road",
+  "Tel Aviv bonfires",
+  "Tel Aviv water cannon"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "Right-wing demonstrators broke through security perimeters onto Tel Aviv's main highway on Saturday.",
+   "src": "BBC",
+   "vis": {
+    "type": "headline",
+    "kicker": "TEL AVIV CLASHES",
+    "big": "Protesters Breach | Highway",
+    "sub": "Demonstrators broke through security",
+    "subAt": "broke",
+    "photo": "img-4.jpg",
+    "see": "Tel Aviv Ayalon Highway",
+    "credit": "File photo: Chenspec, CC BY-SA 4.0",
+    "photo2": "img-5.jpg",
+    "credit2": "File photo: Subur Martiana / U.S. Embassy Jerusalem, CC BY 2.0"
+   },
+   "say": "Right-wing demonstrators broke through security perimeters onto Tel uh-VEEV's main highway on Saturday."
+  },
+  {
+   "id": "01-photo",
+   "text": "Israeli police reported severe violence as thousands of pro-Netanyahu protesters clashed with officers.",
+   "src": "The Independent",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-0.mp4",
+    "caption": "Thousands clash with officers",
+    "at": "police",
+    "see": "Israeli police",
+    "credit": "FILE FOOTAGE: Israel Police, Take, CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "02-headline",
+   "text": "Officers used stun grenades while protesters blew horns and lit bonfires on the road.",
+   "src": "BBC",
+   "vis": {
+    "type": "headline",
+    "kicker": "STUN GRENADES",
+    "big": "Fires Lit On | Main Road",
+    "sub": "Protesters blew horns and lit bonfires",
+    "subAt": "bonfires",
+    "photo": "clip-1.mp4",
+    "see": "Tel Aviv road",
+    "credit": "FILE FOOTAGE: Israel Police, Take, CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "03-number",
+   "text": "At least 31 police officers were injured and 29 people were arrested during the unrest.",
+   "src": "BBC",
+   "vis": {
+    "type": "number",
+    "title": "Casualties and Arrests",
+    "items": [
+     {
+      "value": "31",
+      "label": "officers injured",
+      "at": "31"
+     },
+     {
+      "value": "29",
+      "label": "people arrested",
+      "at": "29"
+     }
+    ],
+    "bg": "clip-0.mp4",
+    "credit": "FILE FOOTAGE: Israel Police, Take, CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "04-photo",
+   "text": "Former Prime Minister Benjamin Netanyahu said rallies would continue until Gadi Eisenkot's new government was ousted.",
+   "src": "BBC",
+   "vis": {
+    "type": "photo",
+    "photo": "img-1.jpg",
+    "caption": "Netanyahu on rallies",
+    "at": "Netanyahu",
+    "see": "Benjamin Netanyahu",
+    "credit": "File photo: Yaakov Saar, CC BY-SA 3.0"
+   }
+  },
+  {
+   "text": "According to the Independent, Israeli police deployed 2,000 officers during the protests.",
+   "src": "The Independent",
+   "vis": {
+    "type": "photo",
+    "photo": "img-2.jpg",
+    "caption": "Police Deployment",
+    "see": "Israeli police officers",
+    "credit": "File photo: Israel Police, CC BY-SA 3.0"
+   },
+   "id": "05-photo"
+  },
+  {
+   "id": "06-photo",
+   "text": "Prime Minister Gadi Eisenkot warned against dangerous incitement and called for calm after the violence. What do you think? Tell us in the comments. Follow for news every hour.",
+   "src": "BBC",
+   "vis": {
+    "type": "outro",
+    "photo": "img-3.jpg",
+    "caption": "Eisenkot calls for calm",
+    "at": "Eisenkot",
+    "see": "Gadi Eisenkot",
+    "q": "What do you think?",
+    "cta": "Follow for news every hour",
+    "credit": "FILE FOOTAGE: Israel Police, Take, CC BY-SA 3.0",
+    "bg": "clip-1.mp4"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Nizzan Cohen, CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:%D7%93%D7%9F%D7%95%D7%92_Shalma_Road,_Tel_Aviv-Yafo.jpg",
+   "title": "דןוג Shalma Road, Tel Aviv-Yafo.jpg",
+   "q": "Tel Aviv road"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: Yaakov Saar, CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Benjamin_Netanyahu_1996.jpg",
+   "title": "Benjamin Netanyahu 1996.jpg",
+   "q": "Benjamin Netanyahu"
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: Israel Police, CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Two_Israeli_Border_Police_officers_on_a_watchtower.jpg",
+   "title": "Two Israeli Border Police officers on a watchtower.jpg",
+   "q": "Israeli police officers"
+  },
+  {
+   "file": "img-3.jpg",
+   "credit": "File photo: יהב טרודלר (Yahav Trudler - Yahav Studio‬‏), CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Gadi_Eisenkot_2_(cropped)_3x4.jpg",
+   "title": "Gadi Eisenkot 2 (cropped) 3x4.jpg",
+   "q": "Gadi Eisenkot"
+  },
+  {
+   "file": "img-4.jpg",
+   "credit": "File photo: Chenspec, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Ayalon_Highway_-_Tel_Aviv,_January_2025_07.jpg",
+   "title": "Ayalon Highway - Tel Aviv, January 2025 07.jpg",
+   "q": "Tel Aviv Ayalon Highway"
+  },
+  {
+   "file": "img-5.jpg",
+   "credit": "File photo: Subur Martiana / U.S. Embassy Jerusalem, CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Benjamin_Netanyahu_2019_(cropped).jpg",
+   "title": "Benjamin Netanyahu 2019 (cropped).jpg",
+   "q": "Benjamin Netanyahu"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: Israel Police, Take, CC BY-SA 3.0",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Israeli_Police._2021_Israel_wildfires,_August_2021._I.webm",
+   "title": "Israeli Police. 2021 Israel wildfires, August 2021. I.webm",
+   "q": "Israeli police",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: Israel Police, Take, CC BY-SA 3.0",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Israeli_Police._2021_Israel_wildfires,_August_2021._I.webm",
+   "title": "Israeli Police. 2021 Israel wildfires, August 2021. I.webm",
+   "q": "Israeli police",
+   "seg": 1
+  }
+ ],
+ "ipa": {
+  "uh-VEEV": "əˈviːv",
+  "Netanyahu": "ˌnɛtɑːnˈjɑːhuː"
+ },
+ "ms_voice": "en-US-Serena:DragonHDLatestNeural",
+ "ms_fallback": "en-US-SerenaMultilingualNeural",
+ "ms_rate": "+0%",
+ "ms_pitch": "+0Hz",
+ "ms_volume": "+0%",
+ "ms_punch": "soft"
+}

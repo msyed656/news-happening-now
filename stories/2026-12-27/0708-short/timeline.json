@@ -1,0 +1,950 @@
+{
+ "fps": 30,
+ "total": 48.002,
+ "width": 1080,
+ "height": 1920,
+ "style": "journalism",
+ "design": "casefile",
+ "tone": "conflict",
+ "backdrop": "img-0.jpg",
+ "scenes": [
+  {
+   "id": "00-headline",
+   "start": 0,
+   "voStart": 0.55,
+   "dur": 6.537,
+   "text": "Right-wing demonstrators broke through security perimeters onto Tel Aviv's main highway on Saturday.",
+   "src": "BBC",
+   "file": "stories/2026-12-27/0708-short/vo/scene-0.wav",
+   "sentences": [
+    {
+     "text": "Right-wing demonstrators broke through security perimeters onto Tel Aviv's main highway on Saturday.",
+     "start": 0.55,
+     "end": 6.317
+    }
+   ],
+   "words": [
+    {
+     "w": "Right-wing",
+     "k": "rightwing",
+     "start": 0.55,
+     "end": 1.184
+    },
+    {
+     "w": "demonstrators",
+     "k": "demonstrators",
+     "start": 1.184,
+     "end": 1.992
+    },
+    {
+     "w": "broke",
+     "k": "broke",
+     "start": 1.992,
+     "end": 2.338
+    },
+    {
+     "w": "through",
+     "k": "through",
+     "start": 2.338,
+     "end": 2.799
+    },
+    {
+     "w": "security",
+     "k": "security",
+     "start": 2.799,
+     "end": 3.318
+    },
+    {
+     "w": "perimeters",
+     "k": "perimeters",
+     "start": 3.318,
+     "end": 3.953
+    },
+    {
+     "w": "onto",
+     "k": "onto",
+     "start": 3.953,
+     "end": 4.241
+    },
+    {
+     "w": "Tel",
+     "k": "tel",
+     "start": 4.241,
+     "end": 4.472
+    },
+    {
+     "w": "Aviv's",
+     "k": "avivs",
+     "start": 4.472,
+     "end": 4.875
+    },
+    {
+     "w": "main",
+     "k": "main",
+     "start": 4.875,
+     "end": 5.164
+    },
+    {
+     "w": "highway",
+     "k": "highway",
+     "start": 5.164,
+     "end": 5.625
+    },
+    {
+     "w": "on",
+     "k": "on",
+     "start": 5.625,
+     "end": 5.798
+    },
+    {
+     "w": "Saturday.",
+     "k": "saturday",
+     "start": 5.798,
+     "end": 6.317
+    }
+   ],
+   "vis": {
+    "type": "headline",
+    "kicker": "TEL AVIV CLASHES",
+    "big": "Protesters Breach | Highway",
+    "sub": "Demonstrators broke through security",
+    "subAt": "broke",
+    "photo": "img-4.jpg",
+    "see": "Tel Aviv Ayalon Highway",
+    "credit": "File photo: Chenspec, CC BY-SA 4.0",
+    "photo2": "img-5.jpg",
+    "credit2": "File photo: Subur Martiana / U.S. Embassy Jerusalem, CC BY 2.0"
+   }
+  },
+  {
+   "id": "01-photo",
+   "start": 6.537,
+   "voStart": 6.637,
+   "dur": 6.978,
+   "text": "Israeli police reported severe violence as thousands of pro-Netanyahu protesters clashed with officers.",
+   "src": "The Independent",
+   "file": "stories/2026-12-27/0708-short/vo/scene-1.wav",
+   "sentences": [
+    {
+     "text": "Israeli police reported severe violence as thousands of pro-Netanyahu protesters clashed with officers.",
+     "start": 6.637,
+     "end": 13.295
+    }
+   ],
+   "words": [
+    {
+     "w": "Israeli",
+     "k": "israeli",
+     "start": 6.637,
+     "end": 7.154
+    },
+    {
+     "w": "police",
+     "k": "police",
+     "start": 7.154,
+     "end": 7.607
+    },
+    {
+     "w": "reported",
+     "k": "reported",
+     "start": 7.607,
+     "end": 8.188
+    },
+    {
+     "w": "severe",
+     "k": "severe",
+     "start": 8.188,
+     "end": 8.641
+    },
+    {
+     "w": "violence",
+     "k": "violence",
+     "start": 8.641,
+     "end": 9.223
+    },
+    {
+     "w": "as",
+     "k": "as",
+     "start": 9.223,
+     "end": 9.417
+    },
+    {
+     "w": "thousands",
+     "k": "thousands",
+     "start": 9.417,
+     "end": 10.063
+    },
+    {
+     "w": "of",
+     "k": "of",
+     "start": 10.063,
+     "end": 10.257
+    },
+    {
+     "w": "pro-Netanyahu",
+     "k": "pronetanyahu",
+     "start": 10.257,
+     "end": 11.162
+    },
+    {
+     "w": "protesters",
+     "k": "protesters",
+     "start": 11.162,
+     "end": 11.873
+    },
+    {
+     "w": "clashed",
+     "k": "clashed",
+     "start": 11.873,
+     "end": 12.39
+    },
+    {
+     "w": "with",
+     "k": "with",
+     "start": 12.39,
+     "end": 12.713
+    },
+    {
+     "w": "officers.",
+     "k": "officers",
+     "start": 12.713,
+     "end": 13.295
+    }
+   ],
+   "vis": {
+    "type": "photo",
+    "photo": "clip-0.mp4",
+    "caption": "Thousands clash with officers",
+    "at": "police",
+    "see": "Israeli police",
+    "credit": "FILE FOOTAGE: Israel Police, Take, CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "02-headline",
+   "start": 13.515,
+   "voStart": 13.615,
+   "dur": 5.411,
+   "text": "Officers used stun grenades while protesters blew horns and lit bonfires on the road.",
+   "src": "BBC",
+   "file": "stories/2026-12-27/0708-short/vo/scene-2.wav",
+   "sentences": [
+    {
+     "text": "Officers used stun grenades while protesters blew horns and lit bonfires on the road.",
+     "start": 13.615,
+     "end": 18.706
+    }
+   ],
+   "words": [
+    {
+     "w": "Officers",
+     "k": "officers",
+     "start": 13.615,
+     "end": 14.154
+    },
+    {
+     "w": "used",
+     "k": "used",
+     "start": 14.154,
+     "end": 14.454
+    },
+    {
+     "w": "stun",
+     "k": "stun",
+     "start": 14.454,
+     "end": 14.753
+    },
+    {
+     "w": "grenades",
+     "k": "grenades",
+     "start": 14.753,
+     "end": 15.292
+    },
+    {
+     "w": "while",
+     "k": "while",
+     "start": 15.292,
+     "end": 15.651
+    },
+    {
+     "w": "protesters",
+     "k": "protesters",
+     "start": 15.651,
+     "end": 16.31
+    },
+    {
+     "w": "blew",
+     "k": "blew",
+     "start": 16.31,
+     "end": 16.61
+    },
+    {
+     "w": "horns",
+     "k": "horns",
+     "start": 16.61,
+     "end": 16.969
+    },
+    {
+     "w": "and",
+     "k": "and",
+     "start": 16.969,
+     "end": 17.209
+    },
+    {
+     "w": "lit",
+     "k": "lit",
+     "start": 17.209,
+     "end": 17.448
+    },
+    {
+     "w": "bonfires",
+     "k": "bonfires",
+     "start": 17.448,
+     "end": 17.987
+    },
+    {
+     "w": "on",
+     "k": "on",
+     "start": 17.987,
+     "end": 18.167
+    },
+    {
+     "w": "the",
+     "k": "the",
+     "start": 18.167,
+     "end": 18.407
+    },
+    {
+     "w": "road.",
+     "k": "road",
+     "start": 18.407,
+     "end": 18.706
+    }
+   ],
+   "vis": {
+    "type": "headline",
+    "kicker": "STUN GRENADES",
+    "big": "Fires Lit On | Main Road",
+    "sub": "Protesters blew horns and lit bonfires",
+    "subAt": "bonfires",
+    "photo": "clip-1.mp4",
+    "see": "Tel Aviv road",
+    "credit": "FILE FOOTAGE: Israel Police, Take, CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "03-number",
+   "start": 18.926,
+   "voStart": 19.026,
+   "dur": 5.822,
+   "text": "At least 31 police officers were injured and 29 people were arrested during the unrest.",
+   "src": "BBC",
+   "file": "stories/2026-12-27/0708-short/vo/scene-3.wav",
+   "sentences": [
+    {
+     "text": "At least 31 police officers were injured and 29 people were arrested during the unrest.",
+     "start": 19.026,
+     "end": 24.528
+    }
+   ],
+   "words": [
+    {
+     "w": "At",
+     "k": "at",
+     "start": 19.026,
+     "end": 19.216
+    },
+    {
+     "w": "least",
+     "k": "least",
+     "start": 19.216,
+     "end": 19.595
+    },
+    {
+     "w": "31",
+     "k": "31",
+     "start": 19.595,
+     "end": 19.785
+    },
+    {
+     "w": "police",
+     "k": "police",
+     "start": 19.785,
+     "end": 20.228
+    },
+    {
+     "w": "officers",
+     "k": "officers",
+     "start": 20.228,
+     "end": 20.797
+    },
+    {
+     "w": "were",
+     "k": "were",
+     "start": 20.797,
+     "end": 21.113
+    },
+    {
+     "w": "injured",
+     "k": "injured",
+     "start": 21.113,
+     "end": 21.619
+    },
+    {
+     "w": "and",
+     "k": "and",
+     "start": 21.619,
+     "end": 21.872
+    },
+    {
+     "w": "29",
+     "k": "29",
+     "start": 21.872,
+     "end": 22.062
+    },
+    {
+     "w": "people",
+     "k": "people",
+     "start": 22.062,
+     "end": 22.504
+    },
+    {
+     "w": "were",
+     "k": "were",
+     "start": 22.504,
+     "end": 22.82
+    },
+    {
+     "w": "arrested",
+     "k": "arrested",
+     "start": 22.82,
+     "end": 23.39
+    },
+    {
+     "w": "during",
+     "k": "during",
+     "start": 23.39,
+     "end": 23.832
+    },
+    {
+     "w": "the",
+     "k": "the",
+     "start": 23.832,
+     "end": 24.085
+    },
+    {
+     "w": "unrest.",
+     "k": "unrest",
+     "start": 24.085,
+     "end": 24.528
+    }
+   ],
+   "vis": {
+    "type": "number",
+    "title": "Casualties and Arrests",
+    "items": [
+     {
+      "value": "31",
+      "label": "officers injured",
+      "at": "31"
+     },
+     {
+      "value": "29",
+      "label": "people arrested",
+      "at": "29"
+     }
+    ],
+    "bg": "clip-0.mp4",
+    "credit": "FILE FOOTAGE: Israel Police, Take, CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "04-photo",
+   "start": 24.748,
+   "voStart": 24.848,
+   "dur": 7.174,
+   "text": "Former Prime Minister Benjamin Netanyahu said rallies would continue until Gadi Eisenkot's new government was ousted.",
+   "src": "BBC",
+   "file": "stories/2026-12-27/0708-short/vo/scene-4.wav",
+   "sentences": [
+    {
+     "text": "Former Prime Minister Benjamin Netanyahu said rallies would continue until Gadi Eisenkot's new government was ousted.",
+     "start": 24.848,
+     "end": 31.702
+    }
+   ],
+   "words": [
+    {
+     "w": "Former",
+     "k": "former",
+     "start": 24.848,
+     "end": 25.258
+    },
+    {
+     "w": "Prime",
+     "k": "prime",
+     "start": 25.258,
+     "end": 25.61
+    },
+    {
+     "w": "Minister",
+     "k": "minister",
+     "start": 25.61,
+     "end": 26.137
+    },
+    {
+     "w": "Benjamin",
+     "k": "benjamin",
+     "start": 26.137,
+     "end": 26.664
+    },
+    {
+     "w": "Netanyahu",
+     "k": "netanyahu",
+     "start": 26.664,
+     "end": 27.25
+    },
+    {
+     "w": "said",
+     "k": "said",
+     "start": 27.25,
+     "end": 27.543
+    },
+    {
+     "w": "rallies",
+     "k": "rallies",
+     "start": 27.543,
+     "end": 28.011
+    },
+    {
+     "w": "would",
+     "k": "would",
+     "start": 28.011,
+     "end": 28.363
+    },
+    {
+     "w": "continue",
+     "k": "continue",
+     "start": 28.363,
+     "end": 28.89
+    },
+    {
+     "w": "until",
+     "k": "until",
+     "start": 28.89,
+     "end": 29.242
+    },
+    {
+     "w": "Gadi",
+     "k": "gadi",
+     "start": 29.242,
+     "end": 29.534
+    },
+    {
+     "w": "Eisenkot's",
+     "k": "eisenkots",
+     "start": 29.534,
+     "end": 30.179
+    },
+    {
+     "w": "new",
+     "k": "new",
+     "start": 30.179,
+     "end": 30.413
+    },
+    {
+     "w": "government",
+     "k": "government",
+     "start": 30.413,
+     "end": 31.058
+    },
+    {
+     "w": "was",
+     "k": "was",
+     "start": 31.058,
+     "end": 31.292
+    },
+    {
+     "w": "ousted.",
+     "k": "ousted",
+     "start": 31.292,
+     "end": 31.702
+    }
+   ],
+   "vis": {
+    "type": "photo",
+    "photo": "img-1.jpg",
+    "caption": "Netanyahu on rallies",
+    "at": "Netanyahu",
+    "see": "Benjamin Netanyahu",
+    "credit": "File photo: Yaakov Saar, CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "05-photo",
+   "start": 31.922,
+   "voStart": 32.022,
+   "dur": 5.705,
+   "text": "According to the Independent, Israeli police deployed 2,000 officers during the protests.",
+   "src": "The Independent",
+   "file": "stories/2026-12-27/0708-short/vo/scene-5.wav",
+   "sentences": [
+    {
+     "text": "According to the Independent, Israeli police deployed 2,000 officers during the protests.",
+     "start": 32.022,
+     "end": 37.407
+    }
+   ],
+   "words": [
+    {
+     "w": "According",
+     "k": "according",
+     "start": 32.022,
+     "end": 32.627
+    },
+    {
+     "w": "to",
+     "k": "to",
+     "start": 32.627,
+     "end": 32.809
+    },
+    {
+     "w": "the",
+     "k": "the",
+     "start": 32.809,
+     "end": 33.051
+    },
+    {
+     "w": "Independent,",
+     "k": "independent",
+     "start": 33.051,
+     "end": 33.837
+    },
+    {
+     "w": "Israeli",
+     "k": "israeli",
+     "start": 33.837,
+     "end": 34.321
+    },
+    {
+     "w": "police",
+     "k": "police",
+     "start": 34.321,
+     "end": 34.745
+    },
+    {
+     "w": "deployed",
+     "k": "deployed",
+     "start": 34.745,
+     "end": 35.289
+    },
+    {
+     "w": "2,000",
+     "k": "2000",
+     "start": 35.289,
+     "end": 35.652
+    },
+    {
+     "w": "officers",
+     "k": "officers",
+     "start": 35.652,
+     "end": 36.197
+    },
+    {
+     "w": "during",
+     "k": "during",
+     "start": 36.197,
+     "end": 36.62
+    },
+    {
+     "w": "the",
+     "k": "the",
+     "start": 36.62,
+     "end": 36.862
+    },
+    {
+     "w": "protests.",
+     "k": "protests",
+     "start": 36.862,
+     "end": 37.407
+    }
+   ],
+   "vis": {
+    "type": "photo",
+    "photo": "img-2.jpg",
+    "caption": "Police Deployment",
+    "see": "Israeli police officers",
+    "credit": "File photo: Israel Police, CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "06-photo",
+   "start": 37.627,
+   "voStart": 37.727,
+   "dur": 10.375,
+   "text": "Prime Minister Gadi Eisenkot warned against dangerous incitement and called for calm after the violence. What do you think? Tell us in the comments. Follow for news every hour.",
+   "src": "BBC",
+   "file": "stories/2026-12-27/0708-short/vo/scene-6.wav",
+   "sentences": [
+    {
+     "text": "Prime Minister Gadi Eisenkot warned against dangerous incitement and called for calm after the violence. What do you think? Tell us in the comments. Follow for news every hour.",
+     "start": 37.727,
+     "end": 46.902
+    }
+   ],
+   "words": [
+    {
+     "w": "Prime",
+     "k": "prime",
+     "start": 37.727,
+     "end": 38.04
+    },
+    {
+     "w": "Minister",
+     "k": "minister",
+     "start": 38.04,
+     "end": 38.509
+    },
+    {
+     "w": "Gadi",
+     "k": "gadi",
+     "start": 38.509,
+     "end": 38.77
+    },
+    {
+     "w": "Eisenkot",
+     "k": "eisenkot",
+     "start": 38.77,
+     "end": 39.239
+    },
+    {
+     "w": "warned",
+     "k": "warned",
+     "start": 39.239,
+     "end": 39.604
+    },
+    {
+     "w": "against",
+     "k": "against",
+     "start": 39.604,
+     "end": 40.021
+    },
+    {
+     "w": "dangerous",
+     "k": "dangerous",
+     "start": 40.021,
+     "end": 40.542
+    },
+    {
+     "w": "incitement",
+     "k": "incitement",
+     "start": 40.542,
+     "end": 41.115
+    },
+    {
+     "w": "and",
+     "k": "and",
+     "start": 41.115,
+     "end": 41.324
+    },
+    {
+     "w": "called",
+     "k": "called",
+     "start": 41.324,
+     "end": 41.689
+    },
+    {
+     "w": "for",
+     "k": "for",
+     "start": 41.689,
+     "end": 41.897
+    },
+    {
+     "w": "calm",
+     "k": "calm",
+     "start": 41.897,
+     "end": 42.158
+    },
+    {
+     "w": "after",
+     "k": "after",
+     "start": 42.158,
+     "end": 42.471
+    },
+    {
+     "w": "the",
+     "k": "the",
+     "start": 42.471,
+     "end": 42.679
+    },
+    {
+     "w": "violence.",
+     "k": "violence",
+     "start": 42.679,
+     "end": 43.201
+    },
+    {
+     "w": "What",
+     "k": "what",
+     "start": 43.201,
+     "end": 43.461
+    },
+    {
+     "w": "do",
+     "k": "do",
+     "start": 43.461,
+     "end": 43.618
+    },
+    {
+     "w": "you",
+     "k": "you",
+     "start": 43.618,
+     "end": 43.826
+    },
+    {
+     "w": "think?",
+     "k": "think",
+     "start": 43.826,
+     "end": 44.191
+    },
+    {
+     "w": "Tell",
+     "k": "tell",
+     "start": 44.191,
+     "end": 44.452
+    },
+    {
+     "w": "us",
+     "k": "us",
+     "start": 44.452,
+     "end": 44.608
+    },
+    {
+     "w": "in",
+     "k": "in",
+     "start": 44.608,
+     "end": 44.765
+    },
+    {
+     "w": "the",
+     "k": "the",
+     "start": 44.765,
+     "end": 44.973
+    },
+    {
+     "w": "comments.",
+     "k": "comments",
+     "start": 44.973,
+     "end": 45.494
+    },
+    {
+     "w": "Follow",
+     "k": "follow",
+     "start": 45.494,
+     "end": 45.859
+    },
+    {
+     "w": "for",
+     "k": "for",
+     "start": 45.859,
+     "end": 46.068
+    },
+    {
+     "w": "news",
+     "k": "news",
+     "start": 46.068,
+     "end": 46.329
+    },
+    {
+     "w": "every",
+     "k": "every",
+     "start": 46.329,
+     "end": 46.641
+    },
+    {
+     "w": "hour.",
+     "k": "hour",
+     "start": 46.641,
+     "end": 46.902
+    }
+   ],
+   "vis": {
+    "type": "outro",
+    "photo": "img-3.jpg",
+    "caption": "Eisenkot calls for calm",
+    "at": "Eisenkot",
+    "see": "Gadi Eisenkot",
+    "q": "What do you think?",
+    "cta": "Follow for news every hour",
+    "credit": "FILE FOOTAGE: Israel Police, Take, CC BY-SA 3.0",
+    "bg": "clip-1.mp4"
+   }
+  }
+ ],
+ "cues": {
+  "boom": {
+   "t": 0,
+   "sfx": "boom"
+  },
+  "01-photo.in": {
+   "t": 6.537,
+   "sfx": "whoosh"
+  },
+  "02-headline.in": {
+   "t": 13.515,
+   "sfx": "whoosh"
+  },
+  "02-headline.big": {
+   "t": 13.565,
+   "sfx": "thud"
+  },
+  "03-number.in": {
+   "t": 18.926,
+   "sfx": "whoosh"
+  },
+  "03-number.n0": {
+   "t": 19.595,
+   "sfx": "ticks12"
+  },
+  "03-number.n0end": {
+   "t": 20.595,
+   "sfx": "stamp"
+  },
+  "03-number.n1": {
+   "t": 21.872,
+   "sfx": "ticks12"
+  },
+  "03-number.n1end": {
+   "t": 22.872,
+   "sfx": "stamp"
+  },
+  "04-photo.in": {
+   "t": 24.748,
+   "sfx": "whoosh"
+  },
+  "05-photo.in": {
+   "t": 31.922,
+   "sfx": "whoosh"
+  },
+  "06-photo.in": {
+   "t": 37.627,
+   "sfx": "whoosh"
+  },
+  "06-photo.q": {
+   "t": 37.727,
+   "sfx": "stamp"
+  },
+  "06-photo.cta": {
+   "t": 37.727,
+   "sfx": "pop"
+  }
+ },
+ "sources": [
+  "BBC: https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
+  "The Independent: https://www.independent.co.uk/news/world/middle-east/israel-anti-arab-protests-eisenkot-netanyahu-tel-aviv-b3108754.html",
+  "Middle East Eye: https://www.middleeasteye.net/live-blog/live-blog-update/pro-netanyahu-protesters-clash-israeli-police-set-fire"
+ ],
+ "date": "Dec 27, 2026",
+ "region": "Israel",
+ "tension": "03-number"
+}
