@@ -1,0 +1,204 @@
+{
+ "id": "2308-short",
+ "flavor": "mystery",
+ "format": "short",
+ "style": "journalism",
+ "tone": "tragedy",
+ "comp": "atlas",
+ "design": "atlas",
+ "voice": "ms:en-US-SerenaMultilingualNeural",
+ "date": "Dec 27, 2026",
+ "region": "Russia",
+ "title": "Ukraine Strikes Russia With Domestic Ballistic Missiles #shorts",
+ "story": "Ukraine strikes Russia with domestic ballistic missiles for first time",
+ "sources": [
+  "DW: https://www.dw.com/en/ukraine-strikes-russia-with-domestic-ballistic-missiles-for-first-time/a-80301714?maca=en-rss-en-all-1573-rdf",
+  "The Independent: https://www.independent.co.uk/news/world/europe/ukraine-russia-war-live-trump-putin-zelensky-ceasefire-missiles-b3108793.html",
+  "Newsweek: https://www.newsweek.com/zelensky-reveals-war-first-as-ukrainian-ballistic-missile-strikes-in-russia-12876969",
+  "Fox News: https://www.foxnews.com/world/russia-launches-deadly-ballistic-missile-attack-ukraine-immediately-after-christmas-ceasefire-ends",
+  "The Moscow Times: https://www.themoscowtimes.com/2026/12/27/ukraine-strikes-russian-arms-plant-using-domestic-missile-zelensky-says-a812622"
+ ],
+ "image_queries": [
+  "Elektrodetal Karachev",
+  "Kyiv apartment damage"
+ ],
+ "footage_queries": [
+  "Bryansk region Russia",
+  "Karachev Bryansk",
+  "Kyiv air raid",
+  "Kyiv damaged building",
+  "Volodymyr Zelenskyy speech",
+  "Patriot missile system",
+  "military missile launch",
+  "missile factory Russia",
+  "Kyiv energy infrastructure",
+  "Moscow Times office"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "Ukrainian forces just struck Russia with domestic ballistic missiles for the very first time.",
+   "src": "The Independent",
+   "vis": {
+    "type": "headline",
+    "kicker": "FIRST STRIKE",
+    "big": "UKRAINE HITS | RUSSIA",
+    "sub": "Domestic missiles used on target",
+    "subAt": "target",
+    "photo": "img-0.jpg",
+    "see": "Bryansk region Russia",
+    "credit": "File photo: Diesellokophren, CC0"
+   }
+  },
+  {
+   "id": "01-photo",
+   "text": "President Volodymyr Zelenskyy said they hit the Elektrodetal plant in the Bryansk region.",
+   "src": "DW",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-0.mp4",
+    "see": "Volodymyr Zelenskyy",
+    "caption": "Zelenskyy announces missile strike",
+    "at": "plant",
+    "credit": "FILE FOOTAGE: Space Launch Delta 30, 2026, Public domain (US government, DVIDS)"
+   },
+   "say": "President Vuh-lod-ih-meer Zelenskyy said they hit the Uh-lektro-duh-tall plant in the Bree-onsk region."
+  },
+  {
+   "id": "02-number",
+   "text": "Bryansk Governor Egor Kovalchuk reported three people were killed in the missile strike.",
+   "src": "DW",
+   "vis": {
+    "type": "number",
+    "title": "Reported Casualties",
+    "items": [
+     {
+      "value": "3",
+      "label": "people killed in Bryansk",
+      "at": "three"
+     }
+    ],
+    "bg": "clip-0.mp4",
+    "credit": "FILE FOOTAGE: Space Launch Delta 30, 2026, Public domain (US government, DVIDS)"
+   },
+   "say": "Bree-onsk Governor Egorr Koh-vahl-chook reported three people were killed in the missile strike."
+  },
+  {
+   "id": "03-headline",
+   "text": "But the extent of any damage to the plant could not be independently verified.",
+   "src": "Newsweek",
+   "vis": {
+    "type": "headline",
+    "kicker": "VERIFICATION",
+    "big": "DAMAGE UNCONFIRMED | BY NEWSWEEK",
+    "sub": "Extent of impact unclear",
+    "subAt": "verified",
+    "photo": "img-2.jpg",
+    "see": "Karachev Bryansk",
+    "credit": "File photo: Анатолий Таранцов, CC BY 3.0"
+   }
+  },
+  {
+   "id": "04-photo",
+   "text": "Meanwhile, Russian strikes on Kyiv hit apartment buildings and power infrastructure.",
+   "src": "Fox News",
+   "vis": {
+    "type": "photo",
+    "photo": "img-3.jpg",
+    "see": "Kyiv damaged building",
+    "caption": "Kyiv infrastructure hit",
+    "at": "infrastructure",
+    "credit": "File photo: Kisnaak, CC BY-SA 4.0"
+   },
+   "say": "Meanwhile, Russian strikes on Keev hit apartment buildings and power infrastructure."
+  },
+  {
+   "id": "05-number",
+   "text": "Kyiv Mayor Vitali Klitschko reported one person was killed and six injured in Sunday attacks.",
+   "src": "DW",
+   "vis": {
+    "type": "number",
+    "title": "Kyiv Strikes",
+    "items": [
+     {
+      "value": "1",
+      "label": "person killed",
+      "at": "one"
+     },
+     {
+      "value": "6",
+      "label": "people injured",
+      "at": "six"
+     }
+    ]
+   },
+   "say": "Keev Mayor Vitali Klitschko reported one person was killed and six injured in Sunday attacks."
+  },
+  {
+   "id": "06-outro",
+   "text": "Will domestic missiles change the war? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "Will domestic missiles change the war?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Diesellokophren, CC0",
+   "page": "https://commons.wikimedia.org/wiki/File:%D0%A2%D0%AD%D0%9C18%D0%94%D0%9C-963,_Russia,_Bryansk_region,_Bryansk_Engineering_Plant_(Trainpix_161521).jpg",
+   "title": "ТЭМ18ДМ-963, Russia, Bryansk region, Bryansk Engineering Plant (Trainpix 161521).jpg",
+   "q": "Bryansk region Russia"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: The Presidential Office of Ukraine, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Volodymyr_Zelenskyy_address_the_nation_following_the_Kramatorsk_railway_station_attack.jpg",
+   "title": "Volodymyr Zelenskyy address the nation following the Kramatorsk railway station attack.jpg",
+   "q": "Volodymyr Zelenskyy"
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: Анатолий Таранцов, CC BY 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Karachev,_Bryansk_Oblast,_Russia_-_panoramio_(38).jpg",
+   "title": "Karachev, Bryansk Oblast, Russia - panoramio (38).jpg",
+   "q": "Karachev Bryansk"
+  },
+  {
+   "file": "img-3.jpg",
+   "credit": "File photo: Kisnaak, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:A_damaged_building_in_Kyiv_after_the_invasion_of_Russian_troops_p2.jpg",
+   "title": "A damaged building in Kyiv after the invasion of Russian troops p2.jpg",
+   "q": "Kyiv damaged building"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: Space Launch Delta 30, 2026, Public domain (US government, DVIDS)",
+   "old": true,
+   "rel": true,
+   "page": "https://www.dvidshub.net/video/999041/wrocc-b-roll-gt-255-icbm-test-launch",
+   "title": "WROCC B-Roll of GT 255: ICBM Test Launch",
+   "q": "military missile launch",
+   "seg": 0
+  }
+ ],
+ "ipa": {
+  "Keev": "ˈkiːv",
+  "Vuh-lod-ih-meer": "vəˈlɑːdɪmɪɹ",
+  "Uh-lektro-duh-tall": "ᵻˈlɛktɹoʊdɪˈtɑːl",
+  "Bree-onsk": "bɹiˈɑːnsk",
+  "Egorr": "ˈɛɡɔːɹ",
+  "Koh-vahl-chook": "koʊvɑːlˈtʃʊk"
+ },
+ "ms_voice": "en-US-Serena:DragonHDLatestNeural",
+ "ms_fallback": "en-US-SerenaMultilingualNeural",
+ "ms_rate": "+0%",
+ "ms_pitch": "+0Hz",
+ "ms_volume": "+0%",
+ "ms_punch": "soft"
+}
