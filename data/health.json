@@ -1,25 +1,6 @@
 {
  "checks": [
   {
-   "at": "2026-12-21T09:16:21.203Z",
-   "ok": false,
-   "problems": [
-    {
-     "what": "Run 50757026727 failed",
-     "detail": "Azure voice failed: check AZURE_SPEECH_KEY / region, or the free monthly limit.",
-     "fix": "human",
-     "log": "make\tMake the video\t2026-12-21T08:44:38.4907959Z if (spec.pronunciation_hold?.length) throw new Error(`pronunciation still wrong for: ${spec.pronunciation_hold.join(', ')} (add a respelling to kit/qa/news-terms.tsv); not uploaded`);\nmake\tMake the video\t2026-12-21T08:44:38.4909376Z Error: pronunciation still wrong for: Snohomish (add a respelling to kit/qa/news-terms.tsv); not uploaded\nmake\tMake the video\t2026-12-21T08:44:38.4971159Z UPLOAD FAILED: \nmake\tMake the video\t2026-12-21T08:44:38.5403295Z ##[error]Process completed with exit code 1."
-    },
-    {
-     "what": "Run 50752750341 failed",
-     "detail": "Azure voice failed: check AZURE_SPEECH_KEY / region, or the free monthly limit.",
-     "fix": "human",
-     "log": "make\tUNKNOWN STEP\t2026-12-21T08:14:27.9035299Z Error: pronunciation still wrong for: Malaysia, Nasional, Malaysian (add a respelling to kit/qa/news-terms.tsv); not uploaded\nmake\tUNKNOWN STEP\t2026-12-21T08:14:27.9097414Z UPLOAD FAILED: \nmake\tUNKNOWN STEP\t2026-12-21T08:14:27.9506197Z ##[error]Process completed with exit code 1.\nmake\tUNKNOWN STEP\t2026-12-21T08:14:28.9781367Z (node:8653) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.\nmake\tUNKNOWN STEP\t2026-12-21T08:14:30.9612709Z ^[[36;1mgit commit -qm \"story: $(cat .last-story 2>/dev/null || echo failed run)\"^[[0m\nmake\tUNKNOWN STEP\t2026-12-21T08:14:30.9613205Z ^[[36;1m# several runs can finish together: retry, and on a clash keep this run's records (never fails the run)^[[0m"
-    }
-   ],
-   "actions": []
-  },
-  {
    "at": "2026-12-21T09:44:11.638Z",
    "ok": false,
    "problems": [
@@ -9057,7 +9038,32 @@
    "actions": [
     "restarted the hourly Short chain"
    ]
+  },
+  {
+   "at": "2026-12-27T00:05:37.939Z",
+   "ok": false,
+   "problems": [
+    {
+     "what": "Hourly Short is late",
+     "detail": "last one uploaded 1.8 h ago: https://youtube.com/shorts/s_W8Cfmo2U4"
+    },
+    {
+     "what": "Run 52019733141 failed",
+     "detail": "The script did not pass the format gate.",
+     "fix": "retry",
+     "log": "make\tMake the video\t2026-12-27T00:04:35.8948852Z if (!out) throw new Error('script failed the format gate');\nmake\tMake the video\t2026-12-27T00:04:35.8949709Z Error: script failed the format gate\nmake\tMake the video\t2026-12-27T00:04:35.9032550Z ##[error]Process completed with exit code 1."
+    },
+    {
+     "what": "Run 52019177341 failed",
+     "detail": "No story passed the fact check this hour (fewer than 2 independent outlets). Nothing was published, on purpose.",
+     "fix": "retry",
+     "log": "make\tMake the video\t2026-12-26T23:08:33.5358917Z if (!story) throw new Error('no candidate had 2+ independent sources; nothing made');\nmake\tMake the video\t2026-12-26T23:08:33.5359622Z Error: no candidate had 2+ independent sources; nothing made\nmake\tMake the video\t2026-12-26T23:08:33.5452467Z ##[error]Process completed with exit code 1."
+    }
+   ],
+   "actions": [
+    "restarted the hourly Short chain"
+   ]
   }
  ],
- "status": "Hourly Short is late; Run 52019177341 failed"
+ "status": "Hourly Short is late; Run 52019733141 failed; Run 52019177341 failed"
 }
