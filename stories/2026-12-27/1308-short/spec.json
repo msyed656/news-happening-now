@@ -1,0 +1,343 @@
+{
+ "id": "1308-short",
+ "flavor": "care",
+ "format": "short",
+ "style": "journalism",
+ "tone": "conflict",
+ "comp": "atlas",
+ "design": "atlas",
+ "voice": "ms:en-US-BrianNeural",
+ "date": "Dec 27, 2026",
+ "region": "Finland",
+ "title": "Finland Shoots Down Russian Missile As EU And NATO Back Helsinki #shorts",
+ "story": "EU, NATO leaders stand behind Finland after shooting down Russian missile",
+ "sources": [
+  "The Hill: https://thehill.com/policy/international/6302738-finland-shoots-down-russian-missile/",
+  "BBC: https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss",
+  "PBS News: https://www.pbs.org/newshour/show/news-wrap-finland-says-object-shot-down-in-its-airspace-was-likely-a-russian-missile"
+ ],
+ "image_queries": [
+  "Alexander Stubb",
+  "Mark Rutte"
+ ],
+ "footage_queries": [
+  "Finland border",
+  "Helsinki",
+  "NATO headquarters",
+  "European Commission",
+  "Russian flag",
+  "Finnish flag",
+  "military jet",
+  "radar screen",
+  "Port of Finland",
+  "Havukkamaki"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "Finland shot down an unidentified object crossing its eastern border, later identified as a Russian cruise missile.",
+   "src": "The Hill",
+   "vis": {
+    "type": "headline",
+    "kicker": "BORDER INCIDENT",
+    "big": "FINLAND SHOOTS DOWN | RUSSIAN MISSILE",
+    "sub": "Object identified as Kh-101",
+    "subAt": "Kh-101",
+    "photo": "clip-1.mp4",
+    "see": "Finland border",
+    "credit": "Footage: Wikimedia Commons, 2026, CC BY 4.0",
+    "photo2": "img-4.jpg",
+    "credit2": "File photo: Kynnap, CC BY 4.0"
+   }
+  },
+  {
+   "id": "01-photo",
+   "text": "Air Force Commander Maj Gen Timo Herranen says the missile flew toward a major ammunition depot after Russian air traffic control warned Finnish counterparts.",
+   "src": "BBC",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-3.mp4",
+    "caption": "Depot path warned",
+    "at": "warned",
+    "see": "Helsinki",
+    "credit": "FILE FOOTAGE: Kulttuurinavigaattori, 2020, CC BY-SA 4.0"
+   },
+   "say": "Air Force Commander Maj Gen Timo Heh-rah-nen says the missile flew toward a major ammunition depot after Russian air traffic control warned Finnish counterparts."
+  },
+  {
+   "id": "02-headline",
+   "text": "President Alexander Stubb calls the incident extremely serious, but adds his assessment is that Finland is not facing a military threat.",
+   "src": "BBC",
+   "vis": {
+    "type": "headline",
+    "kicker": "OFFICIAL REACTION",
+    "big": "NO DIRECT | MILITARY THREAT",
+    "sub": "Says President Alexander Stubb",
+    "subAt": "Stubb",
+    "photo": "clip-2.mp4",
+    "see": "Alexander Stubb",
+    "credit": "Footage: Wikimedia Commons, 2026, CC BY 4.0"
+   }
+  },
+  {
+   "id": "03-quote",
+   "text": "NATO Secretary General Mark Rutte calls it yet another dangerous incident resulting from Russia's war on Ukraine and backs Finland fully.",
+   "src": "The Hill",
+   "vis": {
+    "type": "quote",
+    "quote": "NATO stands in full solidarity with our Ally, Finland.",
+    "who": "Mark Rutte, NATO Secretary General",
+    "at": "fully",
+    "photo": "clip-4.mp4",
+    "see": "Mark Rutte",
+    "credit": "FILE FOOTAGE: Kulttuurinavigaattori, 2020, CC BY-SA 4.0",
+    "bg": "clip-4.mp4"
+   },
+   "say": "NATO Secretary General Mark Rootuh calls it yet another dangerous incident resulting from Russia's war on Ukraine and backs Finland fully."
+  },
+  {
+   "id": "04-photo",
+   "text": "European Commission President Ursula von der Leyen commends the swift response and says such reckless actions are completely unacceptable.",
+   "src": "The Hill",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-0.mp4",
+    "caption": "EU stands by Finland",
+    "at": "unacceptable",
+    "see": "European Commission",
+    "credit": "Footage: Wikimedia Commons, 2026, CC BY 4.0"
+   },
+   "say": "European Commission President Ersuluh von der Leyen commends the swift response and says such reckless actions are completely unacceptable."
+  },
+  {
+   "id": "05-list",
+   "text": "Authorities in Helsinki summoned the Russian ambassador and launched an immediate investigation into the territorial violation.",
+   "src": "BBC",
+   "vis": {
+    "type": "list",
+    "title": "Helsinki Response",
+    "items": [
+     {
+      "label": "Summoned Russian ambassador",
+      "at": "ambassador"
+     },
+     {
+      "label": "Launched investigation",
+      "at": "investigation"
+     }
+    ],
+    "bg": "clip-5.mp4",
+    "credit": "FILE FOOTAGE: Kulttuurinavigaattori, 2020, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "06-outro",
+   "text": "How should NATO bolster defenses without escalating tensions? Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How should NATO bolster defenses?",
+    "cta": "Follow for news every hour",
+    "bg": "clip-0.mp4",
+    "credit": "Footage: Wikimedia Commons, 2026, CC BY 4.0"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Finnish Border Guard, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Finland-Russia_border_markers.jpg",
+   "title": "Finland-Russia border markers.jpg",
+   "q": "Finland border"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: Alvesgaspar, CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Helsinki_July_2013-27a.jpg",
+   "title": "Helsinki July 2013-27a.jpg",
+   "q": "Helsinki"
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: Kynnap, CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Alexander_Stubb_in_2024_(cropped).jpg",
+   "title": "Alexander Stubb in 2024 (cropped).jpg",
+   "q": "Alexander Stubb"
+  },
+  {
+   "file": "img-3.jpg",
+   "credit": "File photo: European Commission (Christophe Licoppe), CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Mark_Rutte,_23.03.23_(cropped).jpg",
+   "title": "Mark Rutte, 23.03.23 (cropped).jpg",
+   "q": "Mark Rutte"
+  },
+  {
+   "file": "img-4.jpg",
+   "credit": "File photo: Kynnap, CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Alexander_Stubb_2024_(2).jpg",
+   "title": "Alexander Stubb 2024 (2).jpg",
+   "q": "Alexander Stubb"
+  },
+  {
+   "file": "img-5.jpg",
+   "credit": "File photo: PRESIDENT OF UKRAINE VOLODYMYR ZELENSKYY Official website, CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Mark_Rutte,_Kyiv,_2022.jpg",
+   "title": "Mark Rutte, Kyiv, 2022.jpg",
+   "q": "Mark Rutte"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "Footage: Wikimedia Commons, 2026, CC BY 4.0",
+   "old": false,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:European_Commission_Executive_Vice-President_Raffaele_FITTO_in_Finland_-_Arrival_of_the_EVP_Raffaele_Fitto_at_Arctic_Circle_in_Rovaniemi,_Finland_(1_Shots)_(I-299594-INT-1%2B001).webm",
+   "title": "European Commission Executive Vice-President Raffaele FITTO in Finland - Arrival of the EVP Raffaele Fitto at Arctic Circle in Rovaniemi, Finland (1 Shots) (I-299594-INT-1+001).webm",
+   "q": "European Commission",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "Footage: Wikimedia Commons, 2026, CC BY 4.0",
+   "old": false,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:European_Commission_Executive_Vice-President_Raffaele_FITTO_in_Finland_-_Arrival_of_the_EVP_Raffaele_Fitto_at_Arctic_Circle_in_Rovaniemi,_Finland_(1_Shots)_(I-299594-INT-1%2B001).webm",
+   "title": "European Commission Executive Vice-President Raffaele FITTO in Finland - Arrival of the EVP Raffaele Fitto at Arctic Circle in Rovaniemi, Finland (1 Shots) (I-299594-INT-1+001).webm",
+   "q": "European Commission",
+   "seg": 1
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "Footage: Wikimedia Commons, 2026, CC BY 4.0",
+   "old": false,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:European_Commission_Executive_Vice-President_Raffaele_FITTO_in_Finland_-_Arrival_of_the_EVP_Raffaele_Fitto_at_Arctic_Circle_in_Rovaniemi,_Finland_(1_Shots)_(I-299594-INT-1%2B001).webm",
+   "title": "European Commission Executive Vice-President Raffaele FITTO in Finland - Arrival of the EVP Raffaele Fitto at Arctic Circle in Rovaniemi, Finland (1 Shots) (I-299594-INT-1+001).webm",
+   "q": "European Commission",
+   "seg": 2
+  },
+  {
+   "file": "clip-3.mp4",
+   "credit": "FILE FOOTAGE: Kulttuurinavigaattori, 2020, CC BY-SA 4.0",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Aleksanteri_II_1894_Helsinki_Finland.webm",
+   "title": "Aleksanteri II 1894 Helsinki Finland.webm",
+   "q": "Helsinki",
+   "seg": 0
+  },
+  {
+   "file": "clip-4.mp4",
+   "credit": "FILE FOOTAGE: Kulttuurinavigaattori, 2020, CC BY-SA 4.0",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Aleksanteri_II_1894_Helsinki_Finland.webm",
+   "title": "Aleksanteri II 1894 Helsinki Finland.webm",
+   "q": "Helsinki",
+   "seg": 1
+  },
+  {
+   "file": "clip-5.mp4",
+   "credit": "FILE FOOTAGE: Kulttuurinavigaattori, 2020, CC BY-SA 4.0",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Aleksanteri_II_1894_Helsinki_Finland.webm",
+   "title": "Aleksanteri II 1894 Helsinki Finland.webm",
+   "q": "Helsinki",
+   "seg": 2
+  },
+  {
+   "file": "clip-6.mp4",
+   "credit": "FILE FOOTAGE: The Trump White House, 2025, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:President_Trump_has_a_Pull-Aside_with_the_President_of_the_European_Commission_(20250923).webm",
+   "title": "President Trump has a Pull-Aside with the President of the European Commission (20250923).webm",
+   "q": "European Commission",
+   "seg": 0
+  },
+  {
+   "file": "clip-7.mp4",
+   "credit": "FILE FOOTAGE: The Trump White House, 2025, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:President_Trump_has_a_Pull-Aside_with_the_President_of_the_European_Commission_(20250923).webm",
+   "title": "President Trump has a Pull-Aside with the President of the European Commission (20250923).webm",
+   "q": "European Commission",
+   "seg": 1
+  },
+  {
+   "file": "clip-8.mp4",
+   "credit": "FILE FOOTAGE: The Trump White House, 2025, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:President_Trump_has_a_Pull-Aside_with_the_President_of_the_European_Commission_(20250923).webm",
+   "title": "President Trump has a Pull-Aside with the President of the European Commission (20250923).webm",
+   "q": "European Commission",
+   "seg": 2
+  },
+  {
+   "file": "clip-9.mp4",
+   "credit": "FILE FOOTAGE: MKFI, 2014, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Parachuting_with_Finnish_flag_Tour_de_Sky_Oulu_2014-08-10.webm",
+   "title": "Parachuting with Finnish flag Tour de Sky Oulu 2014-08-10.webm",
+   "q": "Finnish flag",
+   "seg": 0
+  },
+  {
+   "file": "clip-10.mp4",
+   "credit": "FILE FOOTAGE: John F. Kennedy Center for the Performing Arts webcam, 2025, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:DC_Earthcam_video_captures_the_moment_regional_jet_collides_with_military_helicopter.webm",
+   "title": "DC Earthcam video captures the moment regional jet collides with military helicopter.webm",
+   "q": "military jet",
+   "seg": 0
+  },
+  {
+   "file": "clip-11.mp4",
+   "credit": "FILE FOOTAGE: John F. Kennedy Center for the Performing Arts webcam, 2025, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:DC_Earthcam_video_captures_the_moment_regional_jet_collides_with_military_helicopter.webm",
+   "title": "DC Earthcam video captures the moment regional jet collides with military helicopter.webm",
+   "q": "military jet",
+   "seg": 1
+  },
+  {
+   "file": "clip-12.mp4",
+   "credit": "FILE FOOTAGE: anotherview, 2022, CC BY 3.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Aerial_views_of_the_Port_of_Naantali_Finland_at_sunset.webm",
+   "title": "Aerial views of the Port of Naantali Finland at sunset.webm",
+   "q": "Port of Finland",
+   "seg": 0
+  },
+  {
+   "file": "clip-13.mp4",
+   "credit": "FILE FOOTAGE: anotherview, 2022, CC BY 3.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Aerial_views_of_the_Port_of_Naantali_Finland_at_sunset.webm",
+   "title": "Aerial views of the Port of Naantali Finland at sunset.webm",
+   "q": "Port of Finland",
+   "seg": 1
+  }
+ ],
+ "ipa": {
+  "Heh-rah-nen": "hɛɹˈɑːnɛn",
+  "Rootuh": "ɹˈuːtə",
+  "Ersuluh": "ˈɜːɹsələ"
+ },
+ "ms_voice": "en-US-Brian:DragonHDLatestNeural",
+ "ms_fallback": "en-US-BrianNeural",
+ "ms_rate": "+0%",
+ "ms_pitch": "+0Hz",
+ "ms_volume": "+0%",
+ "ms_punch": "soft"
+}
