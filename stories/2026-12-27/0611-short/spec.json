@@ -1,0 +1,190 @@
+{
+ "id": "0611-short",
+ "flavor": "news",
+ "format": "short",
+ "style": "editorial",
+ "tone": "conflict",
+ "comp": "atlas",
+ "design": "atlas",
+ "voice": "ms:en-US-BrianNeural",
+ "date": "Dec 27, 2026",
+ "region": "Washington D.C.",
+ "title": "DOJ Asks For New Judge In D.C. Lawsuit Over Trump Projects #shorts",
+ "story": "DOJ asks for new judge in legal dispute with D.C. over Trump’s projects",
+ "sources": [
+  "The Hill: https://thehill.com/regulation/court-battles/6301544-trump-dc-renovations-ncpc-vote/",
+  "KVAL: https://kval.com/news/nation-world/doj-seeks-new-judge-in-lawsuit-over-trumps-dc-projects"
+ ],
+ "image_queries": [
+  "Washington D.C. skyline",
+  "U.S. Department of Justice building"
+ ],
+ "footage_queries": [
+  "Washington D.C. skyline",
+  "U.S. Department of Justice building",
+  "Lincoln Memorial Washington D.C.",
+  "East Potomac Park Washington D.C.",
+  "U.S. Capitol building"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "The Justice Department asked a federal court to reassign a lawsuit challenging President Trump's Washington D.C. projects.",
+   "src": "KVAL",
+   "vis": {
+    "type": "headline",
+    "kicker": "COURT CONFLICT",
+    "big": "DOJ Asks For | New Judge",
+    "sub": "Lawsuit over D.C. projects",
+    "subAt": "lawsuit",
+    "photo": "img-0.jpg",
+    "see": "U.S. Department of Justice building",
+    "credit": "File photo: Harris &amp; Ewing, photographer, Public domain"
+   }
+  },
+  {
+   "id": "01-headline",
+   "text": "In a Saturday filing, the DOJ accused D.C. Attorney General Brian Schwalb of a blatant attempt to judge shop.",
+   "src": "KVAL",
+   "vis": {
+    "type": "headline",
+    "kicker": "LEGAL FILING",
+    "big": "DOJ Accuses | Attorney General",
+    "sub": "Attempt to judge shop",
+    "subAt": "filing",
+    "photo": "clip-1.mp4",
+    "see": "Brian Schwalb",
+    "credit": "FILE FOOTAGE: G. Edward Johnson, 2024, CC BY 4.0"
+   }
+  },
+  {
+   "id": "02-headline",
+   "text": "The National Capital Planning Commission is scheduled to hold a vote on December 31 on plans to overhaul East Potomac Park and the Tidal Basin.",
+   "src": "The Hill, KVAL",
+   "vis": {
+    "type": "headline",
+    "kicker": "NCPC VOTE",
+    "big": "Upcoming Vote | On December 31",
+    "sub": "East Potomac Park plans",
+    "subAt": "December",
+    "photo": "clip-0.mp4",
+    "see": "East Potomac Park Washington D.C.",
+    "credit": "FILE FOOTAGE: G. Edward Johnson, 2024, CC BY 4.0"
+   }
+  },
+  {
+   "id": "03-headline",
+   "text": "D.C. Attorney General Brian Schwalb and D.C. Council Chair Phil Mendelson filed a lawsuit to block the meeting.",
+   "src": "The Hill",
+   "vis": {
+    "type": "headline",
+    "kicker": "LAWSUIT FILED",
+    "big": "Officials Seek | To Block Meeting",
+    "sub": "Bypassed preservation assessments",
+    "subAt": "lawsuit",
+    "photo": "img-1.jpg",
+    "see": "Washington D.C.",
+    "credit": "File photo: Carol M. Highsmith, Public domain"
+   }
+  },
+  {
+   "id": "04-headline",
+   "text": "U.S. District Judge Ana Reyes is weighing the request to block the meeting and set a Monday deadline for the DOJ to respond.",
+   "src": "The Hill",
+   "vis": {
+    "type": "headline",
+    "kicker": "JUDGE WEIGHS IN",
+    "big": "Deadline Set | For Monday Response",
+    "sub": "Judge Ana Reyes presiding",
+    "subAt": "deadline",
+    "photo": "img-2.jpg",
+    "see": "Ana Reyes",
+    "credit": "File photo: Judgefloro, CC0"
+   },
+   "say": "U.S. District Judge Ana Ray-ess is weighing the request to block the meeting and set a Monday deadline for the DOJ to respond."
+  },
+  {
+   "id": "05-outro",
+   "text": "How should courts handle last minute disputes over major urban development projects? Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How should courts handle last minute disputes?",
+    "cta": "Follow for news every hour",
+    "bg": "clip-0.mp4",
+    "credit": "FILE FOOTAGE: G. Edward Johnson, 2024, CC BY 4.0"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Harris &amp; Ewing, photographer, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:U.S._Department_of_Justice_building_under_construction._Washington,_D.C._LCCN2016890116.jpg",
+   "title": "U.S. Department of Justice building under construction. Washington, D.C. LCCN2016890116.jpg",
+   "q": "U.S. Department of Justice building"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: Carol M. Highsmith, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:July_4th_fireworks,_Washington,_D.C._(LOC).jpg",
+   "title": "July 4th fireworks, Washington, D.C. (LOC).jpg",
+   "q": "Washington D.C."
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: Judgefloro, CC0",
+   "page": "https://commons.wikimedia.org/wiki/File:07759jfA.P._Reyes_Street_Santa_Ana_Park_Circuit_Carmona_Tejeros_Makatifvf_28.jpg",
+   "title": "07759jfA.P. Reyes Street Santa Ana Park Circuit Carmona Tejeros Makatifvf 28.jpg",
+   "q": "Ana Reyes"
+  },
+  {
+   "file": "img-3.jpg",
+   "credit": "File photo: Another Believer, CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Capitol_Skyline_Hotel,_Washington,_D.C._(2013).jpg",
+   "title": "Capitol Skyline Hotel, Washington, D.C. (2013).jpg",
+   "q": "Washington D.C. skyline"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: G. Edward Johnson, 2024, CC BY 4.0",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Area_Closed_East_Potomac_Park_Washington_DC_2024-01-13_08-43-36_1.webm",
+   "title": "Area Closed East Potomac Park Washington DC 2024-01-13 08-43-36 1.webm",
+   "q": "East Potomac Park Washington D.C.",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: G. Edward Johnson, 2024, CC BY 4.0",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Area_Closed_East_Potomac_Park_Washington_DC_2024-01-13_08-43-36_1.webm",
+   "title": "Area Closed East Potomac Park Washington DC 2024-01-13 08-43-36 1.webm",
+   "q": "East Potomac Park Washington D.C.",
+   "seg": 1
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "FILE FOOTAGE: United States House of Representatives, 2021, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Mike_Pence_being_evacuated_from_U.S._Capitol.webm",
+   "title": "Mike Pence being evacuated from U.S. Capitol.webm",
+   "q": "U.S. Capitol building",
+   "seg": 0
+  }
+ ],
+ "ipa": {
+  "Ray-ess": "ˈɹeɪɛs"
+ },
+ "ms_voice": "en-US-Brian:DragonHDLatestNeural",
+ "ms_fallback": "en-US-BrianNeural",
+ "ms_rate": "+0%",
+ "ms_pitch": "+0Hz",
+ "ms_volume": "+0%",
+ "ms_punch": "soft"
+}
