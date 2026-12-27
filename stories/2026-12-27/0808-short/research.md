@@ -1,0 +1,32 @@
+# Kwanzaa marks 60 years as Detroit and other cities plan public celebrations
+
+**Fact Sheet: Kwanzaa 60th Anniversary and Public Celebrations**
+
+* **What Happened:** Kwanzaa reached its 60th anniversary, with Detroit and other U.S. cities planning and holding public celebrations featuring events like lighting a massive kinara, dancing, storytelling, poetry reading, marketplaces, and the Karamu feast. *(Outlets: HuffPop, The Business Standard, Latin Times, Yahoo)*
+* **Who:** 
+  * Founder: Maulana Karenga, an author, activist, and professor (described by Yahoo as a Black Studies professor with California State University, Long Beach). *(Outlets: HuffPost, The Business Standard, Latin Times, Yahoo)*
+  * Detroit participants and organizers: Gregory McKenzie (49, deputy chief executive at Alkebu-lan Village); Ruth McKenzie (Gregory’s mother); Kefentse K. Chike (Wayne State University African American studies professor); John Mason, Leeia Jackson, and Jeremiah Wheeler (Detroit event hosts mentioned by Latin Times); Desirae Tolbert (spokesperson for the Charles H. Wright Museum). *(Outlets: HuffPost, The Business Standard, Latin Times, Yahoo)*
+  * New York participants: Zohran Mamdani (Mayor of New York, noted by HuffPost and The Business Standard; specifically noted by HuffPost talking about Shirley Chisholm and Langston Hughes); Atiba T. Edwards (President and CEO of the Brooklyn Children’s Museum). *(Outlets: HuffPost, The Business Standard, Latin Times, Yahoo)*
+* **Where:** Cities hosting celebrations include Detroit, Philadelphia, Cleveland, Los Angeles, Atlanta, Washington (at the Smithsonian's Anacostia Community Museum), and New York (Brooklyn Children’s Museum). In Detroit, events took place at Spirit Plaza and Campus Martius Park, and at the Charles H. Wright Museum. *(Outlets: HuffPost, The Business Standard, Latin Times, Yahoo)*
+* **When:** The 60th anniversary and celebrations run from December 26, 2026, through January 1, 2027. The Karamu feast typically falls on December 31. *(Outlets: HuffPost, The Business Standard, Latin Times, Yahoo)*
+* **Key Numbers:** 
+  * 60 years since Kwanzaa's founding in December 1966. *(Outlets: HuffPost, The Business Standard, Latin Times, Yahoo)*
+  * 7 principles (Nguzo Saba), 7 candles, and a kinara standing more than 30 feet tall in Detroit. *(Outlets: HuffPost, The Business Standard, Latin Times, Yahoo)*
+  * Participation/Polling: A Pew Research Center survey puts American adult participation at 3%; 17% of Black adults mark Kwanzaa alongside Christmas while 2% observe it without Christmas; 28% of celebrants report lighting a kinara (based on a survey of 5,193 U.S. adults from Sept. 14–20). *(Outlets: Latin Times)*
+  * Campaign goal: A $60,000 campaign in Detroit to swap the wooden parts of its giant kinara for metal. *(Outlets: Latin Times)*
+* **What Officials Said (Short Quotes Copied Exactly):**
+  * *Gregory McKenzie:* “My mother decided she wanted something that had more principle, more constructive meaning.” / “Those seven principles are timeless... It’s an anchor to give (youth) focus and direction in how they can connect themselves to a way of thinking and a way of being that will cause them to be their best selves.” *(Outlets: HuffPost, The Business Standard)*
+  * *Zohran Mamdani:* “When we celebrate the Nguzo Saba, the seven principles of Kwanzaa, we celebrate the story of Black New York, past, present, and future.” / “It is a story of people, of pastors, of porters, of poets, who devoted their lives to a future they knew that they might never see themselves, planting seeds for a harvest they might never reap.” *(Outlets: HuffPost, The Business Standard)*
+  * *Atiba T. Edwards:* “We want to build character ... in kids in different ways.” / “Sometimes, (Kwanzaa) is celebrated in a home, in a smaller space, in a private space... We’re seeing much more public celebration of it. It’s designed to bring people of all faiths and backgrounds — or even those without faith — together.” *(Outlets: HuffPost, The Business Standard, Latin Times, Yahoo)*
+  * *Desirae Tolbert:* “I'm excited to see more families every year learn about the principles. To celebrate every night and to take something back with them as they continue into their new year.” / “If you look at each of the principles that we celebrate each day, these are core principles that everyone should embody...” *(Outlets: Yahoo)*
+* **What Is Confirmed vs. Not Yet Confirmed:** 
+  * *Confirmed:* Public events, museum programs, and city celebrations are scheduled and underway across cities like Detroit, New York, Philadelphia, Atlanta, Cleveland, Washington, and Los Angeles; former U.S. presidents have issued statements, and postal stamps have been issued. *(Outlets: HuffPost, The Business Standard, Latin Times, Yahoo)*
+  * *Not Yet Confirmed:* The outcome of Detroit's $60,000 fundraising campaign to replace the kinara's wooden parts with metal is not stated as completed. *(Outlets: Latin Times)*
+* **What Happens Next:** The weeklong holiday continues through January 1, 2027, with daily kinara lighting and events concluding with the Karamu feast on December 31, followed by community events extending into the New Year. *(Outlets: HuffPost, The Business Standard, Latin Times, Yahoo)*
+* **Brief Background:** Founded in December 1966 by Maulana Karenga following the Watts uprising, Kwanzaa emerged from the 1960s Black Freedom Movement to reconnect Black communities with African cultural traditions lost to the slave trade and to promote unity and liberation. The name comes from the Swahili phrase "matunda ya kwanza" ("first fruits"), with an extra "a" added for the seven children present at the first celebration. It is governed by seven principles (Nguzo Saba): Umoja, Kujichagulia, Ujima, Ujamaa, Nia, Kuumba, and Imani. It is a cultural celebration rather than a religious one, is not a federal holiday, and lacks a major commercial marketing machine. *(Outlets: HuffPost, The Business Standard, Latin Times, Yahoo)*
+
+## Sources
+- HuffPost: https://www.huffpost.com/entry/kwanzaa-60-years_n_6b307cf9e4b08ac840958975
+- The Business Standard: https://www.tbsnews.net/world/kwanzaa-marks-60-years-us-cities-prepare-public-celebrations-1643991
+- Latin Times: https://www.latintimes.com/kwanzaa-60th-anniversary-celebrations-us-603454
+- Yahoo: https://www.yahoo.com/lifestyle/family-relationships/articles/kwanzaa-celebrations-begin-know-holiday-182400420.html
