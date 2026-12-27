@@ -1,35 +1,6 @@
 {
  "checks": [
   {
-   "at": "2026-12-22T01:01:46.220Z",
-   "ok": false,
-   "problems": [
-    {
-     "what": "Hourly Short is late",
-     "detail": "last one uploaded 2.8 h ago: https://youtube.com/shorts/szogDAfEtVo"
-    },
-    {
-     "what": "Run 50921531434 failed",
-     "detail": "Render crashed (browser/memory).",
-     "fix": "retry",
-     "log": "make\tUNKNOWN STEP\t2026-12-21T23:42:44.6351469Z Error: pronunciation still wrong for: Gendron (add a respelling to kit/qa/news-terms.tsv); not uploaded\nmake\tUNKNOWN STEP\t2026-12-21T23:42:44.6416757Z UPLOAD FAILED: \nmake\tUNKNOWN STEP\t2026-12-21T23:42:44.6854031Z ##[error]Process completed with exit code 1.\nmake\tUNKNOWN STEP\t2026-12-21T23:42:45.6311985Z (node:4810) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.\nmake\tUNKNOWN STEP\t2026-12-21T23:42:47.2342431Z ^[[36;1mgit commit -qm \"story: $(cat .last-story 2>/dev/null || echo failed run)\"^[[0m\nmake\tUNKNOWN STEP\t2026-12-21T23:42:47.2342962Z ^[[36;1m# several runs can finish together: retry, and on a clash keep this run's records (never fails the run)^[[0m"
-    },
-    {
-     "what": "Run 50916207829 failed",
-     "detail": "The script did not pass the format gate.",
-     "fix": "retry",
-     "log": "make\tUNKNOWN STEP\t2026-12-21T23:08:12.1923543Z (node:3761) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.\nmake\tUNKNOWN STEP\t2026-12-21T23:08:38.1708718Z if (long ? spoken < 1100 : spoken < 80 || spoken > 160) throw new Error(`bad length ${spoken} words`);\nmake\tUNKNOWN STEP\t2026-12-21T23:08:38.1710816Z Error: bad length 164 words\nmake\tUNKNOWN STEP\t2026-12-21T23:08:38.1805178Z ##[error]Process completed with exit code 1.\nmake\tUNKNOWN STEP\t2026-12-21T23:08:38.7783545Z ^[[36;1mgit commit -qm \"story: $(cat .last-story 2>/dev/null || echo failed run)\"^[[0m\nmake\tUNKNOWN STEP\t2026-12-21T23:08:38.7784205Z ^[[36;1m# several runs can finish together: retry, and on a clash keep this run's records (never fails the run)^[[0m"
-    },
-    {
-     "what": "Run 50910611997 failed",
-     "detail": "Azure voice failed: check AZURE_SPEECH_KEY / region, or the free monthly limit.",
-     "fix": "human",
-     "log": "make\tUNKNOWN STEP\t2026-12-21T22:44:17.3140902Z Error: pronunciation still wrong for: Yair (add a respelling to kit/qa/news-terms.tsv); not uploaded\nmake\tUNKNOWN STEP\t2026-12-21T22:44:17.3209831Z UPLOAD FAILED: \nmake\tUNKNOWN STEP\t2026-12-21T22:44:17.3628729Z ##[error]Process completed with exit code 1.\nmake\tUNKNOWN STEP\t2026-12-21T22:44:18.6823929Z (node:5601) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.\nmake\tUNKNOWN STEP\t2026-12-21T22:44:20.8596837Z ^[[36;1mgit commit -qm \"story: $(cat .last-story 2>/dev/null || echo failed run)\"^[[0m\nmake\tUNKNOWN STEP\t2026-12-21T22:44:20.8597586Z ^[[36;1m# several runs can finish together: retry, and on a clash keep this run's records (never fails the run)^[[0m"
-    }
-   ],
-   "actions": []
-  },
-  {
    "at": "2026-12-22T01:03:43.834Z",
    "ok": false,
    "problems": [
@@ -9266,6 +9237,12 @@
   },
   {
    "at": "2026-12-27T15:20:32.229Z",
+   "ok": true,
+   "problems": [],
+   "actions": []
+  },
+  {
+   "at": "2026-12-27T15:32:52.513Z",
    "ok": true,
    "problems": [],
    "actions": []
