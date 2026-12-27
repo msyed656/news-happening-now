@@ -1,0 +1,181 @@
+{
+ "id": "0409-short",
+ "flavor": "care",
+ "format": "short",
+ "style": "journalism",
+ "tone": "conflict",
+ "comp": "atlas",
+ "design": "atlas",
+ "voice": "ms:en-US-SerenaMultilingualNeural",
+ "date": "Dec 27, 2026",
+ "region": "Tel Aviv, Israel",
+ "title": "Netanyahu Rallies Thousands Against Israel Government #shorts",
+ "story": "Netanyahu rallies thousands against Israel’s new government in Tel Aviv",
+ "sources": [
+  "NZ Herald: https://www.nzherald.co.nz/world/thousands-take-to-tel-aviv-streets-in-rally-against-israels-government/TWF3XEROYRH4HKGRU2SUPHLVHM/",
+  "anews: https://www.anews.com.tr/world/2026/12/26/thousands-of-israelis-gather-in-tel-aviv-for-netanyahu-led-protest-against-eisenkot-govt",
+  "The Japan Times: https://www.japantimes.co.jp/news/2026/12/27/world/politics/israel-government-rally-clashes/",
+  "The Guardian: https://www.theguardian.com/world/2026/dec/27/protest-eisenkot-government-israel-violent"
+ ],
+ "image_queries": [
+  "Tel Aviv skyline",
+  "Benjamin Netanyahu portrait"
+ ],
+ "footage_queries": [
+  "Tel Aviv street",
+  "Tel Aviv police",
+  "Benjamin Netanyahu speaking",
+  "Israel protest crowd",
+  "Tel Aviv highway"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "Thousands of protesters clashed with police in Tel Aviv during a rally called by Benjamin Netanyahu.",
+   "src": "The Japan Times",
+   "vis": {
+    "type": "headline",
+    "kicker": "TEL AVIV CLASHES",
+    "big": "Thousands Protest | New Government",
+    "sub": "Crowds gathered in the city",
+    "subAt": "city",
+    "photo": "img-0.jpg",
+    "see": "Tel Aviv protest",
+    "credit": "File photo: Rakoon, CC0",
+    "photo2": "img-4.jpg",
+    "credit2": "File photo: Avi Ohayon, CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "01-number",
+   "text": "Police deployed about 2,000 officers as crowds breached barriers and blocked a main highway.",
+   "src": "The Guardian",
+   "vis": {
+    "type": "number",
+    "title": "Police Deployed",
+    "items": [
+     {
+      "value": "2,000",
+      "label": "officers on duty",
+      "at": "officers"
+     }
+    ]
+   }
+  },
+  {
+   "id": "02-list",
+   "text": "The Japan Times and NZ Herald report that 31 officers were wounded and 29 protesters were arrested during the violence.",
+   "src": "The Japan Times",
+   "vis": {
+    "type": "list",
+    "title": "Casualties and Arrests",
+    "items": [
+     {
+      "label": "31 officers wounded",
+      "at": "wounded"
+     },
+     {
+      "label": "29 arrested",
+      "at": "arrested"
+     }
+    ]
+   }
+  },
+  {
+   "id": "03-quote",
+   "text": "Benjamin Netanyahu told supporters, Do not raise a hand against a police officer.",
+   "src": "NZ Herald",
+   "vis": {
+    "type": "quote",
+    "quote": "Do not raise a hand against a police officer.",
+    "who": "Benjamin Netanyahu, opposition leader",
+    "at": "officer",
+    "photo": "img-1.jpg",
+    "see": "Benjamin Netanyahu",
+    "credit": "File photo: Speaker of the house Boehner, Public domain"
+   }
+  },
+  {
+   "id": "04-quote",
+   "text": "Prime Minister Gadi Eisenkot called the protests dangerous incitement that threatens society.",
+   "src": "The Guardian",
+   "vis": {
+    "type": "quote",
+    "quote": "dangerous incitement",
+    "who": "Gadi Eisenkot, Prime Minister",
+    "at": "incitement"
+   }
+  },
+  {
+   "text": "The Japan Times noted that Gadi Eisenkot took office on December 10 after elections in late October.",
+   "src": "The Japan Times",
+   "vis": {
+    "type": "photo",
+    "photo": "img-2.jpg",
+    "caption": "Government Took Office",
+    "see": "December 10 government",
+    "credit": "File photo: Morio, CC BY-SA 3.0"
+   },
+   "id": "05-photo"
+  },
+  {
+   "id": "06-photo",
+   "text": "Eisenkot will convene a special National Security Council discussion on Sunday. What do you think? Tell us in the comments. Follow for news every hour.",
+   "src": "NZ Herald",
+   "vis": {
+    "type": "outro",
+    "photo": "img-3.jpg",
+    "caption": "National Security Council meeting",
+    "see": "Israel government meeting",
+    "at": "Sunday",
+    "q": "What do you think?",
+    "cta": "Follow for news every hour",
+    "credit": "File photo: Ynhockey, CC BY-SA 4.0"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Rakoon, CC0",
+   "page": "https://commons.wikimedia.org/wiki/File:20150812_August_2015_in_Tel_Aviv-_Protest_against_the_construction_of_the_Tel_Aviv_Light_Rail_22.jpg",
+   "title": "20150812 August 2015 in Tel Aviv- Protest against the construction of the Tel Aviv Light Rail 22.jpg",
+   "q": "Tel Aviv protest"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: Speaker of the house Boehner, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Benjamin_Netanyahu_Congress.jpg",
+   "title": "Benjamin Netanyahu Congress.jpg",
+   "q": "Benjamin Netanyahu"
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: Morio, CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Tokyo_Metropolitan_Government_Building_no1_Tocho_10_7_December_2003.jpg",
+   "title": "Tokyo Metropolitan Government Building no1 Tocho 10 7 December 2003.jpg",
+   "q": "December 10 government"
+  },
+  {
+   "file": "img-3.jpg",
+   "credit": "File photo: Ynhockey, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Tel_Aviv_Skyline_02.jpg",
+   "title": "Tel Aviv Skyline 02.jpg",
+   "q": "Tel Aviv skyline"
+  },
+  {
+   "file": "img-4.jpg",
+   "credit": "File photo: Avi Ohayon, CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Benjamin_Netanyahu_Portrait_February_2023_(3x4_cropped).jpg",
+   "title": "Benjamin Netanyahu Portrait February 2023 (3x4 cropped).jpg",
+   "q": "Benjamin Netanyahu portrait"
+  }
+ ],
+ "clips": [],
+ "ms_voice": "en-US-Serena:DragonHDLatestNeural",
+ "ms_fallback": "en-US-SerenaMultilingualNeural",
+ "ms_rate": "+0%",
+ "ms_pitch": "+0Hz",
+ "ms_volume": "+0%",
+ "ms_punch": "soft"
+}
