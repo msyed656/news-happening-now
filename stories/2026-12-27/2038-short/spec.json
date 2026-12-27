@@ -1,0 +1,260 @@
+{
+ "id": "2038-short",
+ "flavor": "care",
+ "format": "short",
+ "style": "journalism",
+ "tone": "serious",
+ "comp": "studio",
+ "voice": "ms:en-US-SerenaMultilingualNeural",
+ "date": "Dec 27, 2026",
+ "region": "East Coast",
+ "title": "Nor'easter Threatens East Coast With Flooding and Snow #shorts",
+ "story": "Powerful nor’easter threatens East Coast with flooding, damaging winds and heavy snow",
+ "sources": [
+  "Yahoo: https://www.yahoo.com/news/weather-news/articles/powerful-nor-easter-threatens-east-180250441.html",
+  "Weatherboy: https://weatherboy.com/noreaster-threatens-northeast-with-heavy-snow-flooding-and-wind/"
+ ],
+ "image_queries": [
+  "East Coast snow storm",
+  "coastal flooding storm"
+ ],
+ "footage_queries": [
+  "East Coast storm",
+  "coastal flooding",
+  "heavy snow New York",
+  "airport flight delays",
+  "Boston storm",
+  "Nor easter waves",
+  "blizzard conditions",
+  "Appalachian snow",
+  "Washington DC rain",
+  "New York rain"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "About 63 million people are under flood alerts as a powerful nor'easter hits the East Coast.",
+   "src": "Yahoo",
+   "vis": {
+    "type": "headline",
+    "kicker": "COASTAL STORM",
+    "big": "63 Million Under Alerts | Flooding Threat",
+    "sub": "Yahoo reports massive flood alerts",
+    "subAt": "million",
+    "photo": "img-2.jpg",
+    "see": "East Coast storm",
+    "credit": "File photo: Provided by the SeaWiFS Project, NASA/Goddard Space Flight C, Public domain"
+   },
+   "say": "About 63 million people are under flood alerts as a powerful naw-eest-er hits the East Coast."
+  },
+  {
+   "id": "01-number",
+   "text": "Yahoo reports more than 3,400 U.S. flights were delayed and 794 canceled.",
+   "src": "Yahoo",
+   "vis": {
+    "type": "number",
+    "title": "Flight Disruptions",
+    "items": [
+     {
+      "value": "3,400",
+      "label": "flights delayed",
+      "at": "than"
+     },
+     {
+      "value": "794",
+      "label": "canceled",
+      "at": "canceled"
+     }
+    ],
+    "bg": "clip-4.mp4",
+    "credit": "FILE FOOTAGE: U.S. Coast Guard Northeast, 2015, Public domain (US government, DVIDS)"
+   }
+  },
+  {
+   "id": "02-headline",
+   "text": "And about 49 million people face wind alerts with gusts reaching 60 mph.",
+   "src": "Yahoo",
+   "vis": {
+    "type": "headline",
+    "kicker": "DAMAGING WINDS",
+    "big": "49 Million Face Wind Alerts | 60 MPH Gusts",
+    "sub": "Yahoo reports high wind risks",
+    "subAt": "million",
+    "photo": "clip-2.mp4",
+    "see": "coastal flooding",
+    "credit": "FILE FOOTAGE: GOES imagery: CSU/CIRA &amp; NOAA, Take, Public domain"
+   }
+  },
+  {
+   "id": "03-photo",
+   "text": "Weatherboy reports heavy wet snow is expected in higher elevations like the Catskills.",
+   "src": "Weatherboy",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-3.mp4",
+    "see": "heavy snow New York",
+    "caption": "Heavy wet snow in mountains",
+    "at": "snow",
+    "credit": "FILE FOOTAGE: GOES imagery: CSU/CIRA &amp; NOAA, Take, Public domain"
+   }
+  },
+  {
+   "id": "04-headline",
+   "text": "Yahoo notes the National Weather Service declared a risk of excessive rainfall on saturated soil.",
+   "src": "Yahoo",
+   "vis": {
+    "type": "headline",
+    "kicker": "WEATHER SERVICE",
+    "big": "Saturated Soil | Excessive Rain Risk",
+    "sub": "Yahoo cites NWS warnings",
+    "subAt": "soil",
+    "photo": "clip-0.mp4",
+    "see": "East Coast storm",
+    "credit": "FILE FOOTAGE: GOES imagery: CSU/CIRA &amp; NOAA, Take, Public domain"
+   }
+  },
+  {
+   "text": "JetBlue and Delta are responding as the storm develops Sunday night, December 27, 2026, with the greatest impact on Monday.",
+   "src": "Yahoo",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-1.mp4",
+    "caption": "Flight and Travel Disruptions",
+    "see": "Airlines responding to storm",
+    "credit": "FILE FOOTAGE: GOES imagery: CSU/CIRA &amp; NOAA, Take, Public domain"
+   },
+   "id": "05-photo"
+  },
+  {
+   "id": "06-outro",
+   "text": "How do cities handle repeated severe storms on saturated ground? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How do cities handle repeated severe storms?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Robloxsupersuperhappyface, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Coastal_Flooding_from_Tropical_Storm_Beta.jpg",
+   "title": "Coastal Flooding from Tropical Storm Beta.jpg",
+   "q": "coastal flooding"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: Miscellaneous Items in High Demand, PPOC, Library of Congres, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Cars_lined_up_in_heavy_snow,_New_York_to_Paris_auto_race_LCCN2016652404.jpg",
+   "title": "Cars lined up in heavy snow, New York to Paris auto race LCCN2016652404.jpg",
+   "q": "heavy snow New York"
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: Provided by the SeaWiFS Project, NASA/Goddard Space Flight C, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:East_Coast_Snow_Storm_(10559).jpg",
+   "title": "East Coast Snow Storm (10559).jpg",
+   "q": "East Coast snow storm"
+  },
+  {
+   "file": "img-3.jpg",
+   "credit": "File photo: Department of Homeland Security. Federal Emergency Managemen, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Coastal_Storm_%5E_Flooding_%5E_Hurricane-Tropical_Storm_-_Lowland,_N._C._,_September_23,_2011_--_A_boat_sank_in_a_small_protected_inlet_in_Pamlico_County._FEMA_is_offering_crisis_counse_-_DPLA_-_9883419c0b1153fb5636602b9b3ccfe8.jpg",
+   "title": "Coastal Storm ^ Flooding ^ Hurricane-Tropical Storm - Lowland, N. C. , September 23, 2011 -- A boat sank in a small protected inlet in Pamlico County. FEMA is offering crisis counse - DPLA - 9883419c0b1153fb5636602b9b3ccfe8.jpg",
+   "q": "coastal flooding storm"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: GOES imagery: CSU/CIRA &amp; NOAA, Take, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Strong_Winter_Storm_and_Blizzard_Batters_the_East_Coast_(CIRA_2026-02-23_-_nolabels).webm",
+   "title": "Strong Winter Storm and Blizzard Batters the East Coast (CIRA 2026-02-23 - nolabels).webm",
+   "q": "East Coast storm",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: GOES imagery: CSU/CIRA &amp; NOAA, Take, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Strong_Winter_Storm_and_Blizzard_Batters_the_East_Coast_(CIRA_2026-02-23_-_nolabels).webm",
+   "title": "Strong Winter Storm and Blizzard Batters the East Coast (CIRA 2026-02-23 - nolabels).webm",
+   "q": "East Coast storm",
+   "seg": 1
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "FILE FOOTAGE: GOES imagery: CSU/CIRA &amp; NOAA, Take, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Strong_Winter_Storm_and_Blizzard_Batters_the_East_Coast_(CIRA_2026-02-23_-_labels).webm",
+   "title": "Strong Winter Storm and Blizzard Batters the East Coast (CIRA 2026-02-23 - labels).webm",
+   "q": "East Coast storm",
+   "seg": 0
+  },
+  {
+   "file": "clip-3.mp4",
+   "credit": "FILE FOOTAGE: GOES imagery: CSU/CIRA &amp; NOAA, Take, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Strong_Winter_Storm_and_Blizzard_Batters_the_East_Coast_(CIRA_2026-02-23_-_labels).webm",
+   "title": "Strong Winter Storm and Blizzard Batters the East Coast (CIRA 2026-02-23 - labels).webm",
+   "q": "East Coast storm",
+   "seg": 1
+  },
+  {
+   "file": "clip-4.mp4",
+   "credit": "FILE FOOTAGE: U.S. Coast Guard Northeast, 2015, Public domain (US government, DVIDS)",
+   "old": true,
+   "rel": true,
+   "page": "https://www.dvidshub.net/video/391352/coast-guard-rescues-sailors-winter-storm",
+   "title": "Coast Guard Rescues Sailors in Winter Storm",
+   "q": "Boston storm",
+   "seg": 0
+  },
+  {
+   "file": "clip-5.mp4",
+   "credit": "FILE FOOTAGE: Munson Army Health Center Public Affairs, 2025, Public domain (US government, DVIDS)",
+   "old": true,
+   "rel": true,
+   "page": "https://www.dvidshub.net/video/950212/winter-storm-hits-munson-army-health-center",
+   "title": "Winter Storm hits Munson Army Health Center",
+   "q": "blizzard conditions",
+   "seg": 0
+  },
+  {
+   "file": "clip-6.mp4",
+   "credit": "FILE FOOTAGE: GOES imagery: CSU/CIRA &amp; NOAA, Take, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Strong_Winter_Storm_and_Blizzard_Batters_the_East_Coast_(CIRA_2026-02-23_-_nolabels_portrait).webm",
+   "title": "Strong Winter Storm and Blizzard Batters the East Coast (CIRA 2026-02-23 - nolabels portrait).webm",
+   "q": "East Coast snow storm",
+   "seg": 0
+  },
+  {
+   "file": "clip-7.mp4",
+   "credit": "FILE FOOTAGE: GOES imagery: CSU/CIRA &amp; NOAA, Take, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Strong_Winter_Storm_and_Blizzard_Batters_the_East_Coast_(CIRA_2026-02-23_-_nolabels_portrait).webm",
+   "title": "Strong Winter Storm and Blizzard Batters the East Coast (CIRA 2026-02-23 - nolabels portrait).webm",
+   "q": "East Coast snow storm",
+   "seg": 1
+  }
+ ],
+ "ipa": {
+  "naw-eest-er": "nɔːɹˈiːstɚ"
+ },
+ "ms_voice": "en-US-Serena:DragonHDLatestNeural",
+ "ms_fallback": "en-US-SerenaMultilingualNeural",
+ "ms_rate": "+0%",
+ "ms_pitch": "+0Hz",
+ "ms_volume": "+0%",
+ "ms_punch": "soft"
+}
