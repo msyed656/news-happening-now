@@ -1,0 +1,831 @@
+{
+ "id": "0923-long",
+ "flavor": "care",
+ "format": "long",
+ "style": "poster",
+ "tone": "serious",
+ "comp": "studio",
+ "voice": "am_puck",
+ "date": "Dec 27, 2026",
+ "region": "Northeast US",
+ "title": "Nor'easter Hits Maine And Northeast With 50M Under Flood Watches",
+ "story": "Heavy rain, strong winds and flooding concerns return to Maine Monday",
+ "sources": [
+  "WGME: https://wgme.com/news/local/more-rain-strong-winds-and-snow-expected-monday-into-tuesday",
+  "The Yeshiva World: https://www.theyeshivaworld.com/news/general/2641639/again-major-noreaster-to-slam-new-york-and-new-jersey-monday-with-torrential-rain-winds-up-to-65-mph-and-dangerous-flooding.html",
+  "New York Daily News: https://www.nydailynews.com/2026/12/26/noreaster-expected-to-slam-nyc-sunday-with-heavy-rain-and-winds/"
+ ],
+ "image_queries": [
+  "Maine coastal storm flooding waves",
+  "Passaic River flood Paterson New Jersey",
+  "Central Park NYC heavy rain storm",
+  "Nor'easter satellite cloud weather"
+ ],
+ "footage_queries": [
+  "Maine coast high waves storm",
+  "Passaic River flooding Paterson NJ",
+  "NYC Central Park heavy rain",
+  "New Jersey coastal flooding surge",
+  "Long Island bay flooding storm",
+  "York County Maine flooding coastal",
+  "Norwich Connecticut river flooding",
+  "New York street rain storm",
+  "Tree downed power lines storm",
+  "High wind blowing trees storm",
+  "Heavy rain driving highway storm",
+  "JFK Airport runway heavy rain",
+  "LaGuardia Airport rain flood",
+  "Snow storm upstate New York",
+  "Maine mountain snow storm",
+  "Storm drain overflowing rain street",
+  "Emergency response vehicle flood",
+  "Weather radar station dish",
+  "National Weather Service office building",
+  "Seawall ocean waves storm surge"
+ ],
+ "scenes": [
+  {
+   "id": "00-number",
+   "text": "The National Weather Service issued flood watches for more than 50 million people from Virginia through New England. A powerful new nor'easter is moving into the Northeast right after a record-breaking Christmas Eve storm.",
+   "src": "The Yeshiva World",
+   "vis": {
+    "type": "number",
+    "title": "Flood Watch Scope",
+    "items": [
+     {
+      "value": "50 million",
+      "label": "people under flood watch",
+      "at": "50"
+     }
+    ],
+    "photo": "img-0.jpg",
+    "see": "National Weather Service building",
+    "credit": "File photo: IIP Photo Archive, CC BY-SA 2.0"
+   }
+  },
+  {
+   "id": "01-photo",
+   "text": "WGME reports that heavy rain, strong winds, and snow mix are returning to Maine on Monday. Saturated ground across the entire state means serious flooding concerns are back once again.",
+   "src": "WGME",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-4.mp4",
+    "see": "Maine coastal weather storm radar",
+    "caption": "Storm radar over Northeast",
+    "at": "Maine",
+    "credit": "FILE FOOTAGE: 107th Mobile Public Affairs Detachment, 2023, Public domain (US government, DVIDS)"
+   }
+  },
+  {
+   "id": "02-headline",
+   "text": "Outlets including WGME, The Yeshiva World, and the New York Daily News report that this powerful new system comes right after a destructive Christmas Eve storm. That earlier storm caused heavy flooding, downed power lines, and uprooted trees.",
+   "src": "WGME",
+   "vis": {
+    "type": "headline",
+    "kicker": "PREVIOUS STORM",
+    "big": "Christmas Eve | Record Rain",
+    "sub": "Earlier storm left ground soaked",
+    "subAt": "Christmas",
+    "photo": "clip-0.mp4",
+    "see": "Flooded street storm damage",
+    "credit": "FILE FOOTAGE: Federal Emergency Management Agency, 2018, Public domain (US government, DVIDS)"
+   }
+  },
+  {
+   "id": "03-photo",
+   "text": "Ground across the entire Northeast is already completely soaked from that previous storm. Swollen rivers and streams throughout several states have left coastal and inland communities particularly vulnerable to this new incoming system.",
+   "src": "WGME",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-5.mp4",
+    "see": "Rain soaked ground flooding",
+    "caption": "Saturated ground and swollen rivers",
+    "credit": "FILE FOOTAGE: State of Hawaii, Department of Defense, Public Affairs Offic, 2026, Public domain (US government, DVIDS)"
+   }
+  },
+  {
+   "id": "04-list",
+   "text": "Residents across the Northeast will be impacted. Outlets including WGME, The Yeshiva World, and the New York Daily News confirm the storm will affect communities throughout Maine, New York, New Jersey, and Connecticut.",
+   "src": "WGME",
+   "vis": {
+    "type": "list",
+    "title": "Affected States",
+    "items": [
+     {
+      "label": "Maine",
+      "at": "Maine"
+     },
+     {
+      "label": "New York",
+      "at": "York"
+     },
+     {
+      "label": "New Jersey",
+      "at": "Jersey"
+     },
+     {
+      "label": "Connecticut",
+      "at": "Connecticut"
+     }
+    ],
+    "photo": "img-1.jpg",
+    "see": "United States map Northeast region",
+    "credit": "File photo: Andromeda2064, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "05-photo",
+   "text": "In Maine, WGME reports the storm is targeting multiple regions. The southern half of the state, the Midcoast area, and York County are all bracing for heavy precipitation and winds.",
+   "src": "WGME",
+   "vis": {
+    "type": "photo",
+    "photo": "img-2.jpg",
+    "see": "Southern Maine coastal storm",
+    "caption": "Southern Maine and Midcoast",
+    "at": "Maine",
+    "credit": "File photo: U.S. Fish and Wildlife Service, Public domain"
+   }
+  },
+  {
+   "id": "06-headline",
+   "text": "Inland Maine will also see heavy activity. WGME confirms that rain, snow, and mix will sweep heavily across the western foothills and up into the northern mountains of the state.",
+   "src": "WGME",
+   "vis": {
+    "type": "headline",
+    "kicker": "MAINE INTERIOR",
+    "big": "Foothills & Mountains | Snow Mix",
+    "sub": "Precipitation spreads inland",
+    "subAt": "mountains",
+    "photo": "img-3.jpg",
+    "see": "Maine western mountains snow",
+    "credit": "File photo: Ralph Hockens, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "07-photo",
+   "text": "In New York, severe conditions cover all five boroughs of New York City. The New York Daily News reports heavy impacts for Brooklyn, Queens, Staten Island, Manhattan, and the Bronx.",
+   "src": "New York Daily News",
+   "vis": {
+    "type": "photo",
+    "photo": "img-0.jpg",
+    "see": "New York City street rain",
+    "caption": "NYC five boroughs",
+    "at": "Manhattan",
+    "credit": "File photo: IIP Photo Archive, CC BY-SA 2.0"
+   }
+  },
+  {
+   "id": "08-headline",
+   "text": "Beyond the city, New York communities are preparing for wet and windy weather. The New York Daily News confirms the storm path includes Rockland County, Orange County, and Long Island.",
+   "src": "New York Daily News",
+   "vis": {
+    "type": "headline",
+    "kicker": "SUBURBAN THREAT",
+    "big": "Long Island | Suburbs Face Rain",
+    "sub": "Storm affects Rockland and Orange",
+    "subAt": "Rockland",
+    "photo": "img-0.jpg",
+    "see": "Long Island suburban flood",
+    "credit": "File photo: IIP Photo Archive, CC BY-SA 2.0"
+   }
+  },
+  {
+   "id": "09-photo",
+   "text": "New Jersey is facing state-wide weather warnings. The Yeshiva World reports that the National Weather Service has put all 21 New Jersey counties under flood watches for this major nor'easter event.",
+   "src": "The Yeshiva World",
+   "vis": {
+    "type": "photo",
+    "photo": "img-1.jpg",
+    "see": "New Jersey map flood watch",
+    "caption": "All 21 New Jersey counties",
+    "at": "Jersey",
+    "credit": "File photo: Andromeda2064, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "10-headline",
+   "text": "Coastal areas along the Jersey Shore face severe coastal and rainfall flood risks. Inland, rising water levels are expected along the Passaic River and around the city of Paterson.",
+   "src": "The Yeshiva World",
+   "vis": {
+    "type": "headline",
+    "kicker": "RIVER FLOODING",
+    "big": "Passaic River | Paterson Warning",
+    "sub": "Rising waters threaten inland NJ",
+    "subAt": "Passaic",
+    "photo": "img-2.jpg",
+    "see": "Passaic River Paterson flood",
+    "credit": "File photo: U.S. Fish and Wildlife Service, Public domain"
+   }
+  },
+  {
+   "id": "11-photo",
+   "text": "Ocean County communities in New Jersey are also on alert. The Yeshiva World lists Lakewood, Toms River, and Jackson as specific places expecting heavy rainfall, rising local waters, and street flooding concerns.",
+   "src": "The Yeshiva World",
+   "vis": {
+    "type": "photo",
+    "photo": "img-3.jpg",
+    "see": "Toms River New Jersey flood",
+    "caption": "Ocean County towns alert",
+    "at": "Jackson",
+    "credit": "File photo: Ralph Hockens, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "12-headline",
+   "text": "In Connecticut, Norwich is among the communities facing flooding concerns from the approaching storm.",
+   "src": "WGME",
+   "vis": {
+    "type": "headline",
+    "kicker": "CONNECTICUT",
+    "big": "Norwich Gauge | Water Alert",
+    "sub": "Connecticut towns monitor rivers",
+    "subAt": "Norwich",
+    "photo": "img-0.jpg",
+    "see": "Norwich Connecticut river flood",
+    "credit": "File photo: IIP Photo Archive, CC BY-SA 2.0"
+   }
+  },
+  {
+   "id": "13-photo",
+   "text": "How is your local community preparing for back-to-back major storm threats this holiday season? Tell us in the comments below.",
+   "src": "WGME",
+   "vis": {
+    "type": "photo",
+    "photo": "img-1.jpg",
+    "see": "Storm drain clearing road work",
+    "caption": "Local storm preparations",
+    "at": "community",
+    "credit": "File photo: Andromeda2064, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "14-headline",
+   "text": "The arrival timeline begins late Sunday night. The Yeshiva World reports that the most severe weather conditions will hit Monday morning and continue into the early afternoon hours.",
+   "src": "The Yeshiva World",
+   "vis": {
+    "type": "headline",
+    "kicker": "TIMELINE",
+    "big": "Sunday Night Start | Severe Monday AM",
+    "sub": "Heavy weather peaks Monday morning",
+    "subAt": "Sunday",
+    "photo": "img-2.jpg",
+    "see": "Winter storm radar clouds",
+    "credit": "File photo: U.S. Fish and Wildlife Service, Public domain"
+   }
+  },
+  {
+   "id": "15-headline",
+   "text": "Official flood watches take effect starting at 1 a.m. on Monday. The National Weather Service order stays in place through 7 a.m. Tuesday morning across the region.",
+   "src": "New York Daily News",
+   "vis": {
+    "type": "headline",
+    "kicker": "FLOOD WATCH",
+    "big": "1 AM Monday | To 7 AM Tuesday",
+    "sub": "NWS watch window active",
+    "subAt": "Monday",
+    "photo": "clip-1.mp4",
+    "see": "National Weather Service building",
+    "credit": "FILE FOOTAGE: New Jersey National Guard, 2023, Public domain (US government, DVIDS)"
+   }
+  },
+  {
+   "id": "16-photo",
+   "text": "Clearing timing will move from south to north. WGME reports that precipitation will end across southern areas first, finishing up by Tuesday morning and early afternoon.",
+   "src": "WGME",
+   "vis": {
+    "type": "photo",
+    "photo": "img-3.jpg",
+    "see": "Sky clearing after rain storm",
+    "caption": "System exiting south to north",
+    "at": "south",
+    "credit": "File photo: Ralph Hockens, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "17-headline",
+   "text": "For New York City, heavy rain is expected to stop by 2 p.m. Monday. The New York Daily News reports everything should dry up completely by 1 a.m. Tuesday.",
+   "src": "New York Daily News",
+   "vis": {
+    "type": "headline",
+    "kicker": "NYC TIMELINE",
+    "big": "Heavy Rain Stops | 2 PM Monday",
+    "sub": "Complete drying by 1 AM Tuesday",
+    "subAt": "Monday",
+    "photo": "img-0.jpg",
+    "see": "New York City rain sky",
+    "credit": "File photo: IIP Photo Archive, CC BY-SA 2.0"
+   }
+  },
+  {
+   "id": "18-number",
+   "text": "Expected rainfall totals will be significant. WGME reports that most locations in southern Maine can expect between 1 and 3 inches of rain as the storm passes through.",
+   "src": "WGME",
+   "vis": {
+    "type": "photo",
+    "photo": "img-1.jpg",
+    "caption": "Southern Maine Rain",
+    "see": "Rain gauge water level",
+    "credit": "File photo: Andromeda2064, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "19-photo",
+   "text": "Forecasters at WGME add that isolated areas in Maine could see up to 4 inches of rain. That extra volume will quickly drain into already swollen river basins.",
+   "src": "WGME",
+   "vis": {
+    "type": "photo",
+    "photo": "img-2.jpg",
+    "see": "Heavy rain street flood",
+    "caption": "Maine peak rain risk",
+    "at": "Maine",
+    "credit": "File photo: U.S. Fish and Wildlife Service, Public domain"
+   }
+  },
+  {
+   "id": "20-number",
+   "text": "Across New York and New Jersey, general rainfall totals will run between 1 and 2 inches. Localized amounts could reach 3 inches or more in several inland areas.",
+   "src": "The Yeshiva World",
+   "vis": {
+    "type": "number",
+    "title": "NY and NJ Rain",
+    "items": [
+     {
+      "value": "1-2 inches",
+      "label": "general rainfall total",
+      "at": "1"
+     },
+     {
+      "value": "3 inches",
+      "label": "localized heavy rain",
+      "at": "3"
+     }
+    ],
+    "photo": "img-3.jpg",
+    "see": "Flooded street water puddle",
+    "credit": "File photo: Ralph Hockens, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "21-photo",
+   "text": "Coastal sections of New York and New Jersey could see higher numbers. The New York Daily News reports coastal rain totals reaching up to 4 inches during the storm.",
+   "src": "New York Daily News",
+   "vis": {
+    "type": "photo",
+    "photo": "img-0.jpg",
+    "see": "Coastal storm surge waves",
+    "caption": "Coastal rainfall impact",
+    "at": "Coastal",
+    "credit": "File photo: IIP Photo Archive, CC BY-SA 2.0"
+   }
+  },
+  {
+   "id": "22-number",
+   "text": "These heavy rain forecasts come right after record-breaking rainfall on Christmas Eve. The New York Daily News reports Central Park reached 3.26 inches of rain that day.",
+   "src": "New York Daily News",
+   "vis": {
+    "type": "number",
+    "title": "Central Park Record",
+    "items": [
+     {
+      "value": "3.26 inches",
+      "label": "Christmas Eve record rain",
+      "at": "3.26"
+     }
+    ],
+    "photo": "img-1.jpg",
+    "see": "Central Park New York rain",
+    "credit": "File photo: Andromeda2064, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "23-photo",
+   "text": "Other NYC locations broke records on Christmas Eve as well. LaGuardia Airport recorded 3.15 inches of rain, while JFK Airport reached 2.76 inches during the same holiday event.",
+   "src": "New York Daily News",
+   "vis": {
+    "type": "photo",
+    "photo": "img-1.jpg",
+    "see": "JFK Airport runway rain",
+    "caption": "JFK airport record rain",
+    "at": "JFK",
+    "credit": "File photo: Andromeda2064, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "24-number",
+   "text": "Wind speeds will pose another major danger on Monday. Coastal areas, the Midcoast, and southern Maine can expect wind gusts between 45 and 60 miles per hour.",
+   "src": "WGME",
+   "vis": {
+    "type": "photo",
+    "photo": "img-2.jpg",
+    "caption": "Maine Coastal Gusts",
+    "see": "High wind blowing trees",
+    "credit": "File photo: U.S. Fish and Wildlife Service, Public domain"
+   }
+  },
+  {
+   "id": "25-photo",
+   "text": "Inland regions of Maine will see strong winds as well. WGME reports inland wind gusts will generally range between 35 and 45 miles per hour throughout the day.",
+   "src": "WGME",
+   "vis": {
+    "type": "photo",
+    "photo": "img-3.jpg",
+    "see": "Wind swaying forest trees",
+    "caption": "Inland Maine winds",
+    "at": "Inland",
+    "credit": "File photo: Ralph Hockens, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "26-number",
+   "text": "Regional wind gusts across New York and New Jersey will average 40 to 50 miles per hour. Coastal areas and New Jersey could see gusts approaching 60 to 65 miles per hour.",
+   "src": "The Yeshiva World",
+   "vis": {
+    "type": "photo",
+    "photo": "img-0.jpg",
+    "caption": "NJ and NY Wind Gusts",
+    "see": "Sea spray wind ocean",
+    "credit": "File photo: IIP Photo Archive, CC BY-SA 2.0"
+   }
+  },
+  {
+   "id": "27-number",
+   "text": "In New York City, sustained winds of 20 to 35 miles per hour are expected. The New York Daily News reports city wind gusts will reach 40 to 55 miles per hour.",
+   "src": "New York Daily News",
+   "vis": {
+    "type": "photo",
+    "photo": "img-1.jpg",
+    "caption": "NYC Wind Forecast",
+    "see": "Wind blowing flag NYC street",
+    "credit": "File photo: Andromeda2064, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "28-photo",
+   "text": "What travel precautions do you usually take when high winds and heavy rain hit your local region? Tell us in the comments.",
+   "src": "WGME",
+   "vis": {
+    "type": "photo",
+    "photo": "img-2.jpg",
+    "see": "Highway driving heavy rain wind",
+    "caption": "Driving in heavy rain",
+    "at": "travel",
+    "credit": "File photo: U.S. Fish and Wildlife Service, Public domain"
+   }
+  },
+  {
+   "id": "29-photo",
+   "text": "Official warnings have come directly from state leaders. New York Governor Kathy Hochul issued a statement on X to warn residents across the state about the approaching storm.",
+   "src": "New York Daily News",
+   "vis": {
+    "type": "photo",
+    "photo": "img-3.jpg",
+    "see": "Kathy Hochul official governor",
+    "caption": "Governor Kathy Hochul",
+    "at": "Hochul",
+    "credit": "File photo: Ralph Hockens, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "30-number",
+   "text": "Cold air in northern regions will turn precipitation into snow. WGME and The Yeshiva World report highest peaks in northern New England and upstate New York could see over 12 inches.",
+   "src": "WGME",
+   "vis": {
+    "type": "number",
+    "title": "Peak Mountain Snow",
+    "items": [
+     {
+      "value": "12+ inches",
+      "label": "snow on highest peaks",
+      "at": "12"
+     }
+    ],
+    "photo": "img-2.jpg",
+    "see": "Snow covered mountain peak",
+    "credit": "File photo: U.S. Fish and Wildlife Service, Public domain"
+   }
+  },
+  {
+   "id": "31-number",
+   "text": "Ocean conditions will be extremely rough. The Yeshiva World reports coastal ocean waves building to heights of 10 to 15 feet along the shore during peak storm activity.",
+   "src": "The Yeshiva World",
+   "vis": {
+    "type": "photo",
+    "photo": "img-0.jpg",
+    "caption": "Coastal Wave Height",
+    "see": "High ocean waves shore",
+    "credit": "File photo: IIP Photo Archive, CC BY-SA 2.0"
+   }
+  },
+  {
+   "id": "32-headline",
+   "text": "Specific coastal warnings are already posted. WGME confirms that a coastal flood watch is in effect for coastal York County in Maine due to high waves and tides.",
+   "src": "WGME",
+   "vis": {
+    "type": "headline",
+    "kicker": "MAINE WATCH",
+    "big": "Coastal Flood Watch | Coastal York County",
+    "sub": "High waves and storm surge",
+    "subAt": "Maine",
+    "photo": "img-1.jpg",
+    "see": "York County Maine coast waves",
+    "credit": "File photo: Andromeda2064, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "33-photo",
+   "text": "Confirmed reports show the National Weather Service issued flood watches for over 50 million people. River flood warnings are also active across multiple saturated basins in the region.",
+   "src": "The Yeshiva World",
+   "vis": {
+    "type": "photo",
+    "photo": "img-2.jpg",
+    "see": "National Weather Service map flood alert",
+    "caption": "Confirmed NWS watches",
+    "at": "flood",
+    "credit": "File photo: U.S. Fish and Wildlife Service, Public domain"
+   }
+  },
+  {
+   "id": "34-headline",
+   "text": "The Yeshiva World reports several severe potential impacts that are not yet confirmed, including the storm's potential to rapidly intensify into a bomb cyclone.",
+   "src": "The Yeshiva World",
+   "vis": {
+    "type": "headline",
+    "kicker": "POTENTIAL RISK",
+    "big": "Bomb Cyclone | Potential Rapid Growth",
+    "sub": "System could intensify rapidly",
+    "subAt": "storm",
+    "photo": "img-3.jpg",
+    "see": "Satellite weather bomb cyclone",
+    "credit": "File photo: Ralph Hockens, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "35-photo",
+   "text": "The Yeshiva World notes that the storm has the potential to cause widespread travel disruptions.",
+   "src": "The Yeshiva World",
+   "vis": {
+    "type": "photo",
+    "photo": "img-0.jpg",
+    "see": "Flight delay airport board rain",
+    "caption": "Potential travel disruptions",
+    "at": "travel",
+    "credit": "File photo: IIP Photo Archive, CC BY-SA 2.0"
+   }
+  },
+  {
+   "id": "36-headline",
+   "text": "Heavy rainfall combined with strong winds on saturated ground creates additional risks. The Yeshiva World notes potential for uprooted trees and widespread power outages across affected counties.",
+   "src": "The Yeshiva World",
+   "vis": {
+    "type": "headline",
+    "kicker": "WIND RISK",
+    "big": "Trees Down | Power Outages",
+    "sub": "Gale force winds hit soaked soil",
+    "subAt": "soil",
+    "photo": "img-1.jpg",
+    "see": "Uprooted tree downed power lines",
+    "credit": "File photo: Andromeda2064, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "37-photo",
+   "text": "Coastal bays face localized flooding threats. The Yeshiva World reports potential for isolated major flooding around the South Shore bays of Long Island during high tides.",
+   "src": "The Yeshiva World",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-2.mp4",
+    "see": "Long Island South Shore flood water",
+    "caption": "Long Island South Shore bays",
+    "at": "Long",
+    "credit": "FILE FOOTAGE: 106th Rescue Wing, 2012, Public domain (US government, DVIDS)"
+   }
+  },
+  {
+   "id": "38-photo",
+   "text": "How should local power companies prepare when saturated soils make trees highly vulnerable to high winds? Tell us in the comments.",
+   "src": "WGME",
+   "vis": {
+    "type": "photo",
+    "photo": "img-2.jpg",
+    "see": "Power line repair crew truck",
+    "caption": "Utility power line work",
+    "at": "power",
+    "credit": "File photo: U.S. Fish and Wildlife Service, Public domain"
+   }
+  },
+  {
+   "id": "39-headline",
+   "text": "Weather conditions will gradually improve later Monday into Tuesday. But The Yeshiva World notes that river flooding could persist well after the rain stops falling across the region.",
+   "src": "The Yeshiva World",
+   "vis": {
+    "type": "headline",
+    "kicker": "RIVER RISKS",
+    "big": "Flood Waters | Persist On Rivers",
+    "sub": "Water levels slow to recede",
+    "subAt": "river",
+    "photo": "img-3.jpg",
+    "see": "Swollen river overflowing banks",
+    "credit": "File photo: Ralph Hockens, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "40-photo",
+   "text": "Ground saturation from the powerful Christmas Eve storm means waterways cannot absorb new rainfall quickly. Rivers and streams across several states will remain swollen and dangerous.",
+   "src": "WGME",
+   "vis": {
+    "type": "photo",
+    "photo": "img-0.jpg",
+    "see": "Saturated field water logging flood",
+    "caption": "Saturation from earlier storm",
+    "at": "Saturation",
+    "credit": "File photo: IIP Photo Archive, CC BY-SA 2.0"
+   }
+  },
+  {
+   "id": "41-headline",
+   "text": "For New York City, the New York Daily News reports heavy rain is expected to stop by 2 p.m. Monday, with everything drying up by 1 a.m. Tuesday.",
+   "src": "New York Daily News",
+   "vis": {
+    "type": "headline",
+    "kicker": "NYC DROUGHT TIMELINE",
+    "big": "Rain Ends 2 PM | Dry by 1 AM",
+    "sub": "Standing water remains on roads",
+    "subAt": "Monday",
+    "photo": "img-3.jpg",
+    "see": "New York City street rain",
+    "credit": "File photo: Ralph Hockens, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "42-photo",
+   "text": "In Maine, WGME reports that precipitation will end from south to north Tuesday morning and early afternoon.",
+   "src": "WGME",
+   "vis": {
+    "type": "photo",
+    "photo": "img-1.jpg",
+    "see": "Maine snowy mountain road",
+    "caption": "Precipitation tapering off Tuesday",
+    "at": "Maine",
+    "credit": "File photo: Andromeda2064, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "43-headline",
+   "text": "Residents across Maine, New York, New Jersey, and Connecticut are preparing as the new storm arrives in the region.",
+   "src": "The Yeshiva World",
+   "vis": {
+    "type": "headline",
+    "kicker": "EMERGENCY PREP",
+    "big": "Crews Ready | Across 5 States",
+    "sub": "Prepositioning gear near waterways",
+    "subAt": "Crews",
+    "photo": "clip-3.mp4",
+    "see": "Emergency flood response vehicle",
+    "credit": "Footage: 107th Mobile Public Affairs Detachment, 2026, Public domain (US government, DVIDS)"
+   }
+  },
+  {
+   "id": "44-photo",
+   "text": "The region remains saturated from the Christmas Eve storm, which left swollen rivers and streams ahead of the incoming nor'easter.",
+   "src": "New York Daily News",
+   "vis": {
+    "type": "photo",
+    "photo": "img-2.jpg",
+    "see": "Storm drain flood street water",
+    "caption": "Infrastructure pressure from storms",
+    "credit": "File photo: U.S. Fish and Wildlife Service, Public domain"
+   }
+  },
+  {
+   "id": "45-headline",
+   "text": "The National Weather Service continues to issue flood watches across the region as the nor'easter approaches.",
+   "src": "WGME",
+   "vis": {
+    "type": "headline",
+    "kicker": "RADAR TRACK",
+    "big": "Storm Path | Tracked North",
+    "sub": "Tracking nor'easter toward Canada",
+    "subAt": "nor'easter",
+    "photo": "img-3.jpg",
+    "see": "Radar station weather antenna",
+    "credit": "File photo: Ralph Hockens, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "46-photo",
+   "text": "Saturated soils, dangerous wind gusts, heavy coastal waves, and rising river levels make this post-holiday nor'easter a major weather event for millions of residents living across five states.",
+   "src": "WGME",
+   "vis": {
+    "type": "photo",
+    "photo": "img-0.jpg",
+    "see": "Nor'easter satellite cloud image",
+    "caption": "Regional nor'easter impact",
+    "at": "nor'easter",
+    "credit": "File photo: IIP Photo Archive, CC BY-SA 2.0"
+   }
+  },
+  {
+   "id": "47-outro",
+   "text": "How should coastal communities adapt as back-to-back heavy rainfall events become more frequent? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How should coastal communities adapt to repeated storm flooding?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: IIP Photo Archive, CC BY-SA 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Cyclist_riding_passengers_on_a_street_in_the_rain_at_night_in_New_York_City,_U.S.A.jpg",
+   "title": "Cyclist riding passengers on a street in the rain at night in New York City, U.S.A.jpg",
+   "q": "New York City street rain"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: Andromeda2064, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Volkswagen_in_the_rain,_near_Central_Park,_New_York_City,_2015.jpg",
+   "title": "Volkswagen in the rain, near Central Park, New York City, 2015.jpg",
+   "q": "Central Park New York rain"
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: U.S. Fish and Wildlife Service, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Snow_covered_mountain_peaks.jpg",
+   "title": "Snow covered mountain peaks.jpg",
+   "q": "Snow covered mountain peak"
+  },
+  {
+   "file": "img-3.jpg",
+   "credit": "File photo: Ralph Hockens, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:New_York_City_street_on_rainy_afternoon.jpg",
+   "title": "New York City street on rainy afternoon.jpg",
+   "q": "New York City street rain"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: Federal Emergency Management Agency, 2018, Public domain (US government, DVIDS)",
+   "old": true,
+   "rel": true,
+   "page": "https://www.dvidshub.net/video/628222/wilmington-nc-curbside-debris",
+   "title": "Wilmington, NC - Curbside Debris",
+   "q": "Flooded street storm damage",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: New Jersey National Guard, 2023, Public domain (US government, DVIDS)",
+   "old": true,
+   "rel": true,
+   "page": "https://www.dvidshub.net/video/878399/tornado-strikes-national-guard-training-center",
+   "title": "Tornado Strikes National Guard Training Center",
+   "q": "National Weather Service building",
+   "seg": 0
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "FILE FOOTAGE: 106th Rescue Wing, 2012, Public domain (US government, DVIDS)",
+   "old": true,
+   "rel": true,
+   "page": "https://www.dvidshub.net/video/169592/water-and-food-distribution-following-hurricane-sandy",
+   "title": "Water And Food Distribution Following Hurricane Sandy",
+   "q": "Long Island South Shore flood water",
+   "seg": 0
+  },
+  {
+   "file": "clip-3.mp4",
+   "credit": "Footage: 107th Mobile Public Affairs Detachment, 2026, Public domain (US government, DVIDS)",
+   "old": false,
+   "rel": true,
+   "page": "https://www.dvidshub.net/video/1030761/soldiers-rescue-elderly-man",
+   "title": "Soldiers rescue elderly man",
+   "q": "Emergency flood response vehicle",
+   "seg": 0
+  },
+  {
+   "file": "clip-4.mp4",
+   "credit": "FILE FOOTAGE: 107th Mobile Public Affairs Detachment, 2023, Public domain (US government, DVIDS)",
+   "old": true,
+   "rel": true,
+   "page": "https://www.dvidshub.net/video/895698/868th-engineering-company-route-clearance-after-hurricane-idalia",
+   "title": "868th Engineering Company Route Clearance After Hurricane Idalia",
+   "q": "Tree downed power lines storm",
+   "seg": 0
+  },
+  {
+   "file": "clip-5.mp4",
+   "credit": "FILE FOOTAGE: State of Hawaii, Department of Defense, Public Affairs Offic, 2026, Public domain (US government, DVIDS)",
+   "old": true,
+   "rel": true,
+   "page": "https://www.dvidshub.net/video/1024828/hawaii-national-guard-conducted-high-water-rescues-during-hurricane-nolo-b-roll-driving-through-water-only-no-rescues-were",
+   "title": "Hawaiʻi National Guard Conducted High-Water Rescues During Hurricane Nolo (B-roll is driving through water only, no rescues were caught on video)",
+   "q": "Emergency response vehicle flood",
+   "seg": 0
+  }
+ ],
+ "speed": 0.92
+}
