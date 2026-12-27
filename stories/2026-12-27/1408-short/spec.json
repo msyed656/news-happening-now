@@ -1,0 +1,164 @@
+{
+ "id": "1408-short",
+ "flavor": "mystery",
+ "format": "short",
+ "style": "journalism",
+ "tone": "tragedy",
+ "comp": "atlas",
+ "design": "atlas",
+ "voice": "ms:en-US-SerenaMultilingualNeural",
+ "date": "Dec 27, 2026",
+ "region": "Lebanon",
+ "title": "Israel Strikes Eastern Lebanon After Killing Hezbollah Commander Abu Issa #shorts",
+ "story": "Israel launches wave of strikes on eastern Lebanon, after killing Hezbollah military commander",
+ "sources": [
+  "ABC (Australian Broadcasting Corporation): https://www.abc.net.au/news/2026-12-28/israel-launches-fresh-wave-of-strikes-on-lebanon/107539456",
+  "France 24: https://www.france24.com/en/hezbollah-commander-killed-near-beirut",
+  "The Independent: https://www.independent.co.uk/news/world/middle-east/lebabon-israel-strikes-hezbollah-beirut-b3108719.html",
+  "Euronews: https://www.euronews.com/2026/12/27/senior-hezbollah-commander-killed-in-israeli-strike-on-lebanon",
+  "DW: https://www.dw.com/en/israel-hits-east-lebanon-after-strike-kills-hezbollah-leader/a-80300556?maca=en-rss-en-all-1573-rdf"
+ ],
+ "image_queries": [
+  "Beirut cityscape",
+  "Bekaa Valley Lebanon"
+ ],
+ "footage_queries": [
+  "Beirut smoke apartment building",
+  "Bekaa Valley strikes",
+  "Nabi Chit Lebanon",
+  "Gaza rubble",
+  "Shaara Heights Lebanon"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "Smoke billowed from an apartment building after an Israeli strike south of Beirut killed Hezbollah military commander Bilal Abu Issa.",
+   "src": "The Independent",
+   "vis": {
+    "type": "headline",
+    "kicker": "LEBANON STRIKE",
+    "big": "Hezbollah Commander | Killed Near Beirut",
+    "sub": "Smoke billowed from an apartment building",
+    "subAt": "Smoke",
+    "photo": "img-0.jpg",
+    "see": "Beirut Lebanon skyline",
+    "credit": "File photo: Vyacheslav Argenberg, CC BY 4.0"
+   }
+  },
+  {
+   "id": "01-quote",
+   "text": "The Israeli military stated it targeted and eliminated him, while Hezbollah condemned what it called a “treacherous Israeli attack”.",
+   "src": "France 24",
+   "vis": {
+    "type": "quote",
+    "quote": "“treacherous Israeli attack”",
+    "who": "Hezbollah",
+    "at": "Hezbollah"
+   }
+  },
+  {
+   "id": "02-quote",
+   "text": "Lebanese President Joseph Aoun called the recent Israeli strikes a “dangerous escalation and a flagrant violation of Lebanon’s sovereignty and territorial integrity”.",
+   "src": "ABC",
+   "vis": {
+    "type": "headline",
+    "big": "Joseph Aoun, Lebanese President",
+    "sub": "",
+    "photo": "img-1.jpg",
+    "see": "Joseph Aoun",
+    "credit": "File photo: Arlington National Cemetery, Public domain"
+   }
+  },
+  {
+   "id": "03-number",
+   "text": "Israeli forces also launched over seventeen air strikes using eight fighter jets on the Shaara Heights in eastern Lebanon.",
+   "src": "ABC",
+   "vis": {
+    "type": "number",
+    "title": "Airstrikes",
+    "items": [
+     {
+      "value": "17",
+      "label": "air strikes",
+      "at": "seventeen"
+     },
+     {
+      "value": "8",
+      "label": "fighter jets",
+      "at": "eight"
+     }
+    ]
+   }
+  },
+  {
+   "id": "04-number",
+   "text": "Meanwhile, nine Palestinians were killed in Gaza strikes, and artillery shelling in Syria damaged a water pumping station.",
+   "src": "ABC",
+   "vis": {
+    "type": "number",
+    "title": "Casualties",
+    "items": [
+     {
+      "value": "9",
+      "label": "Palestinians killed in Gaza",
+      "at": "nine"
+     }
+    ]
+   }
+  },
+  {
+   "id": "05-headline",
+   "text": "A funeral procession for Abu Issa was scheduled in Beirut, and Israeli Prime Minister Gadi Eisenkot warned of further action. What do you think? Tell us in the comments. Follow for news every hour.",
+   "src": "France 24",
+   "vis": {
+    "type": "outro",
+    "kicker": "NEXT STEPS",
+    "big": "Funeral Planned | For Abu Issa",
+    "sub": "Prime Minister Eisenkot warned of further action",
+    "subAt": "Eisenkot",
+    "photo": "img-2.jpg",
+    "see": "Gadi Eisenkot",
+    "q": "What do you think?",
+    "cta": "Follow for news every hour",
+    "credit": "File photo: IDF Spokesperson's Unit photographer, CC BY-SA 3.0"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Vyacheslav Argenberg, CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Beirut_skyline,_Beirut,_Lebanon.jpg",
+   "title": "Beirut skyline, Beirut, Lebanon.jpg",
+   "q": "Beirut Lebanon skyline"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: Arlington National Cemetery, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Joseph_Aoun_99.jpeg",
+   "title": "Joseph Aoun 99.jpeg",
+   "q": "Joseph Aoun"
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: IDF Spokesperson's Unit photographer, CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Gadi_Eisenkot_and_Aviv_Kochavi,_October_2018.jpg",
+   "title": "Gadi Eisenkot and Aviv Kochavi, October 2018.jpg",
+   "q": "Gadi Eisenkot"
+  },
+  {
+   "file": "img-3.jpg",
+   "credit": "File photo: Voice of America, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Farmers_harvesting_marijuana_in_Bekaa_valley,_Lebanon.png",
+   "title": "Farmers harvesting marijuana in Bekaa valley, Lebanon.png",
+   "q": "Bekaa Valley Lebanon"
+  }
+ ],
+ "clips": [],
+ "ms_voice": "en-US-Serena:DragonHDLatestNeural",
+ "ms_fallback": "en-US-SerenaMultilingualNeural",
+ "ms_rate": "+0%",
+ "ms_pitch": "+0Hz",
+ "ms_volume": "+0%",
+ "ms_punch": "soft"
+}
