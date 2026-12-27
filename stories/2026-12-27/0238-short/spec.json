@@ -1,0 +1,188 @@
+{
+ "id": "0238-short",
+ "flavor": "care",
+ "format": "short",
+ "style": "editorial",
+ "tone": "tragedy",
+ "comp": "studio",
+ "voice": "ms:en-US-BrianNeural",
+ "date": "Dec 27, 2026",
+ "region": "Riyadh",
+ "title": "Two Killed in Houthi Attack on Saudi Capital #shorts",
+ "story": "Two Killed in Houthi Attack on Saudi Capital, Authorities Say",
+ "sources": [
+  "anews: https://www.anews.com.tr/world/2026/12/27/turkiye-strongly-condemns-houthi-attack-targeting-saudi-capital",
+  "Geo News: https://www.geo.tv/latest/696639-two-women-killed-in-riyadh-as-houthi-saudi-hostilities-intensify-on-multiple-fronts",
+  "Bozeman Daily Chronicle: https://www.bozemandailychronicle.com/wire/business/2-women-killed-in-saudi-capital-by-debris-from-an-intercepted-missile/article_ebc9bca5-3164-55b5-b17a-58971b80ad40.html",
+  "Gulf Today: https://www.gulftoday.ae/news/2026/12/26/houthi-missile-debris-kills-2-wounds-24-people-in-saudi-capital",
+  "National Herald: https://www.nationalheraldindia.com/international/two-women-killed-24-injured-in-riyadh-as-saudi-arabia-blames-houthis-for-missile-attack"
+ ],
+ "image_queries": [
+  "Riyadh skyline",
+  "Taiz Yemen"
+ ],
+ "footage_queries": [
+  "Riyadh skyline",
+  "Riyadh city",
+  "Saudi Arabia flag",
+  "Taiz Yemen",
+  "Sanaa Yemen",
+  "Houthi rebels",
+  "cruise missile defense",
+  "Saudi Civil Defence",
+  "Yemen war",
+  "military coalition"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "Two women were killed and 24 people were wounded in Riyadh after debris from an intercepted Houthi cruise missile fell in the region.",
+   "src": "Gulf Today",
+   "vis": {
+    "type": "headline",
+    "kicker": "RIYADH ATTACK",
+    "big": "Two Killed | In Missile Fall",
+    "sub": "Debris hits civilian facilities",
+    "subAt": "debris",
+    "photo": "img-0.jpg",
+    "see": "Riyadh skyline",
+    "credit": "File photo: mo-- (Talk, Public domain"
+   },
+   "say": "Two women were killed and 24 people were wounded in ree-ahd after debris from an intercepted hoo-thee cruise missile fell in the region."
+  },
+  {
+   "id": "01-photo",
+   "text": "Saudi authorities say the victims are one Egyptian and one Syrian national.",
+   "src": "Geo News",
+   "vis": {
+    "type": "photo",
+    "photo": "img-3.jpg",
+    "caption": "Saudi Civil Defence report",
+    "at": "authorities",
+    "see": "Saudi Civil Defence",
+    "credit": "File photo: B.alotaby, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "02-number",
+   "text": "And eight Saudi nationals are among the 24 people who were wounded in the capital.",
+   "src": "National Herald",
+   "vis": {
+    "type": "number",
+    "title": "Wounded in Riyadh",
+    "items": [
+     {
+      "value": "24",
+      "label": "total injured",
+      "at": "24"
+     },
+     {
+      "value": "8",
+      "label": "Saudi nationals",
+      "at": "eight"
+     }
+    ]
+   }
+  },
+  {
+   "id": "03-photo",
+   "text": "Yemen's internationally recognised government reported that a drone strike hit a school sheltering displaced families in Taiz, killing seven civilians and wounding 60 others.",
+   "src": "Gulf Today",
+   "vis": {
+    "type": "photo",
+    "photo": "img-1.jpg",
+    "caption": "School struck in Taiz",
+    "at": "Taiz",
+    "see": "Taiz Yemen",
+    "credit": "File photo: Rod Waddington, CC BY-SA 2.0"
+   }
+  },
+  {
+   "id": "04-headline",
+   "text": "Houthi-run Al-Masirah TV reported Saudi strikes on Sanaa, stating a child was killed and nine people were wounded in strikes on a factory and a residential building, and another strike on a warehouse wounded 16 people.",
+   "src": "Gulf Today",
+   "vis": {
+    "type": "headline",
+    "kicker": "SANAA STRIKES",
+    "big": "Child Killed | In Factory Blast",
+    "sub": "Al-Masirah TV reports",
+    "subAt": "Sanaa",
+    "photo": "img-2.jpg",
+    "see": "Sanaa Yemen",
+    "credit": "File photo: Hasso Hohmann, CC BY 4.0"
+   },
+   "say": "hoo-thee-run Ahlmuh-seeruh TV reported Saudi strikes on sah-nah, stating a child was killed and nine people were wounded in strikes on a factory and a residential building, and another strike on a warehouse wounded 16 people."
+  },
+  {
+   "id": "05-quote",
+   "text": "The Turkish Foreign Ministry called attacks targeting civilian residential areas unacceptable.",
+   "src": "anews",
+   "vis": {
+    "type": "quote",
+    "quote": "Attacks targeting civilian residential areas are unacceptable",
+    "who": "Turkish Foreign Ministry",
+    "at": "Ministry"
+   }
+  },
+  {
+   "id": "06-outro",
+   "text": "How can diplomatic talks stop cross-border missile attacks? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How can diplomatic talks stop cross-border attacks?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: mo-- (Talk, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Riyadh_Skyline_New.jpg",
+   "title": "Riyadh Skyline New.jpg",
+   "q": "Riyadh skyline"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: Rod Waddington, CC BY-SA 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Man_in_Taiz,_Yemen.jpg",
+   "title": "Man in Taiz, Yemen.jpg",
+   "q": "Taiz Yemen"
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: Hasso Hohmann, CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Sanaa,_Yemen_(7).jpg",
+   "title": "Sanaa, Yemen (7).jpg",
+   "q": "Sanaa Yemen"
+  },
+  {
+   "file": "img-3.jpg",
+   "credit": "File photo: B.alotaby, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Riyadh_North_Skyline_.jpg",
+   "title": "Riyadh North Skyline .jpg",
+   "q": "Riyadh skyline"
+  },
+  {
+   "file": "img-4.jpg",
+   "credit": "File photo: Rod Waddington, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Taiz,_Yemen_-_55093499682.jpg",
+   "title": "Taiz, Yemen - 55093499682.jpg",
+   "q": "Taiz Yemen"
+  }
+ ],
+ "clips": [],
+ "ipa": {
+  "ree-ahd": "ɹiːˈɑːd",
+  "hoo-thee": "ˈhuːði",
+  "Ahlmuh-seeruh": "ɑːlməˈsiːɹə",
+  "sah-nah": "sɑːˈnɑː"
+ },
+ "ms_voice": "en-US-Brian:DragonHDLatestNeural",
+ "ms_fallback": "en-US-BrianNeural",
+ "ms_rate": "+0%",
+ "ms_pitch": "+0Hz",
+ "ms_volume": "+0%",
+ "ms_punch": "soft"
+}
