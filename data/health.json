@@ -1,25 +1,6 @@
 {
  "checks": [
   {
-   "at": "2026-12-22T15:06:39.640Z",
-   "ok": false,
-   "problems": [
-    {
-     "what": "Run 51071353839 failed",
-     "detail": "The script did not pass the format gate.",
-     "fix": "retry",
-     "log": "make\tMake the video\t2026-12-22T14:09:14.1853134Z if (long ? spoken < 1100 : spoken < 80 || spoken > 160) throw new Error(`bad length ${spoken} words`);\nmake\tMake the video\t2026-12-22T14:09:14.1853807Z Error: bad length 171 words\nmake\tMake the video\t2026-12-22T14:09:14.1899818Z ##[error]Process completed with exit code 1."
-    },
-    {
-     "what": "Run 51068220619 failed",
-     "detail": "No story passed the fact check this hour (fewer than 2 independent outlets). Nothing was published, on purpose.",
-     "fix": "retry",
-     "log": "make\tMake the video\t2026-12-22T14:44:48.3250717Z if (!cands.length && !process.env.BRIEF) throw new Error('no new trending world story found');\nmake\tMake the video\t2026-12-22T14:44:48.3251603Z Error: no new trending world story found\nmake\tMake the video\t2026-12-22T14:44:48.3294398Z ##[error]Process completed with exit code 1."
-    }
-   ],
-   "actions": []
-  },
-  {
    "at": "2026-12-22T15:16:49.385Z",
    "ok": false,
    "problems": [
@@ -9563,6 +9544,23 @@
     {
      "what": "4-hourly long-form is late",
      "detail": "last one uploaded 9.6 h ago: https://youtube.com/shorts/5yjgkAk5qkc"
+    },
+    {
+     "what": "Run 52211397544 failed",
+     "detail": "The script did not pass the format gate.",
+     "fix": "retry",
+     "log": "cationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.\nmake\tUNKNOWN STEP\t2026-12-28T04:05:25.9754242Z if (!out) throw new Error('script failed the format gate');\nmake\tUNKNOWN STEP\t2026-12-28T04:05:25.9755085Z Error: script failed the format gate\nmake\tUNKNOWN STEP\t2026-12-28T04:05:25.9846153Z ##[error]Process completed with exit code 1.\nmake\tUNKNOWN STEP\t2026-12-28T04:05:26.6336358Z ^[[36;1mgit commit -qm \"story: $(cat .last-story 2>/dev/null || echo failed run)\"^[[0m\nmake\tUNKNOWN STEP\t2026-12-28T04:05:26.6336867Z ^[[36;1m# several runs can finish together: retry, and on a clash keep this run's records (never fails the run)^[[0m"
+    }
+   ],
+   "actions": []
+  },
+  {
+   "at": "2026-12-28T05:21:51.696Z",
+   "ok": false,
+   "problems": [
+    {
+     "what": "4-hourly long-form is late",
+     "detail": "last one uploaded 9.7 h ago: https://youtube.com/shorts/5yjgkAk5qkc"
     },
     {
      "what": "Run 52211397544 failed",
