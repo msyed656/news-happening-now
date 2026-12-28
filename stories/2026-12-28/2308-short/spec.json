@@ -1,0 +1,205 @@
+{
+ "id": "2308-short",
+ "flavor": "mystery",
+ "format": "short",
+ "style": "journalism",
+ "tone": "conflict",
+ "comp": "studio",
+ "voice": "ms:en-US-SerenaMultilingualNeural",
+ "date": "Dec 28, 2026",
+ "region": "Havana, Cuba",
+ "title": "US Warplanes Bomb Havana As Cuba Cuts Ties #shorts",
+ "story": "Cuban president Diaz-Canel says US government seeking to \"exterminate\" Cuba",
+ "sources": [
+  "News24: https://www.news24.com/world/cuban-president-diaz-canel-says-us-government-seeking-to-exterminate-cuba-20261228/",
+  "The Hill: https://thehill.com/policy/international/6303307-cuban-president-miguel-diaz-canel-us-attack-unjustifiable/",
+  "The Independent: https://www.independent.co.uk/news/world/americas/miguel-diaz-canel-cuba-president-trump-b3108997.html",
+  "Roya News English: https://en.royanews.tv/news/77708/%E2%80%98May-the-future-of-our-people-not-be-death%2C%E2%80%99-says-Cuban-president"
+ ],
+ "image_queries": [
+  "Havana skyline",
+  "Miguel Diaz Canel"
+ ],
+ "footage_queries": [
+  "Havana military facility",
+  "Port of Havana",
+  "Key West naval station",
+  "US warplanes",
+  "Guantanamo Bay",
+  "Havana naval shipyard",
+  "White House Washington",
+  "Cuban flag Havana",
+  "US diplomats",
+  "Havana streets"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "US warplanes bombed military facilities and a naval shipyard in Havana in the early hours of Monday.",
+   "src": "News24",
+   "vis": {
+    "type": "headline",
+    "kicker": "US AIRSTRIKE",
+    "big": "US Warplanes|Bomb Havana",
+    "sub": "Monday morning attack",
+    "subAt": "Monday",
+    "photo": "img-3.jpg",
+    "see": "Havana skyline",
+    "credit": "File photo: Flickr User: Kuhnmi, CC BY 2.0"
+   }
+  },
+  {
+   "id": "01-photo",
+   "text": "President Donald Trump said the strikes destroyed drones and other weapons.",
+   "src": "News24",
+   "vis": {
+    "type": "photo",
+    "photo": "img-0.jpg",
+    "see": "Donald Trump",
+    "caption": "President Trump on strikes",
+    "at": "Trump",
+    "credit": "File photo: United States House of Representatives - Office of Bradley B, Public domain"
+   }
+  },
+  {
+   "id": "02-quote",
+   "text": "Cuban President Miguel Diaz-Canel said the US government is seeking to exterminate his country.",
+   "src": "News24",
+   "vis": {
+    "type": "quote",
+    "quote": "The US government is seeking to exterminate his country",
+    "who": "Miguel Diaz-Canel, President of Cuba",
+    "at": "exterminate"
+   },
+   "say": "Cuban President Miguel Dee-ahz-ka-nel said the US government is seeking to exterminate his country."
+  },
+  {
+   "id": "03-headline",
+   "text": "Cuba announced it was ending diplomatic relations with the US and giving diplomats a departure timeline.",
+   "src": "News24",
+   "vis": {
+    "type": "headline",
+    "kicker": "DIPLOMACY ENDS",
+    "big": "Cuba Cuts|Ties With US",
+    "sub": "Diplomats to depart",
+    "subAt": "relations",
+    "photo": "img-1.jpg",
+    "see": "Cuban flag Havana",
+    "credit": "File photo: Brady Dale, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "04-photo",
+   "text": "President Trump warned of more attacks to come if Havana retaliates.",
+   "src": "The Independent",
+   "vis": {
+    "type": "photo",
+    "photo": "img-2.jpg",
+    "see": "White House Washington",
+    "caption": "Warning of further action",
+    "at": "warned",
+    "credit": "File photo: G. Edward Johnson, CC BY 4.0"
+   }
+  },
+  {
+   "text": "The Independent reported that three Combat King II aircraft moved to a naval station in Key West located just over one hundred miles from Cuba.",
+   "src": "The Independent",
+   "vis": {
+    "type": "photo",
+    "photo": "img-4.jpg",
+    "caption": "Military Aircraft Move",
+    "see": "HC-130J aircraft in Key West",
+    "credit": "File photo: https://www.flickr.com/photos/fotospresidencia_sv/, CC0"
+   },
+   "id": "05-photo"
+  },
+  {
+   "id": "06-outro",
+   "text": "What does this escalation mean for future talks? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "What does this escalation mean for future talks?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: United States House of Representatives - Office of Bradley B, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Bradley_Byrne_and_Donald_Trump_-_2016.jpg",
+   "title": "Bradley Byrne and Donald Trump - 2016.jpg",
+   "q": "Donald Trump"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: Brady Dale, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:An_artist%27s_painting_of_the_Cuban_flag_onto_a_canvas_hanging_outside_a_studio_in_Havana,_2016.jpg",
+   "title": "An artist's painting of the Cuban flag onto a canvas hanging outside a studio in Havana, 2016.jpg",
+   "q": "Cuban flag Havana"
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: G. Edward Johnson, CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:2026-10-12_White_House_from_the_Washington_Monument_11-26-22.jpg",
+   "title": "2026-10-12 White House from the Washington Monument 11-26-22.jpg",
+   "q": "White House Washington"
+  },
+  {
+   "file": "img-3.jpg",
+   "credit": "File photo: Flickr User: Kuhnmi, CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Skyline_of_Vedado_Neighborhood_in_Havana,_Cuba.jpg",
+   "title": "Skyline of Vedado Neighborhood in Havana, Cuba.jpg",
+   "q": "Havana skyline"
+  },
+  {
+   "file": "img-4.jpg",
+   "credit": "File photo: https://www.flickr.com/photos/fotospresidencia_sv/, CC0",
+   "page": "https://commons.wikimedia.org/wiki/File:Miguel_Diaz_Canel.jpg",
+   "title": "Miguel Diaz Canel.jpg",
+   "q": "Miguel Diaz Canel"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: Centers for Disease Control and Prevention, 2018, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Meet_DGHT%E2%80%99s_Hometown_Diplomats!_Sharmeen_Premjee.webm",
+   "title": "Meet DGHT’s Hometown Diplomats! Sharmeen Premjee.webm",
+   "q": "US diplomats",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: Centers for Disease Control and Prevention, 2018, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Meet_DGHT%E2%80%99s_Hometown_Diplomats!_Sharmeen_Premjee.webm",
+   "title": "Meet DGHT’s Hometown Diplomats! Sharmeen Premjee.webm",
+   "q": "US diplomats",
+   "seg": 1
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "FILE FOOTAGE: Centers for Disease Control and Prevention, 2018, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Meet_DGHT%E2%80%99s_Hometown_Diplomats!_Sharmeen_Premjee.webm",
+   "title": "Meet DGHT’s Hometown Diplomats! Sharmeen Premjee.webm",
+   "q": "US diplomats",
+   "seg": 2
+  }
+ ],
+ "ipa": {
+  "Dee-ahz-ka-nel": "diːɑːzkɑːnˈɛl"
+ },
+ "ms_voice": "en-US-Serena:DragonHDLatestNeural",
+ "ms_fallback": "en-US-SerenaMultilingualNeural",
+ "ms_rate": "+0%",
+ "ms_pitch": "+0Hz",
+ "ms_volume": "+0%",
+ "ms_punch": "soft"
+}
