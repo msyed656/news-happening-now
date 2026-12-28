@@ -1,19 +1,6 @@
 {
  "checks": [
   {
-   "at": "2026-12-22T17:46:54.966Z",
-   "ok": false,
-   "problems": [
-    {
-     "what": "Run 51111724199 failed",
-     "detail": "Render crashed (browser/memory).",
-     "fix": "retry",
-     "log": "make\tMake the video\t2026-12-22T17:14:57.3360086Z if (spec.pronunciation_hold?.length) throw new Error(`pronunciation still wrong for: ${spec.pronunciation_hold.join(', ')} (add a respelling to kit/qa/news-terms.tsv); not uploaded`);\nmake\tMake the video\t2026-12-22T17:14:57.3362069Z Error: pronunciation still wrong for: Urumqi (add a respelling to kit/qa/news-terms.tsv); not uploaded\nmake\tMake the video\t2026-12-22T17:14:57.3405908Z UPLOAD FAILED: \nmake\tMake the video\t2026-12-22T17:14:57.3682160Z ##[error]Process completed with exit code 1."
-    }
-   ],
-   "actions": []
-  },
-  {
    "at": "2026-12-22T17:56:47.213Z",
    "ok": false,
    "problems": [
@@ -9619,6 +9606,29 @@
      "detail": "Azure voice failed: check AZURE_SPEECH_KEY / region, or the free monthly limit.",
      "fix": "human",
      "log": "make\tMake the video\t2026-12-28T06:45:53.2099170Z if (!out) throw new Error('script failed the format gate');\nmake\tMake the video\t2026-12-28T06:45:53.2100369Z Error: script failed the format gate\nmake\tMake the video\t2026-12-28T06:45:53.2173848Z ##[error]Process completed with exit code 1."
+    }
+   ],
+   "actions": []
+  },
+  {
+   "at": "2026-12-28T07:56:52.303Z",
+   "ok": false,
+   "problems": [
+    {
+     "what": "4-hourly long-form is late",
+     "detail": "last one uploaded 12.3 h ago: https://youtube.com/shorts/5yjgkAk5qkc"
+    },
+    {
+     "what": "Run 52236785801 failed",
+     "detail": "No story passed the fact check this hour (fewer than 2 independent outlets). Nothing was published, on purpose.",
+     "fix": "retry",
+     "log": "make\tUNKNOWN STEP\t2026-12-28T06:38:41.3147874Z (node:3512) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.\nmake\tUNKNOWN STEP\t2026-12-28T06:39:00.7843519Z if (!story) throw new Error('no candidate had 2+ independent sources; nothing made');\nmake\tUNKNOWN STEP\t2026-12-28T06:39:00.7844621Z Error: no candidate had 2+ independent sources; nothing made\nmake\tUNKNOWN STEP\t2026-12-28T06:39:00.7933909Z ##[error]Process completed with exit code 1.\nmake\tUNKNOWN STEP\t2026-12-28T06:39:01.4470983Z ^[[36;1mgit commit -qm \"story: $(cat .last-story 2>/dev/null || echo failed run)\"^[[0m\nmake\tUNKNOWN STEP\t2026-12-28T06:39:01.4472019Z ^[[36;1m# several runs can finish together: retry, and on a clash keep this run's records (never fails the run)^[[0m"
+    },
+    {
+     "what": "Run 52230967547 failed",
+     "detail": "Azure voice failed: check AZURE_SPEECH_KEY / region, or the free monthly limit.",
+     "fix": "human",
+     "log": "make\tUNKNOWN STEP\t2026-12-28T06:45:53.2099739Z if (!out) throw new Error('script failed the format gate');\nmake\tUNKNOWN STEP\t2026-12-28T06:45:53.2100374Z Error: script failed the format gate\nmake\tUNKNOWN STEP\t2026-12-28T06:45:53.2173867Z ##[error]Process completed with exit code 1.\nmake\tUNKNOWN STEP\t2026-12-28T06:45:53.8749932Z ^[[36;1mgit commit -qm \"story: $(cat .last-story 2>/dev/null || echo failed run)\"^[[0m\nmake\tUNKNOWN STEP\t2026-12-28T06:45:53.8750387Z ^[[36;1m# several runs can finish together: retry, and on a clash keep this run's records (never fails the run)^[[0m"
     }
    ],
    "actions": []
