@@ -1,0 +1,249 @@
+{
+ "id": "2039-short",
+ "flavor": "care",
+ "format": "short",
+ "style": "editorial",
+ "tone": "conflict",
+ "comp": "studio",
+ "voice": "ms:en-US-BrianNeural",
+ "date": "Dec 28, 2026",
+ "region": "Cuba",
+ "title": "US Military Launches Strikes Against Cuba As Trump Cites Monroe Doctrine #shorts",
+ "story": "Trump invokes the Monroe Doctrine to justify attacking Cuba. Here's its history",
+ "sources": [
+  "The Hill: https://thehill.com/homenews/administration/6304225-trump-warns-cuba-military-strikes/",
+  "WWNO: https://www.wwno.org/npr-news/2026-12-28/trump-invokes-the-monroe-doctrine-to-justify-attacking-cuba-heres-its-history",
+  "The Guardian: https://www.theguardian.com/us-news/2026/dec/28/first-thing-trump-says-us-has-attacked-cuba",
+  "DW: https://www.dw.com/en/trump-says-us-military-launched-strike-on-cuba/a-80303103?maca=en-rss-en-all-1573-rdf"
+ ],
+ "image_queries": [
+  "Havana skyline",
+  "Donald Trump"
+ ],
+ "footage_queries": [
+  "Havana port",
+  "US Navy ships",
+  "White House press room",
+  "Havana streets",
+  "US Capitol building",
+  "Mar-a-Lago resort",
+  "Havana naval base",
+  "Havana coastline",
+  "US flag",
+  "Cuban flag"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "The United States launched military strikes against Cuba overnight on Monday, hitting a naval shipyard in Havana.",
+   "src": "The Hill",
+   "vis": {
+    "type": "headline",
+    "kicker": "US STRIKES",
+    "big": "Havana Naval | Shipyard Hit",
+    "sub": "Attacks launched overnight",
+    "subAt": "overnight",
+    "photo": "img-0.jpg",
+    "see": "Havana port",
+    "credit": "File photo: http://maps.bpl.org, Public domain"
+   }
+  },
+  {
+   "id": "01-headline",
+   "text": "Donald Trump said the U.S. military launched a precision strike on Cuba to eliminate the country's drone and missile program.",
+   "src": "The Guardian",
+   "vis": {
+    "type": "headline",
+    "kicker": "TRUMP SPEAKS",
+    "big": "Precision Strike | On Cuba",
+    "sub": "Weapons program targeted",
+    "subAt": "precision",
+    "photo": "clip-0.mp4",
+    "see": "Donald Trump",
+    "credit": "FILE FOOTAGE: Donald J. Trump, 2017, Public domain"
+   }
+  },
+  {
+   "id": "02-headline",
+   "text": "President Trump stated that Cuba was a direct threat to our homeland under the principles of our renewed and strengthened Monroe Doctrine.",
+   "src": "WWNO",
+   "vis": {
+    "type": "headline",
+    "kicker": "FOREIGN POLICY",
+    "big": "Monroe Doctrine | Invoked",
+    "sub": "Homeland defense cited",
+    "subAt": "Monroe",
+    "photo": "clip-1.mp4",
+    "see": "US Capitol building",
+    "credit": "FILE FOOTAGE: Donald J. Trump, 2017, Public domain"
+   }
+  },
+  {
+   "id": "03-list",
+   "text": "Cuban state media confirmed the attack. Cuba later announced it was cutting diplomatic ties with the U.S.",
+   "src": "DW",
+   "vis": {
+    "type": "list",
+    "title": "CUBA RESPONSE",
+    "items": [
+     {
+      "label": "Attack confirmed",
+      "at": "confirmed"
+     },
+     {
+      "label": "Ties cut",
+      "at": "cutting"
+     }
+    ],
+    "bg": "clip-0.mp4",
+    "credit": "FILE FOOTAGE: Donald J. Trump, 2017, Public domain"
+   }
+  },
+  {
+   "id": "04-quote",
+   "text": "Cuban President Miguel Díaz-Canel said on X that the nation is fully combat-ready and prepared to repel any aggression.",
+   "src": "DW",
+   "vis": {
+    "type": "headline",
+    "big": "Miguel Díaz-Canel, President",
+    "sub": "",
+    "photo": "clip-2.mp4",
+    "see": "Miguel Díaz-Canel",
+    "credit": "FILE FOOTAGE: Donald J. Trump, 2017, Public domain"
+   }
+  },
+  {
+   "id": "05-headline",
+   "text": "Secretary of State Marco Rubio's conversations are scheduled for Monday and Tuesday.",
+   "src": "The Hill",
+   "vis": {
+    "type": "headline",
+    "kicker": "NEXT STEPS",
+    "big": "Marco Rubio | Talks Planned",
+    "sub": "Meetings scheduled",
+    "subAt": "meetings",
+    "photo": "img-2.jpg",
+    "see": "Marco Rubio",
+    "credit": "File photo: Gage Skidmore, CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "06-outro",
+   "vis": {
+    "type": "outro",
+    "q": "How can diplomacy resume after direct military strikes?",
+    "cta": "Follow for news every hour"
+   },
+   "text": "How can diplomacy resume after direct military strikes? Tell us in the comments. Follow for news every hour.",
+   "src": ""
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: http://maps.bpl.org, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:The_Havana,_crop_of_Les_principales_forteresses,_ports_etc.jpg",
+   "title": "The Havana, crop of Les principales forteresses, ports etc.jpg",
+   "q": "Havana port"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: Presidential Press and Information Office, CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Vladimir_Putin_and_Miguel_D%C3%ADaz-Canel_(29-10-2019)_03.jpg",
+   "title": "Vladimir Putin and Miguel Díaz-Canel (29-10-2019) 03.jpg",
+   "q": "Miguel Díaz-Canel"
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: Gage Skidmore, CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Marco_Rubio_by_Gage_Skidmore_5.jpg",
+   "title": "Marco Rubio by Gage Skidmore 5.jpg",
+   "q": "Marco Rubio"
+  },
+  {
+   "file": "img-3.jpg",
+   "credit": "File photo: Flickr User: Kuhnmi, CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Skyline_of_Vedado_Neighborhood_in_Havana,_Cuba.jpg",
+   "title": "Skyline of Vedado Neighborhood in Havana, Cuba.jpg",
+   "q": "Havana skyline"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: Donald J. Trump, 2017, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Donald_J._Trump_-_Thank_you_Nashville,_Tennessee!.webm",
+   "title": "Donald J. Trump - Thank you Nashville, Tennessee!.webm",
+   "q": "Donald Trump",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: Donald J. Trump, 2017, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Donald_J._Trump_-_Thank_you_Nashville,_Tennessee!.webm",
+   "title": "Donald J. Trump - Thank you Nashville, Tennessee!.webm",
+   "q": "Donald Trump",
+   "seg": 1
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "FILE FOOTAGE: Donald J. Trump, 2017, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Donald_J._Trump_-_Thank_you_Nashville,_Tennessee!.webm",
+   "title": "Donald J. Trump - Thank you Nashville, Tennessee!.webm",
+   "q": "Donald Trump",
+   "seg": 2
+  },
+  {
+   "file": "clip-3.mp4",
+   "credit": "FILE FOOTAGE: Kenneth C. Zirkel, 2017, CC BY-SA 4.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Flagpole_on_the_Taunton_Green_with_US_and_Taunton_flags_(video).webm",
+   "title": "Flagpole on the Taunton Green with US and Taunton flags (video).webm",
+   "q": "US flag",
+   "seg": 0
+  },
+  {
+   "file": "clip-4.mp4",
+   "credit": "FILE FOOTAGE: Trump White House Archived, 2020, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:President_Donald_Trump_Issues_A_Full_Pardon_to_Jon_Ponder.webm",
+   "title": "President Donald Trump Issues A Full Pardon to Jon Ponder.webm",
+   "q": "Donald Trump",
+   "seg": 0
+  },
+  {
+   "file": "clip-5.mp4",
+   "credit": "FILE FOOTAGE: Trump White House Archived, 2020, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:President_Donald_Trump_Issues_A_Full_Pardon_to_Jon_Ponder.webm",
+   "title": "President Donald Trump Issues A Full Pardon to Jon Ponder.webm",
+   "q": "Donald Trump",
+   "seg": 1
+  },
+  {
+   "file": "clip-6.mp4",
+   "credit": "FILE FOOTAGE: Trump White House Archived, 2020, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:President_Donald_Trump_Issues_A_Full_Pardon_to_Jon_Ponder.webm",
+   "title": "President Donald Trump Issues A Full Pardon to Jon Ponder.webm",
+   "q": "Donald Trump",
+   "seg": 2
+  }
+ ],
+ "ms_voice": "en-US-Brian:DragonHDLatestNeural",
+ "ms_fallback": "en-US-BrianNeural",
+ "ms_rate": "+0%",
+ "ms_pitch": "+0Hz",
+ "ms_volume": "+0%",
+ "ms_punch": "soft"
+}
