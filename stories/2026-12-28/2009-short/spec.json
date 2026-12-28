@@ -1,0 +1,200 @@
+{
+ "id": "2009-short",
+ "flavor": "mystery",
+ "format": "short",
+ "style": "journalism",
+ "tone": "conflict",
+ "comp": "studio",
+ "voice": "ms:en-US-SerenaMultilingualNeural",
+ "date": "Dec 28, 2026",
+ "region": "Cuba",
+ "title": "US Attacks Cuba In Overnight Strikes #shorts",
+ "story": "US attack on Cuba divides Washington's allies",
+ "sources": [
+  "International Business Times: https://mx.ibtimes.com/trump-cuba-attack-spanish-politics-9313",
+  "The Hill: https://thehill.com/homenews/administration/6304225-trump-warns-cuba-military-strikes/",
+  "Wired: https://www.wired.com/story/everything-we-know-about-the-us-attack-on-cuba/",
+  "The Guardian: https://www.theguardian.com/world/2026/dec/28/brazil-leftwing-latin-america-denounce-trump-cuba-attack",
+  "DW: https://www.dw.com/en/trump-threatens-cuba-with-crippling-attack-if-it-retaliates/live-80303551?maca=en-rss-en-all-1573-rdf"
+ ],
+ "image_queries": [
+  "Havana harbor",
+  "US Capitol building"
+ ],
+ "footage_queries": [
+  "Havana skyline",
+  "F-35 fighter jet",
+  "US Southern Command",
+  "United Nations Security Council",
+  "Havana port",
+  "White House Washington",
+  "US Capitol building",
+  "Havana waterfront",
+  "US flag",
+  "Cuban flag"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "Fighter jets dropped 32 guided bombs on Havana in the first direct US attack on Cuba since 1961.",
+   "src": "Wired",
+   "vis": {
+    "type": "headline",
+    "kicker": "US ATTACK",
+    "big": "32 Bombs Dropped | On Havana",
+    "sub": "First direct strike since 1961",
+    "subAt": "direct",
+    "photo": "clip-1.mp4",
+    "see": "Havana skyline",
+    "credit": "Footage: The White House, 2026, Public domain"
+   }
+  },
+  {
+   "id": "01-photo",
+   "text": "The US Southern Command led the strikes targeting a military facility, a shipyard, and four drone warehouses.",
+   "src": "Wired",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-2.mp4",
+    "see": "US Southern Command",
+    "caption": "Southern Command led strikes",
+    "at": "Southern",
+    "credit": "Footage: The White House, 2026, Public domain"
+   }
+  },
+  {
+   "id": "02-quote",
+   "text": "President Trump said, \"Now we’ll be talking,\" and warned: \"If Cuba takes any offensive action against the United States, it will face a much more forceful and severe attack.\"",
+   "src": "The Hill, Wired",
+   "vis": {
+    "type": "quote",
+    "quote": "Now we’ll be talking",
+    "who": "Donald Trump, US President",
+    "at": "talking",
+    "photo": "clip-0.mp4",
+    "see": "Donald Trump",
+    "credit": "Footage: The White House, 2026, Public domain",
+    "bg": "clip-0.mp4"
+   }
+  },
+  {
+   "id": "03-list",
+   "text": "Cuba severed diplomatic relations with Washington, suspended migrant repatriation flights, and called for urgent UN meetings.",
+   "src": "DW",
+   "vis": {
+    "type": "list",
+    "title": "Cuba's Response",
+    "items": [
+     {
+      "label": "Severed diplomatic ties",
+      "at": "severed"
+     },
+     {
+      "label": "Suspended repatriation flights",
+      "at": "suspended"
+     },
+     {
+      "label": "Called urgent UN meetings",
+      "at": "called"
+     }
+    ],
+    "bg": "clip-0.mp4",
+    "credit": "Footage: The White House, 2026, Public domain"
+   }
+  },
+  {
+   "id": "04-versus",
+   "text": "Brazil and Mexico condemned the military attack as a flagrant violation of international law, while EU official Kaja Kallas questioned its legal basis.",
+   "src": "The Guardian",
+   "vis": {
+    "type": "versus",
+    "left": {
+     "label": "Brazil and Mexico",
+     "value": "Violation of law",
+     "at": "violation"
+    },
+    "right": {
+     "label": "EU",
+     "value": "Questions legal basis"
+    },
+    "bg": "clip-2.mp4",
+    "credit": "Footage: The White House, 2026, Public domain"
+   },
+   "say": "Brazil and Mexico condemned the military attack as a flagrant violation of international law, while EU official Kyah Kallas questioned its legal basis."
+  },
+  {
+   "id": "05-outro",
+   "text": "What changes now that the United States has directly attacked Cuba? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "What changes now that the US attacked Cuba?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Erica Bechard, U.S. Southern Command, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:2024_U.S._Southern_Command_Change_of_Command_241107-A-BD526-1148.jpg",
+   "title": "2024 U.S. Southern Command Change of Command 241107-A-BD526-1148.jpg",
+   "q": "US Southern Command"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: Raphael Tuck &amp; Sons, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Havana_-_Harbor.jpg",
+   "title": "Havana - Harbor.jpg",
+   "q": "Havana harbor"
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: Noclip, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Capitol_Building_Full_View.jpg",
+   "title": "Capitol Building Full View.jpg",
+   "q": "US Capitol building"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "Footage: The White House, 2026, Public domain",
+   "old": false,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:President_Trump_on_America%27s_successful_strikes_on_Cuba%27s_attack_drones_and_missile_program..webm",
+   "title": "President Trump on America's successful strikes on Cuba's attack drones and missile program..webm",
+   "q": "Donald Trump",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "Footage: The White House, 2026, Public domain",
+   "old": false,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:President_Trump_on_America%27s_successful_strikes_on_Cuba%27s_attack_drones_and_missile_program..webm",
+   "title": "President Trump on America's successful strikes on Cuba's attack drones and missile program..webm",
+   "q": "Donald Trump",
+   "seg": 1
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "Footage: The White House, 2026, Public domain",
+   "old": false,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:President_Trump_on_America%27s_successful_strikes_on_Cuba%27s_attack_drones_and_missile_program..webm",
+   "title": "President Trump on America's successful strikes on Cuba's attack drones and missile program..webm",
+   "q": "Donald Trump",
+   "seg": 2
+  }
+ ],
+ "ipa": {
+  "Kyah": "kˈɑːjə"
+ },
+ "ms_voice": "en-US-Serena:DragonHDLatestNeural",
+ "ms_fallback": "en-US-SerenaMultilingualNeural",
+ "ms_rate": "+0%",
+ "ms_pitch": "+0Hz",
+ "ms_volume": "+0%",
+ "ms_punch": "soft"
+}

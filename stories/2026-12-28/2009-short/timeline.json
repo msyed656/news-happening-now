@@ -1,0 +1,994 @@
+{
+ "fps": 30,
+ "total": 53.992,
+ "width": 1080,
+ "height": 1920,
+ "style": "journalism",
+ "tone": "conflict",
+ "backdrop": "img-0.jpg",
+ "scenes": [
+  {
+   "id": "00-headline",
+   "start": 0,
+   "voStart": 0.55,
+   "dur": 8.343,
+   "text": "Fighter jets dropped 32 guided bombs on Havana in the first direct US attack on Cuba since 1961.",
+   "src": "Wired",
+   "file": "stories/2026-12-28/2009-short/vo/scene-0.wav",
+   "sentences": [
+    {
+     "text": "Fighter jets dropped 32 guided bombs on Havana in the first direct US attack on Cuba since 1961.",
+     "start": 0.55,
+     "end": 8.123
+    }
+   ],
+   "words": [
+    {
+     "w": "Fighter",
+     "k": "fighter",
+     "start": 0.55,
+     "end": 1.181
+    },
+    {
+     "w": "jets",
+     "k": "jets",
+     "start": 1.181,
+     "end": 1.576
+    },
+    {
+     "w": "dropped",
+     "k": "dropped",
+     "start": 1.576,
+     "end": 2.207
+    },
+    {
+     "w": "32",
+     "k": "32",
+     "start": 2.207,
+     "end": 2.443
+    },
+    {
+     "w": "guided",
+     "k": "guided",
+     "start": 2.443,
+     "end": 2.995
+    },
+    {
+     "w": "bombs",
+     "k": "bombs",
+     "start": 2.995,
+     "end": 3.469
+    },
+    {
+     "w": "on",
+     "k": "on",
+     "start": 3.469,
+     "end": 3.705
+    },
+    {
+     "w": "Havana",
+     "k": "havana",
+     "start": 3.705,
+     "end": 4.258
+    },
+    {
+     "w": "in",
+     "k": "in",
+     "start": 4.258,
+     "end": 4.494
+    },
+    {
+     "w": "the",
+     "k": "the",
+     "start": 4.494,
+     "end": 4.81
+    },
+    {
+     "w": "first",
+     "k": "first",
+     "start": 4.81,
+     "end": 5.283
+    },
+    {
+     "w": "direct",
+     "k": "direct",
+     "start": 5.283,
+     "end": 5.835
+    },
+    {
+     "w": "US",
+     "k": "us",
+     "start": 5.835,
+     "end": 6.072
+    },
+    {
+     "w": "attack",
+     "k": "attack",
+     "start": 6.072,
+     "end": 6.624
+    },
+    {
+     "w": "on",
+     "k": "on",
+     "start": 6.624,
+     "end": 6.861
+    },
+    {
+     "w": "Cuba",
+     "k": "cuba",
+     "start": 6.861,
+     "end": 7.255
+    },
+    {
+     "w": "since",
+     "k": "since",
+     "start": 7.255,
+     "end": 7.729
+    },
+    {
+     "w": "1961.",
+     "k": "1961",
+     "start": 7.729,
+     "end": 8.123
+    }
+   ],
+   "vis": {
+    "type": "headline",
+    "kicker": "US ATTACK",
+    "big": "32 Bombs Dropped | On Havana",
+    "sub": "First direct strike since 1961",
+    "subAt": "direct",
+    "photo": "clip-1.mp4",
+    "see": "Havana skyline",
+    "credit": "Footage: The White House, 2026, Public domain"
+   }
+  },
+  {
+   "id": "01-photo",
+   "start": 8.343,
+   "voStart": 8.443,
+   "dur": 7.321,
+   "text": "The US Southern Command led the strikes targeting a military facility, a shipyard, and four drone warehouses.",
+   "src": "Wired",
+   "file": "stories/2026-12-28/2009-short/vo/scene-1.wav",
+   "sentences": [
+    {
+     "text": "The US Southern Command led the strikes targeting a military facility, a shipyard, and four drone warehouses.",
+     "start": 8.443,
+     "end": 15.444
+    }
+   ],
+   "words": [
+    {
+     "w": "The",
+     "k": "the",
+     "start": 8.443,
+     "end": 8.7
+    },
+    {
+     "w": "US",
+     "k": "us",
+     "start": 8.7,
+     "end": 8.893
+    },
+    {
+     "w": "Southern",
+     "k": "southern",
+     "start": 8.893,
+     "end": 9.471
+    },
+    {
+     "w": "Command",
+     "k": "command",
+     "start": 9.471,
+     "end": 9.985
+    },
+    {
+     "w": "led",
+     "k": "led",
+     "start": 9.985,
+     "end": 10.241
+    },
+    {
+     "w": "the",
+     "k": "the",
+     "start": 10.241,
+     "end": 10.498
+    },
+    {
+     "w": "strikes",
+     "k": "strikes",
+     "start": 10.498,
+     "end": 11.012
+    },
+    {
+     "w": "targeting",
+     "k": "targeting",
+     "start": 11.012,
+     "end": 11.654
+    },
+    {
+     "w": "a",
+     "k": "a",
+     "start": 11.654,
+     "end": 11.783
+    },
+    {
+     "w": "military",
+     "k": "military",
+     "start": 11.783,
+     "end": 12.361
+    },
+    {
+     "w": "facility,",
+     "k": "facility",
+     "start": 12.361,
+     "end": 13.003
+    },
+    {
+     "w": "a",
+     "k": "a",
+     "start": 13.003,
+     "end": 13.132
+    },
+    {
+     "w": "shipyard,",
+     "k": "shipyard",
+     "start": 13.132,
+     "end": 13.774
+    },
+    {
+     "w": "and",
+     "k": "and",
+     "start": 13.774,
+     "end": 14.031
+    },
+    {
+     "w": "four",
+     "k": "four",
+     "start": 14.031,
+     "end": 14.352
+    },
+    {
+     "w": "drone",
+     "k": "drone",
+     "start": 14.352,
+     "end": 14.737
+    },
+    {
+     "w": "warehouses.",
+     "k": "warehouses",
+     "start": 14.737,
+     "end": 15.444
+    }
+   ],
+   "vis": {
+    "type": "photo",
+    "photo": "clip-2.mp4",
+    "see": "US Southern Command",
+    "caption": "Southern Command led strikes",
+    "at": "Southern",
+    "credit": "Footage: The White House, 2026, Public domain"
+   }
+  },
+  {
+   "id": "02-quote",
+   "start": 15.664,
+   "voStart": 15.764,
+   "dur": 11.781,
+   "text": "President Trump said, \"Now we’ll be talking,\" and warned: \"If Cuba takes any offensive action against the United States, it will face a much more forceful and severe attack.\"",
+   "src": "The Hill, Wired",
+   "file": "stories/2026-12-28/2009-short/vo/scene-2.wav",
+   "sentences": [
+    {
+     "text": "President Trump said, \"Now we’ll be talking,\" and warned: \"If Cuba takes any offensive action against the United States, it will face a much more forceful and severe attack.\"",
+     "start": 15.764,
+     "end": 27.225
+    }
+   ],
+   "words": [
+    {
+     "w": "President",
+     "k": "president",
+     "start": 15.764,
+     "end": 16.423
+    },
+    {
+     "w": "Trump",
+     "k": "trump",
+     "start": 16.423,
+     "end": 16.818
+    },
+    {
+     "w": "said,",
+     "k": "said",
+     "start": 16.818,
+     "end": 17.213
+    },
+    {
+     "w": "\"Now",
+     "k": "now",
+     "start": 17.213,
+     "end": 17.542
+    },
+    {
+     "w": "we’ll",
+     "k": "well",
+     "start": 17.542,
+     "end": 17.938
+    },
+    {
+     "w": "be",
+     "k": "be",
+     "start": 17.938,
+     "end": 18.135
+    },
+    {
+     "w": "talking,\"",
+     "k": "talking",
+     "start": 18.135,
+     "end": 18.794
+    },
+    {
+     "w": "and",
+     "k": "and",
+     "start": 18.794,
+     "end": 19.057
+    },
+    {
+     "w": "warned:",
+     "k": "warned",
+     "start": 19.057,
+     "end": 19.584
+    },
+    {
+     "w": "\"If",
+     "k": "if",
+     "start": 19.584,
+     "end": 19.848
+    },
+    {
+     "w": "Cuba",
+     "k": "cuba",
+     "start": 19.848,
+     "end": 20.177
+    },
+    {
+     "w": "takes",
+     "k": "takes",
+     "start": 20.177,
+     "end": 20.572
+    },
+    {
+     "w": "any",
+     "k": "any",
+     "start": 20.572,
+     "end": 20.836
+    },
+    {
+     "w": "offensive",
+     "k": "offensive",
+     "start": 20.836,
+     "end": 21.495
+    },
+    {
+     "w": "action",
+     "k": "action",
+     "start": 21.495,
+     "end": 21.956
+    },
+    {
+     "w": "against",
+     "k": "against",
+     "start": 21.956,
+     "end": 22.483
+    },
+    {
+     "w": "the",
+     "k": "the",
+     "start": 22.483,
+     "end": 22.746
+    },
+    {
+     "w": "United",
+     "k": "united",
+     "start": 22.746,
+     "end": 23.207
+    },
+    {
+     "w": "States,",
+     "k": "states",
+     "start": 23.207,
+     "end": 23.734
+    },
+    {
+     "w": "it",
+     "k": "it",
+     "start": 23.734,
+     "end": 23.932
+    },
+    {
+     "w": "will",
+     "k": "will",
+     "start": 23.932,
+     "end": 24.261
+    },
+    {
+     "w": "face",
+     "k": "face",
+     "start": 24.261,
+     "end": 24.59
+    },
+    {
+     "w": "a",
+     "k": "a",
+     "start": 24.59,
+     "end": 24.722
+    },
+    {
+     "w": "much",
+     "k": "much",
+     "start": 24.722,
+     "end": 25.051
+    },
+    {
+     "w": "more",
+     "k": "more",
+     "start": 25.051,
+     "end": 25.381
+    },
+    {
+     "w": "forceful",
+     "k": "forceful",
+     "start": 25.381,
+     "end": 25.974
+    },
+    {
+     "w": "and",
+     "k": "and",
+     "start": 25.974,
+     "end": 26.237
+    },
+    {
+     "w": "severe",
+     "k": "severe",
+     "start": 26.237,
+     "end": 26.698
+    },
+    {
+     "w": "attack.\"",
+     "k": "attack",
+     "start": 26.698,
+     "end": 27.225
+    }
+   ],
+   "vis": {
+    "type": "quote",
+    "quote": "Now we’ll be talking",
+    "who": "Donald Trump, US President",
+    "at": "talking",
+    "photo": "clip-0.mp4",
+    "see": "Donald Trump",
+    "credit": "Footage: The White House, 2026, Public domain",
+    "bg": "clip-0.mp4"
+   }
+  },
+  {
+   "id": "03-list",
+   "start": 27.445,
+   "voStart": 27.545,
+   "dur": 8.744,
+   "text": "Cuba severed diplomatic relations with Washington, suspended migrant repatriation flights, and called for urgent UN meetings.",
+   "src": "DW",
+   "file": "stories/2026-12-28/2009-short/vo/scene-3.wav",
+   "sentences": [
+    {
+     "text": "Cuba severed diplomatic relations with Washington, suspended migrant repatriation flights, and called for urgent UN meetings.",
+     "start": 27.545,
+     "end": 35.969
+    }
+   ],
+   "words": [
+    {
+     "w": "Cuba",
+     "k": "cuba",
+     "start": 27.545,
+     "end": 27.882
+    },
+    {
+     "w": "severed",
+     "k": "severed",
+     "start": 27.882,
+     "end": 28.421
+    },
+    {
+     "w": "diplomatic",
+     "k": "diplomatic",
+     "start": 28.421,
+     "end": 29.162
+    },
+    {
+     "w": "relations",
+     "k": "relations",
+     "start": 29.162,
+     "end": 29.836
+    },
+    {
+     "w": "with",
+     "k": "with",
+     "start": 29.836,
+     "end": 30.173
+    },
+    {
+     "w": "Washington,",
+     "k": "washington",
+     "start": 30.173,
+     "end": 30.982
+    },
+    {
+     "w": "suspended",
+     "k": "suspended",
+     "start": 30.982,
+     "end": 31.656
+    },
+    {
+     "w": "migrant",
+     "k": "migrant",
+     "start": 31.656,
+     "end": 32.195
+    },
+    {
+     "w": "repatriation",
+     "k": "repatriation",
+     "start": 32.195,
+     "end": 33.071
+    },
+    {
+     "w": "flights,",
+     "k": "flights",
+     "start": 33.071,
+     "end": 33.678
+    },
+    {
+     "w": "and",
+     "k": "and",
+     "start": 33.678,
+     "end": 33.947
+    },
+    {
+     "w": "called",
+     "k": "called",
+     "start": 33.947,
+     "end": 34.419
+    },
+    {
+     "w": "for",
+     "k": "for",
+     "start": 34.419,
+     "end": 34.689
+    },
+    {
+     "w": "urgent",
+     "k": "urgent",
+     "start": 34.689,
+     "end": 35.16
+    },
+    {
+     "w": "UN",
+     "k": "un",
+     "start": 35.16,
+     "end": 35.362
+    },
+    {
+     "w": "meetings.",
+     "k": "meetings",
+     "start": 35.362,
+     "end": 35.969
+    }
+   ],
+   "vis": {
+    "type": "list",
+    "title": "Cuba's Response",
+    "items": [
+     {
+      "label": "Severed diplomatic ties",
+      "at": "severed"
+     },
+     {
+      "label": "Suspended repatriation flights",
+      "at": "suspended"
+     },
+     {
+      "label": "Called urgent UN meetings",
+      "at": "called"
+     }
+    ],
+    "bg": "clip-0.mp4",
+    "credit": "Footage: The White House, 2026, Public domain"
+   }
+  },
+  {
+   "id": "04-versus",
+   "start": 36.189,
+   "voStart": 36.289,
+   "dur": 9.756,
+   "text": "Brazil and Mexico condemned the military attack as a flagrant violation of international law, while EU official Kaja Kallas questioned its legal basis.",
+   "src": "The Guardian",
+   "file": "stories/2026-12-28/2009-short/vo/scene-4.wav",
+   "sentences": [
+    {
+     "text": "Brazil and Mexico condemned the military attack as a flagrant violation of international law, while EU official Kaja Kallas questioned its legal basis.",
+     "start": 36.289,
+     "end": 45.725
+    }
+   ],
+   "words": [
+    {
+     "w": "Brazil",
+     "k": "brazil",
+     "start": 36.289,
+     "end": 36.726
+    },
+    {
+     "w": "and",
+     "k": "and",
+     "start": 36.726,
+     "end": 36.976
+    },
+    {
+     "w": "Mexico",
+     "k": "mexico",
+     "start": 36.976,
+     "end": 37.414
+    },
+    {
+     "w": "condemned",
+     "k": "condemned",
+     "start": 37.414,
+     "end": 38.039
+    },
+    {
+     "w": "the",
+     "k": "the",
+     "start": 38.039,
+     "end": 38.289
+    },
+    {
+     "w": "military",
+     "k": "military",
+     "start": 38.289,
+     "end": 38.851
+    },
+    {
+     "w": "attack",
+     "k": "attack",
+     "start": 38.851,
+     "end": 39.289
+    },
+    {
+     "w": "as",
+     "k": "as",
+     "start": 39.289,
+     "end": 39.476
+    },
+    {
+     "w": "a",
+     "k": "a",
+     "start": 39.476,
+     "end": 39.601
+    },
+    {
+     "w": "flagrant",
+     "k": "flagrant",
+     "start": 39.601,
+     "end": 40.163
+    },
+    {
+     "w": "violation",
+     "k": "violation",
+     "start": 40.163,
+     "end": 40.788
+    },
+    {
+     "w": "of",
+     "k": "of",
+     "start": 40.788,
+     "end": 40.976
+    },
+    {
+     "w": "international",
+     "k": "international",
+     "start": 40.976,
+     "end": 41.851
+    },
+    {
+     "w": "law,",
+     "k": "law",
+     "start": 41.851,
+     "end": 42.163
+    },
+    {
+     "w": "while",
+     "k": "while",
+     "start": 42.163,
+     "end": 42.538
+    },
+    {
+     "w": "EU",
+     "k": "eu",
+     "start": 42.538,
+     "end": 42.725
+    },
+    {
+     "w": "official",
+     "k": "official",
+     "start": 42.725,
+     "end": 43.288
+    },
+    {
+     "w": "Kaja",
+     "k": "kaja",
+     "start": 43.288,
+     "end": 43.6
+    },
+    {
+     "w": "Kallas",
+     "k": "kallas",
+     "start": 43.6,
+     "end": 44.038
+    },
+    {
+     "w": "questioned",
+     "k": "questioned",
+     "start": 44.038,
+     "end": 44.725
+    },
+    {
+     "w": "its",
+     "k": "its",
+     "start": 44.725,
+     "end": 44.975
+    },
+    {
+     "w": "legal",
+     "k": "legal",
+     "start": 44.975,
+     "end": 45.35
+    },
+    {
+     "w": "basis.",
+     "k": "basis",
+     "start": 45.35,
+     "end": 45.725
+    }
+   ],
+   "vis": {
+    "type": "versus",
+    "left": {
+     "label": "Brazil and Mexico",
+     "value": "Violation of law",
+     "at": "violation"
+    },
+    "right": {
+     "label": "EU",
+     "value": "Questions legal basis"
+    },
+    "bg": "clip-2.mp4",
+    "credit": "Footage: The White House, 2026, Public domain"
+   }
+  },
+  {
+   "id": "05-outro",
+   "start": 45.945,
+   "voStart": 46.045,
+   "dur": 8.047,
+   "text": "What changes now that the United States has directly attacked Cuba? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "file": "stories/2026-12-28/2009-short/vo/scene-5.wav",
+   "sentences": [
+    {
+     "text": "What changes now that the United States has directly attacked Cuba? Tell us in the comments. Follow for news every hour.",
+     "start": 46.045,
+     "end": 52.892
+    }
+   ],
+   "words": [
+    {
+     "w": "What",
+     "k": "what",
+     "start": 46.045,
+     "end": 46.33
+    },
+    {
+     "w": "changes",
+     "k": "changes",
+     "start": 46.33,
+     "end": 46.787
+    },
+    {
+     "w": "now",
+     "k": "now",
+     "start": 46.787,
+     "end": 47.015
+    },
+    {
+     "w": "that",
+     "k": "that",
+     "start": 47.015,
+     "end": 47.3
+    },
+    {
+     "w": "the",
+     "k": "the",
+     "start": 47.3,
+     "end": 47.529
+    },
+    {
+     "w": "United",
+     "k": "united",
+     "start": 47.529,
+     "end": 47.928
+    },
+    {
+     "w": "States",
+     "k": "states",
+     "start": 47.928,
+     "end": 48.327
+    },
+    {
+     "w": "has",
+     "k": "has",
+     "start": 48.327,
+     "end": 48.556
+    },
+    {
+     "w": "directly",
+     "k": "directly",
+     "start": 48.556,
+     "end": 49.069
+    },
+    {
+     "w": "attacked",
+     "k": "attacked",
+     "start": 49.069,
+     "end": 49.583
+    },
+    {
+     "w": "Cuba?",
+     "k": "cuba",
+     "start": 49.583,
+     "end": 49.925
+    },
+    {
+     "w": "Tell",
+     "k": "tell",
+     "start": 49.925,
+     "end": 50.21
+    },
+    {
+     "w": "us",
+     "k": "us",
+     "start": 50.21,
+     "end": 50.381
+    },
+    {
+     "w": "in",
+     "k": "in",
+     "start": 50.381,
+     "end": 50.553
+    },
+    {
+     "w": "the",
+     "k": "the",
+     "start": 50.553,
+     "end": 50.781
+    },
+    {
+     "w": "comments.",
+     "k": "comments",
+     "start": 50.781,
+     "end": 51.351
+    },
+    {
+     "w": "Follow",
+     "k": "follow",
+     "start": 51.351,
+     "end": 51.751
+    },
+    {
+     "w": "for",
+     "k": "for",
+     "start": 51.751,
+     "end": 51.979
+    },
+    {
+     "w": "news",
+     "k": "news",
+     "start": 51.979,
+     "end": 52.264
+    },
+    {
+     "w": "every",
+     "k": "every",
+     "start": 52.264,
+     "end": 52.607
+    },
+    {
+     "w": "hour.",
+     "k": "hour",
+     "start": 52.607,
+     "end": 52.892
+    }
+   ],
+   "vis": {
+    "type": "outro",
+    "q": "What changes now that the US attacked Cuba?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "cues": {
+  "boom": {
+   "t": 0,
+   "sfx": "boom"
+  },
+  "01-photo.in": {
+   "t": 8.343,
+   "sfx": "whoosh"
+  },
+  "02-quote.in": {
+   "t": 15.664,
+   "sfx": "whoosh"
+  },
+  "02-quote.q": {
+   "t": 18.135,
+   "sfx": "stamp"
+  },
+  "03-list.in": {
+   "t": 27.445,
+   "sfx": "whoosh"
+  },
+  "03-list.i0": {
+   "t": 27.882,
+   "sfx": "pop"
+  },
+  "03-list.i1": {
+   "t": 30.982,
+   "sfx": "pop"
+  },
+  "03-list.i2": {
+   "t": 33.947,
+   "sfx": "pop"
+  },
+  "04-versus.in": {
+   "t": 36.189,
+   "sfx": "whoosh"
+  },
+  "04-versus.l": {
+   "t": 40.163,
+   "sfx": "stamp"
+  },
+  "05-outro.in": {
+   "t": 45.945,
+   "sfx": "whoosh"
+  },
+  "05-outro.q": {
+   "t": 46.045,
+   "sfx": "stamp"
+  },
+  "05-outro.cta": {
+   "t": 46.045,
+   "sfx": "pop"
+  }
+ },
+ "sources": [
+  "International Business Times: https://mx.ibtimes.com/trump-cuba-attack-spanish-politics-9313",
+  "The Hill: https://thehill.com/homenews/administration/6304225-trump-warns-cuba-military-strikes/",
+  "Wired: https://www.wired.com/story/everything-we-know-about-the-us-attack-on-cuba/",
+  "The Guardian: https://www.theguardian.com/world/2026/dec/28/brazil-leftwing-latin-america-denounce-trump-cuba-attack",
+  "DW: https://www.dw.com/en/trump-threatens-cuba-with-crippling-attack-if-it-retaliates/live-80303551?maca=en-rss-en-all-1573-rdf"
+ ],
+ "date": "Dec 28, 2026",
+ "region": "Cuba",
+ "tension": "03-list"
+}
