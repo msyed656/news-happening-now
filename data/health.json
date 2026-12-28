@@ -1,19 +1,6 @@
 {
  "checks": [
   {
-   "at": "2026-12-23T00:45:54.901Z",
-   "ok": false,
-   "problems": [
-    {
-     "what": "Run 51193865954 failed",
-     "detail": "The script did not pass the format gate.",
-     "fix": "retry",
-     "log": "make\tUNKNOWN STEP\t2026-12-22T23:39:01.4813770Z editor: scene 5: Replaced vague/invalid source domain and removed loaded word\nmake\tUNKNOWN STEP\t2026-12-22T23:39:02.3489238Z if (long ? spoken < 1100 : spoken < 80 || spoken > 160) throw new Error(`bad length ${spoken} words`);\nmake\tUNKNOWN STEP\t2026-12-22T23:39:02.3490173Z Error: bad length 169 words\nmake\tUNKNOWN STEP\t2026-12-22T23:39:02.3590640Z ##[error]Process completed with exit code 1.\nmake\tUNKNOWN STEP\t2026-12-22T23:39:02.7806910Z ^[[36;1mgit commit -qm \"story: $(cat .last-story 2>/dev/null || echo failed run)\"^[[0m\nmake\tUNKNOWN STEP\t2026-12-22T23:39:02.7807422Z ^[[36;1m# several runs can finish together: retry, and on a clash keep this run's records (never fails the run)^[[0m"
-    }
-   ],
-   "actions": []
-  },
-  {
    "at": "2026-12-23T01:17:05.656Z",
    "ok": false,
    "problems": [
@@ -9814,7 +9801,38 @@
     }
    ],
    "actions": []
+  },
+  {
+   "at": "2026-12-28T16:08:25.044Z",
+   "ok": false,
+   "problems": [
+    {
+     "what": "Hourly Short is late",
+     "detail": "last one uploaded 1.7 h ago: https://youtube.com/shorts/E3UXopSRZew"
+    },
+    {
+     "what": "Run 52317768324 failed",
+     "detail": "The script did not pass the format gate.",
+     "fix": "retry",
+     "log": "make\tMake the video\t2026-12-28T16:06:35.9416069Z if (!out) throw new Error('script failed the format gate');\nmake\tMake the video\t2026-12-28T16:06:35.9417369Z Error: script failed the format gate\nmake\tMake the video\t2026-12-28T16:06:35.9527704Z ##[error]Process completed with exit code 1."
+    },
+    {
+     "what": "Run 52316903502 failed",
+     "detail": "No story passed the fact check this hour (fewer than 2 independent outlets). Nothing was published, on purpose.",
+     "fix": "retry",
+     "log": "make\tMake the video\t2026-12-28T15:10:41.0421092Z if (!cands.length && !process.env.BRIEF) throw new Error('no new trending world story found');\nmake\tMake the video\t2026-12-28T15:10:41.0421958Z Error: no new trending world story found\nmake\tMake the video\t2026-12-28T15:10:41.0471963Z ##[error]Process completed with exit code 1."
+    },
+    {
+     "what": "Run 52311487451 failed",
+     "detail": "Network or Gemini rate-limit hiccup.",
+     "fix": "retry",
+     "log": "make\tUNKNOWN STEP\t2026-12-28T14:39:39.7203605Z (node:3734) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.\nmake\tUNKNOWN STEP\t2026-12-28T14:41:44.0166177Z   throw new Error('Gemini kept failing');\nmake\tUNKNOWN STEP\t2026-12-28T14:41:44.0166893Z Error: Gemini kept failing\nmake\tUNKNOWN STEP\t2026-12-28T14:41:44.0269610Z ##[error]Process completed with exit code 1.\nmake\tUNKNOWN STEP\t2026-12-28T14:41:44.8594549Z ^[[36;1mgit commit -qm \"story: $(cat .last-story 2>/dev/null || echo failed run)\"^[[0m\nmake\tUNKNOWN STEP\t2026-12-28T14:41:44.8595169Z ^[[36;1m# several runs can finish together: retry, and on a clash keep this run's records (never fails the run)^[[0m"
+    }
+   ],
+   "actions": [
+    "restarted the hourly Short chain"
+   ]
   }
  ],
- "status": "Run 52316903502 failed; Run 52311487451 failed; Run 52301294931 failed"
+ "status": "Hourly Short is late; Run 52317768324 failed; Run 52316903502 failed; Run 52311487451 failed"
 }
