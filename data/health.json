@@ -1,23 +1,6 @@
 {
  "checks": [
   {
-   "at": "2026-12-23T04:58:05.596Z",
-   "ok": false,
-   "problems": [
-    {
-     "what": "Hourly Short is late",
-     "detail": "last one uploaded 3.7 h ago: https://youtube.com/shorts/mUYq8dqCjQw"
-    },
-    {
-     "what": "Run 51234517264 failed",
-     "detail": "Azure voice failed: check AZURE_SPEECH_KEY / region, or the free monthly limit.",
-     "fix": "human",
-     "log": "make\tUNKNOWN STEP\t2026-12-23T03:44:40.3435255Z Error: pronunciation still wrong for: Sergio-Jes (add a respelling to kit/qa/news-terms.tsv); not uploaded\nmake\tUNKNOWN STEP\t2026-12-23T03:44:40.3487217Z UPLOAD FAILED: \nmake\tUNKNOWN STEP\t2026-12-23T03:44:40.3867521Z ##[error]Process completed with exit code 1.\nmake\tUNKNOWN STEP\t2026-12-23T03:44:41.3622739Z (node:4793) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.\nmake\tUNKNOWN STEP\t2026-12-23T03:44:43.7374790Z ^[[36;1mgit commit -qm \"story: $(cat .last-story 2>/dev/null || echo failed run)\"^[[0m\nmake\tUNKNOWN STEP\t2026-12-23T03:44:43.7375726Z ^[[36;1m# several runs can finish together: retry, and on a clash keep this run's records (never fails the run)^[[0m"
-    }
-   ],
-   "actions": []
-  },
-  {
    "at": "2026-12-23T05:15:01.222Z",
    "ok": false,
    "problems": [
@@ -9988,7 +9971,18 @@
     }
    ],
    "actions": []
+  },
+  {
+   "at": "2026-12-28T20:25:31.238Z",
+   "ok": false,
+   "problems": [
+    {
+     "what": "4-hourly long-form is late",
+     "detail": "last one uploaded 4.8 h ago: https://youtube.com/shorts/8jVSw6o4COo"
+    }
+   ],
+   "actions": []
   }
  ],
- "status": "Run 52346570621 failed"
+ "status": "4-hourly long-form is late"
 }
