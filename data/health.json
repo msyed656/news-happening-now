@@ -1,19 +1,6 @@
 {
  "checks": [
   {
-   "at": "2026-12-22T11:21:18.796Z",
-   "ok": false,
-   "problems": [
-    {
-     "what": "Run 51018149679 failed",
-     "detail": "Azure voice failed: check AZURE_SPEECH_KEY / region, or the free monthly limit.",
-     "fix": "human",
-     "log": "make\tUNKNOWN STEP\t2026-12-22T09:45:44.1266679Z Error: pronunciation still wrong for: Urumqi (add a respelling to kit/qa/news-terms.tsv); not uploaded\nmake\tUNKNOWN STEP\t2026-12-22T09:45:44.1323147Z UPLOAD FAILED: \nmake\tUNKNOWN STEP\t2026-12-22T09:45:44.1711107Z ##[error]Process completed with exit code 1.\nmake\tUNKNOWN STEP\t2026-12-22T09:45:45.2975330Z (node:4936) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.\nmake\tUNKNOWN STEP\t2026-12-22T09:45:47.5041422Z ^[[36;1mgit commit -qm \"story: $(cat .last-story 2>/dev/null || echo failed run)\"^[[0m\nmake\tUNKNOWN STEP\t2026-12-22T09:45:47.5042156Z ^[[36;1m# several runs can finish together: retry, and on a clash keep this run's records (never fails the run)^[[0m"
-    }
-   ],
-   "actions": []
-  },
-  {
    "at": "2026-12-22T11:46:37.608Z",
    "ok": false,
    "problems": [
@@ -9444,6 +9431,23 @@
     {
      "what": "4-hourly long-form is late",
      "detail": "last one uploaded 6.2 h ago: https://youtube.com/shorts/5yjgkAk5qkc"
+    },
+    {
+     "what": "Run 52191927739 failed",
+     "detail": "Azure voice failed: check AZURE_SPEECH_KEY / region, or the free monthly limit.",
+     "fix": "human",
+     "log": "make\tMake the video\t2026-12-28T01:23:51.4596969Z   7.5  Mayor Brandon Johnson, Chicago City Council fails to pass budget vote in special meeting ahead of government shutdown deadline (ABC7 Chicago, Chicago Tribune, Chicago Sun-Times, WGN-TV)\nmake\tMake the video\t2026-12-28T01:24:16.3390515Z research \"Mayor Brandon Johnson, Chicago City Council fails to pass budget vote in special meeting ahead of government shutdown deadline\": 3 independent articles (chicago.suntimes.com, blockclubchicago.org, nbcchicago.com)\nmake\tMake the video\t2026-12-28T01:25:12.8036844Z if (!out) throw new Error('script failed the format gate');\nmake\tMake the video\t2026-12-28T01:25:12.8041883Z Error: script failed the format gate\nmake\tMake the video\t2026-12-28T01:25:12.8136910Z ##[error]Process completed with exit code 1."
+    }
+   ],
+   "actions": []
+  },
+  {
+   "at": "2026-12-28T02:21:50.194Z",
+   "ok": false,
+   "problems": [
+    {
+     "what": "4-hourly long-form is late",
+     "detail": "last one uploaded 6.7 h ago: https://youtube.com/shorts/5yjgkAk5qkc"
     },
     {
      "what": "Run 52191927739 failed",
