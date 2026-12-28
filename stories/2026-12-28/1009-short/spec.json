@@ -1,0 +1,284 @@
+{
+ "id": "1009-short",
+ "flavor": "care",
+ "format": "short",
+ "style": "editorial",
+ "tone": "conflict",
+ "comp": "studio",
+ "voice": "ms:en-US-SerenaMultilingualNeural",
+ "date": "Dec 28, 2026",
+ "region": "Cuba",
+ "title": "US Launches Precision Strikes on Cuba Military Facility #shorts",
+ "story": "Live updates: US attacks Cuba with ‘precision strikes’",
+ "sources": [
+  "NBC News: https://www.nbcnews.com/world/cuba/live-blog/live-updates-us-launches-precision-strike-cuba-trump-rcna616709",
+  "The Guardian: https://www.theguardian.com/us-news/live/2026/dec/28/cuba-strike-attack-us-trump-administration-live-updates",
+  "New York Post: https://nypost.com/2026/12/28/us-news/us-strikes-in-havana-cuba-live-updates/",
+  "HuffPost: https://www.huffpost.com/entry/live-updates_n_6b322d2fe4b08783e277c4a1",
+  "The Independent: https://www.independent.co.uk/news/world/americas/us-cuba-trump-strikes-live-updates-b3107528.html"
+ ],
+ "image_queries": [
+  "Havana skyline",
+  "US Southern Command"
+ ],
+ "footage_queries": [
+  "Havana port",
+  "Havana shipyard",
+  "Little Havana Miami",
+  "F-35 fighter jet",
+  "US Capitol building",
+  "White House",
+  "Havana coast",
+  "US Navy ship",
+  "Havana street",
+  "Miami crowd"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "The United States launched military strikes against Cuba in the early hours of Monday morning.",
+   "src": "NBC News",
+   "vis": {
+    "type": "headline",
+    "kicker": "US STRIKES CUBA",
+    "big": "Precision Strikes | On Havana",
+    "sub": "Early Monday morning",
+    "subAt": "Monday",
+    "photo": "img-4.jpg",
+    "see": "Havana",
+    "credit": "File photo: Flickr User: Kuhnmi, CC BY 2.0"
+   }
+  },
+  {
+   "id": "01-photo",
+   "text": "President Trump said U.S. F-35 fighter jets targeted a military facility and naval shipyard in the Port of Havana.",
+   "src": "The Guardian",
+   "vis": {
+    "type": "photo",
+    "photo": "img-0.jpg",
+    "caption": "Port of Havana",
+    "see": "Havana port",
+    "at": "Port",
+    "credit": "File photo: Carlos Jordi, Havana (publisher), Public domain"
+   }
+  },
+  {
+   "id": "02-headline",
+   "text": "U.S. officials state the site was used to build and test attack drones and missiles.",
+   "src": "HuffPost",
+   "vis": {
+    "type": "headline",
+    "kicker": "TARGETS",
+    "big": "Drones And | Missiles",
+    "sub": "Naval shipyard",
+    "subAt": "shipyard",
+    "photo": "img-1.jpg",
+    "see": "Havana shipyard",
+    "credit": "File photo: Detroit Publishing Company, Public domain"
+   }
+  },
+  {
+   "id": "03-photo",
+   "text": "Residents in Havana reported hearing loud blasts and seeing columns of black smoke.",
+   "src": "The Guardian",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-0.mp4",
+    "caption": "Blasts reported in Havana",
+    "see": "Havana",
+    "at": "Havana",
+    "credit": "FILE FOOTAGE: RG72, 2017, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "04-photo",
+   "text": "In Miami, crowds gathered in Little Havana with car horns honking and people banging pots and pans.",
+   "src": "NBC News",
+   "vis": {
+    "type": "photo",
+    "photo": "img-2.jpg",
+    "caption": "Little Havana, Miami",
+    "see": "Little Havana Miami",
+    "at": "Miami",
+    "credit": "File photo: osseous, CC BY 2.0"
+   }
+  },
+  {
+   "id": "05-headline",
+   "text": "The Federal Aviation Administration banned U.S. airlines from Cuban airspace until Monday afternoon.",
+   "src": "HuffPost",
+   "vis": {
+    "type": "headline",
+    "kicker": "AIRSPACE",
+    "big": "Airlines Banned | From Cuba",
+    "sub": "FAA restrictions",
+    "subAt": "banned",
+    "photo": "img-3.jpg",
+    "see": "US airspace",
+    "credit": "File photo: virgil.royer, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "06-outro",
+   "text": "What does this strike change for the region? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "What does this strike change for the region?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Carlos Jordi, Havana (publisher), Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Havana_-_Entrance_to_the_port.jpg",
+   "title": "Havana - Entrance to the port.jpg",
+   "q": "Havana port"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: Detroit Publishing Company, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Tallapiedra_wharf_in_Havana,_Cuba_with_the_schooner_Bessie_Parker_in_Havana_shipyard_circa_1905.jpg",
+   "title": "Tallapiedra wharf in Havana, Cuba with the schooner Bessie Parker in Havana shipyard circa 1905.jpg",
+   "q": "Havana shipyard"
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: osseous, CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:April_7,_2015_-_Little_Havana,_Miami,_Florida.jpg",
+   "title": "April 7, 2015 - Little Havana, Miami, Florida.jpg",
+   "q": "Little Havana Miami"
+  },
+  {
+   "file": "img-3.jpg",
+   "credit": "File photo: virgil.royer, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:US_airspace_visibility_2016.jpg",
+   "title": "US airspace visibility 2016.jpg",
+   "q": "US airspace"
+  },
+  {
+   "file": "img-4.jpg",
+   "credit": "File photo: Flickr User: Kuhnmi, CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Skyline_of_Vedado_Neighborhood_in_Havana,_Cuba.jpg",
+   "title": "Skyline of Vedado Neighborhood in Havana, Cuba.jpg",
+   "q": "Havana skyline"
+  },
+  {
+   "file": "img-5.jpg",
+   "credit": "File photo: Erica Bechard, U.S. Southern Command, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:2024_U.S._Southern_Command_Change_of_Command_241107-A-BD526-1199.jpg",
+   "title": "2024 U.S. Southern Command Change of Command 241107-A-BD526-1199.jpg",
+   "q": "US Southern Command"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: RG72, 2017, CC BY-SA 4.0",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Calzada_de_Managua_(Havana).webm",
+   "title": "Calzada de Managua (Havana).webm",
+   "q": "Havana",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: Governor Earl Ray Tomblin, 2016, CC BY 3.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Gov._Tomblin_announces_Capitol_Building_Minecraft_Design-Build_Contest_winners.webm",
+   "title": "Gov. Tomblin announces Capitol Building Minecraft Design-Build Contest winners.webm",
+   "q": "US Capitol building",
+   "seg": 0
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "FILE FOOTAGE: Governor Earl Ray Tomblin, 2016, CC BY 3.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Gov._Tomblin_announces_Capitol_Building_Minecraft_Design-Build_Contest_winners.webm",
+   "title": "Gov. Tomblin announces Capitol Building Minecraft Design-Build Contest winners.webm",
+   "q": "US Capitol building",
+   "seg": 1
+  },
+  {
+   "file": "clip-3.mp4",
+   "credit": "FILE FOOTAGE: Governor Earl Ray Tomblin, 2016, CC BY 3.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Gov._Tomblin_announces_Capitol_Building_Minecraft_Design-Build_Contest_winners.webm",
+   "title": "Gov. Tomblin announces Capitol Building Minecraft Design-Build Contest winners.webm",
+   "q": "US Capitol building",
+   "seg": 2
+  },
+  {
+   "file": "clip-4.mp4",
+   "credit": "FILE FOOTAGE: The White House, 2015, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Time-Lapse_of_The_White_House_on_June_26th_2015.webm",
+   "title": "Time-Lapse of The White House on June 26th 2015.webm",
+   "q": "White House",
+   "seg": 0
+  },
+  {
+   "file": "clip-5.mp4",
+   "credit": "FILE FOOTAGE: The White House, 2015, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Time-Lapse_of_The_White_House_on_June_26th_2015.webm",
+   "title": "Time-Lapse of The White House on June 26th 2015.webm",
+   "q": "White House",
+   "seg": 1
+  },
+  {
+   "file": "clip-6.mp4",
+   "credit": "FILE FOOTAGE: The White House, 2015, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Time-Lapse_of_The_White_House_on_June_26th_2015.webm",
+   "title": "Time-Lapse of The White House on June 26th 2015.webm",
+   "q": "White House",
+   "seg": 2
+  },
+  {
+   "file": "clip-7.mp4",
+   "credit": "FILE FOOTAGE: U. S. Navy Released/Video created by Marco Hinahon, Eric Osb, 2021, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:US_Navy_Self_Defense_Test_Ship_(SDTS)_-_Virtual_Tour.webm",
+   "title": "US Navy Self Defense Test Ship (SDTS) - Virtual Tour.webm",
+   "q": "US Navy ship",
+   "seg": 0
+  },
+  {
+   "file": "clip-8.mp4",
+   "credit": "FILE FOOTAGE: U. S. Navy Released/Video created by Marco Hinahon, Eric Osb, 2021, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:US_Navy_Self_Defense_Test_Ship_(SDTS)_-_Virtual_Tour.webm",
+   "title": "US Navy Self Defense Test Ship (SDTS) - Virtual Tour.webm",
+   "q": "US Navy ship",
+   "seg": 1
+  },
+  {
+   "file": "clip-9.mp4",
+   "credit": "FILE FOOTAGE: U. S. Navy Released/Video created by Marco Hinahon, Eric Osb, 2021, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:US_Navy_Self_Defense_Test_Ship_(SDTS)_-_Virtual_Tour.webm",
+   "title": "US Navy Self Defense Test Ship (SDTS) - Virtual Tour.webm",
+   "q": "US Navy ship",
+   "seg": 2
+  }
+ ],
+ "ms_voice": "en-US-Serena:DragonHDLatestNeural",
+ "ms_fallback": "en-US-SerenaMultilingualNeural",
+ "ms_rate": "+0%",
+ "ms_pitch": "+0Hz",
+ "ms_volume": "+0%",
+ "ms_punch": "soft"
+}
