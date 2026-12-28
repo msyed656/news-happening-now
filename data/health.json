@@ -1,12 +1,6 @@
 {
  "checks": [
   {
-   "at": "2026-12-22T20:54:53.327Z",
-   "ok": true,
-   "problems": [],
-   "actions": []
-  },
-  {
    "at": "2026-12-22T21:08:00.352Z",
    "ok": false,
    "problems": [
@@ -9595,7 +9589,20 @@
    "actions": [
     "restarted the hourly Short chain"
    ]
+  },
+  {
+   "at": "2026-12-28T10:56:12.561Z",
+   "ok": false,
+   "problems": [
+    {
+     "what": "Run 52265197441 failed",
+     "detail": "The script did not pass the format gate.",
+     "fix": "retry",
+     "log": "make\tMake the video\t2026-12-28T10:49:03.9204667Z if (!out) throw new Error('script failed the format gate');\nmake\tMake the video\t2026-12-28T10:49:03.9205788Z Error: script failed the format gate\nmake\tMake the video\t2026-12-28T10:49:03.9311070Z ##[error]Process completed with exit code 1."
+    }
+   ],
+   "actions": []
   }
  ],
- "status": "Hourly Short is late; Run 52265197441 failed"
+ "status": "Run 52265197441 failed"
 }
