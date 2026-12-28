@@ -1,12 +1,6 @@
 {
  "checks": [
   {
-   "at": "2026-12-23T02:24:58.361Z",
-   "ok": true,
-   "problems": [],
-   "actions": []
-  },
-  {
    "at": "2026-12-23T02:46:13.589Z",
    "ok": true,
    "problems": [],
@@ -9918,7 +9912,26 @@
     }
    ],
    "actions": []
+  },
+  {
+   "at": "2026-12-28T17:42:24.029Z",
+   "ok": false,
+   "problems": [
+    {
+     "what": "Run 52339959301 failed",
+     "detail": "No story passed the fact check this hour (fewer than 2 independent outlets). Nothing was published, on purpose.",
+     "fix": "retry",
+     "log": "make\tMake the video\t2026-12-28T17:09:15.2714911Z if (!story) throw new Error('no candidate had 2+ independent sources; nothing made');\nmake\tMake the video\t2026-12-28T17:09:15.2715876Z Error: no candidate had 2+ independent sources; nothing made\nmake\tMake the video\t2026-12-28T17:09:15.2802256Z ##[error]Process completed with exit code 1."
+    },
+    {
+     "what": "Run 52332144267 failed",
+     "detail": "The script did not pass the format gate.",
+     "fix": "retry",
+     "log": "make\tMake the video\t2026-12-28T17:27:48.5535981Z if (!out) throw new Error('script failed the format gate');\nmake\tMake the video\t2026-12-28T17:27:48.5536657Z Error: script failed the format gate\nmake\tMake the video\t2026-12-28T17:27:48.5606450Z ##[error]Process completed with exit code 1."
+    }
+   ],
+   "actions": []
   }
  ],
- "status": "Run 52339959301 failed; Run 52332144267 failed; Run 52317768324 failed"
+ "status": "Run 52339959301 failed; Run 52332144267 failed"
 }
