@@ -1,12 +1,6 @@
 {
  "checks": [
   {
-   "at": "2026-12-22T13:46:43.054Z",
-   "ok": true,
-   "problems": [],
-   "actions": []
-  },
-  {
    "at": "2026-12-22T14:07:34.414Z",
    "ok": true,
    "problems": [],
@@ -9534,7 +9528,34 @@
     }
    ],
    "actions": []
+  },
+  {
+   "at": "2026-12-28T04:20:25.782Z",
+   "ok": false,
+   "problems": [
+    {
+     "what": "Hourly Short is late",
+     "detail": "last one uploaded 1.5 h ago: https://youtube.com/shorts/JSCDiPhv7-8"
+    },
+    {
+     "what": "4-hourly long-form is late",
+     "detail": "last one uploaded 8.7 h ago: https://youtube.com/shorts/5yjgkAk5qkc"
+    },
+    {
+     "what": "Run 52211397544 failed",
+     "detail": "The script did not pass the format gate.",
+     "fix": "retry",
+     "log": "make\tMake the video\t2026-12-28T04:05:25.9753644Z if (!out) throw new Error('script failed the format gate');\nmake\tMake the video\t2026-12-28T04:05:25.9755081Z Error: script failed the format gate\nmake\tMake the video\t2026-12-28T04:05:25.9846139Z ##[error]Process completed with exit code 1."
+    },
+    {
+     "what": "Run 52201697165 failed",
+     "detail": "The script did not pass the format gate.",
+     "fix": "retry",
+     "log": "make\tUNKNOWN STEP\t2026-12-28T02:44:59.6474213Z if (!out) throw new Error('script failed the format gate');\nmake\tUNKNOWN STEP\t2026-12-28T02:44:59.6475111Z Error: script failed the format gate\nmake\tUNKNOWN STEP\t2026-12-28T02:44:59.6545508Z ##[error]Process completed with exit code 1.\nmake\tUNKNOWN STEP\t2026-12-28T02:45:00.3221889Z ^[[36;1mgit commit -qm \"story: $(cat .last-story 2>/dev/null || echo failed run)\"^[[0m\nmake\tUNKNOWN STEP\t2026-12-28T02:45:00.3222685Z ^[[36;1m# several runs can finish together: retry, and on a clash keep this run's records (never fails the run)^[[0m"
+    }
+   ],
+   "actions": []
   }
  ],
- "status": "4-hourly long-form is late; Run 52211397544 failed; Run 52201697165 failed"
+ "status": "Hourly Short is late; 4-hourly long-form is late; Run 52211397544 failed; Run 52201697165 failed"
 }
