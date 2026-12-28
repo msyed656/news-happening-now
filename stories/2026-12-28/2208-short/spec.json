@@ -1,0 +1,254 @@
+{
+ "id": "2208-short",
+ "flavor": "care",
+ "format": "short",
+ "style": "journalism",
+ "tone": "conflict",
+ "comp": "studio",
+ "voice": "ms:en-US-SerenaMultilingualNeural",
+ "date": "Dec 28, 2026",
+ "region": "Bangladesh",
+ "title": "Ousted Bangladesh PM Sheikh Hasina Blocked At Border Returning From India #shorts",
+ "story": "Ousted Bangladesh PM Hasina says she was blocked from returning home",
+ "sources": [
+  "Yahoo: https://www.yahoo.com/news/world/articles/bangladesh-ex-leader-hasina-pushes-201559480.html",
+  "Yahoo News UK: https://uk.news.yahoo.com/ousted-bangladeshi-leader-sheikh-hasina-062700663.html",
+  "BBC: https://www.bbc.co.uk/news/articles/cm755z9y31plo?at_medium=RSS&at_campaign=rss",
+  "The Guardian: https://www.theguardian.com/world/2026/dec/28/ousted-prime-minister-sheikh-hasina-denied-entry-into-bangladesh",
+  "DW: https://www.dw.com/en/ousted-pm-sheikh-hasina-fails-to-cross-into-bangladesh/a-80302475?maca=en-rss-en-all-1573-rdf"
+ ],
+ "image_queries": [
+  "Sheikh Hasina",
+  "Petrapole border crossing"
+ ],
+ "footage_queries": [
+  "Sheikh Hasina",
+  "Petrapole border crossing",
+  "Benapole border",
+  "Bangladesh border trucks",
+  "India Bangladesh border",
+  "West Bengal border",
+  "Dhaka streets",
+  "Bangladesh protesters",
+  "Awami League supporters",
+  "Kolkata road"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "Ousted former Prime Minister Sheikh Hasina tried to cross the border from India into Bangladesh to return home.",
+   "src": "Yahoo",
+   "vis": {
+    "type": "headline",
+    "kicker": "BORDER BLOCKED",
+    "big": "Sheikh Hasina | Blocked At Border",
+    "sub": "Tried to cross from India",
+    "subAt": "Hasina",
+    "photo": "img-0.jpg",
+    "see": "Sheikh Hasina",
+    "credit": "File photo: ShajiaJoty, CC0"
+   },
+   "say": "Ousted former Prime Minister Sheek Huss-ee-nuh tried to cross the border from India into Bangladesh to return home."
+  },
+  {
+   "id": "01-number",
+   "text": "The 79-year-old leader spent two years in exile in India after being ousted in August 2024.",
+   "src": "BBC",
+   "vis": {
+    "type": "number",
+    "title": "Exile and Age",
+    "items": [
+     {
+      "value": "79",
+      "label": "years old",
+      "at": "79-year-old"
+     },
+     {
+      "value": "2",
+      "label": "years in exile",
+      "at": "two"
+     }
+    ],
+    "bg": "clip-2.mp4",
+    "credit": "FILE FOOTAGE: Owais Al Qarni, 2024, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "02-photo",
+   "text": "Bangladeshi authorities locked gates and barricaded the Petrapole and Benapole crossing with trucks and sandbags.",
+   "src": "The Guardian",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-0.mp4",
+    "caption": "Border crossing barricaded",
+    "at": "crossing",
+    "see": "Petrapole border crossing",
+    "credit": "FILE FOOTAGE: Owais Al Qarni, 2024, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "03-headline",
+   "text": "Chief prosecutor Aminul Islam stated that if she enters Bangladesh, authorities will execute her death sentence.",
+   "src": "Yahoo News UK",
+   "vis": {
+    "type": "headline",
+    "kicker": "DEATH SENTENCE",
+    "big": "Authorities Ready | To Arrest And Execute",
+    "sub": "Sentence issued in absentia",
+    "subAt": "authorities",
+    "photo": "clip-1.mp4",
+    "see": "Aminul Islam",
+    "credit": "FILE FOOTAGE: Owais Al Qarni, 2024, CC BY-SA 4.0"
+   },
+   "say": "Chief prosecutor uh-MEEN-ool Islahm stated that if she enters Bangladesh, authorities will execute her death sentence."
+  },
+  {
+   "id": "04-versus",
+   "text": "Sheikh Hasina vowed to try again to return to Bangladesh, while her son Sajeeb Wazed stated that further attempts would be \"pointless\" and she will likely return to Delhi.",
+   "src": "The Guardian",
+   "vis": {
+    "type": "versus",
+    "left": {
+     "label": "Sheikh Hasina",
+     "value": "Vowed to try again",
+     "at": "vowed"
+    },
+    "right": {
+     "label": "Sajeeb Wazed",
+     "value": "Attempts pointless",
+     "at": "pointless"
+    },
+    "bg": "clip-0.mp4",
+    "credit": "FILE FOOTAGE: Owais Al Qarni, 2024, CC BY-SA 4.0"
+   },
+   "say": "Sheek Huss-ee-nuh vowed to try again to return to Bangladesh, while her son Sajeeb Wazed stated that further attempts would be \"pointless\" and she will likely return to Delhi."
+  },
+  {
+   "id": "05-outro",
+   "text": "How should regional leaders handle former leaders facing criminal charges? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How should leaders handle exiled figures facing charges?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: ShajiaJoty, CC0",
+   "page": "https://commons.wikimedia.org/wiki/File:Sheikh_Hasina_with_the_editors_of_Bangladeshi_newspaper_The_Daily_Star.jpg",
+   "title": "Sheikh Hasina with the editors of Bangladeshi newspaper The Daily Star.jpg",
+   "q": "Sheikh Hasina"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: Anup Sadi, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Aminul_Islam_pins_at_Bangla_WikiConference_2026.jpg",
+   "title": "Aminul Islam pins at Bangla WikiConference 2026.jpg",
+   "q": "Aminul Islam"
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: Press Information Department, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Bangladesh_National_Cricket_team_with_Sheikh_Hasina_3.jpg",
+   "title": "Bangladesh National Cricket team with Sheikh Hasina 3.jpg",
+   "q": "Sheikh Hasina"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: Owais Al Qarni, 2024, CC BY-SA 4.0",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Protesters_Clash_with_Police_at_CMP_Police_Commissioner%27s_Office_After_Sheikh_Hasina%27s_Regime_Falls.webm",
+   "title": "Protesters Clash with Police at CMP Police Commissioner's Office After Sheikh Hasina's Regime Falls.webm",
+   "q": "Sheikh Hasina",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: Owais Al Qarni, 2024, CC BY-SA 4.0",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Protesters_Clash_with_Police_at_CMP_Police_Commissioner%27s_Office_After_Sheikh_Hasina%27s_Regime_Falls.webm",
+   "title": "Protesters Clash with Police at CMP Police Commissioner's Office After Sheikh Hasina's Regime Falls.webm",
+   "q": "Sheikh Hasina",
+   "seg": 1
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "FILE FOOTAGE: Owais Al Qarni, 2024, CC BY-SA 4.0",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Protesters_Clash_with_Police_at_CMP_Police_Commissioner%27s_Office_After_Sheikh_Hasina%27s_Regime_Falls.webm",
+   "title": "Protesters Clash with Police at CMP Police Commissioner's Office After Sheikh Hasina's Regime Falls.webm",
+   "q": "Sheikh Hasina",
+   "seg": 2
+  },
+  {
+   "file": "clip-3.mp4",
+   "credit": "FILE FOOTAGE: Voice of America, 2024, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Bangladeshi_protesters_demanding_end_to_civil_service_job_quotas_resumed_road_blockade_%E2%80%93_VOA_News.webm",
+   "title": "Bangladeshi protesters demanding end to civil service job quotas resumed road blockade – VOA News.webm",
+   "q": "Bangladesh protesters",
+   "seg": 0
+  },
+  {
+   "file": "clip-4.mp4",
+   "credit": "FILE FOOTAGE: Voice of America, 2024, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Bangladeshi_protesters_demanding_end_to_civil_service_job_quotas_resumed_road_blockade_%E2%80%93_VOA_News.webm",
+   "title": "Bangladeshi protesters demanding end to civil service job quotas resumed road blockade – VOA News.webm",
+   "q": "Bangladesh protesters",
+   "seg": 1
+  },
+  {
+   "file": "clip-5.mp4",
+   "credit": "FILE FOOTAGE: Projjalm, 2025, CC0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Dakshineswar_bound_Kolkata_Metro_train_arriving_Mahatma_Gandhi_Road_station.webm",
+   "title": "Dakshineswar bound Kolkata Metro train arriving Mahatma Gandhi Road station.webm",
+   "q": "Kolkata road",
+   "seg": 0
+  },
+  {
+   "file": "clip-6.mp4",
+   "credit": "FILE FOOTAGE: Owais Al Qarni, 2024, CC BY-SA 4.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Immediate_Celebration_in_Bahaddarhat,_Chittagong_After_News_of_Sheikh_Hasina%27s_Fall,_Near_Army_Vehicle.webm",
+   "title": "Immediate Celebration in Bahaddarhat, Chittagong After News of Sheikh Hasina's Fall, Near Army Vehicle.webm",
+   "q": "Sheikh Hasina",
+   "seg": 0
+  },
+  {
+   "file": "clip-7.mp4",
+   "credit": "FILE FOOTAGE: Owais Al Qarni, 2024, CC BY-SA 4.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Immediate_Celebration_in_Bahaddarhat,_Chittagong_After_News_of_Sheikh_Hasina%27s_Fall,_Near_Army_Vehicle.webm",
+   "title": "Immediate Celebration in Bahaddarhat, Chittagong After News of Sheikh Hasina's Fall, Near Army Vehicle.webm",
+   "q": "Sheikh Hasina",
+   "seg": 1
+  }
+ ],
+ "ipa": {
+  "Sheek": "ʃˈiːk",
+  "Huss-ee-nuh": "hɐsˈiːnə",
+  "uh-MEEN-ool": "əˈmiːnʊl",
+  "Islahm": "ˈɪslɑːm"
+ },
+ "ms_voice": "en-US-Serena:DragonHDLatestNeural",
+ "ms_fallback": "en-US-SerenaMultilingualNeural",
+ "ms_rate": "+0%",
+ "ms_pitch": "+0Hz",
+ "ms_volume": "+0%",
+ "ms_punch": "soft"
+}
