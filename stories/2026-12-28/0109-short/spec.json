@@ -1,0 +1,329 @@
+{
+ "id": "0109-short",
+ "flavor": "care",
+ "format": "short",
+ "style": "journalism",
+ "tone": "conflict",
+ "comp": "studio",
+ "voice": "ms:en-US-SerenaMultilingualNeural",
+ "date": "Dec 28, 2026",
+ "region": "Tehran",
+ "title": "US Leaders Sent Secret Iran Letter Urging Direct Talks #shorts",
+ "story": "Scoop: Vance and Bessent told Iran direct talks needed \"to avoid escalation\"",
+ "sources": [
+  "Antiwar.com: https://news.antiwar.com/2026/12/27/vance-and-bessent-sent-letter-to-iran-urging-direct-talks-to-avoid-escalation/",
+  "Yahoo: https://www.yahoo.com/news/politics/articles/vance-bessents-desperate-plea-iran-205317067.html"
+ ],
+ "image_queries": [
+  "JD Vance",
+  "Tehran street"
+ ],
+ "footage_queries": [
+  "White House",
+  "Tehran city",
+  "US Treasury Department",
+  "US Capitol",
+  "Iranian flag",
+  "Washington DC",
+  "US government building",
+  "Iran government building",
+  "US flag",
+  "Tehran skyline"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "US Vice President JD Vance and Treasury Secretary Scott Bessent sent a secret letter to Iran.",
+   "src": "Antiwar.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "SECRET LETTER",
+    "big": "US Leaders Urge | Direct Talks",
+    "sub": "Sent to Iran",
+    "subAt": "Iran",
+    "photo": "img-0.jpg",
+    "see": "JD Vance",
+    "credit": "File photo: C-SPAN, Public domain"
+   }
+  },
+  {
+   "id": "01-headline",
+   "text": "The message was dated December 5, 2026, and urged direct contact to avoid escalation.",
+   "src": "Antiwar.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "AVOID ESCALATION",
+    "big": "Direct Talks | Urged Fast",
+    "sub": "Dated Dec 5",
+    "subAt": "escalation",
+    "photo": "clip-3.mp4",
+    "see": "White House",
+    "credit": "FILE FOOTAGE: Whitehouse.gov, 2009, Public domain"
+   }
+  },
+  {
+   "id": "02-photo",
+   "text": "Yahoo reported the letter provided a WhatsApp number for direct contact.",
+   "src": "Yahoo",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-0.mp4",
+    "caption": "WhatsApp number provided",
+    "see": "Smartphone",
+    "at": "number",
+    "credit": "FILE FOOTAGE: JD Vance, 2026, Public domain"
+   }
+  },
+  {
+   "id": "03-headline",
+   "text": "Iranian media reported that Tehran received the message but ignored it.",
+   "src": "Antiwar.com",
+   "vis": {
+    "type": "headline",
+    "kicker": "TEHRAN RESPONDS",
+    "big": "Message Received | But Ignored",
+    "sub": "Iranian media reports",
+    "subAt": "ignored",
+    "photo": "clip-1.mp4",
+    "see": "Tehran skyline",
+    "credit": "FILE FOOTAGE: JD Vance, 2026, Public domain"
+   }
+  },
+  {
+   "id": "04-photo",
+   "text": "Axios reported the message followed a White House meeting between Vance and Bessent.",
+   "src": "Yahoo",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-2.mp4",
+    "caption": "White House meeting",
+    "see": "US Treasury Department",
+    "at": "White",
+    "credit": "FILE FOOTAGE: JD Vance, 2026, Public domain"
+   },
+   "say": "ak see ose reported the message followed a White House meeting between Vance and Bessent."
+  },
+  {
+   "id": "05-versus",
+   "text": "Iranian officials maintained they want the US to fulfill commitments under a June agreement.",
+   "src": "Antiwar.com",
+   "vis": {
+    "type": "versus",
+    "left": {
+     "label": "US",
+     "value": "Direct talks needed",
+     "at": "want"
+    },
+    "right": {
+     "label": "Iran",
+     "value": "Fulfill June deal",
+     "at": "commitments"
+    },
+    "bg": "clip-4.mp4",
+    "credit": "FILE FOOTAGE: Whitehouse.gov, 2009, Public domain"
+   }
+  },
+  {
+   "id": "06-outro",
+   "text": "What does this diplomatic stalemate mean for regional stability? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "What does this stalemate mean for stability?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: C-SPAN, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:JD-Vance_NDAA_2024.png",
+   "title": "JD-Vance NDAA 2024.png",
+   "q": "JD Vance"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: The Tech Cheat, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Smartphone_di_varie_marche.png",
+   "title": "Smartphone di varie marche.png",
+   "q": "Smartphone"
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: GolhaMedia, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Skyline_of_Tehran_on_a_hot_summer_day_in_2015_-_02.jpg",
+   "title": "Skyline of Tehran on a hot summer day in 2015 - 02.jpg",
+   "q": "Tehran skyline"
+  },
+  {
+   "file": "img-3.jpg",
+   "credit": "File photo: U.S. Department of the Treasury, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Holidays_at_the_Treasury_Department_(5242616796).jpg",
+   "title": "Holidays at the Treasury Department (5242616796).jpg",
+   "q": "US Treasury Department"
+  },
+  {
+   "file": "img-4.jpg",
+   "credit": "File photo: Steve Jurvetson, CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:JD_Vance_at_the_MAHA_Summit_(54920086170).jpg",
+   "title": "JD Vance at the MAHA Summit (54920086170).jpg",
+   "q": "JD Vance"
+  },
+  {
+   "file": "img-5.jpg",
+   "credit": "File photo: Orijentolog, CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Bobby_Sands_Street_in_Tehran_5.jpg",
+   "title": "Bobby Sands Street in Tehran 5.jpg",
+   "q": "Tehran street"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: JD Vance, 2026, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:VP_JD_Vance_(7641721609144896798).webm",
+   "title": "VP JD Vance (7641721609144896798).webm",
+   "q": "JD Vance",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: JD Vance, 2026, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:VP_JD_Vance_(7641721609144896798).webm",
+   "title": "VP JD Vance (7641721609144896798).webm",
+   "q": "JD Vance",
+   "seg": 1
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "FILE FOOTAGE: JD Vance, 2026, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:VP_JD_Vance_(7641721609144896798).webm",
+   "title": "VP JD Vance (7641721609144896798).webm",
+   "q": "JD Vance",
+   "seg": 2
+  },
+  {
+   "file": "clip-3.mp4",
+   "credit": "FILE FOOTAGE: Whitehouse.gov, 2009, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:20090512_James_Earl_Jones_-_Othello_(I._iii)_at_the_White_House_(trimmed).ogv",
+   "title": "20090512 James Earl Jones - Othello (I. iii) at the White House (trimmed).ogv",
+   "q": "White House",
+   "seg": 0
+  },
+  {
+   "file": "clip-4.mp4",
+   "credit": "FILE FOOTAGE: Whitehouse.gov, 2009, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:20090512_James_Earl_Jones_-_Othello_(I._iii)_at_the_White_House_(trimmed).ogv",
+   "title": "20090512 James Earl Jones - Othello (I. iii) at the White House (trimmed).ogv",
+   "q": "White House",
+   "seg": 1
+  },
+  {
+   "file": "clip-5.mp4",
+   "credit": "FILE FOOTAGE: Whitehouse.gov, 2009, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:20090512_James_Earl_Jones_-_Othello_(I._iii)_at_the_White_House_(trimmed).ogv",
+   "title": "20090512 James Earl Jones - Othello (I. iii) at the White House (trimmed).ogv",
+   "q": "White House",
+   "seg": 2
+  },
+  {
+   "file": "clip-6.mp4",
+   "credit": "FILE FOOTAGE: The White House, 2015, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Time-Lapse_of_The_White_House_on_June_26th_2015.webm",
+   "title": "Time-Lapse of The White House on June 26th 2015.webm",
+   "q": "White House",
+   "seg": 0
+  },
+  {
+   "file": "clip-7.mp4",
+   "credit": "FILE FOOTAGE: The White House, 2015, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Time-Lapse_of_The_White_House_on_June_26th_2015.webm",
+   "title": "Time-Lapse of The White House on June 26th 2015.webm",
+   "q": "White House",
+   "seg": 1
+  },
+  {
+   "file": "clip-8.mp4",
+   "credit": "FILE FOOTAGE: The White House, 2015, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Time-Lapse_of_The_White_House_on_June_26th_2015.webm",
+   "title": "Time-Lapse of The White House on June 26th 2015.webm",
+   "q": "White House",
+   "seg": 2
+  },
+  {
+   "file": "clip-9.mp4",
+   "credit": "FILE FOOTAGE: Glimpse of Tehran, 2023, CC BY 3.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Walking_in_City_Centre_of_Tehran_-_Valiasr_Crossroads_to_College_Bridge.webm",
+   "title": "Walking in City Centre of Tehran - Valiasr Crossroads to College Bridge.webm",
+   "q": "Tehran city",
+   "seg": 0
+  },
+  {
+   "file": "clip-10.mp4",
+   "credit": "FILE FOOTAGE: Glimpse of Tehran, 2023, CC BY 3.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Walking_in_City_Centre_of_Tehran_-_Valiasr_Crossroads_to_College_Bridge.webm",
+   "title": "Walking in City Centre of Tehran - Valiasr Crossroads to College Bridge.webm",
+   "q": "Tehran city",
+   "seg": 1
+  },
+  {
+   "file": "clip-11.mp4",
+   "credit": "FILE FOOTAGE: Glimpse of Tehran, 2023, CC BY 3.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Walking_in_City_Centre_of_Tehran_-_Valiasr_Crossroads_to_College_Bridge.webm",
+   "title": "Walking in City Centre of Tehran - Valiasr Crossroads to College Bridge.webm",
+   "q": "Tehran city",
+   "seg": 2
+  },
+  {
+   "file": "clip-12.mp4",
+   "credit": "FILE FOOTAGE: FBI, 2021, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Capitol-violence-94-afo-010621.ogv",
+   "title": "Capitol-violence-94-afo-010621.ogv",
+   "q": "US Capitol",
+   "seg": 0
+  },
+  {
+   "file": "clip-13.mp4",
+   "credit": "FILE FOOTAGE: FBI, 2021, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Capitol-violence-94-afo-010621.ogv",
+   "title": "Capitol-violence-94-afo-010621.ogv",
+   "q": "US Capitol",
+   "seg": 1
+  }
+ ],
+ "ms_voice": "en-US-Serena:DragonHDLatestNeural",
+ "ms_fallback": "en-US-SerenaMultilingualNeural",
+ "ms_rate": "+0%",
+ "ms_pitch": "+0Hz",
+ "ms_volume": "+0%",
+ "ms_punch": "soft"
+}
