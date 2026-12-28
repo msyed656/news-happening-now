@@ -1,0 +1,281 @@
+{
+ "id": "0439-short",
+ "flavor": "news",
+ "format": "short",
+ "style": "editorial",
+ "tone": "conflict",
+ "comp": "studio",
+ "voice": "ms:en-US-SerenaMultilingualNeural",
+ "date": "Dec 28, 2026",
+ "region": "Bangladesh",
+ "title": "Bangladesh Vows to Arrest Sheikh Hasina as West Bengal Offers Security #shorts",
+ "story": "India's West Bengal promises security for Sheikh Hasina, Bangladesh vows to arrest her",
+ "sources": [
+  "The Japan Times: https://www.japantimes.co.jp/news/2026/12/28/asia-pacific/society/sheikh-hasina-bangladesh-india/",
+  "Mid-Day: https://www.mid-day.com/news/india-news/article/west-bengal-cm-suvendu-adhikari-promises-security-to-sheikh-hasina-till-bangladesh-border-23665810",
+  "France 24: https://www.france24.com/en/ex-pm-hasina-to-return-to-bangladesh",
+  "bdnews24.com: https://bdnews24.com/world/7eswzg16f9",
+  "DW: https://www.dw.com/en/sheikh-hasina-on-her-way-to-bangladesh-border-reports/a-80302475?maca=en-rss-en-all-1573-rdf"
+ ],
+ "image_queries": [
+  "Sheikh Hasina",
+  "Kolkata cityscape"
+ ],
+ "footage_queries": [
+  "Kolkata West Bengal",
+  "India Bangladesh border",
+  "Dhaka Bangladesh",
+  "New Delhi India",
+  "Sheikh Hasina"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "Seventy-nine year old former Bangladeshi Prime Minister Sheikh Hasina planned a return home, setting up a confrontation as India's West Bengal state promised her security up to the international border, while Bangladesh vowed to arrest her if she crosses and demanded her formal extradition.",
+   "src": "The Japan Times",
+   "vis": {
+    "type": "headline",
+    "kicker": "BORDER CLASH",
+    "big": "Hasina Plans | Return Home",
+    "sub": "India offers security",
+    "subAt": "India",
+    "photo": "img-0.jpg",
+    "see": "Sheikh Hasina",
+    "credit": "File photo: DelwarHossain, CC BY-SA 4.0"
+   },
+   "say": "Seventy-nine year old former Bangladeshi Prime Minister Sheikh Huh-seen-uh planned a return home, setting up a confrontation as India's West Bengal state promised her security up to the international border, while Bangladesh vowed to arrest her if she crosses and demanded her formal extradition."
+  },
+  {
+   "id": "01-photo",
+   "text": "Hasina ruled Bangladesh for 15 years until her rule ended in August 2024 following a student-led uprising, and she fled into exile in India.",
+   "src": "Mid-Day",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-0.mp4",
+    "caption": "Rule ended in 2024",
+    "at": "2024",
+    "see": "Sheikh Hasina",
+    "credit": "FILE FOOTAGE: SAKIB HOWLADER, CC BY-SA 4.0"
+   },
+   "say": "Huh-seen-uh ruled Bangladesh for 15 years until her rule ended in August 2024 following a student-led uprising, and she fled into exile in India."
+  },
+  {
+   "id": "02-headline",
+   "text": "She was subsequently sentenced to death in absentia by a Bangladeshi tribunal for crimes against humanity over a 2024 crackdown on protesters.",
+   "src": "DW",
+   "vis": {
+    "type": "headline",
+    "kicker": "TRIBUNAL RULING",
+    "big": "Sentenced | In Absentia",
+    "sub": "Crimes against humanity",
+    "subAt": "absentia",
+    "photo": "clip-3.mp4",
+    "see": "Supreme Court of Bangladesh",
+    "credit": "FILE FOOTAGE: Wasiul Bahar, 2023, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "03-versus",
+   "text": "Furthermore, Bangladesh dismissed her return plans as mere political theatre and stated she will be arrested immediately upon entry.",
+   "src": "DW",
+   "vis": {
+    "type": "versus",
+    "left": {
+     "label": "West Bengal",
+     "value": "Provide full security"
+    },
+    "right": {
+     "label": "Bangladesh",
+     "value": "Vow to arrest",
+     "at": "Bangladesh"
+    },
+    "bg": "clip-1.mp4",
+    "credit": "FILE FOOTAGE: SAKIB HOWLADER, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "04-outro",
+   "text": "What does this high stakes border standoff change for regional diplomacy? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "What does this standoff change for diplomacy?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: DelwarHossain, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Sheikh_Hasina_Gopalganj_in_2023.jpg",
+   "title": "Sheikh Hasina Gopalganj in 2023.jpg",
+   "q": "Sheikh Hasina"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: DelwarHossain, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Sheikh_Hasina_2023.jpg",
+   "title": "Sheikh Hasina 2023.jpg",
+   "q": "Sheikh Hasina"
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: Indrajit Das, CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Kolkata_Cityscape_8.jpg",
+   "title": "Kolkata Cityscape 8.jpg",
+   "q": "Kolkata cityscape"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: SAKIB HOWLADER, CC BY-SA 4.0",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:University_students_and_the_public_react_at_TSC_to_the_trial_of_Sheikh_Hasina..webm",
+   "title": "University students and the public react at TSC to the trial of Sheikh Hasina..webm",
+   "q": "Sheikh Hasina",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: SAKIB HOWLADER, CC BY-SA 4.0",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:University_students_and_the_public_react_at_TSC_to_the_trial_of_Sheikh_Hasina..webm",
+   "title": "University students and the public react at TSC to the trial of Sheikh Hasina..webm",
+   "q": "Sheikh Hasina",
+   "seg": 1
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "FILE FOOTAGE: SAKIB HOWLADER, CC BY-SA 4.0",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:University_students_and_the_public_react_at_TSC_to_the_trial_of_Sheikh_Hasina..webm",
+   "title": "University students and the public react at TSC to the trial of Sheikh Hasina..webm",
+   "q": "Sheikh Hasina",
+   "seg": 2
+  },
+  {
+   "file": "clip-3.mp4",
+   "credit": "FILE FOOTAGE: Wasiul Bahar, 2023, CC BY-SA 4.0",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Illuminated_supreme_Court.webm",
+   "title": "Illuminated supreme Court.webm",
+   "q": "Supreme Court of Bangladesh",
+   "seg": 0
+  },
+  {
+   "file": "clip-4.mp4",
+   "credit": "FILE FOOTAGE: Wasiul Bahar, 2023, CC BY-SA 4.0",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Illuminated_supreme_Court.webm",
+   "title": "Illuminated supreme Court.webm",
+   "q": "Supreme Court of Bangladesh",
+   "seg": 1
+  },
+  {
+   "file": "clip-5.mp4",
+   "credit": "FILE FOOTAGE: Wasiul Bahar, 2023, CC BY-SA 4.0",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Illuminated_supreme_Court.webm",
+   "title": "Illuminated supreme Court.webm",
+   "q": "Supreme Court of Bangladesh",
+   "seg": 2
+  },
+  {
+   "file": "clip-6.mp4",
+   "credit": "FILE FOOTAGE: Indian Diplomacy, 2017, CC BY 3.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:India-Bangladesh-_Beyond_Borders(Promo_Version).webm",
+   "title": "India-Bangladesh- Beyond Borders(Promo Version).webm",
+   "q": "India Bangladesh border",
+   "seg": 0
+  },
+  {
+   "file": "clip-7.mp4",
+   "credit": "FILE FOOTAGE: Indian Diplomacy, 2017, CC BY 3.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:India-Bangladesh-_Beyond_Borders(Promo_Version).webm",
+   "title": "India-Bangladesh- Beyond Borders(Promo Version).webm",
+   "q": "India Bangladesh border",
+   "seg": 1
+  },
+  {
+   "file": "clip-8.mp4",
+   "credit": "FILE FOOTAGE: Indian Diplomacy, 2017, CC BY 3.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:India-Bangladesh-_Beyond_Borders(Promo_Version).webm",
+   "title": "India-Bangladesh- Beyond Borders(Promo Version).webm",
+   "q": "India Bangladesh border",
+   "seg": 2
+  },
+  {
+   "file": "clip-9.mp4",
+   "credit": "FILE FOOTAGE: Creators Alex Kekesi (GST) [Lead] Stuart A. Snodgrass (KBRwy, 2015, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Time-lapse_of_the_urban_growth_of_Dhaka,_Bangladesh_as_seen_from_space_(1972_to_2001).webm",
+   "title": "Time-lapse of the urban growth of Dhaka, Bangladesh as seen from space (1972 to 2001).webm",
+   "q": "Dhaka Bangladesh",
+   "seg": 0
+  },
+  {
+   "file": "clip-10.mp4",
+   "credit": "FILE FOOTAGE: Creators Alex Kekesi (GST) [Lead] Stuart A. Snodgrass (KBRwy, 2015, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Time-lapse_of_the_urban_growth_of_Dhaka,_Bangladesh_as_seen_from_space_(1972_to_2001).webm",
+   "title": "Time-lapse of the urban growth of Dhaka, Bangladesh as seen from space (1972 to 2001).webm",
+   "q": "Dhaka Bangladesh",
+   "seg": 1
+  },
+  {
+   "file": "clip-11.mp4",
+   "credit": "FILE FOOTAGE: Subhashish Panigrahi, 2012, CC BY-SA 3.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Doves_eating_grains_New_Delhi_India.webm",
+   "title": "Doves eating grains New Delhi India.webm",
+   "q": "New Delhi India",
+   "seg": 0
+  },
+  {
+   "file": "clip-12.mp4",
+   "credit": "FILE FOOTAGE: Subhashish Panigrahi, 2012, CC BY-SA 3.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Doves_eating_grains_New_Delhi_India.webm",
+   "title": "Doves eating grains New Delhi India.webm",
+   "q": "New Delhi India",
+   "seg": 1
+  },
+  {
+   "file": "clip-13.mp4",
+   "credit": "FILE FOOTAGE: Subhashish Panigrahi, 2012, CC BY-SA 3.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Doves_eating_grains_New_Delhi_India.webm",
+   "title": "Doves eating grains New Delhi India.webm",
+   "q": "New Delhi India",
+   "seg": 2
+  }
+ ],
+ "ipa": {
+  "Huh-seen-uh": "həˈsiːnə"
+ },
+ "ms_voice": "en-US-Serena:DragonHDLatestNeural",
+ "ms_fallback": "en-US-SerenaMultilingualNeural",
+ "ms_rate": "+0%",
+ "ms_pitch": "+0Hz",
+ "ms_volume": "+0%",
+ "ms_punch": "soft"
+}
