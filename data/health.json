@@ -1,6 +1,23 @@
 {
  "checks": [
   {
+   "at": "2026-12-22T21:08:00.352Z",
+   "ok": false,
+   "problems": [
+    {
+     "what": "Hourly Short is late",
+     "detail": "last one uploaded 1.4 h ago: https://youtube.com/shorts/aziz1ZM3pu0"
+    },
+    {
+     "what": "Run 51139223075 failed",
+     "detail": "Azure voice failed: check AZURE_SPEECH_KEY / region, or the free monthly limit.",
+     "fix": "human",
+     "log": "make\tMake the video\t2026-12-22T20:11:04.3384988Z ERROR: [youtube] kZ9I-2FYwxQ: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies\nmake\tMake the video\t2026-12-22T20:11:05.2926719Z ERROR: [youtube] Djn09HekpAs: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies\nmake\tMake the video\t2026-12-22T21:06:21.8246114Z if (spec.pronunciation_hold?.length) throw new Error(`pronunciation still wrong for: ${spec.pronunciation_hold.join(', ')} (add a respelling to kit/qa/news-terms.tsv); not uploaded`);\nmake\tMake the video\t2026-12-22T21:06:21.8248993Z Error: pronunciation still wrong for: Netanyahu (add a respelling to kit/qa/news-terms.tsv); not uploaded\nmake\tMake the video\t2026-12-22T21:06:21.8324336Z UPLOAD FAILED: \nmake\tMake the video\t2026-12-22T21:06:21.9303035Z ##[error]Process completed with exit code 1."
+    }
+   ],
+   "actions": []
+  },
+  {
    "at": "2026-12-22T21:17:21.168Z",
    "ok": false,
    "problems": [
@@ -9574,20 +9591,7 @@
    ]
   },
   {
-   "at": "2026-12-28T10:56:12.561Z",
-   "ok": false,
-   "problems": [
-    {
-     "what": "Run 52265197441 failed",
-     "detail": "The script did not pass the format gate.",
-     "fix": "retry",
-     "log": "make\tMake the video\t2026-12-28T10:49:03.9204667Z if (!out) throw new Error('script failed the format gate');\nmake\tMake the video\t2026-12-28T10:49:03.9205788Z Error: script failed the format gate\nmake\tMake the video\t2026-12-28T10:49:03.9311070Z ##[error]Process completed with exit code 1."
-    }
-   ],
-   "actions": []
-  },
-  {
-   "at": "2026-12-28T10:57:55.576Z",
+   "at": "2026-12-28T10:58:25.612Z",
    "ok": false,
    "problems": [
     {
