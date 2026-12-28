@@ -1,0 +1,237 @@
+{
+ "id": "1839-short",
+ "flavor": "mystery",
+ "format": "short",
+ "style": "journalism",
+ "tone": "conflict",
+ "comp": "studio",
+ "voice": "ms:en-US-SerenaMultilingualNeural",
+ "date": "Dec 28, 2026",
+ "region": "Havana, Cuba",
+ "title": "US Launches Overnight Strikes On Cuba After Maduro Ousting #shorts",
+ "story": "How Trump has increased pressure on Cuba since ousting Maduro in Venezuela",
+ "sources": [
+  "The Hill: https://thehill.com/homenews/administration/6304225-trump-warns-cuba-military-strikes/",
+  "The Guardian: https://www.theguardian.com/us-news/2026/dec/28/first-thing-trump-says-us-has-attacked-cuba",
+  "DW: https://www.dw.com/en/trump-says-us-military-launched-strike-on-cuba/a-80303103?maca=en-rss-en-all-1573-rdf",
+  "France 24: https://www.france24.com/en/video/20261228-trump-says-cuba-had-unbelievably-sophisticated-weapons",
+  "The Independent: https://www.independent.co.uk/news/world/americas/trump-cuba-attack-us-havana-b3109198.html"
+ ],
+ "image_queries": [
+  "Havana port",
+  "Donald Trump Mar-a-Lago"
+ ],
+ "footage_queries": [
+  "Havana port Cuba",
+  "US naval shipyard",
+  "Mar-a-Lago estate Florida",
+  "Havana naval facility",
+  "US military airstrike",
+  "Havana city view",
+  "White House press room",
+  "US State Department",
+  "Havana coastline",
+  "Capitol building Washington"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "The U.S. military launched overnight precision airstrikes against Cuba, hitting a naval shipyard in Havana.",
+   "src": "The Hill, The Guardian, DW, France 24, The Independent",
+   "vis": {
+    "type": "headline",
+    "kicker": "HAVANA STRIKES",
+    "big": "U.S. Airstrikes Hit | Havana Naval Port",
+    "sub": "Overnight military action",
+    "subAt": "overnight",
+    "photo": "img-0.jpg",
+    "see": "Havana port",
+    "credit": "File photo: Wiki.cullin, CC0"
+   }
+  },
+  {
+   "id": "01-quote",
+   "text": "President Donald Trump stated that the action marked phase one and warned the U.S. may go all the way.",
+   "src": "The Hill, The Independent",
+   "vis": {
+    "type": "quote",
+    "quote": "Well, we may go all the way, you know, we may go all the way...",
+    "who": "Donald Trump, U.S. President",
+    "at": "Trump",
+    "photo": "clip-0.mp4",
+    "see": "Donald Trump",
+    "credit": "FILE FOOTAGE: Amerika'nın Sesi, 2017, Public domain",
+    "bg": "clip-0.mp4"
+   }
+  },
+  {
+   "id": "02-photo",
+   "text": "Cuba announced it is cutting its diplomatic ties with the United States.",
+   "src": "DW, The Independent",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-1.mp4",
+    "see": "Havana Cuba street",
+    "caption": "Cuba cuts diplomatic ties",
+    "at": "cutting",
+    "credit": "FILE FOOTAGE: Amerika'nın Sesi, 2017, Public domain"
+   }
+  },
+  {
+   "id": "03-number",
+   "text": "Cuba stated that the bombs were dropped on a densely populated area, putting 6,000 lives at risk.",
+   "src": "The Independent",
+   "vis": {
+    "type": "number",
+    "title": "Lives at risk",
+    "items": [
+     {
+      "value": "6,000",
+      "label": "people in danger",
+      "at": "6,000"
+     }
+    ],
+    "bg": "clip-4.mp4",
+    "credit": "FILE FOOTAGE: Commander, U.S. 2nd Fleet, 2020, Public domain (US government, DVIDS)"
+   }
+  },
+  {
+   "id": "04-quote",
+   "text": "Cuban President Miguel Díaz-Canel stated that Cuba has neither acquired nor developed offensive weapons.",
+   "src": "The Guardian, The Independent",
+   "vis": {
+    "type": "quote",
+    "quote": "Cuba has neither acquired nor developed offensive weapons to attack US territory and it will not do so in the future.",
+    "who": "Miguel Díaz-Canel, Cuban President",
+    "at": "Díaz-Canel",
+    "photo": "clip-2.mp4",
+    "see": "Miguel Diaz-Canel",
+    "credit": "FILE FOOTAGE: Amerika'nın Sesi, 2017, Public domain",
+    "bg": "clip-2.mp4"
+   }
+  },
+  {
+   "id": "05-headline",
+   "text": "French President Emmanuel Macron and UN Secretary General Antonio Guterres condemned the attack as a violation of international law.",
+   "src": "The Guardian, The Independent",
+   "vis": {
+    "type": "headline",
+    "kicker": "GLOBAL REACTION",
+    "big": "UN And France | Condemn Attack",
+    "sub": "Violation of international law",
+    "subAt": "violation",
+    "photo": "clip-3.mp4",
+    "see": "United Nations headquarters",
+    "credit": "FILE FOOTAGE: Natochannel, 2020, Public domain (US government, DVIDS)"
+   }
+  },
+  {
+   "id": "06-outro",
+   "text": "What should the international community do now that diplomatic ties are cut? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "What should be done now ties are cut?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Wiki.cullin, CC0",
+   "page": "https://commons.wikimedia.org/wiki/File:Street_view_toward_the_Port_of_Havana_building,_Old_Havana.jpg",
+   "title": "Street view toward the Port of Havana building, Old Havana.jpg",
+   "q": "Havana port"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: Press Service of the President of the Republic of Azerbaijan, CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Ilham_Aliyev_met_with_President_of_Cuba_Miguel_Diaz-Canel_05.jpg",
+   "title": "Ilham Aliyev met with President of Cuba Miguel Diaz-Canel 05.jpg",
+   "q": "Miguel Diaz-Canel"
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: Nanagrams, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:United_Nations_Headquarters_viewed_from_LIC_Riverwalk.jpg",
+   "title": "United Nations Headquarters viewed from LIC Riverwalk.jpg",
+   "q": "United Nations headquarters"
+  },
+  {
+   "file": "img-3.jpg",
+   "credit": "File photo: http://maps.bpl.org, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:The_Havana,_crop_of_Les_principales_forteresses,_ports_etc.jpg",
+   "title": "The Havana, crop of Les principales forteresses, ports etc.jpg",
+   "q": "Havana port"
+  },
+  {
+   "file": "img-4.jpg",
+   "credit": "File photo: The White House, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:President_Donald_J._Trump_oversees_Operation_Epic_Fury_at_Mar-a-Lago_(55124355922)_(3x4_cropped).jpg",
+   "title": "President Donald J. Trump oversees Operation Epic Fury at Mar-a-Lago (55124355922) (3x4 cropped).jpg",
+   "q": "Donald Trump Mar-a-Lago"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: Amerika'nın Sesi, 2017, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Donald_Trump_Beyaz_Saray%27a_ula%C5%9Ft%C4%B1._Trump_ve_e%C5%9Fi_Melania_Trump%27%C4%B1,_Barack_ve_Mi....webm",
+   "title": "Donald Trump Beyaz Saray'a ulaştı. Trump ve eşi Melania Trump'ı, Barack ve Mi....webm",
+   "q": "Donald Trump",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: Amerika'nın Sesi, 2017, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Donald_Trump_Beyaz_Saray%27a_ula%C5%9Ft%C4%B1._Trump_ve_e%C5%9Fi_Melania_Trump%27%C4%B1,_Barack_ve_Mi....webm",
+   "title": "Donald Trump Beyaz Saray'a ulaştı. Trump ve eşi Melania Trump'ı, Barack ve Mi....webm",
+   "q": "Donald Trump",
+   "seg": 1
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "FILE FOOTAGE: Amerika'nın Sesi, 2017, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Donald_Trump_Beyaz_Saray%27a_ula%C5%9Ft%C4%B1._Trump_ve_e%C5%9Fi_Melania_Trump%27%C4%B1,_Barack_ve_Mi....webm",
+   "title": "Donald Trump Beyaz Saray'a ulaştı. Trump ve eşi Melania Trump'ı, Barack ve Mi....webm",
+   "q": "Donald Trump",
+   "seg": 2
+  },
+  {
+   "file": "clip-3.mp4",
+   "credit": "FILE FOOTAGE: Natochannel, 2020, Public domain (US government, DVIDS)",
+   "old": true,
+   "rel": true,
+   "page": "https://www.dvidshub.net/video/766516/jtacs-train-during-exercise-ample-strike-czech-republic",
+   "title": "JTACs train during Exercise Ample Strike in the Czech Republic",
+   "q": "US military airstrike",
+   "seg": 0
+  },
+  {
+   "file": "clip-4.mp4",
+   "credit": "FILE FOOTAGE: Commander, U.S. 2nd Fleet, 2020, Public domain (US government, DVIDS)",
+   "old": true,
+   "rel": true,
+   "page": "https://www.dvidshub.net/video/744734/president-donald-j-trump-arrives-naval-station-norfolk",
+   "title": "President Donald J. Trump Arrives at Naval Station Norfolk",
+   "q": "Donald Trump Mar-a-Lago",
+   "seg": 0
+  }
+ ],
+ "ipa": {
+  "Guterres": "ɡuːˈtɛɹɛs"
+ },
+ "ms_voice": "en-US-Serena:DragonHDLatestNeural",
+ "ms_fallback": "en-US-SerenaMultilingualNeural",
+ "ms_rate": "+0%",
+ "ms_pitch": "+0Hz",
+ "ms_volume": "+0%",
+ "ms_punch": "soft"
+}
