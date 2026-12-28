@@ -1,0 +1,284 @@
+{
+ "id": "0809-short",
+ "flavor": "mystery",
+ "format": "short",
+ "style": "editorial",
+ "tone": "conflict",
+ "comp": "studio",
+ "voice": "ms:en-US-SerenaMultilingualNeural",
+ "date": "Dec 28, 2026",
+ "region": "Cuba",
+ "title": "US Launches Precision Strike On Cuba Destroying Port Facility #shorts",
+ "story": "Trump says U.S. launched a ‘precision strike’ against Cuba",
+ "sources": [
+  "France 24: https://www.france24.com/en/americas/20261228-us-military-launches-a-precision-strike-against-cuba-trump-announces",
+  "CNBC: https://www.cnbc.com/2026/12/28/cuba-precision-strike-trump-missile.html",
+  "Euronews: https://www.euronews.com/2026/12/28/trump-says-us-launched-precision-strike-against-cuba",
+  "The Guardian: https://www.theguardian.com/us-news/live/2026/dec/28/cuba-strike-attack-us-trump-administration-live-updates",
+  "Yahoo: https://www.yahoo.com/news/us/articles/trump-us-launched-precision-strike-074820117.html"
+ ],
+ "image_queries": [
+  "Port of Havana",
+  "Donald Trump"
+ ],
+ "footage_queries": [
+  "Port of Havana",
+  "Havana skyline",
+  "US F-35 fighter jet",
+  "White House Washington DC",
+  "US military aircraft",
+  "Havana street",
+  "US Navy ship",
+  "Cuba flag",
+  "Havana harbor",
+  "US Capitol building"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "An AFP reporter in Cuba heard six explosions after a U.S. strike.",
+   "src": "France 24, The Guardian",
+   "vis": {
+    "type": "headline",
+    "kicker": "CUBA STRIKE",
+    "big": "Explosions Heard In Havana",
+    "sub": "Six blasts reported",
+    "subAt": "six",
+    "photo": "img-0.jpg",
+    "see": "Port of Havana",
+    "credit": "File photo: Detroit Publishing Co., Public domain"
+   }
+  },
+  {
+   "id": "01-photo",
+   "text": "President Donald Trump says the U.S. targeted a drone and missile program.",
+   "src": "France 24, CNBC",
+   "vis": {
+    "type": "photo",
+    "photo": "img-1.jpg",
+    "caption": "Trump announces strike",
+    "at": "Trump",
+    "see": "Donald Trump",
+    "credit": "File photo: Gotfryd, Bernard, photographer, Public domain"
+   }
+  },
+  {
+   "id": "02-headline",
+   "text": "Attacks destroyed a military facility and a naval shipyard in the Port of Havana.",
+   "src": "France 24, Euronews",
+   "vis": {
+    "type": "headline",
+    "kicker": "PORT ATTACK",
+    "big": "Naval Shipyard Destroyed",
+    "sub": "Facility targeted by U.S.",
+    "subAt": "Port",
+    "photo": "img-2.jpg",
+    "see": "Port of Havana",
+    "credit": "File photo: Betancourt Hermanos, Public domain"
+   }
+  },
+  {
+   "id": "03-headline",
+   "text": "U.S. Southern Command and stealth jets carried out the operation.",
+   "src": "France 24, The Guardian",
+   "vis": {
+    "type": "headline",
+    "kicker": "AIR STRIKE",
+    "big": "F-35 Jets Used",
+    "sub": "Southern Command action",
+    "subAt": "jets",
+    "photo": "img-3.jpg",
+    "see": "Lockheed Martin F-35 Lightning II",
+    "credit": "File photo: Julian Herzog (Website), CC BY 4.0"
+   }
+  },
+  {
+   "id": "04-headline",
+   "text": "Cuban President Miguel Díaz-Canel warned his country was ready to confront aggression.",
+   "src": "Euronews, Yahoo",
+   "vis": {
+    "type": "headline",
+    "kicker": "CUBA RESPONDS",
+    "big": "Ready To Confront",
+    "sub": "Aggression ruled out surrender",
+    "subAt": "aggression",
+    "photo": "img-4.jpg",
+    "see": "Miguel Diaz-Canel",
+    "credit": "File photo: Press Service of the President of the Republic of Azerbaijan, CC BY 4.0"
+   }
+  },
+  {
+   "id": "05-headline",
+   "text": "Independent verification of the exact scale of the drone arsenal remains unconfirmed.",
+   "src": "CNBC",
+   "vis": {
+    "type": "headline",
+    "kicker": "UNCONFIRMED",
+    "big": "Drone Arsenal Scale",
+    "sub": "Awaiting verification",
+    "subAt": "unconfirmed",
+    "photo": "img-5.jpg",
+    "see": "Havana harbor",
+    "credit": "File photo: Roberts &amp; Co., Havana (publisher), Public domain"
+   }
+  },
+  {
+   "text": "According to The Guardian, at least twenty-two tanker planes were repositioned to nearby Florida in recent days before the military operation.",
+   "src": "The Guardian",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-3.mp4",
+    "caption": "Tanker Planes Repositioned",
+    "see": "tanker planes",
+    "credit": "FILE FOOTAGE: U.S. Department of State, 2015, Public domain (US government, DVIDS)"
+   },
+   "id": "06-photo"
+  },
+  {
+   "id": "07-outro",
+   "text": "How can diplomacy prevent further military escalation between Washington and Havana? Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How can diplomacy prevent further escalation?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Detroit Publishing Co., Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Havana_-_Entrance_to_the_port_(1900).jpg",
+   "title": "Havana - Entrance to the port (1900).jpg",
+   "q": "Port of Havana"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: Gotfryd, Bernard, photographer, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Donald_Trump_with_Fred_Trump.jpg",
+   "title": "Donald Trump with Fred Trump.jpg",
+   "q": "Donald Trump"
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: Betancourt Hermanos, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Port_of_Havana_-_wreck_of_U.S._%22Maine%22.jpg",
+   "title": "Port of Havana - wreck of U.S. \"Maine\".jpg",
+   "q": "Port of Havana"
+  },
+  {
+   "file": "img-3.jpg",
+   "credit": "File photo: Julian Herzog (Website), CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:RAF_Lockheed_Martin_F-35A_Lightning_II_ZM163_Royal_International_Air_Tattoo_2024_01.jpg",
+   "title": "RAF Lockheed Martin F-35A Lightning II ZM163 Royal International Air Tattoo 2024 01.jpg",
+   "q": "Lockheed Martin F-35 Lightning II"
+  },
+  {
+   "file": "img-4.jpg",
+   "credit": "File photo: Press Service of the President of the Republic of Azerbaijan, CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Ilham_Aliyev_met_with_President_of_Cuba_Miguel_Diaz-Canel_03.jpg",
+   "title": "Ilham Aliyev met with President of Cuba Miguel Diaz-Canel 03.jpg",
+   "q": "Miguel Diaz-Canel"
+  },
+  {
+   "file": "img-5.jpg",
+   "credit": "File photo: Roberts &amp; Co., Havana (publisher), Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Havana_-_Harbor_entrance.jpg",
+   "title": "Havana - Harbor entrance.jpg",
+   "q": "Havana harbor"
+  },
+  {
+   "file": "img-6.jpg",
+   "credit": "File photo: kuhnmi, CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Havana_Port_(40389777970).jpg",
+   "title": "Havana Port (40389777970).jpg",
+   "q": "Port of Havana"
+  },
+  {
+   "file": "img-7.jpg",
+   "credit": "File photo: https://www.facebook.com/DonaldTrump/photos/a.488852220724.3, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Donald_Trump_Facebook_Twitter_post_19679418_10159419638630725_2833632475130915488.jpg",
+   "title": "Donald Trump Facebook Twitter post 19679418 10159419638630725 2833632475130915488.jpg",
+   "q": "Donald Trump"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: U. S. Navy Released/Video created by Marco Hinahon, Eric Osb, 2021, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:US_Navy_Self_Defense_Test_Ship_(SDTS)_-_Virtual_Tour.webm",
+   "title": "US Navy Self Defense Test Ship (SDTS) - Virtual Tour.webm",
+   "q": "US Navy ship",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: U. S. Navy Released/Video created by Marco Hinahon, Eric Osb, 2021, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:US_Navy_Self_Defense_Test_Ship_(SDTS)_-_Virtual_Tour.webm",
+   "title": "US Navy Self Defense Test Ship (SDTS) - Virtual Tour.webm",
+   "q": "US Navy ship",
+   "seg": 1
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "FILE FOOTAGE: U. S. Navy Released/Video created by Marco Hinahon, Eric Osb, 2021, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:US_Navy_Self_Defense_Test_Ship_(SDTS)_-_Virtual_Tour.webm",
+   "title": "US Navy Self Defense Test Ship (SDTS) - Virtual Tour.webm",
+   "q": "US Navy ship",
+   "seg": 2
+  },
+  {
+   "file": "clip-3.mp4",
+   "credit": "FILE FOOTAGE: U.S. Department of State, 2015, Public domain (US government, DVIDS)",
+   "old": true,
+   "rel": true,
+   "page": "https://www.dvidshub.net/video/419484/raising-flag-us-embassy-havana-new-chapter-united-states-and-cuba",
+   "title": "Raising the Flag at U.S. Embassy Havana: A New Chapter for the United States and Cuba",
+   "q": "Cuba flag",
+   "seg": 0
+  },
+  {
+   "file": "clip-4.mp4",
+   "credit": "FILE FOOTAGE: Donald J. Trump, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Donald_Trump_Youngstown_rally.webm",
+   "title": "Donald Trump Youngstown rally.webm",
+   "q": "Donald Trump",
+   "seg": 0
+  },
+  {
+   "file": "clip-5.mp4",
+   "credit": "FILE FOOTAGE: Donald J. Trump, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Donald_Trump_Youngstown_rally.webm",
+   "title": "Donald Trump Youngstown rally.webm",
+   "q": "Donald Trump",
+   "seg": 1
+  },
+  {
+   "file": "clip-6.mp4",
+   "credit": "FILE FOOTAGE: Donald J. Trump, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Donald_Trump_Youngstown_rally.webm",
+   "title": "Donald Trump Youngstown rally.webm",
+   "q": "Donald Trump",
+   "seg": 2
+  }
+ ],
+ "ms_voice": "en-US-Serena:DragonHDLatestNeural",
+ "ms_fallback": "en-US-SerenaMultilingualNeural",
+ "ms_rate": "+0%",
+ "ms_pitch": "+0Hz",
+ "ms_volume": "+0%",
+ "ms_punch": "soft"
+}
