@@ -1,19 +1,6 @@
 {
  "checks": [
   {
-   "at": "2026-12-23T07:08:03.825Z",
-   "ok": false,
-   "problems": [
-    {
-     "what": "Run 51248557715 failed",
-     "detail": "Azure voice failed: check AZURE_SPEECH_KEY / region, or the free monthly limit.",
-     "fix": "human",
-     "log": "make\tUNKNOWN STEP\t2026-12-23T05:13:08.3843252Z Error: pronunciation still wrong for: Urumqi (add a respelling to kit/qa/news-terms.tsv); not uploaded\nmake\tUNKNOWN STEP\t2026-12-23T05:13:08.3900825Z UPLOAD FAILED: \nmake\tUNKNOWN STEP\t2026-12-23T05:13:08.4276228Z ##[error]Process completed with exit code 1.\nmake\tUNKNOWN STEP\t2026-12-23T05:13:09.3792683Z (node:4783) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.\nmake\tUNKNOWN STEP\t2026-12-23T05:13:10.0062617Z ^[[36;1mgit commit -qm \"story: $(cat .last-story 2>/dev/null || echo failed run)\"^[[0m\nmake\tUNKNOWN STEP\t2026-12-23T05:13:10.0063134Z ^[[36;1m# several runs can finish together: retry, and on a clash keep this run's records (never fails the run)^[[0m"
-    }
-   ],
-   "actions": []
-  },
-  {
    "at": "2026-12-23T07:16:49.364Z",
    "ok": false,
    "problems": [
@@ -9910,7 +9897,26 @@
     }
    ],
    "actions": []
+  },
+  {
+   "at": "2026-12-28T21:43:23.938Z",
+   "ok": false,
+   "problems": [
+    {
+     "what": "Run 52385707297 failed",
+     "detail": "No story passed the fact check this hour (fewer than 2 independent outlets). Nothing was published, on purpose.",
+     "fix": "retry",
+     "log": "make\tMake the video\t2026-12-28T21:40:54.1051352Z if (!story) throw new Error('no candidate had 2+ independent sources; nothing made');\nmake\tMake the video\t2026-12-28T21:40:54.1052984Z Error: no candidate had 2+ independent sources; nothing made\nmake\tMake the video\t2026-12-28T21:40:54.1164470Z ##[error]Process completed with exit code 1."
+    },
+    {
+     "what": "Run 52374564233 failed",
+     "detail": "The script did not pass the format gate.",
+     "fix": "retry",
+     "log": "make\tMake the video\t2026-12-28T21:26:32.3488674Z if (!out) throw new Error('script failed the format gate');\nmake\tMake the video\t2026-12-28T21:26:32.3490023Z Error: script failed the format gate\nmake\tMake the video\t2026-12-28T21:26:32.3607534Z ##[error]Process completed with exit code 1."
+    }
+   ],
+   "actions": []
   }
  ],
- "status": "Run 52374564233 failed"
+ "status": "Run 52385707297 failed; Run 52374564233 failed"
 }
