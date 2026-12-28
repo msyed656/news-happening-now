@@ -1,0 +1,195 @@
+{
+ "id": "0426-short",
+ "flavor": "mystery",
+ "format": "short",
+ "style": "journalism",
+ "tone": "conflict",
+ "comp": "studio",
+ "voice": "ms:en-US-SerenaMultilingualNeural",
+ "date": "Dec 28, 2026",
+ "region": "Cuba",
+ "title": "CARICOM Offers To Mediate Between US And Cuba Over Tensions #shorts",
+ "story": "Caribbean bloc offers to mediate, warns of ‘serious impact’ from possible US action in Cuba",
+ "sources": [
+  "The Rio Times: https://www.riotimesonline.com/caricom-urges-restraint-us-cuba-tensions/",
+  "NTD News: https://www.ntd.com/caribbean-leaders-offer-to-mediate-us-cuba-tensions_1193498.html",
+  "PBS News: https://www.pbs.org/newshour/world/as-tensions-between-the-u-s-and-cuba-escalate-group-of-caribbean-nations-offers-to-mediate"
+ ],
+ "image_queries": [
+  "Havana skyline",
+  "White House Washington DC"
+ ],
+ "footage_queries": [
+  "Havana Capitol building",
+  "Washington DC White House",
+  "Guantanamo Bay naval station",
+  "Florida coastline",
+  "Georgetown Guyana",
+  "Mexico City Foreign Ministry",
+  "Port of Spain Trinidad",
+  "Havana street",
+  "Washington US Capitol",
+  "Caribbean Sea"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "CARICOM offered to mediate between Washington and Havana on Sunday to de-escalate tensions.",
+   "src": "The Rio Times",
+   "vis": {
+    "type": "headline",
+    "kicker": "CUBA TENSIONS",
+    "big": "CARICOM Offers | To Mediate",
+    "sub": "Tensions rise between US and Cuba",
+    "subAt": "mediation",
+    "photo": "img-0.jpg",
+    "see": "Havana skyline",
+    "credit": "File photo: Ian.w.t.n, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "01-headline",
+   "text": "The Rio Times says leaders warned of a possible U.S. military strike and warned of humanitarian, economic, and security effects across the region.",
+   "src": "The Rio Times",
+   "vis": {
+    "type": "headline",
+    "kicker": "REGIONAL WARNING",
+    "big": "Military Action | Warnings Issued",
+    "sub": "Impacts across the region",
+    "subAt": "strike",
+    "photo": "img-1.jpg",
+    "see": "Guantanamo Bay naval station",
+    "credit": "File photo: Unknown author, Public domain"
+   }
+  },
+  {
+   "id": "02-number",
+   "text": "The Rio Times says flight-tracking data showed at least 22 aerial refuelling aircraft moved to Florida within 24 hours.",
+   "src": "The Rio Times",
+   "vis": {
+    "type": "number",
+    "title": "Aircraft Moved",
+    "items": [
+     {
+      "value": "22",
+      "label": "refuelling aircraft",
+      "at": "22"
+     }
+    ]
+   }
+  },
+  {
+   "id": "03-quote",
+   "text": "Cuban President Miguel Díaz-Canel said Cuba poses no threat to the United States.",
+   "src": "The Rio Times",
+   "vis": {
+    "type": "quote",
+    "quote": "We do not want war, but we are not afraid of it",
+    "who": "Miguel Díaz-Canel, Cuban President",
+    "at": "threat"
+   }
+  },
+  {
+   "id": "04-headline",
+   "text": "Mexico called for dialogue and diplomacy while rejecting the use of force.",
+   "src": "NTD News",
+   "vis": {
+    "type": "headline",
+    "kicker": "DIPLOMACY",
+    "big": "Mexico Calls | For Dialogue",
+    "sub": "Firm rejection of force",
+    "subAt": "dialogue",
+    "photo": "img-2.jpg",
+    "see": "Mexico City",
+    "credit": "File photo: Emmanuel Huybrechts from Laval, Canada, CC BY 2.0"
+   }
+  },
+  {
+   "id": "05-list",
+   "text": "Two CARICOM members did not endorse the statement.",
+   "src": "The Rio Times",
+   "vis": {
+    "type": "list",
+    "title": "Dissociated Members",
+    "items": [
+     {
+      "label": "Guyana",
+      "at": "members"
+     },
+     {
+      "label": "Trinidad and Tobago",
+      "at": "members"
+     }
+    ]
+   }
+  },
+  {
+   "id": "06-outro",
+   "text": "How can diplomacy prevent a conflict in the Caribbean? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How can diplomacy prevent a conflict?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Ian.w.t.n, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Havana_Dusk_Skyline_2009.JPG",
+   "title": "Havana Dusk Skyline 2009.JPG",
+   "q": "Havana skyline"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: Unknown author, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Guantanamo_Bay_-_Target_Range,_Naval_Station.jpg",
+   "title": "Guantanamo Bay - Target Range, Naval Station.jpg",
+   "q": "Guantanamo Bay naval station"
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: Emmanuel Huybrechts from Laval, Canada, CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Havana_Skyline_from_Los_Doce_Apostoles_Restaurante_(5980042626).jpg",
+   "title": "Havana Skyline from Los Doce Apostoles Restaurante (5980042626).jpg",
+   "q": "Havana skyline"
+  },
+  {
+   "file": "img-3.jpg",
+   "credit": "File photo: G. Edward Johnson, CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:2026-07-10_construction_at_the_White_House_Washington_DC_11-41-59_1.jpg",
+   "title": "2026-07-10 construction at the White House Washington DC 11-41-59 1.jpg",
+   "q": "White House Washington DC"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: The Trump White House, 2025, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:2025_White_House_Easter_Egg_Roll.webm",
+   "title": "2025 White House Easter Egg Roll.webm",
+   "q": "White House Washington DC",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: The Trump White House, 2025, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:2025_White_House_Easter_Egg_Roll.webm",
+   "title": "2025 White House Easter Egg Roll.webm",
+   "q": "White House Washington DC",
+   "seg": 1
+  }
+ ],
+ "ms_voice": "en-US-Serena:DragonHDLatestNeural",
+ "ms_fallback": "en-US-SerenaMultilingualNeural",
+ "ms_rate": "+0%",
+ "ms_pitch": "+0Hz",
+ "ms_volume": "+0%",
+ "ms_punch": "soft"
+}
