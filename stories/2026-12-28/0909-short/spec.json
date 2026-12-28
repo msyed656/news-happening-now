@@ -1,0 +1,212 @@
+{
+ "id": "0909-short",
+ "flavor": "news",
+ "format": "short",
+ "style": "poster",
+ "tone": "serious",
+ "comp": "studio",
+ "voice": "ms:en-US-BrianNeural",
+ "date": "Dec 28, 2026",
+ "region": "Singapore",
+ "title": "Singapore Charges Megaspeed Over Nvidia Chips In Money Laundering Case #shorts",
+ "story": "Singapore prosecutors charge Megaspeed in case linked to Nvidia chips",
+ "sources": [
+  "LBC: https://www.lbc.co.uk/article/singapore-megaspeed-nvidia-china-5HjdpyB_2/",
+  "The Economic Times: https://economictimes.indiatimes.com/news/international/business/singapore-charges-5-people-7-firms-including-megaspeed-over-illegal-nvidia-chip-transfer/articleshow/137095631.cms",
+  "Saudi Gazette: https://saudigazette.com.sa/article/667266/world/singapore-charges-megaspeed-in-case-linked-to-nvidia-chip-smuggling-scandal",
+  "The Guardian: https://www.theguardian.com/technology/2026/dec/28/singapore-charges-megaspeed-case-linked-nvidia-chips-china",
+  "ABC News: https://abcnews.com/International/wireStory/singapore-charges-megaspeed-alleged-illegal-transfers-nvidia-ai-139204791"
+ ],
+ "image_queries": [
+  "Singapore Supreme Court",
+  "Nvidia H800 chip"
+ ],
+ "footage_queries": [
+  "Singapore skyline",
+  "Singapore police",
+  "Nvidia headquarters",
+  "Dell server",
+  "Asus server",
+  "Singapore courthouse",
+  "Supreme Court of Singapore",
+  "server room",
+  "computer servers",
+  "shipping containers Singapore"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "Singapore prosecutors charged the Singapore-based cloud-computing firm Megaspeed in court on Monday under laws governing the handling of criminal proceeds, making Singapore the first country to bring charges against the company.",
+   "src": "LBC, The Economic Times, Saudi Gazette, ABC News",
+   "vis": {
+    "type": "headline",
+    "kicker": "SINGAPORE COURT",
+    "big": "Megaspeed Charged | Over Nvidia Chips",
+    "sub": "First country to bring charges",
+    "subAt": "Megaspeed",
+    "photo": "img-0.jpg",
+    "see": "Singapore Supreme Court",
+    "credit": "File photo: CEphoto, Uwe Aranas, CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "01-number",
+   "text": "LBC reports Megaspeed is accused of conspiring with Aperia International between January and May 2024 to transfer servers obtained through criminal conduct, involving the illegal transfer of 576 servers containing Nvidia chips valued at over $160 million to Superphi.",
+   "src": "LBC",
+   "vis": {
+    "type": "number",
+    "title": "Servers transferred",
+    "items": [
+     {
+      "value": "576",
+      "label": "total servers",
+      "at": "576"
+     }
+    ],
+    "bg": "clip-2.mp4",
+    "credit": "FILE FOOTAGE: U.S. Naval Forces Europe-Africa/U.S. Sixth Fleet, 2019, Public domain (US government, DVIDS)"
+   }
+  },
+  {
+   "id": "02-headline",
+   "text": "The Economic Times says the specific shipments consisted of 512 Dell servers containing Nvidia H800 chips valued at $142.8 million, and 64 Asustek Computer servers valued at $19.04 million.",
+   "src": "The Economic Times",
+   "vis": {
+    "type": "headline",
+    "kicker": "SERVER SHIPMENT",
+    "big": "Dell And Asus | Equipment Involved",
+    "sub": "Valued at over $160 million",
+    "subAt": "Dell",
+    "photo": "clip-0.mp4",
+    "see": "Dell server",
+    "credit": "FILE FOOTAGE: Richard Bradbury, 2011, CC BY 3.0"
+   }
+  },
+  {
+   "id": "03-headline",
+   "text": "Saudi Gazette notes the court case was adjourned to February 22.",
+   "src": "Saudi Gazette",
+   "vis": {
+    "type": "headline",
+    "kicker": "COURT ADJOURNED",
+    "big": "Case Set For | February 22",
+    "sub": "Legal proceedings continue",
+    "subAt": "February",
+    "photo": "clip-1.mp4",
+    "see": "Supreme Court of Singapore",
+    "credit": "FILE FOOTAGE: Richard Bradbury, 2011, CC BY 3.0"
+   }
+  },
+  {
+   "id": "04-number",
+   "text": "ABC News adds that five individuals and seven companies have been charged in Singapore over the alleged illegal transfer.",
+   "src": "ABC News",
+   "vis": {
+    "type": "number",
+    "title": "Total charged",
+    "items": [
+     {
+      "value": "5",
+      "label": "individuals charged",
+      "at": "five"
+     },
+     {
+      "value": "7",
+      "label": "companies charged",
+      "at": "seven"
+     }
+    ],
+    "bg": "clip-3.mp4",
+    "credit": "FILE FOOTAGE: 193rd Special Operations Wing, 2011, Public domain (US government, DVIDS)"
+   }
+  },
+  {
+   "id": "05-outro",
+   "text": "How can authorities stop chip export controls from being bypassed through shell companies? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How do authorities stop chip export controls from being bypassed?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: CEphoto, Uwe Aranas, CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Singapore_Old-Supreme-Court-Building-01.jpg",
+   "title": "Singapore Old-Supreme-Court-Building-01.jpg",
+   "q": "Singapore Supreme Court"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: Padgriffin, CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Dell_Server_PSU.png",
+   "title": "Dell Server PSU.png",
+   "q": "Dell server"
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: CEphoto, Uwe Aranas, CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Singapore_Old-Supreme-Court-Building-02.jpg",
+   "title": "Singapore Old-Supreme-Court-Building-02.jpg",
+   "q": "Supreme Court of Singapore"
+  },
+  {
+   "file": "img-3.jpg",
+   "credit": "File photo: Zairon, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Singapore_New_Supreme_Court_10.jpg",
+   "title": "Singapore New Supreme Court 10.jpg",
+   "q": "Singapore Supreme Court"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: Richard Bradbury, 2011, CC BY 3.0",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Singapore_Skyline_-_Earth_Hour,_2011.webm",
+   "title": "Singapore Skyline - Earth Hour, 2011.webm",
+   "q": "Singapore skyline",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: Richard Bradbury, 2011, CC BY 3.0",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Singapore_Skyline_-_Earth_Hour,_2011.webm",
+   "title": "Singapore Skyline - Earth Hour, 2011.webm",
+   "q": "Singapore skyline",
+   "seg": 1
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "FILE FOOTAGE: U.S. Naval Forces Europe-Africa/U.S. Sixth Fleet, 2019, Public domain (US government, DVIDS)",
+   "old": true,
+   "rel": true,
+   "page": "https://www.dvidshub.net/video/667028/190315-n-bd333-oe19-b-roll-2",
+   "title": "190315-N-BD333-OE19 B-roll 2",
+   "q": "server room",
+   "seg": 0
+  },
+  {
+   "file": "clip-3.mp4",
+   "credit": "FILE FOOTAGE: 193rd Special Operations Wing, 2011, Public domain (US government, DVIDS)",
+   "old": true,
+   "rel": true,
+   "page": "https://www.dvidshub.net/video/109913/students-pa-air-national-guard-schoolhouse",
+   "title": "Students at PA Air National Guard Schoolhouse",
+   "q": "computer servers",
+   "seg": 0
+  }
+ ],
+ "ms_voice": "en-US-Brian:DragonHDLatestNeural",
+ "ms_fallback": "en-US-BrianNeural",
+ "ms_rate": "+0%",
+ "ms_pitch": "+0Hz",
+ "ms_volume": "+0%",
+ "ms_punch": "soft"
+}
