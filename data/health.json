@@ -9791,7 +9791,7 @@
    "actions": []
   },
   {
-   "at": "2026-12-28T15:40:59.539Z",
+   "at": "2026-12-28T15:42:27.466Z",
    "ok": false,
    "problems": [
     {
@@ -9804,7 +9804,7 @@
      "what": "Run 52311487451 failed",
      "detail": "Network or Gemini rate-limit hiccup.",
      "fix": "retry",
-     "log": "make\tMake the video\t2026-12-28T14:41:44.0166173Z   throw new Error('Gemini kept failing');\nmake\tMake the video\t2026-12-28T14:41:44.0166889Z Error: Gemini kept failing\nmake\tMake the video\t2026-12-28T14:41:44.0269576Z ##[error]Process completed with exit code 1."
+     "log": "make\tUNKNOWN STEP\t2026-12-28T14:39:39.7203605Z (node:3734) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.\nmake\tUNKNOWN STEP\t2026-12-28T14:41:44.0166177Z   throw new Error('Gemini kept failing');\nmake\tUNKNOWN STEP\t2026-12-28T14:41:44.0166893Z Error: Gemini kept failing\nmake\tUNKNOWN STEP\t2026-12-28T14:41:44.0269610Z ##[error]Process completed with exit code 1.\nmake\tUNKNOWN STEP\t2026-12-28T14:41:44.8594549Z ^[[36;1mgit commit -qm \"story: $(cat .last-story 2>/dev/null || echo failed run)\"^[[0m\nmake\tUNKNOWN STEP\t2026-12-28T14:41:44.8595169Z ^[[36;1m# several runs can finish together: retry, and on a clash keep this run's records (never fails the run)^[[0m"
     },
     {
      "what": "Run 52301294931 failed",
