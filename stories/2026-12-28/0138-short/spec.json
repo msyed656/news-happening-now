@@ -1,0 +1,167 @@
+{
+ "id": "0138-short",
+ "flavor": "news",
+ "format": "short",
+ "style": "editorial",
+ "tone": "tragedy",
+ "comp": "atlas",
+ "design": "atlas",
+ "voice": "ms:en-US-BrianNeural",
+ "date": "Dec 28, 2026",
+ "region": "Sudan",
+ "title": "Sudan Declares Ethiopia Aggressor State After Border Attack #shorts",
+ "story": "Sudan Says Paramilitaries Launched Cross-Border Attack From Ethiopia",
+ "sources": [
+  "The Defense Post: https://thedefensepost.com/2026/12/26/sudan-calls-rsf-border-attack-a-declaration-of-war-by-ethiopia/",
+  "Euronews: https://www.euronews.com/2026/12/27/sudan-declares-ethiopia-an-aggressor-state-over-alleged-cross-border-attacks"
+ ],
+ "image_queries": [
+  "Sudan map",
+  "Ethiopia border"
+ ],
+ "footage_queries": [
+  "Sudan army",
+  "Ethiopia border",
+  "Gedaref Sudan",
+  "Gallabat border",
+  "Sudan refugees",
+  "Ethiopia foreign ministry",
+  "Khartoum streets",
+  "Sudan map",
+  "African Union flag",
+  "United Nations flag"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "Sudan accused Ethiopia of a \"declaration of war\" and declared Ethiopia an \"aggressor state\" over cross-border attacks, according to Euronews and The Defense Post.",
+   "src": "Euronews, The Defense Post",
+   "vis": {
+    "type": "headline",
+    "kicker": "BORDER CRISIS",
+    "big": "Sudan Accuses | Ethiopia",
+    "sub": "Declaration of war over attacks",
+    "subAt": "war",
+    "photo": "img-0.jpg",
+    "see": "Sudan map",
+    "credit": "File photo: Sadalmelik, Public domain"
+   }
+  },
+  {
+   "id": "01-photo",
+   "text": "Sudan's army said it fully repelled the attack, which began at dawn on Friday near the border town of Gallabat in Gedaref state, according to The Defense Post and Euronews.",
+   "src": "The Defense Post, Euronews",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-0.mp4",
+    "caption": "Clashes near Gallabat border",
+    "at": "Gallabat",
+    "see": "Gallabat border",
+    "credit": "FILE FOOTAGE: YOUSUF AHMED HAMID FUDOL, 2025, CC BY-SA 4.0"
+   },
+   "say": "Sudan's army said it fully repelled the attack, which began at dawn on Friday near the border town of gah-luh-baht in Gedaref state, according to The Defense Post and Euronews."
+  },
+  {
+   "id": "02-number",
+   "text": "Drone strikes killed three people in Gedaref city during the fighting.",
+   "src": "Euronews",
+   "vis": {
+    "type": "number",
+    "title": "Casualties in Gedaref",
+    "items": [
+     {
+      "value": "3",
+      "label": "People killed",
+      "at": "three"
+     }
+    ],
+    "bg": "clip-0.mp4",
+    "credit": "FILE FOOTAGE: YOUSUF AHMED HAMID FUDOL, 2025, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "03-photo",
+   "text": "Thousands of civilians fled the violence, arriving by cart and foot.",
+   "src": "Euronews",
+   "vis": {
+    "type": "photo",
+    "photo": "img-1.jpg",
+    "caption": "Civilians fleeing violence",
+    "at": "violence",
+    "see": "Sudan refugees",
+    "credit": "File photo: Iswnews, CC0"
+   }
+  },
+  {
+   "id": "04-versus",
+   "text": "Ethiopia’s Foreign Ministry said it “categorically rejects attempts to attribute the RSF’s actions to the Ethiopian state,” according to The Defense Post.",
+   "src": "The Defense Post",
+   "vis": {
+    "type": "versus",
+    "left": {
+     "label": "Sudan",
+     "value": "Aggressor state"
+    },
+    "right": {
+     "label": "Ethiopia",
+     "value": "Rejects claims"
+    }
+   }
+  },
+  {
+   "id": "05-outro",
+   "text": "How can neighboring states prevent local border clashes from sparking a wider regional war? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How can border clashes be stopped?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Sadalmelik, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Sudan_Topography.png",
+   "title": "Sudan Topography.png",
+   "q": "Sudan map"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: Iswnews, CC0",
+   "page": "https://commons.wikimedia.org/wiki/File:Sudan-civilwarnov25.jpg",
+   "title": "Sudan-civilwarnov25.jpg",
+   "q": "Sudan map"
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: Coordenação-Geral de Observação da Terra/INPE, CC BY-SA 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Ethiopia_regions_Oromia_and_Somali_border.jpg",
+   "title": "Ethiopia regions Oromia and Somali border.jpg",
+   "q": "Ethiopia border"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: YOUSUF AHMED HAMID FUDOL, 2025, CC BY-SA 4.0",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Blue_Nile_Sudan.webm",
+   "title": "Blue Nile Sudan.webm",
+   "q": "Sudan map",
+   "seg": 0
+  }
+ ],
+ "ipa": {
+  "gah-luh-baht": "ɡɑːləˈbɑːt",
+  "Gedaref": "ɡɛdəˈɹɛf"
+ },
+ "ms_voice": "en-US-Brian:DragonHDLatestNeural",
+ "ms_fallback": "en-US-BrianNeural",
+ "ms_rate": "+0%",
+ "ms_pitch": "+0Hz",
+ "ms_volume": "+0%",
+ "ms_punch": "soft"
+}
