@@ -1,0 +1,196 @@
+{
+ "id": "0038-short",
+ "flavor": "mystery",
+ "format": "short",
+ "style": "editorial",
+ "tone": "conflict",
+ "comp": "explainer",
+ "design": "chronicle",
+ "voice": "ms:en-US-SerenaMultilingualNeural",
+ "date": "Dec 28, 2026",
+ "region": "Serbia",
+ "title": "Chemistry Professor Projected To Win Serbia Presidential Election #shorts",
+ "story": "Serbia’s student-backed Saicic projected to win presidential election",
+ "sources": [
+  "TRT World: https://www.trtworld.com/article/e54ecfdac2a9",
+  "France 24: https://www.france24.com/en/europe/20261227-polls-close-in-serbia-s-presidential-election-with-student-backed-candidate-seen-as-favorite",
+  "Radio Free Europe/Radio Liberty: https://www.rferl.org/a/serbia-presidential-election-explosions-vucic-protests/33928622.html",
+  "Yahoo: https://www.yahoo.com/news/politics/articles/serbia-student-backed-candidate-wins-225138443.html",
+  "BBC: https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss"
+ ],
+ "image_queries": [
+  "Belgrade",
+  "Serbia flag"
+ ],
+ "footage_queries": [
+  "Belgrade streets",
+  "Serbia parliament building",
+  "Radomir Saicic",
+  "Aleksandar Vucic",
+  "Ivica Dacic",
+  "Dejan Soskic",
+  "Novi Sad railway station",
+  "Baric factory",
+  "Belgrade polling station",
+  "Serbia protests"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "A chemistry professor just won an election in Serbia with over eighty percent of the vote.",
+   "src": "TRT World, France 24, Radio Free Europe/Radio Liberty, Yahoo, BBC",
+   "vis": {
+    "type": "headline",
+    "kicker": "SERBIA VOTE",
+    "big": "Professor Wins | Presidency",
+    "sub": "Radomir Saicic projected to win",
+    "subAt": "Radomir",
+    "photo": "img-0.jpg",
+    "see": "Radomir Saicic",
+    "credit": "File photo: Андрей Романенко, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "01-photo",
+   "text": "Radomir Saicic ran as a candidate for the student movement after months of political protests.",
+   "src": "TRT World, France 24, Radio Free Europe/Radio Liberty, Yahoo, BBC",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-1.mp4",
+    "see": "Belgrade streets",
+    "caption": "Student movement candidate",
+    "at": "student",
+    "credit": "FILE FOOTAGE: Unknown authorUnknown author, Take, CC BY 4.0"
+   },
+   "say": "Radomir Sootchich ran as a candidate for the student movement after months of political protests."
+  },
+  {
+   "id": "02-number",
+   "text": "Independent monitors say voter turnout hit just thirty three percent, the lowest in the country's history.",
+   "src": "TRT World, Yahoo, BBC",
+   "vis": {
+    "type": "number",
+    "title": "Voter Turnout",
+    "items": [
+     {
+      "value": "33.2%",
+      "label": "Lowest in history",
+      "at": "thirty"
+     }
+    ],
+    "bg": "clip-3.mp4",
+    "credit": "FILE FOOTAGE: Combat Camera Detachment USEUCOM, 2012, Public domain (US government, DVIDS)"
+   }
+  },
+  {
+   "id": "03-headline",
+   "text": "Former president Aleksandar Vucic and his party boycotted the snap vote on Sunday, December twenty seventh, 2026.",
+   "src": "TRT World, France 24, Radio Free Europe/Radio Liberty, Yahoo, BBC",
+   "vis": {
+    "type": "headline",
+    "kicker": "BOYCOTT",
+    "big": "Vucic Party | Stays Away",
+    "sub": "Snap election on Sunday",
+    "subAt": "Vucic",
+    "photo": "clip-2.mp4",
+    "see": "Aleksandar Vucic",
+    "credit": "FILE FOOTAGE: Unknown authorUnknown author, Take, CC BY 4.0"
+   },
+   "say": "Former president Ahl-sahn-dahr Vootchich and his party boycotted the snap vote on Sunday, December twenty seventh, 2026."
+  },
+  {
+   "id": "04-photo",
+   "text": "Outgoing leaders congratulated the winner, but the Republic Electoral Commission has not yet released final official results.",
+   "src": "TRT World, France 24, Radio Free Europe/Radio Liberty",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-0.mp4",
+    "see": "Serbia parliament building",
+    "caption": "Waiting for final results",
+    "at": "official",
+    "credit": "FILE FOOTAGE: Unknown authorUnknown author, Take, CC BY 4.0"
+   }
+  },
+  {
+   "id": "05-outro",
+   "vis": {
+    "type": "outro",
+    "q": "What does this historic student victory change?",
+    "cta": "Follow for news every hour",
+    "bg": "clip-0.mp4",
+    "credit": "FILE FOOTAGE: Unknown authorUnknown author, Take, CC BY 4.0"
+   },
+   "text": "What does this historic student victory change? Tell us in the comments. Follow for news every hour.",
+   "src": ""
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Андрей Романенко, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Corner_of_Birchaninova_and_Deligradska_streets_(Belgrade).jpg",
+   "title": "Corner of Birchaninova and Deligradska streets (Belgrade).jpg",
+   "q": "Belgrade streets"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: The Press Service of the Government of the Republic of Kazak, CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Official_visit_of_Serbian_President_Aleksandar_Vucic_to_Astana_(2026-02-26).jpg",
+   "title": "Official visit of Serbian President Aleksandar Vucic to Astana (2026-02-26).jpg",
+   "q": "Aleksandar Vucic"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: Unknown authorUnknown author, Take, CC BY 4.0",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Official_visit_of_Christopher_Patten_in_Belgrade._General_atmosphere_in_Belgrade_(I-032966).webm",
+   "title": "Official visit of Christopher Patten in Belgrade. General atmosphere in Belgrade (I-032966).webm",
+   "q": "Belgrade",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: Unknown authorUnknown author, Take, CC BY 4.0",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Official_visit_of_Christopher_Patten_in_Belgrade._General_atmosphere_in_Belgrade_(I-032966).webm",
+   "title": "Official visit of Christopher Patten in Belgrade. General atmosphere in Belgrade (I-032966).webm",
+   "q": "Belgrade",
+   "seg": 1
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "FILE FOOTAGE: Unknown authorUnknown author, Take, CC BY 4.0",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Official_visit_of_Christopher_Patten_in_Belgrade._General_atmosphere_in_Belgrade_(I-032966).webm",
+   "title": "Official visit of Christopher Patten in Belgrade. General atmosphere in Belgrade (I-032966).webm",
+   "q": "Belgrade",
+   "seg": 2
+  },
+  {
+   "file": "clip-3.mp4",
+   "credit": "FILE FOOTAGE: Combat Camera Detachment USEUCOM, 2012, Public domain (US government, DVIDS)",
+   "old": true,
+   "rel": true,
+   "page": "https://www.dvidshub.net/video/145221/immediate-response-2012-opening-and-flag-ceremony",
+   "title": "Immediate Response 2012 Opening and Flag Ceremony",
+   "q": "Serbia flag",
+   "seg": 0
+  }
+ ],
+ "ipa": {
+  "Sootchich": "sˈuːtʃɪtʃ",
+  "Ahl-sahn-dahr": "əlsˈɑːndɑːɹ",
+  "Vootchich": "vˈuːtʃɪtʃ"
+ },
+ "ms_voice": "en-US-Serena:DragonHDLatestNeural",
+ "ms_fallback": "en-US-SerenaMultilingualNeural",
+ "ms_rate": "+0%",
+ "ms_pitch": "+0Hz",
+ "ms_volume": "+0%",
+ "ms_punch": "soft"
+}
