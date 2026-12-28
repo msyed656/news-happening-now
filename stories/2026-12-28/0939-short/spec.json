@@ -1,0 +1,225 @@
+{
+ "id": "0939-short",
+ "flavor": "mystery",
+ "format": "short",
+ "style": "journalism",
+ "tone": "conflict",
+ "comp": "studio",
+ "voice": "ms:en-US-SerenaMultilingualNeural",
+ "date": "Dec 28, 2026",
+ "region": "Cuba",
+ "title": "US Launches Precision Strike On Cuba Destroying Havana Naval Shipyard #shorts",
+ "story": "Stock futures fall at start of final trading week of 2026 as traders weigh Cuba strike: Live updates",
+ "sources": [
+  "CNBC: https://www.cnbc.com/2026/12/27/stock-market-today-live-updates.html",
+  "France 24: https://www.france24.com/en/americas/20261228-us-military-launches-a-precision-strike-against-cuba-trump-announces",
+  "DW: https://www.dw.com/en/trump-says-us-military-launched-strike-on-cuba/a-80303103?maca=en-rss-en-all-1573-rdf",
+  "PBS News: https://www.pbs.org/newshour/nation/powerful-noreaster-poised-to-strike-14-state-region-to-start-years-final-week"
+ ],
+ "image_queries": [
+  "Port of Havana",
+  "Havana skyline"
+ ],
+ "footage_queries": [
+  "Havana skyline",
+  "Port of Havana",
+  "US Navy warship",
+  "US Capitol building",
+  "White House exterior",
+  "Wall Street sign",
+  "New York Stock Exchange",
+  "Havana harbor",
+  "Cuban flag",
+  "US F-35 fighter jet"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "Explosions echoed in Havana after the US military launched a precision strike against Cuba.",
+   "src": "France 24, DW",
+   "vis": {
+    "type": "headline",
+    "kicker": "CUBA STRIKE",
+    "big": "US Strikes | Havana Port",
+    "sub": "Explosions heard in capital",
+    "subAt": "Havana",
+    "photo": "clip-2.mp4",
+    "see": "Havana skyline",
+    "credit": "Footage: TVA Nouvelles, 2026, CC BY 4.0"
+   }
+  },
+  {
+   "id": "01-quote",
+   "text": "President Trump said the attack destroyed a naval shipyard and drone facility.",
+   "src": "CNBC, France 24, DW",
+   "vis": {
+    "type": "quote",
+    "quote": "We have destroyed the Military Facility and Naval Shipyard in the Port of Havana",
+    "who": "Donald Trump, US President",
+    "at": "naval",
+    "photo": "clip-0.mp4",
+    "see": "Donald Trump",
+    "credit": "Footage: TVA Nouvelles, 2026, CC BY 4.0",
+    "bg": "clip-0.mp4"
+   }
+  },
+  {
+   "id": "02-headline",
+   "text": "Defense Secretary Pete Hegseth reports F-35 fighter jets carried out the mission.",
+   "src": "France 24",
+   "vis": {
+    "type": "headline",
+    "kicker": "F-35 JETS",
+    "big": "SOUTHCOM Leads | Precision Raid",
+    "sub": "F-35 jets used",
+    "subAt": "jets",
+    "photo": "img-1.jpg",
+    "see": "Lockheed Martin F-35 Lightning II",
+    "credit": "File photo: Januszk57, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "03-headline",
+   "text": "Kremlin aide Yuri Ushakov called the action an unprovoked act of aggression.",
+   "src": "France 24",
+   "vis": {
+    "type": "headline",
+    "kicker": "CUBA RESPONDS",
+    "big": "Nation Of Peace | Defends Sovereignty",
+    "sub": "Foreign Minister speaks",
+    "subAt": "aggression",
+    "photo": "clip-1.mp4",
+    "see": "Bruno Rodriguez Parrilla",
+    "credit": "Footage: TVA Nouvelles, 2026, CC BY 4.0"
+   },
+   "say": "Kremlin aide Yuri Oo-shahkof called the action an unprovoked act of aggression."
+  },
+  {
+   "id": "04-number",
+   "text": "Traders reacted as S P 500 futures fell at the start of the trading week.",
+   "src": "CNBC",
+   "vis": {
+    "type": "number",
+    "title": "Stock Futures Drop",
+    "items": [
+     {
+      "value": "0.56%",
+      "label": "S&P 500 drop",
+      "at": "fell"
+     },
+     {
+      "value": "1.18%",
+      "label": "Nasdaq drop",
+      "at": "week"
+     }
+    ],
+    "bg": "clip-0.mp4",
+    "credit": "Footage: TVA Nouvelles, 2026, CC BY 4.0"
+   },
+   "say": "Traders reacted as SP 500 futures fell at the start of the trading week."
+  },
+  {
+   "id": "05-headline",
+   "text": "Officials note independent verification of the weapons destruction is not yet confirmed.",
+   "src": "DW",
+   "vis": {
+    "type": "headline",
+    "kicker": "INVESTIGATION",
+    "big": "Unconfirmed | Damage Claims",
+    "sub": "Assessment continues",
+    "subAt": "confirmed",
+    "photo": "img-2.jpg",
+    "see": "Port of Havana",
+    "credit": "File photo: kuhnmi, CC BY 2.0"
+   }
+  },
+  {
+   "id": "06-outro",
+   "text": "How will this military action change US relations with Latin America? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How will this change US relations?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Flickr User: Kuhnmi, CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Skyline_of_Vedado_Neighborhood_in_Havana,_Cuba.jpg",
+   "title": "Skyline of Vedado Neighborhood in Havana, Cuba.jpg",
+   "q": "Havana skyline"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: Januszk57, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Krak%C3%B3w_2026_Lockheed_Martin_F-35_Lightning_II_(3).jpg",
+   "title": "Kraków 2026 Lockheed Martin F-35 Lightning II (3).jpg",
+   "q": "Lockheed Martin F-35 Lightning II"
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: kuhnmi, CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Havana_Port_(40389777970).jpg",
+   "title": "Havana Port (40389777970).jpg",
+   "q": "Port of Havana"
+  },
+  {
+   "file": "img-3.jpg",
+   "credit": "File photo: Christopher Holt from Saltspring Island, Canada, CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Port_halls_in_Havana_(10109741346).jpg",
+   "title": "Port halls in Havana (10109741346).jpg",
+   "q": "Port of Havana"
+  },
+  {
+   "file": "img-4.jpg",
+   "credit": "File photo: Elizabeth K. Joseph from San Francisco, United States, CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Skyline_of_Havana_DSC01711_(37621328844).jpg",
+   "title": "Skyline of Havana DSC01711 (37621328844).jpg",
+   "q": "Havana skyline"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "Footage: TVA Nouvelles, 2026, CC BY 4.0",
+   "old": false,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Trump_dit_qu%27il_d%C3%A9cidera_dans_les_%C2%ABprochaines_semaines%C2%BB_d%27une_possible_intervention_%C3%A0_Cuba.webm",
+   "title": "Trump dit qu'il décidera dans les «prochaines semaines» d'une possible intervention à Cuba.webm",
+   "q": "Donald Trump",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "Footage: TVA Nouvelles, 2026, CC BY 4.0",
+   "old": false,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Trump_dit_qu%27il_d%C3%A9cidera_dans_les_%C2%ABprochaines_semaines%C2%BB_d%27une_possible_intervention_%C3%A0_Cuba.webm",
+   "title": "Trump dit qu'il décidera dans les «prochaines semaines» d'une possible intervention à Cuba.webm",
+   "q": "Donald Trump",
+   "seg": 1
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "Footage: TVA Nouvelles, 2026, CC BY 4.0",
+   "old": false,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Trump_dit_qu%27il_d%C3%A9cidera_dans_les_%C2%ABprochaines_semaines%C2%BB_d%27une_possible_intervention_%C3%A0_Cuba.webm",
+   "title": "Trump dit qu'il décidera dans les «prochaines semaines» d'une possible intervention à Cuba.webm",
+   "q": "Donald Trump",
+   "seg": 2
+  }
+ ],
+ "ipa": {
+  "Oo-shahkof": "uːˈʃɑːkɔːf"
+ },
+ "ms_voice": "en-US-Serena:DragonHDLatestNeural",
+ "ms_fallback": "en-US-SerenaMultilingualNeural",
+ "ms_rate": "+0%",
+ "ms_pitch": "+0Hz",
+ "ms_volume": "+0%",
+ "ms_punch": "soft"
+}
