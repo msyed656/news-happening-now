@@ -1,0 +1,144 @@
+{
+ "id": "1208-short",
+ "flavor": "news",
+ "format": "short",
+ "style": "journalism",
+ "tone": "conflict",
+ "comp": "studio",
+ "voice": "ms:en-US-BrianNeural",
+ "date": "Dec 28, 2026",
+ "region": "Cuba",
+ "title": "South Africa Condemns US Airstrikes Against Cuba #shorts",
+ "story": "South Africa condemns US military strikes against Cuba, foreign ministry says",
+ "sources": [
+  "East Coast Radio: https://www.ecr.co.za/news/news/south-africa-condemns-us-military-strikes-against-cuba/",
+  "The Independent: https://www.independent.co.uk/news/world/americas/donald-trump-marco-rubio-raul-castro-nicolas-maduro-port-b3109083.html",
+  "Yahoo: https://www.yahoo.com/news/articles/world-reacts-us-military-strikes-091123446.html",
+  "France 24: https://www.france24.com/en/video/20261228-us-strikes-on-cuba-the-situation-on-the-ground",
+  "CBS News: https://www.cbsnews.com/news/cuba-us-military-strikes/"
+ ],
+ "image_queries": [
+  "Havana harbor",
+  "US Southern Command"
+ ],
+ "footage_queries": [
+  "Havana port",
+  "US F-35 fighter jet",
+  "Havana street",
+  "Port of Havana",
+  "US military aircraft",
+  "Havana skyline",
+  "US Southern Command",
+  "Cuban flag",
+  "US Capitol",
+  "United Nations headquarters"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "The United States launched military airstrikes against Cuba at 2:00 a.m. Eastern time on Monday.",
+   "src": "East Coast Radio",
+   "vis": {
+    "type": "headline",
+    "kicker": "US STRIKES",
+    "big": "Airstrikes Hit | Port of Havana",
+    "sub": "Operation began at 2:00 a.m.",
+    "subAt": "Monday",
+    "photo": "img-0.jpg",
+    "see": "Port of Havana",
+    "credit": "File photo: Erica Bechard, U.S. Southern Command, Public domain"
+   }
+  },
+  {
+   "id": "01-number",
+   "text": "US forces dropped 32 guided bombs and hit four warehouse units, a military facility, and a naval shipyard.",
+   "src": "CBS News",
+   "vis": {
+    "type": "number",
+    "title": "Guided Bombs Dropped",
+    "items": [
+     {
+      "value": "32",
+      "label": "guided bombs",
+      "at": "32"
+     },
+     {
+      "value": "4",
+      "label": "warehouse units",
+      "at": "four"
+     }
+    ]
+   }
+  },
+  {
+   "id": "02-quote",
+   "text": "President Donald Trump said the precision strike was launched to eliminate an offensive drone and missile program.",
+   "src": "East Coast Radio",
+   "vis": {
+    "type": "quote",
+    "quote": "launched a precision strike against Cuba to eliminate its offensive drone and missile program",
+    "who": "Donald Trump, US President",
+    "at": "program"
+   }
+  },
+  {
+   "id": "03-photo",
+   "text": "Cuban President Miguel Diaz-Canel Bermudez stated that Cuba has never developed offensive weapons to attack US territory.",
+   "src": "CBS News",
+   "vis": {
+    "type": "photo",
+    "photo": "img-0.jpg",
+    "caption": "Miguel Diaz-Canel Bermudez",
+    "at": "territory",
+    "see": "Miguel Diaz-Canel",
+    "credit": "File photo: Erica Bechard, U.S. Southern Command, Public domain"
+   },
+   "say": "Cuban President Miguel Dee-ahz-kuh-nel Bermudez stated that Cuba has never developed offensive weapons to attack US territory."
+  },
+  {
+   "id": "04-headline",
+   "text": "South Africa condemned the attack, saying the use of armed force against another state is a crime of aggression.",
+   "src": "East Coast Radio",
+   "vis": {
+    "type": "headline",
+    "kicker": "SOUTH AFRICA",
+    "big": "Condemns US | Military Action",
+    "sub": "Called a crime of aggression",
+    "subAt": "aggression",
+    "photo": "img-0.jpg",
+    "see": "South African Department of International Relations and Cooperation",
+    "credit": "File photo: Erica Bechard, U.S. Southern Command, Public domain"
+   }
+  },
+  {
+   "id": "05-outro",
+   "text": "How should the United Nations respond to these military strikes against Cuba? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How should the United Nations respond to these strikes?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Erica Bechard, U.S. Southern Command, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:2024_U.S._Southern_Command_Change_of_Command_241107-A-BD526-1199.jpg",
+   "title": "2024 U.S. Southern Command Change of Command 241107-A-BD526-1199.jpg",
+   "q": "US Southern Command"
+  }
+ ],
+ "clips": [],
+ "ipa": {
+  "Dee-ahz-kuh-nel": "diːɑːzkəˈnɛl",
+  "Bermudez": "bɛɹˈmuːdɛz"
+ },
+ "ms_voice": "en-US-Brian:DragonHDLatestNeural",
+ "ms_fallback": "en-US-BrianNeural",
+ "ms_rate": "+0%",
+ "ms_pitch": "+0Hz",
+ "ms_volume": "+0%",
+ "ms_punch": "soft"
+}
