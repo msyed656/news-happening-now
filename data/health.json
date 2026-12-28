@@ -1,19 +1,6 @@
 {
  "checks": [
   {
-   "at": "2026-12-23T04:44:14.246Z",
-   "ok": false,
-   "problems": [
-    {
-     "what": "Run 51234517264 failed",
-     "detail": "Azure voice failed: check AZURE_SPEECH_KEY / region, or the free monthly limit.",
-     "fix": "human",
-     "log": "make\tMake the video\t2026-12-23T03:44:40.3429397Z if (spec.pronunciation_hold?.length) throw new Error(`pronunciation still wrong for: ${spec.pronunciation_hold.join(', ')} (add a respelling to kit/qa/news-terms.tsv); not uploaded`);\nmake\tMake the video\t2026-12-23T03:44:40.3435251Z Error: pronunciation still wrong for: Sergio-Jes (add a respelling to kit/qa/news-terms.tsv); not uploaded\nmake\tMake the video\t2026-12-23T03:44:40.3487202Z UPLOAD FAILED: \nmake\tMake the video\t2026-12-23T03:44:40.3867476Z ##[error]Process completed with exit code 1."
-    }
-   ],
-   "actions": []
-  },
-  {
    "at": "2026-12-23T04:58:05.596Z",
    "ok": false,
    "problems": [
@@ -9988,7 +9975,20 @@
     }
    ],
    "actions": []
+  },
+  {
+   "at": "2026-12-28T19:53:33.269Z",
+   "ok": false,
+   "problems": [
+    {
+     "what": "Run 52346570621 failed",
+     "detail": "The script did not pass the format gate.",
+     "fix": "retry",
+     "log": "make\tUNKNOWN STEP\t2026-12-28T18:46:59.5932753Z (node:4187) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.\nmake\tUNKNOWN STEP\t2026-12-28T18:49:11.3423444Z if (!out) throw new Error('script failed the format gate');\nmake\tUNKNOWN STEP\t2026-12-28T18:49:11.3424086Z Error: script failed the format gate\nmake\tUNKNOWN STEP\t2026-12-28T18:49:11.3523572Z ##[error]Process completed with exit code 1.\nmake\tUNKNOWN STEP\t2026-12-28T18:49:11.8807348Z ^[[36;1mgit commit -qm \"story: $(cat .last-story 2>/dev/null || echo failed run)\"^[[0m\nmake\tUNKNOWN STEP\t2026-12-28T18:49:11.8807716Z ^[[36;1m# several runs can finish together: retry, and on a clash keep this run's records (never fails the run)^[[0m"
+    }
+   ],
+   "actions": []
   }
  ],
- "status": "Run 52346570621 failed; Run 52339959301 failed"
+ "status": "Run 52346570621 failed"
 }
