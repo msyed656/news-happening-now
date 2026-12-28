@@ -1,0 +1,958 @@
+{
+ "fps": 30,
+ "total": 47.092,
+ "width": 1080,
+ "height": 1920,
+ "style": "editorial",
+ "tone": "tragedy",
+ "backdrop": "img-0.jpg",
+ "scenes": [
+  {
+   "id": "00-headline",
+   "start": 0,
+   "voStart": 0.55,
+   "dur": 6.273,
+   "text": "Russian strikes killed 4 people and caused blackouts across Ukraine ahead of planned ceasefires.",
+   "src": "The Hindu",
+   "file": "stories/2026-12-28/1808-short/vo/scene-0.wav",
+   "sentences": [
+    {
+     "text": "Russian strikes killed 4 people and caused blackouts across Ukraine ahead of planned ceasefires.",
+     "start": 0.55,
+     "end": 6.053
+    }
+   ],
+   "words": [
+    {
+     "w": "Russian",
+     "k": "russian",
+     "start": 0.55,
+     "end": 1.009
+    },
+    {
+     "w": "strikes",
+     "k": "strikes",
+     "start": 1.009,
+     "end": 1.467
+    },
+    {
+     "w": "killed",
+     "k": "killed",
+     "start": 1.467,
+     "end": 1.868
+    },
+    {
+     "w": "4",
+     "k": "4",
+     "start": 1.868,
+     "end": 1.983
+    },
+    {
+     "w": "people",
+     "k": "people",
+     "start": 1.983,
+     "end": 2.384
+    },
+    {
+     "w": "and",
+     "k": "and",
+     "start": 2.384,
+     "end": 2.614
+    },
+    {
+     "w": "caused",
+     "k": "caused",
+     "start": 2.614,
+     "end": 3.015
+    },
+    {
+     "w": "blackouts",
+     "k": "blackouts",
+     "start": 3.015,
+     "end": 3.588
+    },
+    {
+     "w": "across",
+     "k": "across",
+     "start": 3.588,
+     "end": 3.989
+    },
+    {
+     "w": "Ukraine",
+     "k": "ukraine",
+     "start": 3.989,
+     "end": 4.448
+    },
+    {
+     "w": "ahead",
+     "k": "ahead",
+     "start": 4.448,
+     "end": 4.792
+    },
+    {
+     "w": "of",
+     "k": "of",
+     "start": 4.792,
+     "end": 4.964
+    },
+    {
+     "w": "planned",
+     "k": "planned",
+     "start": 4.964,
+     "end": 5.422
+    },
+    {
+     "w": "ceasefires.",
+     "k": "ceasefires",
+     "start": 5.422,
+     "end": 6.053
+    }
+   ],
+   "vis": {
+    "type": "headline",
+    "kicker": "UKRAINE STRIKES",
+    "big": "Strikes Kill 4 | Blackouts Hit",
+    "sub": "Overnight attacks hit infrastructure",
+    "subAt": "attacks",
+    "photo": "clip-0.mp4",
+    "see": "Kyiv air raid",
+    "credit": "Footage: Minja Klarić, 2026, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "01-quote",
+   "start": 6.273,
+   "voStart": 6.373,
+   "dur": 5.566,
+   "text": "UN High Commissioner Volker Türk says this war is now being waged against civilians.",
+   "src": "Euronews",
+   "file": "stories/2026-12-28/1808-short/vo/scene-1.wav",
+   "sentences": [
+    {
+     "text": "UN High Commissioner Volker Türk says this war is now being waged against civilians.",
+     "start": 6.373,
+     "end": 11.619
+    }
+   ],
+   "words": [
+    {
+     "w": "UN",
+     "k": "un",
+     "start": 6.373,
+     "end": 6.56
+    },
+    {
+     "w": "High",
+     "k": "high",
+     "start": 6.56,
+     "end": 6.873
+    },
+    {
+     "w": "Commissioner",
+     "k": "commissioner",
+     "start": 6.873,
+     "end": 7.685
+    },
+    {
+     "w": "Volker",
+     "k": "volker",
+     "start": 7.685,
+     "end": 8.122
+    },
+    {
+     "w": "Türk",
+     "k": "türk",
+     "start": 8.122,
+     "end": 8.434
+    },
+    {
+     "w": "says",
+     "k": "says",
+     "start": 8.434,
+     "end": 8.746
+    },
+    {
+     "w": "this",
+     "k": "this",
+     "start": 8.746,
+     "end": 9.058
+    },
+    {
+     "w": "war",
+     "k": "war",
+     "start": 9.058,
+     "end": 9.308
+    },
+    {
+     "w": "is",
+     "k": "is",
+     "start": 9.308,
+     "end": 9.496
+    },
+    {
+     "w": "now",
+     "k": "now",
+     "start": 9.496,
+     "end": 9.745
+    },
+    {
+     "w": "being",
+     "k": "being",
+     "start": 9.745,
+     "end": 10.12
+    },
+    {
+     "w": "waged",
+     "k": "waged",
+     "start": 10.12,
+     "end": 10.495
+    },
+    {
+     "w": "against",
+     "k": "against",
+     "start": 10.495,
+     "end": 10.994
+    },
+    {
+     "w": "civilians.",
+     "k": "civilians",
+     "start": 10.994,
+     "end": 11.619
+    }
+   ],
+   "vis": {
+    "type": "quote",
+    "quote": "This war is now being waged against civilians, through a rain of death and terror falling from the sky",
+    "who": "Volker Türk, UN High Commissioner",
+    "at": "waged",
+    "photo": "img-0.jpg",
+    "see": "UN flags",
+    "credit": "Footage: Minja Klarić, 2026, CC BY-SA 4.0",
+    "bg": "clip-0.mp4"
+   }
+  },
+  {
+   "id": "02-photo",
+   "start": 11.839,
+   "voStart": 11.939,
+   "dur": 5.314,
+   "text": "Ukraine carried out drone and missile strikes targeting industrial plants inside Russia.",
+   "src": "The Hindu",
+   "file": "stories/2026-12-28/1808-short/vo/scene-2.wav",
+   "sentences": [
+    {
+     "text": "Ukraine carried out drone and missile strikes targeting industrial plants inside Russia.",
+     "start": 11.939,
+     "end": 16.933
+    }
+   ],
+   "words": [
+    {
+     "w": "Ukraine",
+     "k": "ukraine",
+     "start": 11.939,
+     "end": 12.393
+    },
+    {
+     "w": "carried",
+     "k": "carried",
+     "start": 12.393,
+     "end": 12.847
+    },
+    {
+     "w": "out",
+     "k": "out",
+     "start": 12.847,
+     "end": 13.074
+    },
+    {
+     "w": "drone",
+     "k": "drone",
+     "start": 13.074,
+     "end": 13.415
+    },
+    {
+     "w": "and",
+     "k": "and",
+     "start": 13.415,
+     "end": 13.642
+    },
+    {
+     "w": "missile",
+     "k": "missile",
+     "start": 13.642,
+     "end": 14.096
+    },
+    {
+     "w": "strikes",
+     "k": "strikes",
+     "start": 14.096,
+     "end": 14.55
+    },
+    {
+     "w": "targeting",
+     "k": "targeting",
+     "start": 14.55,
+     "end": 15.117
+    },
+    {
+     "w": "industrial",
+     "k": "industrial",
+     "start": 15.117,
+     "end": 15.741
+    },
+    {
+     "w": "plants",
+     "k": "plants",
+     "start": 15.741,
+     "end": 16.139
+    },
+    {
+     "w": "inside",
+     "k": "inside",
+     "start": 16.139,
+     "end": 16.536
+    },
+    {
+     "w": "Russia.",
+     "k": "russia",
+     "start": 16.536,
+     "end": 16.933
+    }
+   ],
+   "vis": {
+    "type": "photo",
+    "photo": "img-1.jpg",
+    "caption": "Strikes inside Russia",
+    "at": "Russia",
+    "see": "Bryansk factory",
+    "credit": "File photo: Ulan3, CC BY 4.0"
+   }
+  },
+  {
+   "id": "03-quote",
+   "start": 17.153,
+   "voStart": 17.253,
+   "dur": 7.111,
+   "text": "President Zelenskyy says Ukraine achieved its task of putting domestic ballistic missiles into operational use.",
+   "src": "CBS News",
+   "file": "stories/2026-12-28/1808-short/vo/scene-3.wav",
+   "sentences": [
+    {
+     "text": "President Zelenskyy says Ukraine achieved its task of putting domestic ballistic missiles into operational use.",
+     "start": 17.253,
+     "end": 24.044
+    }
+   ],
+   "words": [
+    {
+     "w": "President",
+     "k": "president",
+     "start": 17.253,
+     "end": 17.865
+    },
+    {
+     "w": "Zelenskyy",
+     "k": "zelenskyy",
+     "start": 17.865,
+     "end": 18.477
+    },
+    {
+     "w": "says",
+     "k": "says",
+     "start": 18.477,
+     "end": 18.783
+    },
+    {
+     "w": "Ukraine",
+     "k": "ukraine",
+     "start": 18.783,
+     "end": 19.272
+    },
+    {
+     "w": "achieved",
+     "k": "achieved",
+     "start": 19.272,
+     "end": 19.823
+    },
+    {
+     "w": "its",
+     "k": "its",
+     "start": 19.823,
+     "end": 20.067
+    },
+    {
+     "w": "task",
+     "k": "task",
+     "start": 20.067,
+     "end": 20.373
+    },
+    {
+     "w": "of",
+     "k": "of",
+     "start": 20.373,
+     "end": 20.557
+    },
+    {
+     "w": "putting",
+     "k": "putting",
+     "start": 20.557,
+     "end": 21.046
+    },
+    {
+     "w": "domestic",
+     "k": "domestic",
+     "start": 21.046,
+     "end": 21.597
+    },
+    {
+     "w": "ballistic",
+     "k": "ballistic",
+     "start": 21.597,
+     "end": 22.209
+    },
+    {
+     "w": "missiles",
+     "k": "missiles",
+     "start": 22.209,
+     "end": 22.759
+    },
+    {
+     "w": "into",
+     "k": "into",
+     "start": 22.759,
+     "end": 23.065
+    },
+    {
+     "w": "operational",
+     "k": "operational",
+     "start": 23.065,
+     "end": 23.799
+    },
+    {
+     "w": "use.",
+     "k": "use",
+     "start": 23.799,
+     "end": 24.044
+    }
+   ],
+   "vis": {
+    "type": "quote",
+    "quote": "This was our task for 2026 — to put Ukrainian ballistic missiles into operational use — and we have achieved it",
+    "who": "Volodymyr Zelenskyy, President",
+    "at": "achieved",
+    "photo": "img-2.jpg",
+    "see": "Zelenskyy speaking",
+    "credit": "File photo: Dati Bendo / European Union, 2026 / EC - Audiovisual Service, CC BY 4.0"
+   }
+  },
+  {
+   "id": "04-list",
+   "start": 24.264,
+   "voStart": 24.364,
+   "dur": 5.319,
+   "text": "Officials report drones crashed in neighboring Moldova and Poland during the exchanges.",
+   "src": "CBS News",
+   "file": "stories/2026-12-28/1808-short/vo/scene-4.wav",
+   "sentences": [
+    {
+     "text": "Officials report drones crashed in neighboring Moldova and Poland during the exchanges.",
+     "start": 24.364,
+     "end": 29.363
+    }
+   ],
+   "words": [
+    {
+     "w": "Officials",
+     "k": "officials",
+     "start": 24.364,
+     "end": 24.939
+    },
+    {
+     "w": "report",
+     "k": "report",
+     "start": 24.939,
+     "end": 25.341
+    },
+    {
+     "w": "drones",
+     "k": "drones",
+     "start": 25.341,
+     "end": 25.743
+    },
+    {
+     "w": "crashed",
+     "k": "crashed",
+     "start": 25.743,
+     "end": 26.203
+    },
+    {
+     "w": "in",
+     "k": "in",
+     "start": 26.203,
+     "end": 26.375
+    },
+    {
+     "w": "neighboring",
+     "k": "neighboring",
+     "start": 26.375,
+     "end": 27.065
+    },
+    {
+     "w": "Moldova",
+     "k": "moldova",
+     "start": 27.065,
+     "end": 27.524
+    },
+    {
+     "w": "and",
+     "k": "and",
+     "start": 27.524,
+     "end": 27.754
+    },
+    {
+     "w": "Poland",
+     "k": "poland",
+     "start": 27.754,
+     "end": 28.156
+    },
+    {
+     "w": "during",
+     "k": "during",
+     "start": 28.156,
+     "end": 28.559
+    },
+    {
+     "w": "the",
+     "k": "the",
+     "start": 28.559,
+     "end": 28.788
+    },
+    {
+     "w": "exchanges.",
+     "k": "exchanges",
+     "start": 28.788,
+     "end": 29.363
+    }
+   ],
+   "vis": {
+    "type": "list",
+    "title": "Airspace Incidents",
+    "items": [
+     {
+      "label": "Drone in Moldova",
+      "at": "Moldova"
+     },
+     {
+      "label": "Drone in Poland",
+      "at": "Poland"
+     },
+     {
+      "label": "Aircraft in Finland"
+     }
+    ]
+   }
+  },
+  {
+   "id": "05-photo",
+   "start": 29.583,
+   "voStart": 29.683,
+   "dur": 9.18,
+   "text": "According to Euronews, Russia launched nearly two hundred strike drones overnight while its defense ministry reported downing hundreds of incoming drones.",
+   "src": "Euronews",
+   "file": "stories/2026-12-28/1808-short/vo/scene-5.wav",
+   "sentences": [
+    {
+     "text": "According to Euronews, Russia launched nearly two hundred strike drones overnight while its defense ministry reported downing hundreds of incoming drones.",
+     "start": 29.683,
+     "end": 38.543
+    }
+   ],
+   "words": [
+    {
+     "w": "According",
+     "k": "according",
+     "start": 29.683,
+     "end": 30.258
+    },
+    {
+     "w": "to",
+     "k": "to",
+     "start": 30.258,
+     "end": 30.431
+    },
+    {
+     "w": "Euronews,",
+     "k": "euronews",
+     "start": 30.431,
+     "end": 31.006
+    },
+    {
+     "w": "Russia",
+     "k": "russia",
+     "start": 31.006,
+     "end": 31.409
+    },
+    {
+     "w": "launched",
+     "k": "launched",
+     "start": 31.409,
+     "end": 31.927
+    },
+    {
+     "w": "nearly",
+     "k": "nearly",
+     "start": 31.927,
+     "end": 32.329
+    },
+    {
+     "w": "two",
+     "k": "two",
+     "start": 32.329,
+     "end": 32.56
+    },
+    {
+     "w": "hundred",
+     "k": "hundred",
+     "start": 32.56,
+     "end": 33.02
+    },
+    {
+     "w": "strike",
+     "k": "strike",
+     "start": 33.02,
+     "end": 33.423
+    },
+    {
+     "w": "drones",
+     "k": "drones",
+     "start": 33.423,
+     "end": 33.825
+    },
+    {
+     "w": "overnight",
+     "k": "overnight",
+     "start": 33.825,
+     "end": 34.401
+    },
+    {
+     "w": "while",
+     "k": "while",
+     "start": 34.401,
+     "end": 34.746
+    },
+    {
+     "w": "its",
+     "k": "its",
+     "start": 34.746,
+     "end": 34.976
+    },
+    {
+     "w": "defense",
+     "k": "defense",
+     "start": 34.976,
+     "end": 35.436
+    },
+    {
+     "w": "ministry",
+     "k": "ministry",
+     "start": 35.436,
+     "end": 35.954
+    },
+    {
+     "w": "reported",
+     "k": "reported",
+     "start": 35.954,
+     "end": 36.472
+    },
+    {
+     "w": "downing",
+     "k": "downing",
+     "start": 36.472,
+     "end": 36.932
+    },
+    {
+     "w": "hundreds",
+     "k": "hundreds",
+     "start": 36.932,
+     "end": 37.45
+    },
+    {
+     "w": "of",
+     "k": "of",
+     "start": 37.45,
+     "end": 37.622
+    },
+    {
+     "w": "incoming",
+     "k": "incoming",
+     "start": 37.622,
+     "end": 38.14
+    },
+    {
+     "w": "drones.",
+     "k": "drones",
+     "start": 38.14,
+     "end": 38.543
+    }
+   ],
+   "vis": {
+    "type": "photo",
+    "photo": "img-0.jpg",
+    "caption": "Night Drone Attacks",
+    "see": "drones flying overnight",
+    "credit": "File photo: Yann (talk) 14:23, 28 March 2009 (UTC), CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "06-headline",
+   "start": 38.763,
+   "voStart": 38.863,
+   "dur": 8.329,
+   "text": "Two more temporary holiday ceasefires are planned to begin later this week. What do you think? Tell us in the comments. Follow for news every hour.",
+   "src": "CBS News",
+   "file": "stories/2026-12-28/1808-short/vo/scene-6.wav",
+   "sentences": [
+    {
+     "text": "Two more temporary holiday ceasefires are planned to begin later this week. What do you think? Tell us in the comments. Follow for news every hour.",
+     "start": 38.863,
+     "end": 45.992
+    }
+   ],
+   "words": [
+    {
+     "w": "Two",
+     "k": "two",
+     "start": 38.863,
+     "end": 39.057
+    },
+    {
+     "w": "more",
+     "k": "more",
+     "start": 39.057,
+     "end": 39.299
+    },
+    {
+     "w": "temporary",
+     "k": "temporary",
+     "start": 39.299,
+     "end": 39.784
+    },
+    {
+     "w": "holiday",
+     "k": "holiday",
+     "start": 39.784,
+     "end": 40.172
+    },
+    {
+     "w": "ceasefires",
+     "k": "ceasefires",
+     "start": 40.172,
+     "end": 40.706
+    },
+    {
+     "w": "are",
+     "k": "are",
+     "start": 40.706,
+     "end": 40.9
+    },
+    {
+     "w": "planned",
+     "k": "planned",
+     "start": 40.9,
+     "end": 41.288
+    },
+    {
+     "w": "to",
+     "k": "to",
+     "start": 41.288,
+     "end": 41.433
+    },
+    {
+     "w": "begin",
+     "k": "begin",
+     "start": 41.433,
+     "end": 41.724
+    },
+    {
+     "w": "later",
+     "k": "later",
+     "start": 41.724,
+     "end": 42.015
+    },
+    {
+     "w": "this",
+     "k": "this",
+     "start": 42.015,
+     "end": 42.258
+    },
+    {
+     "w": "week.",
+     "k": "week",
+     "start": 42.258,
+     "end": 42.549
+    },
+    {
+     "w": "What",
+     "k": "what",
+     "start": 42.549,
+     "end": 42.791
+    },
+    {
+     "w": "do",
+     "k": "do",
+     "start": 42.791,
+     "end": 42.937
+    },
+    {
+     "w": "you",
+     "k": "you",
+     "start": 42.937,
+     "end": 43.131
+    },
+    {
+     "w": "think?",
+     "k": "think",
+     "start": 43.131,
+     "end": 43.47
+    },
+    {
+     "w": "Tell",
+     "k": "tell",
+     "start": 43.47,
+     "end": 43.713
+    },
+    {
+     "w": "us",
+     "k": "us",
+     "start": 43.713,
+     "end": 43.858
+    },
+    {
+     "w": "in",
+     "k": "in",
+     "start": 43.858,
+     "end": 44.004
+    },
+    {
+     "w": "the",
+     "k": "the",
+     "start": 44.004,
+     "end": 44.198
+    },
+    {
+     "w": "comments.",
+     "k": "comments",
+     "start": 44.198,
+     "end": 44.683
+    },
+    {
+     "w": "Follow",
+     "k": "follow",
+     "start": 44.683,
+     "end": 45.022
+    },
+    {
+     "w": "for",
+     "k": "for",
+     "start": 45.022,
+     "end": 45.216
+    },
+    {
+     "w": "news",
+     "k": "news",
+     "start": 45.216,
+     "end": 45.459
+    },
+    {
+     "w": "every",
+     "k": "every",
+     "start": 45.459,
+     "end": 45.75
+    },
+    {
+     "w": "hour.",
+     "k": "hour",
+     "start": 45.75,
+     "end": 45.992
+    }
+   ],
+   "vis": {
+    "type": "outro",
+    "kicker": "CEASEFIRE PLANNED",
+    "big": "Holiday Pauses | Planned Soon",
+    "sub": "Ceasefires set for upcoming holidays",
+    "subAt": "Pauses",
+    "photo": "img-1.jpg",
+    "see": "Kyiv skyline",
+    "q": "What do you think?",
+    "cta": "Follow for news every hour",
+    "credit": "File photo: Ulan3, CC BY 4.0"
+   }
+  }
+ ],
+ "cues": {
+  "boom": {
+   "t": 0,
+   "sfx": "boom"
+  },
+  "01-quote.in": {
+   "t": 6.273,
+   "sfx": "whoosh"
+  },
+  "01-quote.q": {
+   "t": 10.12,
+   "sfx": "stamp"
+  },
+  "02-photo.in": {
+   "t": 11.839,
+   "sfx": "whoosh"
+  },
+  "03-quote.in": {
+   "t": 17.153,
+   "sfx": "whoosh"
+  },
+  "03-quote.q": {
+   "t": 19.272,
+   "sfx": "stamp"
+  },
+  "04-list.in": {
+   "t": 24.264,
+   "sfx": "whoosh"
+  },
+  "04-list.i0": {
+   "t": 27.065,
+   "sfx": "pop"
+  },
+  "04-list.i1": {
+   "t": 27.754,
+   "sfx": "pop"
+  },
+  "05-photo.in": {
+   "t": 29.583,
+   "sfx": "whoosh"
+  },
+  "06-headline.in": {
+   "t": 38.763,
+   "sfx": "whoosh"
+  },
+  "06-headline.q": {
+   "t": 38.863,
+   "sfx": "stamp"
+  },
+  "06-headline.cta": {
+   "t": 38.863,
+   "sfx": "pop"
+  }
+ },
+ "sources": [
+  "The Hindu: https://www.thehindu.com/news/international/russian-strikes-on-ukraine-kill-4-and-bring-new-blackouts-in-kyiv/article71864909.ece",
+  "CBS News: https://www.cbsnews.com/news/ukraine-russia-attacks-donetsk-kharkiv-christmas-ceasefire-over/",
+  "The News International: https://www.thenews.com.pk/latest/1429363-russian-strikes-kill-10-in-ukraine-raising-european-security-concerns",
+  "Euronews: https://www.euronews.com/2026/12/28/russian-overnight-strikes-kill-at-least-four-in-ukraine-and-trigger-blackout-in-kyiv",
+  "The Hill: https://thehill.com/policy/defense/6302918-russia-strikes-ukraine-kill-10/"
+ ],
+ "date": "Dec 28, 2026",
+ "region": "Ukraine",
+ "tension": "03-quote"
+}

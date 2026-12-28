@@ -1,0 +1,191 @@
+{
+ "id": "1808-short",
+ "flavor": "news",
+ "format": "short",
+ "style": "editorial",
+ "tone": "tragedy",
+ "comp": "studio",
+ "voice": "ms:en-US-SerenaMultilingualNeural",
+ "date": "Dec 28, 2026",
+ "region": "Ukraine",
+ "title": "Russian Strikes Kill 4 And Bring Blackouts In Ukraine #shorts",
+ "story": "Russian strikes on Ukraine kill 4 and bring new blackouts ahead of planned ceasefire",
+ "sources": [
+  "The Hindu: https://www.thehindu.com/news/international/russian-strikes-on-ukraine-kill-4-and-bring-new-blackouts-in-kyiv/article71864909.ece",
+  "CBS News: https://www.cbsnews.com/news/ukraine-russia-attacks-donetsk-kharkiv-christmas-ceasefire-over/",
+  "The News International: https://www.thenews.com.pk/latest/1429363-russian-strikes-kill-10-in-ukraine-raising-european-security-concerns",
+  "Euronews: https://www.euronews.com/2026/12/28/russian-overnight-strikes-kill-at-least-four-in-ukraine-and-trigger-blackout-in-kyiv",
+  "The Hill: https://thehill.com/policy/defense/6302918-russia-strikes-ukraine-kill-10/"
+ ],
+ "image_queries": [
+  "Kyiv damage",
+  "Zelenskyy speaking"
+ ],
+ "footage_queries": [
+  "Kyiv air raid",
+  "Zelenskyy speaking",
+  "Odesa drone attack",
+  "Zaporizhzhia residential damage",
+  "Bryansk factory",
+  "Smolensk Aviation Plant",
+  "Moldova drone crash",
+  "Poland drone crash",
+  "Moscow Kremlin",
+  "UN flags"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "Russian strikes killed 4 people and caused blackouts across Ukraine ahead of planned ceasefires.",
+   "src": "The Hindu",
+   "vis": {
+    "type": "headline",
+    "kicker": "UKRAINE STRIKES",
+    "big": "Strikes Kill 4 | Blackouts Hit",
+    "sub": "Overnight attacks hit infrastructure",
+    "subAt": "attacks",
+    "photo": "clip-0.mp4",
+    "see": "Kyiv air raid",
+    "credit": "Footage: Minja Klarić, 2026, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "01-quote",
+   "text": "UN High Commissioner Volker Türk says this war is now being waged against civilians.",
+   "src": "Euronews",
+   "vis": {
+    "type": "quote",
+    "quote": "This war is now being waged against civilians, through a rain of death and terror falling from the sky",
+    "who": "Volker Türk, UN High Commissioner",
+    "at": "waged",
+    "photo": "img-0.jpg",
+    "see": "UN flags",
+    "credit": "Footage: Minja Klarić, 2026, CC BY-SA 4.0",
+    "bg": "clip-0.mp4"
+   }
+  },
+  {
+   "id": "02-photo",
+   "text": "Ukraine carried out drone and missile strikes targeting industrial plants inside Russia.",
+   "src": "The Hindu",
+   "vis": {
+    "type": "photo",
+    "photo": "img-1.jpg",
+    "caption": "Strikes inside Russia",
+    "at": "Russia",
+    "see": "Bryansk factory",
+    "credit": "File photo: Ulan3, CC BY 4.0"
+   }
+  },
+  {
+   "id": "03-quote",
+   "text": "President Zelenskyy says Ukraine achieved its task of putting domestic ballistic missiles into operational use.",
+   "src": "CBS News",
+   "vis": {
+    "type": "quote",
+    "quote": "This was our task for 2026 — to put Ukrainian ballistic missiles into operational use — and we have achieved it",
+    "who": "Volodymyr Zelenskyy, President",
+    "at": "achieved",
+    "photo": "img-2.jpg",
+    "see": "Zelenskyy speaking",
+    "credit": "File photo: Dati Bendo / European Union, 2026 / EC - Audiovisual Service, CC BY 4.0"
+   },
+   "say": "President Zelenski says Ukraine achieved its task of putting domestic ballistic missiles into operational use."
+  },
+  {
+   "id": "04-list",
+   "text": "Officials report drones crashed in neighboring Moldova and Poland during the exchanges.",
+   "src": "CBS News",
+   "vis": {
+    "type": "list",
+    "title": "Airspace Incidents",
+    "items": [
+     {
+      "label": "Drone in Moldova",
+      "at": "Moldova"
+     },
+     {
+      "label": "Drone in Poland",
+      "at": "Poland"
+     },
+     {
+      "label": "Aircraft in Finland"
+     }
+    ]
+   }
+  },
+  {
+   "text": "According to Euronews, Russia launched nearly two hundred strike drones overnight while its defense ministry reported downing hundreds of incoming drones.",
+   "src": "Euronews",
+   "vis": {
+    "type": "photo",
+    "photo": "img-0.jpg",
+    "caption": "Night Drone Attacks",
+    "see": "drones flying overnight",
+    "credit": "File photo: Yann (talk) 14:23, 28 March 2009 (UTC), CC BY-SA 3.0"
+   },
+   "id": "05-photo"
+  },
+  {
+   "id": "06-headline",
+   "text": "Two more temporary holiday ceasefires are planned to begin later this week. What do you think? Tell us in the comments. Follow for news every hour.",
+   "src": "CBS News",
+   "vis": {
+    "type": "outro",
+    "kicker": "CEASEFIRE PLANNED",
+    "big": "Holiday Pauses | Planned Soon",
+    "sub": "Ceasefires set for upcoming holidays",
+    "subAt": "Pauses",
+    "photo": "img-1.jpg",
+    "see": "Kyiv skyline",
+    "q": "What do you think?",
+    "cta": "Follow for news every hour",
+    "credit": "File photo: Ulan3, CC BY 4.0"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Yann (talk) 14:23, 28 March 2009 (UTC), CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Flags_onu_geneva2.jpg",
+   "title": "Flags onu geneva2.jpg",
+   "q": "UN flags"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: Ulan3, CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:TE26-0001_at_Bryansk_factory.jpg",
+   "title": "TE26-0001 at Bryansk factory.jpg",
+   "q": "Bryansk factory"
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: Dati Bendo / European Union, 2026 / EC - Audiovisual Service, CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Volodymyr_Zelenskyy_speaking_during_the_2026_NATO_Summit_in_Ankara,_T%C3%BCrkiye.jpg",
+   "title": "Volodymyr Zelenskyy speaking during the 2026 NATO Summit in Ankara, Türkiye.jpg",
+   "q": "Zelenskyy speaking"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "Footage: Minja Klarić, 2026, CC BY-SA 4.0",
+   "old": false,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Citizens_gathering_with_white_lilies_and_flags_during_the_33rd_anniversary_of_the_destruction_of_Stari_Most_in_Mostar_(November_9,_2026).webm",
+   "title": "Citizens gathering with white lilies and flags during the 33rd anniversary of the destruction of Stari Most in Mostar (November 9, 2026).webm",
+   "q": "UN flags",
+   "seg": 0
+  }
+ ],
+ "ipa": {
+  "Zelenski": "zɛlˈɛnski"
+ },
+ "ms_voice": "en-US-Serena:DragonHDLatestNeural",
+ "ms_fallback": "en-US-SerenaMultilingualNeural",
+ "ms_rate": "+0%",
+ "ms_pitch": "+0Hz",
+ "ms_volume": "+0%",
+ "ms_punch": "soft"
+}
