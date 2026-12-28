@@ -1,23 +1,6 @@
 {
  "checks": [
   {
-   "at": "2026-12-22T23:40:19.581Z",
-   "ok": false,
-   "problems": [
-    {
-     "what": "Hourly Short is late",
-     "detail": "last one uploaded 2.4 h ago: https://youtube.com/shorts/SN1aKaWPv5Q"
-    },
-    {
-     "what": "Run 51193865954 failed",
-     "detail": "The script did not pass the format gate.",
-     "fix": "retry",
-     "log": "make\tMake the video\t2026-12-22T23:39:01.4813767Z editor: scene 5: Replaced vague/invalid source domain and removed loaded word\nmake\tMake the video\t2026-12-22T23:39:02.3489227Z if (long ? spoken < 1100 : spoken < 80 || spoken > 160) throw new Error(`bad length ${spoken} words`);\nmake\tMake the video\t2026-12-22T23:39:02.3490170Z Error: bad length 169 words\nmake\tMake the video\t2026-12-22T23:39:02.3590627Z ##[error]Process completed with exit code 1."
-    }
-   ],
-   "actions": []
-  },
-  {
    "at": "2026-12-23T00:16:38.839Z",
    "ok": false,
    "problems": [
@@ -9780,7 +9763,26 @@
     }
    ],
    "actions": []
+  },
+  {
+   "at": "2026-12-28T14:27:12.149Z",
+   "ok": false,
+   "problems": [
+    {
+     "what": "Run 52301294931 failed",
+     "detail": "No story passed the fact check this hour (fewer than 2 independent outlets). Nothing was published, on purpose.",
+     "fix": "retry",
+     "log": "make\tMake the video\t2026-12-28T13:40:36.7410714Z if (!cands.length && !process.env.BRIEF) throw new Error('no new trending world story found');\nmake\tMake the video\t2026-12-28T13:40:36.7411401Z Error: no new trending world story found\nmake\tMake the video\t2026-12-28T13:40:36.7463193Z ##[error]Process completed with exit code 1."
+    },
+    {
+     "what": "Run 52290699358 failed",
+     "detail": "Azure voice failed: check AZURE_SPEECH_KEY / region, or the free monthly limit.",
+     "fix": "human",
+     "log": "make\tUNKNOWN STEP\t2026-12-28T13:23:55.8456299Z   5.3  City Council's Latest Effort To Pass Budget Fails With 2 Days Left Before Government Shutdown (Block Club Chicago, NBC 5 Chicago, Crain's Chicago Business, WGN-TV)\nmake\tUNKNOWN STEP\t2026-12-28T13:26:15.0060538Z if (!out) throw new Error('script failed the format gate');\nmake\tUNKNOWN STEP\t2026-12-28T13:26:15.0061044Z Error: script failed the format gate\nmake\tUNKNOWN STEP\t2026-12-28T13:26:15.0155896Z ##[error]Process completed with exit code 1.\nmake\tUNKNOWN STEP\t2026-12-28T13:26:15.4766282Z ^[[36;1mgit commit -qm \"story: $(cat .last-story 2>/dev/null || echo failed run)\"^[[0m\nmake\tUNKNOWN STEP\t2026-12-28T13:26:15.4766625Z ^[[36;1m# several runs can finish together: retry, and on a clash keep this run's records (never fails the run)^[[0m"
+    }
+   ],
+   "actions": []
   }
  ],
- "status": "Run 52301294931 failed; Run 52290699358 failed; Run 52279982167 failed"
+ "status": "Run 52301294931 failed; Run 52290699358 failed"
 }
