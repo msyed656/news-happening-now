@@ -1,0 +1,269 @@
+{
+ "id": "0738-short",
+ "flavor": "news",
+ "format": "short",
+ "style": "journalism",
+ "tone": "tragedy",
+ "comp": "studio",
+ "voice": "ms:en-US-SerenaMultilingualNeural",
+ "date": "Dec 28, 2026",
+ "region": "Bangladesh",
+ "title": "Ousted Leader Sheikh Hasina Denied Entry at Bangladesh Border #shorts",
+ "story": "Ousted leader Sheikh Hasina attempts to return to Bangladesh, where she faces a death sentence",
+ "sources": [
+  "Newsday: https://www.newsday.com/news/nation/bangladesh-sheikh-hasina-return-india-q80540",
+  "DW: https://www.dw.com/en/ousted-pm-sheikh-hasina-fails-to-cross-into-bangladesh/a-80302475?maca=en-rss-en-all-1573-rdf",
+  "The Guardian: https://www.theguardian.com/world/2026/dec/28/sheikh-hasina-arrives-india-bangladesh-border-return",
+  "BBC: https://www.bbc.com/news/live/ckjwwdlvpxzyt",
+  "Free Press Journal: https://www.freepressjournal.in/world/sheikh-hasina-bangladesh-return-live-updates-petrapole-benapole-border-extradition-dhaka-latest-news"
+ ],
+ "image_queries": [
+  "Sheikh Hasina",
+  "Benapole border crossing"
+ ],
+ "footage_queries": [
+  "Bangladesh border crossing",
+  "Sheikh Hasina",
+  "Petrapole land port",
+  "Bangladesh police",
+  "Dhaka city",
+  "West Bengal border",
+  "Bangladesh protests",
+  "Benapole border",
+  "Bangladesh flag",
+  "Kolkata street"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "Ousted leader Sheikh Hasina has been denied entry into Bangladesh after attempting to cross the border from India.",
+   "src": "Newsday, DW, The Guardian, BBC",
+   "vis": {
+    "type": "headline",
+    "kicker": "BORDER DENIAL",
+    "big": "HASINA BLOCKED AT | BANGLADESH BORDER",
+    "sub": "Former leader turned back at gates",
+    "subAt": "turned",
+    "photo": "img-0.jpg",
+    "see": "Sheikh Hasina",
+    "credit": "File photo: DelwarHossain, CC BY-SA 4.0"
+   },
+   "say": "Ousted leader Sheikh Huh-see-nuh has been denied entry into Bangladesh after attempting to cross the border from India."
+  },
+  {
+   "id": "01-photo",
+   "text": "The 79-year-old former prime minister arrived at the Petrapole-Benapole crossing on Monday. She was met by locked gates and security personnel.",
+   "src": "Newsday, DW, The Guardian, BBC",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-0.mp4",
+    "caption": "Border crossing at Benapole",
+    "at": "crossing",
+    "see": "Benapole border crossing",
+    "credit": "FILE FOOTAGE: Owais Al Qarni, 2024, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "02-number",
+   "text": "Hasina has been living in exile for 28 months. She currently faces a death sentence from a domestic tribunal.",
+   "src": "Newsday, DW, The Guardian, BBC, Free Press Journal",
+   "vis": {
+    "type": "number",
+    "title": "Time in exile",
+    "items": [
+     {
+      "value": "28",
+      "label": "months in exile",
+      "at": "months"
+     }
+    ],
+    "bg": "clip-1.mp4",
+    "credit": "FILE FOOTAGE: Owais Al Qarni, 2024, CC BY-SA 4.0"
+   },
+   "say": "Huh-see-nuh has been living in exile for 28 months. She currently faces a death sentence from a domestic tribunal."
+  },
+  {
+   "id": "03-versus",
+   "text": "Hasina said, \"I know I have a death sentence on my name... But despite this I decided I will return home.\" She added, \"I will try again, again and again.\" Aminul Islam, Chief Prosecutor, says if she enters, \"we will execute her death sentence - that's all.\"",
+   "src": "DW, BBC, Free Press Journal",
+   "vis": {
+    "type": "versus",
+    "left": {
+     "label": "Hasina",
+     "value": "I will return",
+     "at": "return"
+    },
+    "right": {
+     "label": "Prosecutor",
+     "value": "We will execute",
+     "at": "execute"
+    },
+    "bg": "clip-2.mp4",
+    "credit": "FILE FOOTAGE: Owais Al Qarni, 2024, CC BY-SA 4.0"
+   },
+   "say": "Huh-see-nuh said, \"I know I have a death sentence on my name... But despite this I decided I will return home.\" She added, \"I will try again, again and again.\" Uh-meen-ul Iz-lum, Chief Prosecutor, says if she enters, \"we will execute her death sentence - that's all.\""
+  },
+  {
+   "id": "04-number",
+   "text": "The BBC reports at least 3 people have been killed in violence linked to her return attempt. The BBC reports 30 people were hospitalized with injuries.",
+   "src": "BBC, Newsday",
+   "vis": {
+    "type": "number",
+    "title": "Reported casualties",
+    "items": [
+     {
+      "value": "3",
+      "label": "people killed",
+      "at": "3"
+     },
+     {
+      "value": "30",
+      "label": "people hospitalized",
+      "at": "30"
+     }
+    ],
+    "bg": "clip-3.mp4",
+    "credit": "FILE FOOTAGE: Owais Al Qarni, 2024, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "05-outro",
+   "text": "How can the government resolve this standoff without further loss of life? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How can this standoff be resolved peacefully?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: DelwarHossain, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Sheikh_Hasina_2023.jpg",
+   "title": "Sheikh Hasina 2023.jpg",
+   "q": "Sheikh Hasina"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: Press Information Department, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Sheikh_Hasina_Addresses_Awami_League_Leaders_Ganabhaban_2024-05-17_(cropped).jpg",
+   "title": "Sheikh Hasina Addresses Awami League Leaders Ganabhaban 2024-05-17 (cropped).jpg",
+   "q": "Sheikh Hasina"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: Owais Al Qarni, 2024, CC BY-SA 4.0",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Immediate_Celebrations_at_Chittagong%E2%80%99s_Muradpur_Following_Sheikh_Hasina%27s_Fall.webm",
+   "title": "Immediate Celebrations at Chittagong’s Muradpur Following Sheikh Hasina's Fall.webm",
+   "q": "Sheikh Hasina",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: Owais Al Qarni, 2024, CC BY-SA 4.0",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Immediate_Celebrations_at_Chittagong%E2%80%99s_Muradpur_Following_Sheikh_Hasina%27s_Fall.webm",
+   "title": "Immediate Celebrations at Chittagong’s Muradpur Following Sheikh Hasina's Fall.webm",
+   "q": "Sheikh Hasina",
+   "seg": 1
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "FILE FOOTAGE: Owais Al Qarni, 2024, CC BY-SA 4.0",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Immediate_Celebrations_at_Chittagong%E2%80%99s_Muradpur_Following_Sheikh_Hasina%27s_Fall.webm",
+   "title": "Immediate Celebrations at Chittagong’s Muradpur Following Sheikh Hasina's Fall.webm",
+   "q": "Sheikh Hasina",
+   "seg": 2
+  },
+  {
+   "file": "clip-3.mp4",
+   "credit": "FILE FOOTAGE: Owais Al Qarni, 2024, CC BY-SA 4.0",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Immediate_Celebrations_at_Chittagong%E2%80%99s_Gate_No._2_Circle_Following_Sheikh_Hasina%27s_Fall.webm",
+   "title": "Immediate Celebrations at Chittagong’s Gate No. 2 Circle Following Sheikh Hasina's Fall.webm",
+   "q": "Sheikh Hasina",
+   "seg": 0
+  },
+  {
+   "file": "clip-4.mp4",
+   "credit": "FILE FOOTAGE: Owais Al Qarni, 2024, CC BY-SA 4.0",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Immediate_Celebrations_at_Chittagong%E2%80%99s_Gate_No._2_Circle_Following_Sheikh_Hasina%27s_Fall.webm",
+   "title": "Immediate Celebrations at Chittagong’s Gate No. 2 Circle Following Sheikh Hasina's Fall.webm",
+   "q": "Sheikh Hasina",
+   "seg": 1
+  },
+  {
+   "file": "clip-5.mp4",
+   "credit": "FILE FOOTAGE: Owais Al Qarni, 2024, CC BY-SA 4.0",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Immediate_Celebrations_at_Chittagong%E2%80%99s_Gate_No._2_Circle_Following_Sheikh_Hasina%27s_Fall.webm",
+   "title": "Immediate Celebrations at Chittagong’s Gate No. 2 Circle Following Sheikh Hasina's Fall.webm",
+   "q": "Sheikh Hasina",
+   "seg": 2
+  },
+  {
+   "file": "clip-6.mp4",
+   "credit": "FILE FOOTAGE: U.S. Marine Corps Forces, Pacific, 2016, Public domain (US government, DVIDS)",
+   "old": true,
+   "rel": true,
+   "page": "https://www.dvidshub.net/video/466306/khaan-quest-2016-platoon-bangladesh-army-conducts-checkpoint-training-primecuts",
+   "title": "Khaan Quest 2016: A Platoon from the Bangladesh Army Conducts Checkpoint Training_PRIMECUTS",
+   "q": "Bangladesh protests",
+   "seg": 0
+  },
+  {
+   "file": "clip-7.mp4",
+   "credit": "FILE FOOTAGE: Owais Al Qarni, 2024, CC BY-SA 4.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Immediate_Celebrations_at_Chittagong%E2%80%99s_Gate_No._2_Circle_Following_Sheikh_Hasina%27s_Fall_2.webm",
+   "title": "Immediate Celebrations at Chittagong’s Gate No. 2 Circle Following Sheikh Hasina's Fall 2.webm",
+   "q": "Sheikh Hasina",
+   "seg": 0
+  },
+  {
+   "file": "clip-8.mp4",
+   "credit": "FILE FOOTAGE: Owais Al Qarni, 2024, CC BY-SA 4.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Immediate_Celebrations_at_Chittagong%E2%80%99s_Gate_No._2_Circle_Following_Sheikh_Hasina%27s_Fall_2.webm",
+   "title": "Immediate Celebrations at Chittagong’s Gate No. 2 Circle Following Sheikh Hasina's Fall 2.webm",
+   "q": "Sheikh Hasina",
+   "seg": 1
+  },
+  {
+   "file": "clip-9.mp4",
+   "credit": "FILE FOOTAGE: Owais Al Qarni, 2024, CC BY-SA 4.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Immediate_Celebrations_at_Chittagong%E2%80%99s_Gate_No._2_Circle_Following_Sheikh_Hasina%27s_Fall_2.webm",
+   "title": "Immediate Celebrations at Chittagong’s Gate No. 2 Circle Following Sheikh Hasina's Fall 2.webm",
+   "q": "Sheikh Hasina",
+   "seg": 2
+  }
+ ],
+ "ipa": {
+  "Huh-see-nuh": "həˈsiːnə",
+  "Uh-meen-ul": "əˈmiːnʊl",
+  "Iz-lum": "ˈɪzləm"
+ },
+ "ms_voice": "en-US-Serena:DragonHDLatestNeural",
+ "ms_fallback": "en-US-SerenaMultilingualNeural",
+ "ms_rate": "+0%",
+ "ms_pitch": "+0Hz",
+ "ms_volume": "+0%",
+ "ms_punch": "soft"
+}
