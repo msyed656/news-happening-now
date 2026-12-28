@@ -1,12 +1,6 @@
 {
  "checks": [
   {
-   "at": "2026-12-23T03:15:16.899Z",
-   "ok": true,
-   "problems": [],
-   "actions": []
-  },
-  {
    "at": "2026-12-23T03:21:26.239Z",
    "ok": true,
    "problems": [],
@@ -9935,6 +9929,25 @@
      "detail": "No story passed the fact check this hour (fewer than 2 independent outlets). Nothing was published, on purpose.",
      "fix": "retry",
      "log": "make\tMake the video\t2026-12-28T17:09:15.2714911Z if (!story) throw new Error('no candidate had 2+ independent sources; nothing made');\nmake\tMake the video\t2026-12-28T17:09:15.2715876Z Error: no candidate had 2+ independent sources; nothing made\nmake\tMake the video\t2026-12-28T17:09:15.2802256Z ##[error]Process completed with exit code 1."
+    },
+    {
+     "what": "Run 52332144267 failed",
+     "detail": "The script did not pass the format gate.",
+     "fix": "retry",
+     "log": "make\tMake the video\t2026-12-28T17:27:48.5535981Z if (!out) throw new Error('script failed the format gate');\nmake\tMake the video\t2026-12-28T17:27:48.5536657Z Error: script failed the format gate\nmake\tMake the video\t2026-12-28T17:27:48.5606450Z ##[error]Process completed with exit code 1."
+    }
+   ],
+   "actions": []
+  },
+  {
+   "at": "2026-12-28T18:26:56.282Z",
+   "ok": false,
+   "problems": [
+    {
+     "what": "Run 52339959301 failed",
+     "detail": "No story passed the fact check this hour (fewer than 2 independent outlets). Nothing was published, on purpose.",
+     "fix": "retry",
+     "log": "make\tUNKNOWN STEP\t2026-12-28T17:08:45.4933705Z (node:3568) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.\nmake\tUNKNOWN STEP\t2026-12-28T17:09:15.2714926Z if (!story) throw new Error('no candidate had 2+ independent sources; nothing made');\nmake\tUNKNOWN STEP\t2026-12-28T17:09:15.2715879Z Error: no candidate had 2+ independent sources; nothing made\nmake\tUNKNOWN STEP\t2026-12-28T17:09:15.2802271Z ##[error]Process completed with exit code 1.\nmake\tUNKNOWN STEP\t2026-12-28T17:09:16.3241188Z ^[[36;1mgit commit -qm \"story: $(cat .last-story 2>/dev/null || echo failed run)\"^[[0m\nmake\tUNKNOWN STEP\t2026-12-28T17:09:16.3242331Z ^[[36;1m# several runs can finish together: retry, and on a clash keep this run's records (never fails the run)^[[0m"
     },
     {
      "what": "Run 52332144267 failed",
