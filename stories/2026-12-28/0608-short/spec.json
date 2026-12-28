@@ -1,0 +1,256 @@
+{
+ "id": "0608-short",
+ "flavor": "news",
+ "format": "short",
+ "style": "journalism",
+ "tone": "conflict",
+ "comp": "studio",
+ "voice": "ms:en-US-SerenaMultilingualNeural",
+ "date": "Dec 28, 2026",
+ "region": "United States",
+ "title": "Trump Warns Chip Bill Makes Taiwan Invasion Inevitable #shorts",
+ "story": "Trump Warns Chinese Invasion of Taiwan ‘Inevitable’ Due to Chip Bill",
+ "sources": [
+  "Herald Business: https://biz.heraldcorp.com/article/10981037",
+  "TechCrunch: https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+  "The Hill: https://thehill.com/homenews/administration/6303106-white-house-chip-export-bill-taiwan/",
+  "Yahoo: https://www.yahoo.com/news/politics/articles/trump-warns-chip-export-restrictions-235350668.html",
+  "France 24: https://www.france24.com/en/technology/20261227-trump-bill-ai-chip-export-restrictions"
+ ],
+ "image_queries": [
+  "Donald Trump",
+  "Xi Jinping"
+ ],
+ "footage_queries": [
+  "US Capitol building",
+  "White House Washington DC",
+  "Taiwan skyline",
+  "Beijing cityscape",
+  "US House of Representatives chamber",
+  "US Senate chamber",
+  "Semiconductor manufacturing plant",
+  "Computer processor chip",
+  "Truth Social logo",
+  "G20 summit meeting"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "President Trump warned via text messages sent on his behalf that a new chip export control package made a Chinese attack on Taiwan \"inevitable.\"",
+   "src": "Herald Business, TechCrunch, The Hill, Yahoo, France 24",
+   "vis": {
+    "type": "headline",
+    "kicker": "CHIP BILL WARNING",
+    "big": "Taiwan Attack | Inevitable",
+    "sub": "Trump warns Republicans",
+    "subAt": "warns",
+    "photo": "img-3.jpg",
+    "see": "Donald Trump",
+    "credit": "File photo: Shealeah Craighead, Public domain"
+   }
+  },
+  {
+   "id": "01-headline",
+   "text": "The messages sent on his behalf requested an emergency meeting with members of Congress in Washington.",
+   "src": "Herald Business, TechCrunch, The Hill, Yahoo",
+   "vis": {
+    "type": "headline",
+    "kicker": "CONGRESSIONAL TALKS",
+    "big": "Emergency | Meeting Requested",
+    "sub": "Sent during holidays",
+    "subAt": "requested",
+    "photo": "clip-0.mp4",
+    "see": "US Capitol building",
+    "credit": "FILE FOOTAGE: NBC News, 2025, CC BY 3.0"
+   }
+  },
+  {
+   "id": "02-quote",
+   "text": "Trump stated he will not sign the legislation but will allow it to move forward.",
+   "src": "Yahoo, France 24",
+   "vis": {
+    "type": "quote",
+    "quote": "I will allow this misguided Legislation to move forward, but will not sign it",
+    "who": "Donald Trump, President",
+    "at": "sign",
+    "bg": "clip-0.mp4",
+    "credit": "FILE FOOTAGE: NBC News, 2025, CC BY 3.0"
+   }
+  },
+  {
+   "id": "03-headline",
+   "text": "China's foreign ministry criticized the export control package as a serious departure from trade understandings.",
+   "src": "The Hill",
+   "vis": {
+    "type": "headline",
+    "kicker": "BEIJING REACTION",
+    "big": "China Criticizes | Chip Package",
+    "sub": "Trade understanding broken",
+    "subAt": "criticized",
+    "photo": "clip-1.mp4",
+    "see": "Beijing cityscape",
+    "credit": "FILE FOOTAGE: NBC News, 2025, CC BY 3.0"
+   }
+  },
+  {
+   "id": "04-headline",
+   "text": "Both chambers of Congress overwhelmingly passed the act to curb adversaries' access to advanced AI chips.",
+   "src": "Herald Business, TechCrunch, The Hill, Yahoo, France 24",
+   "vis": {
+    "type": "headline",
+    "kicker": "BIPARTISAN VOTE",
+    "big": "Congress Passes | Export Controls",
+    "sub": "Aimed at advanced AI chips",
+    "subAt": "passed",
+    "photo": "clip-2.mp4",
+    "see": "US Senate chamber",
+    "credit": "FILE FOOTAGE: NBC News, 2025, CC BY 3.0"
+   }
+  },
+  {
+   "id": "05-outro",
+   "text": "How will semiconductor controls shape future U.S. and China relations? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How will semiconductor controls shape U.S. and China relations?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Noclip, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Capitol_Building_Full_View.jpg",
+   "title": "Capitol Building Full View.jpg",
+   "q": "US Capitol building"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: Daniel Case, CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Smoggy_cityscape_in_Beijing%27s_Dongcheng_District.jpg",
+   "title": "Smoggy cityscape in Beijing's Dongcheng District.jpg",
+   "q": "Beijing cityscape"
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: J. F. Jarvis, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:NYPL_b11707701_Senate_Chamber_at_the_Capitol.jpg",
+   "title": "NYPL b11707701 Senate Chamber at the Capitol.jpg",
+   "q": "US Senate chamber"
+  },
+  {
+   "file": "img-3.jpg",
+   "credit": "File photo: Shealeah Craighead, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Donald_Trump_official_portrait_(cropped).jpg",
+   "title": "Donald Trump official portrait (cropped).jpg",
+   "q": "Donald Trump"
+  },
+  {
+   "file": "img-4.jpg",
+   "credit": "File photo: Presidencia de la República del Ecuador, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Xi_Jinping_in_2025.jpg",
+   "title": "Xi Jinping in 2025.jpg",
+   "q": "Xi Jinping"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: NBC News, 2025, CC BY 3.0",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Trump_announces_Stargate,_a_$500B_AI_infrastructure_investment_backed_by_Oracle,_OpenAI_and_Softbank.webm",
+   "title": "Trump announces Stargate, a $500B AI infrastructure investment backed by Oracle, OpenAI and Softbank.webm",
+   "q": "Donald Trump",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: NBC News, 2025, CC BY 3.0",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Trump_announces_Stargate,_a_$500B_AI_infrastructure_investment_backed_by_Oracle,_OpenAI_and_Softbank.webm",
+   "title": "Trump announces Stargate, a $500B AI infrastructure investment backed by Oracle, OpenAI and Softbank.webm",
+   "q": "Donald Trump",
+   "seg": 1
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "FILE FOOTAGE: NBC News, 2025, CC BY 3.0",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Trump_announces_Stargate,_a_$500B_AI_infrastructure_investment_backed_by_Oracle,_OpenAI_and_Softbank.webm",
+   "title": "Trump announces Stargate, a $500B AI infrastructure investment backed by Oracle, OpenAI and Softbank.webm",
+   "q": "Donald Trump",
+   "seg": 2
+  },
+  {
+   "file": "clip-3.mp4",
+   "credit": "FILE FOOTAGE: Donald J. Trump, 2017, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Donald_J._Trump_-_Thank_you_Louisville,_Kentucky._Together,_we_will_MAKE_AMERICA_SAFE_AND_GREAT_AGAIN!.webm",
+   "title": "Donald J. Trump - Thank you Louisville, Kentucky. Together, we will MAKE AMERICA SAFE AND GREAT AGAIN!.webm",
+   "q": "Donald Trump",
+   "seg": 0
+  },
+  {
+   "file": "clip-4.mp4",
+   "credit": "FILE FOOTAGE: Donald J. Trump, 2017, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Donald_J._Trump_-_Thank_you_Louisville,_Kentucky._Together,_we_will_MAKE_AMERICA_SAFE_AND_GREAT_AGAIN!.webm",
+   "title": "Donald J. Trump - Thank you Louisville, Kentucky. Together, we will MAKE AMERICA SAFE AND GREAT AGAIN!.webm",
+   "q": "Donald Trump",
+   "seg": 1
+  },
+  {
+   "file": "clip-5.mp4",
+   "credit": "FILE FOOTAGE: Donald J. Trump, 2017, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Donald_J._Trump_-_Thank_you_Louisville,_Kentucky._Together,_we_will_MAKE_AMERICA_SAFE_AND_GREAT_AGAIN!.webm",
+   "title": "Donald J. Trump - Thank you Louisville, Kentucky. Together, we will MAKE AMERICA SAFE AND GREAT AGAIN!.webm",
+   "q": "Donald Trump",
+   "seg": 2
+  },
+  {
+   "file": "clip-6.mp4",
+   "credit": "FILE FOOTAGE: 中国新闻网, 2020, CC BY 3.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:2020%E5%B9%B412%E6%9C%8830%E6%97%A5_%E4%B9%A0%E8%BF%91%E5%B9%B3%E2%80%A2%E5%AF%BB%E5%91%B3%E5%B9%B8%E7%A6%8F_Xi_Jinping_Pursuing_the_Taste_of_Happiness.webm",
+   "title": "2020年12月30日 习近平•寻味幸福 Xi Jinping Pursuing the Taste of Happiness.webm",
+   "q": "Xi Jinping",
+   "seg": 0
+  },
+  {
+   "file": "clip-7.mp4",
+   "credit": "FILE FOOTAGE: 中国新闻网, 2020, CC BY 3.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:2020%E5%B9%B412%E6%9C%8830%E6%97%A5_%E4%B9%A0%E8%BF%91%E5%B9%B3%E2%80%A2%E5%AF%BB%E5%91%B3%E5%B9%B8%E7%A6%8F_Xi_Jinping_Pursuing_the_Taste_of_Happiness.webm",
+   "title": "2020年12月30日 习近平•寻味幸福 Xi Jinping Pursuing the Taste of Happiness.webm",
+   "q": "Xi Jinping",
+   "seg": 1
+  },
+  {
+   "file": "clip-8.mp4",
+   "credit": "FILE FOOTAGE: 中国新闻网, 2020, CC BY 3.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:2020%E5%B9%B412%E6%9C%8830%E6%97%A5_%E4%B9%A0%E8%BF%91%E5%B9%B3%E2%80%A2%E5%AF%BB%E5%91%B3%E5%B9%B8%E7%A6%8F_Xi_Jinping_Pursuing_the_Taste_of_Happiness.webm",
+   "title": "2020年12月30日 习近平•寻味幸福 Xi Jinping Pursuing the Taste of Happiness.webm",
+   "q": "Xi Jinping",
+   "seg": 2
+  }
+ ],
+ "ms_voice": "en-US-Serena:DragonHDLatestNeural",
+ "ms_fallback": "en-US-SerenaMultilingualNeural",
+ "ms_rate": "+0%",
+ "ms_pitch": "+0Hz",
+ "ms_volume": "+0%",
+ "ms_punch": "soft"
+}
