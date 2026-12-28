@@ -1,0 +1,214 @@
+{
+ "id": "1408-short",
+ "flavor": "mystery",
+ "format": "short",
+ "style": "collage",
+ "tone": "light",
+ "comp": "studio",
+ "voice": "ms:en-US-SerenaMultilingualNeural",
+ "date": "Dec 28, 2026",
+ "region": "United States",
+ "title": "Trump Shares Bizarre AI Video Recreating Odell Beckham Jr Catch #shorts",
+ "story": "President Trump shares bizarre AI video of himself making Odell Beckham Jr.’s iconic catch",
+ "sources": [
+  "Yahoo Sports: https://sports.yahoo.com/nfl/articles/president-trump-shares-bizarre-ai-114017719.html",
+  "Yahoo: https://www.yahoo.com/news/politics/articles/donald-trump-recreates-nfl-legend-065645788.html",
+  "Yahoo Lifestyle Canada: https://ca.style.yahoo.com/donald-trump-shares-bizarre-ai-191430371.html",
+  "The Independent: https://www.independent.co.uk/news/world/americas/us-politics/trump-ai-nfl-video-cuba-b3108845.html"
+ ],
+ "image_queries": [
+  "Donald Trump",
+  "Odell Beckham Jr"
+ ],
+ "footage_queries": [
+  "Donald Trump speaking",
+  "Odell Beckham Jr catch",
+  "Truth Social app",
+  "MetLife Stadium",
+  "New York Giants",
+  "Dallas Cowboys",
+  "Guantanamo Bay",
+  "Havana Cuba",
+  "White House",
+  "US Capitol"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "President Donald Trump shared a 15-second, AI-generated video of himself recreating Odell Beckham Jr's famous catch.",
+   "src": "Yahoo Sports",
+   "vis": {
+    "type": "headline",
+    "kicker": "TRUMP SHARES AI",
+    "big": "Trump Recrates | OBJ Catch",
+    "sub": "Truth Social post",
+    "subAt": "Truth",
+    "photo": "img-0.jpg",
+    "see": "Donald Trump",
+    "credit": "File photo: Shealeah Craighead, CC BY 3.0 us"
+   },
+   "say": "President Donald Trump shared a 15-second, AI-generated video of himself recreating Oh-dell Beckham Jr's famous catch."
+  },
+  {
+   "id": "01-number",
+   "text": "The 15-second clip on Truth Social shows a younger Trump leaping backward near the goal line.",
+   "src": "Yahoo Lifestyle Canada",
+   "vis": {
+    "type": "number",
+    "title": "Video Length",
+    "items": [
+     {
+      "value": "15",
+      "label": "seconds long"
+     }
+    ]
+   }
+  },
+  {
+   "id": "02-photo",
+   "text": "The video recreates the 2014 game at MetLife Stadium when Beckham played for the New York Giants.",
+   "src": "The Independent",
+   "vis": {
+    "type": "photo",
+    "photo": "img-3.jpg",
+    "see": "MetLife Stadium",
+    "caption": "MetLife Stadium in 2014",
+    "at": "2014",
+    "credit": "File photo: Office of Representative Mike Johnson, Public domain"
+   }
+  },
+  {
+   "id": "03-photo",
+   "text": "Trump posted the video on Saturday night at 9:12 p.m. without any caption.",
+   "src": "Yahoo",
+   "vis": {
+    "type": "photo",
+    "photo": "img-1.jpg",
+    "see": "Truth Social",
+    "caption": "Posted without a caption",
+    "at": "Saturday",
+    "credit": "File photo: Donald Trump, Public domain"
+   }
+  },
+  {
+   "id": "04-versus",
+   "text": "Commentators on social media criticized the timing while energy tensions with Cuba continued.",
+   "src": "Yahoo Lifestyle Canada",
+   "vis": {
+    "type": "versus",
+    "left": {
+     "label": "Supporters",
+     "value": "NFL contract",
+     "at": "commentators"
+    },
+    "right": {
+     "label": "Critics",
+     "value": "AI slop",
+     "at": "timing"
+    }
+   }
+  },
+  {
+   "text": "According to Yahoo Sports, the Dominican Republic seized seventy thousand gallons of diesel bound for Cuba with United States help.",
+   "src": "Yahoo Sports",
+   "vis": {
+    "type": "photo",
+    "photo": "img-2.jpg",
+    "caption": "Fuel Seized",
+    "see": "MV GRACE",
+    "credit": "File photo: Philippine Coast Guard (PCG), Public domain"
+   },
+   "id": "05-photo",
+   "say": "According to Yuh-hoo Sports, the Dominican Republic seized seventy thousand gallons of diesel bound for Cuba with United States help."
+  },
+  {
+   "id": "06-outro",
+   "text": "How should leaders balance social media posts during foreign policy crises? Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How should leaders balance social posts during crises?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Shealeah Craighead, CC BY 3.0 us",
+   "page": "https://commons.wikimedia.org/wiki/File:Donald_Trump_Pope_Francis_Melania_Trump_in_2017.jpg",
+   "title": "Donald Trump Pope Francis Melania Trump in 2017.jpg",
+   "q": "Donald Trump"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: Donald Trump, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Trump_Truth_Social_Wordcloud.png",
+   "title": "Trump Truth Social Wordcloud.png",
+   "q": "Truth Social"
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: Philippine Coast Guard (PCG), Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:MV_Amazing_Grace.jpg",
+   "title": "MV Amazing Grace.jpg",
+   "q": "MV GRACE"
+  },
+  {
+   "file": "img-3.jpg",
+   "credit": "File photo: Office of Representative Mike Johnson, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Donald_Trump_and_Mike_Johnson_02.jpg",
+   "title": "Donald Trump and Mike Johnson 02.jpg",
+   "q": "Donald Trump"
+  },
+  {
+   "file": "img-4.jpg",
+   "credit": "File photo: Erik Drost, CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Odell_Beckham_Jr._(51402744025)_(cropped).jpg",
+   "title": "Odell Beckham Jr. (51402744025) (cropped).jpg",
+   "q": "Odell Beckham Jr"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: FBI, 2021, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Capitol-violence-94-afo-010621.ogv",
+   "title": "Capitol-violence-94-afo-010621.ogv",
+   "q": "US Capitol",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: FBI, 2021, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Capitol-violence-94-afo-010621.ogv",
+   "title": "Capitol-violence-94-afo-010621.ogv",
+   "q": "US Capitol",
+   "seg": 1
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "FILE FOOTAGE: FBI, 2021, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Capitol-violence-94-afo-010621.ogv",
+   "title": "Capitol-violence-94-afo-010621.ogv",
+   "q": "US Capitol",
+   "seg": 2
+  }
+ ],
+ "ipa": {
+  "Oh-dell": "oʊˈdɛl",
+  "Yuh-hoo": "jəˈhuː"
+ },
+ "ms_voice": "en-US-Serena:DragonHDLatestNeural",
+ "ms_fallback": "en-US-SerenaMultilingualNeural",
+ "ms_rate": "+0%",
+ "ms_pitch": "+0Hz",
+ "ms_volume": "+0%",
+ "ms_punch": "soft"
+}
