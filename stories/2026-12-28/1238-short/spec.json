@@ -1,0 +1,174 @@
+{
+ "id": "1238-short",
+ "flavor": "mystery",
+ "format": "short",
+ "style": "editorial",
+ "tone": "conflict",
+ "comp": "studio",
+ "voice": "ms:en-US-SerenaMultilingualNeural",
+ "date": "Dec 28, 2026",
+ "region": "Havana, Cuba",
+ "title": "US Military Strikes Port Of Havana In Cuba As Officials Slam Attack #shorts",
+ "story": "European politicians slam Trump's attack on Cuba as 'state terrorism'",
+ "sources": [
+  "DW: https://www.dw.com/en/trump-says-us-military-launched-strike-on-cuba/a-80303103?maca=en-rss-en-all-1573-rdf",
+  "The Independent: https://www.independent.co.uk/news/world/europe/donald-trump-cuba-russia-putin-b3109081.html",
+  "Euronews: https://www.euronews.com/2026/12/28/international-condemnation-of-trumps-attack-on-cuba-grows-as-eu-stays-silent"
+ ],
+ "image_queries": [
+  "Port of Havana",
+  "Miguel Diaz-Canel"
+ ],
+ "footage_queries": [
+  "Port of Havana Cuba",
+  "Havana harbor",
+  "Havana naval shipyard",
+  "Havana waterfront",
+  "US military drone",
+  "White House Washington",
+  "Havana streets",
+  "Havana city",
+  "Cuba flag",
+  "Havana port facility"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "The United States military carried out a precision strike on a military facility in the port of Havana.",
+   "src": "DW",
+   "vis": {
+    "type": "headline",
+    "kicker": "HAVANA STRIKE",
+    "big": "US Military Strikes | Port of Havana",
+    "sub": "Confirmed by Cuban state media",
+    "subAt": "state",
+    "photo": "clip-0.mp4",
+    "see": "Port of Havana",
+    "credit": "Footage: TeleSUR English, 2026, Public domain"
+   }
+  },
+  {
+   "id": "01-quote",
+   "text": "US President Donald Trump said: \"Our strike on Cuba was completely successful, and all offensive weapons, of which there were many, have been eliminated and destroyed\" and warned of severe consequences for any offensive moves.",
+   "src": "DW",
+   "vis": {
+    "type": "quote",
+    "quote": "Our strike on Cuba was completely successful, and all offensive weapons, of which there were many, have been eliminated and destroyed",
+    "who": "Donald Trump, US President",
+    "at": "successful",
+    "bg": "clip-0.mp4",
+    "credit": "Footage: TeleSUR English, 2026, Public domain"
+   }
+  },
+  {
+   "id": "02-number",
+   "text": "Cuba's president confirmed infrastructure was damaged and one person was injured, calling the attack an unjustified act.",
+   "src": "Euronews",
+   "vis": {
+    "type": "number",
+    "title": "Casualties and Damage",
+    "items": [
+     {
+      "value": "1",
+      "label": "person injured",
+      "at": "one"
+     }
+    ],
+    "bg": "clip-2.mp4",
+    "credit": "Footage: TeleSUR English, 2026, Public domain"
+   }
+  },
+  {
+   "id": "03-photo",
+   "text": "Kremlin aide Yuri Ushakov called the military action an unprovoked act of aggression.",
+   "src": "The Independent",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-1.mp4",
+    "caption": "Kremlin condemns the attack",
+    "at": "aggression",
+    "see": "Yuri Ushakov",
+    "credit": "Footage: TeleSUR English, 2026, Public domain"
+   }
+  },
+  {
+   "id": "04-headline",
+   "text": "European Parliament Vice President Pina Picierno called the US operation unacceptable.",
+   "src": "Euronews",
+   "vis": {
+    "type": "headline",
+    "kicker": "EUROPEAN REACTION",
+    "big": "Attack Called | Unacceptable",
+    "sub": "Condemned by officials",
+    "subAt": "unacceptable",
+    "photo": "clip-2.mp4",
+    "see": "European Parliament building Strasbourg",
+    "credit": "Footage: TeleSUR English, 2026, Public domain"
+   }
+  },
+  {
+   "id": "05-outro",
+   "text": "How should the international community respond to this military escalation? Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How should international leaders respond?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: jeffowenphotos, CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Hemicycle_of_Louise_Weiss_building_of_the_European_Parliament,_Strasbourg.jpg",
+   "title": "Hemicycle of Louise Weiss building of the European Parliament, Strasbourg.jpg",
+   "q": "European Parliament building Strasbourg"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: Presidential Executive Office of Russia, CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Vladimir_Putin_and_Miguel_Diaz-Canel_Bermudez_(2022-11-22).jpg",
+   "title": "Vladimir Putin and Miguel Diaz-Canel Bermudez (2022-11-22).jpg",
+   "q": "Miguel Diaz-Canel"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "Footage: TeleSUR English, 2026, Public domain",
+   "old": false,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Havana_Port_remains_calm_following_U.S._attacks.webm",
+   "title": "Havana Port remains calm following U.S. attacks.webm",
+   "q": "Port of Havana",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "Footage: TeleSUR English, 2026, Public domain",
+   "old": false,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Havana_Port_remains_calm_following_U.S._attacks.webm",
+   "title": "Havana Port remains calm following U.S. attacks.webm",
+   "q": "Port of Havana",
+   "seg": 1
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "Footage: TeleSUR English, 2026, Public domain",
+   "old": false,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Havana_Port_remains_calm_following_U.S._attacks.webm",
+   "title": "Havana Port remains calm following U.S. attacks.webm",
+   "q": "Port of Havana",
+   "seg": 2
+  }
+ ],
+ "ms_voice": "en-US-Serena:DragonHDLatestNeural",
+ "ms_fallback": "en-US-SerenaMultilingualNeural",
+ "ms_rate": "+0%",
+ "ms_pitch": "+0Hz",
+ "ms_volume": "+0%",
+ "ms_punch": "soft"
+}
