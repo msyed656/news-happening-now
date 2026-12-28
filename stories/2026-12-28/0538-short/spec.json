@@ -1,0 +1,233 @@
+{
+ "id": "0538-short",
+ "flavor": "care",
+ "format": "short",
+ "style": "editorial",
+ "tone": "conflict",
+ "comp": "studio",
+ "voice": "ms:en-US-BrianNeural",
+ "date": "Dec 28, 2026",
+ "region": "Washington",
+ "title": "Trump Lets AI Chip Bill Become Law Without Signature #shorts",
+ "story": "Trump will not sign China AI chip bill but will let it become law",
+ "sources": [
+  "Yahoo Finance: https://finance.yahoo.com/markets/article/trump-wont-sign-chip-export-control-bill-saying-it-does-serious-damage-to-us-china-relations-221512574.html",
+  "Daily Jang: https://jang.com.pk/en/78358-trump-refuses-to-sign-ai-chip-bill-yet-china-ban-still-advances-news",
+  "BBC: https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
+  "France 24: https://www.france24.com/en/technology/20261227-trump-bill-ai-chip-export-restrictions",
+  "PBS News: https://www.pbs.org/newshour/politics/trump-says-he-wont-sign-ai-chips-export-control-bill-but-it-can-become-law-without-him"
+ ],
+ "image_queries": [
+  "White House Washington DC",
+  "US Capitol building Washington DC"
+ ],
+ "footage_queries": [
+  "US Capitol building",
+  "White House exterior",
+  "Donald Trump speaking",
+  "US House of Representatives chamber",
+  "US Senate chamber",
+  "Xi Jinping speaking",
+  "China Ministry of Commerce",
+  "computer microchips manufacturing",
+  "AI semiconductor chips",
+  "Washington DC streets"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "President Donald Trump announced he will not sign the Export Controls Modernization Act of 2026, but will allow it to become law without his signature.",
+   "src": "Yahoo Finance, Daily Jang, BBC, France 24, PBS News",
+   "vis": {
+    "type": "headline",
+    "kicker": "AI CHIP BILL",
+    "big": "Trump Will Not Sign | But Lets Law Pass",
+    "sub": "Announcement made in Washington",
+    "subAt": "Washington",
+    "photo": "img-2.jpg",
+    "see": "White House Washington DC",
+    "credit": "File photo: G. Edward Johnson, CC BY 4.0"
+   }
+  },
+  {
+   "id": "01-number",
+   "text": "The House of Representatives passed the bill in a 331 to 0 vote, and the Senate passed it by unanimous consent.",
+   "src": "BBC",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-0.mp4",
+    "caption": "Congressional Vote",
+    "credit": "FILE FOOTAGE: The Trump White House, 2025, Public domain"
+   }
+  },
+  {
+   "id": "02-quote",
+   "text": "Trump said the bill is not necessary and does serious damage to our relationship with China.",
+   "src": "PBS News",
+   "vis": {
+    "type": "quote",
+    "quote": "I am not going to sign the Export Controls Modernization Act of 2026 because it is not necessary.",
+    "who": "Donald Trump, U.S. President",
+    "at": "necessary",
+    "bg": "clip-0.mp4",
+    "credit": "FILE FOOTAGE: The Trump White House, 2025, Public domain"
+   }
+  },
+  {
+   "id": "03-photo",
+   "text": "China's Ministry of Commerce warned that Beijing will resolutely take countermeasures to safeguard its security.",
+   "src": "Yahoo Finance",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-1.mp4",
+    "see": "China Ministry of Commerce",
+    "caption": "Beijing warns of countermeasures",
+    "at": "countermeasures",
+    "credit": "FILE FOOTAGE: The Trump White House, 2025, Public domain"
+   }
+  },
+  {
+   "id": "04-headline",
+   "text": "The measure is set to become law without Trump's signature around January 1 or January 2, 2027.",
+   "src": "France 24",
+   "vis": {
+    "type": "headline",
+    "kicker": "EFFECTIVE DATE",
+    "big": "Becoming Law | Without Signature",
+    "sub": "Set for early January",
+    "subAt": "January",
+    "photo": "img-1.jpg",
+    "see": "US Capitol building Washington DC",
+    "credit": "File photo: Andrew Van Huss, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "05-outro",
+   "vis": {
+    "type": "outro",
+    "q": "How will China's countermeasures affect global chip supplies?",
+    "cta": "Follow for news every hour"
+   },
+   "text": "How will China's countermeasures affect global chip supplies? Tell us in the comments. Follow for news every hour.",
+   "src": ""
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: N509FZ, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Ministry_of_Commerce_of_China_(20210527180200).jpg",
+   "title": "Ministry of Commerce of China (20210527180200).jpg",
+   "q": "China Ministry of Commerce"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: Andrew Van Huss, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:The_U.S._Capitol_Building,_Washington,_D.C.jpg",
+   "title": "The U.S. Capitol Building, Washington, D.C.jpg",
+   "q": "US Capitol building Washington DC"
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: G. Edward Johnson, CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:2026-07-10_construction_at_the_White_House_Washington_DC_11-41-59_1.jpg",
+   "title": "2026-07-10 construction at the White House Washington DC 11-41-59 1.jpg",
+   "q": "White House Washington DC"
+  },
+  {
+   "file": "img-3.jpg",
+   "credit": "File photo: Clynnwersch, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:United_States_Capitol_Building_Washington_D.C.jpg",
+   "title": "United States Capitol Building Washington D.C.jpg",
+   "q": "US Capitol building Washington DC"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: The Trump White House, 2025, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:2025_White_House_Easter_Egg_Roll.webm",
+   "title": "2025 White House Easter Egg Roll.webm",
+   "q": "White House Washington DC",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: The Trump White House, 2025, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:2025_White_House_Easter_Egg_Roll.webm",
+   "title": "2025 White House Easter Egg Roll.webm",
+   "q": "White House Washington DC",
+   "seg": 1
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "FILE FOOTAGE: C-SPAN, 2025, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:U.S._House_of_Representatives_Observes_Moment_of_Silence_for_Charlie_Kirk.webm",
+   "title": "U.S. House of Representatives Observes Moment of Silence for Charlie Kirk.webm",
+   "q": "US House of Representatives chamber",
+   "seg": 0
+  },
+  {
+   "file": "clip-3.mp4",
+   "credit": "FILE FOOTAGE: C-SPAN, 2025, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:U.S._House_of_Representatives_Observes_Moment_of_Silence_for_Charlie_Kirk.webm",
+   "title": "U.S. House of Representatives Observes Moment of Silence for Charlie Kirk.webm",
+   "q": "US House of Representatives chamber",
+   "seg": 1
+  },
+  {
+   "file": "clip-4.mp4",
+   "credit": "FILE FOOTAGE: C-SPAN, 2025, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:U.S._House_of_Representatives_Observes_Moment_of_Silence_for_Charlie_Kirk.webm",
+   "title": "U.S. House of Representatives Observes Moment of Silence for Charlie Kirk.webm",
+   "q": "US House of Representatives chamber",
+   "seg": 2
+  },
+  {
+   "file": "clip-5.mp4",
+   "credit": "FILE FOOTAGE: The White House, Take, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Inside_the_White_House-_Solar_Panels.webm",
+   "title": "Inside the White House- Solar Panels.webm",
+   "q": "White House Washington DC",
+   "seg": 0
+  },
+  {
+   "file": "clip-6.mp4",
+   "credit": "FILE FOOTAGE: The White House, Take, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Inside_the_White_House-_Solar_Panels.webm",
+   "title": "Inside the White House- Solar Panels.webm",
+   "q": "White House Washington DC",
+   "seg": 1
+  },
+  {
+   "file": "clip-7.mp4",
+   "credit": "FILE FOOTAGE: The White House, Take, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Inside_the_White_House-_Solar_Panels.webm",
+   "title": "Inside the White House- Solar Panels.webm",
+   "q": "White House Washington DC",
+   "seg": 2
+  }
+ ],
+ "ms_voice": "en-US-Brian:DragonHDLatestNeural",
+ "ms_fallback": "en-US-BrianNeural",
+ "ms_rate": "+0%",
+ "ms_pitch": "+0Hz",
+ "ms_volume": "+0%",
+ "ms_punch": "soft"
+}
