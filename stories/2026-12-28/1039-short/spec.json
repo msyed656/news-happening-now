@@ -1,0 +1,151 @@
+{
+ "id": "1039-short",
+ "flavor": "news",
+ "format": "short",
+ "style": "journalism",
+ "tone": "tragedy",
+ "comp": "studio",
+ "voice": "ms:en-US-BrianNeural",
+ "date": "Dec 28, 2026",
+ "region": "California",
+ "title": "Six Injured In Shooting At California Sikh Temple #shorts",
+ "story": "Six people injured in targeted shooting at California Sikh temple, authorities say",
+ "sources": [
+  "Yahoo: https://www.yahoo.com/news/us/articles/six-injured-shooting-california-sikh-032328626.html",
+  "The Guardian: https://www.theguardian.com/us-news/2026/dec/28/sikh-temple-shooting-northern-california",
+  "FOX 10 Phoenix: https://www.fox10phoenix.com/news/6-victims-taken-hospital-after-shooting-sikh-temple-california",
+  "The New Indian Express: https://www.newindianexpress.com/world/2026/Dec/28/six-injured-in-shooting-at-sikh-gurdwara-in-california-one-suspect-arrested",
+  "KOLN: https://www.1011now.com/2026/12/28/suspect-custody-after-shooting-sikh-temple-leaves-6-hospitalized-authorities-say/"
+ ],
+ "image_queries": [
+  "Gurdwara Sri Guru Hargobind Sahib Ji",
+  "San Joaquin County Sheriff"
+ ],
+ "footage_queries": [
+  "California police tape",
+  "police cruiser lights",
+  "San Joaquin County",
+  "law enforcement officers",
+  "hospital emergency entrance",
+  "police investigation scene",
+  "California patrol cars",
+  "crime scene tape",
+  "sheriff department vehicle",
+  "temple exterior"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "Six people were shot at a California Sikh temple on Sunday.",
+   "src": "Yahoo, The Guardian",
+   "vis": {
+    "type": "headline",
+    "kicker": "TEMPLE ATTACK",
+    "big": "SIX SHOT IN | CALIFORNIA",
+    "sub": "Sikh temple targeted",
+    "subAt": "temple",
+    "photo": "img-0.jpg",
+    "see": "Gurdwara Sri Guru Hargobind Sahib Ji",
+    "credit": "File photo: TaurusEmerald, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "01-photo",
+   "text": "The shooting happened shortly after 5 p.m. at a Gurdwara in French Camp.",
+   "src": "The New Indian Express, KOLN",
+   "vis": {
+    "type": "photo",
+    "photo": "img-0.jpg",
+    "caption": "Gurdwara in French Camp",
+    "at": "Gurdwara",
+    "see": "French Camp California",
+    "credit": "File photo: TaurusEmerald, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "02-number",
+   "text": "A large number of people or hundreds of people were inside the building at the time.",
+   "src": "The Guardian, FOX 10 Phoenix",
+   "vis": {
+    "type": "number",
+    "title": "Victims and Injured",
+    "items": [
+     {
+      "value": "6",
+      "label": "people injured"
+     }
+    ]
+   }
+  },
+  {
+   "id": "03-quote",
+   "text": "San Joaquin County Sheriff spokesperson Heather Brent says this does deem as a mass shooting.",
+   "src": "Yahoo",
+   "vis": {
+    "type": "quote",
+    "quote": "With six victims shot, this does deem as a mass shooting",
+    "who": "Heather Brent, Sheriff spokesperson",
+    "at": "says"
+   },
+   "say": "San wah-KEEN County Sheriff spokesperson Heather Brent says this does deem as a mass shooting."
+  },
+  {
+   "id": "04-photo",
+   "text": "Authorities say one person has been detained while investigators check their involvement.",
+   "src": "The New Indian Express",
+   "vis": {
+    "type": "photo",
+    "photo": "img-0.jpg",
+    "caption": "One person detained",
+    "at": "detained",
+    "see": "San Joaquin County Sheriff",
+    "credit": "File photo: TaurusEmerald, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "05-headline",
+   "text": "Officers believe it was an isolated incident with no current threat to the public.",
+   "src": "The New Indian Express, Yahoo",
+   "vis": {
+    "type": "headline",
+    "kicker": "INVESTIGATION",
+    "big": "NO CURRENT | PUBLIC THREAT",
+    "sub": "Isolated incident",
+    "subAt": "isolated",
+    "photo": "img-0.jpg",
+    "see": "California police car",
+    "credit": "File photo: TaurusEmerald, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "06-outro",
+   "text": "How do we better protect houses of worship? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How do we protect houses of worship?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: TaurusEmerald, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:San_Joaquin_County_Sheriff_Historian_Ford_Explorer.jpg",
+   "title": "San Joaquin County Sheriff Historian Ford Explorer.jpg",
+   "q": "San Joaquin County Sheriff"
+  }
+ ],
+ "clips": [],
+ "ipa": {
+  "Gurdwara": "ɡʊdˈwɑːɹə",
+  "wah-KEEN": "wɑːˈkiːn"
+ },
+ "ms_voice": "en-US-Brian:DragonHDLatestNeural",
+ "ms_fallback": "en-US-BrianNeural",
+ "ms_rate": "+0%",
+ "ms_pitch": "+0Hz",
+ "ms_volume": "+0%",
+ "ms_punch": "soft"
+}
