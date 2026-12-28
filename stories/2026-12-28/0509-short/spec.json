@@ -1,0 +1,166 @@
+{
+ "id": "0509-short",
+ "flavor": "mystery",
+ "format": "short",
+ "style": "journalism",
+ "tone": "tragedy",
+ "comp": "studio",
+ "voice": "ms:en-US-SerenaMultilingualNeural",
+ "date": "Dec 28, 2026",
+ "region": "Cameroon",
+ "title": "21 Dead In Cameroon Stadium Crush At Tiakola Concert #shorts",
+ "story": "Organisers detained after 21 die at Tiakola concert crush in Cameroon",
+ "sources": [
+  "BBC: https://www.bbc.co.uk/news/articles/c3n0019vj08do?at_medium=RSS&at_campaign=rss",
+  "Yahoo: https://www.yahoo.com/news/world/articles/21-die-crush-tiakola-concert-184055545.html",
+  "The Rio Times: https://www.riotimesonline.com/tiakola-concert-crush-yaounde-cameroon/",
+  "DW: https://www.dw.com/en/cameroon-many-killed-in-tiakola-concert-crush/a-80301642?maca=en-rss-en-all-1573-rdf",
+  "The Guardian: https://www.theguardian.com/world/2026/dec/27/stadium-crush-tiakola-french-rapper-cameroon"
+ ],
+ "image_queries": [
+  "Yaoundé",
+  "Cameroon flag"
+ ],
+ "footage_queries": [
+  "Cameroon stadium",
+  "Yaoundé street",
+  "Yaoundé Central Hospital",
+  "Cameroon police",
+  "concert stage",
+  "stadium gate",
+  "Cameroon flag",
+  "Yaoundé city",
+  "Cameroon government",
+  "military stadium"
+ ],
+ "scenes": [
+  {
+   "id": "00-number",
+   "text": "Twenty-one people died in a crowd crush at a stadium entrance in Cameroon.",
+   "src": "BBC",
+   "vis": {
+    "type": "number",
+    "title": "Dead",
+    "items": [
+     {
+      "value": "21",
+      "label": "people died",
+      "at": "Twenty-one"
+     }
+    ]
+   },
+   "say": "Twenty-one people died in a crowd crush at a stadium entrance in Cam-uh-ROON."
+  },
+  {
+   "id": "01-headline",
+   "text": "The tragedy happened on Saturday evening as fans arrived for a concert by rapper Tiakola.",
+   "src": "BBC",
+   "vis": {
+    "type": "headline",
+    "kicker": "CONCERT CRUSH",
+    "big": "Rapper Tiakola | Tour Stops",
+    "sub": "Saturday evening in Yaoundé",
+    "subAt": "Saturday",
+    "photo": "img-1.jpg",
+    "see": "Tiakola",
+    "credit": "File photo: Frederic PAPY, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "02-number",
+   "text": "The BBC says the 5,000 capacity venue was significantly exceeded by massive crowds.",
+   "src": "BBC",
+   "vis": {
+    "type": "number",
+    "title": "Capacity",
+    "items": [
+     {
+      "value": "5,000",
+      "label": "stadium limit",
+      "at": "5,000"
+     }
+    ]
+   }
+  },
+  {
+   "id": "03-number",
+   "text": "Thirty-one people were injured (all in stable/non-critical condition).",
+   "src": "BBC",
+   "vis": {
+    "type": "number",
+    "title": "Injured",
+    "items": [
+     {
+      "value": "31",
+      "label": "people hurt",
+      "at": "Thirty-one"
+     }
+    ]
+   }
+  },
+  {
+   "id": "04-quote",
+   "text": "Communications minister Rene Emmanuel Sadi says organisers have been detained for an investigation.",
+   "src": "BBC",
+   "vis": {
+    "type": "quote",
+    "quote": "organisers had been apprehended for the purposes of an investigation",
+    "who": "Rene Emmanuel Sadi, Minister",
+    "at": "detained"
+   }
+  },
+  {
+   "id": "05-headline",
+   "text": "Tiakola and his team cancelled the rest of their African tour out of respect.",
+   "src": "The Guardian",
+   "vis": {
+    "type": "headline",
+    "kicker": "TOUR CANCELLED",
+    "big": "Deeply Shaken | Rest Of Tour",
+    "sub": "Out of respect for victims",
+    "subAt": "respect",
+    "photo": "img-0.jpg",
+    "see": "Tiakola",
+    "credit": "File photo: J24N, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "06-outro",
+   "text": "How do we stop simple mistakes like this costing lives? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How do we stop simple mistakes like this costing lives?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: J24N, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:TiakolaConcert.jpg",
+   "title": "TiakolaConcert.jpg",
+   "q": "Tiakola"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: Frederic PAPY, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Centre_ville_Yaound%C3%A9_Cameroun.jpg",
+   "title": "Centre ville Yaoundé Cameroun.jpg",
+   "q": "Yaoundé"
+  }
+ ],
+ "clips": [],
+ "ipa": {
+  "Cam-uh-ROON": "ˌkæməˈɹuːn",
+  "Rene": "ɹəˈneɪ",
+  "Emmanuel": "ɪˈmænjuəl"
+ },
+ "ms_voice": "en-US-Serena:DragonHDLatestNeural",
+ "ms_fallback": "en-US-SerenaMultilingualNeural",
+ "ms_rate": "+0%",
+ "ms_pitch": "+0Hz",
+ "ms_volume": "+0%",
+ "ms_punch": "soft"
+}
