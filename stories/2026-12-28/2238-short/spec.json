@@ -1,0 +1,197 @@
+{
+ "id": "2238-short",
+ "flavor": "news",
+ "format": "short",
+ "style": "editorial",
+ "tone": "tragedy",
+ "comp": "studio",
+ "voice": "ms:en-US-BrianNeural",
+ "date": "Dec 28, 2026",
+ "region": "East Coast",
+ "title": "East Coast Bomb Cyclone Nor'easter Leaves 3 Dead And 600K Without Power #shorts",
+ "story": "Multiple dead as bomb cyclone nor’easter hammers East Coast",
+ "sources": [
+  "KWWL News 7: https://www.kwwl.com/news/social/multiple-dead-as-bomb-cyclone-nor-easter-hammers-east-coast/article_fac0fe03-9733-5e36-9626-ec4177d58177.html",
+  "The Weather Channel: https://weather.com/2026/12/23/sports-recreation/ski/east-coast-bomb-cyclone-winds-flooding-northeast",
+  "The Independent: https://www.independent.co.uk/news/world/americas/us-storm-noreaster-east-coast-weather-b3108904.html"
+ ],
+ "image_queries": [
+  "Nor'easter storm damage",
+  "East Coast snowstorm"
+ ],
+ "footage_queries": [
+  "East Coast snowstorm",
+  "Nor'easter flooding",
+  "downed power lines storm",
+  "snow covered road Virginia",
+  "New York snow storm",
+  "Boston Logan airport snow",
+  "Ocean City Maryland waves",
+  "West Virginia heavy snow",
+  "New Jersey coastal flooding",
+  "Adirondacks winter snow"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "Three people died after a massive bomb cyclone nor'easter hammered the East Coast.",
+   "src": "KWWL News 7",
+   "vis": {
+    "type": "headline",
+    "kicker": "STORM TRAGEDY",
+    "big": "Bomb Cyclone\nHits East Coast",
+    "sub": "Three deaths confirmed",
+    "subAt": "Three",
+    "photo": "img-0.jpg",
+    "see": "Nor'easter storm damage",
+    "credit": "File photo: Famartin, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "01-number",
+   "text": "KWWL News 7 reports over 600,000 customers lost power mostly in Virginia and West Virginia.",
+   "src": "KWWL News 7",
+   "vis": {
+    "type": "number",
+    "title": "Power Outages",
+    "items": [
+     {
+      "value": "600,000",
+      "label": "customers without power",
+      "at": "600,000"
+     }
+    ],
+    "bg": "clip-2.mp4",
+    "credit": "FILE FOOTAGE: SardonicMeow, 2016, CC BY 3.0"
+   }
+  },
+  {
+   "id": "02-photo",
+   "text": "The Weather Channel says wind gusts topped 70 miles per hour off Maryland and New Jersey.",
+   "src": "The Weather Channel",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-0.mp4",
+    "caption": "Winds over 70 mph",
+    "see": "Ocean City Maryland waves",
+    "at": "70",
+    "credit": "FILE FOOTAGE: SardonicMeow, 2016, CC BY 3.0"
+   }
+  },
+  {
+   "id": "03-number",
+   "text": "And FlightAware notes more than 5,000 US flights were delayed or canceled for Monday.",
+   "src": "KWWL News 7",
+   "vis": {
+    "type": "number",
+    "title": "Flight Disruptions",
+    "items": [
+     {
+      "value": "5,000",
+      "label": "flights delayed or canceled",
+      "at": "5,000"
+     }
+    ],
+    "bg": "clip-3.mp4",
+    "credit": "FILE FOOTAGE: 174th Attack Wing, 2014, Public domain (US government, DVIDS)"
+   }
+  },
+  {
+   "id": "04-quote",
+   "text": "Governor Kathy Hochul said back-to-back storms pose serious risks that require caution.",
+   "src": "The Independent",
+   "vis": {
+    "type": "quote",
+    "quote": "back-to-back storms pose their own risks",
+    "who": "Kathy Hochul, New York Gov.",
+    "at": "Hochul",
+    "bg": "clip-0.mp4",
+    "credit": "FILE FOOTAGE: SardonicMeow, 2016, CC BY 3.0"
+   },
+   "say": "Governor Kathy Hokul said back-to-back storms pose serious risks that require caution."
+  },
+  {
+   "id": "05-photo",
+   "text": "The Weather Channel notes northern New England and the mountains face more snow before ending Tuesday.",
+   "src": "The Weather Channel",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-1.mp4",
+    "caption": "Mountain snow continues",
+    "see": "West Virginia heavy snow",
+    "at": "snow",
+    "credit": "FILE FOOTAGE: SardonicMeow, 2016, CC BY 3.0"
+   }
+  },
+  {
+   "id": "06-outro",
+   "text": "How can communities better prepare for back-to-back extreme winter storms? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How can communities prepare for extreme storms?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Famartin, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:2018-03-21_12_44_52_View_west_along_Thompson_Road_(Virginia_State_Route_669)_at_Indale_Court_(Virginia_State_Route_7355)_during_a_heavy_wet_snowfall_in_the_Franklin_Farm_section_of_Oak_Hill,_Fairfax_County,_Virginia.jpg",
+   "title": "2018-03-21 12 44 52 View west along Thompson Road (Virginia State Route 669) at Indale Court (Virginia State Route 7355) during a heavy wet snowfall in the Franklin Farm section of Oak Hill, Fairfax County, Virginia.jpg",
+   "q": "West Virginia heavy snow"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: SardonicMeow, 2016, CC BY 3.0",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:East_Coast_Snowstorm_Time_Lapse_22_-_24_January_2016.webm",
+   "title": "East Coast Snowstorm Time Lapse 22 - 24 January 2016.webm",
+   "q": "East Coast snowstorm",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: SardonicMeow, 2016, CC BY 3.0",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:East_Coast_Snowstorm_Time_Lapse_22_-_24_January_2016.webm",
+   "title": "East Coast Snowstorm Time Lapse 22 - 24 January 2016.webm",
+   "q": "East Coast snowstorm",
+   "seg": 1
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "FILE FOOTAGE: SardonicMeow, 2016, CC BY 3.0",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:East_Coast_Snowstorm_Time_Lapse_22_-_24_January_2016.webm",
+   "title": "East Coast Snowstorm Time Lapse 22 - 24 January 2016.webm",
+   "q": "East Coast snowstorm",
+   "seg": 2
+  },
+  {
+   "file": "clip-3.mp4",
+   "credit": "FILE FOOTAGE: 174th Attack Wing, 2014, Public domain (US government, DVIDS)",
+   "old": true,
+   "rel": true,
+   "page": "https://www.dvidshub.net/video/375534/new-york-air-national-guard-provides-winter-storm-support",
+   "title": "New York Air National Guard Provides Winter Storm Support",
+   "q": "New York snow storm",
+   "seg": 0
+  }
+ ],
+ "ipa": {
+  "Hokul": "ˈhoʊkəl"
+ },
+ "ms_voice": "en-US-Brian:DragonHDLatestNeural",
+ "ms_fallback": "en-US-BrianNeural",
+ "ms_rate": "+0%",
+ "ms_pitch": "+0Hz",
+ "ms_volume": "+0%",
+ "ms_punch": "soft"
+}

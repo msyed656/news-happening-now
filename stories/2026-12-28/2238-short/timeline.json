@@ -1,0 +1,904 @@
+{
+ "fps": 30,
+ "total": 49.634,
+ "width": 1080,
+ "height": 1920,
+ "style": "editorial",
+ "tone": "tragedy",
+ "backdrop": "img-0.jpg",
+ "scenes": [
+  {
+   "id": "00-headline",
+   "start": 0,
+   "voStart": 0.55,
+   "dur": 6.225,
+   "text": "Three people died after a massive bomb cyclone nor'easter hammered the East Coast.",
+   "src": "KWWL News 7",
+   "file": "stories/2026-12-28/2238-short/vo/scene-0.wav",
+   "sentences": [
+    {
+     "text": "Three people died after a massive bomb cyclone nor'easter hammered the East Coast.",
+     "start": 0.55,
+     "end": 6.005
+    }
+   ],
+   "words": [
+    {
+     "w": "Three",
+     "k": "three",
+     "start": 0.55,
+     "end": 0.949
+    },
+    {
+     "w": "people",
+     "k": "people",
+     "start": 0.949,
+     "end": 1.415
+    },
+    {
+     "w": "died",
+     "k": "died",
+     "start": 1.415,
+     "end": 1.747
+    },
+    {
+     "w": "after",
+     "k": "after",
+     "start": 1.747,
+     "end": 2.147
+    },
+    {
+     "w": "a",
+     "k": "a",
+     "start": 2.147,
+     "end": 2.28
+    },
+    {
+     "w": "massive",
+     "k": "massive",
+     "start": 2.28,
+     "end": 2.812
+    },
+    {
+     "w": "bomb",
+     "k": "bomb",
+     "start": 2.812,
+     "end": 3.144
+    },
+    {
+     "w": "cyclone",
+     "k": "cyclone",
+     "start": 3.144,
+     "end": 3.677
+    },
+    {
+     "w": "nor'easter",
+     "k": "noreaster",
+     "start": 3.677,
+     "end": 4.408
+    },
+    {
+     "w": "hammered",
+     "k": "hammered",
+     "start": 4.408,
+     "end": 5.007
+    },
+    {
+     "w": "the",
+     "k": "the",
+     "start": 5.007,
+     "end": 5.273
+    },
+    {
+     "w": "East",
+     "k": "east",
+     "start": 5.273,
+     "end": 5.606
+    },
+    {
+     "w": "Coast.",
+     "k": "coast",
+     "start": 5.606,
+     "end": 6.005
+    }
+   ],
+   "vis": {
+    "type": "headline",
+    "kicker": "STORM TRAGEDY",
+    "big": "Bomb Cyclone\nHits East Coast",
+    "sub": "Three deaths confirmed",
+    "subAt": "Three",
+    "photo": "img-0.jpg",
+    "see": "Nor'easter storm damage",
+    "credit": "File photo: Famartin, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "01-number",
+   "start": 6.225,
+   "voStart": 6.325,
+   "dur": 8.636,
+   "text": "KWWL News 7 reports over 600,000 customers lost power mostly in Virginia and West Virginia.",
+   "src": "KWWL News 7",
+   "file": "stories/2026-12-28/2238-short/vo/scene-1.wav",
+   "sentences": [
+    {
+     "text": "KWWL News 7 reports over 600,000 customers lost power mostly in Virginia and West Virginia.",
+     "start": 6.325,
+     "end": 14.641
+    }
+   ],
+   "words": [
+    {
+     "w": "KWWL",
+     "k": "kwwl",
+     "start": 6.325,
+     "end": 6.782
+    },
+    {
+     "w": "News",
+     "k": "news",
+     "start": 6.782,
+     "end": 7.239
+    },
+    {
+     "w": "7",
+     "k": "7",
+     "start": 7.239,
+     "end": 7.422
+    },
+    {
+     "w": "reports",
+     "k": "reports",
+     "start": 7.422,
+     "end": 8.153
+    },
+    {
+     "w": "over",
+     "k": "over",
+     "start": 8.153,
+     "end": 8.61
+    },
+    {
+     "w": "600,000",
+     "k": "600000",
+     "start": 8.61,
+     "end": 9.341
+    },
+    {
+     "w": "customers",
+     "k": "customers",
+     "start": 9.341,
+     "end": 10.255
+    },
+    {
+     "w": "lost",
+     "k": "lost",
+     "start": 10.255,
+     "end": 10.711
+    },
+    {
+     "w": "power",
+     "k": "power",
+     "start": 10.711,
+     "end": 11.26
+    },
+    {
+     "w": "mostly",
+     "k": "mostly",
+     "start": 11.26,
+     "end": 11.899
+    },
+    {
+     "w": "in",
+     "k": "in",
+     "start": 11.899,
+     "end": 12.174
+    },
+    {
+     "w": "Virginia",
+     "k": "virginia",
+     "start": 12.174,
+     "end": 12.996
+    },
+    {
+     "w": "and",
+     "k": "and",
+     "start": 12.996,
+     "end": 13.362
+    },
+    {
+     "w": "West",
+     "k": "west",
+     "start": 13.362,
+     "end": 13.819
+    },
+    {
+     "w": "Virginia.",
+     "k": "virginia",
+     "start": 13.819,
+     "end": 14.641
+    }
+   ],
+   "vis": {
+    "type": "number",
+    "title": "Power Outages",
+    "items": [
+     {
+      "value": "600,000",
+      "label": "customers without power",
+      "at": "600,000"
+     }
+    ],
+    "bg": "clip-2.mp4",
+    "credit": "FILE FOOTAGE: SardonicMeow, 2016, CC BY 3.0"
+   }
+  },
+  {
+   "id": "02-photo",
+   "start": 14.861,
+   "voStart": 14.961,
+   "dur": 5.16,
+   "text": "The Weather Channel says wind gusts topped 70 miles per hour off Maryland and New Jersey.",
+   "src": "The Weather Channel",
+   "file": "stories/2026-12-28/2238-short/vo/scene-2.wav",
+   "sentences": [
+    {
+     "text": "The Weather Channel says wind gusts topped 70 miles per hour off Maryland and New Jersey.",
+     "start": 14.961,
+     "end": 19.801
+    }
+   ],
+   "words": [
+    {
+     "w": "The",
+     "k": "the",
+     "start": 14.961,
+     "end": 15.179
+    },
+    {
+     "w": "Weather",
+     "k": "weather",
+     "start": 15.179,
+     "end": 15.614
+    },
+    {
+     "w": "Channel",
+     "k": "channel",
+     "start": 15.614,
+     "end": 16.049
+    },
+    {
+     "w": "says",
+     "k": "says",
+     "start": 16.049,
+     "end": 16.321
+    },
+    {
+     "w": "wind",
+     "k": "wind",
+     "start": 16.321,
+     "end": 16.592
+    },
+    {
+     "w": "gusts",
+     "k": "gusts",
+     "start": 16.592,
+     "end": 16.919
+    },
+    {
+     "w": "topped",
+     "k": "topped",
+     "start": 16.919,
+     "end": 17.299
+    },
+    {
+     "w": "70",
+     "k": "70",
+     "start": 17.299,
+     "end": 17.463
+    },
+    {
+     "w": "miles",
+     "k": "miles",
+     "start": 17.463,
+     "end": 17.789
+    },
+    {
+     "w": "per",
+     "k": "per",
+     "start": 17.789,
+     "end": 18.006
+    },
+    {
+     "w": "hour",
+     "k": "hour",
+     "start": 18.006,
+     "end": 18.278
+    },
+    {
+     "w": "off",
+     "k": "off",
+     "start": 18.278,
+     "end": 18.496
+    },
+    {
+     "w": "Maryland",
+     "k": "maryland",
+     "start": 18.496,
+     "end": 18.985
+    },
+    {
+     "w": "and",
+     "k": "and",
+     "start": 18.985,
+     "end": 19.203
+    },
+    {
+     "w": "New",
+     "k": "new",
+     "start": 19.203,
+     "end": 19.42
+    },
+    {
+     "w": "Jersey.",
+     "k": "jersey",
+     "start": 19.42,
+     "end": 19.801
+    }
+   ],
+   "vis": {
+    "type": "photo",
+    "photo": "clip-0.mp4",
+    "caption": "Winds over 70 mph",
+    "see": "Ocean City Maryland waves",
+    "at": "70",
+    "credit": "FILE FOOTAGE: SardonicMeow, 2016, CC BY 3.0"
+   }
+  },
+  {
+   "id": "03-number",
+   "start": 20.021,
+   "voStart": 20.121,
+   "dur": 5.911,
+   "text": "And FlightAware notes more than 5,000 US flights were delayed or canceled for Monday.",
+   "src": "KWWL News 7",
+   "file": "stories/2026-12-28/2238-short/vo/scene-3.wav",
+   "sentences": [
+    {
+     "text": "And FlightAware notes more than 5,000 US flights were delayed or canceled for Monday.",
+     "start": 20.121,
+     "end": 25.712
+    }
+   ],
+   "words": [
+    {
+     "w": "And",
+     "k": "and",
+     "start": 20.121,
+     "end": 20.384
+    },
+    {
+     "w": "FlightAware",
+     "k": "flightaware",
+     "start": 20.384,
+     "end": 21.173
+    },
+    {
+     "w": "notes",
+     "k": "notes",
+     "start": 21.173,
+     "end": 21.568
+    },
+    {
+     "w": "more",
+     "k": "more",
+     "start": 21.568,
+     "end": 21.897
+    },
+    {
+     "w": "than",
+     "k": "than",
+     "start": 21.897,
+     "end": 22.226
+    },
+    {
+     "w": "5,000",
+     "k": "5000",
+     "start": 22.226,
+     "end": 22.621
+    },
+    {
+     "w": "US",
+     "k": "us",
+     "start": 22.621,
+     "end": 22.818
+    },
+    {
+     "w": "flights",
+     "k": "flights",
+     "start": 22.818,
+     "end": 23.344
+    },
+    {
+     "w": "were",
+     "k": "were",
+     "start": 23.344,
+     "end": 23.673
+    },
+    {
+     "w": "delayed",
+     "k": "delayed",
+     "start": 23.673,
+     "end": 24.199
+    },
+    {
+     "w": "or",
+     "k": "or",
+     "start": 24.199,
+     "end": 24.396
+    },
+    {
+     "w": "canceled",
+     "k": "canceled",
+     "start": 24.396,
+     "end": 24.988
+    },
+    {
+     "w": "for",
+     "k": "for",
+     "start": 24.988,
+     "end": 25.252
+    },
+    {
+     "w": "Monday.",
+     "k": "monday",
+     "start": 25.252,
+     "end": 25.712
+    }
+   ],
+   "vis": {
+    "type": "number",
+    "title": "Flight Disruptions",
+    "items": [
+     {
+      "value": "5,000",
+      "label": "flights delayed or canceled",
+      "at": "5,000"
+     }
+    ],
+    "bg": "clip-3.mp4",
+    "credit": "FILE FOOTAGE: 174th Attack Wing, 2014, Public domain (US government, DVIDS)"
+   }
+  },
+  {
+   "id": "04-quote",
+   "start": 25.932,
+   "voStart": 26.032,
+   "dur": 6.433,
+   "text": "Governor Kathy Hochul said back-to-back storms pose serious risks that require caution.",
+   "src": "The Independent",
+   "file": "stories/2026-12-28/2238-short/vo/scene-4.wav",
+   "sentences": [
+    {
+     "text": "Governor Kathy Hochul said back-to-back storms pose serious risks that require caution.",
+     "start": 26.032,
+     "end": 32.145
+    }
+   ],
+   "words": [
+    {
+     "w": "Governor",
+     "k": "governor",
+     "start": 26.032,
+     "end": 26.664
+    },
+    {
+     "w": "Kathy",
+     "k": "kathy",
+     "start": 26.664,
+     "end": 27.086
+    },
+    {
+     "w": "Hochul",
+     "k": "hochul",
+     "start": 27.086,
+     "end": 27.578
+    },
+    {
+     "w": "said",
+     "k": "said",
+     "start": 27.578,
+     "end": 27.929
+    },
+    {
+     "w": "back-to-back",
+     "k": "backtoback",
+     "start": 27.929,
+     "end": 28.843
+    },
+    {
+     "w": "storms",
+     "k": "storms",
+     "start": 28.843,
+     "end": 29.334
+    },
+    {
+     "w": "pose",
+     "k": "pose",
+     "start": 29.334,
+     "end": 29.686
+    },
+    {
+     "w": "serious",
+     "k": "serious",
+     "start": 29.686,
+     "end": 30.248
+    },
+    {
+     "w": "risks",
+     "k": "risks",
+     "start": 30.248,
+     "end": 30.669
+    },
+    {
+     "w": "that",
+     "k": "that",
+     "start": 30.669,
+     "end": 31.021
+    },
+    {
+     "w": "require",
+     "k": "require",
+     "start": 31.021,
+     "end": 31.583
+    },
+    {
+     "w": "caution.",
+     "k": "caution",
+     "start": 31.583,
+     "end": 32.145
+    }
+   ],
+   "vis": {
+    "type": "quote",
+    "quote": "back-to-back storms pose their own risks",
+    "who": "Kathy Hochul, New York Gov.",
+    "at": "Hochul",
+    "bg": "clip-0.mp4",
+    "credit": "FILE FOOTAGE: SardonicMeow, 2016, CC BY 3.0"
+   }
+  },
+  {
+   "id": "05-photo",
+   "start": 32.365,
+   "voStart": 32.465,
+   "dur": 6.218,
+   "text": "The Weather Channel notes northern New England and the mountains face more snow before ending Tuesday.",
+   "src": "The Weather Channel",
+   "file": "stories/2026-12-28/2238-short/vo/scene-5.wav",
+   "sentences": [
+    {
+     "text": "The Weather Channel notes northern New England and the mountains face more snow before ending Tuesday.",
+     "start": 32.465,
+     "end": 38.363
+    }
+   ],
+   "words": [
+    {
+     "w": "The",
+     "k": "the",
+     "start": 32.465,
+     "end": 32.696
+    },
+    {
+     "w": "Weather",
+     "k": "weather",
+     "start": 32.696,
+     "end": 33.159
+    },
+    {
+     "w": "Channel",
+     "k": "channel",
+     "start": 33.159,
+     "end": 33.621
+    },
+    {
+     "w": "notes",
+     "k": "notes",
+     "start": 33.621,
+     "end": 33.968
+    },
+    {
+     "w": "northern",
+     "k": "northern",
+     "start": 33.968,
+     "end": 34.489
+    },
+    {
+     "w": "New",
+     "k": "new",
+     "start": 34.489,
+     "end": 34.72
+    },
+    {
+     "w": "England",
+     "k": "england",
+     "start": 34.72,
+     "end": 35.183
+    },
+    {
+     "w": "and",
+     "k": "and",
+     "start": 35.183,
+     "end": 35.414
+    },
+    {
+     "w": "the",
+     "k": "the",
+     "start": 35.414,
+     "end": 35.645
+    },
+    {
+     "w": "mountains",
+     "k": "mountains",
+     "start": 35.645,
+     "end": 36.224
+    },
+    {
+     "w": "face",
+     "k": "face",
+     "start": 36.224,
+     "end": 36.513
+    },
+    {
+     "w": "more",
+     "k": "more",
+     "start": 36.513,
+     "end": 36.802
+    },
+    {
+     "w": "snow",
+     "k": "snow",
+     "start": 36.802,
+     "end": 37.091
+    },
+    {
+     "w": "before",
+     "k": "before",
+     "start": 37.091,
+     "end": 37.496
+    },
+    {
+     "w": "ending",
+     "k": "ending",
+     "start": 37.496,
+     "end": 37.9
+    },
+    {
+     "w": "Tuesday.",
+     "k": "tuesday",
+     "start": 37.9,
+     "end": 38.363
+    }
+   ],
+   "vis": {
+    "type": "photo",
+    "photo": "clip-1.mp4",
+    "caption": "Mountain snow continues",
+    "see": "West Virginia heavy snow",
+    "at": "snow",
+    "credit": "FILE FOOTAGE: SardonicMeow, 2016, CC BY 3.0"
+   }
+  },
+  {
+   "id": "06-outro",
+   "start": 38.583,
+   "voStart": 38.683,
+   "dur": 11.051,
+   "text": "How can communities better prepare for back-to-back extreme winter storms? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "file": "stories/2026-12-28/2238-short/vo/scene-6.wav",
+   "sentences": [
+    {
+     "text": "How can communities better prepare for back-to-back extreme winter storms? Tell us in the comments. Follow for news every hour.",
+     "start": 38.683,
+     "end": 48.534
+    }
+   ],
+   "words": [
+    {
+     "w": "How",
+     "k": "how",
+     "start": 38.683,
+     "end": 38.993
+    },
+    {
+     "w": "can",
+     "k": "can",
+     "start": 38.993,
+     "end": 39.304
+    },
+    {
+     "w": "communities",
+     "k": "communities",
+     "start": 39.304,
+     "end": 40.234
+    },
+    {
+     "w": "better",
+     "k": "better",
+     "start": 40.234,
+     "end": 40.777
+    },
+    {
+     "w": "prepare",
+     "k": "prepare",
+     "start": 40.777,
+     "end": 41.398
+    },
+    {
+     "w": "for",
+     "k": "for",
+     "start": 41.398,
+     "end": 41.708
+    },
+    {
+     "w": "back-to-back",
+     "k": "backtoback",
+     "start": 41.708,
+     "end": 42.716
+    },
+    {
+     "w": "extreme",
+     "k": "extreme",
+     "start": 42.716,
+     "end": 43.337
+    },
+    {
+     "w": "winter",
+     "k": "winter",
+     "start": 43.337,
+     "end": 43.88
+    },
+    {
+     "w": "storms?",
+     "k": "storms",
+     "start": 43.88,
+     "end": 44.501
+    },
+    {
+     "w": "Tell",
+     "k": "tell",
+     "start": 44.501,
+     "end": 44.888
+    },
+    {
+     "w": "us",
+     "k": "us",
+     "start": 44.888,
+     "end": 45.121
+    },
+    {
+     "w": "in",
+     "k": "in",
+     "start": 45.121,
+     "end": 45.354
+    },
+    {
+     "w": "the",
+     "k": "the",
+     "start": 45.354,
+     "end": 45.664
+    },
+    {
+     "w": "comments.",
+     "k": "comments",
+     "start": 45.664,
+     "end": 46.44
+    },
+    {
+     "w": "Follow",
+     "k": "follow",
+     "start": 46.44,
+     "end": 46.983
+    },
+    {
+     "w": "for",
+     "k": "for",
+     "start": 46.983,
+     "end": 47.293
+    },
+    {
+     "w": "news",
+     "k": "news",
+     "start": 47.293,
+     "end": 47.681
+    },
+    {
+     "w": "every",
+     "k": "every",
+     "start": 47.681,
+     "end": 48.146
+    },
+    {
+     "w": "hour.",
+     "k": "hour",
+     "start": 48.146,
+     "end": 48.534
+    }
+   ],
+   "vis": {
+    "type": "outro",
+    "q": "How can communities prepare for extreme storms?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "cues": {
+  "boom": {
+   "t": 0,
+   "sfx": "boom"
+  },
+  "01-number.in": {
+   "t": 6.225,
+   "sfx": "whoosh"
+  },
+  "01-number.n0": {
+   "t": 8.61,
+   "sfx": "ticks12"
+  },
+  "01-number.n0end": {
+   "t": 9.61,
+   "sfx": "stamp"
+  },
+  "02-photo.in": {
+   "t": 14.861,
+   "sfx": "whoosh"
+  },
+  "03-number.in": {
+   "t": 20.021,
+   "sfx": "whoosh"
+  },
+  "03-number.n0": {
+   "t": 22.226,
+   "sfx": "ticks12"
+  },
+  "03-number.n0end": {
+   "t": 23.226,
+   "sfx": "stamp"
+  },
+  "04-quote.in": {
+   "t": 25.932,
+   "sfx": "whoosh"
+  },
+  "04-quote.q": {
+   "t": 27.086,
+   "sfx": "stamp"
+  },
+  "05-photo.in": {
+   "t": 32.365,
+   "sfx": "whoosh"
+  },
+  "06-outro.in": {
+   "t": 38.583,
+   "sfx": "whoosh"
+  },
+  "06-outro.q": {
+   "t": 38.683,
+   "sfx": "stamp"
+  },
+  "06-outro.cta": {
+   "t": 38.683,
+   "sfx": "pop"
+  }
+ },
+ "sources": [
+  "KWWL News 7: https://www.kwwl.com/news/social/multiple-dead-as-bomb-cyclone-nor-easter-hammers-east-coast/article_fac0fe03-9733-5e36-9626-ec4177d58177.html",
+  "The Weather Channel: https://weather.com/2026/12/23/sports-recreation/ski/east-coast-bomb-cyclone-winds-flooding-northeast",
+  "The Independent: https://www.independent.co.uk/news/world/americas/us-storm-noreaster-east-coast-weather-b3108904.html"
+ ],
+ "date": "Dec 28, 2026",
+ "region": "East Coast",
+ "tension": "03-number"
+}
