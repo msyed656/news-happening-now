@@ -1,0 +1,168 @@
+{
+ "id": "0414-short",
+ "flavor": "news",
+ "format": "short",
+ "style": "editorial",
+ "tone": "serious",
+ "comp": "studio",
+ "voice": "ms:en-US-BrianNeural",
+ "date": "Dec 28, 2026",
+ "region": "US East Coast",
+ "title": "East Coast Faces Powerful Nor'easter Storm And Heavy Snow #shorts",
+ "story": "Powerful nor'easter poised to strike 14-state region to start year's final week",
+ "sources": [
+  "PBS News: https://www.pbs.org/newshour/nation/powerful-noreaster-poised-to-strike-14-state-region-to-start-years-final-week",
+  "NTD News: https://www.ntd.com/strong-noreaster-poised-to-strike-east-coast-this-week-forecasters-say_1193457.html"
+ ],
+ "image_queries": [
+  "New York City winter weather",
+  "Nor'easter snowstorm"
+ ],
+ "footage_queries": [
+  "New York snowstorm",
+  "Boston winter storm",
+  "Philadelphia rain weather",
+  "Washington DC winter storm",
+  "Upstate New York snow",
+  "Catskills snowstorm",
+  "Adirondacks snow",
+  "New Jersey flooding",
+  "California heavy rain",
+  "Sierra Nevada snow"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "About 60 million people in at least 14 states are bracing for a ferocious East Coast nor'easter.",
+   "src": "PBS News",
+   "vis": {
+    "type": "headline",
+    "kicker": "MASSIVE STORM",
+    "big": "60 Million People | Under Storm Alert",
+    "sub": "Nor'easter hits East Coast",
+    "subAt": "nor'easter",
+    "photo": "img-0.jpg",
+    "see": "East Coast winter storm",
+    "credit": "File photo: NOAA, Public domain"
+   }
+  },
+  {
+   "id": "01-quote",
+   "text": "The National Weather Service says conditions will deteriorate very rapidly overnight and into Monday.",
+   "src": "NTD News",
+   "vis": {
+    "type": "quote",
+    "quote": "Weather conditions are expected to deteriorate very rapidly",
+    "who": "National Weather Service",
+    "at": "rapidly",
+    "bg": "clip-0.mp4",
+    "credit": "FILE FOOTAGE: GOES imagery: CSU/CIRA &amp; NOAA, Take, Public domain"
+   }
+  },
+  {
+   "id": "02-number",
+   "text": "Winds are gusting up to 40 mph while major cities expect up to 3 inches of rain.",
+   "src": "PBS News",
+   "vis": {
+    "type": "number",
+    "title": "Storm Metrics",
+    "items": [
+     {
+      "value": "40",
+      "label": "mph wind gusts",
+      "at": "40"
+     },
+     {
+      "value": "3",
+      "label": "inches of rain",
+      "at": "3"
+     }
+    ],
+    "bg": "clip-1.mp4",
+    "credit": "FILE FOOTAGE: GOES imagery: CSU/CIRA &amp; NOAA, Take, Public domain"
+   }
+  },
+  {
+   "id": "03-headline",
+   "text": "Upstate New York could see more than 12 inches of snow in parts of the Catskills and Adirondacks.",
+   "src": "NTD News",
+   "vis": {
+    "type": "headline",
+    "kicker": "HEAVY SNOW",
+    "big": "Up To 16 Inches | In Upstate New York",
+    "sub": "Mountainous regions face snow",
+    "subAt": "Catskills",
+    "photo": "clip-0.mp4",
+    "see": "Catskill Mountains snow",
+    "credit": "FILE FOOTAGE: GOES imagery: CSU/CIRA &amp; NOAA, Take, Public domain"
+   }
+  },
+  {
+   "id": "04-quote",
+   "text": "New York Governor Kathy Hochul advised travelers to stay off roads at the storm's peak.",
+   "src": "PBS News",
+   "vis": {
+    "type": "quote",
+    "quote": "back-to-back storms pose their own risks that should be taken seriously",
+    "who": "Kathy Hochul",
+    "at": "Hochul"
+   },
+   "say": "New York Governor Kathy Hohkul advised travelers to stay off roads at the storm's peak."
+  },
+  {
+   "id": "05-photo",
+   "text": "Flood and high wind watches are active across all 21 New Jersey counties and nearby states. What do you think? Tell us in the comments. Follow for news every hour.",
+   "src": "NTD News",
+   "vis": {
+    "type": "outro",
+    "photo": "clip-1.mp4",
+    "see": "New Jersey flood watch",
+    "caption": "Watches active across New Jersey",
+    "at": "Jersey",
+    "q": "What do you think?",
+    "cta": "Follow for news every hour",
+    "credit": "FILE FOOTAGE: GOES imagery: CSU/CIRA &amp; NOAA, Take, Public domain"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: NOAA, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Winter_storm_exiting_the_East_Coast_of_the_United_States_(2268-644).jpg",
+   "title": "Winter storm exiting the East Coast of the United States (2268-644).jpg",
+   "q": "East Coast winter storm"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: GOES imagery: CSU/CIRA &amp; NOAA, Take, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Strong_Winter_Storm_and_Blizzard_Batters_the_East_Coast_(CIRA_2026-02-23_-_nolabels_portrait).webm",
+   "title": "Strong Winter Storm and Blizzard Batters the East Coast (CIRA 2026-02-23 - nolabels portrait).webm",
+   "q": "East Coast winter storm",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: GOES imagery: CSU/CIRA &amp; NOAA, Take, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Strong_Winter_Storm_and_Blizzard_Batters_the_East_Coast_(CIRA_2026-02-23_-_nolabels_portrait).webm",
+   "title": "Strong Winter Storm and Blizzard Batters the East Coast (CIRA 2026-02-23 - nolabels portrait).webm",
+   "q": "East Coast winter storm",
+   "seg": 1
+  }
+ ],
+ "ipa": {
+  "Hohkul": "ˈhoʊkəl"
+ },
+ "ms_voice": "en-US-Brian:DragonHDLatestNeural",
+ "ms_fallback": "en-US-BrianNeural",
+ "ms_rate": "+0%",
+ "ms_pitch": "+0Hz",
+ "ms_volume": "+0%",
+ "ms_punch": "soft"
+}
