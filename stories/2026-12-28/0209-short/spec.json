@@ -1,0 +1,197 @@
+{
+ "id": "0209-short",
+ "flavor": "mystery",
+ "format": "short",
+ "style": "poster",
+ "tone": "serious",
+ "comp": "studio",
+ "voice": "ms:en-US-SerenaMultilingualNeural",
+ "date": "Dec 28, 2026",
+ "region": "United States",
+ "title": "Nor'easter Threatens 120 Million Travelers Across US #shorts",
+ "story": "Potential nor'easter could cause another holiday travel headache",
+ "sources": [
+  "Newsweek: https://www.newsweek.com/three-day-noreaster-holiday-travel-flights-weather-cancellations-12877510",
+  "The Philadelphia Inquirer: https://www.inquirer.com/weather/atlantic-city-flood-preparation-20261227.html"
+ ],
+ "image_queries": [
+  "Noreaster storm",
+  "New Jersey coastal flooding"
+ ],
+ "footage_queries": [
+  "Noreaster storm",
+  "New Jersey coastal flooding",
+  "Atlantic City flooding",
+  "Philadelphia rain weather",
+  "New York City rain",
+  "Airport travel delays",
+  "San Francisco airport delay",
+  "Appalachian snow terrain",
+  "Interstate 95 traffic",
+  "Severe weather storm"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "Over 120 million Americans face travel trouble as a powerful nor'easter hits the Mid-Atlantic and New England.",
+   "src": "Newsweek",
+   "vis": {
+    "type": "headline",
+    "kicker": "SEVERE WEATHER",
+    "big": "Noreaster Hits | 120M Travelers",
+    "sub": "Heavy rain and strong winds sweep region",
+    "subAt": "storm",
+    "photo": "img-0.jpg",
+    "see": "Noreaster storm",
+    "credit": "File photo: Joeshmonobody, CC BY-SA 4.0"
+   },
+   "say": "Over 120 million Americans face travel trouble as a powerful norEestur hits the Mid-Atlantic and New England."
+  },
+  {
+   "id": "01-headline",
+   "text": "New Jersey Governor Mikie Sherrill declared a state of emergency for all 21 counties ahead of the storm.",
+   "src": "Newsweek",
+   "vis": {
+    "type": "headline",
+    "kicker": "STATE OF EMERGENCY",
+    "big": "21 Counties | Under Emergency",
+    "sub": "Governor issues state order",
+    "subAt": "emergency",
+    "photo": "clip-1.mp4",
+    "see": "Mikie Sherrill",
+    "credit": "FILE FOOTAGE: U.S. Coast Guard East, 2018, Public domain (US government, DVIDS)"
+   },
+   "say": "New Jersey Governor Mikey Sherrill declared a state of emergency for all 21 counties ahead of the storm."
+  },
+  {
+   "id": "02-number",
+   "text": "Forecasters expect up to four inches of rain and wind gusts exceeding 60 miles per hour along coastal areas.",
+   "src": "The Philadelphia Inquirer",
+   "vis": {
+    "type": "number",
+    "title": "Storm Forecast",
+    "items": [
+     {
+      "value": "4",
+      "label": "inches of rain",
+      "at": "four"
+     },
+     {
+      "value": "60",
+      "label": "mph wind gusts",
+      "at": "hour"
+     }
+    ],
+    "bg": "clip-2.mp4",
+    "credit": "FILE FOOTAGE: GOES imagery: CSU/CIRA &amp; NOAA, Take, Public domain"
+   }
+  },
+  {
+   "id": "03-quote",
+   "text": "Atlantic City Mayor Marty Small Sr. warns residents that this is a serious storm with water filling the streets.",
+   "src": "The Philadelphia Inquirer",
+   "vis": {
+    "type": "quote",
+    "quote": "This is a serious storm.",
+    "who": "Mayor Marty Small Sr.",
+    "at": "serious",
+    "bg": "clip-0.mp4",
+    "credit": "FILE FOOTAGE: U.S. Army Corps of Engineers, New York District, 2014, Public domain (US government, DVIDS)"
+   }
+  },
+  {
+   "id": "04-number",
+   "text": "Transportation Secretary Sean Duffy reports that weather and flight volume caused 91 percent of recent travel delays.",
+   "src": "Newsweek",
+   "vis": {
+    "type": "number",
+    "title": "Flight Disruptions",
+    "items": [
+     {
+      "value": "91",
+      "label": "percent weather delays",
+      "at": "91"
+     }
+    ],
+    "bg": "clip-2.mp4",
+    "credit": "FILE FOOTAGE: GOES imagery: CSU/CIRA &amp; NOAA, Take, Public domain"
+   }
+  },
+  {
+   "id": "05-headline",
+   "text": "Officials advise residents to monitor updates and avoid driving through flooded streets as the storm continues.",
+   "src": "Newsweek",
+   "vis": {
+    "type": "headline",
+    "kicker": "SAFETY ADVISORY",
+    "big": "Stay Off Roads | Monitor Updates",
+    "sub": "Officials warn drivers",
+    "subAt": "updates",
+    "photo": "clip-0.mp4",
+    "see": "Flooded street",
+    "credit": "FILE FOOTAGE: U.S. Army Corps of Engineers, New York District, 2014, Public domain (US government, DVIDS)"
+   }
+  },
+  {
+   "id": "06-outro",
+   "text": "How can cities better protect coastal areas from severe holiday storms? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How can cities better protect coastal areas from storms?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Joeshmonobody, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Mikie_Sherrill_Parade.jpg",
+   "title": "Mikie Sherrill Parade.jpg",
+   "q": "Mikie Sherrill"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: U.S. Army Corps of Engineers, New York District, 2014, Public domain (US government, DVIDS)",
+   "old": true,
+   "rel": true,
+   "page": "https://www.dvidshub.net/video/336778/long-branch-keansburg-beach-restoration-project",
+   "title": "Long Branch & Keansburg Beach Restoration Project",
+   "q": "New Jersey coastal flooding",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: U.S. Coast Guard East, 2018, Public domain (US government, DVIDS)",
+   "old": true,
+   "rel": true,
+   "page": "https://www.dvidshub.net/video/627901/coast-guard-air-station-atlantic-city-rescues-people-and-pets-during-hurricane-florence-response",
+   "title": "Coast Guard Air Station Atlantic City rescues people and pets during Hurricane Florence Response",
+   "q": "Atlantic City flooding",
+   "seg": 0
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "FILE FOOTAGE: GOES imagery: CSU/CIRA &amp; NOAA, Take, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Storms_Deliver_Severe_Weather_to_the_Southeast_US_(CIRA_2024-02-05_-_nolabels).webm",
+   "title": "Storms Deliver Severe Weather to the Southeast US (CIRA 2024-02-05 - nolabels).webm",
+   "q": "Severe weather storm",
+   "seg": 0
+  }
+ ],
+ "ipa": {
+  "Mikey": "ˈmaɪki",
+  "norEestur": "nɔɹˈiːstɚ"
+ },
+ "ms_voice": "en-US-Serena:DragonHDLatestNeural",
+ "ms_fallback": "en-US-SerenaMultilingualNeural",
+ "ms_rate": "+0%",
+ "ms_pitch": "+0Hz",
+ "ms_volume": "+0%",
+ "ms_punch": "soft"
+}
