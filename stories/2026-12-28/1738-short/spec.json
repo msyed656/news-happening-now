@@ -1,0 +1,204 @@
+{
+ "id": "1738-short",
+ "flavor": "care",
+ "format": "short",
+ "style": "journalism",
+ "tone": "conflict",
+ "comp": "studio",
+ "voice": "ms:en-US-BrianNeural",
+ "date": "Dec 28, 2026",
+ "region": "Cuba",
+ "title": "Trump Claims Cuba Threat As US Launches Airstrikes On Havana #shorts",
+ "story": "Live Updates: Trump Claims Cuba Poses ‘Direct’ Threat as He Seeks to Justify Attack",
+ "sources": [
+  "The Hill: https://thehill.com/homenews/administration/6304225-trump-warns-cuba-military-strikes/",
+  "CBS News: https://www.cbsnews.com/live-updates/cuba-trump-us-military-strikes-havana/",
+  "New York Magazine: https://nymag.com/intelligencer/article/trump-strikes-cuba-live-updates.html",
+  "The Guardian: https://www.theguardian.com/us-news/2026/dec/28/trump-cuba-press-conference",
+  "NBC News: https://www.nbcnews.com/world/cuba/live-blog/live-updates-us-launches-precision-strike-cuba-trump-rcna616709"
+ ],
+ "image_queries": [
+  "Havana naval shipyard",
+  "Donald Trump Mar-a-Lago"
+ ],
+ "footage_queries": [
+  "Havana military facility",
+  "F-35 fighter jet",
+  "Havana skyline",
+  "US Capitol building",
+  "Miami International Airport",
+  "Mar-a-Lago resort",
+  "United Nations headquarters",
+  "White House exterior"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "U.S. fighter jets launched airstrikes against a naval shipyard and military facility in Havana overnight.",
+   "src": "The Hill",
+   "vis": {
+    "type": "headline",
+    "kicker": "CUBA STRIKES",
+    "big": "US Airstrikes Hit | Naval Shipyard",
+    "sub": "Havana facility targeted",
+    "subAt": "Havana",
+    "see": "Havana naval shipyard"
+   }
+  },
+  {
+   "id": "01-photo",
+   "text": "The administration described the attack as targeting an offensive drone and missile program.",
+   "src": "The Hill, CBS News, New York Magazine, The Guardian",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-0.mp4",
+    "caption": "Direct threat claimed",
+    "subAt": "threat",
+    "see": "Donald Trump",
+    "credit": "FILE FOOTAGE: Voice of America, 2016, Public domain"
+   }
+  },
+  {
+   "id": "02-number",
+   "text": "The FAA banned U.S. carriers from Cuban airspace until Monday afternoon, causing flight cancellations and delays.",
+   "src": "CBS News",
+   "vis": {
+    "type": "number",
+    "title": "Flight Cancellations",
+    "items": [
+     {
+      "value": "24",
+      "label": "American Airlines flights canceled"
+     }
+    ],
+    "bg": "clip-1.mp4",
+    "credit": "FILE FOOTAGE: Voice of America, 2016, Public domain"
+   }
+  },
+  {
+   "id": "03-quote",
+   "text": "Cuban President Miguel Díaz-Canel disputed the allegations and stated that one person was injured in the attack.",
+   "src": "The Guardian",
+   "vis": {
+    "type": "quote",
+    "quote": "There is no justification whatsoever for this military aggression",
+    "who": "Ernesto Soberón Guzmán, Ambassador",
+    "at": "disputed",
+    "bg": "clip-2.mp4",
+    "credit": "FILE FOOTAGE: Voice of America, 2016, Public domain"
+   }
+  },
+  {
+   "id": "04-versus",
+   "text": "Democratic lawmakers said President Trump ordered military aggression without demonstrating any imminent threat or congressional approval.",
+   "src": "CBS News",
+   "vis": {
+    "type": "versus",
+    "left": {
+     "label": "Trump",
+     "value": "Direct threat",
+     "at": "Trump"
+    },
+    "right": {
+     "label": "Lawmakers",
+     "value": "No imminent threat",
+     "at": "lawmakers"
+    },
+    "bg": "clip-4.mp4",
+    "credit": "FILE FOOTAGE: NH Rebellion, 2015, CC BY 3.0"
+   }
+  },
+  {
+   "id": "05-photo",
+   "text": "Secretary of State Marco Rubio has phone conversations scheduled with top Cuban officials on Monday and Tuesday.",
+   "src": "The Hill",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-3.mp4",
+    "caption": "Diplomatic talks continue",
+    "subAt": "talks",
+    "see": "Marco Rubio",
+    "credit": "FILE FOOTAGE: NH Rebellion, 2015, CC BY 3.0"
+   }
+  },
+  {
+   "id": "06-outro",
+   "text": "How can the United States and Cuba resolve this crisis without further conflict? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How can the US and Cuba resolve this crisis without further conflict?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: Voice of America, 2016, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Donald_Trump_on_Media,_Women%27s_Allegations.webm",
+   "title": "Donald Trump on Media, Women's Allegations.webm",
+   "q": "Donald Trump",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: Voice of America, 2016, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Donald_Trump_on_Media,_Women%27s_Allegations.webm",
+   "title": "Donald Trump on Media, Women's Allegations.webm",
+   "q": "Donald Trump",
+   "seg": 1
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "FILE FOOTAGE: Voice of America, 2016, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Donald_Trump_on_Media,_Women%27s_Allegations.webm",
+   "title": "Donald Trump on Media, Women's Allegations.webm",
+   "q": "Donald Trump",
+   "seg": 2
+  },
+  {
+   "file": "clip-3.mp4",
+   "credit": "FILE FOOTAGE: NH Rebellion, 2015, CC BY 3.0",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Marco_Rubio_in_Hollis,_NH.webm",
+   "title": "Marco Rubio in Hollis, NH.webm",
+   "q": "Marco Rubio",
+   "seg": 0
+  },
+  {
+   "file": "clip-4.mp4",
+   "credit": "FILE FOOTAGE: NH Rebellion, 2015, CC BY 3.0",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Marco_Rubio_in_Hollis,_NH.webm",
+   "title": "Marco Rubio in Hollis, NH.webm",
+   "q": "Marco Rubio",
+   "seg": 1
+  },
+  {
+   "file": "clip-5.mp4",
+   "credit": "FILE FOOTAGE: FunctioningMemberOfSociety, 2024, CC BY 4.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Miami_International_Airport_(MIA)_June_2024_VID_(3).webm",
+   "title": "Miami International Airport (MIA) June 2024 VID (3).webm",
+   "q": "Miami International Airport",
+   "seg": 0
+  }
+ ],
+ "ms_voice": "en-US-Brian:DragonHDLatestNeural",
+ "ms_fallback": "en-US-BrianNeural",
+ "ms_rate": "+0%",
+ "ms_pitch": "+0Hz",
+ "ms_volume": "+0%",
+ "ms_punch": "soft"
+}

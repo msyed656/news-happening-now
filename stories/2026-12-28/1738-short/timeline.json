@@ -1,0 +1,962 @@
+{
+ "fps": 30,
+ "total": 54.219,
+ "width": 1080,
+ "height": 1920,
+ "style": "journalism",
+ "tone": "conflict",
+ "scenes": [
+  {
+   "id": "00-headline",
+   "start": 0,
+   "voStart": 0.55,
+   "dur": 7.006,
+   "text": "U.S. fighter jets launched airstrikes against a naval shipyard and military facility in Havana overnight.",
+   "src": "The Hill",
+   "file": "stories/2026-12-28/1738-short/vo/scene-0.wav",
+   "sentences": [
+    {
+     "text": "U.S. fighter jets launched airstrikes against a naval shipyard and military facility in Havana overnight.",
+     "start": 0.55,
+     "end": 6.786
+    }
+   ],
+   "words": [
+    {
+     "w": "U.S.",
+     "k": "us",
+     "start": 0.55,
+     "end": 0.847
+    },
+    {
+     "w": "fighter",
+     "k": "fighter",
+     "start": 0.847,
+     "end": 1.322
+    },
+    {
+     "w": "jets",
+     "k": "jets",
+     "start": 1.322,
+     "end": 1.619
+    },
+    {
+     "w": "launched",
+     "k": "launched",
+     "start": 1.619,
+     "end": 2.154
+    },
+    {
+     "w": "airstrikes",
+     "k": "airstrikes",
+     "start": 2.154,
+     "end": 2.807
+    },
+    {
+     "w": "against",
+     "k": "against",
+     "start": 2.807,
+     "end": 3.282
+    },
+    {
+     "w": "a",
+     "k": "a",
+     "start": 3.282,
+     "end": 3.401
+    },
+    {
+     "w": "naval",
+     "k": "naval",
+     "start": 3.401,
+     "end": 3.757
+    },
+    {
+     "w": "shipyard",
+     "k": "shipyard",
+     "start": 3.757,
+     "end": 4.292
+    },
+    {
+     "w": "and",
+     "k": "and",
+     "start": 4.292,
+     "end": 4.529
+    },
+    {
+     "w": "military",
+     "k": "military",
+     "start": 4.529,
+     "end": 5.064
+    },
+    {
+     "w": "facility",
+     "k": "facility",
+     "start": 5.064,
+     "end": 5.598
+    },
+    {
+     "w": "in",
+     "k": "in",
+     "start": 5.598,
+     "end": 5.776
+    },
+    {
+     "w": "Havana",
+     "k": "havana",
+     "start": 5.776,
+     "end": 6.192
+    },
+    {
+     "w": "overnight.",
+     "k": "overnight",
+     "start": 6.192,
+     "end": 6.786
+    }
+   ],
+   "vis": {
+    "type": "headline",
+    "kicker": "CUBA STRIKES",
+    "big": "US Airstrikes Hit | Naval Shipyard",
+    "sub": "Havana facility targeted",
+    "subAt": "Havana",
+    "see": "Havana naval shipyard"
+   }
+  },
+  {
+   "id": "01-photo",
+   "start": 7.006,
+   "voStart": 7.106,
+   "dur": 6.169,
+   "text": "The administration described the attack as targeting an offensive drone and missile program.",
+   "src": "The Hill, CBS News, New York Magazine, The Guardian",
+   "file": "stories/2026-12-28/1738-short/vo/scene-1.wav",
+   "sentences": [
+    {
+     "text": "The administration described the attack as targeting an offensive drone and missile program.",
+     "start": 7.106,
+     "end": 12.955
+    }
+   ],
+   "words": [
+    {
+     "w": "The",
+     "k": "the",
+     "start": 7.106,
+     "end": 7.36
+    },
+    {
+     "w": "administration",
+     "k": "administration",
+     "start": 7.36,
+     "end": 8.314
+    },
+    {
+     "w": "described",
+     "k": "described",
+     "start": 8.314,
+     "end": 8.95
+    },
+    {
+     "w": "the",
+     "k": "the",
+     "start": 8.95,
+     "end": 9.204
+    },
+    {
+     "w": "attack",
+     "k": "attack",
+     "start": 9.204,
+     "end": 9.649
+    },
+    {
+     "w": "as",
+     "k": "as",
+     "start": 9.649,
+     "end": 9.84
+    },
+    {
+     "w": "targeting",
+     "k": "targeting",
+     "start": 9.84,
+     "end": 10.476
+    },
+    {
+     "w": "an",
+     "k": "an",
+     "start": 10.476,
+     "end": 10.666
+    },
+    {
+     "w": "offensive",
+     "k": "offensive",
+     "start": 10.666,
+     "end": 11.302
+    },
+    {
+     "w": "drone",
+     "k": "drone",
+     "start": 11.302,
+     "end": 11.683
+    },
+    {
+     "w": "and",
+     "k": "and",
+     "start": 11.683,
+     "end": 11.938
+    },
+    {
+     "w": "missile",
+     "k": "missile",
+     "start": 11.938,
+     "end": 12.446
+    },
+    {
+     "w": "program.",
+     "k": "program",
+     "start": 12.446,
+     "end": 12.955
+    }
+   ],
+   "vis": {
+    "type": "photo",
+    "photo": "clip-0.mp4",
+    "caption": "Direct threat claimed",
+    "subAt": "threat",
+    "see": "Donald Trump",
+    "credit": "FILE FOOTAGE: Voice of America, 2016, Public domain"
+   }
+  },
+  {
+   "id": "02-number",
+   "start": 13.175,
+   "voStart": 13.275,
+   "dur": 7.939,
+   "text": "The FAA banned U.S. carriers from Cuban airspace until Monday afternoon, causing flight cancellations and delays.",
+   "src": "CBS News",
+   "file": "stories/2026-12-28/1738-short/vo/scene-2.wav",
+   "sentences": [
+    {
+     "text": "The FAA banned U.S. carriers from Cuban airspace until Monday afternoon, causing flight cancellations and delays.",
+     "start": 13.275,
+     "end": 20.894
+    }
+   ],
+   "words": [
+    {
+     "w": "The",
+     "k": "the",
+     "start": 13.275,
+     "end": 13.545
+    },
+    {
+     "w": "FAA",
+     "k": "faa",
+     "start": 13.545,
+     "end": 13.814
+    },
+    {
+     "w": "banned",
+     "k": "banned",
+     "start": 13.814,
+     "end": 14.286
+    },
+    {
+     "w": "U.S.",
+     "k": "us",
+     "start": 14.286,
+     "end": 14.623
+    },
+    {
+     "w": "carriers",
+     "k": "carriers",
+     "start": 14.623,
+     "end": 15.23
+    },
+    {
+     "w": "from",
+     "k": "from",
+     "start": 15.23,
+     "end": 15.567
+    },
+    {
+     "w": "Cuban",
+     "k": "cuban",
+     "start": 15.567,
+     "end": 15.972
+    },
+    {
+     "w": "airspace",
+     "k": "airspace",
+     "start": 15.972,
+     "end": 16.579
+    },
+    {
+     "w": "until",
+     "k": "until",
+     "start": 16.579,
+     "end": 16.983
+    },
+    {
+     "w": "Monday",
+     "k": "monday",
+     "start": 16.983,
+     "end": 17.455
+    },
+    {
+     "w": "afternoon,",
+     "k": "afternoon",
+     "start": 17.455,
+     "end": 18.197
+    },
+    {
+     "w": "causing",
+     "k": "causing",
+     "start": 18.197,
+     "end": 18.736
+    },
+    {
+     "w": "flight",
+     "k": "flight",
+     "start": 18.736,
+     "end": 19.208
+    },
+    {
+     "w": "cancellations",
+     "k": "cancellations",
+     "start": 19.208,
+     "end": 20.152
+    },
+    {
+     "w": "and",
+     "k": "and",
+     "start": 20.152,
+     "end": 20.422
+    },
+    {
+     "w": "delays.",
+     "k": "delays",
+     "start": 20.422,
+     "end": 20.894
+    }
+   ],
+   "vis": {
+    "type": "number",
+    "title": "Flight Cancellations",
+    "items": [
+     {
+      "value": "24",
+      "label": "American Airlines flights canceled"
+     }
+    ],
+    "bg": "clip-1.mp4",
+    "credit": "FILE FOOTAGE: Voice of America, 2016, Public domain"
+   }
+  },
+  {
+   "id": "03-quote",
+   "start": 21.114,
+   "voStart": 21.214,
+   "dur": 7.884,
+   "text": "Cuban President Miguel Díaz-Canel disputed the allegations and stated that one person was injured in the attack.",
+   "src": "The Guardian",
+   "file": "stories/2026-12-28/1738-short/vo/scene-3.wav",
+   "sentences": [
+    {
+     "text": "Cuban President Miguel Díaz-Canel disputed the allegations and stated that one person was injured in the attack.",
+     "start": 21.214,
+     "end": 28.778
+    }
+   ],
+   "words": [
+    {
+     "w": "Cuban",
+     "k": "cuban",
+     "start": 21.214,
+     "end": 21.619
+    },
+    {
+     "w": "President",
+     "k": "president",
+     "start": 21.619,
+     "end": 22.295
+    },
+    {
+     "w": "Miguel",
+     "k": "miguel",
+     "start": 22.295,
+     "end": 22.767
+    },
+    {
+     "w": "Díaz-Canel",
+     "k": "díazcanel",
+     "start": 22.767,
+     "end": 23.51
+    },
+    {
+     "w": "disputed",
+     "k": "disputed",
+     "start": 23.51,
+     "end": 24.118
+    },
+    {
+     "w": "the",
+     "k": "the",
+     "start": 24.118,
+     "end": 24.388
+    },
+    {
+     "w": "allegations",
+     "k": "allegations",
+     "start": 24.388,
+     "end": 25.199
+    },
+    {
+     "w": "and",
+     "k": "and",
+     "start": 25.199,
+     "end": 25.469
+    },
+    {
+     "w": "stated",
+     "k": "stated",
+     "start": 25.469,
+     "end": 25.941
+    },
+    {
+     "w": "that",
+     "k": "that",
+     "start": 25.941,
+     "end": 26.279
+    },
+    {
+     "w": "one",
+     "k": "one",
+     "start": 26.279,
+     "end": 26.549
+    },
+    {
+     "w": "person",
+     "k": "person",
+     "start": 26.549,
+     "end": 27.022
+    },
+    {
+     "w": "was",
+     "k": "was",
+     "start": 27.022,
+     "end": 27.292
+    },
+    {
+     "w": "injured",
+     "k": "injured",
+     "start": 27.292,
+     "end": 27.833
+    },
+    {
+     "w": "in",
+     "k": "in",
+     "start": 27.833,
+     "end": 28.035
+    },
+    {
+     "w": "the",
+     "k": "the",
+     "start": 28.035,
+     "end": 28.305
+    },
+    {
+     "w": "attack.",
+     "k": "attack",
+     "start": 28.305,
+     "end": 28.778
+    }
+   ],
+   "vis": {
+    "type": "quote",
+    "quote": "There is no justification whatsoever for this military aggression",
+    "who": "Ernesto Soberón Guzmán, Ambassador",
+    "at": "disputed",
+    "bg": "clip-2.mp4",
+    "credit": "FILE FOOTAGE: Voice of America, 2016, Public domain"
+   }
+  },
+  {
+   "id": "04-versus",
+   "start": 28.998,
+   "voStart": 29.098,
+   "dur": 7.928,
+   "text": "Democratic lawmakers said President Trump ordered military aggression without demonstrating any imminent threat or congressional approval.",
+   "src": "CBS News",
+   "file": "stories/2026-12-28/1738-short/vo/scene-4.wav",
+   "sentences": [
+    {
+     "text": "Democratic lawmakers said President Trump ordered military aggression without demonstrating any imminent threat or congressional approval.",
+     "start": 29.098,
+     "end": 36.706
+    }
+   ],
+   "words": [
+    {
+     "w": "Democratic",
+     "k": "democratic",
+     "start": 29.098,
+     "end": 29.704
+    },
+    {
+     "w": "lawmakers",
+     "k": "lawmakers",
+     "start": 29.704,
+     "end": 30.256
+    },
+    {
+     "w": "said",
+     "k": "said",
+     "start": 30.256,
+     "end": 30.531
+    },
+    {
+     "w": "President",
+     "k": "president",
+     "start": 30.531,
+     "end": 31.083
+    },
+    {
+     "w": "Trump",
+     "k": "trump",
+     "start": 31.083,
+     "end": 31.413
+    },
+    {
+     "w": "ordered",
+     "k": "ordered",
+     "start": 31.413,
+     "end": 31.855
+    },
+    {
+     "w": "military",
+     "k": "military",
+     "start": 31.855,
+     "end": 32.351
+    },
+    {
+     "w": "aggression",
+     "k": "aggression",
+     "start": 32.351,
+     "end": 32.957
+    },
+    {
+     "w": "without",
+     "k": "without",
+     "start": 32.957,
+     "end": 33.398
+    },
+    {
+     "w": "demonstrating",
+     "k": "demonstrating",
+     "start": 33.398,
+     "end": 34.17
+    },
+    {
+     "w": "any",
+     "k": "any",
+     "start": 34.17,
+     "end": 34.391
+    },
+    {
+     "w": "imminent",
+     "k": "imminent",
+     "start": 34.391,
+     "end": 34.887
+    },
+    {
+     "w": "threat",
+     "k": "threat",
+     "start": 34.887,
+     "end": 35.273
+    },
+    {
+     "w": "or",
+     "k": "or",
+     "start": 35.273,
+     "end": 35.438
+    },
+    {
+     "w": "congressional",
+     "k": "congressional",
+     "start": 35.438,
+     "end": 36.21
+    },
+    {
+     "w": "approval.",
+     "k": "approval",
+     "start": 36.21,
+     "end": 36.706
+    }
+   ],
+   "vis": {
+    "type": "versus",
+    "left": {
+     "label": "Trump",
+     "value": "Direct threat",
+     "at": "Trump"
+    },
+    "right": {
+     "label": "Lawmakers",
+     "value": "No imminent threat",
+     "at": "lawmakers"
+    },
+    "bg": "clip-4.mp4",
+    "credit": "FILE FOOTAGE: NH Rebellion, 2015, CC BY 3.0"
+   }
+  },
+  {
+   "id": "05-photo",
+   "start": 36.926,
+   "voStart": 37.026,
+   "dur": 7.462,
+   "text": "Secretary of State Marco Rubio has phone conversations scheduled with top Cuban officials on Monday and Tuesday.",
+   "src": "The Hill",
+   "file": "stories/2026-12-28/1738-short/vo/scene-5.wav",
+   "sentences": [
+    {
+     "text": "Secretary of State Marco Rubio has phone conversations scheduled with top Cuban officials on Monday and Tuesday.",
+     "start": 37.026,
+     "end": 44.168
+    }
+   ],
+   "words": [
+    {
+     "w": "Secretary",
+     "k": "secretary",
+     "start": 37.026,
+     "end": 37.664
+    },
+    {
+     "w": "of",
+     "k": "of",
+     "start": 37.664,
+     "end": 37.855
+    },
+    {
+     "w": "State",
+     "k": "state",
+     "start": 37.855,
+     "end": 38.238
+    },
+    {
+     "w": "Marco",
+     "k": "marco",
+     "start": 38.238,
+     "end": 38.62
+    },
+    {
+     "w": "Rubio",
+     "k": "rubio",
+     "start": 38.62,
+     "end": 39.003
+    },
+    {
+     "w": "has",
+     "k": "has",
+     "start": 39.003,
+     "end": 39.258
+    },
+    {
+     "w": "phone",
+     "k": "phone",
+     "start": 39.258,
+     "end": 39.64
+    },
+    {
+     "w": "conversations",
+     "k": "conversations",
+     "start": 39.64,
+     "end": 40.533
+    },
+    {
+     "w": "scheduled",
+     "k": "scheduled",
+     "start": 40.533,
+     "end": 41.171
+    },
+    {
+     "w": "with",
+     "k": "with",
+     "start": 41.171,
+     "end": 41.49
+    },
+    {
+     "w": "top",
+     "k": "top",
+     "start": 41.49,
+     "end": 41.745
+    },
+    {
+     "w": "Cuban",
+     "k": "cuban",
+     "start": 41.745,
+     "end": 42.127
+    },
+    {
+     "w": "officials",
+     "k": "officials",
+     "start": 42.127,
+     "end": 42.765
+    },
+    {
+     "w": "on",
+     "k": "on",
+     "start": 42.765,
+     "end": 42.956
+    },
+    {
+     "w": "Monday",
+     "k": "monday",
+     "start": 42.956,
+     "end": 43.403
+    },
+    {
+     "w": "and",
+     "k": "and",
+     "start": 43.403,
+     "end": 43.658
+    },
+    {
+     "w": "Tuesday.",
+     "k": "tuesday",
+     "start": 43.658,
+     "end": 44.168
+    }
+   ],
+   "vis": {
+    "type": "photo",
+    "photo": "clip-3.mp4",
+    "caption": "Diplomatic talks continue",
+    "subAt": "talks",
+    "see": "Marco Rubio",
+    "credit": "FILE FOOTAGE: NH Rebellion, 2015, CC BY 3.0"
+   }
+  },
+  {
+   "id": "06-outro",
+   "start": 44.388,
+   "voStart": 44.488,
+   "dur": 9.831,
+   "text": "How can the United States and Cuba resolve this crisis without further conflict? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "file": "stories/2026-12-28/1738-short/vo/scene-6.wav",
+   "sentences": [
+    {
+     "text": "How can the United States and Cuba resolve this crisis without further conflict? Tell us in the comments. Follow for news every hour.",
+     "start": 44.488,
+     "end": 53.119
+    }
+   ],
+   "words": [
+    {
+     "w": "How",
+     "k": "how",
+     "start": 44.488,
+     "end": 44.748
+    },
+    {
+     "w": "can",
+     "k": "can",
+     "start": 44.748,
+     "end": 45.007
+    },
+    {
+     "w": "the",
+     "k": "the",
+     "start": 45.007,
+     "end": 45.267
+    },
+    {
+     "w": "United",
+     "k": "united",
+     "start": 45.267,
+     "end": 45.721
+    },
+    {
+     "w": "States",
+     "k": "states",
+     "start": 45.721,
+     "end": 46.175
+    },
+    {
+     "w": "and",
+     "k": "and",
+     "start": 46.175,
+     "end": 46.435
+    },
+    {
+     "w": "Cuba",
+     "k": "cuba",
+     "start": 46.435,
+     "end": 46.759
+    },
+    {
+     "w": "resolve",
+     "k": "resolve",
+     "start": 46.759,
+     "end": 47.278
+    },
+    {
+     "w": "this",
+     "k": "this",
+     "start": 47.278,
+     "end": 47.603
+    },
+    {
+     "w": "crisis",
+     "k": "crisis",
+     "start": 47.603,
+     "end": 48.057
+    },
+    {
+     "w": "without",
+     "k": "without",
+     "start": 48.057,
+     "end": 48.576
+    },
+    {
+     "w": "further",
+     "k": "further",
+     "start": 48.576,
+     "end": 49.096
+    },
+    {
+     "w": "conflict?",
+     "k": "conflict",
+     "start": 49.096,
+     "end": 49.744
+    },
+    {
+     "w": "Tell",
+     "k": "tell",
+     "start": 49.744,
+     "end": 50.069
+    },
+    {
+     "w": "us",
+     "k": "us",
+     "start": 50.069,
+     "end": 50.264
+    },
+    {
+     "w": "in",
+     "k": "in",
+     "start": 50.264,
+     "end": 50.458
+    },
+    {
+     "w": "the",
+     "k": "the",
+     "start": 50.458,
+     "end": 50.718
+    },
+    {
+     "w": "comments.",
+     "k": "comments",
+     "start": 50.718,
+     "end": 51.367
+    },
+    {
+     "w": "Follow",
+     "k": "follow",
+     "start": 51.367,
+     "end": 51.821
+    },
+    {
+     "w": "for",
+     "k": "for",
+     "start": 51.821,
+     "end": 52.081
+    },
+    {
+     "w": "news",
+     "k": "news",
+     "start": 52.081,
+     "end": 52.405
+    },
+    {
+     "w": "every",
+     "k": "every",
+     "start": 52.405,
+     "end": 52.795
+    },
+    {
+     "w": "hour.",
+     "k": "hour",
+     "start": 52.795,
+     "end": 53.119
+    }
+   ],
+   "vis": {
+    "type": "outro",
+    "q": "How can the US and Cuba resolve this crisis without further conflict?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "cues": {
+  "boom": {
+   "t": 0,
+   "sfx": "boom"
+  },
+  "01-photo.in": {
+   "t": 7.006,
+   "sfx": "whoosh"
+  },
+  "02-number.in": {
+   "t": 13.175,
+   "sfx": "whoosh"
+  },
+  "03-quote.in": {
+   "t": 21.114,
+   "sfx": "whoosh"
+  },
+  "03-quote.q": {
+   "t": 23.51,
+   "sfx": "stamp"
+  },
+  "04-versus.in": {
+   "t": 28.998,
+   "sfx": "whoosh"
+  },
+  "04-versus.l": {
+   "t": 31.083,
+   "sfx": "stamp"
+  },
+  "04-versus.r": {
+   "t": 29.704,
+   "sfx": "stamp"
+  },
+  "05-photo.in": {
+   "t": 36.926,
+   "sfx": "whoosh"
+  },
+  "06-outro.in": {
+   "t": 44.388,
+   "sfx": "whoosh"
+  },
+  "06-outro.q": {
+   "t": 44.488,
+   "sfx": "stamp"
+  },
+  "06-outro.cta": {
+   "t": 44.488,
+   "sfx": "pop"
+  }
+ },
+ "sources": [
+  "The Hill: https://thehill.com/homenews/administration/6304225-trump-warns-cuba-military-strikes/",
+  "CBS News: https://www.cbsnews.com/live-updates/cuba-trump-us-military-strikes-havana/",
+  "New York Magazine: https://nymag.com/intelligencer/article/trump-strikes-cuba-live-updates.html",
+  "The Guardian: https://www.theguardian.com/us-news/2026/dec/28/trump-cuba-press-conference",
+  "NBC News: https://www.nbcnews.com/world/cuba/live-blog/live-updates-us-launches-precision-strike-cuba-trump-rcna616709"
+ ],
+ "date": "Dec 28, 2026",
+ "region": "Cuba",
+ "tension": "03-quote"
+}
