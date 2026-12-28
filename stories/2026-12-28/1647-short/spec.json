@@ -1,0 +1,202 @@
+{
+ "id": "1647-short",
+ "flavor": "news",
+ "format": "short",
+ "style": "editorial",
+ "tone": "tragedy",
+ "comp": "studio",
+ "voice": "ms:en-US-SerenaMultilingualNeural",
+ "date": "Dec 28, 2026",
+ "region": "Japan",
+ "title": "Japan Executes Two Death Row Inmates Including 2016 Care Home Killer #shorts",
+ "story": "Japan executes mass killer who carried out deadliest attack in country's modern history",
+ "sources": [
+  "CBS News: https://www.cbsnews.com/news/japan-executes-mass-killer-care-home-19-murders/",
+  "RTÉ Ireland: https://www.rte.ie/news/world/2026/1228/1604150-japan-death-sentences/",
+  "The Asahi Shimbun: https://www.asahi.com/ajw/articles/17169914"
+ ],
+ "image_queries": [
+  "Tokyo district court",
+  "Japan Supreme Court"
+ ],
+ "footage_queries": [
+  "Japan prison",
+  "Tokyo street",
+  "Japan flag",
+  "Tokyo court",
+  "Japan news",
+  "Tokyo building",
+  "Japan police",
+  "Tokyo city",
+  "Japan Diet",
+  "Tokyo skyline"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "Japan executed two death row inmates on Monday by hanging, including the man behind the country's deadliest modern mass attack.",
+   "src": "CBS News",
+   "vis": {
+    "type": "headline",
+    "kicker": "JAPAN EXECUTIONS",
+    "big": "Two Inmates | Executed",
+    "sub": "Hanging carried out on Monday",
+    "subAt": "Monday",
+    "photo": "img-1.jpg",
+    "see": "Japan prison",
+    "credit": "File photo: Wiiii, CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "01-photo",
+   "text": "RTÉ Ireland says 36-year-old Satoshi Uematsu was put to death for a 2016 knife rampage at a care facility near Tokyo.",
+   "src": "RTÉ Ireland",
+   "vis": {
+    "type": "photo",
+    "photo": "img-0.jpg",
+    "see": "Tokyo street",
+    "caption": "Care facility near Tokyo",
+    "at": "Tokyo",
+    "credit": "File photo: Basile Morin, CC BY-SA 4.0"
+   },
+   "say": "RTÉ Ireland says 36-year-old Satoshi way-mahtsoo was put to death for a 2016 knife rampage at a care facility near Tokyo."
+  },
+  {
+   "id": "02-number",
+   "text": "The Asahi Shimbun says that attack killed 19 disabled people and injured 26 others at the Yamayuri-en residential center.",
+   "src": "The Asahi Shimbun",
+   "vis": {
+    "type": "number",
+    "title": "Care Home Attack Victims",
+    "items": [
+     {
+      "value": "19",
+      "label": "people killed",
+      "at": "19"
+     },
+     {
+      "value": "26",
+      "label": "people injured",
+      "at": "26"
+     }
+    ]
+   },
+   "say": "The Asahi Shimbun says that attack killed 19 disabled people and injured 26 others at the yah-mah-yoo-ree-en residential center."
+  },
+  {
+   "id": "03-quote",
+   "text": "Justice Minister Takashi Yamashita stated he approved the executions after exceedingly careful consideration.",
+   "src": "CBS News",
+   "vis": {
+    "type": "quote",
+    "quote": "exceedingly careful consideration",
+    "who": "Takashi Yamashita, Justice Minister",
+    "at": "consideration"
+   },
+   "say": "Justice Minister tuh-kah-shee Yamashita stated he approved the executions after exceedingly careful consideration."
+  },
+  {
+   "id": "04-number",
+   "text": "And Shozo Nishiyama, aged 73, was also executed for killing a woman during a 1992 robbery.",
+   "src": "The Asahi Shimbun",
+   "vis": {
+    "type": "number",
+    "title": "Second Inmate",
+    "items": [
+     {
+      "value": "73",
+      "label": "age of Nishiyama",
+      "at": "73"
+     }
+    ]
+   },
+   "say": "And Shozo nee-shee-yah-muh, aged 73, was also executed for killing a woman during a 1992 robbery."
+  },
+  {
+   "id": "05-number",
+   "text": "CBS News notes that Japan currently has 97 people on death row.",
+   "src": "CBS News",
+   "vis": {
+    "type": "number",
+    "title": "Death Row In Japan",
+    "items": [
+     {
+      "value": "97",
+      "label": "people on death row",
+      "at": "97"
+     }
+    ]
+   }
+  },
+  {
+   "id": "06-outro",
+   "text": "How should countries handle repeat violent offenders? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How should countries handle repeat violent offenders?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Basile Morin, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Colorful_neon_street_signs_in_Kabukich%C5%8D,_Shinjuku,_Tokyo.jpg",
+   "title": "Colorful neon street signs in Kabukichō, Shinjuku, Tokyo.jpg",
+   "q": "Tokyo street"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: Wiiii, CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Japan_2010.jpg",
+   "title": "Supreme Court of Japan 2010.jpg",
+   "q": "Japan Supreme Court"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: Nesnad, 2016, CC BY-SA 4.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Police-terrorist-hostage-demonstration-shimbashi-japan-2016-2-10.webm",
+   "title": "Police-terrorist-hostage-demonstration-shimbashi-japan-2016-2-10.webm",
+   "q": "Japan police",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: Nesnad, 2016, CC BY-SA 4.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Police-terrorist-hostage-demonstration-shimbashi-japan-2016-2-10.webm",
+   "title": "Police-terrorist-hostage-demonstration-shimbashi-japan-2016-2-10.webm",
+   "q": "Japan police",
+   "seg": 1
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "FILE FOOTAGE: Nesnad, 2016, CC BY-SA 4.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Police-terrorist-hostage-demonstration-shimbashi-japan-2016-2-10.webm",
+   "title": "Police-terrorist-hostage-demonstration-shimbashi-japan-2016-2-10.webm",
+   "q": "Japan police",
+   "seg": 2
+  }
+ ],
+ "ipa": {
+  "way-mahtsoo": "weɪˈmɑːtsuː",
+  "yah-mah-yoo-ree-en": "jɑːmɑːjʊɹiˈɛn",
+  "tuh-kah-shee": "təˈkɑːʃi",
+  "nee-shee-yah-muh": "ˌniːʃiˈjɑːmə"
+ },
+ "ms_voice": "en-US-Serena:DragonHDLatestNeural",
+ "ms_fallback": "en-US-SerenaMultilingualNeural",
+ "ms_rate": "+0%",
+ "ms_pitch": "+0Hz",
+ "ms_volume": "+0%",
+ "ms_punch": "soft"
+}
