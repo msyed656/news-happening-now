@@ -1,12 +1,6 @@
 {
  "checks": [
   {
-   "at": "2026-12-22T21:44:45.366Z",
-   "ok": true,
-   "problems": [],
-   "actions": []
-  },
-  {
    "at": "2026-12-22T21:45:58.072Z",
    "ok": true,
    "problems": [],
@@ -9625,6 +9619,31 @@
      "detail": "The script did not pass the format gate.",
      "fix": "retry",
      "log": "make\tMake the video\t2026-12-28T10:49:03.9204667Z if (!out) throw new Error('script failed the format gate');\nmake\tMake the video\t2026-12-28T10:49:03.9205788Z Error: script failed the format gate\nmake\tMake the video\t2026-12-28T10:49:03.9311070Z ##[error]Process completed with exit code 1."
+    }
+   ],
+   "actions": []
+  },
+  {
+   "at": "2026-12-28T11:54:31.801Z",
+   "ok": false,
+   "problems": [
+    {
+     "what": "Run 52279982167 failed",
+     "detail": "No story passed the fact check this hour (fewer than 2 independent outlets). Nothing was published, on purpose.",
+     "fix": "retry",
+     "log": "make\tMake the video\t2026-12-28T11:09:39.1633889Z if (!story) throw new Error('no candidate had 2+ independent sources; nothing made');\nmake\tMake the video\t2026-12-28T11:09:39.1635337Z Error: no candidate had 2+ independent sources; nothing made\nmake\tMake the video\t2026-12-28T11:09:39.1707857Z ##[error]Process completed with exit code 1."
+    },
+    {
+     "what": "Run 52279443186 failed",
+     "detail": "No story passed the fact check this hour (fewer than 2 independent outlets). Nothing was published, on purpose.",
+     "fix": "retry",
+     "log": "make\tMake the video\t2026-12-28T10:56:14.0254187Z if (!story) throw new Error('no candidate had 2+ independent sources; nothing made');\nmake\tMake the video\t2026-12-28T10:56:14.0255246Z Error: no candidate had 2+ independent sources; nothing made\nmake\tMake the video\t2026-12-28T10:56:14.0377362Z ##[error]Process completed with exit code 1."
+    },
+    {
+     "what": "Run 52265197441 failed",
+     "detail": "The script did not pass the format gate.",
+     "fix": "retry",
+     "log": "make\tUNKNOWN STEP\t2026-12-28T10:43:37.1343237Z (node:3649) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.\nmake\tUNKNOWN STEP\t2026-12-28T10:49:03.9204677Z if (!out) throw new Error('script failed the format gate');\nmake\tUNKNOWN STEP\t2026-12-28T10:49:03.9205793Z Error: script failed the format gate\nmake\tUNKNOWN STEP\t2026-12-28T10:49:03.9311083Z ##[error]Process completed with exit code 1.\nmake\tUNKNOWN STEP\t2026-12-28T10:49:04.9147156Z ^[[36;1mgit commit -qm \"story: $(cat .last-story 2>/dev/null || echo failed run)\"^[[0m\nmake\tUNKNOWN STEP\t2026-12-28T10:49:04.9147794Z ^[[36;1m# several runs can finish together: retry, and on a clash keep this run's records (never fails the run)^[[0m"
     }
    ],
    "actions": []
