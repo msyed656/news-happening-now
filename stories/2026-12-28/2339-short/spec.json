@@ -1,0 +1,185 @@
+{
+ "id": "2339-short",
+ "flavor": "care",
+ "format": "short",
+ "style": "editorial",
+ "tone": "tragedy",
+ "comp": "studio",
+ "voice": "ms:en-US-SerenaMultilingualNeural",
+ "date": "Dec 28, 2026",
+ "region": "Japan",
+ "title": "Japan Executes 2 Death Row Inmates Including Care Home Killer #shorts",
+ "story": "Japan executes 2 death row inmates including 2016 care home killer Satoshi Uematsu and Shozo Nishiyama",
+ "sources": [
+  "ABC News: https://abcnews.com/International/wireStory/japan-executes-2-death-row-inmates-including-2016-139201601",
+  "El-Balad: https://el-balad.com/17080322",
+  "The Asahi Shimbun: https://www.asahi.com/ajw/articles/17169914",
+  "Daily Star: https://www.dailystar.co.uk/news/world-news/two-executions-japan-death-row-38016825",
+  "Anadolu Agency: https://www.aa.com.tr/en/asia-pacific/japan-executes-2-inmates-including-killer-of-19-people-at-care-facility/4173928"
+ ],
+ "image_queries": [
+  "Tokyo District Court",
+  "Sagamihara Kanagawa"
+ ],
+ "footage_queries": [
+  "Japan prison gate",
+  "Tokyo street sign",
+  "Sagamihara care home",
+  "Japan Ministry of Justice",
+  "Supreme Court of Japan"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "Japan executed two death row inmates by hanging on Monday, December 28, 2026.",
+   "src": "ABC News",
+   "vis": {
+    "type": "headline",
+    "kicker": "JAPAN EXECUTIONS",
+    "big": "Two Inmates | Executed",
+    "sub": "December 28, 2026",
+    "subAt": "December",
+    "photo": "img-2.jpg",
+    "see": "Tokyo District Court",
+    "credit": "File photo: Kakidai, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "01-photo",
+   "text": "Satoshi Uematsu was executed for a 2016 mass stabbing attack at a care facility, according to ABC News, El-Balad, The Asahi Shimbun, Daily Star, and Anadolu Agency.",
+   "src": "ABC News",
+   "vis": {
+    "type": "photo",
+    "photo": "img-0.jpg",
+    "caption": "Satoshi Uematsu executed",
+    "at": "Uematsu",
+    "see": "Sagamihara Kanagawa",
+    "credit": "File photo: user:alberth2, Public domain"
+   },
+   "say": "Satoshi Wem-atsoo was executed for a 2016 mass stabbing attack at a care facility, according to ABC News, El-ballahd, The Asahi Shimbun, Daily Star, and Anadolu Agency."
+  },
+  {
+   "id": "02-number",
+   "text": "The Asahi Shimbun states that the attack killed 19 disabled people and injured 26 others at the Yamayuri-en residential center in Sagamihara.",
+   "src": "The Asahi Shimbun",
+   "vis": {
+    "type": "number",
+    "title": "Casualties",
+    "items": [
+     {
+      "value": "19",
+      "label": "disabled people killed",
+      "at": "19"
+     },
+     {
+      "value": "26",
+      "label": "injured",
+      "at": "26"
+     }
+    ]
+   },
+   "say": "The Asahi Shimbun states that the attack killed 19 disabled people and injured 26 others at the yah-mah-yuri-en residential center in Sah-gah-mee-hah-ra."
+  },
+  {
+   "id": "03-headline",
+   "text": "Shozo Nishiyama was also executed for a 1992 murder-robbery.",
+   "src": "Daily Star",
+   "vis": {
+    "type": "headline",
+    "kicker": "SECOND EXECUTION",
+    "big": "Shozo Nishiyama | 1992 Case",
+    "sub": "Murder robbery conviction",
+    "subAt": "Nishiyama",
+    "photo": "img-1.jpg",
+    "see": "Supreme Court of Japan",
+    "credit": "File photo: Nesnad, CC BY 4.0"
+   },
+   "say": "Shozo Nish-ee-yahmah was also executed for a 1992 murder-robbery."
+  },
+  {
+   "id": "04-quote",
+   "text": "Justice Minister Takashi Yamashita said it was a serious case that sent shock waves across society.",
+   "src": "ABC News",
+   "vis": {
+    "type": "quote",
+    "quote": "It was a serious case that sent shock waves across society",
+    "who": "Takashi Yamashita, Justice Minister",
+    "at": "Yamashita"
+   },
+   "say": "Justice Minister Tuh-kah-shee Yamahsheeta said it was a serious case that sent shock waves across society."
+  },
+  {
+   "id": "05-number",
+   "text": "El-Balad notes that 97 people are currently on death row in Japan.",
+   "src": "El-Balad",
+   "vis": {
+    "type": "number",
+    "title": "Death Row",
+    "items": [
+     {
+      "value": "97",
+      "label": "inmates on death row",
+      "at": "97"
+     }
+    ]
+   },
+   "say": "El-ballahd notes that 97 people are currently on death row in Japan."
+  },
+  {
+   "id": "06-outro",
+   "text": "How can society better protect vulnerable people in care facilities? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How can society better protect vulnerable people?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: user:alberth2, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Sagamihara_in_Kanagawa_Prefecture.png",
+   "title": "Sagamihara in Kanagawa Prefecture.png",
+   "q": "Sagamihara Kanagawa"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: Nesnad, CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Japan_2017_6_16_various_1.jpg",
+   "title": "Supreme Court of Japan 2017 6 16 various 1.jpg",
+   "q": "Supreme Court of Japan"
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: Kakidai, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Tokyo_District_Court_Tachikawa.jpg",
+   "title": "Tokyo District Court Tachikawa.jpg",
+   "q": "Tokyo District Court"
+  },
+  {
+   "file": "img-3.jpg",
+   "credit": "File photo: Ebiebi2, CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Kanagawa_Pref_and_Sagamihara_City_Country_Sign_1.jpg",
+   "title": "Kanagawa Pref and Sagamihara City Country Sign 1.jpg",
+   "q": "Sagamihara Kanagawa"
+  }
+ ],
+ "clips": [],
+ "ipa": {
+  "Wem-atsoo": "wɛmˈɑːtsuː",
+  "El-ballahd": "ɛlˈbɑːlɑːd",
+  "yah-mah-yuri-en": "jɑːmɑːjʊɹiˈɛn",
+  "Sah-gah-mee-hah-ra": "sɑːɡɑːmiˈhɑːɹə",
+  "Nish-ee-yahmah": "niːʃiˈjɑːmə",
+  "Tuh-kah-shee": "təˈkɑːʃi",
+  "Yamahsheeta": "jɑːmɑːˈʃiːtə"
+ },
+ "ms_voice": "en-US-Serena:DragonHDLatestNeural",
+ "ms_fallback": "en-US-SerenaMultilingualNeural",
+ "ms_rate": "+0%",
+ "ms_pitch": "+0Hz",
+ "ms_volume": "+0%",
+ "ms_punch": "soft"
+}
