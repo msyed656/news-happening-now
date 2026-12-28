@@ -1,23 +1,6 @@
 {
  "checks": [
   {
-   "at": "2026-12-23T00:41:38.273Z",
-   "ok": false,
-   "problems": [
-    {
-     "what": "Hourly Short is late",
-     "detail": "last one uploaded 3.4 h ago: https://youtube.com/shorts/SN1aKaWPv5Q"
-    },
-    {
-     "what": "Run 51193865954 failed",
-     "detail": "The script did not pass the format gate.",
-     "fix": "retry",
-     "log": "make\tUNKNOWN STEP\t2026-12-22T23:39:01.4813770Z editor: scene 5: Replaced vague/invalid source domain and removed loaded word\nmake\tUNKNOWN STEP\t2026-12-22T23:39:02.3489238Z if (long ? spoken < 1100 : spoken < 80 || spoken > 160) throw new Error(`bad length ${spoken} words`);\nmake\tUNKNOWN STEP\t2026-12-22T23:39:02.3490173Z Error: bad length 169 words\nmake\tUNKNOWN STEP\t2026-12-22T23:39:02.3590640Z ##[error]Process completed with exit code 1.\nmake\tUNKNOWN STEP\t2026-12-22T23:39:02.7806910Z ^[[36;1mgit commit -qm \"story: $(cat .last-story 2>/dev/null || echo failed run)\"^[[0m\nmake\tUNKNOWN STEP\t2026-12-22T23:39:02.7807422Z ^[[36;1m# several runs can finish together: retry, and on a clash keep this run's records (never fails the run)^[[0m"
-    }
-   ],
-   "actions": []
-  },
-  {
    "at": "2026-12-23T00:45:54.901Z",
    "ok": false,
    "problems": [
@@ -9784,6 +9767,31 @@
   },
   {
    "at": "2026-12-28T15:12:44.161Z",
+   "ok": false,
+   "problems": [
+    {
+     "what": "Run 52316903502 failed",
+     "detail": "No story passed the fact check this hour (fewer than 2 independent outlets). Nothing was published, on purpose.",
+     "fix": "retry",
+     "log": "make\tMake the video\t2026-12-28T15:10:41.0421092Z if (!cands.length && !process.env.BRIEF) throw new Error('no new trending world story found');\nmake\tMake the video\t2026-12-28T15:10:41.0421958Z Error: no new trending world story found\nmake\tMake the video\t2026-12-28T15:10:41.0471963Z ##[error]Process completed with exit code 1."
+    },
+    {
+     "what": "Run 52311487451 failed",
+     "detail": "Network or Gemini rate-limit hiccup.",
+     "fix": "retry",
+     "log": "make\tMake the video\t2026-12-28T14:41:44.0166173Z   throw new Error('Gemini kept failing');\nmake\tMake the video\t2026-12-28T14:41:44.0166889Z Error: Gemini kept failing\nmake\tMake the video\t2026-12-28T14:41:44.0269576Z ##[error]Process completed with exit code 1."
+    },
+    {
+     "what": "Run 52301294931 failed",
+     "detail": "No story passed the fact check this hour (fewer than 2 independent outlets). Nothing was published, on purpose.",
+     "fix": "retry",
+     "log": "make\tUNKNOWN STEP\t2026-12-28T13:39:29.4216570Z (node:3647) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.\nmake\tUNKNOWN STEP\t2026-12-28T13:40:36.7410717Z if (!cands.length && !process.env.BRIEF) throw new Error('no new trending world story found');\nmake\tUNKNOWN STEP\t2026-12-28T13:40:36.7411404Z Error: no new trending world story found\nmake\tUNKNOWN STEP\t2026-12-28T13:40:36.7463218Z ##[error]Process completed with exit code 1.\nmake\tUNKNOWN STEP\t2026-12-28T13:40:37.2529002Z ^[[36;1mgit commit -qm \"story: $(cat .last-story 2>/dev/null || echo failed run)\"^[[0m\nmake\tUNKNOWN STEP\t2026-12-28T13:40:37.2529453Z ^[[36;1m# several runs can finish together: retry, and on a clash keep this run's records (never fails the run)^[[0m"
+    }
+   ],
+   "actions": []
+  },
+  {
+   "at": "2026-12-28T15:40:59.539Z",
    "ok": false,
    "problems": [
     {
