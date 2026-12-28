@@ -1,25 +1,6 @@
 {
  "checks": [
   {
-   "at": "2026-12-23T06:46:42.508Z",
-   "ok": false,
-   "problems": [
-    {
-     "what": "Run 51248557715 failed",
-     "detail": "Azure voice failed: check AZURE_SPEECH_KEY / region, or the free monthly limit.",
-     "fix": "human",
-     "log": "make\tUNKNOWN STEP\t2026-12-23T05:13:08.3843252Z Error: pronunciation still wrong for: Urumqi (add a respelling to kit/qa/news-terms.tsv); not uploaded\nmake\tUNKNOWN STEP\t2026-12-23T05:13:08.3900825Z UPLOAD FAILED: \nmake\tUNKNOWN STEP\t2026-12-23T05:13:08.4276228Z ##[error]Process completed with exit code 1.\nmake\tUNKNOWN STEP\t2026-12-23T05:13:09.3792683Z (node:4783) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.\nmake\tUNKNOWN STEP\t2026-12-23T05:13:10.0062617Z ^[[36;1mgit commit -qm \"story: $(cat .last-story 2>/dev/null || echo failed run)\"^[[0m\nmake\tUNKNOWN STEP\t2026-12-23T05:13:10.0063134Z ^[[36;1m# several runs can finish together: retry, and on a clash keep this run's records (never fails the run)^[[0m"
-    },
-    {
-     "what": "Run 51243104784 failed",
-     "detail": "Unknown error, see the run log",
-     "fix": "human",
-     "log": "make\tMake the video\t2026-12-23T06:02:24.6432390Z if (spec.pronunciation_hold?.length) throw new Error(`pronunciation still wrong for: ${spec.pronunciation_hold.join(', ')} (add a respelling to kit/qa/news-terms.tsv); not uploaded`);\nmake\tMake the video\t2026-12-23T06:02:24.6434066Z Error: pronunciation still wrong for: Duongs (add a respelling to kit/qa/news-terms.tsv); not uploaded\nmake\tMake the video\t2026-12-23T06:02:24.6486189Z UPLOAD FAILED: \nmake\tMake the video\t2026-12-23T06:02:24.7632255Z ##[error]Process completed with exit code 1."
-    }
-   ],
-   "actions": []
-  },
-  {
    "at": "2026-12-23T07:08:03.825Z",
    "ok": false,
    "problems": [
@@ -9906,6 +9887,19 @@
   },
   {
    "at": "2026-12-28T21:28:12.653Z",
+   "ok": false,
+   "problems": [
+    {
+     "what": "Run 52374564233 failed",
+     "detail": "The script did not pass the format gate.",
+     "fix": "retry",
+     "log": "make\tMake the video\t2026-12-28T21:26:32.3488674Z if (!out) throw new Error('script failed the format gate');\nmake\tMake the video\t2026-12-28T21:26:32.3490023Z Error: script failed the format gate\nmake\tMake the video\t2026-12-28T21:26:32.3607534Z ##[error]Process completed with exit code 1."
+    }
+   ],
+   "actions": []
+  },
+  {
+   "at": "2026-12-28T21:30:23.830Z",
    "ok": false,
    "problems": [
     {
