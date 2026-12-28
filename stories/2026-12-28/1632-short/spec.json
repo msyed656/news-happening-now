@@ -1,0 +1,212 @@
+{
+ "id": "1632-short",
+ "flavor": "news",
+ "format": "short",
+ "style": "journalism",
+ "tone": "conflict",
+ "comp": "studio",
+ "voice": "ms:en-US-BrianNeural",
+ "date": "Dec 28, 2026",
+ "region": "Cuba",
+ "title": "US Air Strikes Target Cuba As Leaders Condemn Attack #shorts",
+ "story": "World leaders react to U.S. attack on Cuba, predominantly with condemnation",
+ "sources": [
+  "Texas Public Radio: https://www.tpr.org/government-politics/2026-12-28/world-leaders-react-to-u-s-attack-on-cuba-predominantly-with-condemnation",
+  "The Guardian: https://www.theguardian.com/world/2026/dec/28/cuba-president-miguel-diaz-canel-accuses-us-unjustified-attack-world-leaders-condemn-strike",
+  "WESH: https://www.wesh.com/article/world-leaders-react-us-strikes-cuba/74802375",
+  "The Hill: https://thehill.com/homenews/administration/6304225-trump-warns-cuba-military-strikes/",
+  "Yahoo: https://www.yahoo.com/news/world/articles/world-governments-react-trumps-cuba-124411221.html"
+ ],
+ "image_queries": [
+  "Havana harbor",
+  "Miguel Diaz-Canel"
+ ],
+ "footage_queries": [
+  "Havana port Cuba",
+  "US F-35 fighter jet",
+  "White House Washington",
+  "Havana coastline",
+  "United Nations headquarters",
+  "US military jets",
+  "Havana buildings",
+  "Capitol building Washington",
+  "Havana city",
+  "Cuba flag"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "The Guardian reports the U.S. military launched airstrikes against Cuba overnight, dropping 32 bombs on the port of Havana.",
+   "src": "The Guardian",
+   "vis": {
+    "type": "headline",
+    "kicker": "US AIRSTRIKES",
+    "big": "32 Bombs Dropped | On Havana Port",
+    "sub": "The Guardian reports",
+    "subAt": "reports",
+    "photo": "img-0.jpg",
+    "see": "Havana harbor",
+    "credit": "File photo: Bibliographisches Institut Leipzig, Public domain"
+   }
+  },
+  {
+   "id": "01-quote",
+   "text": "President Trump said the strikes targeted a military base, a military facility, and a naval shipyard to eliminate offensive weapons.",
+   "src": "The Guardian, WESH, The Hill",
+   "vis": {
+    "type": "quote",
+    "quote": "Our strike on Cuba was completely successful.",
+    "who": "Donald Trump, U.S. President",
+    "at": "Trump",
+    "photo": "img-1.jpg",
+    "see": "Donald Trump",
+    "credit": "FILE FOOTAGE: Joint Task Force Guantanamo Public Affairs, 2015, Public domain (US government, DVIDS)",
+    "bg": "clip-3.mp4"
+   }
+  },
+  {
+   "id": "02-headline",
+   "text": "Texas Public Radio says the Brazilian Foreign Ministry called the attack a flagrant violation of international law and the United Nations Charter.",
+   "src": "Texas Public Radio",
+   "vis": {
+    "type": "headline",
+    "kicker": "INTERNATIONAL REACTION",
+    "big": "Brazil Condemns | US Attack",
+    "sub": "Texas Public Radio says",
+    "subAt": "says",
+    "photo": "clip-3.mp4",
+    "see": "Brasilia cityscape",
+    "credit": "FILE FOOTAGE: Joint Task Force Guantanamo Public Affairs, 2015, Public domain (US government, DVIDS)"
+   }
+  },
+  {
+   "id": "03-quote",
+   "text": "The Guardian reports French President Emmanuel Macron said the strikes were carried out in violation of international law.",
+   "src": "The Guardian, Texas Public Radio",
+   "vis": {
+    "type": "quote",
+    "quote": "carried out in violation of international law",
+    "who": "Emmanuel Macron, French President",
+    "at": "Macron",
+    "photo": "img-2.jpg",
+    "see": "Emmanuel Macron",
+    "credit": "File photo: Photo Claude TRUONG-NGOC, CC BY-SA 3.0"
+   },
+   "say": "The Guardian reports French President Emmanuel Mac-ron said the strikes were carried out in violation of international law."
+  },
+  {
+   "id": "04-number",
+   "text": "The Hill reports one person was injured, and Secretary of State Marco Rubio is engaging in phone conversations with top Cuban officials.",
+   "src": "The Hill, The Guardian, WESH",
+   "vis": {
+    "type": "number",
+    "title": "Reported Casualties",
+    "items": [
+     {
+      "value": "1",
+      "label": "person injured",
+      "at": "person"
+     }
+    ]
+   }
+  },
+  {
+   "id": "05-outro",
+   "text": "How can international law prevent further escalation between Washington and Havana? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How can law stop escalation?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Bibliographisches Institut Leipzig, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Havana_Harbor_entrance.jpg",
+   "title": "Havana Harbor entrance.jpg",
+   "q": "Havana harbor"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: The White House, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Donald_Trump_and_Marjorie_Taylor_Greene_in_May_2025.jpg",
+   "title": "Donald Trump and Marjorie Taylor Greene in May 2025.jpg",
+   "q": "Donald Trump"
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: Photo Claude TRUONG-NGOC, CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Emmanuel_Macron_par_Claude_Truong-Ngoc_avril_2015.jpg",
+   "title": "Emmanuel Macron par Claude Truong-Ngoc avril 2015.jpg",
+   "q": "Emmanuel Macron"
+  },
+  {
+   "file": "img-3.jpg",
+   "credit": "File photo: Detroit Publishing Company, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Havana_-_Harbor_and_Muelle_Luz.jpg",
+   "title": "Havana - Harbor and Muelle Luz.jpg",
+   "q": "Havana harbor"
+  },
+  {
+   "file": "img-4.jpg",
+   "credit": "File photo: Press Service of the President of the Republic of Azerbaijan, CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Ilham_Aliyev_met_with_President_of_Cuba_Miguel_Diaz-Canel_05.jpg",
+   "title": "Ilham Aliyev met with President of Cuba Miguel Diaz-Canel 05.jpg",
+   "q": "Miguel Diaz-Canel"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: Miami Police Department, 2023, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:THE_CITY_-_Miami_Police_Patrol_-_Little_Havana_(Ep.1).webm",
+   "title": "THE CITY - Miami Police Patrol - Little Havana (Ep.1).webm",
+   "q": "Havana city",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: Miami Police Department, 2023, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:THE_CITY_-_Miami_Police_Patrol_-_Little_Havana_(Ep.1).webm",
+   "title": "THE CITY - Miami Police Patrol - Little Havana (Ep.1).webm",
+   "q": "Havana city",
+   "seg": 1
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "FILE FOOTAGE: Miami Police Department, 2023, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:THE_CITY_-_Miami_Police_Patrol_-_Little_Havana_(Ep.1).webm",
+   "title": "THE CITY - Miami Police Patrol - Little Havana (Ep.1).webm",
+   "q": "Havana city",
+   "seg": 2
+  },
+  {
+   "file": "clip-3.mp4",
+   "credit": "FILE FOOTAGE: Joint Task Force Guantanamo Public Affairs, 2015, Public domain (US government, DVIDS)",
+   "old": true,
+   "rel": true,
+   "page": "https://www.dvidshub.net/video/408746/life-guantanamo",
+   "title": "Life on Guantanamo",
+   "q": "Cuba flag",
+   "seg": 0
+  }
+ ],
+ "ipa": {
+  "Mac-ron": "mækɹˈɑːn"
+ },
+ "ms_voice": "en-US-Brian:DragonHDLatestNeural",
+ "ms_fallback": "en-US-BrianNeural",
+ "ms_rate": "+0%",
+ "ms_pitch": "+0Hz",
+ "ms_volume": "+0%",
+ "ms_punch": "soft"
+}
