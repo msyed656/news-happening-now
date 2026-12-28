@@ -1,19 +1,6 @@
 {
  "checks": [
   {
-   "at": "2026-12-22T23:35:27.116Z",
-   "ok": false,
-   "problems": [
-    {
-     "what": "Hourly Short is late",
-     "detail": "last one uploaded 2.3 h ago: https://youtube.com/shorts/SN1aKaWPv5Q"
-    }
-   ],
-   "actions": [
-    "restarted the hourly Short chain"
-   ]
-  },
-  {
    "at": "2026-12-22T23:40:19.581Z",
    "ok": false,
    "problems": [
@@ -9746,6 +9733,31 @@
   },
   {
    "at": "2026-12-28T13:42:23.579Z",
+   "ok": false,
+   "problems": [
+    {
+     "what": "Run 52301294931 failed",
+     "detail": "No story passed the fact check this hour (fewer than 2 independent outlets). Nothing was published, on purpose.",
+     "fix": "retry",
+     "log": "make\tMake the video\t2026-12-28T13:40:36.7410714Z if (!cands.length && !process.env.BRIEF) throw new Error('no new trending world story found');\nmake\tMake the video\t2026-12-28T13:40:36.7411401Z Error: no new trending world story found\nmake\tMake the video\t2026-12-28T13:40:36.7463193Z ##[error]Process completed with exit code 1."
+    },
+    {
+     "what": "Run 52290699358 failed",
+     "detail": "Azure voice failed: check AZURE_SPEECH_KEY / region, or the free monthly limit.",
+     "fix": "human",
+     "log": "make\tMake the video\t2026-12-28T13:23:55.8456250Z   5.3  City Council's Latest Effort To Pass Budget Fails With 2 Days Left Before Government Shutdown (Block Club Chicago, NBC 5 Chicago, Crain's Chicago Business, WGN-TV)\nmake\tMake the video\t2026-12-28T13:26:15.0060537Z if (!out) throw new Error('script failed the format gate');\nmake\tMake the video\t2026-12-28T13:26:15.0061042Z Error: script failed the format gate\nmake\tMake the video\t2026-12-28T13:26:15.0155887Z ##[error]Process completed with exit code 1."
+    },
+    {
+     "what": "Run 52279982167 failed",
+     "detail": "No story passed the fact check this hour (fewer than 2 independent outlets). Nothing was published, on purpose.",
+     "fix": "retry",
+     "log": "make\tUNKNOWN STEP\t2026-12-28T11:09:16.1317009Z (node:4218) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.\nmake\tUNKNOWN STEP\t2026-12-28T11:09:39.1633895Z if (!story) throw new Error('no candidate had 2+ independent sources; nothing made');\nmake\tUNKNOWN STEP\t2026-12-28T11:09:39.1635350Z Error: no candidate had 2+ independent sources; nothing made\nmake\tUNKNOWN STEP\t2026-12-28T11:09:39.1707887Z ##[error]Process completed with exit code 1.\nmake\tUNKNOWN STEP\t2026-12-28T11:09:39.9618625Z ^[[36;1mgit commit -qm \"story: $(cat .last-story 2>/dev/null || echo failed run)\"^[[0m\nmake\tUNKNOWN STEP\t2026-12-28T11:09:39.9619202Z ^[[36;1m# several runs can finish together: retry, and on a clash keep this run's records (never fails the run)^[[0m"
+    }
+   ],
+   "actions": []
+  },
+  {
+   "at": "2026-12-28T13:48:38.221Z",
    "ok": false,
    "problems": [
     {
