@@ -1,0 +1,193 @@
+{
+ "id": "1309-short",
+ "flavor": "care",
+ "format": "short",
+ "style": "journalism",
+ "tone": "serious",
+ "comp": "studio",
+ "voice": "ms:en-US-SerenaMultilingualNeural",
+ "date": "Dec 28, 2026",
+ "region": "Cuba",
+ "title": "US Strikes Havana Facility As Stock Futures Fall #shorts",
+ "story": "U.S. Stock Futures Fall After Trump Says U.S. Struck Cuba",
+ "sources": [
+  "BBC: https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
+  "The Hill: https://thehill.com/policy/defense/6303450-us-military-strikes-cuba-facility/",
+  "Insider: https://www.businessinsider.com/stock-markets-change-us-military-strike-cuba-trump-drone-missile-2026-12",
+  "DW: https://www.dw.com/en/trump-says-us-military-launched-strike-on-cuba/a-80303103?maca=en-rss-en-all-1573-rdf",
+  "The Independent: https://www.independent.co.uk/news/world/europe/donald-trump-cuba-russia-putin-b3109081.html"
+ ],
+ "image_queries": [
+  "Port of Havana",
+  "Donald Trump"
+ ],
+ "footage_queries": [
+  "Port of Havana",
+  "Havana skyline",
+  "US fighter jets",
+  "Wall Street trading floor",
+  "Havana naval base",
+  "US Capitol building",
+  "White House Washington",
+  "Havana harbor",
+  "US dollar currency",
+  "Havana waterfront"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "U.S. fighter jets dropped 32 bombs on a naval shipyard in Havana after President Trump said the country threatened the homeland.",
+   "src": "BBC",
+   "vis": {
+    "type": "headline",
+    "kicker": "HAVANA STRIKE",
+    "big": "US Jets Drop 32 Bombs On Cuba",
+    "sub": "Precision strike targets drone programs",
+    "subAt": "strike",
+    "photo": "img-0.jpg",
+    "see": "Port of Havana",
+    "credit": "File photo: kuhnmi, CC BY 2.0"
+   }
+  },
+  {
+   "id": "01-number",
+   "text": "Nasdaq futures fell 0.93 percent and Bitcoin dropped 3.1 percent as markets reacted to the sudden military action.",
+   "src": "Insider",
+   "vis": {
+    "type": "number",
+    "title": "Market Impact",
+    "items": [
+     {
+      "value": "0.93%",
+      "label": "Nasdaq futures",
+      "at": "fell"
+     },
+     {
+      "value": "3.1%",
+      "label": "Bitcoin dropped",
+      "at": "Bitcoin"
+     }
+    ]
+   }
+  },
+  {
+   "id": "02-quote",
+   "text": "Defense Secretary Pete Hegseth said the U.S. will not tolerate attack drones in reach of our shores.",
+   "src": "The Hill",
+   "vis": {
+    "type": "quote",
+    "quote": "The U.S. will not tolerate such weapons in reach of our shores and homeland.",
+    "who": "Pete Hegseth, Defense Secretary",
+    "at": "tolerate"
+   }
+  },
+  {
+   "id": "03-headline",
+   "text": "Cuban President Miguel Díaz-Canel called the attack completely unjustified and stated Havana would do everything possible to avoid a military escalation.",
+   "src": "BBC",
+   "vis": {
+    "type": "headline",
+    "kicker": "CUBA RESPONDS",
+    "big": "Attack Completely Unjustified",
+    "sub": "Havana seeks to avoid escalation",
+    "subAt": "unjustified",
+    "photo": "img-1.jpg",
+    "see": "Miguel Diaz-Canel",
+    "credit": "File photo: Presidential Executive Office of Russia, CC BY 4.0"
+   }
+  },
+  {
+   "id": "04-headline",
+   "text": "Kremlin aide Yuri Ushakov condemned the operation in the most definitive manner as an act of unprovoked aggression.",
+   "src": "The Independent",
+   "vis": {
+    "type": "headline",
+    "kicker": "KREMLIN CONDEMNS",
+    "big": "Act Of Unprovoked Aggression",
+    "sub": "Moscow criticizes U.S. military action",
+    "subAt": "aggression",
+    "photo": "img-2.jpg",
+    "see": "Kremlin Moscow",
+    "credit": "File photo: Unknown authorUnknown author, Public domain"
+   }
+  },
+  {
+   "id": "05-outro",
+   "text": "How can diplomacy prevent further military escalation between the U.S. and Cuba? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How can diplomacy prevent further military escalation?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: kuhnmi, CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Havana_Port_Sunrise_(28542516448).jpg",
+   "title": "Havana Port Sunrise (28542516448).jpg",
+   "q": "Port of Havana"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: Presidential Executive Office of Russia, CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Vladimir_Putin_and_Miguel_Diaz-Canel_Bermudez_(2022-11-22).jpg",
+   "title": "Vladimir Putin and Miguel Diaz-Canel Bermudez (2022-11-22).jpg",
+   "q": "Miguel Diaz-Canel"
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: Unknown authorUnknown author, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Port_Authority_docks_in_Havana_after_the_hurricane_(Diario_de_la_Marina,_October_22,_1926).jpg",
+   "title": "Port Authority docks in Havana after the hurricane (Diario de la Marina, October 22, 1926).jpg",
+   "q": "Port of Havana"
+  },
+  {
+   "file": "img-3.jpg",
+   "credit": "File photo: Shealeah Craighead, CC BY 3.0 us",
+   "page": "https://commons.wikimedia.org/wiki/File:Donald_Trump_Pope_Francis_Melania_Trump_in_2017.jpg",
+   "title": "Donald Trump Pope Francis Melania Trump in 2017.jpg",
+   "q": "Donald Trump"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: Donald J. Trump, 2017, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Donald_J._Trump_-_THANK_YOU_to_all_of_the_great_men_and_women_at_the_U.S._Customs_and_Border_Protection_facility_in_Yuma,_Arizona_%26_around_the_United_States!.webm",
+   "title": "Donald J. Trump - THANK YOU to all of the great men and women at the U.S. Customs and Border Protection facility in Yuma, Arizona & around the United States!.webm",
+   "q": "Donald Trump",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: Donald J. Trump, 2017, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Donald_J._Trump_-_THANK_YOU_to_all_of_the_great_men_and_women_at_the_U.S._Customs_and_Border_Protection_facility_in_Yuma,_Arizona_%26_around_the_United_States!.webm",
+   "title": "Donald J. Trump - THANK YOU to all of the great men and women at the U.S. Customs and Border Protection facility in Yuma, Arizona & around the United States!.webm",
+   "q": "Donald Trump",
+   "seg": 1
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "FILE FOOTAGE: Donald J. Trump, 2017, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Donald_J._Trump_-_THANK_YOU_to_all_of_the_great_men_and_women_at_the_U.S._Customs_and_Border_Protection_facility_in_Yuma,_Arizona_%26_around_the_United_States!.webm",
+   "title": "Donald J. Trump - THANK YOU to all of the great men and women at the U.S. Customs and Border Protection facility in Yuma, Arizona & around the United States!.webm",
+   "q": "Donald Trump",
+   "seg": 2
+  }
+ ],
+ "ms_voice": "en-US-Serena:DragonHDLatestNeural",
+ "ms_fallback": "en-US-SerenaMultilingualNeural",
+ "ms_rate": "+0%",
+ "ms_pitch": "+0Hz",
+ "ms_volume": "+0%",
+ "ms_punch": "soft"
+}
