@@ -1,0 +1,201 @@
+{
+ "id": "2109-short",
+ "flavor": "news",
+ "format": "short",
+ "style": "editorial",
+ "tone": "conflict",
+ "comp": "studio",
+ "voice": "ms:en-US-BrianNeural",
+ "date": "Dec 28, 2026",
+ "region": "Havana, Cuba",
+ "title": "US Strikes Havana After Trump Invokes Monroe Doctrine #shorts",
+ "story": "Trump invokes the Monroe Doctrine to justify attacking Cuba. Here's its history",
+ "sources": [
+  "The Hill: https://thehill.com/homenews/administration/6304225-trump-warns-cuba-military-strikes/",
+  "Hawai‘i Public Radio: https://www.hawaiipublicradio.org/national-international/2026-12-28/trump-invokes-the-monroe-doctrine-to-justify-attacking-cuba-heres-its-history",
+  "Fox News: https://www.foxnews.com/world/cuba-strikes-put-russia-china-iran-notice-trump-revives-monroe-doctrine",
+  "ABC News: https://abcnews.com/International/wireStory/history-us-cuba-tensions-revolution-trumps-energy-blockade-139205216",
+  "The Guardian: https://www.theguardian.com/us-news/2026/dec/28/first-thing-trump-says-us-has-attacked-cuba"
+ ],
+ "image_queries": [
+  "Havana skyline",
+  "Mar-a-Lago"
+ ],
+ "footage_queries": [
+  "Havana naval shipyard",
+  "Havana military facility",
+  "Mar-a-Lago resort",
+  "White House briefing room",
+  "United Nations headquarters",
+  "US Navy warship",
+  "Havana street scene",
+  "Washington DC capitol",
+  "Palm Beach Florida",
+  "Havana harbor"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "The U.S. military launched overnight strikes hitting a military facility and naval shipyard in Havana.",
+   "src": "The Hill, Fox News, The Guardian",
+   "vis": {
+    "type": "headline",
+    "kicker": "HAVANA STRIKES",
+    "big": "US Military Hits | Havana Facility",
+    "sub": "Overnight strikes",
+    "subAt": "strikes",
+    "photo": "img-0.jpg",
+    "see": "Havana skyline",
+    "credit": "File photo: Flickr User: Kuhnmi, CC BY 2.0"
+   }
+  },
+  {
+   "id": "01-photo",
+   "text": "President Trump announced the operation from Mar-a-Lago, calling it a flawless performance.",
+   "src": "Fox News, The Guardian",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-0.mp4",
+    "see": "Donald Trump",
+    "caption": "Trump announces operation",
+    "at": "Trump",
+    "credit": "FILE FOOTAGE: Natochannel, 2023, Public domain (US government, DVIDS)"
+   }
+  },
+  {
+   "id": "02-quote",
+   "text": "Defense Secretary Pete Hegseth stated the Trump corollary to the Monroe Doctrine is alive and well.",
+   "src": "Hawai‘i Public Radio, Fox News",
+   "vis": {
+    "type": "quote",
+    "quote": "The Trump corollary to the Monroe Doctrine is alive and well.",
+    "who": "Pete Hegseth, Defense Secretary",
+    "at": "well",
+    "bg": "clip-0.mp4",
+    "credit": "FILE FOOTAGE: Natochannel, 2023, Public domain (US government, DVIDS)"
+   }
+  },
+  {
+   "id": "03-headline",
+   "text": "Cuba announced it is severing diplomatic ties with Washington.",
+   "src": "Fox News",
+   "vis": {
+    "type": "headline",
+    "kicker": "DIPLOMATIC TIES",
+    "big": "Cuba Severing | Diplomatic Ties",
+    "sub": "Ties cut with Washington",
+    "subAt": "ties",
+    "photo": "img-2.jpg",
+    "see": "Havana capitol building",
+    "credit": "File photo: Unknown authorUnknown author, Public domain"
+   }
+  },
+  {
+   "id": "04-photo",
+   "text": "Cuban President Miguel Díaz-Canel denied the country developed offensive weapons to attack U.S. territory.",
+   "src": "The Guardian",
+   "vis": {
+    "type": "photo",
+    "photo": "img-3.jpg",
+    "see": "Miguel Diaz-Canel",
+    "caption": "Cuban President denies weapons",
+    "at": "weapons",
+    "credit": "File photo: Press Service of the President of the Republic of Azerbaijan, CC BY 4.0"
+   }
+  },
+  {
+   "id": "05-headline",
+   "text": "Ernesto Soberón Guzmán announced that Havana is calling for emergency U.N. meetings.",
+   "src": "Fox News",
+   "vis": {
+    "type": "headline",
+    "kicker": "UN MEETINGS",
+    "big": "Havana Calls For | Emergency UN Meetings",
+    "sub": "Emergency UN sessions",
+    "subAt": "meetings",
+    "photo": "img-4.jpg",
+    "see": "United Nations headquarters",
+    "credit": "File photo: Hayden Soloviev, CC BY 4.0"
+   }
+  },
+  {
+   "id": "06-outro",
+   "text": "What does invoking the Monroe Doctrine change for Latin American diplomacy? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "What does invoking the Monroe Doctrine change?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Flickr User: Kuhnmi, CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Skyline_of_Vedado_Neighborhood_in_Havana,_Cuba.jpg",
+   "title": "Skyline of Vedado Neighborhood in Havana, Cuba.jpg",
+   "q": "Havana skyline"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: United States House of Representatives - Office of Bradley B, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Bradley_Byrne_and_Donald_Trump_-_2016.jpg",
+   "title": "Bradley Byrne and Donald Trump - 2016.jpg",
+   "q": "Donald Trump"
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: Unknown authorUnknown author, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Havana_Capitol_Building-2.jpg",
+   "title": "Havana Capitol Building-2.jpg",
+   "q": "Havana capitol building"
+  },
+  {
+   "file": "img-3.jpg",
+   "credit": "File photo: Press Service of the President of the Republic of Azerbaijan, CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Ilham_Aliyev_met_with_President_of_Cuba_Miguel_Diaz-Canel_05.jpg",
+   "title": "Ilham Aliyev met with President of Cuba Miguel Diaz-Canel 05.jpg",
+   "q": "Miguel Diaz-Canel"
+  },
+  {
+   "file": "img-4.jpg",
+   "credit": "File photo: Hayden Soloviev, CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:United_Nations_1961_Postage_Stamp_-_UN_Headquarters_Flag.png",
+   "title": "United Nations 1961 Postage Stamp - UN Headquarters Flag.png",
+   "q": "United Nations headquarters"
+  },
+  {
+   "file": "img-5.jpg",
+   "credit": "File photo: Elizabeth K. Joseph from San Francisco, United States, CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Skyline_of_Havana_DSC01711_(37621328844).jpg",
+   "title": "Skyline of Havana DSC01711 (37621328844).jpg",
+   "q": "Havana skyline"
+  },
+  {
+   "file": "img-6.jpg",
+   "credit": "File photo: Kevin McCarthy, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Kevin_McCarthy_visits_Mar-a-Lago_(January_3,_2020)_04.jpg",
+   "title": "Kevin McCarthy visits Mar-a-Lago (January 3, 2020) 04.jpg",
+   "q": "Mar-a-Lago"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: Natochannel, 2023, Public domain (US government, DVIDS)",
+   "old": true,
+   "rel": true,
+   "page": "https://www.dvidshub.net/video/890207/uss-gerald-r-ford-sails-under-nato-command-during-neptune-strike-broll",
+   "title": "USS Gerald R. Ford sails under NATO command during Neptune Strike (BROLL)",
+   "q": "US Navy warship",
+   "seg": 0
+  }
+ ],
+ "ms_voice": "en-US-Brian:DragonHDLatestNeural",
+ "ms_fallback": "en-US-BrianNeural",
+ "ms_rate": "+0%",
+ "ms_pitch": "+0Hz",
+ "ms_volume": "+0%",
+ "ms_punch": "soft"
+}
