@@ -1,12 +1,6 @@
 {
  "checks": [
   {
-   "at": "2026-12-22T12:14:54.881Z",
-   "ok": true,
-   "problems": [],
-   "actions": []
-  },
-  {
    "at": "2026-12-22T12:17:35.071Z",
    "ok": true,
    "problems": [],
@@ -9461,7 +9455,30 @@
     }
    ],
    "actions": []
+  },
+  {
+   "at": "2026-12-28T02:46:31.908Z",
+   "ok": false,
+   "problems": [
+    {
+     "what": "4-hourly long-form is late",
+     "detail": "last one uploaded 7.1 h ago: https://youtube.com/shorts/5yjgkAk5qkc"
+    },
+    {
+     "what": "Run 52201697165 failed",
+     "detail": "The script did not pass the format gate.",
+     "fix": "retry",
+     "log": "make\tMake the video\t2026-12-28T02:44:59.6474192Z if (!out) throw new Error('script failed the format gate');\nmake\tMake the video\t2026-12-28T02:44:59.6475104Z Error: script failed the format gate\nmake\tMake the video\t2026-12-28T02:44:59.6545467Z ##[error]Process completed with exit code 1."
+    },
+    {
+     "what": "Run 52191927739 failed",
+     "detail": "Azure voice failed: check AZURE_SPEECH_KEY / region, or the free monthly limit.",
+     "fix": "human",
+     "log": "make\tUNKNOWN STEP\t2026-12-28T01:24:16.3390556Z research \"Mayor Brandon Johnson, Chicago City Council fails to pass budget vote in special meeting ahead of government shutdown deadline\": 3 independent articles (chicago.suntimes.com, blockclubchicago.org, nbcchicago.com)\nmake\tUNKNOWN STEP\t2026-12-28T01:25:12.8036848Z if (!out) throw new Error('script failed the format gate');\nmake\tUNKNOWN STEP\t2026-12-28T01:25:12.8041892Z Error: script failed the format gate\nmake\tUNKNOWN STEP\t2026-12-28T01:25:12.8136922Z ##[error]Process completed with exit code 1.\nmake\tUNKNOWN STEP\t2026-12-28T01:25:13.4925874Z ^[[36;1mgit commit -qm \"story: $(cat .last-story 2>/dev/null || echo failed run)\"^[[0m\nmake\tUNKNOWN STEP\t2026-12-28T01:25:13.4926367Z ^[[36;1m# several runs can finish together: retry, and on a clash keep this run's records (never fails the run)^[[0m"
+    }
+   ],
+   "actions": []
   }
  ],
- "status": "4-hourly long-form is late; Run 52191927739 failed"
+ "status": "4-hourly long-form is late; Run 52201697165 failed; Run 52191927739 failed"
 }
