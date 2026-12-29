@@ -1,0 +1,140 @@
+{
+ "id": "1838-short",
+ "flavor": "mystery",
+ "format": "short",
+ "style": "journalism",
+ "tone": "tragedy",
+ "comp": "studio",
+ "voice": "ms:en-US-SerenaMultilingualNeural",
+ "date": "Dec 29, 2026",
+ "region": "Mozambique",
+ "title": "34 Men Beheaded After Church Attack in Northern Mozambique #shorts",
+ "story": "34 men beheaded after being kidnapped from church in Mozambique, aid group says",
+ "sources": [
+  "National Catholic Register: https://www.ncregister.com/cna/34-kidnapped-christians-found-beheaded-in-mozambique",
+  "CBS News: https://www.cbsnews.com/news/men-beheaded-kidnapped-catholic-church-mozambique/",
+  "Crux: https://cruxnow.com/church-in-africa/2026/12/at-least-34-christians-beheaded-in-mozambique-after-attack-on-church/",
+  "The Catholic Spirit: https://www.thecatholicspirit.com/news/nation-and-world/in-mozambique-christians-beheaded-kidnapped-before-christmas/",
+  "The Gateway Pundit: https://www.thegatewaypundit.com/2026/12/isis-stormed-church-mozambique-took-men-beheaded-34/"
+ ],
+ "image_queries": [
+  "Niassa Province Mozambique",
+  "Maputo Cathedral"
+ ],
+ "footage_queries": [
+  "Mozambique village",
+  "Mozambique church",
+  "Mozambique police",
+  "Niassa province landscape",
+  "Cabo Delgado refugees",
+  "Mozambique cathedral",
+  "Aid to the Church in Need",
+  "Mozambique map",
+  "Mozambique protest",
+  "Mozambique flag"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "Armed militants closed church doors during prayers and kidnapped about 50 men in Mozambique.",
+   "src": "National Catholic Register, CBS News, Crux, The Catholic Spirit, Gateway Pundit",
+   "vis": {
+    "type": "headline",
+    "kicker": "MOZAMBIQUE ATTACK",
+    "big": "50 Men Taken | From Church",
+    "sub": "Militants locked doors during prayers",
+    "subAt": "doors",
+    "photo": "img-0.jpg",
+    "see": "Niassa Province",
+    "credit": "File photo: United Kingdom Hydrographic Office, Public domain"
+   }
+  },
+  {
+   "id": "01-number",
+   "text": "Aid groups say thirty-four of the kidnapped men were subsequently found beheaded.",
+   "src": "National Catholic Register, CBS News, Crux, The Catholic Spirit, Gateway Pundit",
+   "vis": {
+    "type": "number",
+    "title": "Beheaded Men Found",
+    "items": [
+     {
+      "value": "34",
+      "label": "men found beheaded",
+      "at": "thirty-four"
+     }
+    ]
+   }
+  },
+  {
+   "id": "02-quote",
+   "text": "Archbishop-designate António Juliasse says the attackers killed two people in front of the community before taking the men.",
+   "src": "National Catholic Register, CBS News",
+   "vis": {
+    "type": "quote",
+    "quote": "The terrorists entered the church while the community was praying.",
+    "who": "António Juliasse, Archbishop-designate",
+    "at": "Juliasse"
+   },
+   "say": "Archbishop-designate António Jooliahss says the attackers killed two people in front of the community before taking the men."
+  },
+  {
+   "id": "03-headline",
+   "text": "The exact fate of the remaining missing men remains unconfirmed.",
+   "src": "CBS News, Gateway Pundit",
+   "vis": {
+    "type": "headline",
+    "kicker": "MISSING MEN",
+    "big": "Fate Unknown | For Others",
+    "sub": "Status of remaining men not confirmed",
+    "subAt": "fate",
+    "photo": "img-0.jpg",
+    "see": "Niassa Province",
+    "credit": "File photo: United Kingdom Hydrographic Office, Public domain"
+   }
+  },
+  {
+   "id": "04-headline",
+   "text": "An Islamist insurgency linked to the Islamic State has been active in northern Mozambique since 2017.",
+   "src": "National Catholic Register, CBS News, Crux, The Catholic Spirit, Gateway Pundit",
+   "vis": {
+    "type": "headline",
+    "kicker": "INSURGENCY",
+    "big": "Islamic State | Linked Group",
+    "sub": "Active in northern region since 2017",
+    "subAt": "Insurgency",
+    "photo": "img-0.jpg",
+    "see": "Cabo Delgado",
+    "credit": "File photo: United Kingdom Hydrographic Office, Public domain"
+   }
+  },
+  {
+   "id": "05-outro",
+   "text": "How can authorities better protect vulnerable rural communities from these attacks? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How can rural communities be protected?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: United Kingdom Hydrographic Office, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Admiralty_Chart_No_3308_Cabo_Delgado_to_Fanjove_Island,_Published_1966.jpg",
+   "title": "Admiralty Chart No 3308 Cabo Delgado to Fanjove Island, Published 1966.jpg",
+   "q": "Cabo Delgado"
+  }
+ ],
+ "clips": [],
+ "ipa": {
+  "Jooliahss": "ˌdʒuːliˈɑːs"
+ },
+ "ms_voice": "en-US-Serena:DragonHDLatestNeural",
+ "ms_fallback": "en-US-SerenaMultilingualNeural",
+ "ms_rate": "+0%",
+ "ms_pitch": "+0Hz",
+ "ms_volume": "+0%",
+ "ms_punch": "soft"
+}
