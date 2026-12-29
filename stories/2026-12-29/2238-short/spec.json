@@ -1,0 +1,223 @@
+{
+ "id": "2238-short",
+ "flavor": "news",
+ "format": "short",
+ "style": "sketch",
+ "tone": "history",
+ "comp": "studio",
+ "voice": "ms:en-US-SerenaMultilingualNeural",
+ "date": "Dec 29, 2026",
+ "region": "Mongolia",
+ "title": "Mongolia Enthrones 11-Year-Old Spiritual Leader As China Criticizes Event #shorts",
+ "story": "Mongolia enthrones 11-year-old boy as new spiritual leader, drawing China’s criticism",
+ "sources": [
+  "ABC News: https://abcnews.com/International/wireStory/mongolia-enthrones-11-year-boy-new-spiritual-leader-139228708",
+  "EL PAÍS English: https://english.elpais.com/international/2026-12-29/mongolia-enthrones-11-year-old-boy-as-buddhist-spiritual-leader.html",
+  "Hürriyet Daily News: https://www.hurriyetdailynews.com/mongolia-enthrones-boy-as-buddhist-leader-231147",
+  "El-Balad: https://www.el-balad.com/17080805",
+  "BBC: https://www.bbc.co.uk/news/articles/cm0rrz0pxwe2o?at_medium=RSS&at_campaign=rss"
+ ],
+ "image_queries": [
+  "Gandantegchinlen Monastery",
+  "Ulaanbaatar Mongolia"
+ ],
+ "footage_queries": [
+  "Gandantegchinlen Monastery Ulaanbaatar",
+  "Mongolia monastery ceremony",
+  "Ulaanbaatar city view",
+  "Mongolia landscapes",
+  "Dalai Lama Tibet",
+  "Beijing Chinese Foreign Ministry",
+  "Mongolia capital streets",
+  "Monastery prayer wheels",
+  "Mongolian Buddhist monks",
+  "Ulaanbaatar winter"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "Mongolia enthroned an 11-year-old boy as its highest Buddhist spiritual leader.",
+   "src": "ABC News",
+   "vis": {
+    "type": "headline",
+    "kicker": "NEW LEADER",
+    "big": "Mongolia Enthrones | 11-Year-Old Boy",
+    "sub": "Highest Buddhist spiritual leader",
+    "subAt": "spiritual",
+    "photo": "img-1.jpg",
+    "see": "Gandantegchinlen Monastery",
+    "credit": "File photo: Chongkian, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "01-photo",
+   "text": "The ceremony took place at the Gandantegchinlen Monastery in Ulaanbaatar with a packed crowd.",
+   "src": "BBC",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-0.mp4",
+    "see": "Ulaanbaatar Mongolia",
+    "caption": "Ceremony at Gandantegchinlen Monastery",
+    "at": "Monastery",
+    "credit": "FILE FOOTAGE: Orgio89, Take, CC BY-SA 3.0"
+   },
+   "say": "The ceremony took place at the Gahn-dahn-teg-chin-len Monastery in Oo-lahn-bah-tar with a packed crowd."
+  },
+  {
+   "id": "02-number",
+   "text": "The Dalai Lama previously recognized the boy as the tenth reincarnation of the Bogd.",
+   "src": "EL PAÍS English",
+   "vis": {
+    "type": "number",
+    "title": "Bogd Reincarnation",
+    "items": [
+     {
+      "value": "10th",
+      "label": "reincarnation of the Bogd",
+      "at": "tenth"
+     }
+    ],
+    "bg": "clip-3.mp4",
+    "credit": "FILE FOOTAGE: Orgio89, Take, CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "03-headline",
+   "text": "No Mongolian government officials attended the ceremony.",
+   "src": "El-Balad",
+   "vis": {
+    "type": "headline",
+    "kicker": "OFFICIAL ABSENCE",
+    "big": "No Politicians | At Ceremony",
+    "sub": "Government officials stayed away",
+    "subAt": "officials",
+    "photo": "clip-2.mp4",
+    "see": "State Palace Ulaanbaatar",
+    "credit": "FILE FOOTAGE: Orgio89, Take, CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "04-quote",
+   "text": "China urged Mongolia to resolutely oppose interference from external forces.",
+   "src": "ABC News",
+   "vis": {
+    "type": "quote",
+    "quote": "We urge the Mongolians to value China's position",
+    "who": "Mao Ning, Chinese Foreign Ministry",
+    "at": "China",
+    "bg": "clip-4.mp4",
+    "credit": "FILE FOOTAGE: Orgio89, Take, CC BY-SA 3.0"
+   }
+  },
+  {
+   "text": "BBC reported that the new leader was born in the United States in May 2015 and has an identical twin brother.",
+   "src": "BBC",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-1.mp4",
+    "caption": "Twin Brothers Born in USA",
+    "see": "Twin brothers in America",
+    "credit": "FILE FOOTAGE: Orgio89, Take, CC BY-SA 3.0"
+   },
+   "id": "05-photo"
+  },
+  {
+   "id": "06-outro",
+   "text": "How will economic ties with China shape Mongolia's future? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How will economic ties with China shape Mongolia's future?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: xiquinhosilva, CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:State_Tamgha_Statue_at_the_outdoor_park_of_the_Government_Palace,_Ulaanbaatar.jpg",
+   "title": "State Tamgha Statue at the outdoor park of the Government Palace, Ulaanbaatar.jpg",
+   "q": "State Palace Ulaanbaatar"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: Chongkian, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Mongolia_Ulaanbaatar_Peace_Islamic_Center.jpg",
+   "title": "Mongolia Ulaanbaatar Peace Islamic Center.jpg",
+   "q": "Ulaanbaatar Mongolia"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: Orgio89, Take, CC BY-SA 3.0",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Ulaanbaatar_Mongolia.ogv",
+   "title": "Ulaanbaatar Mongolia.ogv",
+   "q": "Ulaanbaatar Mongolia",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: Orgio89, Take, CC BY-SA 3.0",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Ulaanbaatar_Mongolia.ogv",
+   "title": "Ulaanbaatar Mongolia.ogv",
+   "q": "Ulaanbaatar Mongolia",
+   "seg": 1
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "FILE FOOTAGE: Orgio89, Take, CC BY-SA 3.0",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Ulaanbaatar_Mongolia.ogv",
+   "title": "Ulaanbaatar Mongolia.ogv",
+   "q": "Ulaanbaatar Mongolia",
+   "seg": 2
+  },
+  {
+   "file": "clip-3.mp4",
+   "credit": "FILE FOOTAGE: Orgio89, Take, CC BY-SA 3.0",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Ulaanbaatar_city_Mongolia.ogv",
+   "title": "Ulaanbaatar city Mongolia.ogv",
+   "q": "Ulaanbaatar Mongolia",
+   "seg": 0
+  },
+  {
+   "file": "clip-4.mp4",
+   "credit": "FILE FOOTAGE: Orgio89, Take, CC BY-SA 3.0",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Ulaanbaatar_city_Mongolia.ogv",
+   "title": "Ulaanbaatar city Mongolia.ogv",
+   "q": "Ulaanbaatar Mongolia",
+   "seg": 1
+  },
+  {
+   "file": "clip-5.mp4",
+   "credit": "FILE FOOTAGE: Orgio89, Take, CC BY-SA 3.0",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Ulaanbaatar_city_Mongolia.ogv",
+   "title": "Ulaanbaatar city Mongolia.ogv",
+   "q": "Ulaanbaatar Mongolia",
+   "seg": 2
+  }
+ ],
+ "ipa": {
+  "Gahn-dahn-teg-chin-len": "ɡˌɑːndɑːntɛɡtʃˈɪnlɛn",
+  "Oo-lahn-bah-tar": "ˌuːlɑːnbɑːtˈɑːɹ"
+ },
+ "ms_voice": "en-US-Serena:DragonHDLatestNeural",
+ "ms_fallback": "en-US-SerenaMultilingualNeural",
+ "ms_rate": "+0%",
+ "ms_pitch": "+0Hz",
+ "ms_volume": "+0%",
+ "ms_punch": "soft"
+}
