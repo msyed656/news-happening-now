@@ -1,12 +1,6 @@
 {
  "checks": [
   {
-   "at": "2026-12-23T11:51:21.599Z",
-   "ok": true,
-   "problems": [],
-   "actions": []
-  },
-  {
    "at": "2026-12-23T12:31:50.165Z",
    "ok": true,
    "problems": [],
@@ -10022,7 +10016,26 @@
     }
    ],
    "actions": []
+  },
+  {
+   "at": "2026-12-29T02:48:36.408Z",
+   "ok": false,
+   "problems": [
+    {
+     "what": "Run 52426493929 failed",
+     "detail": "No story passed the fact check this hour (fewer than 2 independent outlets). Nothing was published, on purpose.",
+     "fix": "retry",
+     "log": "make\tMake the video\t2026-12-29T02:08:31.8387717Z if (!story) throw new Error('no candidate had 2+ independent sources; nothing made');\nmake\tMake the video\t2026-12-29T02:08:31.8388605Z Error: no candidate had 2+ independent sources; nothing made\nmake\tMake the video\t2026-12-29T02:08:31.8507859Z ##[error]Process completed with exit code 1."
+    },
+    {
+     "what": "Run 52424509864 failed",
+     "detail": "The script did not pass the format gate.",
+     "fix": "retry",
+     "log": "make\tMake the video\t2026-12-29T02:45:13.5537553Z if (!out) throw new Error('script failed the format gate');\nmake\tMake the video\t2026-12-29T02:45:13.5538148Z Error: script failed the format gate\nmake\tMake the video\t2026-12-29T02:45:13.5642916Z ##[error]Process completed with exit code 1."
+    }
+   ],
+   "actions": []
   }
  ],
- "status": "Hourly Short is late; Run 52426493929 failed; Run 52424509864 failed"
+ "status": "Run 52426493929 failed; Run 52424509864 failed"
 }
