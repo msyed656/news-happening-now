@@ -1,0 +1,173 @@
+{
+ "id": "0009-short",
+ "flavor": "news",
+ "format": "short",
+ "style": "journalism",
+ "tone": "tragedy",
+ "comp": "studio",
+ "voice": "ms:en-US-BrianNeural",
+ "date": "Dec 29, 2026",
+ "region": "Burns",
+ "title": "Family Demands Answers After Police Shoot Woman in Oregon #shorts",
+ "story": "Family of woman shot, killed by police during Christmas trip say they have ‘virtually no information about what happened’",
+ "sources": [
+  "FOX 13 Utah: https://www.fox13now.com/news/local-news/salt-lake-city/woman-shot-killed-by-burns-oregon-police-was-unarmed-osp-says",
+  "NBC New York: https://www.nbcnewyork.com/news/national-international/family-utah-woman-killed-oregon-police-seeks-answers/6589239/"
+ ],
+ "image_queries": [
+  "Harney County Oregon",
+  "Oregon State Police"
+ ],
+ "footage_queries": [
+  "Burns Oregon",
+  "Oregon State Police",
+  "Harney County Courthouse",
+  "rural Oregon",
+  "police car lights",
+  "Oregon highway",
+  "grocery store parking lot",
+  "police tape",
+  "investigation scene",
+  "winter road Oregon"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "A family traveling for the holidays is left seeking answers after police shot and killed their daughter.",
+   "src": "FOX 13 Utah; NBC New York",
+   "vis": {
+    "type": "headline",
+    "kicker": "POLICE SHOOTING",
+    "big": "Family Left With | No Answers",
+    "subAt": "family",
+    "photo": "img-0.jpg",
+    "see": "Burns Oregon",
+    "credit": "File photo: Richard Bauer, CC BY 2.0"
+   }
+  },
+  {
+   "id": "01-photo",
+   "text": "Police say 26-year-old Katie Timmerman was killed by Officer Dustin Beers in a store parking lot in rural Oregon.",
+   "src": "FOX 13 Utah; NBC New York",
+   "vis": {
+    "type": "photo",
+    "photo": "img-1.jpg",
+    "caption": "Reid's Country Store parking lot",
+    "at": "Oregon",
+    "see": "Harney County Oregon",
+    "credit": "File photo: Bureau of Land Management Oregon and Washington, Public domain"
+   }
+  },
+  {
+   "id": "02-number",
+   "text": "According to the police report, the officer fired 3 times after a confrontation.",
+   "src": "FOX 13 Utah",
+   "vis": {
+    "type": "number",
+    "title": "Shots Fired",
+    "items": [
+     {
+      "value": "3",
+      "label": "times fired",
+      "at": "3"
+     }
+    ]
+   }
+  },
+  {
+   "id": "03-headline",
+   "text": "Investigators confirmed that no weapon was found on Timmerman or in her belongings.",
+   "src": "FOX 13 Utah; NBC New York",
+   "vis": {
+    "type": "headline",
+    "kicker": "NO WEAPON FOUND",
+    "big": "No Weapon Found | In Belongings",
+    "subAt": "weapon",
+    "photo": "img-3.jpg",
+    "see": "Oregon State Police",
+    "credit": "File photo: Ian Poellet, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "04-quote",
+   "text": "Police Chief Robby Tiller says body camera video exists, but state law requires an independent investigation before it is released.",
+   "src": "NBC New York",
+   "vis": {
+    "type": "headline",
+    "big": "Robby Tiller, Police Chief",
+    "sub": "",
+    "photo": "img-4.jpg",
+    "see": "Robby Tiller",
+    "credit": "File photo: M.O. Stevens, Public domain"
+   }
+  },
+  {
+   "id": "05-headline",
+   "text": "State police say they have been in touch with the family multiple times.",
+   "src": "NBC New York",
+   "vis": {
+    "type": "headline",
+    "kicker": "FAMILY UPDATES",
+    "big": "Police In Touch | With Family",
+    "subAt": "family",
+    "photo": "img-2.jpg",
+    "see": "Harney County Courthouse",
+    "credit": "File photo: Gary Halvorson, Oregon State Archives, CC BY 4.0"
+   }
+  },
+  {
+   "id": "06-outro",
+   "text": "[object Object] What do you think? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How can police balance transparency and active investigations?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Richard Bauer, CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Burns_Oregon_(5773398529).jpg",
+   "title": "Burns Oregon (5773398529).jpg",
+   "q": "Burns Oregon"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: Bureau of Land Management Oregon and Washington, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:A_Windmill_in_Harney_County,_Oregon_(13992056448).jpg",
+   "title": "A Windmill in Harney County, Oregon (13992056448).jpg",
+   "q": "Harney County Oregon"
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: Gary Halvorson, Oregon State Archives, CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Harney_County_Courthouse,_Burns_-_DPLA_-_c0f21b90272a2769385a3ac59ca3fbe8.jpg",
+   "title": "Harney County Courthouse, Burns - DPLA - c0f21b90272a2769385a3ac59ca3fbe8.jpg",
+   "q": "Harney County Courthouse"
+  },
+  {
+   "file": "img-3.jpg",
+   "credit": "File photo: Ian Poellet, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Evening_on_the_range_-_Harney_County_Oregon.jpg",
+   "title": "Evening on the range - Harney County Oregon.jpg",
+   "q": "Harney County Oregon"
+  },
+  {
+   "file": "img-4.jpg",
+   "credit": "File photo: M.O. Stevens, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Oregon_State_Police_car.JPG",
+   "title": "Oregon State Police car.JPG",
+   "q": "Oregon State Police"
+  }
+ ],
+ "clips": [],
+ "ms_voice": "en-US-Brian:DragonHDLatestNeural",
+ "ms_fallback": "en-US-BrianNeural",
+ "ms_rate": "+0%",
+ "ms_pitch": "+0Hz",
+ "ms_volume": "+0%",
+ "ms_punch": "soft"
+}
