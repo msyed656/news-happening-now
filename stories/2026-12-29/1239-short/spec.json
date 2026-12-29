@@ -1,0 +1,182 @@
+{
+ "id": "1239-short",
+ "flavor": "mystery",
+ "format": "short",
+ "style": "journalism",
+ "tone": "serious",
+ "comp": "studio",
+ "voice": "ms:en-US-SerenaMultilingualNeural",
+ "date": "Dec 29, 2026",
+ "region": "Tehran, Iran",
+ "title": "British Couple Imprisoned in Iran Plead for International Help #shorts",
+ "story": "British couple imprisoned in Iran plead for international help",
+ "sources": [
+  "Yahoo: https://www.yahoo.com/news/world/articles/british-couple-imprisoned-iran-plead-233413381.html",
+  "The Citizen: https://www.citizen.co.za/news/news-world/british-couple-jailed-in-iran-appeal-for-international-help/",
+  "CBS News: https://www.cbsnews.com/news/iran-british-couple-jailed-plead-release-craig-lindsay-foreman/"
+ ],
+ "image_queries": [
+  "Evin Prison",
+  "Ed Miliband"
+ ],
+ "footage_queries": [
+  "Evin Prison Tehran",
+  "Iran prison gates",
+  "Tehran street view",
+  "UK Foreign Office London",
+  "British motorcycle travel",
+  "Armenia Iran border",
+  "Tehran courthouse",
+  "UK Parliament London",
+  "Evin Prison exterior",
+  "Tehran cityscape"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "A British couple locked up in Iran just released a desperate letter from a war-torn prison.",
+   "src": "Yahoo, The Citizen, CBS News",
+   "vis": {
+    "type": "headline",
+    "kicker": "IRAN PRISON",
+    "big": "British Couple | Plead For Help",
+    "sub": "Locked in Evin Prison",
+    "subAt": "Prison",
+    "photo": "img-0.jpg",
+    "see": "Evin Prison",
+    "credit": "File photo: Jadi from Iran, CC BY 2.0"
+   }
+  },
+  {
+   "id": "01-photo",
+   "text": "Yahoo and The Citizen report that Craig and Lindsay Foreman are on a hunger strike inside Tehran's Evin Prison.",
+   "src": "Yahoo, The Citizen",
+   "vis": {
+    "type": "photo",
+    "photo": "img-1.jpg",
+    "caption": "Craig and Lindsay Foreman",
+    "at": "Foreman",
+    "see": "Tehran skyline",
+    "credit": "File photo: GolhaMedia, CC BY-SA 4.0"
+   },
+   "say": "Yahoo and The Citizen report that Craig and Lindsay Foreman are on a hunger strike inside Tehran's e-VEEN Prison."
+  },
+  {
+   "id": "02-quote",
+   "text": "CBS News notes they face an insufferable situation with solitary confinement and the sound of bombs.",
+   "src": "CBS News",
+   "vis": {
+    "type": "quote",
+    "quote": "insufferable situation",
+    "who": "Craig and Lindsay Foreman",
+    "at": "situation",
+    "photo": "img-0.jpg",
+    "see": "Evin Prison",
+    "credit": "File photo: Jadi from Iran, CC BY 2.0"
+   }
+  },
+  {
+   "id": "03-number",
+   "text": "The couple was arrested during a motorcycle trip in early 2025 and given 10-year sentences.",
+   "src": "Yahoo, The Citizen",
+   "vis": {
+    "type": "number",
+    "title": "Prison Sentence",
+    "items": [
+     {
+      "value": "10",
+      "label": "years in prison",
+      "at": "10-year"
+     }
+    ]
+   }
+  },
+  {
+   "id": "04-headline",
+   "text": "Official news agencies say the pair were cooperating with intelligence services of hostile countries.",
+   "src": "Yahoo",
+   "vis": {
+    "type": "headline",
+    "kicker": "CHARGES DENIED",
+    "big": "Espionage | Allegations",
+    "sub": "Denied by detainees",
+    "subAt": "Denied",
+    "photo": "img-2.jpg",
+    "see": "Tehran courthouse",
+    "credit": "File photo: Photo:مانفی, Public domain"
+   }
+  },
+  {
+   "id": "05-headline",
+   "text": "UK Foreign Secretary Ed Miliband described the couple's imprisonment as arbitrary.",
+   "src": "Yahoo, The Citizen",
+   "vis": {
+    "type": "headline",
+    "kicker": "UK RESPONSE",
+    "big": "Detention Called | Arbitrary",
+    "sub": "By Foreign Secretary",
+    "subAt": "Arbitrary",
+    "photo": "img-3.jpg",
+    "see": "Ed Miliband",
+    "credit": "File photo: Richard Townshend, CC BY 3.0"
+   }
+  },
+  {
+   "id": "06-outro",
+   "text": "How can foreign governments secure the release of imprisoned citizens? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How can governments secure released citizens?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Jadi from Iran, CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:-Fithr_1984._Evin_prison,_-Iran_._(6105073573).jpg",
+   "title": "-Fithr 1984. Evin prison, -Iran . (6105073573).jpg",
+   "q": "Evin Prison"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: GolhaMedia, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Skyline_of_Tehran_on_a_hot_summer_day_in_2015_-_02.jpg",
+   "title": "Skyline of Tehran on a hot summer day in 2015 - 02.jpg",
+   "q": "Tehran skyline"
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: Photo:مانفی, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Tehran_Courthouse.JPG",
+   "title": "Tehran Courthouse.JPG",
+   "q": "Tehran courthouse"
+  },
+  {
+   "file": "img-3.jpg",
+   "credit": "File photo: Richard Townshend, CC BY 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Official_portrait_of_Rt_Hon_Edward_Miliband_MP_crop_2.jpg",
+   "title": "Official portrait of Rt Hon Edward Miliband MP crop 2.jpg",
+   "q": "Ed Miliband"
+  },
+  {
+   "file": "img-4.jpg",
+   "credit": "File photo: Jon Clempner, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Ed_Miliband_2012.jpg",
+   "title": "Ed Miliband 2012.jpg",
+   "q": "Ed Miliband"
+  }
+ ],
+ "clips": [],
+ "ipa": {
+  "e-VEEN": "ɛˈviːn"
+ },
+ "ms_voice": "en-US-Serena:DragonHDLatestNeural",
+ "ms_fallback": "en-US-SerenaMultilingualNeural",
+ "ms_rate": "+0%",
+ "ms_pitch": "+0Hz",
+ "ms_volume": "+0%",
+ "ms_punch": "soft"
+}
