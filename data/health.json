@@ -1,34 +1,6 @@
 {
  "checks": [
   {
-   "at": "2026-12-24T03:16:07.448Z",
-   "ok": false,
-   "problems": [
-    {
-     "what": "4-hourly long-form is late",
-     "detail": "last one uploaded 6.2 h ago: https://youtube.com/shorts/cmysh5SR18U"
-    },
-    {
-     "what": "Run 51493042963 failed",
-     "detail": "YouTube login no longer works: the refresh token or client secret changed. Re-authorize and update the YT_* secrets.",
-     "fix": "human",
-     "log": "make\tMake the video\t2026-12-24T03:14:27.3011499Z if (!tok.access_token) throw new Error('YouTube auth failed: ' + (tok.error || 'no token'));\nmake\tMake the video\t2026-12-24T03:14:27.3013191Z Error: YouTube auth failed: invalid_grant\nmake\tMake the video\t2026-12-24T03:14:27.3359769Z UPLOAD FAILED: \nmake\tMake the video\t2026-12-24T03:14:27.3706233Z ##[error]Process completed with exit code 1."
-    },
-    {
-     "what": "Run 51479341914 failed",
-     "detail": "The script did not pass the format gate.",
-     "fix": "retry",
-     "log": "make\tUNKNOWN STEP\t2026-12-24T01:39:00.7589081Z (node:3613) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.\nmake\tUNKNOWN STEP\t2026-12-24T01:39:49.3594142Z if (long ? spoken < 1100 : spoken < 80 || spoken > 160) throw new Error(`bad length ${spoken} words`);\nmake\tUNKNOWN STEP\t2026-12-24T01:39:49.3594933Z Error: bad length 69 words\nmake\tUNKNOWN STEP\t2026-12-24T01:39:49.3673581Z ##[error]Process completed with exit code 1.\nmake\tUNKNOWN STEP\t2026-12-24T01:39:49.7851099Z ^[[36;1mgit commit -qm \"story: $(cat .last-story 2>/dev/null || echo failed run)\"^[[0m\nmake\tUNKNOWN STEP\t2026-12-24T01:39:49.7851557Z ^[[36;1m# several runs can finish together: retry, and on a clash keep this run's records (never fails the run)^[[0m"
-    },
-    {
-     "what": "YouTube login check failed",
-     "detail": "invalid_grant: re-authorize the channel and update YT_REFRESH_TOKEN",
-     "fix": "human"
-    }
-   ],
-   "actions": []
-  },
-  {
    "at": "2026-12-24T03:54:36.198Z",
    "ok": false,
    "problems": [
@@ -10162,7 +10134,20 @@
    "ok": true,
    "problems": [],
    "actions": []
+  },
+  {
+   "at": "2026-12-29T18:17:02.109Z",
+   "ok": false,
+   "problems": [
+    {
+     "what": "Run 52562625345 failed",
+     "detail": "The script did not pass the format gate.",
+     "fix": "retry",
+     "log": "make\tMake the video\t2026-12-29T18:14:09.0320107Z if (!out) throw new Error('script failed the format gate');\nmake\tMake the video\t2026-12-29T18:14:09.0321811Z Error: script failed the format gate\nmake\tMake the video\t2026-12-29T18:14:09.0408947Z ##[error]Process completed with exit code 1."
+    }
+   ],
+   "actions": []
   }
  ],
- "status": "healthy"
+ "status": "Run 52562625345 failed"
 }
