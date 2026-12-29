@@ -1,0 +1,216 @@
+{
+ "id": "1738-short",
+ "flavor": "care",
+ "format": "short",
+ "style": "journalism",
+ "tone": "conflict",
+ "comp": "studio",
+ "voice": "ms:en-US-SerenaMultilingualNeural",
+ "date": "Dec 29, 2026",
+ "region": "Jerusalem",
+ "title": "Benjamin Netanyahu Refuses To Leave State Residence And Forces Prime Minister Into Hotel #shorts",
+ "story": "Israeli PM forced to stay in hotel after Netanyahu ‘refuses to leave’ state residence",
+ "sources": [
+  "The Independent: https://www.independent.co.uk/news/world/middle-east/netanyahu-state-residence-israel-eisenkot-b3109489.html",
+  "CBS News: https://www.cbsnews.com/news/netanyahu-israel-prime-minister-residence-eisenkot/"
+ ],
+ "image_queries": [
+  "Benjamin Netanyahu",
+  "Gadi Eisenkot"
+ ],
+ "footage_queries": [
+  "Jerusalem Prime Minister residence",
+  "Benjamin Netanyahu speaking",
+  "Gadi Eisenkot Jerusalem",
+  "Jerusalem hotel building",
+  "Jerusalem street protesters",
+  "Israel state apartment",
+  "Netanyahu private home Caesarea",
+  "Jerusalem security police",
+  "Balfour Street Jerusalem",
+  "Israel parliament Knesset"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "Benjamin Netanyahu is refusing to leave the official state residence in Jerusalem.",
+   "src": "The Independent",
+   "vis": {
+    "type": "headline",
+    "kicker": "RESIDENCE STANDOFF",
+    "big": "NETANYAHU REFUSES TO LEAVE",
+    "sub": "State apartment holdout",
+    "subAt": "Jerusalem",
+    "photo": "img-0.jpg",
+    "see": "Benjamin Netanyahu",
+    "credit": "File photo: U.S. Department of State, Public domain"
+   }
+  },
+  {
+   "id": "01-photo",
+   "text": "This leaves incoming leader Gadi Eisenkot staying in a Jerusalem hotel.",
+   "src": "CBS News",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-0.mp4",
+    "caption": "Eisenkot in temporary hotel",
+    "at": "hotel",
+    "see": "Gadi Eisenkot",
+    "credit": "FILE FOOTAGE: Israeli News Company, 2016, CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "02-quote",
+   "text": "Netanyahu states he will stay until security upgrades at his private home are finished.",
+   "src": "CBS News",
+   "vis": {
+    "type": "quote",
+    "quote": "This fortification is being delayed due to processes within the Prime Minister's Office",
+    "who": "Netanyahu's office",
+    "at": "finished",
+    "see": "Jerusalem Prime Minister residence",
+    "bg": "clip-3.mp4",
+    "credit": "FILE FOOTAGE: Zionist Organization of America, 2016, CC BY 3.0"
+   }
+  },
+  {
+   "id": "03-headline",
+   "text": "The Independent reports work on the private property has not even begun yet.",
+   "src": "The Independent",
+   "vis": {
+    "type": "headline",
+    "kicker": "DELAYED WORK",
+    "big": "NO START DATE FOR UPGRADES",
+    "sub": "Bureaucratic row cited",
+    "subAt": "begun",
+    "photo": "clip-1.mp4",
+    "see": "Jerusalem street protesters",
+    "credit": "FILE FOOTAGE: Israeli News Company, 2016, CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "04-number",
+   "text": "In 2025 alone, taxpayer expenses across Netanyahu residences neared 2 million shekels.",
+   "src": "The Independent",
+   "vis": {
+    "type": "number",
+    "title": "Residence Expenses",
+    "items": [
+     {
+      "value": "2 million shekels",
+      "label": "Taxpayer expenses",
+      "at": "neared"
+     }
+    ],
+    "bg": "clip-4.mp4",
+    "credit": "FILE FOOTAGE: Zionist Organization of America, 2016, CC BY 3.0"
+   }
+  },
+  {
+   "text": "The Independent reports that taxpayer-funded expenses across Netanyahu residences neared nearly two million shekels in 2025 alone.",
+   "src": "The Independent",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-2.mp4",
+    "caption": "Residences Expenses",
+    "see": "State residence",
+    "credit": "FILE FOOTAGE: Israeli News Company, 2016, CC BY-SA 3.0"
+   },
+   "id": "05-photo"
+  },
+  {
+   "id": "06-outro",
+   "text": "How should governments handle leaders who refuse to leave official housing? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How should official housing disputes be solved?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: U.S. Department of State, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Benjamin_Netanyahu_2012.jpg",
+   "title": "Benjamin Netanyahu 2012.jpg",
+   "q": "Benjamin Netanyahu"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: US Department of State, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Benjamin_Netanyahu_2018.jpg",
+   "title": "Benjamin Netanyahu 2018.jpg",
+   "q": "Benjamin Netanyahu"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: Israeli News Company, 2016, CC BY-SA 3.0",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Channel_2_-_Benjamin_Netanyahu.webm",
+   "title": "Channel 2 - Benjamin Netanyahu.webm",
+   "q": "Benjamin Netanyahu",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: Israeli News Company, 2016, CC BY-SA 3.0",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Channel_2_-_Benjamin_Netanyahu.webm",
+   "title": "Channel 2 - Benjamin Netanyahu.webm",
+   "q": "Benjamin Netanyahu",
+   "seg": 1
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "FILE FOOTAGE: Israeli News Company, 2016, CC BY-SA 3.0",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Channel_2_-_Benjamin_Netanyahu.webm",
+   "title": "Channel 2 - Benjamin Netanyahu.webm",
+   "q": "Benjamin Netanyahu",
+   "seg": 2
+  },
+  {
+   "file": "clip-3.mp4",
+   "credit": "FILE FOOTAGE: Zionist Organization of America, 2016, CC BY 3.0",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Israel_Prime_Minister_Benjamin_Netanyahu.webm",
+   "title": "Israel Prime Minister Benjamin Netanyahu.webm",
+   "q": "Benjamin Netanyahu",
+   "seg": 0
+  },
+  {
+   "file": "clip-4.mp4",
+   "credit": "FILE FOOTAGE: Zionist Organization of America, 2016, CC BY 3.0",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Israel_Prime_Minister_Benjamin_Netanyahu.webm",
+   "title": "Israel Prime Minister Benjamin Netanyahu.webm",
+   "q": "Benjamin Netanyahu",
+   "seg": 1
+  },
+  {
+   "file": "clip-5.mp4",
+   "credit": "FILE FOOTAGE: Zionist Organization of America, 2016, CC BY 3.0",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Israel_Prime_Minister_Benjamin_Netanyahu.webm",
+   "title": "Israel Prime Minister Benjamin Netanyahu.webm",
+   "q": "Benjamin Netanyahu",
+   "seg": 2
+  }
+ ],
+ "ms_voice": "en-US-Serena:DragonHDLatestNeural",
+ "ms_fallback": "en-US-SerenaMultilingualNeural",
+ "ms_rate": "+0%",
+ "ms_pitch": "+0Hz",
+ "ms_volume": "+0%",
+ "ms_punch": "soft"
+}
