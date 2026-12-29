@@ -1,0 +1,160 @@
+{
+ "id": "1308-short",
+ "flavor": "care",
+ "format": "short",
+ "style": "editorial",
+ "tone": "serious",
+ "comp": "studio",
+ "voice": "ms:en-US-BrianNeural",
+ "date": "Dec 29, 2026",
+ "region": "Chicago",
+ "title": "Chicago Faces First Ever Government Shutdown As Budget Talks Fail #shorts",
+ "story": "City Council again fails to pass budget with 1 day until possible government shutdown - Chicago Sun-Times",
+ "sources": [
+  "Chicago Sun-Times: https://chicago.suntimes.com/city-hall/2026/12/28/city-council-budget-vote-mayor-johnson-government-shutdown",
+  "Yahoo: https://www.yahoo.com/news/politics/articles/chicago-government-shutdown-day-away-210200954.html"
+ ],
+ "image_queries": [
+  "Chicago City Hall",
+  "Brandon Johnson"
+ ],
+ "footage_queries": [
+  "Chicago City Hall exterior",
+  "Chicago City Council chamber",
+  "Chicago skyline",
+  "Chicago City Hall sign",
+  "Chicago municipal building"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "Chicago faces its first ever government shutdown as budget talks stall.",
+   "src": "Chicago Sun-Times",
+   "vis": {
+    "type": "headline",
+    "kicker": "BUDGET CRISIS",
+    "big": "SHUTDOWN | THREAT",
+    "sub": "First time in city history",
+    "subAt": "shutdown",
+    "photo": "img-0.jpg",
+    "see": "Chicago City Hall",
+    "credit": "File photo: Kenneth C. Zirkel, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "01-photo",
+   "text": "Mayor Brandon Johnson and the City Council failed to pass a budget for 2027 during meetings on Monday.",
+   "src": "Chicago Sun-Times",
+   "vis": {
+    "type": "photo",
+    "photo": "img-2.jpg",
+    "caption": "Mayor Brandon Johnson",
+    "at": "Johnson",
+    "see": "Brandon Johnson",
+    "credit": "File photo: Published by E. C. Kropp, Milwaukee, Public domain"
+   }
+  },
+  {
+   "id": "02-number",
+   "text": "The opposition coalition proposed a $17.4 billion plan to close a projected $882 million gap.",
+   "src": "Yahoo",
+   "vis": {
+    "type": "number",
+    "title": "Budget Gap",
+    "items": [
+     {
+      "value": "$17.4B",
+      "label": "proposed plan",
+      "at": "17.4"
+     },
+     {
+      "value": "$882M",
+      "label": "gap",
+      "at": "882"
+     }
+    ]
+   }
+  },
+  {
+   "id": "03-quote",
+   "text": "Mayor Johnson stated, \"Government is not going to shut down.\"",
+   "src": "Chicago Sun-Times and Yahoo",
+   "vis": {
+    "type": "quote",
+    "quote": "Government is not going to shut down.",
+    "who": "Brandon Johnson, Mayor"
+   }
+  },
+  {
+   "id": "04-quote",
+   "text": "42nd Ward Ald. Brendan Reilly stated there is a \"lot of hope in this building today\".",
+   "src": "Chicago Sun-Times",
+   "vis": {
+    "type": "quote",
+    "quote": "a lot of hope in this building today",
+    "who": "Brendan Reilly, Alderman",
+    "at": "stated"
+   }
+  },
+  {
+   "id": "05-photo",
+   "text": "The City Council is scheduled to meet again Tuesday morning to try to pass a spending plan.",
+   "src": "Chicago Sun-Times",
+   "vis": {
+    "type": "photo",
+    "photo": "img-1.jpg",
+    "caption": "City Hall meetings",
+    "at": "Tuesday",
+    "see": "Chicago City Hall",
+    "credit": "File photo: Haydn Blackey from Cardiff, Wales, CC BY-SA 2.0"
+   }
+  },
+  {
+   "id": "06-outro",
+   "text": "How can city leaders solve deep budget gaps without risking shutdowns? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How to solve budget gaps without shutdowns?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Kenneth C. Zirkel, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Chicago_City_Hall_interior.jpg",
+   "title": "Chicago City Hall interior.jpg",
+   "q": "Chicago City Hall"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: Haydn Blackey from Cardiff, Wales, CC BY-SA 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Chicago-City-Hall-County-Building-Relief.jpg",
+   "title": "Chicago-City-Hall-County-Building-Relief.jpg",
+   "q": "Chicago City Hall"
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: Published by E. C. Kropp, Milwaukee, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Chicago_City_Hall_and_Court_Postcard_(Front).png",
+   "title": "Chicago City Hall and Court Postcard (Front).png",
+   "q": "Chicago City Hall"
+  },
+  {
+   "file": "img-3.jpg",
+   "credit": "File photo: Fotografía oficial de la Presidencia de Colombia, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Brandon_Johnson_2024.jpg",
+   "title": "Brandon Johnson 2024.jpg",
+   "q": "Brandon Johnson"
+  }
+ ],
+ "clips": [],
+ "ms_voice": "en-US-Brian:DragonHDLatestNeural",
+ "ms_fallback": "en-US-BrianNeural",
+ "ms_rate": "+0%",
+ "ms_pitch": "+0Hz",
+ "ms_volume": "+0%",
+ "ms_punch": "soft"
+}
