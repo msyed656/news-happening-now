@@ -1,0 +1,218 @@
+{
+ "id": "1608-short",
+ "flavor": "care",
+ "format": "short",
+ "style": "editorial",
+ "tone": "conflict",
+ "comp": "studio",
+ "voice": "ms:en-US-BrianNeural",
+ "date": "Dec 29, 2026",
+ "region": "Syria",
+ "title": "Hezbollah Recruits Syrian Experts After Assad Fall #shorts",
+ "story": "Hezbollah exploited Assad’s fall to loot arms, recruit chemical weapons experts – NYT",
+ "sources": [
+  "Yahoo: https://www.yahoo.com/news/world/articles/hezbollah-seized-fall-al-assad-154040858.html",
+  "Israel National News: https://www.israelnationalnews.com/news/439843",
+  "Jewish News Syndicate: https://www.jns.org/news/world/hezbollah-recruited-assads-chemical-weapons-experts-to-rebuild-military-capabilities",
+  "The Yeshiva World: https://www.theyeshivaworld.com/news/israel-news/2642670/terror-rebound-hezbollah-exploited-assads-collapse-to-rebuild-arsenal-and-recruit-syrian-security-veterans.html"
+ ],
+ "image_queries": [
+  "Bashar al-Assad",
+  "Damascus"
+ ],
+ "footage_queries": [
+  "Syria military base",
+  "Damascus streets",
+  "Hezbollah fighters",
+  "Syria flag",
+  "Lebanon border",
+  "Israeli military",
+  "Beirut street",
+  "Syria ruins",
+  "Middle East map",
+  "military weapons"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "Hezbollah looted abandoned Syrian military bases and recruited former chemical weapons experts after the fall of Bashar al-Assad, according to Yahoo.",
+   "src": "Yahoo",
+   "vis": {
+    "type": "headline",
+    "kicker": "SYRIA CHAOS",
+    "big": "Hezbollah Loots Bases | And Recruits Experts",
+    "sub": "Assad's fall exploited",
+    "subAt": "experts",
+    "photo": "img-0.jpg",
+    "see": "Damascus",
+    "credit": "File photo: Vyacheslav Argenberg, CC BY 4.0"
+   },
+   "say": "Hez-buh-lah looted abandoned Syrian military bases and recruited former chemical weapons experts after the fall of Buh-shahr al-Assad, according to Yahoo."
+  },
+  {
+   "id": "01-number",
+   "text": "The Jewish News Syndicate reports that at least hundreds to low thousands of former Assad security personnel joined the group.",
+   "src": "Jewish News Syndicate",
+   "vis": {
+    "type": "photo",
+    "photo": "img-1.jpg",
+    "caption": "New Recruits",
+    "credit": "File photo: Vyacheslav Argenberg, CC BY 4.0"
+   }
+  },
+  {
+   "id": "02-number",
+   "text": "The Yeshiva World says recruits included cybersecurity specialists and former employees of the Scientific Studies and Research Center, with some receiving monthly salaries.",
+   "src": "The Yeshiva World",
+   "vis": {
+    "type": "number",
+    "title": "Monthly Salary",
+    "items": [
+     {
+      "value": "$500",
+      "label": "monthly pay for recruits",
+      "at": "salaries"
+     }
+    ],
+    "bg": "clip-0.mp4",
+    "credit": "FILE FOOTAGE: Tasnim News Agency, 2023, CC BY 4.0"
+   },
+   "say": "The Yuh-sheev-uh World says recruits included cybersecurity specialists and former employees of the Scientific Studies and Research Center, with some receiving monthly salaries."
+  },
+  {
+   "id": "03-photo",
+   "text": "Israel National News says that Hezbollah also trained former soldiers to build explosive devices and plan assassinations.",
+   "src": "Israel National News",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-0.mp4",
+    "see": "Hezbollah",
+    "caption": "Training former soldiers",
+    "at": "assassinations",
+    "credit": "FILE FOOTAGE: Tasnim News Agency, 2023, CC BY 4.0"
+   },
+   "say": "Israel National News says that Hez-buh-lah also trained former soldiers to build explosive devices and plan assassinations."
+  },
+  {
+   "id": "04-quote",
+   "text": "Hezbollah's media office dismissed the allegations as baseless and denied purchasing weapons or recruiting former Assad personnel.",
+   "src": "The Yeshiva World",
+   "vis": {
+    "type": "quote",
+    "quote": "baseless",
+    "who": "Hezbollah media office",
+    "at": "baseless"
+   },
+   "say": "Hez-buh-lah's media office dismissed the allegations as baseless and denied purchasing weapons or recruiting former Assad personnel."
+  },
+  {
+   "id": "05-outro",
+   "text": "What does this new recruitment mean for stability in the region? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "What does this new recruitment change?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Vyacheslav Argenberg, CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Damascus,_Syria,_Panoramic_view_of_Damascus.jpg",
+   "title": "Damascus, Syria, Panoramic view of Damascus.jpg",
+   "q": "Damascus"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: Vyacheslav Argenberg, CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Syria,_Panorama_of_Damascus_city.jpg",
+   "title": "Syria, Panorama of Damascus city.jpg",
+   "q": "Damascus"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: Tasnim News Agency, 2023, CC BY 4.0",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Tasnim_News_Agency_-_2023_Hezbollah_drill_in_Aaramta_(01).webm",
+   "title": "Tasnim News Agency - 2023 Hezbollah drill in Aaramta (01).webm",
+   "q": "Hezbollah",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: Tech. Sgt. Kyle SmithSmall RSS Icon, 03.1, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Weapons_Depot_at_Taji_Military_Base.ogv",
+   "title": "Weapons Depot at Taji Military Base.ogv",
+   "q": "military weapons",
+   "seg": 0
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "FILE FOOTAGE: Tech. Sgt. Kyle SmithSmall RSS Icon, 03.1, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Weapons_Depot_at_Taji_Military_Base.ogv",
+   "title": "Weapons Depot at Taji Military Base.ogv",
+   "q": "military weapons",
+   "seg": 1
+  },
+  {
+   "file": "clip-3.mp4",
+   "credit": "FILE FOOTAGE: Tech. Sgt. Kyle SmithSmall RSS Icon, 03.1, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Weapons_Depot_at_Taji_Military_Base.ogv",
+   "title": "Weapons Depot at Taji Military Base.ogv",
+   "q": "military weapons",
+   "seg": 2
+  },
+  {
+   "file": "clip-4.mp4",
+   "credit": "FILE FOOTAGE: تجمع أحرار حوران, 2024, CC BY 3.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Horan_Free_League_Driving_through_Damascus_during_its_capture_by_Syrian_Rebels.webm",
+   "title": "Horan Free League Driving through Damascus during its capture by Syrian Rebels.webm",
+   "q": "Damascus",
+   "seg": 0
+  },
+  {
+   "file": "clip-5.mp4",
+   "credit": "FILE FOOTAGE: تجمع أحرار حوران, 2024, CC BY 3.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Horan_Free_League_Driving_through_Damascus_during_its_capture_by_Syrian_Rebels.webm",
+   "title": "Horan Free League Driving through Damascus during its capture by Syrian Rebels.webm",
+   "q": "Damascus",
+   "seg": 1
+  },
+  {
+   "file": "clip-6.mp4",
+   "credit": "FILE FOOTAGE: تجمع أحرار حوران, 2024, CC BY 3.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Horan_Free_League_Driving_through_Damascus_during_its_capture_by_Syrian_Rebels.webm",
+   "title": "Horan Free League Driving through Damascus during its capture by Syrian Rebels.webm",
+   "q": "Damascus",
+   "seg": 2
+  }
+ ],
+ "ipa": {
+  "Hez-buh-lah": "hɛzbəˈlɑː",
+  "Yuh-sheev-uh": "jəˈʃiːvə",
+  "Buh-shahr": "bəˈʃɑːɹ"
+ },
+ "ms_voice": "en-US-Brian:DragonHDLatestNeural",
+ "ms_fallback": "en-US-BrianNeural",
+ "ms_rate": "+0%",
+ "ms_pitch": "+0Hz",
+ "ms_volume": "+0%",
+ "ms_punch": "soft"
+}
