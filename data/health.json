@@ -1,12 +1,6 @@
 {
  "checks": [
   {
-   "at": "2026-12-23T13:15:53.176Z",
-   "ok": true,
-   "problems": [],
-   "actions": []
-  },
-  {
    "at": "2026-12-23T13:44:20.979Z",
    "ok": true,
    "problems": [],
@@ -10058,6 +10052,25 @@
   },
   {
    "at": "2026-12-29T03:50:01.222Z",
+   "ok": false,
+   "problems": [
+    {
+     "what": "Run 52426493929 failed",
+     "detail": "No story passed the fact check this hour (fewer than 2 independent outlets). Nothing was published, on purpose.",
+     "fix": "retry",
+     "log": "make\tUNKNOWN STEP\t2026-12-29T02:08:07.8537732Z (node:3723) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.\nmake\tUNKNOWN STEP\t2026-12-29T02:08:31.8387727Z if (!story) throw new Error('no candidate had 2+ independent sources; nothing made');\nmake\tUNKNOWN STEP\t2026-12-29T02:08:31.8388608Z Error: no candidate had 2+ independent sources; nothing made\nmake\tUNKNOWN STEP\t2026-12-29T02:08:31.8507883Z ##[error]Process completed with exit code 1.\nmake\tUNKNOWN STEP\t2026-12-29T02:08:32.8619333Z ^[[36;1mgit commit -qm \"story: $(cat .last-story 2>/dev/null || echo failed run)\"^[[0m\nmake\tUNKNOWN STEP\t2026-12-29T02:08:32.8619984Z ^[[36;1m# several runs can finish together: retry, and on a clash keep this run's records (never fails the run)^[[0m"
+    },
+    {
+     "what": "Run 52424509864 failed",
+     "detail": "The script did not pass the format gate.",
+     "fix": "retry",
+     "log": "make\tUNKNOWN STEP\t2026-12-29T02:43:12.3352070Z (node:3611) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.\nmake\tUNKNOWN STEP\t2026-12-29T02:45:13.5537556Z if (!out) throw new Error('script failed the format gate');\nmake\tUNKNOWN STEP\t2026-12-29T02:45:13.5538790Z Error: script failed the format gate\nmake\tUNKNOWN STEP\t2026-12-29T02:45:13.5642935Z ##[error]Process completed with exit code 1.\nmake\tUNKNOWN STEP\t2026-12-29T02:45:14.0773824Z ^[[36;1mgit commit -qm \"story: $(cat .last-story 2>/dev/null || echo failed run)\"^[[0m\nmake\tUNKNOWN STEP\t2026-12-29T02:45:14.0774163Z ^[[36;1m# several runs can finish together: retry, and on a clash keep this run's records (never fails the run)^[[0m"
+    }
+   ],
+   "actions": []
+  },
+  {
+   "at": "2026-12-29T04:03:46.266Z",
    "ok": false,
    "problems": [
     {
