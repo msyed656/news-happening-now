@@ -1,19 +1,6 @@
 {
  "checks": [
   {
-   "at": "2026-12-23T17:48:58.147Z",
-   "ok": false,
-   "problems": [
-    {
-     "what": "Run 51364357489 failed",
-     "detail": "Azure voice failed: check AZURE_SPEECH_KEY / region, or the free monthly limit.",
-     "fix": "human",
-     "log": "make\tUNKNOWN STEP\t2026-12-23T15:44:49.5415459Z Error: a video with this title is already on the channel\nmake\tUNKNOWN STEP\t2026-12-23T15:44:49.5510680Z UPLOAD FAILED: \nmake\tUNKNOWN STEP\t2026-12-23T15:44:49.5868613Z ##[error]Process completed with exit code 1.\nmake\tUNKNOWN STEP\t2026-12-23T15:44:50.5513365Z (node:10619) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.\nmake\tUNKNOWN STEP\t2026-12-23T15:44:52.7575150Z ^[[36;1mgit commit -qm \"story: $(cat .last-story 2>/dev/null || echo failed run)\"^[[0m\nmake\tUNKNOWN STEP\t2026-12-23T15:44:52.7575687Z ^[[36;1m# several runs can finish together: retry, and on a clash keep this run's records (never fails the run)^[[0m"
-    }
-   ],
-   "actions": []
-  },
-  {
    "at": "2026-12-23T18:16:15.240Z",
    "ok": true,
    "problems": [],
@@ -10221,7 +10208,40 @@
     }
    ],
    "actions": []
+  },
+  {
+   "at": "2026-12-29T08:44:50.592Z",
+   "ok": false,
+   "problems": [
+    {
+     "what": "Hourly Short is late",
+     "detail": "last one uploaded 1.4 h ago: https://youtube.com/shorts/S_70BBP-Mz0"
+    },
+    {
+     "what": "4-hourly long-form is late",
+     "detail": "last one uploaded 6.5 h ago: https://youtube.com/shorts/kY3YcjqH1kI"
+    },
+    {
+     "what": "Run 52474286251 failed",
+     "detail": "No story passed the fact check this hour (fewer than 2 independent outlets). Nothing was published, on purpose.",
+     "fix": "retry",
+     "log": "make\tMake the video\t2026-12-29T08:08:27.9931040Z if (!story) throw new Error('no candidate had 2+ independent sources; nothing made');\nmake\tMake the video\t2026-12-29T08:08:27.9931915Z Error: no candidate had 2+ independent sources; nothing made\nmake\tMake the video\t2026-12-29T08:08:28.0027728Z ##[error]Process completed with exit code 1."
+    },
+    {
+     "what": "Run 52469978836 failed",
+     "detail": "No story passed the fact check this hour (fewer than 2 independent outlets). Nothing was published, on purpose.",
+     "fix": "retry",
+     "log": "make\tUNKNOWN STEP\t2026-12-29T07:38:35.2409279Z (node:3576) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.\nmake\tUNKNOWN STEP\t2026-12-29T07:39:34.1982335Z if (!cands.length && !process.env.BRIEF) throw new Error('no new trending world story found');\nmake\tUNKNOWN STEP\t2026-12-29T07:39:34.1984074Z Error: no new trending world story found\nmake\tUNKNOWN STEP\t2026-12-29T07:39:34.2036181Z ##[error]Process completed with exit code 1.\nmake\tUNKNOWN STEP\t2026-12-29T07:39:34.6848513Z ^[[36;1mgit commit -qm \"story: $(cat .last-story 2>/dev/null || echo failed run)\"^[[0m\nmake\tUNKNOWN STEP\t2026-12-29T07:39:34.6849221Z ^[[36;1m# several runs can finish together: retry, and on a clash keep this run's records (never fails the run)^[[0m"
+    },
+    {
+     "what": "Run 52466490051 failed",
+     "detail": "Network or Gemini rate-limit hiccup.",
+     "fix": "retry",
+     "log": "make\tMake the video\t2026-12-29T08:08:04.9264256Z   throw new Error('Gemini kept failing');\nmake\tMake the video\t2026-12-29T08:08:04.9265018Z Error: Gemini kept failing\nmake\tMake the video\t2026-12-29T08:08:04.9389709Z ##[error]Process completed with exit code 1."
+    }
+   ],
+   "actions": []
   }
  ],
- "status": "4-hourly long-form is late; Run 52474286251 failed; Run 52469978836 failed; Run 52466490051 failed"
+ "status": "Hourly Short is late; 4-hourly long-form is late; Run 52474286251 failed; Run 52469978836 failed; Run 52466490051 failed"
 }
