@@ -1,19 +1,6 @@
 {
  "checks": [
   {
-   "at": "2026-12-23T11:20:32.960Z",
-   "ok": false,
-   "problems": [
-    {
-     "what": "Run 51288361638 failed",
-     "detail": "No story passed the fact check this hour (fewer than 2 independent outlets). Nothing was published, on purpose.",
-     "fix": "retry",
-     "log": "make\tUNKNOWN STEP\t2026-12-23T09:08:52.0077953Z (node:3698) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.\nmake\tUNKNOWN STEP\t2026-12-23T09:09:47.6550202Z if (!cands.length && !process.env.BRIEF) throw new Error('no new trending world story found');\nmake\tUNKNOWN STEP\t2026-12-23T09:09:47.6551007Z Error: no new trending world story found\nmake\tUNKNOWN STEP\t2026-12-23T09:09:47.6606456Z ##[error]Process completed with exit code 1.\nmake\tUNKNOWN STEP\t2026-12-23T09:09:48.0459572Z ^[[36;1mgit commit -qm \"story: $(cat .last-story 2>/dev/null || echo failed run)\"^[[0m\nmake\tUNKNOWN STEP\t2026-12-23T09:09:48.0460026Z ^[[36;1m# several runs can finish together: retry, and on a clash keep this run's records (never fails the run)^[[0m"
-    }
-   ],
-   "actions": []
-  },
-  {
    "at": "2026-12-23T11:46:05.965Z",
    "ok": true,
    "problems": [],
@@ -10005,7 +9992,20 @@
     }
    ],
    "actions": []
+  },
+  {
+   "at": "2026-12-29T02:18:37.856Z",
+   "ok": false,
+   "problems": [
+    {
+     "what": "Run 52426493929 failed",
+     "detail": "No story passed the fact check this hour (fewer than 2 independent outlets). Nothing was published, on purpose.",
+     "fix": "retry",
+     "log": "make\tMake the video\t2026-12-29T02:08:31.8387717Z if (!story) throw new Error('no candidate had 2+ independent sources; nothing made');\nmake\tMake the video\t2026-12-29T02:08:31.8388605Z Error: no candidate had 2+ independent sources; nothing made\nmake\tMake the video\t2026-12-29T02:08:31.8507859Z ##[error]Process completed with exit code 1."
+    }
+   ],
+   "actions": []
   }
  ],
- "status": "4-hourly long-form is late; Run 52426493929 failed"
+ "status": "Run 52426493929 failed"
 }
