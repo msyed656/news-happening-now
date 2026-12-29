@@ -1,0 +1,179 @@
+{
+ "id": "0238-short",
+ "flavor": "care",
+ "format": "short",
+ "style": "journalism",
+ "tone": "conflict",
+ "comp": "studio",
+ "voice": "ms:en-US-BrianNeural",
+ "date": "Dec 29, 2026",
+ "region": "Cuba",
+ "title": "Trump Orders Airstrikes On Cuba Without Congress #shorts",
+ "story": "Will strikes on Cuba pressure the new Congress to reassert its power over war?",
+ "sources": [
+  "KALW: https://www.kalw.org/npr-news/2026-12-28/will-strikes-on-cuba-pressure-the-new-congress-to-reassert-its-power-over-war",
+  "PBS News: https://www.pbs.org/newshour/politics/democrats-vow-to-restrain-trump-on-cuba-once-they-take-power-in-congress",
+  "The Independent: https://www.independent.co.uk/news/world/americas/us-politics/trump-impeachment-cuba-strikes-democrats-b3109169.html",
+  "CNN: https://www.cnn.com/2026/12/28/politics/democrats-trump-cuba-strikes-congress",
+  "ynetnews: https://www.ynetnews.com/article/bjc5ytlmqx"
+ ],
+ "image_queries": [
+  "Havana port",
+  "US Capitol building"
+ ],
+ "footage_queries": [
+  "Havana port",
+  "US Capitol building",
+  "White House Washington",
+  "Mar-a-Lago",
+  "US Navy jets",
+  "Havana skyline",
+  "US State Department",
+  "US Senate chamber",
+  "US House of Representatives",
+  "Guantanamo Bay"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "President Trump launched overnight military strikes against Cuba without authorization from Congress.",
+   "src": "KALW",
+   "vis": {
+    "type": "headline",
+    "kicker": "CUBA STRIKES",
+    "big": "Trump Launches | Unauthorized Strikes",
+    "sub": "Overnight military action",
+    "subAt": "overnight",
+    "photo": "img-0.jpg",
+    "see": "Havana port",
+    "credit": "File photo: Vanni, Violante; Pazzi, Giuseppe, Public domain"
+   }
+  },
+  {
+   "id": "01-photo",
+   "text": "F-35s destroyed a naval facility in the port of Havana where drones were allegedly being developed.",
+   "src": "The Independent",
+   "vis": {
+    "type": "photo",
+    "photo": "img-1.jpg",
+    "caption": "Naval facility in Havana destroyed",
+    "see": "Havana port",
+    "at": "naval",
+    "credit": "File photo: Billy McCrorie, CC BY-SA 2.0"
+   }
+  },
+  {
+   "id": "02-headline",
+   "text": "Cuba ended diplomatic relations and set a deadline for American diplomats to leave the country.",
+   "src": "The Independent",
+   "vis": {
+    "type": "headline",
+    "kicker": "DIPLOMATIC CRISIS",
+    "big": "Cuba Cuts | Ties With US",
+    "sub": "Diplomats given deadline",
+    "subAt": "diplomatic",
+    "photo": "img-2.jpg",
+    "see": "Havana skyline",
+    "credit": "File photo: Flickr User: Kuhnmi, CC BY 2.0"
+   }
+  },
+  {
+   "id": "03-quote",
+   "text": "Senate Incoming Majority Leader Chuck Schumer said the presidency is not a license to wage war on a whim.",
+   "src": "PBS News",
+   "vis": {
+    "type": "quote",
+    "quote": "The presidency is not a license to wage war on a whim",
+    "who": "Chuck Schumer, Senator",
+    "at": "presidency"
+   }
+  },
+  {
+   "id": "04-headline",
+   "text": "Sen. Tim Kaine said incoming Democratic majorities will move swiftly to pass war powers resolutions.",
+   "src": "KALW",
+   "vis": {
+    "type": "headline",
+    "kicker": "CONGRESS RESPONDS",
+    "big": "Lawmakers Push | War Powers",
+    "sub": "New Congress sworn in Jan 3",
+    "subAt": "pass",
+    "photo": "img-3.jpg",
+    "see": "US Capitol building",
+    "credit": "File photo: Noclip, Public domain"
+   }
+  },
+  {
+   "id": "05-outro",
+   "text": "How should Congress respond to unauthorized military strikes? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How should Congress respond to unauthorized military strikes?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Vanni, Violante; Pazzi, Giuseppe, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Piano_della_citt%C3%A0_e_porto_dell%27_Havana._LOC_74690539.jpg",
+   "title": "Piano della città e porto dell' Havana. LOC 74690539.jpg",
+   "q": "Havana port"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: Billy McCrorie, CC BY-SA 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:%22Havana%22_at_Portpatrick_-_geograph.org.uk_-_8363776.jpg",
+   "title": "\"Havana\" at Portpatrick - geograph.org.uk - 8363776.jpg",
+   "q": "Havana port"
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: Flickr User: Kuhnmi, CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Skyline_of_Vedado_Neighborhood_in_Havana,_Cuba.jpg",
+   "title": "Skyline of Vedado Neighborhood in Havana, Cuba.jpg",
+   "q": "Havana skyline"
+  },
+  {
+   "file": "img-3.jpg",
+   "credit": "File photo: Noclip, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Capitol_Building_Full_View.jpg",
+   "title": "Capitol Building Full View.jpg",
+   "q": "US Capitol building"
+  },
+  {
+   "file": "img-4.jpg",
+   "credit": "File photo: American Photo Co., Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Panoramic_view_from_port_and_stern_of_wreck_of_USS_Maine_-_Havana_Harbor_Cuba_-_1912.jpg",
+   "title": "Panoramic view from port and stern of wreck of USS Maine - Havana Harbor Cuba - 1912.jpg",
+   "q": "Havana port"
+  },
+  {
+   "file": "img-5.jpg",
+   "credit": "File photo: Raydann, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:United_States_Capitol_Building_2024.jpg",
+   "title": "United States Capitol Building 2024.jpg",
+   "q": "US Capitol building"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: U.S. Navy NMRTC by Emily McCamy, Take, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Guantanamo_Bay_Honors_118_Years_of_Navy_Nurse_Corps_(1006686).webm",
+   "title": "Guantanamo Bay Honors 118 Years of Navy Nurse Corps (1006686).webm",
+   "q": "Guantanamo Bay",
+   "seg": 0
+  }
+ ],
+ "ms_voice": "en-US-Brian:DragonHDLatestNeural",
+ "ms_fallback": "en-US-BrianNeural",
+ "ms_rate": "+0%",
+ "ms_pitch": "+0Hz",
+ "ms_volume": "+0%",
+ "ms_punch": "soft"
+}
