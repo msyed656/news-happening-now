@@ -1,0 +1,181 @@
+{
+ "id": "2338-short",
+ "flavor": "care",
+ "format": "short",
+ "style": "editorial",
+ "tone": "tragedy",
+ "comp": "studio",
+ "voice": "ms:en-US-BrianNeural",
+ "date": "Dec 29, 2026",
+ "region": "Gaza",
+ "title": "Gaza Death Toll Passes 75000 After Ongoing Airstrikes and Shootings #shorts",
+ "story": "Number of Palestinians killed in Gaza passes 75,000 as girl, 10, is latest victim",
+ "sources": [
+  "The Guardian: https://www.theguardian.com/world/2026/dec/29/death-toll-rising-gaza-despite-change-israel-change-of-government",
+  "Yahoo: https://www.yahoo.com/news/world/articles/gaza-health-ministry-number-palestinians-152346336.html",
+  "Democracy Now!: https://www.democracynow.org/2026/12/29/headlines/israeli_forces_kill_10_year_old_palestinian_girl_as_gaza_death_toll_passes_75_000"
+ ],
+ "image_queries": [
+  "Gaza Strip rubble",
+  "Al-Shifa Hospital"
+ ],
+ "footage_queries": [
+  "Gaza rubble",
+  "Khan Younis",
+  "Beit Lahia",
+  "Gaza Strip",
+  "Al-Shifa Hospital",
+  "Gaza aid",
+  "Gaza destruction",
+  "Gaza refugees",
+  "Gaza street",
+  "Gaza smoke"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "The cumulative Palestinian death toll in Gaza has passed 75000 according to reports.",
+   "src": "The Guardian",
+   "vis": {
+    "type": "headline",
+    "kicker": "GAZA TOLL",
+    "big": "75,000 | Palestinians Dead",
+    "sub": "Cumulative total passes milestone",
+    "subAt": "75000",
+    "photo": "img-4.jpg",
+    "see": "Gaza Strip rubble",
+    "credit": "File photo: Personisinsterest, CC0"
+   }
+  },
+  {
+   "id": "01-photo",
+   "text": "Recent victims include 10-year-old Rawan al-Marnakh, who health officials say died of wounds after troops shot her in Beit Lahia.",
+   "src": "The Guardian",
+   "vis": {
+    "type": "photo",
+    "photo": "img-0.jpg",
+    "caption": "Beit Lahia in northern Gaza",
+    "see": "Beit Lahia",
+    "credit": "File photo: Heinrich Böll Foundation Palestine &amp; Jordan, CC BY 2.0"
+   },
+   "say": "Recent victims include 10-year-old Rah-wahn Ahl-mahr-NAHKH, who health officials say died of wounds after troops shot her in Beit Luh-hee-uh."
+  },
+  {
+   "id": "02-quote",
+   "text": "The Israeli military says it is not aware of her death.",
+   "src": "The Guardian",
+   "vis": {
+    "type": "quote",
+    "quote": "not aware of her death",
+    "who": "Israeli military",
+    "at": "aware",
+    "photo": "img-0.jpg",
+    "see": "Israeli military",
+    "credit": "File photo: Heinrich Böll Foundation Palestine &amp; Jordan, CC BY 2.0"
+   }
+  },
+  {
+   "id": "03-photo",
+   "text": "Anwar Abu Riyala, a nurse at Shifa Hospital, was also shot and killed.",
+   "src": "The Guardian",
+   "vis": {
+    "type": "photo",
+    "photo": "img-1.jpg",
+    "caption": "Al-Shifa Hospital in Gaza City",
+    "at": "Hospital",
+    "see": "Al-Shifa Hospital",
+    "credit": "File photo: Jaber Jehad Badwan, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "04-headline",
+   "text": "The military states he was shot when troops operating in northern Gaza identified a suspect crossing the yellow line.",
+   "src": "The Guardian",
+   "vis": {
+    "type": "headline",
+    "kicker": "MILITARY STATEMENT",
+    "big": "Troops Identified | A Suspect",
+    "sub": "Northern Gaza operation",
+    "subAt": "Gaza",
+    "photo": "img-2.jpg",
+    "see": "Gaza Strip",
+    "credit": "File photo: Jaber Jehad Badwan, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "05-quote",
+   "text": "Foreign Minister Yair Lapid described the suffering of Palestinians in Gaza as a human tragedy.",
+   "src": "The Guardian",
+   "vis": {
+    "type": "quote",
+    "quote": "a human tragedy",
+    "who": "Yair Lapid",
+    "at": "tragedy",
+    "photo": "img-3.jpg",
+    "see": "Yair Lapid",
+    "credit": "File photo: Yair Lapid 2012.jpg: מטה יש עתיד derivative work: TheCurious, CC BY-SA 3.0"
+   },
+   "say": "Foreign Minister Yah-eer Lapid described the suffering of Palestinians in Gaza as a human tragedy."
+  },
+  {
+   "id": "06-outro",
+   "text": "How can aid and protection improve for civilians in Gaza? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How can aid and protection improve for civilians in Gaza?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Heinrich Böll Foundation Palestine &amp; Jordan, CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Match_in_Beit_Lahia_64.jpg",
+   "title": "Match in Beit Lahia 64.jpg",
+   "q": "Beit Lahia"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: Jaber Jehad Badwan, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Al-Shifa_Hospital_in_Gaza_after_Gaza_war_23-25.jpg",
+   "title": "Al-Shifa Hospital in Gaza after Gaza war 23-25.jpg",
+   "q": "Al-Shifa Hospital"
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: Jaber Jehad Badwan, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Forced_Displacement_of_Gaza_Strip_Residents_During_the_Gaza-Israel_War_23-25.jpg",
+   "title": "Forced Displacement of Gaza Strip Residents During the Gaza-Israel War 23-25.jpg",
+   "q": "Gaza Strip"
+  },
+  {
+   "file": "img-3.jpg",
+   "credit": "File photo: Yair Lapid 2012.jpg: מטה יש עתיד derivative work: TheCurious, CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Yair_Lapid_-_portrait.jpg",
+   "title": "Yair Lapid - portrait.jpg",
+   "q": "Yair Lapid"
+  },
+  {
+   "file": "img-4.jpg",
+   "credit": "File photo: Personisinsterest, CC0",
+   "page": "https://commons.wikimedia.org/wiki/File:The_Al-Shifa_Hospital_siege.png",
+   "title": "The Al-Shifa Hospital siege.png",
+   "q": "Al-Shifa Hospital"
+  }
+ ],
+ "clips": [],
+ "ipa": {
+  "Rah-wahn": "ɹɑːˈwɑːn",
+  "Ahl-mahr-NAHKH": "ˌɑːlmɑːɹˈnɑːx",
+  "Luh-hee-uh": "ləˈhiːə",
+  "Yah-eer": "jɑːˈiːɹ"
+ },
+ "ms_voice": "en-US-Brian:DragonHDLatestNeural",
+ "ms_fallback": "en-US-BrianNeural",
+ "ms_rate": "+0%",
+ "ms_pitch": "+0Hz",
+ "ms_volume": "+0%",
+ "ms_punch": "soft"
+}
