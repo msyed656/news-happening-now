@@ -1,0 +1,294 @@
+{
+ "id": "1508-short",
+ "flavor": "news",
+ "format": "short",
+ "style": "collage",
+ "tone": "light",
+ "comp": "studio",
+ "voice": "ms:en-US-SerenaMultilingualNeural",
+ "date": "Dec 29, 2026",
+ "region": "Vatican City",
+ "title": "Vatican Confirms Chow Chow Puppy Max Joined Pope Leo Household #shorts",
+ "story": "Habemus canem: Vatican confirms chow chow puppy is part of Pope Leo’s household",
+ "sources": [
+  "ABC News: https://abcnews.com/International/wireStory/habemus-canem-vatican-confirms-chow-chow-puppy-part-139229695",
+  "BBC: https://www.bbc.co.uk/news/articles/cq7778nxlre4o?at_medium=RSS&at_campaign=rss",
+  "The Independent: https://www.independent.co.uk/news/world/europe/pope-leo-new-puppy-dog-b3109562.html",
+  "The Hill: https://thehill.com/blogs/in-the-know/6305328-pope-leo-xiv-new-puppy-max/",
+  "Newsweek: https://www.newsweek.com/pope-leo-new-chow-chow-puppy-max-melts-hearts-12879787"
+ ],
+ "image_queries": [
+  "Vatican City",
+  "Chow Chow puppy"
+ ],
+ "footage_queries": [
+  "Vatican Apostolic Palace",
+  "Vatican gardens",
+  "Castel Gandolfo",
+  "St Peter Square Vatican",
+  "Pope Leo XIV",
+  "Chow Chow dog",
+  "Vatican motorcade",
+  "Vatican City",
+  "Roman Catholic Church",
+  "Vatican media"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "The Vatican confirmed that a six-month-old fluffy white chow chow puppy named Max joined Pope Leo XIV's household.",
+   "src": "ABC News; BBC; The Independent; The Hill; Newsweek",
+   "vis": {
+    "type": "headline",
+    "kicker": "VATICAN NEWS",
+    "big": "CHOW CHOW PUPPY | JOINS POPE LEO",
+    "sub": "Max joins papal household",
+    "subAt": "Max",
+    "photo": "img-0.jpg",
+    "see": "Chow Chow",
+    "credit": "File photo: Fluffybeary, CC0"
+   }
+  },
+  {
+   "id": "01-photo",
+   "text": "Max was given as a gift before a November trip to South America.",
+   "src": "ABC News; BBC; The Independent; The Hill; Newsweek",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-0.mp4",
+    "caption": "Gifted before November trip",
+    "at": "gift",
+    "see": "Pope Leo XIV",
+    "credit": "FILE FOOTAGE: Quahadi, 2025, CC BY 4.0"
+   }
+  },
+  {
+   "id": "02-headline",
+   "text": "Italian media first spotted the puppy traveling in a papal motorcade heading to Castel Gandolfo.",
+   "src": "ABC News; The Independent; The Hill; Newsweek",
+   "vis": {
+    "type": "headline",
+    "kicker": "ITALIAN MEDIA",
+    "big": "SPOTTED IN MOTORCADE | TO CASTEL GANDOLFO",
+    "sub": "Seen traveling in vehicle",
+    "subAt": "motorcade",
+    "photo": "clip-1.mp4",
+    "see": "Castel Gandolfo",
+    "credit": "FILE FOOTAGE: Quahadi, 2025, CC BY 4.0"
+   },
+   "say": "Italian media first spotted the puppy traveling in a papal motorcade heading to Kahs-tel Gandolfo."
+  },
+  {
+   "id": "03-list",
+   "text": "Two personal secretaries and five nuns of the Pro Ecclesia Sancta institute care for Max.",
+   "src": "ABC News; BBC; The Independent; The Hill",
+   "vis": {
+    "type": "list",
+    "title": "Household Care",
+    "items": [
+     {
+      "label": "Two personal secretaries",
+      "at": "secretaries"
+     },
+     {
+      "label": "Five nuns",
+      "at": "nuns"
+     }
+    ],
+    "bg": "clip-2.mp4",
+    "credit": "FILE FOOTAGE: Quahadi, 2025, CC BY 4.0"
+   }
+  },
+  {
+   "id": "04-quote",
+   "text": "The Vatican stressed that Max is not the pope's personal pet, and rules banning pets in the Apostolic Palace remain unchanged.",
+   "src": "ABC News; BBC; The Independent; The Hill; Newsweek",
+   "vis": {
+    "type": "quote",
+    "quote": "Max is not the Pope's personal pet, nor does the Holy Father consider him as such.",
+    "who": "The Vatican",
+    "at": "pet",
+    "bg": "clip-0.mp4",
+    "credit": "FILE FOOTAGE: Quahadi, 2025, CC BY 4.0"
+   }
+  },
+  {
+   "id": "05-outro",
+   "text": "What does this unusual papal gift mean for long-standing Vatican traditions? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "What does this unusual papal gift mean for traditions?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Fluffybeary, CC0",
+   "page": "https://commons.wikimedia.org/wiki/File:Cream_Chow_Chow_dog_sitting_Christmas.jpg",
+   "title": "Cream Chow Chow dog sitting Christmas.jpg",
+   "q": "Chow Chow"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: Edgar Beltrán, The Pillar, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Pope_Leo_XIV_3_(3x4_cropped).png",
+   "title": "Pope Leo XIV 3 (3x4 cropped).png",
+   "q": "Pope Leo XIV"
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: Livioandronico2013, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Pontifical_Palace_(Castel_Gandolfo).jpg",
+   "title": "Pontifical Palace (Castel Gandolfo).jpg",
+   "q": "Castel Gandolfo"
+  },
+  {
+   "file": "img-3.jpg",
+   "credit": "File photo: Krzysztof Golik, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Gardens_in_the_Vatican_City_(3).jpg",
+   "title": "Gardens in the Vatican City (3).jpg",
+   "q": "Vatican City"
+  },
+  {
+   "file": "img-4.jpg",
+   "credit": "File photo: Seongbin Im, CC BY-SA 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Puppy_Chow_Chow_(%EC%B0%A8%EC%9A%B0%EC%B0%A8%EC%9A%B0).jpg",
+   "title": "Puppy Chow Chow (차우차우).jpg",
+   "q": "Chow Chow puppy"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: Quahadi, 2025, CC BY 4.0",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:St._Peter_square,_Vatican_20250117_091435.webm",
+   "title": "St. Peter square, Vatican 20250117 091435.webm",
+   "q": "St Peter Square Vatican",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: Quahadi, 2025, CC BY 4.0",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:St._Peter_square,_Vatican_20250117_091435.webm",
+   "title": "St. Peter square, Vatican 20250117 091435.webm",
+   "q": "St Peter Square Vatican",
+   "seg": 1
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "FILE FOOTAGE: Quahadi, 2025, CC BY 4.0",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:St._Peter_square,_Vatican_20250117_091435.webm",
+   "title": "St. Peter square, Vatican 20250117 091435.webm",
+   "q": "St Peter Square Vatican",
+   "seg": 2
+  },
+  {
+   "file": "clip-3.mp4",
+   "credit": "FILE FOOTAGE: The Trump White House, 2025, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:FLOTUS-_His_Holiness,_Pope_Francis_%E2%80%93_Rest_in_Peace_NO_AUDIO.webm",
+   "title": "FLOTUS- His Holiness, Pope Francis – Rest in Peace NO AUDIO.webm",
+   "q": "Pope Leo XIV",
+   "seg": 0
+  },
+  {
+   "file": "clip-4.mp4",
+   "credit": "FILE FOOTAGE: The Trump White House, 2025, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:FLOTUS-_His_Holiness,_Pope_Francis_%E2%80%93_Rest_in_Peace_NO_AUDIO.webm",
+   "title": "FLOTUS- His Holiness, Pope Francis – Rest in Peace NO AUDIO.webm",
+   "q": "Pope Leo XIV",
+   "seg": 1
+  },
+  {
+   "file": "clip-5.mp4",
+   "credit": "FILE FOOTAGE: U.S. Marine Corps video by Sgt. Juan Maldonado, Take, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:III_Marine_Expeditionary_Force_Support_Battalion_chow_hall_fuels_Marines_during_Maj_Gen_William_Pendleton_Thompson_Hill_competition_(995409).webm",
+   "title": "III Marine Expeditionary Force Support Battalion chow hall fuels Marines during Maj Gen William Pendleton Thompson Hill competition (995409).webm",
+   "q": "Chow Chow dog",
+   "seg": 0
+  },
+  {
+   "file": "clip-6.mp4",
+   "credit": "FILE FOOTAGE: U.S. Marine Corps video by Sgt. Juan Maldonado, Take, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:III_Marine_Expeditionary_Force_Support_Battalion_chow_hall_fuels_Marines_during_Maj_Gen_William_Pendleton_Thompson_Hill_competition_(995409).webm",
+   "title": "III Marine Expeditionary Force Support Battalion chow hall fuels Marines during Maj Gen William Pendleton Thompson Hill competition (995409).webm",
+   "q": "Chow Chow dog",
+   "seg": 1
+  },
+  {
+   "file": "clip-7.mp4",
+   "credit": "FILE FOOTAGE: U.S. Marine Corps video by Sgt. Juan Maldonado, Take, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:III_Marine_Expeditionary_Force_Support_Battalion_chow_hall_fuels_Marines_during_Maj_Gen_William_Pendleton_Thompson_Hill_competition_(995409).webm",
+   "title": "III Marine Expeditionary Force Support Battalion chow hall fuels Marines during Maj Gen William Pendleton Thompson Hill competition (995409).webm",
+   "q": "Chow Chow dog",
+   "seg": 2
+  },
+  {
+   "file": "clip-8.mp4",
+   "credit": "FILE FOOTAGE: Bernie Sanders, 2016, CC BY 3.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:On_the_Road-_Vatican_City_-_Bernie_Sanders.webm",
+   "title": "On the Road- Vatican City - Bernie Sanders.webm",
+   "q": "Vatican City",
+   "seg": 0
+  },
+  {
+   "file": "clip-9.mp4",
+   "credit": "FILE FOOTAGE: Bernie Sanders, 2016, CC BY 3.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:On_the_Road-_Vatican_City_-_Bernie_Sanders.webm",
+   "title": "On the Road- Vatican City - Bernie Sanders.webm",
+   "q": "Vatican City",
+   "seg": 1
+  },
+  {
+   "file": "clip-10.mp4",
+   "credit": "FILE FOOTAGE: Bernie Sanders, 2016, CC BY 3.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:On_the_Road-_Vatican_City_-_Bernie_Sanders.webm",
+   "title": "On the Road- Vatican City - Bernie Sanders.webm",
+   "q": "Vatican City",
+   "seg": 2
+  },
+  {
+   "file": "clip-11.mp4",
+   "credit": "FILE FOOTAGE: Dan Scavino, 2025, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Dan_Scavino_-_Behind_Scenes,_Vatican_City%E2%80%94President_Trump_sat_down_to_meet_privatel....webm",
+   "title": "Dan Scavino - Behind Scenes, Vatican City—President Trump sat down to meet privatel....webm",
+   "q": "Vatican City",
+   "seg": 0
+  }
+ ],
+ "ipa": {
+  "Kahs-tel": "kɑːstˈɛl"
+ },
+ "ms_voice": "en-US-Serena:DragonHDLatestNeural",
+ "ms_fallback": "en-US-SerenaMultilingualNeural",
+ "ms_rate": "+0%",
+ "ms_pitch": "+0Hz",
+ "ms_volume": "+0%",
+ "ms_punch": "soft"
+}
