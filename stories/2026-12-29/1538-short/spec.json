@@ -1,0 +1,142 @@
+{
+ "id": "1538-short",
+ "flavor": "mystery",
+ "format": "short",
+ "style": "journalism",
+ "tone": "conflict",
+ "comp": "studio",
+ "voice": "ms:en-US-SerenaMultilingualNeural",
+ "date": "Dec 29, 2026",
+ "region": "Cuba",
+ "title": "US Strikes Cuba Naval Facility in Early Morning F-35 Attack #shorts",
+ "story": "In the U.S. Strike on Cuba, Unsettling Signals for Taiwan",
+ "sources": [
+  "PBS News: https://www.pbs.org/newshour/world/what-we-know-about-the-u-s-military-strike-on-cuba",
+  "CNBC: https://www.cnbc.com/2026/12/29/cuba-strike-markets-muted-trump.html",
+  "The Hill: https://thehill.com/homenews/administration/6304225-trump-warns-cuba-military-strikes/",
+  "DW: https://www.dw.com/en/world-leaders-condemn-us-strike-on-cuba/live-80303551?maca=en-rss-en-all-1573-rdf",
+  "The Independent: https://www.independent.co.uk/news/world/americas/us-politics/trump-cuba-strike-truth-florida-americans-b3109613.html"
+ ],
+ "image_queries": [
+  "Havana naval shipyard",
+  "US F-35 fighter jet"
+ ],
+ "footage_queries": [
+  "Havana skyline",
+  "US F-35 fighter jet",
+  "Havana naval base",
+  "US aircraft carrier",
+  "White House briefing room",
+  "US State Department",
+  "Havana port",
+  "Cuban flag",
+  "Havana street",
+  "US military jets"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "American fighter jets dropped 32 precision-guided bombs on a naval shipyard in Havana, Cuba, in an early morning attack.",
+   "src": "The Independent",
+   "vis": {
+    "type": "headline",
+    "kicker": "Havana Strikes",
+    "big": "32 Bombs Dropped | On Havana Shipyard",
+    "sub": "F-35 jets hit facility",
+    "subAt": "bombs",
+    "photo": "img-0.jpg",
+    "see": "Havana harbor",
+    "credit": "File photo: United States House of Representatives - Office of Paul Gosa, Public domain"
+   }
+  },
+  {
+   "id": "01-photo",
+   "text": "President Donald Trump said the target was a direct threat to the homeland, according to PBS News.",
+   "src": "PBS News",
+   "vis": {
+    "type": "photo",
+    "photo": "img-0.jpg",
+    "caption": "President Donald Trump spoke on the threat",
+    "see": "Donald Trump",
+    "at": "threat",
+    "credit": "File photo: United States House of Representatives - Office of Paul Gosa, Public domain"
+   }
+  },
+  {
+   "id": "02-number",
+   "text": "Cuban President Miguel Díaz-Canel called the claims totally false and reported that one person was injured in the action.",
+   "src": "PBS News",
+   "vis": {
+    "type": "number",
+    "title": "Reported Casualties",
+    "items": [
+     {
+      "value": "1",
+      "label": "person injured in strike",
+      "at": "one"
+     }
+    ],
+    "at": "person"
+   }
+  },
+  {
+   "id": "03-quote",
+   "text": "Secretary of State Marco Rubio said the regime possessed unacceptable weapons that threatened American citizens, per PBS News.",
+   "src": "PBS News",
+   "vis": {
+    "type": "quote",
+    "quote": "This is a very dangerous regime",
+    "who": "Marco Rubio, Secretary of State",
+    "at": "regime"
+   }
+  },
+  {
+   "id": "04-headline",
+   "text": "British Foreign Secretary Ed Miliband stated that the government has yet to see evidence to justify the military strikes.",
+   "src": "DW",
+   "vis": {
+    "type": "headline",
+    "kicker": "UK Response",
+    "big": "No Evidence Seen | For US Military Action",
+    "sub": "Miliband reacts",
+    "subAt": "evidence",
+    "photo": "img-1.jpg",
+    "see": "Ed Miliband",
+    "credit": "File photo: Jon Clempner, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "05-outro",
+   "text": "President Trump warned that further military action remains on the table if discussions do not reach U.S. satisfaction. What do you think? Tell us in the comments. Follow for news every hour.",
+   "src": "The Hill",
+   "vis": {
+    "type": "outro",
+    "q": "How will this escalation impact US security?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: United States House of Representatives - Office of Paul Gosa, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Paul_Gosar_with_Donald_Trump.jpg",
+   "title": "Paul Gosar with Donald Trump.jpg",
+   "q": "Donald Trump"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: Jon Clempner, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Ed_Miliband_2012.jpg",
+   "title": "Ed Miliband 2012.jpg",
+   "q": "Ed Miliband"
+  }
+ ],
+ "clips": [],
+ "ms_voice": "en-US-Serena:DragonHDLatestNeural",
+ "ms_fallback": "en-US-SerenaMultilingualNeural",
+ "ms_rate": "+0%",
+ "ms_pitch": "+0Hz",
+ "ms_volume": "+0%",
+ "ms_punch": "soft"
+}
