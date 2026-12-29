@@ -1,0 +1,188 @@
+{
+ "id": "0538-short",
+ "flavor": "care",
+ "format": "short",
+ "style": "journalism",
+ "tone": "conflict",
+ "comp": "studio",
+ "voice": "ms:en-US-BrianNeural",
+ "date": "Dec 29, 2026",
+ "region": "Cuba",
+ "title": "US Strikes Cuba In Overnight Raid As Congress Fights Back #shorts",
+ "story": "Democrats call Cuba strikes \"reckless\" and urge war powers vote. Most — but not all — Republicans side with Trump.",
+ "sources": [
+  "BBC: https://www.bbc.co.uk/news/articles/cwe99ne5gngdo?at_medium=RSS&at_campaign=rss",
+  "NTD News: https://www.ntd.com/house-democrats-plan-to-hold-war-powers-vote-on-cuba-strikes_1193755.html",
+  "The Independent: https://www.independent.co.uk/news/world/americas/trump-cuba-attack-us-havana-b3109198.html",
+  "Daily Kos: https://www.dailykos.com/stories/2026/12/28/800147836/congress/democrats-vow-to-hold-trump-accountable-for-reckless-cuba-strike/",
+  "The Guardian: https://www.theguardian.com/world/2026/dec/28/cuba-president-miguel-diaz-canel-accuses-us-unjustified-attack-world-leaders-condemn-strike"
+ ],
+ "image_queries": [
+  "Port of Havana",
+  "US Capitol building"
+ ],
+ "footage_queries": [
+  "Havana skyline",
+  "US Capitol building",
+  "White House",
+  "Mar-a-Lago estate",
+  "F-35 fighter jet",
+  "US State Department",
+  "United Nations headquarters",
+  "US Senate chamber",
+  "US House of Representatives chamber",
+  "Straits of Florida"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "Four F-35 fighter jets carried out overnight airstrikes against the Port of Havana in Cuba.",
+   "src": "The Guardian",
+   "vis": {
+    "type": "headline",
+    "kicker": "CUBA STRIKES",
+    "big": "US Jets Hit | Port Of Havana",
+    "sub": "Four F-35 jets launched the assault",
+    "subAt": "jets",
+    "photo": "img-2.jpg",
+    "see": "F-35 fighter jet",
+    "credit": "File photo: Wiki.cullin, CC0"
+   }
+  },
+  {
+   "id": "01-headline",
+   "text": "Cuba states the bombs hit a densely populated area risking 6,000 lives and one person was injured.",
+   "src": "The Independent",
+   "vis": {
+    "type": "headline",
+    "kicker": "DAMAGE REPORT",
+    "big": "One Person Hurt | In Havana",
+    "sub": "Cuba says thousands of lives were at risk",
+    "subAt": "Hurt",
+    "photo": "img-0.jpg",
+    "see": "Port of Havana",
+    "credit": "File photo: Detroit Publishing Co., Public domain"
+   }
+  },
+  {
+   "id": "02-number",
+   "text": "Secretary of State Marco Rubio says weapons were located 90 miles from US shores.",
+   "src": "The Independent",
+   "vis": {
+    "type": "number",
+    "title": "Distance to Weapons",
+    "items": [
+     {
+      "value": "90",
+      "label": "Miles from US shores",
+      "at": "90"
+     }
+    ]
+   }
+  },
+  {
+   "id": "03-quote",
+   "text": "Democratic Senate Minority Leader Chuck Schumer says no official could point to an imminent threat.",
+   "src": "BBC",
+   "vis": {
+    "type": "quote",
+    "quote": "no one from the Trump Administration could point to a shred of any direct or imminent threat to the US or our interests",
+    "who": "Chuck Schumer, Senator",
+    "at": "threat"
+   }
+  },
+  {
+   "id": "04-headline",
+   "text": "Democrats vowed to introduce a war powers resolution next week after taking congressional majorities on January 3.",
+   "src": "Daily Kos",
+   "vis": {
+    "type": "headline",
+    "kicker": "CONGRESSIONAL ACTION",
+    "big": "Democrats Push | War Powers Vote",
+    "sub": "New Congress sworn in on January 3",
+    "subAt": "War",
+    "photo": "img-1.jpg",
+    "see": "US Capitol building",
+    "credit": "File photo: Raydann, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "05-outro",
+   "text": "What should Congress do next to limit presidential war powers? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How should Congress respond to unauthorized military strikes?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Detroit Publishing Co., Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Havana_-_Entrance_to_the_port_(1900).jpg",
+   "title": "Havana - Entrance to the port (1900).jpg",
+   "q": "Port of Havana"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: Raydann, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:United_States_Capitol_Building_2024.jpg",
+   "title": "United States Capitol Building 2024.jpg",
+   "q": "US Capitol building"
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: Wiki.cullin, CC0",
+   "page": "https://commons.wikimedia.org/wiki/File:Street_view_toward_the_Port_of_Havana_building,_Old_Havana.jpg",
+   "title": "Street view toward the Port of Havana building, Old Havana.jpg",
+   "q": "Port of Havana"
+  },
+  {
+   "file": "img-3.jpg",
+   "credit": "File photo: Inester726, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:US_Capitol_Building_November_2011_01.jpg",
+   "title": "US Capitol Building November 2011 01.jpg",
+   "q": "US Capitol building"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: C-SPAN, 2025, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:U.S._House_of_Representatives_Observes_Moment_of_Silence_for_Charlie_Kirk.webm",
+   "title": "U.S. House of Representatives Observes Moment of Silence for Charlie Kirk.webm",
+   "q": "US House of Representatives chamber",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: C-SPAN, 2025, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:U.S._House_of_Representatives_Observes_Moment_of_Silence_for_Charlie_Kirk.webm",
+   "title": "U.S. House of Representatives Observes Moment of Silence for Charlie Kirk.webm",
+   "q": "US House of Representatives chamber",
+   "seg": 1
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "FILE FOOTAGE: C-SPAN, 2025, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:U.S._House_of_Representatives_Observes_Moment_of_Silence_for_Charlie_Kirk.webm",
+   "title": "U.S. House of Representatives Observes Moment of Silence for Charlie Kirk.webm",
+   "q": "US House of Representatives chamber",
+   "seg": 2
+  }
+ ],
+ "ms_voice": "en-US-Brian:DragonHDLatestNeural",
+ "ms_fallback": "en-US-BrianNeural",
+ "ms_rate": "+0%",
+ "ms_pitch": "+0Hz",
+ "ms_volume": "+0%",
+ "ms_punch": "soft"
+}
