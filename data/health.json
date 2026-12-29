@@ -1,12 +1,6 @@
 {
  "checks": [
   {
-   "at": "2026-12-23T20:16:36.058Z",
-   "ok": true,
-   "problems": [],
-   "actions": []
-  },
-  {
    "at": "2026-12-23T20:21:12.682Z",
    "ok": true,
    "problems": [],
@@ -10361,6 +10355,35 @@
     {
      "what": "4-hourly long-form is late",
      "detail": "last one uploaded 8.5 h ago: https://youtube.com/shorts/kY3YcjqH1kI"
+    },
+    {
+     "what": "Run 52490241685 failed",
+     "detail": "Network or Gemini rate-limit hiccup.",
+     "fix": "retry",
+     "log": "make\tMake the video\t2026-12-29T10:48:28.8895535Z   throw new Error('Gemini kept failing');\nmake\tMake the video\t2026-12-29T10:48:28.8896828Z Error: Gemini kept failing\nmake\tMake the video\t2026-12-29T10:48:28.8945657Z ##[error]Process completed with exit code 1."
+    },
+    {
+     "what": "Run 52487810225 failed",
+     "detail": "No story passed the fact check this hour (fewer than 2 independent outlets). Nothing was published, on purpose.",
+     "fix": "retry",
+     "log": "STEP\t2026-12-29T09:38:12.6398693Z (node:3455) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.\nmake\tUNKNOWN STEP\t2026-12-29T09:38:31.7765571Z if (!story) throw new Error('no candidate had 2+ independent sources; nothing made');\nmake\tUNKNOWN STEP\t2026-12-29T09:38:31.7766310Z Error: no candidate had 2+ independent sources; nothing made\nmake\tUNKNOWN STEP\t2026-12-29T09:38:31.7867983Z ##[error]Process completed with exit code 1.\nmake\tUNKNOWN STEP\t2026-12-29T09:38:32.4775822Z ^[[36;1mgit commit -qm \"story: $(cat .last-story 2>/dev/null || echo failed run)\"^[[0m\nmake\tUNKNOWN STEP\t2026-12-29T09:38:32.4776693Z ^[[36;1m# several runs can finish together: retry, and on a clash keep this run's records (never fails the run)^[[0m"
+    },
+    {
+     "what": "Run 52477823289 failed",
+     "detail": "Network or Gemini rate-limit hiccup.",
+     "fix": "retry",
+     "log": "make\tUNKNOWN STEP\t2026-12-29T09:23:19.7297807Z (node:4767) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.\nmake\tUNKNOWN STEP\t2026-12-29T09:26:03.3355300Z   throw new Error('Gemini kept failing');\nmake\tUNKNOWN STEP\t2026-12-29T09:26:03.3359930Z Error: Gemini kept failing\nmake\tUNKNOWN STEP\t2026-12-29T09:26:03.3456715Z ##[error]Process completed with exit code 1.\nmake\tUNKNOWN STEP\t2026-12-29T09:26:04.2935127Z ^[[36;1mgit commit -qm \"story: $(cat .last-story 2>/dev/null || echo failed run)\"^[[0m\nmake\tUNKNOWN STEP\t2026-12-29T09:26:04.2935795Z ^[[36;1m# several runs can finish together: retry, and on a clash keep this run's records (never fails the run)^[[0m"
+    }
+   ],
+   "actions": []
+  },
+  {
+   "at": "2026-12-29T10:51:21.893Z",
+   "ok": false,
+   "problems": [
+    {
+     "what": "4-hourly long-form is late",
+     "detail": "last one uploaded 8.6 h ago: https://youtube.com/shorts/kY3YcjqH1kI"
     },
     {
      "what": "Run 52490241685 failed",
