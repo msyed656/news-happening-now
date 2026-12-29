@@ -1,0 +1,250 @@
+{
+ "id": "0438-short",
+ "flavor": "news",
+ "format": "short",
+ "style": "journalism",
+ "tone": "conflict",
+ "comp": "studio",
+ "voice": "ms:en-US-SerenaMultilingualNeural",
+ "date": "Dec 29, 2026",
+ "region": "Finland",
+ "title": "Putin Admits Russian Cruise Missile Crossed Into Finland #shorts",
+ "story": "Putin admits Russian missile crossed into Finland last week in an ‘unintentional’ incident",
+ "sources": [
+  "The Sydney Morning Herald: https://www.smh.com.au/world/europe/putin-admits-russian-missile-crossed-into-finland-says-it-was-unintentional-20261229-p61p5c.html",
+  "NBC News: https://www.nbcnews.com/world/europe/putin-admits-russian-missile-crossed-finland-unintentional-incident-rcna616855",
+  "DW: https://www.dw.com/en/putin-apologizes-to-finland-for-russian-missile-incursion/a-80309654?maca=en-rss-en-all-1573-rdf",
+  "Hindustan Times: https://www.hindustantimes.com/world-news/us-news/putin-admits-responsibility-for-missile-entering-finland-101798484269399.html"
+ ],
+ "image_queries": [
+  "Vladimir Putin",
+  "Alexander Stubb"
+ ],
+ "footage_queries": [
+  "Finland flag",
+  "Kremlin Moscow",
+  "Helsinki skyline",
+  "NATO flag",
+  "Russian military aircraft",
+  "Finnish Parliament",
+  "Gulf of Finland",
+  "Lake Ladoga",
+  "St Petersburg skyline",
+  "Russian military jet"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "Putin admitted that a Russian cruise missile violated Finnish airspace on December 23.",
+   "src": "The Sydney Morning Herald",
+   "vis": {
+    "type": "headline",
+    "kicker": "AIRSPACE INCIDENT",
+    "big": "Russian Missile | Entered Finland",
+    "sub": "Putin admitted the violation",
+    "subAt": "violated",
+    "photo": "img-0.jpg",
+    "see": "Vladimir Putin",
+    "credit": "File photo: Sergey Subbotin / Сергей Субботин, CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "01-photo",
+   "text": "Finnish fighter jets shot down the Kh-101 missile on December 23.",
+   "src": "NBC News",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-1.mp4",
+    "see": "Finnish Air Force",
+    "caption": "Fighter jets shot down the missile",
+    "at": "missile",
+    "credit": "FILE FOOTAGE: kremlin.ru, 2019, CC BY 4.0"
+   }
+  },
+  {
+   "id": "02-quote",
+   "text": "Putin stated the crossing was unintentional due to a technical malfunction.",
+   "src": "DW",
+   "vis": {
+    "type": "quote",
+    "quote": "We understand our responsibility and the seriousness of this incident.",
+    "who": "Vladimir Putin, Russian President",
+    "at": "unintentional",
+    "bg": "clip-0.mp4",
+    "credit": "FILE FOOTAGE: kremlin.ru, 2019, CC BY 4.0"
+   }
+  },
+  {
+   "id": "03-photo",
+   "text": "Finnish President Alexander Stubb said Russia apologized for what happened.",
+   "src": "The Sydney Morning Herald",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-2.mp4",
+    "see": "Alexander Stubb",
+    "caption": "Stubb said Russia apologized",
+    "at": "apologized",
+    "credit": "FILE FOOTAGE: kremlin.ru, 2019, CC BY 4.0"
+   }
+  },
+  {
+   "id": "04-headline",
+   "text": "Finland will soon decide on further measures with its EU and NATO allies.",
+   "src": "Hindustan Times",
+   "vis": {
+    "type": "headline",
+    "kicker": "NATO ALLIES",
+    "big": "Finland Weighs | New Measures",
+    "sub": "Working with EU and NATO partners",
+    "subAt": "measures",
+    "photo": "clip-3.mp4",
+    "see": "NATO headquarters",
+    "credit": "FILE FOOTAGE: Stockfootage.com, 2017, CC BY-SA 4.0"
+   }
+  },
+  {
+   "text": "According to Hindustan Times, Finnish and Russian border authorities are scheduled to meet on Tuesday following the airspace violations.",
+   "src": "Hindustan Times",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-0.mp4",
+    "caption": "Border Authorities Meeting",
+    "see": "Border authorities meeting",
+    "credit": "FILE FOOTAGE: kremlin.ru, 2019, CC BY 4.0"
+   },
+   "id": "05-photo"
+  },
+  {
+   "id": "06-outro",
+   "text": "What should Europe do now that airspace talks failed? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How should Europe respond to airspace violations?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Sergey Subbotin / Сергей Субботин, CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:RIAN_archive_100306_Vladimir_Putin,_Federal_Security_Service_Director.jpg",
+   "title": "RIAN archive 100306 Vladimir Putin, Federal Security Service Director.jpg",
+   "q": "Vladimir Putin"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: Peng Chen, CC BY-SA 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Finnish_Air_Force_Hawker_Hurricane_warbird_and_US_Navy_T-6_Texan_warbird_in_flight_over_Finland.jpg",
+   "title": "Finnish Air Force Hawker Hurricane warbird and US Navy T-6 Texan warbird in flight over Finland.jpg",
+   "q": "Finnish Air Force"
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: Kynnap, CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Alexander_Stubb_in_2024_(cropped).jpg",
+   "title": "Alexander Stubb in 2024 (cropped).jpg",
+   "q": "Alexander Stubb"
+  },
+  {
+   "file": "img-3.jpg",
+   "credit": "File photo: Ad Meskens, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Brussels_NATO_Headquarters.jpg",
+   "title": "Brussels NATO Headquarters.jpg",
+   "q": "NATO headquarters"
+  },
+  {
+   "file": "img-4.jpg",
+   "credit": "File photo: Пресс-служба Президента России, CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Vladimir_Putin_official_photo_08.jpg",
+   "title": "Vladimir Putin official photo 08.jpg",
+   "q": "Vladimir Putin"
+  },
+  {
+   "file": "img-5.jpg",
+   "credit": "File photo: Puppe100, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Alexander_Stubb_in_Turku_2025_02.jpg",
+   "title": "Alexander Stubb in Turku 2025 02.jpg",
+   "q": "Alexander Stubb"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: kremlin.ru, 2019, CC BY 4.0",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Vladimir_Putin_wreath-laying_4_November_2019.webm",
+   "title": "Vladimir Putin wreath-laying 4 November 2019.webm",
+   "q": "Vladimir Putin",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: kremlin.ru, 2019, CC BY 4.0",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Vladimir_Putin_wreath-laying_4_November_2019.webm",
+   "title": "Vladimir Putin wreath-laying 4 November 2019.webm",
+   "q": "Vladimir Putin",
+   "seg": 1
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "FILE FOOTAGE: kremlin.ru, 2019, CC BY 4.0",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Vladimir_Putin_wreath-laying_4_November_2019.webm",
+   "title": "Vladimir Putin wreath-laying 4 November 2019.webm",
+   "q": "Vladimir Putin",
+   "seg": 2
+  },
+  {
+   "file": "clip-3.mp4",
+   "credit": "FILE FOOTAGE: Stockfootage.com, 2017, CC BY-SA 4.0",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Flag_of_Finland.webm",
+   "title": "Flag of Finland.webm",
+   "q": "Finland flag",
+   "seg": 0
+  },
+  {
+   "file": "clip-4.mp4",
+   "credit": "FILE FOOTAGE: kremlin.ru, 2017, CC BY 4.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Vladimir_Putin_wreath-laying_4_November_2017.webm",
+   "title": "Vladimir Putin wreath-laying 4 November 2017.webm",
+   "q": "Vladimir Putin",
+   "seg": 0
+  },
+  {
+   "file": "clip-5.mp4",
+   "credit": "FILE FOOTAGE: kremlin.ru, 2017, CC BY 4.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Vladimir_Putin_wreath-laying_4_November_2017.webm",
+   "title": "Vladimir Putin wreath-laying 4 November 2017.webm",
+   "q": "Vladimir Putin",
+   "seg": 1
+  },
+  {
+   "file": "clip-6.mp4",
+   "credit": "FILE FOOTAGE: kremlin.ru, 2017, CC BY 4.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Vladimir_Putin_wreath-laying_4_November_2017.webm",
+   "title": "Vladimir Putin wreath-laying 4 November 2017.webm",
+   "q": "Vladimir Putin",
+   "seg": 2
+  }
+ ],
+ "ms_voice": "en-US-Serena:DragonHDLatestNeural",
+ "ms_fallback": "en-US-SerenaMultilingualNeural",
+ "ms_rate": "+0%",
+ "ms_pitch": "+0Hz",
+ "ms_volume": "+0%",
+ "ms_punch": "soft"
+}
