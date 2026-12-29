@@ -1,0 +1,192 @@
+{
+ "id": "0838-short",
+ "flavor": "care",
+ "format": "short",
+ "style": "journalism",
+ "tone": "tragedy",
+ "comp": "studio",
+ "voice": "ms:en-US-SerenaMultilingualNeural",
+ "date": "Dec 29, 2026",
+ "region": "New York",
+ "title": "Man Wrongfully Arrested In Rape Case Dies In Crash With Family #shorts",
+ "story": "Suspect impersonated brother in rape case before Brooklyn family’s fatal crash, DA says",
+ "sources": [
+  "Gothamist: https://gothamist.com/news/suspect-impersonated-brother-in-rape-case-before-brooklyn-familys-fatal-crash-da-says",
+  "Hawaii News Now: https://www.hawaiinewsnow.com/2026/12/28/authorities-say-rape-suspect-impersonated-brother-both-died-crash-after-charges-dropped/"
+ ],
+ "image_queries": [
+  "New York State Thruway",
+  "Lewis County New York courthouse"
+ ],
+ "footage_queries": [
+  "New York State Thruway",
+  "Lewis County Sheriff's Office",
+  "Brooklyn New York street",
+  "Saugerties New York",
+  "Lowville New York courthouse"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "Gothamist and Hawaii News Now report a man was wrongfully arrested for rape after his brother used a fake social media account to frame him.",
+   "src": "Gothamist",
+   "vis": {
+    "type": "headline",
+    "kicker": "WRONGFUL ARREST",
+    "big": "Brother Framed | In Rape Case",
+    "sub": "Charges dismissed",
+    "subAt": "dismissed",
+    "photo": "img-0.jpg",
+    "see": "Brooklyn New York",
+    "credit": "File photo: Christian David, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "01-photo",
+   "text": "Prosecutors say Roberto Lopez impersonated his brother Jordy and used his own photos for the account.",
+   "src": "Gothamist",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-0.mp4",
+    "caption": "Impersonated brother on social media",
+    "at": "brother",
+    "see": "Lewis County New York",
+    "credit": "FILE FOOTAGE: Andre Carrotflower, 2022, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "02-number",
+   "text": "Officials say Jordy spent 48 hours in jail before his alibi in the Dominican Republic was confirmed and charges were dropped.",
+   "src": "Hawaii News Now",
+   "vis": {
+    "type": "number",
+    "title": "Jail Time",
+    "items": [
+     {
+      "value": "48",
+      "label": "hours in jail",
+      "at": "hours"
+     }
+    ],
+    "bg": "clip-0.mp4",
+    "credit": "FILE FOOTAGE: Andre Carrotflower, 2022, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "03-photo",
+   "text": "Gothamist says that on the family drive back to Brooklyn, their car got a flat tire on the New York State Thruway near Saugerties.",
+   "src": "Gothamist",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-1.mp4",
+    "caption": "Crash on New York State Thruway",
+    "at": "Thruway",
+    "see": "New York State Thruway",
+    "credit": "FILE FOOTAGE: Andre Carrotflower, 2022, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "04-headline",
+   "text": "Authorities say a box truck crashed into the car as the father prepared to pull onto the shoulder.",
+   "src": "Gothamist",
+   "vis": {
+    "type": "headline",
+    "kicker": "FATAL CRASH",
+    "big": "Box Truck Hits | Family Car",
+    "sub": "Four family members killed",
+    "subAt": "killed",
+    "photo": "img-3.jpg",
+    "see": "Saugerties New York",
+    "credit": "File photo: Famartin, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "05-quote",
+   "text": "Lewis County District Attorney Jeffery Tompkins called the situation as bizarre as it is tragic.",
+   "src": "Gothamist",
+   "vis": {
+    "type": "quote",
+    "quote": "This entire situation is as bizarre as it is tragic.",
+    "who": "Jeffery Tompkins, District Attorney",
+    "at": "tragic",
+    "bg": "clip-1.mp4",
+    "credit": "FILE FOOTAGE: Andre Carrotflower, 2022, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "06-outro",
+   "text": "How could officials have verified the alibi faster? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How could officials have verified the alibi faster?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Christian David, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Brooklyn_Bridge_and_the_Lower_Manhattan_skyline_from_Pebble_Beach,_New_York.jpg",
+   "title": "Brooklyn Bridge and the Lower Manhattan skyline from Pebble Beach, New York.jpg",
+   "q": "Brooklyn New York"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: Dougtone, CC BY-SA 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Lewis_County,_New_York_-_5332932530.jpg",
+   "title": "Lewis County, New York - 5332932530.jpg",
+   "q": "Lewis County New York"
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: Andre Carrotflower, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Construction_fencing_at_New_York_State_Thruway_Chittenango_Service_Area,_Sullivan,_New_York_-_20210828.jpg",
+   "title": "Construction fencing at New York State Thruway Chittenango Service Area, Sullivan, New York - 20210828.jpg",
+   "q": "New York State Thruway"
+  },
+  {
+   "file": "img-3.jpg",
+   "credit": "File photo: Famartin, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:2024-06-20_11_41_46_View_north_along_Interstate_87_(New_York_State_Thruway)_at_Exit_20_(New_York_State_Route_32,_Saugerties)_in_Saugerties,_Ulster_County,_New_York.jpg",
+   "title": "2024-06-20 11 41 46 View north along Interstate 87 (New York State Thruway) at Exit 20 (New York State Route 32, Saugerties) in Saugerties, Ulster County, New York.jpg",
+   "q": "Saugerties New York"
+  },
+  {
+   "file": "img-4.jpg",
+   "credit": "File photo: Andre Carrotflower, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Exterior_view,_New_York_State_Thruway_Clarence_Service_Area,_Clarence,_New_York_-_20210717.jpg",
+   "title": "Exterior view, New York State Thruway Clarence Service Area, Clarence, New York - 20210717.jpg",
+   "q": "New York State Thruway"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: Andre Carrotflower, 2022, CC BY-SA 4.0",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:NYC_Subway_trains_crossing_paths_on_the_Williamsburg_Bridge,_Williamsburg,_Brooklyn,_New_York_-_20221126.webm",
+   "title": "NYC Subway trains crossing paths on the Williamsburg Bridge, Williamsburg, Brooklyn, New York - 20221126.webm",
+   "q": "Brooklyn New York",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: Andre Carrotflower, 2022, CC BY-SA 4.0",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:NYC_Subway_trains_crossing_paths_on_the_Williamsburg_Bridge,_Williamsburg,_Brooklyn,_New_York_-_20221126.webm",
+   "title": "NYC Subway trains crossing paths on the Williamsburg Bridge, Williamsburg, Brooklyn, New York - 20221126.webm",
+   "q": "Brooklyn New York",
+   "seg": 1
+  }
+ ],
+ "ms_voice": "en-US-Serena:DragonHDLatestNeural",
+ "ms_fallback": "en-US-SerenaMultilingualNeural",
+ "ms_rate": "+0%",
+ "ms_pitch": "+0Hz",
+ "ms_volume": "+0%",
+ "ms_punch": "soft"
+}
