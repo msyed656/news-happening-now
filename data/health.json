@@ -1,35 +1,6 @@
 {
  "checks": [
   {
-   "at": "2026-12-23T21:41:03.596Z",
-   "ok": false,
-   "problems": [
-    {
-     "what": "Hourly Short is late",
-     "detail": "last one uploaded 1.9 h ago: https://youtube.com/shorts/5CBeny6ydLs"
-    },
-    {
-     "what": "Run 51438240444 failed",
-     "detail": "Azure voice failed: check AZURE_SPEECH_KEY / region, or the free monthly limit.",
-     "fix": "human",
-     "log": "make\tMake the video\t2026-12-23T21:38:51.7845137Z     throw new Error(`Gemini ${r.status}: ${j.error?.message}`);\nmake\tMake the video\t2026-12-23T21:38:51.7848326Z Error: Gemini 402: Your prepayment credits are depleted. Please go to AI Studio at https://aistudio.google.com/projects to manage your project and billing. Adding funds can also move you to a higher tier with higher rate limits. See your progress at https://aistudio.google.com/billing. For billing questions, contact Cloud Billing support. Learn more at https://aistudio.google.com/docs/billing#prepay. \nmake\tMake the video\t2026-12-23T21:38:51.7933256Z ##[error]Process completed with exit code 1."
-    },
-    {
-     "what": "Run 51432559840 failed",
-     "detail": "Azure voice failed: check AZURE_SPEECH_KEY / region, or the free monthly limit.",
-     "fix": "human",
-     "log": "make\tMake the video\t2026-12-23T21:08:58.0641215Z     throw new Error(`Gemini ${r.status}: ${j.error?.message}`);\nmake\tMake the video\t2026-12-23T21:08:58.0642963Z Error: Gemini 402: Your prepayment credits are depleted. Please go to AI Studio at https://aistudio.google.com/projects to manage your project and billing. Adding funds can also move you to a higher tier with higher rate limits. See your progress at https://aistudio.google.com/billing. For billing questions, contact Cloud Billing support. Learn more at https://aistudio.google.com/docs/billing#prepay. \nmake\tMake the video\t2026-12-23T21:08:58.0696375Z ##[error]Process completed with exit code 1."
-    },
-    {
-     "what": "Run 51426708851 failed",
-     "detail": "Azure voice failed: check AZURE_SPEECH_KEY / region, or the free monthly limit.",
-     "fix": "human",
-     "log": "make\tUNKNOWN STEP\t2026-12-23T20:38:59.4159912Z (node:3554) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.\nmake\tUNKNOWN STEP\t2026-12-23T20:39:10.4738835Z     throw new Error(`Gemini ${r.status}: ${j.error?.message}`);\nmake\tUNKNOWN STEP\t2026-12-23T20:39:10.4740949Z Error: Gemini 402: Your prepayment credits are depleted. Please go to AI Studio at https://aistudio.google.com/projects to manage your project and billing. Adding funds can also move you to a higher tier with higher rate limits. See your progress at https://aistudio.google.com/billing. For billing questions, contact Cloud Billing support. Learn more at https://aistudio.google.com/docs/billing#prepay. \nmake\tUNKNOWN STEP\t2026-12-23T20:39:10.4828501Z ##[error]Process completed with exit code 1.\nmake\tUNKNOWN STEP\t2026-12-23T20:39:10.9188339Z ^[[36;1mgit commit -qm \"story: $(cat .last-story 2>/dev/null || echo failed run)\"^[[0m\nmake\tUNKNOWN STEP\t2026-12-23T20:39:10.9188902Z ^[[36;1m# several runs can finish together: retry, and on a clash keep this run's records (never fails the run)^[[0m"
-    }
-   ],
-   "actions": []
-  },
-  {
    "at": "2026-12-23T22:10:39.679Z",
    "ok": false,
    "problems": [
@@ -10423,6 +10394,29 @@
     {
      "what": "4-hourly long-form is late",
      "detail": "last one uploaded 10.4 h ago: https://youtube.com/shorts/kY3YcjqH1kI"
+    },
+    {
+     "what": "Run 52512285187 failed",
+     "detail": "Network or Gemini rate-limit hiccup.",
+     "fix": "retry",
+     "log": "make\tMake the video\t2026-12-29T12:10:19.0308101Z   throw new Error('Gemini kept failing');\nmake\tMake the video\t2026-12-29T12:10:19.0310092Z Error: Gemini kept failing\nmake\tMake the video\t2026-12-29T12:10:19.0408715Z ##[error]Process completed with exit code 1."
+    },
+    {
+     "what": "Run 52503320587 failed",
+     "detail": "Network or Gemini rate-limit hiccup.",
+     "fix": "retry",
+     "log": "make\tMake the video\t2026-12-29T12:04:55.1703403Z topic scoring skipped: Gemini kept failing\nmake\tMake the video\t2026-12-29T12:06:31.8150690Z   throw new Error('Gemini kept failing');\nmake\tMake the video\t2026-12-29T12:06:31.8151148Z Error: Gemini kept failing\nmake\tMake the video\t2026-12-29T12:06:31.8230156Z ##[error]Process completed with exit code 1."
+    }
+   ],
+   "actions": []
+  },
+  {
+   "at": "2026-12-29T12:47:39.084Z",
+   "ok": false,
+   "problems": [
+    {
+     "what": "4-hourly long-form is late",
+     "detail": "last one uploaded 10.5 h ago: https://youtube.com/shorts/kY3YcjqH1kI"
     },
     {
      "what": "Run 52512285187 failed",
