@@ -1,44 +1,6 @@
 {
  "checks": [
   {
-   "at": "2026-12-24T04:50:50.359Z",
-   "ok": false,
-   "problems": [
-    {
-     "what": "Hourly Short is late",
-     "detail": "last one uploaded 2.5 h ago: https://youtube.com/shorts/BZA5AwG-Nak"
-    },
-    {
-     "what": "4-hourly long-form is late",
-     "detail": "last one uploaded 7.8 h ago: https://youtube.com/shorts/cmysh5SR18U"
-    },
-    {
-     "what": "Run 51508058529 failed",
-     "detail": "YouTube login no longer works: the refresh token or client secret changed. Re-authorize and update the YT_* secrets.",
-     "fix": "human",
-     "log": "make\tMake the video\t2026-12-24T04:41:45.5838378Z ERROR: [youtube] xDX7FLe2e9o: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies\nmake\tMake the video\t2026-12-24T04:43:53.6172421Z footage failed for \"Palm Beach Florida\": Commons busy (cirrussearch-too-busy-error)\nmake\tMake the video\t2026-12-24T04:48:54.3928818Z if (!tok.access_token) throw new Error('YouTube auth failed: ' + (tok.error || 'no token'));\nmake\tMake the video\t2026-12-24T04:48:54.3930340Z Error: YouTube auth failed: invalid_grant\nmake\tMake the video\t2026-12-24T04:48:54.4448167Z UPLOAD FAILED: \nmake\tMake the video\t2026-12-24T04:48:54.4861726Z ##[error]Process completed with exit code 1."
-    },
-    {
-     "what": "Run 51506657131 failed",
-     "detail": "YouTube login no longer works: the refresh token or client secret changed. Re-authorize and update the YT_* secrets.",
-     "fix": "human",
-     "log": "make\tMake the video\t2026-12-24T04:24:17.5868572Z footage failed for \"Baric Serbia town\": Commons busy (cirrussearch-too-busy-error)\nmake\tMake the video\t2026-12-24T04:30:19.6220174Z if (!tok.access_token) throw new Error('YouTube auth failed: ' + (tok.error || 'no token'));\nmake\tMake the video\t2026-12-24T04:30:19.6221567Z Error: YouTube auth failed: invalid_grant\nmake\tMake the video\t2026-12-24T04:30:19.6530759Z UPLOAD FAILED: \nmake\tMake the video\t2026-12-24T04:30:19.6814930Z ##[error]Process completed with exit code 1."
-    },
-    {
-     "what": "Run 51501933546 failed",
-     "detail": "YouTube login no longer works: the refresh token or client secret changed. Re-authorize and update the YT_* secrets.",
-     "fix": "human",
-     "log": "make\tMake the video\t2026-12-24T04:12:09.4410349Z image search failed for \"United Nations Headquarters\": Commons busy (cirrussearch-too-busy-error)\nmake\tMake the video\t2026-12-24T04:14:23.3031910Z 2 7.375 The Security Council failed to agree on a permanen\nmake\tMake the video\t2026-12-24T04:19:09.5599404Z if (!tok.access_token) throw new Error('YouTube auth failed: ' + (tok.error || 'no token'));\nmake\tMake the video\t2026-12-24T04:19:09.5600515Z Error: YouTube auth failed: invalid_grant\nmake\tMake the video\t2026-12-24T04:19:09.6063707Z UPLOAD FAILED: \nmake\tMake the video\t2026-12-24T04:19:09.6476457Z ##[error]Process completed with exit code 1."
-    },
-    {
-     "what": "YouTube login check failed",
-     "detail": "invalid_grant: re-authorize the channel and update YT_REFRESH_TOKEN",
-     "fix": "human"
-    }
-   ],
-   "actions": []
-  },
-  {
    "at": "2026-12-24T05:26:57.659Z",
    "ok": false,
    "problems": [
@@ -10037,6 +9999,31 @@
      "detail": "The script did not pass the format gate.",
      "fix": "retry",
      "log": "make\tMake the video\t2026-12-29T18:14:09.0320107Z if (!out) throw new Error('script failed the format gate');\nmake\tMake the video\t2026-12-29T18:14:09.0321811Z Error: script failed the format gate\nmake\tMake the video\t2026-12-29T18:14:09.0408947Z ##[error]Process completed with exit code 1."
+    }
+   ],
+   "actions": []
+  },
+  {
+   "at": "2026-12-29T19:15:19.848Z",
+   "ok": false,
+   "problems": [
+    {
+     "what": "Run 52587472311 failed",
+     "detail": "Network or Gemini rate-limit hiccup.",
+     "fix": "retry",
+     "log": "make\tMake the video\t2026-12-29T19:10:34.1305183Z   throw new Error('Gemini kept failing');\nmake\tMake the video\t2026-12-29T19:10:34.1305649Z Error: Gemini kept failing\nmake\tMake the video\t2026-12-29T19:10:34.1371790Z ##[error]Process completed with exit code 1."
+    },
+    {
+     "what": "Run 52573842150 failed",
+     "detail": "Network or Gemini rate-limit hiccup.",
+     "fix": "retry",
+     "log": "make\tMake the video\t2026-12-29T19:01:13.9686183Z   throw new Error('Gemini kept failing');\nmake\tMake the video\t2026-12-29T19:01:13.9686675Z Error: Gemini kept failing\nmake\tMake the video\t2026-12-29T19:01:13.9780791Z ##[error]Process completed with exit code 1."
+    },
+    {
+     "what": "Run 52562625345 failed",
+     "detail": "The script did not pass the format gate.",
+     "fix": "retry",
+     "log": "make\tUNKNOWN STEP\t2026-12-29T18:11:51.1836682Z (node:4712) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.\nmake\tUNKNOWN STEP\t2026-12-29T18:14:09.0320115Z if (!out) throw new Error('script failed the format gate');\nmake\tUNKNOWN STEP\t2026-12-29T18:14:09.0321815Z Error: script failed the format gate\nmake\tUNKNOWN STEP\t2026-12-29T18:14:09.0408972Z ##[error]Process completed with exit code 1.\nmake\tUNKNOWN STEP\t2026-12-29T18:14:09.9358189Z ^[[36;1mgit commit -qm \"story: $(cat .last-story 2>/dev/null || echo failed run)\"^[[0m\nmake\tUNKNOWN STEP\t2026-12-29T18:14:09.9358792Z ^[[36;1m# several runs can finish together: retry, and on a clash keep this run's records (never fails the run)^[[0m"
     }
    ],
    "actions": []
