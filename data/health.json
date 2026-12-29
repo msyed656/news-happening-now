@@ -1,12 +1,6 @@
 {
  "checks": [
   {
-   "at": "2026-12-23T18:28:05.966Z",
-   "ok": true,
-   "problems": [],
-   "actions": []
-  },
-  {
    "at": "2026-12-23T18:47:17.023Z",
    "ok": true,
    "problems": [],
@@ -10261,6 +10255,35 @@
      "detail": "Network or Gemini rate-limit hiccup.",
      "fix": "retry",
      "log": "make\tMake the video\t2026-12-29T08:08:04.9264256Z   throw new Error('Gemini kept failing');\nmake\tMake the video\t2026-12-29T08:08:04.9265018Z Error: Gemini kept failing\nmake\tMake the video\t2026-12-29T08:08:04.9389709Z ##[error]Process completed with exit code 1."
+    }
+   ],
+   "actions": []
+  },
+  {
+   "at": "2026-12-29T09:24:36.179Z",
+   "ok": false,
+   "problems": [
+    {
+     "what": "4-hourly long-form is late",
+     "detail": "last one uploaded 7.1 h ago: https://youtube.com/shorts/kY3YcjqH1kI"
+    },
+    {
+     "what": "Run 52474286251 failed",
+     "detail": "No story passed the fact check this hour (fewer than 2 independent outlets). Nothing was published, on purpose.",
+     "fix": "retry",
+     "log": "make\tUNKNOWN STEP\t2026-12-29T08:08:09.5462138Z (node:4048) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.\nmake\tUNKNOWN STEP\t2026-12-29T08:08:27.9931043Z if (!story) throw new Error('no candidate had 2+ independent sources; nothing made');\nmake\tUNKNOWN STEP\t2026-12-29T08:08:27.9931918Z Error: no candidate had 2+ independent sources; nothing made\nmake\tUNKNOWN STEP\t2026-12-29T08:08:28.0027738Z ##[error]Process completed with exit code 1.\nmake\tUNKNOWN STEP\t2026-12-29T08:08:28.4879249Z ^[[36;1mgit commit -qm \"story: $(cat .last-story 2>/dev/null || echo failed run)\"^[[0m\nmake\tUNKNOWN STEP\t2026-12-29T08:08:28.4879589Z ^[[36;1m# several runs can finish together: retry, and on a clash keep this run's records (never fails the run)^[[0m"
+    },
+    {
+     "what": "Run 52469978836 failed",
+     "detail": "No story passed the fact check this hour (fewer than 2 independent outlets). Nothing was published, on purpose.",
+     "fix": "retry",
+     "log": "make\tUNKNOWN STEP\t2026-12-29T07:38:35.2409279Z (node:3576) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.\nmake\tUNKNOWN STEP\t2026-12-29T07:39:34.1982335Z if (!cands.length && !process.env.BRIEF) throw new Error('no new trending world story found');\nmake\tUNKNOWN STEP\t2026-12-29T07:39:34.1984074Z Error: no new trending world story found\nmake\tUNKNOWN STEP\t2026-12-29T07:39:34.2036181Z ##[error]Process completed with exit code 1.\nmake\tUNKNOWN STEP\t2026-12-29T07:39:34.6848513Z ^[[36;1mgit commit -qm \"story: $(cat .last-story 2>/dev/null || echo failed run)\"^[[0m\nmake\tUNKNOWN STEP\t2026-12-29T07:39:34.6849221Z ^[[36;1m# several runs can finish together: retry, and on a clash keep this run's records (never fails the run)^[[0m"
+    },
+    {
+     "what": "Run 52466490051 failed",
+     "detail": "Network or Gemini rate-limit hiccup.",
+     "fix": "retry",
+     "log": "make\tUNKNOWN STEP\t2026-12-29T08:03:12.6165370Z (node:4990) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.\nmake\tUNKNOWN STEP\t2026-12-29T08:08:04.9264270Z   throw new Error('Gemini kept failing');\nmake\tUNKNOWN STEP\t2026-12-29T08:08:04.9265021Z Error: Gemini kept failing\nmake\tUNKNOWN STEP\t2026-12-29T08:08:04.9389724Z ##[error]Process completed with exit code 1.\nmake\tUNKNOWN STEP\t2026-12-29T08:08:06.0515603Z ^[[36;1mgit commit -qm \"story: $(cat .last-story 2>/dev/null || echo failed run)\"^[[0m\nmake\tUNKNOWN STEP\t2026-12-29T08:08:06.0516249Z ^[[36;1m# several runs can finish together: retry, and on a clash keep this run's records (never fails the run)^[[0m"
     }
    ],
    "actions": []
