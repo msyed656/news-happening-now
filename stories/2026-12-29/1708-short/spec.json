@@ -1,0 +1,161 @@
+{
+ "id": "1708-short",
+ "flavor": "mystery",
+ "format": "short",
+ "style": "collage",
+ "tone": "light",
+ "comp": "studio",
+ "voice": "ms:en-US-SerenaMultilingualNeural",
+ "date": "Dec 29, 2026",
+ "region": "Vatican City",
+ "title": "Vatican Confirms Chow Chow Puppy Max Joined Pope Leo XIV's Household #shorts",
+ "story": "Habemus canem: Vatican confirms chow chow puppy is part of Pope Leo’s household",
+ "sources": [
+  "ABC News: https://abcnews.com/International/wireStory/habemus-canem-vatican-confirms-chow-chow-puppy-part-139229695",
+  "BBC: https://www.bbc.co.uk/news/articles/cq7778nxlre4o?at_medium=RSS&at_campaign=rss",
+  "The Independent: https://www.independent.co.uk/news/world/europe/pope-leo-new-puppy-dog-b3109562.html",
+  "Yahoo: https://www.yahoo.com/lifestyle/pets-animals/articles/pope-leo-adopts-chow-chow-131109224.html",
+  "Euronews: https://www.euronews.com/2026/12/29/pawntiff-maximus-pope-leo-xiv-welcomes-a-chow-chow-dog-into-the-vatican"
+ ],
+ "image_queries": [
+  "Vatican City",
+  "chow chow"
+ ],
+ "footage_queries": [
+  "Vatican City St Peters Square",
+  "Vatican apostolic palace",
+  "Vatican gardens",
+  "Castel Gandolfo",
+  "chow chow puppy white",
+  "Pope Leo XIV",
+  "Vatican Media",
+  "Rome papal motorcade",
+  "St Peters Basilica Vatican",
+  "Vatican Swiss Guard"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "A fluffy white chow chow puppy named Max has joined Pope Leo XIV's household.",
+   "src": "BBC",
+   "vis": {
+    "type": "headline",
+    "kicker": "VATICAN PET",
+    "big": "Chow Chow Puppy | Joins Pope's Home",
+    "sub": "Confirmed by Vatican",
+    "subAt": "Vatican",
+    "photo": "img-1.jpg",
+    "see": "chow chow",
+    "credit": "File photo: Dietmar Rabich, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "01-number",
+   "text": "Max is 6 months old and was born on June 19, the anniversary of the pope's ordination.",
+   "src": "The Independent",
+   "vis": {
+    "type": "number",
+    "title": "Puppy Age",
+    "items": [
+     {
+      "value": "6",
+      "label": "months old",
+      "at": "6"
+     }
+    ]
+   }
+  },
+  {
+   "id": "02-versus",
+   "text": "Yahoo reports the puppy was given by nuns after a trip to South America, while other outlets say an anonymous donor gave him before the trip.",
+   "src": "Yahoo",
+   "vis": {
+    "type": "versus",
+    "left": {
+     "label": "Yahoo",
+     "value": "Given by nuns",
+     "at": "Yahoo"
+    },
+    "right": {
+     "label": "ABC News",
+     "value": "Anonymous donor",
+     "at": "outlets"
+    }
+   }
+  },
+  {
+   "id": "03-number",
+   "text": "Two personal secretaries and five nuns care for the household staff in the Vatican.",
+   "src": "ABC News",
+   "vis": {
+    "type": "number",
+    "title": "Household Staff",
+    "items": [
+     {
+      "value": "2",
+      "label": "personal secretaries",
+      "at": "Two"
+     },
+     {
+      "value": "5",
+      "label": "nuns",
+      "at": "five"
+     }
+    ]
+   }
+  },
+  {
+   "id": "04-photo",
+   "text": "Rules banning pets from Vatican properties were introduced in 1976 under Pope Paul VI, though past popes have kept animals.",
+   "src": "Yahoo",
+   "vis": {
+    "type": "photo",
+    "photo": "img-0.jpg",
+    "caption": "Vatican restrictions on pets",
+    "at": "Rules",
+    "see": "Vatican City",
+    "credit": "File photo: Krzysztof Golik, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "05-outro",
+   "text": "How will the Vatican handle pet rules for future papal gifts? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How will the Vatican handle future pet gifts?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Krzysztof Golik, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Gardens_in_the_Vatican_City_(3).jpg",
+   "title": "Gardens in the Vatican City (3).jpg",
+   "q": "Vatican City"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: Dietmar Rabich, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Vatican_City_(Vaticano),_Petersplatz_--_2013_--_3894.jpg",
+   "title": "Vatican City (Vaticano), Petersplatz -- 2013 -- 3894.jpg",
+   "q": "Vatican City"
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: Svenska Mässan from Sweden, CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:BIR_Grupp_5-_CHOW_CHOW,_C.I.B._(24234228815).jpg",
+   "title": "BIR Grupp 5- CHOW CHOW, C.I.B. (24234228815).jpg",
+   "q": "chow chow"
+  }
+ ],
+ "clips": [],
+ "ms_voice": "en-US-Serena:DragonHDLatestNeural",
+ "ms_fallback": "en-US-SerenaMultilingualNeural",
+ "ms_rate": "+0%",
+ "ms_pitch": "+0Hz",
+ "ms_volume": "+0%",
+ "ms_punch": "soft"
+}
