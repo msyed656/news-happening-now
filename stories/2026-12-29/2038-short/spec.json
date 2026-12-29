@@ -1,0 +1,233 @@
+{
+ "id": "2038-short",
+ "flavor": "care",
+ "format": "short",
+ "style": "editorial",
+ "tone": "conflict",
+ "comp": "studio",
+ "voice": "ms:en-US-BrianNeural",
+ "date": "Dec 29, 2026",
+ "region": "Havana, Cuba",
+ "title": "Trump F-35 Strikes on Cuba Spark Major Public Backlash #shorts",
+ "story": "Trump’s ‘Very Popular’ Bombing Brag Blows Up in His Face",
+ "sources": [
+  "The Daily Beast: https://www.thedailybeast.com/trumps-very-popular-bombing-brag-blows-up-in-his-face",
+  "The Hill: https://thehill.com/homenews/administration/6304225-trump-warns-cuba-military-strikes/",
+  "Crooks and Liars: https://crooksandliars.com/2026/12/delusional-trump-after-bombing-cuba-i"
+ ],
+ "image_queries": [
+  "Havana skyline",
+  "F-35 Lightning II"
+ ],
+ "footage_queries": [
+  "Havana military facility",
+  "US F-35 fighter jet",
+  "Donald Trump press conference",
+  "Marco Rubio",
+  "US Capitol building",
+  "Washington DC",
+  "Havana naval shipyard",
+  "White House",
+  "US Navy ship",
+  "Cuban flag"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "President Trump sent F-35s to launch military strikes against Cuba early Monday morning.",
+   "src": "The Daily Beast",
+   "vis": {
+    "type": "headline",
+    "kicker": "CUBA AIRSTRIKES",
+    "big": "F-35s Hit | Havana",
+    "sub": "Military strikes target facility",
+    "subAt": "strikes",
+    "photo": "img-0.jpg",
+    "see": "Havana skyline",
+    "credit": "File photo: Flickr User: Kuhnmi, CC BY 2.0"
+   }
+  },
+  {
+   "id": "01-number",
+   "text": "Polls released afterward show that the public heavily opposes the military action.",
+   "src": "The Daily Beast",
+   "vis": {
+    "type": "number",
+    "title": "Public Opposition",
+    "items": [
+     {
+      "value": "52%",
+      "label": "YouGov disapprove"
+     },
+     {
+      "value": "58%",
+      "label": "Washington Post oppose"
+     }
+    ]
+   }
+  },
+  {
+   "id": "02-headline",
+   "text": "Trump warned that broader military attacks may be coming if discussions do not progress quickly.",
+   "src": "The Hill",
+   "vis": {
+    "type": "headline",
+    "kicker": "WIDER ATTACKS",
+    "big": "May Go | All The Way",
+    "sub": "Trump issues warning",
+    "subAt": "attacks",
+    "photo": "img-3.jpg",
+    "see": "US F-35 fighter jet",
+    "credit": "File photo: Elizabeth K. Joseph from San Francisco, United States, CC BY 2.0"
+   }
+  },
+  {
+   "id": "03-photo",
+   "text": "Secretary of State Marco Rubio and Trump are scheduled to have phone conversations with leadership in Cuba.",
+   "src": "The Hill",
+   "vis": {
+    "type": "photo",
+    "photo": "img-1.jpg",
+    "caption": "Rubio scheduled to talk",
+    "at": "Rubio",
+    "see": "Marco Rubio",
+    "credit": "File photo: U.S. Department of State, ShareAmerica, Public domain"
+   }
+  },
+  {
+   "id": "04-headline",
+   "text": "Democratic Congressman Ro Khanna called on the incoming Congress to move for impeachment.",
+   "src": "The Daily Beast",
+   "vis": {
+    "type": "headline",
+    "kicker": "IMPEACHMENT CALL",
+    "big": "Congress Urged | To Impeach",
+    "sub": "Khanna reacts to strikes",
+    "subAt": "impeachment",
+    "photo": "img-2.jpg",
+    "see": "US Capitol building",
+    "credit": "File photo: Inester726, CC BY-SA 4.0"
+   }
+  },
+  {
+   "text": "The Daily Beast reported that a YouGov poll of three thousand eight hundred ninety-one adults showed fifty-two percent disapproval.",
+   "src": "The Daily Beast",
+   "vis": {
+    "type": "photo",
+    "photo": "img-0.jpg",
+    "caption": "Public Poll Disapproval",
+    "see": "YouGov Poll results",
+    "credit": "File photo: Flickr User: Kuhnmi, CC BY 2.0"
+   },
+   "id": "05-photo"
+  },
+  {
+   "id": "06-outro",
+   "text": "How can diplomatic talks prevent further military escalations? Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How can diplomatic talks prevent further military escalations?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Flickr User: Kuhnmi, CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Skyline_of_Vedado_Neighborhood_in_Havana,_Cuba.jpg",
+   "title": "Skyline of Vedado Neighborhood in Havana, Cuba.jpg",
+   "q": "Havana skyline"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: U.S. Department of State, ShareAmerica, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Marco_Rubio_and_Rodrigo_Paz.jpg",
+   "title": "Marco Rubio and Rodrigo Paz.jpg",
+   "q": "Marco Rubio"
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: Inester726, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:US_Capitol_Building_November_2011_01.jpg",
+   "title": "US Capitol Building November 2011 01.jpg",
+   "q": "US Capitol building"
+  },
+  {
+   "file": "img-3.jpg",
+   "credit": "File photo: Elizabeth K. Joseph from San Francisco, United States, CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Skyline_of_Havana_DSC01711_(37621328844).jpg",
+   "title": "Skyline of Havana DSC01711 (37621328844).jpg",
+   "q": "Havana skyline"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: The Trump White House, 2025, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:The_White_House_FIFA_Task_Force,_May_6,_2025.webm",
+   "title": "The White House FIFA Task Force, May 6, 2025.webm",
+   "q": "White House",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: The Trump White House, 2025, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:The_White_House_FIFA_Task_Force,_May_6,_2025.webm",
+   "title": "The White House FIFA Task Force, May 6, 2025.webm",
+   "q": "White House",
+   "seg": 1
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "FILE FOOTAGE: The Trump White House, 2025, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:The_White_House_FIFA_Task_Force,_May_6,_2025.webm",
+   "title": "The White House FIFA Task Force, May 6, 2025.webm",
+   "q": "White House",
+   "seg": 2
+  },
+  {
+   "file": "clip-3.mp4",
+   "credit": "FILE FOOTAGE: Video by NAVCENT Public Affairs, 2022, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:U.S._Navy_footage_of_IRGC_ship_Shahid_Baziar_towing_a_Saildrone_Explorer.webm",
+   "title": "U.S. Navy footage of IRGC ship Shahid Baziar towing a Saildrone Explorer.webm",
+   "q": "US Navy ship",
+   "seg": 0
+  },
+  {
+   "file": "clip-4.mp4",
+   "credit": "FILE FOOTAGE: Video by NAVCENT Public Affairs, 2022, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:U.S._Navy_footage_of_IRGC_ship_Shahid_Baziar_towing_a_Saildrone_Explorer.webm",
+   "title": "U.S. Navy footage of IRGC ship Shahid Baziar towing a Saildrone Explorer.webm",
+   "q": "US Navy ship",
+   "seg": 1
+  },
+  {
+   "file": "clip-5.mp4",
+   "credit": "FILE FOOTAGE: Video by NAVCENT Public Affairs, 2022, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:U.S._Navy_footage_of_IRGC_ship_Shahid_Baziar_towing_a_Saildrone_Explorer.webm",
+   "title": "U.S. Navy footage of IRGC ship Shahid Baziar towing a Saildrone Explorer.webm",
+   "q": "US Navy ship",
+   "seg": 2
+  }
+ ],
+ "ms_voice": "en-US-Brian:DragonHDLatestNeural",
+ "ms_fallback": "en-US-BrianNeural",
+ "ms_rate": "+0%",
+ "ms_pitch": "+0Hz",
+ "ms_volume": "+0%",
+ "ms_punch": "soft"
+}
