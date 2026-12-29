@@ -1,0 +1,176 @@
+{
+ "id": "1938-short",
+ "flavor": "news",
+ "format": "short",
+ "style": "editorial",
+ "tone": "tragedy",
+ "comp": "studio",
+ "voice": "ms:en-US-SerenaMultilingualNeural",
+ "date": "Dec 29, 2026",
+ "region": "United States",
+ "title": "US Winter Storms Kill Three as East and West Coast Brace #shorts",
+ "story": "Three dead after storms in US northeast as West Coast braces for more severe weather",
+ "sources": [
+  "BBC: https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss",
+  "The Guardian: https://www.theguardian.com/us-news/2026/dec/29/east-coast-severe-storm-weather-deaths"
+ ],
+ "image_queries": [
+  "Nor'easter snow",
+  "California severe weather"
+ ],
+ "footage_queries": [
+  "New York City snow storm",
+  "Virginia winter storm road",
+  "West Virginia snow accumulation",
+  "California flooding rain",
+  "Sierra Nevada heavy snow",
+  "Los Angeles storm drains",
+  "New England storm damage",
+  "Central Park snow",
+  "San Francisco Bay Area rain",
+  "Virginia state police car"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "Three people died after a powerful nor'easter struck the East Coast. BBC and The Guardian report falling trees caused the fatalities in Virginia and New York.",
+   "src": "BBC, The Guardian",
+   "vis": {
+    "type": "headline",
+    "kicker": "STORMS TURN DEADLY",
+    "big": "Three Killed | In US Storms",
+    "sub": "Three people died",
+    "subAt": "died",
+    "photo": "img-0.jpg",
+    "see": "New York City snow storm",
+    "credit": "File photo: HurricaneCovid, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "01-number",
+   "text": "The storm brought heavy rain and strong wind gusts up to sixty miles per hour. More than six-hundred-thousand customers lost power from Virginia to Maine.",
+   "src": "BBC, The Guardian",
+   "vis": {
+    "type": "number",
+    "title": "Power Outages",
+    "items": [
+     {
+      "value": "600,000",
+      "label": "customers without power",
+      "at": "six-hundred-thousand"
+     }
+    ],
+    "bg": "clip-2.mp4",
+    "credit": "FILE FOOTAGE: 130th Airlift Wing, 2025, Public domain (US government, DVIDS)"
+   }
+  },
+  {
+   "id": "02-photo",
+   "text": "New York City broke rainfall records set a century ago. Central Park recorded nearly two inches of rain on Monday.",
+   "src": "BBC, The Guardian",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-1.mp4",
+    "caption": "Record rainfall in New York City",
+    "at": "records",
+    "see": "Central Park snow",
+    "credit": "FILE FOOTAGE: West Virginia National Guard, 2021, Public domain (US government, DVIDS)"
+   }
+  },
+  {
+   "id": "03-quote",
+   "text": "Virginia state police responded to over two-hundred crashes. Officials urged drivers to stay off the roads.",
+   "src": "The Guardian",
+   "vis": {
+    "type": "quote",
+    "quote": "Trees and power lines can fall without warning",
+    "who": "Tony McFaddin, Virginia Sheriff",
+    "at": "police",
+    "bg": "clip-3.mp4",
+    "credit": "FILE FOOTAGE: Marine Corps Base Camp Pendleton, 2018, Public domain (US government, DVIDS)"
+   }
+  },
+  {
+   "id": "04-headline",
+   "text": "Meanwhile, the West Coast is bracing for intense flooding and heavy mountain snow. California officials prepared storm drains as powerful Pacific storms arrive.",
+   "src": "BBC, The Guardian",
+   "vis": {
+    "type": "headline",
+    "kicker": "WEST COAST THREAT",
+    "big": "California Braces | For Severe Weather",
+    "sub": "Flooding and snow risks",
+    "subAt": "flooding",
+    "photo": "clip-0.mp4",
+    "see": "California flooding rain",
+    "credit": "FILE FOOTAGE: Marine Corps Base Camp Pendleton, 2019, Public domain (US government, DVIDS)"
+   }
+  },
+  {
+   "id": "05-outro",
+   "text": "How do we better protect communities from severe winter storms? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How do we better protect communities from storms?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: HurricaneCovid, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Snow_February_2021_nor%27easter_Lexington,_MA.jpg",
+   "title": "Snow February 2021 nor'easter Lexington, MA.jpg",
+   "q": "Nor'easter snow"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: Marine Corps Base Camp Pendleton, 2019, Public domain (US government, DVIDS)",
+   "old": true,
+   "rel": true,
+   "page": "https://www.dvidshub.net/video/660189/heavy-rainfall-hits-camp-pendleton",
+   "title": "Heavy rainfall hits Camp Pendleton",
+   "q": "California flooding rain",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: West Virginia National Guard, 2021, Public domain (US government, DVIDS)",
+   "old": true,
+   "rel": true,
+   "page": "https://www.dvidshub.net/video/784185/wva-guard-winter-storm-response",
+   "title": "W.Va. Guard Winter Storm Response",
+   "q": "Virginia winter storm road",
+   "seg": 0
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "FILE FOOTAGE: 130th Airlift Wing, 2025, Public domain (US government, DVIDS)",
+   "old": true,
+   "rel": true,
+   "page": "https://www.dvidshub.net/video/949341/clearing-snow-charlie-west",
+   "title": "Clearing Snow at Charlie West",
+   "q": "West Virginia snow accumulation",
+   "seg": 0
+  },
+  {
+   "file": "clip-3.mp4",
+   "credit": "FILE FOOTAGE: Marine Corps Base Camp Pendleton, 2018, Public domain (US government, DVIDS)",
+   "old": true,
+   "rel": true,
+   "page": "https://www.dvidshub.net/video/579341/here-comes-rain",
+   "title": "Here Comes The Rain",
+   "q": "California flooding rain",
+   "seg": 0
+  }
+ ],
+ "ms_voice": "en-US-Serena:DragonHDLatestNeural",
+ "ms_fallback": "en-US-SerenaMultilingualNeural",
+ "ms_rate": "+0%",
+ "ms_pitch": "+0Hz",
+ "ms_volume": "+0%",
+ "ms_punch": "soft"
+}
