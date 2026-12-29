@@ -1,0 +1,182 @@
+{
+ "id": "2209-short",
+ "flavor": "care",
+ "format": "short",
+ "style": "journalism",
+ "tone": "conflict",
+ "comp": "studio",
+ "voice": "ms:en-US-BrianNeural",
+ "date": "Dec 29, 2026",
+ "region": "Havana",
+ "title": "US Faces UN Criticism Over Cuba Strikes After 32 Bombs Dropped #shorts",
+ "story": "Live updates: US faces criticism at UN over Cuba strike, but Security Council takes no action",
+ "sources": [
+  "France 24: https://www.france24.com/en/live-news/20261229-us-takes-heat-at-un-security-council-over-strikes-on-cuba",
+  "CNBC: https://www.cnbc.com/2026/12/29/cuba-strike-markets-muted-trump.html",
+  "NBC News: https://www.nbcnews.com/world/latin-america/live-blog/live-updates-trump-cuba-attack-scrutiny-congress-world-havana-strikes-rcna616873",
+  "The Guardian: https://www.theguardian.com/world/2026/dec/29/us-isolated-un-security-council-condemn-attack-cuba-trump",
+  "Yahoo: https://www.yahoo.com/news/politics/articles/live-updates-waltz-defends-cuba-185412501.html"
+ ],
+ "image_queries": [
+  "Havana skyline",
+  "United Nations Security Council chamber"
+ ],
+ "footage_queries": [
+  "Havana military facility",
+  "United Nations New York headquarters",
+  "Havana naval shipyard",
+  "Havana Casablanca neighborhood",
+  "Puerta del Sol Madrid protests",
+  "Havana harbor",
+  "US flags Havana",
+  "Havana streets",
+  "UN flag New York",
+  "Havana port"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "U.S. jets dropped 32 bombs on a naval shipyard in Havana.",
+   "src": "The Guardian",
+   "vis": {
+    "type": "headline",
+    "kicker": "CUBA STRIKE",
+    "big": "32 Bombs Dropped | On Havana Shipyard",
+    "sub": "First intervention since 1961",
+    "subAt": "First",
+    "photo": "img-0.jpg",
+    "see": "Havana harbor",
+    "credit": "File photo: Edicion Jordi, Havana, Public domain"
+   }
+  },
+  {
+   "id": "01-photo",
+   "text": "The U.S. faced broad criticism at an emergency UN Security Council meeting in New York.",
+   "src": "France 24",
+   "vis": {
+    "type": "photo",
+    "photo": "img-1.jpg",
+    "caption": "Emergency UN Security Council meeting",
+    "at": "emergency",
+    "see": "United Nations Security Council chamber",
+    "credit": "File photo: Jdforrester, CC BY 4.0"
+   }
+  },
+  {
+   "id": "02-quote",
+   "text": "U.S. Ambassador Mike Waltz said President Trump acted to protect the American homeland.",
+   "src": "NBC News",
+   "vis": {
+    "type": "quote",
+    "quote": "He acted to protect the American homeland from a growing offensive military threat just 90 miles off of my home state",
+    "who": "Mike Waltz, U.S. Ambassador",
+    "at": "homeland",
+    "photo": "img-2.jpg",
+    "see": "Mike Waltz",
+    "credit": "File photo: The White House, Public domain"
+   }
+  },
+  {
+   "id": "03-quote",
+   "text": "Cuba's Ernesto Soberón Guzmán condemned the strikes as a criminal act and a violation of international law.",
+   "src": "France 24",
+   "vis": {
+    "type": "quote",
+    "quote": "We do not like to be threatened. We do not like to be intimidated",
+    "who": "Ernesto Soberón Guzmán, Cuba UN Ambassador",
+    "at": "act",
+    "photo": "img-3.jpg",
+    "see": "Ernesto Soberón Guzmán",
+    "credit": "File photo: Flickr User: Kuhnmi, CC BY 2.0"
+   },
+   "say": "Cuba's Ernesto Soberón Goo-zahnán condemned the strikes as a criminal act and a violation of international law."
+  },
+  {
+   "id": "04-versus",
+   "text": "Russia and China denounced the U.S. action, while the Security Council took no formal action.",
+   "src": "France 24",
+   "vis": {
+    "type": "versus",
+    "left": {
+     "label": "Russia and China",
+     "value": "Denounced action",
+     "at": "denounced"
+    },
+    "right": {
+     "label": "UN Council",
+     "value": "No formal action",
+     "at": "no"
+    }
+   }
+  },
+  {
+   "text": "According to NBC News, six Havana residents were interviewed while high resolution satellite images showed debris removal via digger trucks at the damaged facility.",
+   "src": "NBC News",
+   "vis": {
+    "type": "photo",
+    "photo": "img-4.jpg",
+    "caption": "Debris Removal in Havana",
+    "see": "digger trucks and excavators",
+    "credit": "File photo: Jdforrester, CC BY 4.0"
+   },
+   "id": "05-photo"
+  },
+  {
+   "id": "06-outro",
+   "text": "How can diplomacy resolve tensions after military strikes? Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How can diplomacy resolve tensions after strikes?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Edicion Jordi, Havana, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Havana_-_Entrance_to_the_harbor.jpg",
+   "title": "Havana - Entrance to the harbor.jpg",
+   "q": "Havana harbor"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: Jdforrester, CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:United_Nations_Headquarters_-_Security_Council_chamber_wallpaper.jpg",
+   "title": "United Nations Headquarters - Security Council chamber wallpaper.jpg",
+   "q": "United Nations Security Council chamber"
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: The White House, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Mike_Waltz_with_Marco_Rubio_and_Pete_Hegseth.jpg",
+   "title": "Mike Waltz with Marco Rubio and Pete Hegseth.jpg",
+   "q": "Mike Waltz"
+  },
+  {
+   "file": "img-3.jpg",
+   "credit": "File photo: Flickr User: Kuhnmi, CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Skyline_of_Vedado_Neighborhood_in_Havana,_Cuba.jpg",
+   "title": "Skyline of Vedado Neighborhood in Havana, Cuba.jpg",
+   "q": "Havana skyline"
+  },
+  {
+   "file": "img-4.jpg",
+   "credit": "File photo: Jdforrester, CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:United_Nations_Headquarters_-_Security_Council_chamber,_angled_view.jpg",
+   "title": "United Nations Headquarters - Security Council chamber, angled view.jpg",
+   "q": "United Nations Security Council chamber"
+  }
+ ],
+ "clips": [],
+ "ipa": {
+  "Goo-zahn": "ɡʊˈzɑːn"
+ },
+ "ms_voice": "en-US-Brian:DragonHDLatestNeural",
+ "ms_fallback": "en-US-BrianNeural",
+ "ms_rate": "+0%",
+ "ms_pitch": "+0Hz",
+ "ms_volume": "+0%",
+ "ms_punch": "soft"
+}
