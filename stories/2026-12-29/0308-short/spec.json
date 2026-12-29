@@ -1,0 +1,208 @@
+{
+ "id": "0308-short",
+ "flavor": "news",
+ "format": "short",
+ "style": "editorial",
+ "tone": "conflict",
+ "comp": "studio",
+ "voice": "ms:en-US-SerenaMultilingualNeural",
+ "date": "Dec 29, 2026",
+ "region": "Havana, Cuba",
+ "title": "U.S. Airstrikes on Cuba Spark Diplomatic Break and 2028 Debate #shorts",
+ "story": "U.S. Strikes on Cuba Divide Potential 2028 Presidential Candidates",
+ "sources": [
+  "The Hill: https://thehill.com/homenews/administration/6304225-trump-warns-cuba-military-strikes/",
+  "The Independent: https://www.independent.co.uk/news/world/americas/trump-cuba-attack-us-havana-b3109198.html"
+ ],
+ "image_queries": [
+  "Havana harbor",
+  "Mar-a-Lago estate"
+ ],
+ "footage_queries": [
+  "Havana skyline",
+  "Havana naval shipyard",
+  "US fighter jets",
+  "White House briefing room",
+  "US Capitol building"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "The United States launched military airstrikes against a naval shipyard and military facility in Havana, Cuba.",
+   "src": "The Independent",
+   "vis": {
+    "type": "headline",
+    "kicker": "CUBA STRIKES",
+    "big": "U.S. Airstrikes Hit | Havana Shipyard",
+    "sub": "Military facility targeted in early hours",
+    "subAt": "Havana",
+    "photo": "img-0.jpg",
+    "see": "Havana skyline",
+    "credit": "File photo: Flickr User: Kuhnmi, CC BY 2.0"
+   }
+  },
+  {
+   "id": "01-photo",
+   "text": "President Trump called the mission a complete success and targeted an offensive drone and missile program.",
+   "src": "The Hill",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-0.mp4",
+    "caption": "President Trump on strikes",
+    "at": "success",
+    "see": "Mar-a-Lago estate",
+    "credit": "FILE FOOTAGE: The White House, 2025, Public domain"
+   }
+  },
+  {
+   "id": "02-number",
+   "text": "Cuba denied having such weaponry and stated bombs were dropped on a densely populated area placing 6,000 lives at risk.",
+   "src": "The Independent",
+   "vis": {
+    "type": "number",
+    "title": "Lives at Risk",
+    "items": [
+     {
+      "value": "6,000",
+      "label": "lives at risk",
+      "at": "6,000"
+     }
+    ],
+    "bg": "clip-0.mp4",
+    "credit": "FILE FOOTAGE: The White House, 2025, Public domain"
+   }
+  },
+  {
+   "id": "03-photo",
+   "text": "Cuban President Miguel Diaz-Canel condemned the attack as cowardly aggression and announced Cuba is breaking diplomatic relations with the U.S.",
+   "src": "The Independent",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-1.mp4",
+    "caption": "Cuban President Miguel Diaz-Canel",
+    "at": "aggression",
+    "see": "Havana Cuba",
+    "credit": "FILE FOOTAGE: The White House, 2025, Public domain"
+   },
+   "say": "Cuban President Miguel Dee-ahz-cah-nell condemned the attack as cowardly aggression and announced Cuba is breaking diplomatic relations with the U.S."
+  },
+  {
+   "id": "04-number",
+   "text": "Secretary of State Marco Rubio stated the weapons posed an intolerable threat only 90 miles from U.S. shores.",
+   "src": "The Independent",
+   "vis": {
+    "type": "number",
+    "title": "Distance to U.S.",
+    "items": [
+     {
+      "value": "90 miles",
+      "label": "from U.S. shores",
+      "at": "90"
+     }
+    ],
+    "bg": "clip-2.mp4",
+    "credit": "FILE FOOTAGE: The White House, 2025, Public domain"
+   }
+  },
+  {
+   "id": "05-photo",
+   "text": "U.S. Senator Mike Lee questioned why no authorization or declaration of war was sought from Congress.",
+   "src": "The Independent",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-2.mp4",
+    "caption": "Senator Mike Lee",
+    "at": "Congress",
+    "see": "US Capitol building",
+    "credit": "FILE FOOTAGE: The White House, 2025, Public domain"
+   }
+  },
+  {
+   "id": "06-outro",
+   "vis": {
+    "type": "outro",
+    "q": "How will this impact 2028?",
+    "cta": "Follow for news every hour"
+   },
+   "text": "How will this impact the upcoming 2028 election? Tell us in the comments. Follow for news every hour."
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Flickr User: Kuhnmi, CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Skyline_of_Vedado_Neighborhood_in_Havana,_Cuba.jpg",
+   "title": "Skyline of Vedado Neighborhood in Havana, Cuba.jpg",
+   "q": "Havana skyline"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: tommietheturtle from Palm Beach, United States, CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Mar-a-Lago_estate_gate_in_Palm_Beach,_Forida_(14606506904).jpg",
+   "title": "Mar-a-Lago estate gate in Palm Beach, Forida (14606506904).jpg",
+   "q": "Mar-a-Lago estate"
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: Bruno Rijsman, CC BY-SA 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Havana_(Cuba,_February_2023)_-_80.jpg",
+   "title": "Havana (Cuba, February 2023) - 80.jpg",
+   "q": "Havana Cuba"
+  },
+  {
+   "file": "img-3.jpg",
+   "credit": "File photo: Raydann, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:United_States_Capitol_Building_2024.jpg",
+   "title": "United States Capitol Building 2024.jpg",
+   "q": "US Capitol building"
+  },
+  {
+   "file": "img-4.jpg",
+   "credit": "File photo: Raphael Tuck &amp; Sons, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Havana_-_Harbor.jpg",
+   "title": "Havana - Harbor.jpg",
+   "q": "Havana harbor"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: The White House, 2025, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:POTUS_announces_21_brand_new_F-15EX_Eagle_II_Fighter_Jets..webm",
+   "title": "POTUS announces 21 brand new F-15EX Eagle II Fighter Jets..webm",
+   "q": "US fighter jets",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: The White House, 2025, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:POTUS_announces_21_brand_new_F-15EX_Eagle_II_Fighter_Jets..webm",
+   "title": "POTUS announces 21 brand new F-15EX Eagle II Fighter Jets..webm",
+   "q": "US fighter jets",
+   "seg": 1
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "FILE FOOTAGE: The White House, 2025, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:POTUS_announces_21_brand_new_F-15EX_Eagle_II_Fighter_Jets..webm",
+   "title": "POTUS announces 21 brand new F-15EX Eagle II Fighter Jets..webm",
+   "q": "US fighter jets",
+   "seg": 2
+  }
+ ],
+ "ipa": {
+  "Dee-ahz-cah-nell": "diːˌɑːzkɑːˈnɛl"
+ },
+ "ms_voice": "en-US-Serena:DragonHDLatestNeural",
+ "ms_fallback": "en-US-SerenaMultilingualNeural",
+ "ms_rate": "+0%",
+ "ms_pitch": "+0Hz",
+ "ms_volume": "+0%",
+ "ms_punch": "soft"
+}
