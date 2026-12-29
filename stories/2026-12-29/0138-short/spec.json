@@ -1,0 +1,210 @@
+{
+ "id": "0138-short",
+ "flavor": "news",
+ "format": "short",
+ "style": "editorial",
+ "tone": "tragedy",
+ "comp": "studio",
+ "voice": "ms:en-US-BrianNeural",
+ "date": "Dec 29, 2026",
+ "region": "New York",
+ "title": "Family Killed Driving Son Home After Rape Charges Dropped #shorts",
+ "story": "New York family killed in crash while driving son wrongfully accused of rape home from jail: \"Overwhelming grief\"",
+ "sources": [
+  "The Guardian: https://www.theguardian.com/us-news/2026/dec/27/new-york-family-killed-car-crash-son-released-jail",
+  "Yahoo: https://www.yahoo.com/news/us/articles/family-driving-wrongfully-accused-son-185640675.html",
+  "Daijiworld: https://www.daijiworld.com/news/newsDisplay?newsID=1340149"
+ ],
+ "image_queries": [
+  "Interstate 87 New York",
+  "Lewis County New York"
+ ],
+ "footage_queries": [
+  "New York State Police",
+  "Interstate 87 highway",
+  "Saugerties New York",
+  "Lewis County Jail",
+  "box truck",
+  "police car",
+  "highway road",
+  "police tape",
+  "New York highway",
+  "emergency lights"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "A New York family died in a crash while driving their son home from jail after his rape charges were dropped.",
+   "src": "The Guardian",
+   "vis": {
+    "type": "headline",
+    "kicker": "TRAGIC CRASH",
+    "big": "Family Killed\nDriving Son Home",
+    "sub": "Charges dropped",
+    "subAt": "dropped",
+    "photo": "img-0.jpg",
+    "see": "Interstate 87 New York",
+    "credit": "File photo: Dougtone, CC BY-SA 2.0"
+   }
+  },
+  {
+   "id": "01-photo",
+   "text": "Police say a Freightliner box truck struck their Honda Accord from behind on Interstate 87 near Saugerties.",
+   "src": "The Guardian",
+   "vis": {
+    "type": "photo",
+    "photo": "img-1.jpg",
+    "caption": "Interstate 87 Saugerties",
+    "at": "Saugerties",
+    "see": "Saugerties New York",
+    "credit": "File photo: Adam Jones from Kelowna, BC, Canada, CC BY-SA 2.0"
+   },
+   "say": "Police say a Freightliner box truck struck their Honda Accord from behind on Interstate 87 near saw-gur-teez."
+  },
+  {
+   "id": "02-headline",
+   "text": "The New York state police say the family's car had sustained a flat tire and slowed down while preparing to pull onto the shoulder.",
+   "src": "Yahoo",
+   "vis": {
+    "type": "headline",
+    "kicker": "FLAT TIRE",
+    "big": "Car Slowed\nBefore Crash",
+    "sub": "Prepared to pull over",
+    "subAt": "over",
+    "photo": "img-2.jpg",
+    "see": "box truck",
+    "credit": "File photo: Dougtone, CC BY-SA 2.0"
+   }
+  },
+  {
+   "id": "03-number",
+   "text": "Four family members were killed, including 26-year-old Jordy Lopez, his parents Roberto and Lucia, and his brother Roberto.",
+   "src": "The Guardian",
+   "vis": {
+    "type": "number",
+    "title": "Victims' Ages",
+    "items": [
+     {
+      "value": "26",
+      "label": "Jordy Lopez",
+      "at": "26-year-old"
+     }
+    ],
+    "bg": "clip-0.mp4",
+    "credit": "FILE FOOTAGE: U.S. Coast Guard Great Lakes, 2021, Public domain (US government, DVIDS)"
+   },
+   "say": "Four family members were killed, including 26-year-old Jordy Lopez, his parents ro-bair-toh and Lucia, and his brother ro-bair-toh."
+  },
+  {
+   "id": "04-quote",
+   "text": "Lewis County District Attorney Jeffrey Tompkins said the entire situation is as bizarre as it is tragic.",
+   "src": "The Guardian",
+   "vis": {
+    "type": "quote",
+    "quote": "The entire situation is as bizarre as it is tragic",
+    "who": "Jeffrey Tompkins, District Attorney",
+    "at": "tragic"
+   }
+  },
+  {
+   "id": "05-headline",
+   "text": "State police ask anyone with dashcam footage to contact the Bureau of Criminal Investigation in Kingston.",
+   "src": "Yahoo",
+   "vis": {
+    "type": "headline",
+    "kicker": "POLICE APPEAL",
+    "big": "Dashcam Footage\nRequested",
+    "sub": "Investigation ongoing",
+    "subAt": "ongoing",
+    "photo": "clip-0.mp4",
+    "see": "New York State Police",
+    "credit": "FILE FOOTAGE: U.S. Coast Guard Great Lakes, 2021, Public domain (US government, DVIDS)"
+   }
+  },
+  {
+   "id": "06-outro",
+   "text": "How do we stop simple mistakes on highways from costing lives? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How do we stop highway mistakes from costing lives?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Dougtone, CC BY-SA 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Palisades_Interstate_Parkway_-_New_York_-_6820702537.jpg",
+   "title": "Palisades Interstate Parkway - New York - 6820702537.jpg",
+   "q": "Interstate 87 New York"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: Adam Jones from Kelowna, BC, Canada, CC BY-SA 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Man_outside_Miss_Lucy%27s_Rooms_-_Saugerties_-_New_York_-_USA_(6964022852).jpg",
+   "title": "Man outside Miss Lucy's Rooms - Saugerties - New York - USA (6964022852).jpg",
+   "q": "Saugerties New York"
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: Dougtone, CC BY-SA 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Palisades_Interstate_Parkway_-_New_York_-_6820696075.jpg",
+   "title": "Palisades Interstate Parkway - New York - 6820696075.jpg",
+   "q": "Interstate 87 New York"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: U.S. Coast Guard Great Lakes, 2021, Public domain (US government, DVIDS)",
+   "old": true,
+   "rel": true,
+   "page": "https://www.dvidshub.net/video/824806/coast-guard-air-station-detroit-crew-hoist-female-vehicle-water-niagara-falls",
+   "title": "Coast Guard Air Station Detroit crew hoist female from vehicle in water at Niagara Falls",
+   "q": "New York State Police",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: the Dronalist, 2021, CC BY 3.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Aerial_views_of_Hells_Kitchen,_West_Midtown_Manhattan,_Mercedes_House,_Hudson_Yards,_West_Side_Highway,_Billionaires_Row,_New_York_City,_USA.webm",
+   "title": "Aerial views of Hells Kitchen, West Midtown Manhattan, Mercedes House, Hudson Yards, West Side Highway, Billionaires Row, New York City, USA.webm",
+   "q": "New York highway",
+   "seg": 0
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "FILE FOOTAGE: the Dronalist, 2021, CC BY 3.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Aerial_views_of_Hells_Kitchen,_West_Midtown_Manhattan,_Mercedes_House,_Hudson_Yards,_West_Side_Highway,_Billionaires_Row,_New_York_City,_USA.webm",
+   "title": "Aerial views of Hells Kitchen, West Midtown Manhattan, Mercedes House, Hudson Yards, West Side Highway, Billionaires Row, New York City, USA.webm",
+   "q": "New York highway",
+   "seg": 1
+  },
+  {
+   "file": "clip-3.mp4",
+   "credit": "FILE FOOTAGE: the Dronalist, 2021, CC BY 3.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Aerial_views_of_Hells_Kitchen,_West_Midtown_Manhattan,_Mercedes_House,_Hudson_Yards,_West_Side_Highway,_Billionaires_Row,_New_York_City,_USA.webm",
+   "title": "Aerial views of Hells Kitchen, West Midtown Manhattan, Mercedes House, Hudson Yards, West Side Highway, Billionaires Row, New York City, USA.webm",
+   "q": "New York highway",
+   "seg": 2
+  }
+ ],
+ "ipa": {
+  "saw-gur-teez": "ˈsɔːɡəɹtiz",
+  "ro-bair-toh": "ɹoʊˈbɛɹtoʊ"
+ },
+ "ms_voice": "en-US-Brian:DragonHDLatestNeural",
+ "ms_fallback": "en-US-BrianNeural",
+ "ms_rate": "+0%",
+ "ms_pitch": "+0Hz",
+ "ms_volume": "+0%",
+ "ms_punch": "soft"
+}
