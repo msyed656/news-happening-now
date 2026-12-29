@@ -1,0 +1,153 @@
+{
+ "id": "0708-short",
+ "flavor": "care",
+ "format": "short",
+ "style": "editorial",
+ "tone": "tragedy",
+ "comp": "studio",
+ "voice": "ms:en-US-BrianNeural",
+ "date": "Dec 29, 2026",
+ "region": "Burns, Oregon",
+ "title": "Police Investigation Into Fatal Shooting Of Katie Timmerman #shorts",
+ "story": "Woman fatally shot by Oregon officer did not have a weapon on her: Police - ABC News",
+ "sources": [
+  "ABC News: https://abcnews.com/US/woman-fatally-shot-oregon-officer-weapon-police/story?id=139223757",
+  "Newsday: https://www.newsday.com/news/nation/oregon-police-shooting-katie-timmerman-o15240",
+  "Hindustan Times: https://www.hindustantimes.com/world-news/us-news/dustin-beers-burns-oregon-cop-fatally-shot-katherine-katie-timmerman-who-did-not-have-weapon-on-her-police-say-101798522395480.html",
+  "Daily Mail: https://www.dailymail.com/news/article-16398797/Woman-weapon-shot-dead-Oregon-police.html",
+  "Oxygen: https://www.oxygen.com/crime-news/katie-timmerman-shooting-police-confirm-video-evidence-as-family-demands-answers"
+ ],
+ "image_queries": [
+  "Burns Oregon",
+  "Oregon State Police"
+ ],
+ "footage_queries": [
+  "Burns Oregon",
+  "Oregon police car",
+  "Oregon State Police logo",
+  "Harney County Oregon",
+  "police investigation scene",
+  "Reid's Country Store",
+  "Burns Police Department",
+  "Oregon local news",
+  "police tape",
+  "Oregon patrol vehicle"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "Investigators confirm 26-year-old Katie Timmerman had no weapon when she was fatally shot by an Oregon officer.",
+   "src": "ABC News",
+   "vis": {
+    "type": "headline",
+    "kicker": "FATAL SHOOTING",
+    "big": "WOMAN KILLED | HAD NO WEAPON",
+    "sub": "Investigation underway in Burns, Oregon",
+    "subAt": "Oregon",
+    "photo": "img-2.jpg",
+    "see": "Burns, Oregon",
+    "credit": "File photo: Oregon Department of Transportation, CC BY 2.0"
+   }
+  },
+  {
+   "id": "01-photo",
+   "text": "Police say the incident occurred December 15 in a store parking lot after Timmerman approached a patrol vehicle.",
+   "src": "ABC News, Newsday",
+   "vis": {
+    "type": "photo",
+    "photo": "img-0.jpg",
+    "caption": "Reid's Country Store parking lot",
+    "at": "parking",
+    "see": "Burns, Oregon",
+    "credit": "File photo: Oregon Department of Transportation, CC BY 2.0"
+   }
+  },
+  {
+   "id": "02-number",
+   "text": "Officer Dustin Beers gave two verbal warnings before firing his weapon three times, according to state police.",
+   "src": "ABC News, Daily Mail",
+   "vis": {
+    "type": "number",
+    "title": "Officer actions",
+    "items": [
+     {
+      "value": "2",
+      "label": "verbal warnings",
+      "at": "two"
+     },
+     {
+      "value": "3",
+      "label": "shots fired",
+      "at": "three"
+     }
+    ]
+   }
+  },
+  {
+   "id": "03-photo",
+   "text": "Chief Robby Tiller says video evidence is being reviewed and asks the public for patience during the process.",
+   "src": "ABC News, Daily Mail",
+   "vis": {
+    "type": "photo",
+    "photo": "img-1.jpg",
+    "caption": "Burns Police Chief Robby Tiller",
+    "at": "Tiller",
+    "see": "Burns, Oregon",
+    "credit": "File photo: anonymous, Public domain"
+   }
+  },
+  {
+   "id": "04-quote",
+   "text": "The family’s attorney says they are calling for a full, independent, and transparent investigation into why she died.",
+   "src": "Oxygen",
+   "vis": {
+    "type": "headline",
+    "big": "Jane Paulson, attorney",
+    "sub": "",
+    "photo": "img-0.jpg",
+    "see": "Jane Paulson",
+    "credit": "File photo: Oregon Department of Transportation, CC BY 2.0"
+   }
+  },
+  {
+   "id": "05-outro",
+   "text": "How can independent investigations ensure full transparency in cases like this? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How can investigations ensure full transparency?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Oregon Department of Transportation, CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Burns,_Oregon_bus_stop_-_Eastern_POINT_(5913238237).jpg",
+   "title": "Burns, Oregon bus stop - Eastern POINT (5913238237).jpg",
+   "q": "Burns, Oregon"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: anonymous, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Cattle_Thieves_Surprised_by_Posse_(mural_study,_Burns,_Oregon_Post_Office).jpg",
+   "title": "Cattle Thieves Surprised by Posse (mural study, Burns, Oregon Post Office).jpg",
+   "q": "Burns, Oregon"
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: Oregon Department of Transportation, CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Oregon_State_Police_Unmarked_police_car.jpg",
+   "title": "Oregon State Police Unmarked police car.jpg",
+   "q": "Oregon State Police"
+  }
+ ],
+ "clips": [],
+ "ms_voice": "en-US-Brian:DragonHDLatestNeural",
+ "ms_fallback": "en-US-BrianNeural",
+ "ms_rate": "+0%",
+ "ms_pitch": "+0Hz",
+ "ms_volume": "+0%",
+ "ms_punch": "soft"
+}
