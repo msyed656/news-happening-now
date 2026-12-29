@@ -1,0 +1,177 @@
+{
+ "id": "1038-short",
+ "flavor": "news",
+ "format": "short",
+ "style": "editorial",
+ "tone": "tragedy",
+ "comp": "studio",
+ "voice": "ms:en-US-BrianNeural",
+ "date": "Dec 29, 2026",
+ "region": "United States",
+ "title": "East Coast Storm Leaves Three Dead And Thousands Stranded #shorts",
+ "story": "Several dead as powerful storm hits East Coast with rain and snow",
+ "sources": [
+  "DW: https://www.dw.com/en/us-powerful-storm-kills-several-people-on-east-coast/a-80311250?maca=en-rss-en-all-1573-rdf",
+  "The Independent: https://www.independent.co.uk/news/world/americas/east-coast-storm-virginia-snow-b3109481.html",
+  "The Guardian: https://www.theguardian.com/us-news/2026/dec/28/us-weather-storm-rain-snow",
+  "PBS News: https://www.pbs.org/newshour/show/news-wrap-powerful-noreaster-batters-east-coast",
+  "Al Jazeera: https://www.aljazeera.com/news/2026/12/29/storm-kills-at-least-three-on-us-east-coast-strands-drivers-in-heavy-snow"
+ ],
+ "image_queries": [
+  "U.S. East Coast storm damage",
+  "snow covered road Virginia"
+ ],
+ "footage_queries": [
+  "Virginia snowstorm",
+  "U.S. East Coast flooding",
+  "downed power lines storm",
+  "snow covered highway Virginia",
+  "interstate traffic jam snow",
+  "winter storm waves Massachusetts",
+  "West Virginia snowstorm",
+  "New York storm damage",
+  "fallen tree on car storm",
+  "flooded road East Coast"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "A powerful storm swept up the East Coast with heavy rain and snow, leaving three people dead.",
+   "src": "DW, The Independent, The Guardian, Al Jazeera",
+   "vis": {
+    "type": "headline",
+    "kicker": "EAST COAST STORM",
+    "big": "Three Dead In | Powerful Storm",
+    "sub": "Storm hits East Coast",
+    "subAt": "dead",
+    "photo": "img-0.jpg",
+    "see": "U.S. East Coast storm damage",
+    "credit": "File photo: Famartin, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "01-number",
+   "text": "DW reports over 700,000 customers lost power at the peak of the storm.",
+   "src": "DW",
+   "vis": {
+    "type": "number",
+    "title": "Power Outages",
+    "items": [
+     {
+      "value": "700,000",
+      "label": "customers without power",
+      "at": "700,000"
+     }
+    ],
+    "bg": "clip-0.mp4",
+    "credit": "FILE FOOTAGE: South Carolina National Guard, 2018, Public domain (US government, DVIDS)"
+   }
+  },
+  {
+   "id": "02-headline",
+   "text": "FlightAware reported more than 1,750 U.S. flight cancellations by Monday night.",
+   "src": "The Independent, The Guardian",
+   "vis": {
+    "type": "headline",
+    "kicker": "TRAVEL DISRUPTION",
+    "big": "Over 1,750 | Flights Canceled",
+    "sub": "Airlines grounded",
+    "subAt": "1,750",
+    "photo": "clip-0.mp4",
+    "see": "airport terminal flight delays",
+    "credit": "FILE FOOTAGE: South Carolina National Guard, 2018, Public domain (US government, DVIDS)"
+   }
+  },
+  {
+   "id": "03-quote",
+   "text": "Sheriff Tony McFaddin stated: \"No roadway or obstruction is worth risking your life.\"",
+   "src": "DW, The Independent, The Guardian, Al Jazeera",
+   "vis": {
+    "type": "quote",
+    "quote": "No roadway or obstruction is worth risking your life.",
+    "who": "Sheriff Tony McFaddin",
+    "at": "roadway",
+    "bg": "clip-1.mp4",
+    "credit": "FILE FOOTAGE: South Carolina National Guard, 2018, Public domain (US government, DVIDS)"
+   }
+  },
+  {
+   "id": "04-number",
+   "text": "The National Weather Service recorded 27 inches of snow in Hightown, Virginia, in just 24 hours.",
+   "src": "DW",
+   "vis": {
+    "type": "number",
+    "title": "Snowfall Total",
+    "items": [
+     {
+      "value": "27",
+      "label": "inches of snow",
+      "at": "27"
+     }
+    ]
+   }
+  },
+  {
+   "id": "05-headline",
+   "text": "Pastor Collin Terenzini was stuck in traffic on Interstate 81 for 12 hours, calling it mayhem.",
+   "src": "DW, The Independent, The Guardian, Al Jazeera",
+   "vis": {
+    "type": "headline",
+    "kicker": "STRANDED DRIVERS",
+    "big": "12 Hours Stuck | On The Highway",
+    "sub": "Drivers stranded",
+    "subAt": "12",
+    "photo": "clip-1.mp4",
+    "see": "interstate traffic jam snow",
+    "credit": "FILE FOOTAGE: South Carolina National Guard, 2018, Public domain (US government, DVIDS)"
+   }
+  },
+  {
+   "id": "06-outro",
+   "text": "How do we better prepare major travel routes for extreme winter storms? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How do we better prepare major travel routes for extreme winter storms?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Famartin, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:2016-02-15_09_11_46_View_west_along_a_snow-covered_Thompson_Road_(Virginia_State_Secondary_Route_669)_in_the_Franklin_Glen_section_of_Chantilly,_Fairfax_County,_Virginia.jpg",
+   "title": "2016-02-15 09 11 46 View west along a snow-covered Thompson Road (Virginia State Secondary Route 669) in the Franklin Glen section of Chantilly, Fairfax County, Virginia.jpg",
+   "q": "snow covered road Virginia"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: South Carolina National Guard, 2018, Public domain (US government, DVIDS)",
+   "old": true,
+   "rel": true,
+   "page": "https://www.dvidshub.net/video/625198/scng-sc-hart-deploys-charleston-sc",
+   "title": "SCNG SC-HART deploys to Charleston SC",
+   "q": "U.S. East Coast flooding",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: South Carolina National Guard, 2018, Public domain (US government, DVIDS)",
+   "old": true,
+   "rel": true,
+   "page": "https://www.dvidshub.net/video/626676/tropical-storm-florence-national-guard-relief-operations",
+   "title": "Tropical Storm Florence National Guard Relief Operations",
+   "q": "New York storm damage",
+   "seg": 0
+  }
+ ],
+ "ms_voice": "en-US-Brian:DragonHDLatestNeural",
+ "ms_fallback": "en-US-BrianNeural",
+ "ms_rate": "+0%",
+ "ms_pitch": "+0Hz",
+ "ms_volume": "+0%",
+ "ms_punch": "soft"
+}
