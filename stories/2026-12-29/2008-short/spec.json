@@ -1,0 +1,182 @@
+{
+ "id": "2008-short",
+ "flavor": "mystery",
+ "format": "short",
+ "style": "journalism",
+ "tone": "conflict",
+ "comp": "studio",
+ "voice": "ms:en-US-SerenaMultilingualNeural",
+ "date": "Dec 29, 2026",
+ "region": "Cuba",
+ "title": "US Military Strikes Port Of Havana Warehouses #shorts",
+ "story": "‘Very basic and pretty old’: images of alleged Cuban drones leave experts sceptical over threat to US",
+ "sources": [
+  "The Guardian: https://www.theguardian.com/world/2026/dec/29/images-alleged-cuban-drones-experts-sceptical-threat-us",
+  "The Hill: https://thehill.com/policy/defense/6305152-trump-claims-cuban-drones-threaten-us/",
+  "CBS News: https://www.cbsnews.com/news/cuba-drone-strike-weapons-destroyed-abilities/"
+ ],
+ "image_queries": [
+  "Port of Havana",
+  "Havana skyline"
+ ],
+ "footage_queries": [
+  "Port of Havana",
+  "Havana coast",
+  "Havana harbor",
+  "US F-35 fighter jet",
+  "Havana streets",
+  "Havana waterfront",
+  "Havana city",
+  "Malecón Havana",
+  "Havana buildings",
+  "Cuba flag"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "Four F-35 fighters dropped thirty-two bombs on Havana warehouses storing drones, according to CBS News.",
+   "src": "CBS News",
+   "vis": {
+    "type": "headline",
+    "kicker": "HAVANA STRIKES",
+    "big": "F-35s Drop 32 Bombs On Warehouses",
+    "sub": "CBS News reports",
+    "subAt": "CBS",
+    "photo": "img-0.jpg",
+    "see": "Port of Havana",
+    "credit": "File photo: Detroit Publishing Co., Public domain"
+   }
+  },
+  {
+   "id": "01-photo",
+   "text": "CBS News reports that one person was injured and no fatalities were reported following the early Monday morning raid.",
+   "src": "CBS News",
+   "vis": {
+    "type": "photo",
+    "photo": "img-1.jpg",
+    "see": "Havana harbor",
+    "caption": "One person injured in raid",
+    "at": "injured",
+    "credit": "File photo: Raphael Tuck &amp; Sons, Public domain"
+   }
+  },
+  {
+   "id": "02-quote",
+   "text": "The Guardian reports that drone experts were left sceptical over any threat to the U.S., calling the equipment basic.",
+   "src": "The Guardian",
+   "vis": {
+    "type": "quote",
+    "quote": "The drones are either commercial, off-the-shelf drones, or made of commercially available subcomponents",
+    "who": "Stacie Pettyjohn, Expert",
+    "at": "basic"
+   }
+  },
+  {
+   "id": "03-versus",
+   "text": "The Hill notes that two experts doubted the drones could reach the U.S., while two others believed Florida could be threatened.",
+   "src": "The Hill",
+   "vis": {
+    "type": "versus",
+    "left": {
+     "label": "Doubt reach",
+     "value": "Cannot hit US",
+     "at": "doubted"
+    },
+    "right": {
+     "label": "See threat",
+     "value": "Could hit Florida",
+     "at": "believed"
+    }
+   }
+  },
+  {
+   "id": "04-headline",
+   "text": "President Donald Trump said the weapons had a lot of bite, while Cuban President Miguel Díaz-Canel stated the island has not acquired offensive weapons.",
+   "src": "The Hill",
+   "vis": {
+    "type": "headline",
+    "kicker": "OFFICIALS RESPOND",
+    "big": "Trump Says Drones Powerful | Diaz-Canel Denies Threat",
+    "sub": "The Hill reports",
+    "subAt": "Hill",
+    "photo": "img-2.jpg",
+    "see": "Donald Trump",
+    "credit": "File photo: Shealeah Craighead, Public domain"
+   }
+  },
+  {
+   "id": "05-photo",
+   "text": "CBS News reports no further attacks are planned unless Cuba strikes back.",
+   "src": "CBS News",
+   "vis": {
+    "type": "photo",
+    "photo": "img-3.jpg",
+    "see": "Havana waterfront",
+    "caption": "No further attacks planned",
+    "at": "planned",
+    "credit": "File photo: Christopher Holt from Saltspring Island, Canada, CC BY 2.0"
+   }
+  },
+  {
+   "id": "06-outro",
+   "vis": {
+    "type": "outro",
+    "q": "How should nations handle low-tech drone threats?",
+    "cta": "Follow for news every hour"
+   },
+   "text": "How should nations handle low-tech drone threats? Tell us in the comments. Follow for news every hour.",
+   "src": ""
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Detroit Publishing Co., Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Havana_-_Entrance_to_the_port_(1900).jpg",
+   "title": "Havana - Entrance to the port (1900).jpg",
+   "q": "Port of Havana"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: Raphael Tuck &amp; Sons, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Havana_-_Harbor.jpg",
+   "title": "Havana - Harbor.jpg",
+   "q": "Havana harbor"
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: Shealeah Craighead, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Donald_Trump_official_portrait.jpg",
+   "title": "Donald Trump official portrait.jpg",
+   "q": "Donald Trump"
+  },
+  {
+   "file": "img-3.jpg",
+   "credit": "File photo: Christopher Holt from Saltspring Island, Canada, CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:On_the_waterfront_in_Havana_(10108963504).jpg",
+   "title": "On the waterfront in Havana (10108963504).jpg",
+   "q": "Havana waterfront"
+  },
+  {
+   "file": "img-4.jpg",
+   "credit": "File photo: Wiki.cullin, CC0",
+   "page": "https://commons.wikimedia.org/wiki/File:Street_view_toward_the_Port_of_Havana_building,_Old_Havana.jpg",
+   "title": "Street view toward the Port of Havana building, Old Havana.jpg",
+   "q": "Port of Havana"
+  },
+  {
+   "file": "img-5.jpg",
+   "credit": "File photo: Flickr User: Kuhnmi, CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Skyline_of_Vedado_Neighborhood_in_Havana,_Cuba.jpg",
+   "title": "Skyline of Vedado Neighborhood in Havana, Cuba.jpg",
+   "q": "Havana skyline"
+  }
+ ],
+ "clips": [],
+ "ms_voice": "en-US-Serena:DragonHDLatestNeural",
+ "ms_fallback": "en-US-SerenaMultilingualNeural",
+ "ms_rate": "+0%",
+ "ms_pitch": "+0Hz",
+ "ms_volume": "+0%",
+ "ms_punch": "soft"
+}
