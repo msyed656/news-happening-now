@@ -1,0 +1,162 @@
+{
+ "id": "0914-short",
+ "flavor": "news",
+ "format": "short",
+ "style": "editorial",
+ "tone": "tragedy",
+ "comp": "studio",
+ "voice": "ms:en-US-BrianNeural",
+ "date": "Dec 29, 2026",
+ "region": "French Camp, California",
+ "title": "One Dead in Sikh Temple Shooting as Detained Person Is Released #shorts",
+ "story": "One Dead in Sikh Temple Shooting as Detained Person Is Released",
+ "sources": [
+  "The Independent: https://www.independent.co.uk/news/world/americas/crime/california-sikh-temple-shooting-french-camp-b3109425.html",
+  "Anadolu Agency: https://www.aa.com.tr/en/americas/1-dead-5-injured-in-shooting-at-sikh-temple-in-california/4174100",
+  "The Guardian: https://www.theguardian.com/us-news/2026/dec/28/sikh-temple-shooting-northern-california",
+  "FOX 11 Los Angeles: https://www.foxla.com/news/1-dead-sikh-temple-shooting-california-5-others-wounded",
+  "KSBW Channel 8: https://www.ksbw.com/article/california-sikh-temple-mass-shooting-man-dead/74806070"
+ ],
+ "image_queries": [
+  "French Camp California",
+  "Sikh temple"
+ ],
+ "footage_queries": [
+  "California sheriff badge",
+  "French Camp California",
+  "police tape crime scene",
+  "San Joaquin County courthouse",
+  "California police car",
+  "emergency lights police",
+  "Sikh temple exterior",
+  "California Highway",
+  "news microphone press",
+  "police investigation lights"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "The Independent reports one person died and five others were hurt in a shooting at a Sikh temple.",
+   "src": "The Independent",
+   "vis": {
+    "type": "headline",
+    "kicker": "TEMPLE ATTACK",
+    "big": "One Dead | In Temple",
+    "sub": "Six injured in shooting",
+    "subAt": "shooting",
+    "photo": "img-0.jpg",
+    "see": "French Camp California",
+    "credit": "File photo: Cpl. James Gulliver, U.S. Marine Corps, Public domain"
+   }
+  },
+  {
+   "id": "01-photo",
+   "text": "The incident took place in French Camp shortly after 5 p.m. on Sunday.",
+   "src": "Anadolu Agency",
+   "vis": {
+    "type": "photo",
+    "photo": "img-1.jpg",
+    "caption": "Sunday after 5 p.m.",
+    "at": "Sunday",
+    "see": "California police car",
+    "credit": "File photo: Mark Mauno, CC BY 2.0"
+   }
+  },
+  {
+   "id": "02-photo",
+   "text": "Detectives say they learned of an earlier unreported altercation at the same location.",
+   "src": "KSBW Channel 8",
+   "vis": {
+    "type": "photo",
+    "photo": "img-4.jpg",
+    "caption": "Earlier fight reported",
+    "at": "altercation",
+    "see": "police tape crime scene",
+    "credit": "File photo: Atelier of Nainsukh of Guler, Public domain"
+   }
+  },
+  {
+   "id": "03-headline",
+   "text": "Police confirm that a person initially detained by officers has now been released.",
+   "src": "FOX 11 Los Angeles",
+   "vis": {
+    "type": "headline",
+    "kicker": "INVESTIGATION",
+    "big": "Detained Person | Is Released",
+    "sub": "Motive remains unclear",
+    "subAt": "released",
+    "photo": "img-2.jpg",
+    "see": "San Joaquin County courthouse",
+    "credit": "File photo: Unknown / uncredited photographer(s), Public domain"
+   }
+  },
+  {
+   "id": "04-quote",
+   "text": "Officials state nothing indicates the shooting was an act of bias or anti-religious sentiment.",
+   "src": "The Independent",
+   "vis": {
+    "type": "quote",
+    "quote": "nothing indicates that the shooting was an act of bias",
+    "who": "Sheriff Office",
+    "at": "bias",
+    "photo": "img-3.jpg",
+    "see": "news microphone press",
+    "credit": "File photo: Tony Webster, CC BY 2.0"
+   }
+  },
+  {
+   "id": "05-outro",
+   "text": "How do we stop disputes from turning deadly at places of worship? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How do disputes turn deadly at worship sites?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Cpl. James Gulliver, U.S. Marine Corps, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:French_Fourrag%C3%A8re,_5th_Marine_Regiment,_Camp_Pendleton,_California.jpg",
+   "title": "French Fourragère, 5th Marine Regiment, Camp Pendleton, California.jpg",
+   "q": "French Camp California"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: Mark Mauno, CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Long_Beach_(California)_Police_Ford_CVPI.jpg",
+   "title": "Long Beach (California) Police Ford CVPI.jpg",
+   "q": "California police car"
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: Unknown / uncredited photographer(s), Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:1890_San_Joaquin_County_Courthouse.jpg",
+   "title": "1890 San Joaquin County Courthouse.jpg",
+   "q": "San Joaquin County courthouse"
+  },
+  {
+   "file": "img-3.jpg",
+   "credit": "File photo: Tony Webster, CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:News_Microphones_at_Press_Conference.jpg",
+   "title": "News Microphones at Press Conference.jpg",
+   "q": "news microphone press"
+  },
+  {
+   "file": "img-4.jpg",
+   "credit": "File photo: Atelier of Nainsukh of Guler, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:A_Sikh_Guru_(Perhaps_Guru_Arjan_Dev)_Seated_in_the_Golden_Temple_at_Amritsar,_Guler,_circa_1830.jpg",
+   "title": "A Sikh Guru (Perhaps Guru Arjan Dev) Seated in the Golden Temple at Amritsar, Guler, circa 1830.jpg",
+   "q": "Sikh temple"
+  }
+ ],
+ "clips": [],
+ "ms_voice": "en-US-Brian:DragonHDLatestNeural",
+ "ms_fallback": "en-US-BrianNeural",
+ "ms_rate": "+0%",
+ "ms_pitch": "+0Hz",
+ "ms_volume": "+0%",
+ "ms_punch": "soft"
+}
