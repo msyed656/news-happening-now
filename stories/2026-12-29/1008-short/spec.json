@@ -1,0 +1,213 @@
+{
+ "id": "1008-short",
+ "flavor": "care",
+ "format": "short",
+ "style": "journalism",
+ "tone": "conflict",
+ "comp": "studio",
+ "voice": "ms:en-US-SerenaMultilingualNeural",
+ "date": "Dec 29, 2026",
+ "region": "Cuba",
+ "title": "Australia Opposes US Strikes On Cuba After Havana Attack #shorts",
+ "story": "Australia does not support US strikes on Cuba, PM Albanese says",
+ "sources": [
+  "The Guardian: https://www.theguardian.com/australia-news/2026/dec/29/donald-trump-cuba-strikes-havana-australia-doesnt-support-albanese-says",
+  "The Independent: https://www.independent.co.uk/news/world/americas/us-cuba-trump-strikes-attack-havana-live-updates-b3109379.html",
+  "Newsweek: https://www.newsweek.com/which-world-leaders-support-trumps-cuba-strikes-as-allies-condemn-attack-12885294",
+  "Euronews: https://www.euronews.com/2026/12/29/cuba-defiant-as-trump-threatens-to-go-all-the-way-with-more-us-air-strikes"
+ ],
+ "image_queries": [
+  "Port of Havana",
+  "Anthony Albanese"
+ ],
+ "footage_queries": [
+  "Port of Havana",
+  "US fighter jets",
+  "White House Washington DC",
+  "Canberra Parliament House",
+  "United Nations Security Council",
+  "Havana naval shipyard",
+  "Havana Cuba streets",
+  "US Capitol Washington DC",
+  "Havana harbor",
+  "Havana coastline"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "The United States launched military airstrikes on a naval shipyard and military facilities at the Port of Havana in Cuba early Monday.",
+   "src": "The Guardian",
+   "vis": {
+    "type": "headline",
+    "kicker": "Havana Struck",
+    "big": "US Strikes Port | Of Havana",
+    "sub": "Thirty-two precision bombs dropped",
+    "subAt": "bombs",
+    "photo": "img-0.jpg",
+    "see": "Port of Havana",
+    "credit": "File photo: Detroit Publishing Co., Public domain"
+   }
+  },
+  {
+   "id": "01-quote",
+   "text": "Prime Minister Anthony Albanese says Australia does not support the military escalation in Cuba and is deeply concerned.",
+   "src": "The Guardian",
+   "vis": {
+    "type": "quote",
+    "quote": "Australia does not support the military escalation in Cuba and we’re deeply concerned",
+    "who": "Anthony Albanese, Prime Minister",
+    "at": "concerned"
+   }
+  },
+  {
+   "id": "02-photo",
+   "text": "Foreign Minister Penny Wong says Australians do not want to see another war that disrupts the global economy.",
+   "src": "The Guardian",
+   "vis": {
+    "type": "photo",
+    "photo": "img-1.jpg",
+    "caption": "Penny Wong speaks on strikes",
+    "at": "economy",
+    "see": "Penny Wong",
+    "credit": "File photo: Yu Chu Chin, CC BY-SA 2.0"
+   }
+  },
+  {
+   "id": "03-headline",
+   "text": "Acting Defence Minister Pat Conroy says the government had not been informed by the Trump administration in advance.",
+   "src": "The Guardian",
+   "vis": {
+    "type": "headline",
+    "kicker": "No Advance Notice",
+    "big": "Canberra Not | Informed",
+    "sub": "Acting defence minister speaks out",
+    "subAt": "informed",
+    "photo": "img-3.jpg",
+    "see": "Pat Conroy",
+    "credit": "File photo: Wiki.cullin, CC0"
+   }
+  },
+  {
+   "id": "04-headline",
+   "text": "Cuba responded by severing diplomatic ties with Washington and joining a demonstration outside the US embassy. What do you think? Tell us in the comments. Follow for news every hour.",
+   "src": "Euronews",
+   "vis": {
+    "type": "outro",
+    "kicker": "Ties Severed",
+    "big": "Cuba Cuts Diplomatic | Ties With US",
+    "sub": "Emergency UN meeting scheduled",
+    "subAt": "meeting",
+    "photo": "img-2.jpg",
+    "see": "Embassy of the United States in Havana",
+    "q": "What do you think?",
+    "cta": "Follow for news every hour",
+    "credit": "File photo: U.S. Government Accountability Office from Washington, DC, U, Public domain"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Detroit Publishing Co., Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Havana_-_Entrance_to_the_port_(1900).jpg",
+   "title": "Havana - Entrance to the port (1900).jpg",
+   "q": "Port of Havana"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: Yu Chu Chin, CC BY-SA 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Penny_Wong_attending_the_2025_Anzac_Day_parade,_Adelaide_03.jpg",
+   "title": "Penny Wong attending the 2025 Anzac Day parade, Adelaide 03.jpg",
+   "q": "Penny Wong"
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: U.S. Government Accountability Office from Washington, DC, U, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Figure_11-_Embassy_of_the_United_States_in_Havana,_Cuba,_and_Embassy_of_Cuba_in_Washington,_D.C.,_Newly_Opened_after_the_Restoration_of_Diplomatic_Relations_(31823945374).jpg",
+   "title": "Figure 11- Embassy of the United States in Havana, Cuba, and Embassy of Cuba in Washington, D.C., Newly Opened after the Restoration of Diplomatic Relations (31823945374).jpg",
+   "q": "Embassy of the United States in Havana"
+  },
+  {
+   "file": "img-3.jpg",
+   "credit": "File photo: Wiki.cullin, CC0",
+   "page": "https://commons.wikimedia.org/wiki/File:Street_view_toward_the_Port_of_Havana_building,_Old_Havana.jpg",
+   "title": "Street view toward the Port of Havana building, Old Havana.jpg",
+   "q": "Port of Havana"
+  },
+  {
+   "file": "img-4.jpg",
+   "credit": "File photo: David Foote (AUSPIC/Department of Parliamentary Service), CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Anthony_Albanese_Portrait_2022.jpg",
+   "title": "Anthony Albanese Portrait 2022.jpg",
+   "q": "Anthony Albanese"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: USDAgov, Take, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:World_War_II_aircraft_fly_above_the_skies_of_Washington,_D_C_on_Friday,_May_8,_2015_on_the_70th_anniversary_of_Victory_in_Europe_(VE)_Day,_as_part_of_the_Arsenal_of_Democracy_World_War_II_Victory_Capitol_Flyove_(20150508-OC-LSC-0105).webm",
+   "title": "World War II aircraft fly above the skies of Washington, D C on Friday, May 8, 2015 on the 70th anniversary of Victory in Europe (VE) Day, as part of the Arsenal of Democracy World War II Victory Capitol Flyove (20150508-OC-LSC-0105).webm",
+   "q": "US Capitol Washington DC",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: USDAgov, Take, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:World_War_II_aircraft_fly_above_the_skies_of_Washington,_D_C_on_Friday,_May_8,_2015_on_the_70th_anniversary_of_Victory_in_Europe_(VE)_Day,_as_part_of_the_Arsenal_of_Democracy_World_War_II_Victory_Capitol_Flyove_(20150508-OC-LSC-0105).webm",
+   "title": "World War II aircraft fly above the skies of Washington, D C on Friday, May 8, 2015 on the 70th anniversary of Victory in Europe (VE) Day, as part of the Arsenal of Democracy World War II Victory Capitol Flyove (20150508-OC-LSC-0105).webm",
+   "q": "US Capitol Washington DC",
+   "seg": 1
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "FILE FOOTAGE: USDAgov, Take, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:World_War_II_aircraft_fly_above_the_skies_of_Washington,_D_C_on_Friday,_May_8,_2015_on_the_70th_anniversary_of_Victory_in_Europe_(VE)_Day,_as_part_of_the_Arsenal_of_Democracy_World_War_II_Victory_Capitol_Flyove_(20150508-OC-LSC-0105).webm",
+   "title": "World War II aircraft fly above the skies of Washington, D C on Friday, May 8, 2015 on the 70th anniversary of Victory in Europe (VE) Day, as part of the Arsenal of Democracy World War II Victory Capitol Flyove (20150508-OC-LSC-0105).webm",
+   "q": "US Capitol Washington DC",
+   "seg": 2
+  },
+  {
+   "file": "clip-3.mp4",
+   "credit": "FILE FOOTAGE: Philippine Government - Radio Television Malacañang, 2023, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Wreath-laying_Ceremony_and_Departure_of_Prime_Minister_Anthony_Albanese_of_Australia_-_8_September_2023.webm",
+   "title": "Wreath-laying Ceremony and Departure of Prime Minister Anthony Albanese of Australia - 8 September 2023.webm",
+   "q": "Anthony Albanese",
+   "seg": 0
+  },
+  {
+   "file": "clip-4.mp4",
+   "credit": "FILE FOOTAGE: Philippine Government - Radio Television Malacañang, 2023, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Wreath-laying_Ceremony_and_Departure_of_Prime_Minister_Anthony_Albanese_of_Australia_-_8_September_2023.webm",
+   "title": "Wreath-laying Ceremony and Departure of Prime Minister Anthony Albanese of Australia - 8 September 2023.webm",
+   "q": "Anthony Albanese",
+   "seg": 1
+  },
+  {
+   "file": "clip-5.mp4",
+   "credit": "FILE FOOTAGE: Philippine Government - Radio Television Malacañang, 2023, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Wreath-laying_Ceremony_and_Departure_of_Prime_Minister_Anthony_Albanese_of_Australia_-_8_September_2023.webm",
+   "title": "Wreath-laying Ceremony and Departure of Prime Minister Anthony Albanese of Australia - 8 September 2023.webm",
+   "q": "Anthony Albanese",
+   "seg": 2
+  }
+ ],
+ "ms_voice": "en-US-Serena:DragonHDLatestNeural",
+ "ms_fallback": "en-US-SerenaMultilingualNeural",
+ "ms_rate": "+0%",
+ "ms_pitch": "+0Hz",
+ "ms_volume": "+0%",
+ "ms_punch": "soft"
+}
