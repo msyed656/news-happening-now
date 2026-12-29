@@ -1,0 +1,225 @@
+{
+ "id": "1138-short",
+ "flavor": "care",
+ "format": "short",
+ "style": "editorial",
+ "tone": "conflict",
+ "comp": "studio",
+ "voice": "ms:en-US-SerenaMultilingualNeural",
+ "date": "Dec 29, 2026",
+ "region": "Havana, Cuba",
+ "title": "US Fighter Jets Launch Precision Strikes on Havana Military Facilities #shorts",
+ "story": "\"He got a taste for blood\": Inside Trump's Cuba attack plans",
+ "sources": [
+  "The Hill: https://thehill.com/homenews/administration/6304225-trump-warns-cuba-military-strikes/",
+  "Raw Story: https://www.rawstory.com/trump-taste-for-blood/",
+  "The Guardian: https://www.theguardian.com/us-news/2026/dec/29/jd-vance-trump-cuba-attack",
+  "The Independent: https://www.independent.co.uk/news/world/americas/us-cuba-trump-strikes-attack-havana-live-updates-b3109379.html",
+  "DW: https://www.dw.com/en/trump-says-us-military-launched-strike-on-cuba/a-80303103?maca=en-rss-en-all-1573-rdf"
+ ],
+ "image_queries": [
+  "Havana skyline",
+  "Mar-a-Lago"
+ ],
+ "footage_queries": [
+  "Havana harbor",
+  "Port of Havana",
+  "Havana military facility",
+  "US fighter jets",
+  "Mar-a-Lago press conference",
+  "Havana naval shipyard",
+  "White House briefing room",
+  "US Capitol building",
+  "Havana street",
+  "Florida coastline"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "Fighter jets dropped 32 precision bombs on military facilities in Havana.",
+   "src": "The Independent",
+   "vis": {
+    "type": "headline",
+    "kicker": "U.S. STRIKES",
+    "big": "32 Precision | Bombs Dropped",
+    "sub": "Havana military target hit",
+    "subAt": "Havana",
+    "photo": "img-0.jpg",
+    "see": "Port of Havana",
+    "credit": "File photo: Detroit Publishing Co., Public domain"
+   }
+  },
+  {
+   "id": "01-number",
+   "text": "The Independent reports this is the first direct U.S. intervention on the island in 65 years.",
+   "src": "The Independent",
+   "vis": {
+    "type": "number",
+    "title": "Years Since Last Intervention",
+    "items": [
+     {
+      "value": "65",
+      "label": "Years since Bay of Pigs",
+      "at": "65"
+     }
+    ],
+    "bg": "clip-0.mp4",
+    "credit": "FILE FOOTAGE: The White House, 2025, Public domain"
+   }
+  },
+  {
+   "id": "02-quote",
+   "text": "U.S. President Donald Trump warned that if they retaliate, they will be met with force.",
+   "src": "The Hill",
+   "vis": {
+    "type": "quote",
+    "quote": "The most foolish thing they could do is attempt to retaliate.",
+    "who": "Donald Trump, U.S. President",
+    "at": "retaliate",
+    "bg": "clip-2.mp4",
+    "credit": "FILE FOOTAGE: The White House, 2025, Public domain"
+   }
+  },
+  {
+   "id": "03-headline",
+   "text": "Cuban President Miguel Diaz-Canel stated that nobody surrenders.",
+   "src": "The Independent",
+   "vis": {
+    "type": "headline",
+    "kicker": "CUBA RESPONDS",
+    "big": "Nobody Here | Surrenders",
+    "sub": "Diplomatic ties cut",
+    "subAt": "surrenders",
+    "photo": "clip-1.mp4",
+    "see": "Miguel Diaz-Canel",
+    "credit": "FILE FOOTAGE: The White House, 2025, Public domain"
+   },
+   "say": "Cuban President Miguel Dee-ahs-ka-nel stated that nobody surrenders."
+  },
+  {
+   "id": "04-versus",
+   "text": "UK Foreign Secretary Ed Miliband said they haven't seen evidence to justify the action.",
+   "src": "The Independent",
+   "vis": {
+    "type": "versus",
+    "left": {
+     "label": "U.S.",
+     "value": "Direct threat",
+     "at": "action"
+    },
+    "right": {
+     "label": "U.K.",
+     "value": "No clear evidence",
+     "at": "action"
+    },
+    "bg": "clip-1.mp4",
+    "credit": "FILE FOOTAGE: The White House, 2025, Public domain"
+   }
+  },
+  {
+   "text": "The Independent notes that this military intervention occurred sixty five years after the nineteen sixty one Bay of Pigs invasion.",
+   "src": "The Independent",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-2.mp4",
+    "caption": "Historic Intervention",
+    "see": "Bay of Pigs",
+    "credit": "FILE FOOTAGE: The White House, 2025, Public domain"
+   },
+   "id": "05-photo"
+  },
+  {
+   "id": "06-photo",
+   "text": "Secretary of State Marco Rubio is holding meetings while the U.S. warns of further action. What do you think? Tell us in the comments. Follow for news every hour.",
+   "src": "The Hill",
+   "vis": {
+    "type": "outro",
+    "photo": "clip-0.mp4",
+    "caption": "Marco Rubio meetings",
+    "see": "Marco Rubio",
+    "at": "meetings",
+    "q": "What do you think?",
+    "cta": "Follow for news every hour",
+    "credit": "FILE FOOTAGE: The White House, 2025, Public domain"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Detroit Publishing Co., Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Havana_-_Entrance_to_the_port_(1900).jpg",
+   "title": "Havana - Entrance to the port (1900).jpg",
+   "q": "Port of Havana"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: Press Service of the President of the Republic of Azerbaijan, CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Ilham_Aliyev_met_with_President_of_Cuba_Miguel_Diaz-Canel_06.jpg",
+   "title": "Ilham Aliyev met with President of Cuba Miguel Diaz-Canel 06.jpg",
+   "q": "Miguel Diaz-Canel"
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: Tisquesusa, CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Acanthurus_tractus_-_surgeon_-_Bay_of_Pigs_-_Cuba.jpg",
+   "title": "Acanthurus tractus - surgeon - Bay of Pigs - Cuba.jpg",
+   "q": "Bay of Pigs"
+  },
+  {
+   "file": "img-3.jpg",
+   "credit": "File photo: Flickr User: Kuhnmi, CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Skyline_of_Vedado_Neighborhood_in_Havana,_Cuba.jpg",
+   "title": "Skyline of Vedado Neighborhood in Havana, Cuba.jpg",
+   "q": "Havana skyline"
+  },
+  {
+   "file": "img-4.jpg",
+   "credit": "File photo: Kevin McCarthy, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Kevin_McCarthy_visits_Mar-a-Lago_(January_3,_2020)_01.jpg",
+   "title": "Kevin McCarthy visits Mar-a-Lago (January 3, 2020) 01.jpg",
+   "q": "Mar-a-Lago"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: The White House, 2025, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Brand_new_F-15EX_Eagle_II_Fighter_Jets_will_be_MADE_IN_THE_USA!.webm",
+   "title": "Brand new F-15EX Eagle II Fighter Jets will be MADE IN THE USA!.webm",
+   "q": "US fighter jets",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: The White House, 2025, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Brand_new_F-15EX_Eagle_II_Fighter_Jets_will_be_MADE_IN_THE_USA!.webm",
+   "title": "Brand new F-15EX Eagle II Fighter Jets will be MADE IN THE USA!.webm",
+   "q": "US fighter jets",
+   "seg": 1
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "FILE FOOTAGE: The White House, 2025, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Brand_new_F-15EX_Eagle_II_Fighter_Jets_will_be_MADE_IN_THE_USA!.webm",
+   "title": "Brand new F-15EX Eagle II Fighter Jets will be MADE IN THE USA!.webm",
+   "q": "US fighter jets",
+   "seg": 2
+  }
+ ],
+ "ipa": {
+  "Dee-ahs-ka-nel": "diˌɑːskɑːˈnɛl"
+ },
+ "ms_voice": "en-US-Serena:DragonHDLatestNeural",
+ "ms_fallback": "en-US-SerenaMultilingualNeural",
+ "ms_rate": "+0%",
+ "ms_pitch": "+0Hz",
+ "ms_volume": "+0%",
+ "ms_punch": "soft"
+}
