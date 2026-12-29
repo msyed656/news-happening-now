@@ -1,0 +1,171 @@
+{
+ "id": "2138-short",
+ "flavor": "mystery",
+ "format": "short",
+ "style": "editorial",
+ "tone": "tragedy",
+ "comp": "studio",
+ "voice": "ms:en-US-SerenaMultilingualNeural",
+ "date": "Dec 29, 2026",
+ "region": "Colorado",
+ "title": "75-Year-Old Man Charged In 1970 Cold Case Killing Of Colorado Cheerleader #shorts",
+ "story": "Man, 75, charged in 1970 cold case killing of Colorado cheerleader",
+ "sources": [
+  "Yahoo: https://www.yahoo.com/news/us/articles/man-75-arrested-1970-killing-212302700.html",
+  "Daily Mail: https://www.dailymail.com/news/article-16398507/colorado-cheerleader-1970-cold-case-murder-dna-breakthrough.html"
+ ],
+ "image_queries": [
+  "Littleton Colorado",
+  "Deer Creek Canyon"
+ ],
+ "footage_queries": [
+  "Colorado courthouse",
+  "Arapahoe County",
+  "Littleton Colorado",
+  "Deer Creek Canyon",
+  "Goddard Middle School",
+  "Colorado police department",
+  "Denver skyline",
+  "Colorado mountains",
+  "police investigation",
+  "courtroom"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "A 15-year-old cheerleader vanished in 1970, and police say a DNA breakthrough led to an arrest over 56 years later.",
+   "src": "Daily Mail",
+   "vis": {
+    "type": "headline",
+    "kicker": "COLD CASE",
+    "big": "1970 Cheerleader | Murder Arrest",
+    "sub": "DNA breakthrough leads to suspect",
+    "subAt": "DNA",
+    "photo": "img-2.jpg",
+    "see": "Littleton Colorado",
+    "credit": "File photo: Another Believer, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "01-photo",
+   "text": "Reports say Marilee Burt walked home from school in Littleton, Colorado, before she was assaulted and strangled.",
+   "src": "Yahoo",
+   "vis": {
+    "type": "photo",
+    "photo": "img-0.jpg",
+    "caption": "Cheerleader disappeared in 1970",
+    "at": "Colorado",
+    "see": "Deer Creek Canyon",
+    "credit": "File photo: Grand Canyon National Park, CC BY 2.0"
+   }
+  },
+  {
+   "id": "02-headline",
+   "text": "Investigators say her body was discovered the following day in Deer Creek Canyon southwest of Denver.",
+   "src": "Yahoo",
+   "vis": {
+    "type": "headline",
+    "kicker": "DISCOVERY",
+    "big": "Body Found In | Deer Creek Canyon",
+    "sub": "Southwest of Denver",
+    "subAt": "Canyon",
+    "photo": "img-1.jpg",
+    "see": "Deer Creek Canyon",
+    "credit": "File photo: Grand Canyon National Park, CC BY 2.0"
+   }
+  },
+  {
+   "id": "03-headline",
+   "text": "Detectives arrested 75-year-old William Paul Lewis at his assisted-living facility just before Christmas.",
+   "src": "Daily Mail",
+   "vis": {
+    "type": "headline",
+    "kicker": "ARREST",
+    "big": "75-Year-Old Man | Arrested In Cold Case",
+    "sub": "Held in custody",
+    "subAt": "arrested",
+    "photo": "clip-0.mp4",
+    "see": "Denver skyline",
+    "credit": "FILE FOOTAGE: 4th Infantry Division Public Affairs Office, 2015, Public domain (US government, DVIDS)"
+   }
+  },
+  {
+   "id": "04-versus",
+   "text": "Officials confirm Lewis faces multiple charges, though his defense team notes he has been diagnosed with dementia.",
+   "src": "Daily Mail",
+   "vis": {
+    "type": "versus",
+    "left": {
+     "label": "Charges",
+     "value": "First-degree murder",
+     "at": "charges"
+    },
+    "right": {
+     "label": "Defense",
+     "value": "Dementia diagnosis",
+     "at": "dementia"
+    },
+    "bg": "clip-0.mp4",
+    "credit": "FILE FOOTAGE: 4th Infantry Division Public Affairs Office, 2015, Public domain (US government, DVIDS)"
+   }
+  },
+  {
+   "id": "05-outro",
+   "text": "How did DNA testing finally solve a 56-year-old case? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How did DNA solve this 56-year-old case?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Grand Canyon National Park, CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Grand_Canyon_National_Park_Deer_Creek_0092_(6081564018).jpg",
+   "title": "Grand Canyon National Park Deer Creek 0092 (6081564018).jpg",
+   "q": "Deer Creek Canyon"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: Grand Canyon National Park, CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Grand_Canyon_National_Park_Deer_Creek_0112_(6081562200).jpg",
+   "title": "Grand Canyon National Park Deer Creek 0112 (6081562200).jpg",
+   "q": "Deer Creek Canyon"
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: Another Believer, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Littleton,_Colorado_(2025)_-_05.jpg",
+   "title": "Littleton, Colorado (2025) - 05.jpg",
+   "q": "Littleton Colorado"
+  },
+  {
+   "file": "img-3.jpg",
+   "credit": "File photo: Grand Canyon National Park, CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Grand_Canyon_National_Park_Deer_Creek_0109_(6081024269).jpg",
+   "title": "Grand Canyon National Park Deer Creek 0109 (6081024269).jpg",
+   "q": "Deer Creek Canyon"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: 4th Infantry Division Public Affairs Office, 2015, Public domain (US government, DVIDS)",
+   "old": true,
+   "rel": true,
+   "page": "https://www.dvidshub.net/video/440659/marien-house-march-closing-comments",
+   "title": "Marien House March Closing Comments",
+   "q": "Colorado police department",
+   "seg": 0
+  }
+ ],
+ "ms_voice": "en-US-Serena:DragonHDLatestNeural",
+ "ms_fallback": "en-US-SerenaMultilingualNeural",
+ "ms_rate": "+0%",
+ "ms_pitch": "+0Hz",
+ "ms_volume": "+0%",
+ "ms_punch": "soft"
+}
