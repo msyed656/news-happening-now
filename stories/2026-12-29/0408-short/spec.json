@@ -1,0 +1,251 @@
+{
+ "id": "0408-short",
+ "flavor": "care",
+ "format": "short",
+ "style": "editorial",
+ "tone": "tragedy",
+ "comp": "studio",
+ "voice": "ms:en-US-BrianNeural",
+ "date": "Dec 29, 2026",
+ "region": "Gaza Strip",
+ "title": "Gaza Death Toll Reaches 75000 in Israel Hamas War #shorts",
+ "story": "Gaza Death Toll Hits a Grim New Milestone",
+ "sources": [
+  "France 24: https://www.france24.com/en/middle-east/20261229-death-toll-in-gaza-strip-reaches-75-000-health-ministry-says",
+  "PBS News: https://www.pbs.org/newshour/world/palestinian-death-toll-from-israel-hamas-war-has-reached-75000-gazas-health-ministry-says"
+ ],
+ "image_queries": [
+  "Gaza Strip",
+  "Khan Yunis"
+ ],
+ "footage_queries": [
+  "Gaza Strip rubble",
+  "Khan Yunis street",
+  "Gaza City buildings",
+  "Al Nasser Hospital Gaza",
+  "Gaza medical workers",
+  "Gaza tent camp",
+  "Gaza humanitarian crisis",
+  "Gaza civil defence",
+  "Gaza Strip landscape",
+  "Gaza destruction"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "The Palestinian death toll in the war has now reached 75,000, according to Gaza health officials.",
+   "src": "France 24",
+   "vis": {
+    "type": "headline",
+    "kicker": "GRIM MILESTONE",
+    "big": "GAZA TOLL HITS | 75,000 DEAD",
+    "sub": "Recorded since October 7",
+    "subAt": "recorded",
+    "photo": "img-0.jpg",
+    "see": "Gaza Strip",
+    "credit": "File photo: Jaber Jehad Badwan, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "01-photo",
+   "text": "Health worker Anwar Abu Riyala was among the reported casualties in northern Gaza City.",
+   "src": "PBS News",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-2.mp4",
+    "caption": "Northern Gaza City",
+    "at": "Gaza",
+    "see": "Gaza City",
+    "credit": "FILE FOOTAGE: Tasnim News Agency, 2023, CC BY 4.0"
+   }
+  },
+  {
+   "id": "02-quote",
+   "text": "The Israeli military says troops in northern Gaza fired after identifying a suspect crossing the Yellow Line.",
+   "src": "France 24",
+   "vis": {
+    "type": "quote",
+    "quote": "troops operating in the northern Gaza Strip identified a suspect who crossed the Yellow Line",
+    "who": "Israeli military",
+    "at": "military",
+    "photo": "clip-3.mp4",
+    "see": "Israel Defense Forces",
+    "credit": "FILE FOOTAGE: Tasnim News Agency, 2023, CC BY 4.0",
+    "bg": "clip-3.mp4"
+   }
+  },
+  {
+   "id": "03-photo",
+   "text": "Al Nasser Hospital confirmed receiving the body of Iman Mohammed Ahmed al-Ghandour, killed south of Khan Yunis.",
+   "src": "France 24",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-1.mp4",
+    "caption": "Khan Yunis",
+    "at": "Yunis",
+    "see": "Khan Yunis",
+    "credit": "FILE FOOTAGE: Tasnim News Agency, 2023, CC BY 4.0"
+   },
+   "say": "Al Nasser Hospital confirmed receiving the body of Iman Mohammed Ahm-med al-gan-door, killed south of Khan Yunis."
+  },
+  {
+   "id": "04-quote",
+   "text": "The Israeli military stated it was not aware of the incident involving al-Ghandour, while rescue teams lack equipment.",
+   "src": "France 24",
+   "vis": {
+    "type": "quote",
+    "quote": "neither the tools nor the heavy machinery",
+    "who": "Civil defence agency",
+    "photo": "clip-0.mp4",
+    "see": "Gaza civil defence",
+    "credit": "FILE FOOTAGE: U.S. Embassy Tel Aviv, 2018, Public domain (US government, DVIDS)",
+    "bg": "clip-0.mp4"
+   },
+   "say": "The Israeli military stated it was not aware of the incident involving al-gan-door, while rescue teams lack equipment."
+  },
+  {
+   "id": "05-quote",
+   "text": "Foreign Minister Yair Lapid stated that children shouldn't have to die in war.",
+   "src": "PBS News",
+   "vis": {
+    "type": "quote",
+    "quote": "children shouldn't have to die in war",
+    "who": "Yair Lapid",
+    "at": "war",
+    "photo": "clip-4.mp4",
+    "see": "Yair Lapid",
+    "credit": "FILE FOOTAGE: U.S. Embassy Tel Aviv, 2022, Public domain (US government, DVIDS)",
+    "bg": "clip-4.mp4"
+   }
+  },
+  {
+   "id": "06-outro",
+   "text": "How can humanitarian aid reach families safely? Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How can aid reach families safely?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Jaber Jehad Badwan, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Israeli_airstrike_on_Gaza_Strip_during_Gaza_War_23-25.png",
+   "title": "Israeli airstrike on Gaza Strip during Gaza War 23-25.png",
+   "q": "Gaza Strip"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: OneArmedMan, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Gaza_City.JPG",
+   "title": "Gaza City.JPG",
+   "q": "Gaza City"
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: Israel Defense Forces, CC BY-SA 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Flickr_-_Israel_Defense_Forces_-_Standing_Guard_in_Nablus.jpg",
+   "title": "Flickr - Israel Defense Forces - Standing Guard in Nablus.jpg",
+   "q": "Israel Defense Forces"
+  },
+  {
+   "file": "img-3.jpg",
+   "credit": "File photo: Jaber Jehad Badwan, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Forced_Displacement_of_Gaza_Strip_Residents_During_the_Gaza-Israel_War_23-25.jpg",
+   "title": "Forced Displacement of Gaza Strip Residents During the Gaza-Israel War 23-25.jpg",
+   "q": "Gaza Strip"
+  },
+  {
+   "file": "img-4.jpg",
+   "credit": "File photo: User:Dans, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Khan_Yunis_panorama.jpg",
+   "title": "Khan Yunis panorama.jpg",
+   "q": "Khan Yunis"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: U.S. Embassy Tel Aviv, 2018, Public domain (US government, DVIDS)",
+   "old": true,
+   "rel": true,
+   "page": "https://www.dvidshub.net/video/616557/us-ambassador-meets-american-firefighters-gaza-periphery",
+   "title": "U.S. Ambassador Meets American Firefighters in Gaza Periphery",
+   "q": "Gaza Strip",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: Tasnim News Agency, 2023, CC BY 4.0",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Tasnim_News_Agency_-_Footage_of_the_ambulance_targeted_by_Israel_military_in_Khan_Yunis.webm",
+   "title": "Tasnim News Agency - Footage of the ambulance targeted by Israel military in Khan Yunis.webm",
+   "q": "Khan Yunis",
+   "seg": 0
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "FILE FOOTAGE: Tasnim News Agency, 2023, CC BY 4.0",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Tasnim_News_Agency_-_Footage_of_the_ambulance_targeted_by_Israel_military_in_Khan_Yunis.webm",
+   "title": "Tasnim News Agency - Footage of the ambulance targeted by Israel military in Khan Yunis.webm",
+   "q": "Khan Yunis",
+   "seg": 1
+  },
+  {
+   "file": "clip-3.mp4",
+   "credit": "FILE FOOTAGE: Tasnim News Agency, 2023, CC BY 4.0",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Tasnim_News_Agency_-_Footage_of_the_ambulance_targeted_by_Israel_military_in_Khan_Yunis.webm",
+   "title": "Tasnim News Agency - Footage of the ambulance targeted by Israel military in Khan Yunis.webm",
+   "q": "Khan Yunis",
+   "seg": 2
+  },
+  {
+   "file": "clip-4.mp4",
+   "credit": "FILE FOOTAGE: U.S. Embassy Tel Aviv, 2022, Public domain (US government, DVIDS)",
+   "old": true,
+   "rel": true,
+   "page": "https://www.dvidshub.net/video/836189/us-secretary-state-antony-blinken-meets-with-israeli-foreign-minister-yair-lapid-foreign-ministry-jerusalem-march",
+   "title": "U.S Secretary of State Antony Blinken meets with Israeli Foreign Minister Yair Lapid at the Foreign Ministry in Jerusalem, March 27, 2022.",
+   "q": "Yair Lapid",
+   "seg": 0
+  },
+  {
+   "file": "clip-5.mp4",
+   "credit": "FILE FOOTAGE: United States Air Forces Central, 2024, Public domain (US government, DVIDS)",
+   "old": true,
+   "rel": true,
+   "page": "https://www.dvidshub.net/video/915051/afcent-continues-airdrop-humanitarian-aid-gaza",
+   "title": "AFCENT Continues to Airdrop Humanitarian Aid to Gaza",
+   "q": "Gaza humanitarian crisis",
+   "seg": 0
+  },
+  {
+   "file": "clip-6.mp4",
+   "credit": "FILE FOOTAGE: U.S. Embassy Tel Aviv, 2016, Public domain (US government, DVIDS)",
+   "old": true,
+   "rel": true,
+   "page": "https://www.dvidshub.net/video/481059/undersecretary-state-political-affairs-thomas-shannon-visited-southern-israel",
+   "title": "Undersecretary of State for Political Affairs Thomas Shannon visited southern Israel",
+   "q": "Gaza Strip",
+   "seg": 0
+  }
+ ],
+ "ipa": {
+  "Ahm-med": "ˈɑːhmɛd",
+  "al-gan-door": "ælɡænˈduːɹ"
+ },
+ "ms_voice": "en-US-Brian:DragonHDLatestNeural",
+ "ms_fallback": "en-US-BrianNeural",
+ "ms_rate": "+0%",
+ "ms_pitch": "+0Hz",
+ "ms_volume": "+0%",
+ "ms_punch": "soft"
+}
