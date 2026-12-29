@@ -1,0 +1,229 @@
+{
+ "id": "2109-short",
+ "flavor": "news",
+ "format": "short",
+ "style": "journalism",
+ "tone": "conflict",
+ "comp": "studio",
+ "voice": "ms:en-US-SerenaMultilingualNeural",
+ "date": "Dec 29, 2026",
+ "region": "Jerusalem",
+ "title": "Netanyahu Refuses To Leave State Residence As Eisenkot Stays In Hotel #shorts",
+ "story": "Netanyahu refusing to leave Israeli prime minister's residence, citing security at private home",
+ "sources": [
+  "CBS News: https://www.cbsnews.com/news/netanyahu-israel-prime-minister-residence-eisenkot/",
+  "Fakti.bg: https://fakti.bg/en/world/1115541-netanyahu-refuses-to-leave-the-prime-ministers-residence",
+  "Yahoo News Canada: https://ca.news.yahoo.com/benjamin-netanyahu-refuses-leave-prime-173836641.html",
+  "MENAFN: https://menafn.com/1112175472/Netanyahu-Refuses-To-Leave-Residence-As-Eisenkot-Waits",
+  "The Independent: https://www.independent.co.uk/news/world/middle-east/netanyahu-state-residence-israel-eisenkot-b3109489.html"
+ ],
+ "image_queries": [
+  "Benjamin Netanyahu",
+  "Jerusalem residence"
+ ],
+ "footage_queries": [
+  "Jerusalem prime minister residence",
+  "Benjamin Netanyahu Jerusalem",
+  "Gadi Eisenkot Israel",
+  "Knesset building Jerusalem",
+  "Jerusalem street Azza Street",
+  "Israel government building",
+  "Jerusalem city view",
+  "Israeli flag Jerusalem",
+  "Netanyahu office Jerusalem",
+  "Jerusalem hotel"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "Benjamin Netanyahu is refusing to leave the official state residence in Jerusalem.",
+   "src": "CBS News",
+   "vis": {
+    "type": "headline",
+    "kicker": "JERUSALEM DISPUTE",
+    "big": "Netanyahu Refuses | To Leave Residence",
+    "sub": "Former prime minister stays put",
+    "subAt": "residence",
+    "photo": "img-0.jpg",
+    "see": "Benjamin Netanyahu",
+    "credit": "File photo: US Department of State, Public domain"
+   }
+  },
+  {
+   "id": "01-photo",
+   "text": "He insists he will stay until security upgrades and protective construction work are completed at his private home.",
+   "src": "The Independent",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-1.mp4",
+    "see": "Jerusalem street",
+    "caption": "Private home on Gaza Street",
+    "credit": "FILE FOOTAGE: Voice of America, 2018, Public domain"
+   }
+  },
+  {
+   "id": "02-quote",
+   "text": "CBS News reports Netanyahu's office stated regarding the delay: \"This fortification is being delayed due to processes within the Prime Minister's Office that are not dependent on the Netanyahu family.\"",
+   "src": "CBS News",
+   "vis": {
+    "type": "quote",
+    "quote": "This fortification is being delayed due to processes within the Prime Minister's Office that are not dependent on the Netanyahu family.",
+    "who": "Netanyahu office",
+    "at": "office",
+    "bg": "clip-3.mp4",
+    "credit": "FILE FOOTAGE: U.S. Embassy Tel Aviv, 2019, Public domain (US government, DVIDS)"
+   }
+  },
+  {
+   "id": "03-headline",
+   "text": "The standoff has forced new Prime Minister Gadi Eisenkot to stay temporarily in a hotel in Jerusalem.",
+   "src": "Yahoo News Canada",
+   "vis": {
+    "type": "headline",
+    "kicker": "NEW LEADER",
+    "big": "Eisenkot Stays | In Jerusalem Hotel",
+    "sub": "Official residence occupied",
+    "subAt": "hotel",
+    "photo": "clip-2.mp4",
+    "see": "Gadi Eisenkot",
+    "credit": "FILE FOOTAGE: Voice of America, 2018, Public domain"
+   }
+  },
+  {
+   "id": "04-number",
+   "text": "Fakti.bg reports Netanyahu had previously agreed to vacate the property by January 10, 2027.",
+   "src": "Fakti.bg",
+   "vis": {
+    "type": "number",
+    "title": "Agreed Deadline",
+    "items": [
+     {
+      "value": "January 10",
+      "label": "Vacate date",
+      "at": "January"
+     }
+    ],
+    "bg": "clip-4.mp4",
+    "credit": "FILE FOOTAGE: U.S. Embassy Tel Aviv, 2019, Public domain (US government, DVIDS)"
+   }
+  },
+  {
+   "id": "05-photo",
+   "text": "MENAFN reports the Prime Minister's Office is seeking to make the official property available during the first quarter of 2027.",
+   "src": "MENAFN",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-0.mp4",
+    "see": "Knesset building Jerusalem",
+    "caption": "Property availability expected soon",
+    "at": "available",
+    "credit": "FILE FOOTAGE: Voice of America, 2018, Public domain"
+   }
+  },
+  {
+   "id": "06-outro",
+   "text": "How should new governments handle transition delays like this? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How should transition delays be handled?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: US Department of State, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Benjamin_Netanyahu_2018.jpg",
+   "title": "Benjamin Netanyahu 2018.jpg",
+   "q": "Benjamin Netanyahu"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: Dor Shabashewitz, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Jerusalem_Old_City_Street.jpg",
+   "title": "Jerusalem Old City Street.jpg",
+   "q": "Jerusalem street"
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: DW News, The Economist, CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Gadi_Eisenkot_IMG_8010.png",
+   "title": "Gadi Eisenkot IMG 8010.png",
+   "q": "Gadi Eisenkot"
+  },
+  {
+   "file": "img-3.jpg",
+   "credit": "File photo: Hudson Institute, CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Benjamin_Netanyahu_30498881961.jpg",
+   "title": "Benjamin Netanyahu 30498881961.jpg",
+   "q": "Benjamin Netanyahu"
+  },
+  {
+   "file": "img-4.jpg",
+   "credit": "File photo: Danny Gershoni, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Consulates_Residence_-_Jerusalem_1.jpg",
+   "title": "Consulates Residence - Jerusalem 1.jpg",
+   "q": "Jerusalem residence"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: Voice of America, 2018, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Plugged_in_With_Greta_Van_Susteren-_Benjamin_Netanyahu.webm",
+   "title": "Plugged in With Greta Van Susteren- Benjamin Netanyahu.webm",
+   "q": "Benjamin Netanyahu",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: Voice of America, 2018, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Plugged_in_With_Greta_Van_Susteren-_Benjamin_Netanyahu.webm",
+   "title": "Plugged in With Greta Van Susteren- Benjamin Netanyahu.webm",
+   "q": "Benjamin Netanyahu",
+   "seg": 1
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "FILE FOOTAGE: Voice of America, 2018, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Plugged_in_With_Greta_Van_Susteren-_Benjamin_Netanyahu.webm",
+   "title": "Plugged in With Greta Van Susteren- Benjamin Netanyahu.webm",
+   "q": "Benjamin Netanyahu",
+   "seg": 2
+  },
+  {
+   "file": "clip-3.mp4",
+   "credit": "FILE FOOTAGE: U.S. Embassy Tel Aviv, 2019, Public domain (US government, DVIDS)",
+   "old": true,
+   "rel": true,
+   "page": "https://www.dvidshub.net/video/710345/srin-greenblatt-israeli-pm-netanyahu-meet-jerusalem-september-20-2019",
+   "title": "SRIN Greenblatt, Israeli PM Netanyahu Meet in Jerusalem, September 20 2019",
+   "q": "Jerusalem prime minister residence",
+   "seg": 0
+  },
+  {
+   "file": "clip-4.mp4",
+   "credit": "FILE FOOTAGE: U.S. Embassy Tel Aviv, 2019, Public domain (US government, DVIDS)",
+   "old": true,
+   "rel": true,
+   "page": "https://www.dvidshub.net/video/684063/srin-grinblatt-senior-advisor-kushner-meet-with-israeli-pm-may-30-2019",
+   "title": "SRIN Grinblatt, Senior Advisor Kushner Meet with Israeli PM May 30 2019",
+   "q": "Jerusalem residence",
+   "seg": 0
+  }
+ ],
+ "ms_voice": "en-US-Serena:DragonHDLatestNeural",
+ "ms_fallback": "en-US-SerenaMultilingualNeural",
+ "ms_rate": "+0%",
+ "ms_pitch": "+0Hz",
+ "ms_volume": "+0%",
+ "ms_punch": "soft"
+}
