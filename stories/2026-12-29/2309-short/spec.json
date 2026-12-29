@@ -1,0 +1,138 @@
+{
+ "id": "2309-short",
+ "flavor": "mystery",
+ "format": "short",
+ "style": "journalism",
+ "tone": "conflict",
+ "comp": "studio",
+ "voice": "ms:en-US-SerenaMultilingualNeural",
+ "date": "Dec 29, 2026",
+ "region": "Havana, Cuba",
+ "title": "US Drops 32 Bombs On Cuba In Surprise Havana Shipyard Strike #shorts",
+ "story": "In the U.S. Strike on Cuba, Unsettling Signals for Taiwan",
+ "sources": [
+  "CNBC: https://www.cnbc.com/2026/12/29/trump-cuba-china-taiwan.html",
+  "The Guardian: https://www.theguardian.com/world/2026/dec/29/polymarket-bets-us-attack-cuba",
+  "The Independent: https://www.independent.co.uk/news/world/americas/us-politics/trump-cuba-strike-truth-florida-americans-b3109613.html",
+  "Fox News: https://www.foxnews.com/world/cuba-weighs-military-strike-against-us-iran-backing-trump-havana",
+  "Council on Foreign Relations: https://www.cfr.org/articles/the-lesson-xi-and-china-will-learn-from-the-u-s-strike-on-cuba"
+ ],
+ "image_queries": [
+  "Port of Havana",
+  "Havana harbor skyline"
+ ],
+ "footage_queries": [
+  "Havana harbor",
+  "Port of Havana",
+  "F-35 fighter jet",
+  "U.S. Capitol building",
+  "Tehran street view",
+  "Taipei skyline",
+  "Havana shipyard",
+  "Havana coastline",
+  "White House exterior",
+  "United Nations headquarters"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "The Guardian reported that 61 newly created Polymarket accounts placed suspicious bets totaling about $17,000 on the strike hours before it happened.",
+   "src": "The Guardian",
+   "vis": {
+    "type": "headline",
+    "kicker": "SUSPICIOUS BETS",
+    "big": "61 Accounts Placed Bets | Before Cuba Strike",
+    "sub": "BetInt report",
+    "subAt": "BetInt",
+    "photo": "img-1.jpg",
+    "see": "Polymarket logo",
+    "credit": "File photo: Detroit Publishing Co., Public domain"
+   }
+  },
+  {
+   "id": "01-number",
+   "text": "Early Monday morning, U.S. forces dropped 32 precision-guided bombs from F-35 jets onto a Havana shipyard.",
+   "src": "CNBC, The Independent",
+   "vis": {
+    "type": "number",
+    "title": "Bombs Dropped",
+    "items": [
+     {
+      "value": "32",
+      "label": "precision-guided bombs",
+      "at": "32"
+     },
+     {
+      "value": "4",
+      "label": "F-35 fighter jets",
+      "at": "jets"
+     }
+    ]
+   }
+  },
+  {
+   "id": "02-quote",
+   "text": "President Trump said they had a strong indication that something would have happened at some point.",
+   "src": "CNBC, Fox News",
+   "vis": {
+    "type": "quote",
+    "quote": "We had a very strong indication that, based upon fact, that something would have happened at some point.",
+    "who": "Donald Trump, U.S. President",
+    "at": "Trump"
+   }
+  },
+  {
+   "id": "03-photo",
+   "text": "Cuba severed diplomatic relations, ordered U.S. staff to leave, and warned it is weighing a direct military strike.",
+   "src": "Fox News, The Guardian",
+   "vis": {
+    "type": "photo",
+    "photo": "img-0.jpg",
+    "caption": "Cuban Foreign Ministry",
+    "see": "Havana street view",
+    "at": "severed",
+    "credit": "File photo: This photo was taken by Anton Zelenov. Please credit this wi, CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "04-quote",
+   "text": "Cuban Ambassador Jorge Fernando Lefebre Nicolás warned they will launch a military strike against the U.S. if necessary. What do you think? Tell us in the comments. Follow for news every hour.",
+   "src": "Fox News",
+   "vis": {
+    "type": "outro",
+    "quote": "We will launch a military strike against the U.S. if necessary.",
+    "who": "Jorge Fernando Lefebre Nicolás, Cuban Ambassador to Iran",
+    "at": "Nicolás",
+    "q": "What do you think?",
+    "cta": "Follow for news every hour"
+   },
+   "say": "Cuban Ambassador Jorge Fernando Luh-feb-ruh Nicolás warned they will launch a military strike against the U.S. if necessary. What do you think? Tell us in the comments. Follow for news every hour."
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: This photo was taken by Anton Zelenov. Please credit this wi, CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Havana_street_view.jpg",
+   "title": "Havana street view.jpg",
+   "q": "Havana street view"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: Detroit Publishing Co., Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Havana_-_Entrance_to_the_port_(1900).jpg",
+   "title": "Havana - Entrance to the port (1900).jpg",
+   "q": "Port of Havana"
+  }
+ ],
+ "clips": [],
+ "ipa": {
+  "Luh-feb-ruh": "ləˈfɛbɹə"
+ },
+ "ms_voice": "en-US-Serena:DragonHDLatestNeural",
+ "ms_fallback": "en-US-SerenaMultilingualNeural",
+ "ms_rate": "+0%",
+ "ms_pitch": "+0Hz",
+ "ms_volume": "+0%",
+ "ms_punch": "soft"
+}
