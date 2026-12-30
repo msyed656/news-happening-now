@@ -1,23 +1,6 @@
 {
  "checks": [
   {
-   "at": "2026-12-24T16:13:21.772Z",
-   "ok": false,
-   "problems": [
-    {
-     "what": "Hourly Short is late",
-     "detail": "last one uploaded 2.9 h ago: https://youtube.com/shorts/5118lmiA_Po"
-    },
-    {
-     "what": "Run 51610498037 failed",
-     "detail": "No story passed the fact check this hour (fewer than 2 independent outlets). Nothing was published, on purpose.",
-     "fix": "retry",
-     "log": "make\tMake the video\t2026-12-24T16:04:23.3239547Z if (!story) throw new Error('no candidate had 2+ independent sources; nothing made');\nmake\tMake the video\t2026-12-24T16:04:23.3240896Z Error: no candidate had 2+ independent sources; nothing made\nmake\tMake the video\t2026-12-24T16:04:23.3363433Z ##[error]Process completed with exit code 1."
-    }
-   ],
-   "actions": []
-  },
-  {
    "at": "2026-12-24T16:22:24.166Z",
    "ok": false,
    "problems": [
@@ -9622,6 +9605,29 @@
      "detail": "The script did not pass the format gate.",
      "fix": "retry",
      "log": "make\tMake the video\t2026-12-30T05:25:25.9351386Z if (!out) throw new Error('script failed the format gate');\nmake\tMake the video\t2026-12-30T05:25:25.9352606Z Error: script failed the format gate\nmake\tMake the video\t2026-12-30T05:25:25.9447352Z ##[error]Process completed with exit code 1."
+    }
+   ],
+   "actions": []
+  },
+  {
+   "at": "2026-12-30T06:33:37.849Z",
+   "ok": false,
+   "problems": [
+    {
+     "what": "4-hourly long-form is late",
+     "detail": "last one uploaded 14.2 h ago: https://youtube.com/shorts/E5qkFwyEb70"
+    },
+    {
+     "what": "Run 52680296661 failed",
+     "detail": "No story passed the fact check this hour (fewer than 2 independent outlets). Nothing was published, on purpose.",
+     "fix": "retry",
+     "log": "make\tUNKNOWN STEP\t2026-12-30T05:10:30.1616642Z if (!story) throw new Error('no candidate had 2+ independent sources; nothing made');\nmake\tUNKNOWN STEP\t2026-12-30T05:10:30.1617464Z Error: no candidate had 2+ independent sources; nothing made\nmake\tUNKNOWN STEP\t2026-12-30T05:10:30.1716930Z ##[error]Process completed with exit code 1.\nmake\tUNKNOWN STEP\t2026-12-30T05:10:30.8928656Z ^[[36;1mgit commit -qm \"story: $(cat .last-story 2>/dev/null || echo failed run)\"^[[0m\nmake\tUNKNOWN STEP\t2026-12-30T05:10:30.8929438Z ^[[36;1m# several runs can finish together: retry, and on a clash keep this run's records (never fails the run)^[[0m"
+    },
+    {
+     "what": "Run 52675654385 failed",
+     "detail": "The script did not pass the format gate.",
+     "fix": "retry",
+     "log": "4) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.\nmake\tUNKNOWN STEP\t2026-12-30T05:25:25.9351390Z if (!out) throw new Error('script failed the format gate');\nmake\tUNKNOWN STEP\t2026-12-30T05:25:25.9352609Z Error: script failed the format gate\nmake\tUNKNOWN STEP\t2026-12-30T05:25:25.9447377Z ##[error]Process completed with exit code 1.\nmake\tUNKNOWN STEP\t2026-12-30T05:25:26.6492757Z ^[[36;1mgit commit -qm \"story: $(cat .last-story 2>/dev/null || echo failed run)\"^[[0m\nmake\tUNKNOWN STEP\t2026-12-30T05:25:26.6493259Z ^[[36;1m# several runs can finish together: retry, and on a clash keep this run's records (never fails the run)^[[0m"
     }
    ],
    "actions": []
