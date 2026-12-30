@@ -1,0 +1,228 @@
+{
+ "id": "0838-short",
+ "flavor": "care",
+ "format": "short",
+ "style": "journalism",
+ "tone": "conflict",
+ "comp": "studio",
+ "voice": "ms:en-US-BrianNeural",
+ "date": "Dec 30, 2026",
+ "region": "Iraq",
+ "title": "Kataib Hezbollah Reaffirms Iraq Arms Pact #shorts",
+ "story": "Iran-backed Kataib Hezbollah reaffirms Iraq arms pact in sign of easing tensions",
+ "sources": [
+  "APA.AZ: https://en.apa.az/asia/iraqs-kataib-hezbollah-reaffirms-commitment-to-arms-control-agreement-545311",
+  "Yemen Online: https://yemenonline.info/middle-east/15089",
+  "DW: https://www.dw.com/en/can-iraq-s-crackdown-on-kataib-hezbollah-help-lebanon/a-80316366?maca=en-rss-en-all-1573-rdf"
+ ],
+ "image_queries": [
+  "Baghdad skyline",
+  "Iraqi flag"
+ ],
+ "footage_queries": [
+  "Baghdad streets",
+  "Iraqi government building",
+  "Popular Mobilization Forces Iraq",
+  "Jurf al-Sakhar Iraq",
+  "US Embassy Baghdad",
+  "Iraq military forces",
+  "Baghdad security checkpoint",
+  "Iraqi Prime Minister office",
+  "Baghdad cityscape",
+  "Iraq armed groups"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "Kataib Hezbollah just reaffirmed its commitment to an arms agreement with Iraq.",
+   "src": "APA.AZ, Yemen Online",
+   "vis": {
+    "type": "headline",
+    "kicker": "ARMS PACT",
+    "big": "Kataib Hezbollah | Backs Pact",
+    "sub": "commits to weapons agreement",
+    "subAt": "commits",
+    "photo": "img-1.jpg",
+    "see": "Iraqi flag",
+    "credit": "File photo: DEBO8796, CC0"
+   },
+   "say": "Kataib Hez-buh-lah just reaffirmed its commitment to an arms agreement with Iraq."
+  },
+  {
+   "id": "01-quote",
+   "text": "The group stated their meeting with Prime Minister Ali al-Zaidi produced positive outcomes.",
+   "src": "APA.AZ",
+   "vis": {
+    "type": "quote",
+    "quote": "positive outcomes",
+    "who": "Kataib Hezbollah",
+    "at": "positive",
+    "bg": "clip-3.mp4",
+    "credit": "FILE FOOTAGE: Frédéric Gadmer, 1924, CC BY 4.0"
+   }
+  },
+  {
+   "id": "02-photo",
+   "text": "Tensions had escalated after the group issued threats following a government crackdown.",
+   "src": "APA.AZ, DW",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-2.mp4",
+    "caption": "crackdown sparked high alert",
+    "see": "Baghdad security checkpoint",
+    "credit": "FILE FOOTAGE: Frédéric Gadmer, 1924, CC BY 4.0"
+   }
+  },
+  {
+   "id": "03-number",
+   "text": "According to Iraqi security officials monitoring armed factions, Iran-backed groups in Iraq command about 50,000 fighters.",
+   "src": "APA.AZ",
+   "vis": {
+    "type": "number",
+    "title": "fighters",
+    "items": [
+     {
+      "value": "50,000",
+      "label": "fighters",
+      "at": "50,000"
+     }
+    ],
+    "bg": "clip-4.mp4",
+    "credit": "FILE FOOTAGE: 2nd Brigade Combat Team, 82nd Airborne Division, 2011, Public domain (US government, DVIDS)"
+   }
+  },
+  {
+   "id": "04-photo",
+   "text": "The group emphasized that disagreements should be resolved through state institutions.",
+   "src": "APA.AZ, Yemen Online",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-0.mp4",
+    "caption": "resolving through state institutions",
+    "see": "Iraqi government building",
+    "credit": "FILE FOOTAGE: Combined Joint Task Force - Operation Inherent Resolve, 2020, Public domain (US government, DVIDS)"
+   }
+  },
+  {
+   "text": "According to APA.AZ, Jurf al-Sakhar is located approximately 60 kilometers southwest of Baghdad.",
+   "src": "APA.AZ",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-1.mp4",
+    "caption": "Jurf al-Sakhar Location",
+    "see": "map of Baghdad",
+    "credit": "FILE FOOTAGE: Frédéric Gadmer, 1924, CC BY 4.0"
+   },
+   "id": "05-photo",
+   "say": "According to APA.AZ, Jurf al-Sakhar is located approximately 60 kilometers southwest of Bagdad."
+  },
+  {
+   "id": "06-outro",
+   "text": "How can Iraq permanently resolve tensions with armed groups? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How can Iraq permanently resolve tensions with armed groups?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Sgt. Jacob H. Smith, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Iraqi_soldiers_provide_security_at_a_checkpoint_around_an_office_building_in_downtown_Baghdad,_Iraq.JPG",
+   "title": "Iraqi soldiers provide security at a checkpoint around an office building in downtown Baghdad, Iraq.JPG",
+   "q": "Baghdad security checkpoint"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: DEBO8796, CC0",
+   "page": "https://commons.wikimedia.org/wiki/File:Iraqi_flag_stars_and_calligraphy.png",
+   "title": "Iraqi flag stars and calligraphy.png",
+   "q": "Iraqi flag"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: Combined Joint Task Force - Operation Inherent Resolve, 2020, Public domain (US government, DVIDS)",
+   "old": true,
+   "rel": true,
+   "page": "https://www.dvidshub.net/video/757495/iraqi-security-forces-demolish-daesh-safe-havens-during-heroes-iraqi-phase-iii-with-coalition-air-support",
+   "title": "Iraqi Security Forces demolish Daesh safe havens  During “Heroes of Iraqi” Phase III, with Coalition air support",
+   "q": "Iraqi government building",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: Frédéric Gadmer, 1924, CC BY 4.0",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Aspects_of_the_city_of_Baghdad.webm",
+   "title": "Aspects of the city of Baghdad.webm",
+   "q": "map of Baghdad",
+   "seg": 0
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "FILE FOOTAGE: Frédéric Gadmer, 1924, CC BY 4.0",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Aspects_of_the_city_of_Baghdad.webm",
+   "title": "Aspects of the city of Baghdad.webm",
+   "q": "map of Baghdad",
+   "seg": 1
+  },
+  {
+   "file": "clip-3.mp4",
+   "credit": "FILE FOOTAGE: Frédéric Gadmer, 1924, CC BY 4.0",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Aspects_of_the_city_of_Baghdad.webm",
+   "title": "Aspects of the city of Baghdad.webm",
+   "q": "map of Baghdad",
+   "seg": 2
+  },
+  {
+   "file": "clip-4.mp4",
+   "credit": "FILE FOOTAGE: 2nd Brigade Combat Team, 82nd Airborne Division, 2011, Public domain (US government, DVIDS)",
+   "old": true,
+   "rel": true,
+   "page": "https://www.dvidshub.net/video/128641/2-325-walks-streets-baghdad",
+   "title": "2-325 Walks the Streets of Baghdad",
+   "q": "Baghdad streets",
+   "seg": 0
+  },
+  {
+   "file": "clip-5.mp4",
+   "credit": "FILE FOOTAGE: Combined Joint Task Force - Operation Inherent Resolve, 2020, Public domain (US government, DVIDS)",
+   "old": true,
+   "rel": true,
+   "page": "https://www.dvidshub.net/video/757497/iraqi-security-forces-demolish-daesh-safe-havens-during-heroes-iraq-iii",
+   "title": "Iraqi Security Forces demolish Daesh  safe havens during “Heroes of Iraq III”",
+   "q": "Iraqi government building",
+   "seg": 0
+  },
+  {
+   "file": "clip-6.mp4",
+   "credit": "FILE FOOTAGE: Combined Joint Task Force - Operation Inherent Resolve, 2020, Public domain (US government, DVIDS)",
+   "old": true,
+   "rel": true,
+   "page": "https://www.dvidshub.net/video/757496/iraqi-security-forces-demolish-daesh-safe-havens-during-heroes-iraq-iii-with-coalition-air-support",
+   "title": "Iraqi Security Forces demolish Daesh  safe havens during “Heroes of Iraq III”, with Coalition air support",
+   "q": "Popular Mobilization Forces Iraq",
+   "seg": 0
+  }
+ ],
+ "ipa": {
+  "Hez-buh-lah": "ˌhɛzbəˈlɑː",
+  "Bagdad": "ˈbæɡdæd"
+ },
+ "ms_voice": "en-US-Brian:DragonHDLatestNeural",
+ "ms_fallback": "en-US-BrianNeural",
+ "ms_rate": "+0%",
+ "ms_pitch": "+0Hz",
+ "ms_volume": "+0%",
+ "ms_punch": "soft"
+}
