@@ -1,0 +1,228 @@
+{
+ "id": "0208-short",
+ "flavor": "mystery",
+ "format": "short",
+ "style": "journalism",
+ "tone": "conflict",
+ "comp": "studio",
+ "voice": "ms:en-US-SerenaMultilingualNeural",
+ "date": "Dec 30, 2026",
+ "region": "Cuba",
+ "title": "US Strikes Havana As House Plans War Powers Vote #shorts",
+ "story": "House to vote next week on Cuba war powers resolution limiting Trump",
+ "sources": [
+  "The Independent: https://www.independent.co.uk/news/world/americas/us-politics/trump-attack-cuba-why-us-strikes-what-next-b3109384.html",
+  "hngn: https://www.hngn.com/articles/274271/20261229/can-congress-stop-trump-cuba-war-powers-law-explained.htm",
+  "New York Post: https://nypost.com/2026/12/29/us-news/most-democrats-avoid-trump-impeachment-talk-over-cuba-eye-push-to-restrict-war-powers/",
+  "BBC: https://www.bbc.co.uk/news/articles/cwe99ne5gngdo?at_medium=RSS&at_campaign=rss",
+  "DW: https://www.dw.com/en/by-attacking-cuba-what-is-trump-trying-to-achieve/a-80315816?maca=en-rss-en-all-1573-rdf"
+ ],
+ "image_queries": [
+  "Port of Havana",
+  "US Capitol building"
+ ],
+ "footage_queries": [
+  "Port of Havana",
+  "US Capitol building",
+  "Havana harbor",
+  "US F-35 fighter jet",
+  "US House of Representatives chamber",
+  "Havana naval shipyard",
+  "US Southern Command",
+  "Washington DC White House",
+  "US Senate chamber",
+  "Havana city view"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "Four F-35 jets bombed a naval shipyard in the Port of Havana early Monday morning.",
+   "src": "The Independent",
+   "vis": {
+    "type": "headline",
+    "kicker": "CUBA AIRSTRIKES",
+    "big": "F-35 Jets Hit | Port of Havana",
+    "sub": "Early Monday morning operation",
+    "subAt": "Monday",
+    "photo": "img-0.jpg",
+    "see": "Port of Havana",
+    "credit": "File photo: Detroit Publishing Co., Public domain"
+   }
+  },
+  {
+   "id": "01-quote",
+   "text": "President Trump said the strikes successfully destroyed Cuba's offensive drone and missile program.",
+   "src": "The Independent",
+   "vis": {
+    "type": "quote",
+    "quote": "Our strike on Cuba was completely successful, and all offensive weapons... have been eliminated",
+    "who": "President Donald Trump",
+    "photo": "img-1.jpg",
+    "see": "Donald Trump",
+    "credit": "File photo: Shealeah Craighead, Public domain"
+   }
+  },
+  {
+   "id": "02-headline",
+   "text": "Democrats condemned the action and announced plans to introduce a war powers resolution.",
+   "src": "The Independent",
+   "vis": {
+    "type": "headline",
+    "kicker": "WAR POWERS",
+    "big": "Democrats Plan | Resolution Vote",
+    "sub": "Pushing back against Trump",
+    "subAt": "Resolution",
+    "photo": "img-2.jpg",
+    "see": "US Capitol building",
+    "credit": "File photo: Wiki.cullin, CC0"
+   }
+  },
+  {
+   "id": "03-quote",
+   "text": "Senator Chuck Schumer said no one from the administration could point to any direct or imminent threat.",
+   "src": "BBC",
+   "vis": {
+    "type": "quote",
+    "quote": "The presidency is not a license to wage war on a whim.",
+    "who": "Senator Chuck Schumer",
+    "photo": "img-3.jpg",
+    "see": "Chuck Schumer",
+    "credit": "File photo: David, CC BY 2.0"
+   }
+  },
+  {
+   "id": "04-number",
+   "text": "House Democrats aim to hold a floor vote on the resolution on January 5, 2027.",
+   "src": "New York Post",
+   "vis": {
+    "type": "number",
+    "title": "Vote Date",
+    "items": [
+     {
+      "value": "5",
+      "label": "January floor vote",
+      "at": "5"
+     }
+    ]
+   }
+  },
+  {
+   "id": "05-outro",
+   "text": "What should Congress do when the president launches military action without declaring war? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "What should Congress do next?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Detroit Publishing Co., Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Havana_-_Entrance_to_the_port_(1900).jpg",
+   "title": "Havana - Entrance to the port (1900).jpg",
+   "q": "Port of Havana"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: Shealeah Craighead, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Donald_Trump_official_portrait.jpg",
+   "title": "Donald Trump official portrait.jpg",
+   "q": "Donald Trump"
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: Wiki.cullin, CC0",
+   "page": "https://commons.wikimedia.org/wiki/File:Street_view_toward_the_Port_of_Havana_building,_Old_Havana.jpg",
+   "title": "Street view toward the Port of Havana building, Old Havana.jpg",
+   "q": "Port of Havana"
+  },
+  {
+   "file": "img-3.jpg",
+   "credit": "File photo: David, CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:US_Capitol_Building,_East_Front-Senate_Side.jpg",
+   "title": "US Capitol Building, East Front-Senate Side.jpg",
+   "q": "US Capitol building"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: U.S. Air Force video by Staff Sgt. Gerald Willis, Take, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:U_S_B-1B_Bombers_conduct_operations_in_U_S_Southern_Command_AOR_(991452).webm",
+   "title": "U S B-1B Bombers conduct operations in U S Southern Command AOR (991452).webm",
+   "q": "US Southern Command",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: U.S. Air Force video by Staff Sgt. Gerald Willis, Take, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:U_S_B-1B_Bombers_conduct_operations_in_U_S_Southern_Command_AOR_(991452).webm",
+   "title": "U S B-1B Bombers conduct operations in U S Southern Command AOR (991452).webm",
+   "q": "US Southern Command",
+   "seg": 1
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "FILE FOOTAGE: U.S. Air Force video by Staff Sgt. Gerald Willis, Take, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:U_S_B-1B_Bombers_conduct_operations_in_U_S_Southern_Command_AOR_(991452).webm",
+   "title": "U S B-1B Bombers conduct operations in U S Southern Command AOR (991452).webm",
+   "q": "US Southern Command",
+   "seg": 2
+  },
+  {
+   "file": "clip-3.mp4",
+   "credit": "FILE FOOTAGE: G. Edward Johnson, 2025, CC BY 4.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:2025-12-17_White_House_ballroom_construction_Washington_DC_11-23-28_1.webm",
+   "title": "2025-12-17 White House ballroom construction Washington DC 11-23-28 1.webm",
+   "q": "Washington DC White House",
+   "seg": 0
+  },
+  {
+   "file": "clip-4.mp4",
+   "credit": "FILE FOOTAGE: Miami Police Department, 2023, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:THE_CITY_-_Miami_Police_Patrol_-_Little_Havana_(Ep.1).webm",
+   "title": "THE CITY - Miami Police Patrol - Little Havana (Ep.1).webm",
+   "q": "Havana city view",
+   "seg": 0
+  },
+  {
+   "file": "clip-5.mp4",
+   "credit": "FILE FOOTAGE: Miami Police Department, 2023, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:THE_CITY_-_Miami_Police_Patrol_-_Little_Havana_(Ep.1).webm",
+   "title": "THE CITY - Miami Police Patrol - Little Havana (Ep.1).webm",
+   "q": "Havana city view",
+   "seg": 1
+  },
+  {
+   "file": "clip-6.mp4",
+   "credit": "FILE FOOTAGE: Miami Police Department, 2023, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:THE_CITY_-_Miami_Police_Patrol_-_Little_Havana_(Ep.1).webm",
+   "title": "THE CITY - Miami Police Patrol - Little Havana (Ep.1).webm",
+   "q": "Havana city view",
+   "seg": 2
+  }
+ ],
+ "ms_voice": "en-US-Serena:DragonHDLatestNeural",
+ "ms_fallback": "en-US-SerenaMultilingualNeural",
+ "ms_rate": "+0%",
+ "ms_pitch": "+0Hz",
+ "ms_volume": "+0%",
+ "ms_punch": "soft"
+}
