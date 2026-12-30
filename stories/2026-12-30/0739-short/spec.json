@@ -1,0 +1,175 @@
+{
+ "id": "0739-short",
+ "flavor": "news",
+ "format": "short",
+ "style": "journalism",
+ "tone": "conflict",
+ "comp": "studio",
+ "voice": "ms:en-US-SerenaMultilingualNeural",
+ "date": "Dec 30, 2026",
+ "region": "Cuba",
+ "title": "Fidel Castro's Daughter Calls for Cuban Government Change After Airstrikes #shorts",
+ "story": "Fidel Castro's daughter, living in exile, says Cuba's government needs to be \"pushed out\"",
+ "sources": [
+  "CBS News: https://www.cbsnews.com/news/fidel-castro-daughter-alina-fernandez-cuba-government/",
+  "Rediff.com: https://www.rediff.com/news/commentary/2026/dec/30/cuba-govt-needs-to-be-pushed-out-fidel-castros-daughter/696e97d55c6634ecbae05aac83db3615",
+  "myRepublica: https://myrepublica.nagariknetwork.com/news/fidel-castros-daughter-alina-fernandez-says-cuban-government-must-be-pushed-77-68.html",
+  "Townhall: https://townhall.com/news/dmitri-bolt/2026/12/29/fidel-castros-daughter-cnn-n2688856",
+  "MARCA: https://www.marca.com/en/lifestyle/us-news/2026/12/29/alina-fernandez-fidel-castro-s-exiled-daughter-we-are-receiving-help-to-put-an-end-to-tyranny-in-cuba.html"
+ ],
+ "image_queries": [
+  "Alina Fernandez",
+  "Havana Cuba"
+ ],
+ "footage_queries": [
+  "Cuba Havana",
+  "Fidel Castro",
+  "Donald Trump",
+  "Cuba street",
+  "Havana Capitolio",
+  "Cuba flag",
+  "Miami Florida",
+  "US military aircraft",
+  "Havana harbor",
+  "Cuba landscape"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "Alina Fernández says the Cuban government needs to be pushed out following U.S. airstrikes in Havana.",
+   "src": "CBS News, MARCA",
+   "vis": {
+    "type": "headline",
+    "kicker": "CUBA UPDATE",
+    "big": "CASTRO'S DAUGHTER | DEMANDS REGIME CHANGE",
+    "sub": "Following Monday airstrikes",
+    "photo": "img-2.jpg",
+    "see": "Alina Fernandez",
+    "credit": "File photo: Miami-Dade County Supervisor of Elections Office, Public domain"
+   }
+  },
+  {
+   "id": "01-photo",
+   "text": "President Trump authorized strikes on weapons facilities early Monday morning. He described the weapons as a new and deadly threat.",
+   "src": "CBS News, Rediff.com",
+   "vis": {
+    "type": "photo",
+    "photo": "img-0.jpg",
+    "caption": "US airstrikes targeted Havana",
+    "see": "Donald Trump",
+    "credit": "File photo: Shealeah Craighead, Public domain"
+   }
+  },
+  {
+   "id": "02-number",
+   "text": "Fernández has lived in exile in Miami since 1993. She says the government will not give up willingly.",
+   "src": "CBS News, Townhall, MARCA",
+   "vis": {
+    "type": "number",
+    "title": "Years in exile",
+    "items": [
+     {
+      "value": "1993",
+      "label": "Year of departure",
+      "at": "1993"
+     }
+    ]
+   }
+  },
+  {
+   "id": "03-photo",
+   "text": "DHS Secretary Markwayne Mullin confirmed claims that Cuba has spies and is fomenting social unrest in the U.S.",
+   "src": "Townhall",
+   "vis": {
+    "type": "photo",
+    "photo": "img-1.jpg",
+    "caption": "DHS Secretary Markwayne Mullin",
+    "at": "Mullin",
+    "see": "Markwayne Mullin",
+    "credit": "File photo: United States Congress, Public domain"
+   },
+   "say": "DHS Secretary Markwayne Mullin confirmed claims that Cuba has spies and is fo-men-ting social unrest in the U.S."
+  },
+  {
+   "id": "04-outro",
+   "text": "How can the Cuban political system evolve without further military intervention? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How can the Cuban political system evolve?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Shealeah Craighead, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Donald_Trump_official_portrait.jpg",
+   "title": "Donald Trump official portrait.jpg",
+   "q": "Donald Trump"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: United States Congress, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Markwayne_Mullin,_official_portrait,_113th_Congress.jpg",
+   "title": "Markwayne Mullin, official portrait, 113th Congress.jpg",
+   "q": "Markwayne Mullin"
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: Miami-Dade County Supervisor of Elections Office, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Miami-Dade_County_Property_Appraiser_Tom%C3%A1s_Regalado,_Supervisor_of_Elections_Alina_Garcia,_and_Tax_Collector_Dariel_Fernandez.jpg",
+   "title": "Miami-Dade County Property Appraiser Tomás Regalado, Supervisor of Elections Alina Garcia, and Tax Collector Dariel Fernandez.jpg",
+   "q": "Alina Fernandez"
+  },
+  {
+   "file": "img-3.jpg",
+   "credit": "File photo: Bruno Rijsman, CC BY-SA 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Havana_(Cuba,_February_2023)_-_80.jpg",
+   "title": "Havana (Cuba, February 2023) - 80.jpg",
+   "q": "Havana Cuba"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: U.S. Army video by Sgt. 1st Class Kenneth Tucceri, Take, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:U_S_Military_and_Royal_Moroccan_Armed_Forces_conduct_small_unmanned_aircraft_system_(sUAS)_cadre_course_(1027127).webm",
+   "title": "U S Military and Royal Moroccan Armed Forces conduct small unmanned aircraft system (sUAS) cadre course (1027127).webm",
+   "q": "US military aircraft",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: U.S. Army video by Sgt. 1st Class Kenneth Tucceri, Take, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:U_S_Military_and_Royal_Moroccan_Armed_Forces_conduct_small_unmanned_aircraft_system_(sUAS)_cadre_course_(1027127).webm",
+   "title": "U S Military and Royal Moroccan Armed Forces conduct small unmanned aircraft system (sUAS) cadre course (1027127).webm",
+   "q": "US military aircraft",
+   "seg": 1
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "FILE FOOTAGE: U.S. Army video by Sgt. 1st Class Kenneth Tucceri, Take, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:U_S_Military_and_Royal_Moroccan_Armed_Forces_conduct_small_unmanned_aircraft_system_(sUAS)_cadre_course_(1027127).webm",
+   "title": "U S Military and Royal Moroccan Armed Forces conduct small unmanned aircraft system (sUAS) cadre course (1027127).webm",
+   "q": "US military aircraft",
+   "seg": 2
+  }
+ ],
+ "ipa": {
+  "fo-men-ting": "foʊˈmɛntɪŋ"
+ },
+ "ms_voice": "en-US-Serena:DragonHDLatestNeural",
+ "ms_fallback": "en-US-SerenaMultilingualNeural",
+ "ms_rate": "+0%",
+ "ms_pitch": "+0Hz",
+ "ms_volume": "+0%",
+ "ms_punch": "soft"
+}
