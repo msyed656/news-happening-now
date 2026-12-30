@@ -1,0 +1,186 @@
+{
+ "id": "1138-short",
+ "flavor": "care",
+ "format": "short",
+ "style": "editorial",
+ "tone": "tragedy",
+ "comp": "studio",
+ "voice": "ms:en-US-BrianNeural",
+ "date": "Dec 30, 2026",
+ "region": "Ukraine",
+ "title": "Russia Hits Ukraine With Massive Missile Wave Before New Year Ceasefire #shorts",
+ "story": "Casualties, blackouts reported as Russia targets Ukrainian cities with missiles, drones hours before New Year's ceasefire begins",
+ "sources": [
+  "Yahoo: https://www.yahoo.com/news/world/articles/russia-attacks-kyiv-ballistic-missiles-231846157.html",
+  "DW: https://www.dw.com/en/russia-attacks-kyiv-ahead-of-new-year-ceasefire/a-80318087?maca=en-rss-en-all-1573-rdf",
+  "France 24: https://www.france24.com/en/europe/20261230-russian-missile-attack-hits-kyiv-hours-before-new-year-ceasefire"
+ ],
+ "image_queries": [
+  "Kyiv skyline",
+  "Kryvyi Rih"
+ ],
+ "footage_queries": [
+  "Kyiv air raid",
+  "Ukraine power grid",
+  "Kryvyi Rih mine",
+  "Brovary strike",
+  "Odesa infrastructure",
+  "Dnipro river Kyiv",
+  "Zelenskyy address",
+  "Kursk region strikes",
+  "Ukraine blackout",
+  "New Year ceasefire"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "Russia launched a massive wave of missile and drone attacks across Ukraine hours before a New Year ceasefire.",
+   "src": "Yahoo",
+   "vis": {
+    "type": "headline",
+    "kicker": "MESSAGES OF WAR",
+    "big": "RUSSIA HITS | UKRAINE CITIES",
+    "sub": "Hours before truce",
+    "subAt": "hours",
+    "photo": "img-0.jpg",
+    "see": "Kyiv air raid",
+    "credit": "File photo: Kyiv City State Administration, CC BY 4.0"
+   }
+  },
+  {
+   "id": "01-headline",
+   "text": "Yahoo reports that ballistic missiles and drones hit energy and water infrastructure, causing blackouts and fires.",
+   "src": "Yahoo",
+   "vis": {
+    "type": "headline",
+    "kicker": "INFRASTRUCTURE HIT",
+    "big": "BLACKOUTS AND | FIRES REPORTED",
+    "sub": "Attacks target utilities",
+    "subAt": "blackouts",
+    "photo": "img-1.jpg",
+    "see": "Ukraine power grid",
+    "credit": "File photo: HighVoltage 5576, CC0"
+   }
+  },
+  {
+   "id": "02-number",
+   "text": "France 24 says blasts shook Kyiv, and over two hundred miners were trapped underground in Kryvyi Rih after power failed.",
+   "src": "France 24",
+   "vis": {
+    "type": "number",
+    "title": "Miners Trapped",
+    "items": [
+     {
+      "value": "223",
+      "label": "miners underground",
+      "at": "miners"
+     }
+    ],
+    "bg": "clip-0.mp4",
+    "credit": "FILE FOOTAGE: State Emergency Service of Ukraine, 2023, CC BY 4.0"
+   },
+   "say": "France 24 says blasts shook Keev, and over two hundred miners were trapped underground in Krivyi Rih after power failed."
+  },
+  {
+   "id": "03-photo",
+   "text": "Officials say one person was killed and another wounded by falling debris in the Kyiv region.",
+   "src": "Yahoo",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-0.mp4",
+    "caption": "Debris falls in Kyiv region",
+    "see": "Brovary strike",
+    "at": "killed",
+    "credit": "FILE FOOTAGE: State Emergency Service of Ukraine, 2023, CC BY 4.0"
+   },
+   "say": "Officials say one person was killed and another wounded by falling debris in the Keev region."
+  },
+  {
+   "id": "04-headline",
+   "text": "A US-brokered forty-eight hour holiday ceasefire is now scheduled to take effect.",
+   "src": "France 24",
+   "vis": {
+    "type": "headline",
+    "kicker": "TRUCE AHEAD",
+    "big": "NEW YEAR | CEASEFIRE SET",
+    "sub": "US-brokered pause",
+    "subAt": "ceasefire",
+    "photo": "clip-1.mp4",
+    "see": "New Year ceasefire",
+    "credit": "FILE FOOTAGE: State Emergency Service of Ukraine, 2023, CC BY 4.0"
+   }
+  },
+  {
+   "id": "05-outro",
+   "text": "How can temporary ceasefires lead to lasting peace? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How can temporary ceasefires lead to lasting peace?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Kyiv City State Administration, CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Air_raid_shelter_in_Kyiv,_2026-11-13.jpg",
+   "title": "Air raid shelter in Kyiv, 2026-11-13.jpg",
+   "q": "Kyiv air raid"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: HighVoltage 5576, CC0",
+   "page": "https://commons.wikimedia.org/wiki/File:Electrical_Power_Grid_-_Ukraine.png",
+   "title": "Electrical Power Grid - Ukraine.png",
+   "q": "Ukraine power grid"
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: Sergey Galyonkin from Raleigh, USA, CC BY-SA 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Kyiv_skyline_(15688086793).jpg",
+   "title": "Kyiv skyline (15688086793).jpg",
+   "q": "Kyiv skyline"
+  },
+  {
+   "file": "img-3.jpg",
+   "credit": "File photo: V&amp;A Dudush, CC BY 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Kryvyi_Rih_Metalurh_Stadium_3.jpg",
+   "title": "Kryvyi Rih Metalurh Stadium 3.jpg",
+   "q": "Kryvyi Rih"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: State Emergency Service of Ukraine, 2023, CC BY 4.0",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Destructions_in_Kryvyi_Rih_after_rocket_strike,_2023-08-08_(00).webm",
+   "title": "Destructions in Kryvyi Rih after rocket strike, 2023-08-08 (00).webm",
+   "q": "Kryvyi Rih",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: State Emergency Service of Ukraine, 2023, CC BY 4.0",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Destructions_in_Kryvyi_Rih_after_rocket_strike,_2023-08-08_(00).webm",
+   "title": "Destructions in Kryvyi Rih after rocket strike, 2023-08-08 (00).webm",
+   "q": "Kryvyi Rih",
+   "seg": 1
+  }
+ ],
+ "ipa": {
+  "Keev": "ˈkiːv",
+  "Krivyi": "ˈkɹɪvji"
+ },
+ "ms_voice": "en-US-Brian:DragonHDLatestNeural",
+ "ms_fallback": "en-US-BrianNeural",
+ "ms_rate": "+0%",
+ "ms_pitch": "+0Hz",
+ "ms_volume": "+0%",
+ "ms_punch": "soft"
+}
