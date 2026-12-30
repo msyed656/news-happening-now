@@ -1,23 +1,6 @@
 {
  "checks": [
   {
-   "at": "2026-12-25T00:53:12.897Z",
-   "ok": false,
-   "problems": [
-    {
-     "what": "4-hourly long-form is late",
-     "detail": "last one uploaded 4.7 h ago: https://youtube.com/shorts/PFJnAOt0CMM"
-    },
-    {
-     "what": "Run 51680222876 failed",
-     "detail": "No story passed the fact check this hour (fewer than 2 independent outlets). Nothing was published, on purpose.",
-     "fix": "retry",
-     "log": "make\tMake the video\t2026-12-25T00:04:43.5264568Z if (!story) throw new Error('no candidate had 2+ independent sources; nothing made');\nmake\tMake the video\t2026-12-25T00:04:43.5265391Z Error: no candidate had 2+ independent sources; nothing made\nmake\tMake the video\t2026-12-25T00:04:43.5325577Z ##[error]Process completed with exit code 1."
-    }
-   ],
-   "actions": []
-  },
-  {
    "at": "2026-12-25T01:23:17.160Z",
    "ok": false,
    "problems": [
@@ -9679,7 +9662,30 @@
     }
    ],
    "actions": []
+  },
+  {
+   "at": "2026-12-30T16:22:59.972Z",
+   "ok": false,
+   "problems": [
+    {
+     "what": "4-hourly long-form is late",
+     "detail": "last one uploaded 5.5 h ago: https://youtube.com/shorts/SPS_QSMAJR4"
+    },
+    {
+     "what": "Run 52777003292 failed",
+     "detail": "No story passed the fact check this hour (fewer than 2 independent outlets). Nothing was published, on purpose.",
+     "fix": "retry",
+     "log": "make\tMake the video\t2026-12-30T15:39:03.3917587Z if (!story) throw new Error('no candidate had 2+ independent sources; nothing made');\nmake\tMake the video\t2026-12-30T15:39:03.3919293Z Error: no candidate had 2+ independent sources; nothing made\nmake\tMake the video\t2026-12-30T15:39:03.3997702Z ##[error]Process completed with exit code 1."
+    },
+    {
+     "what": "Run 52772532303 failed",
+     "detail": "Azure voice failed: check AZURE_SPEECH_KEY / region, or the free monthly limit.",
+     "fix": "human",
+     "log": "make\tMake the video\t2026-12-30T16:07:01.4009339Z if (!out) throw new Error('script failed the format gate');\nmake\tMake the video\t2026-12-30T16:07:01.4010228Z Error: script failed the format gate\nmake\tMake the video\t2026-12-30T16:07:01.4111104Z ##[error]Process completed with exit code 1."
+    }
+   ],
+   "actions": []
   }
  ],
- "status": "4-hourly long-form is late; Run 52777003292 failed; Run 52772532303 failed; Run 52758802513 failed"
+ "status": "4-hourly long-form is late; Run 52777003292 failed; Run 52772532303 failed"
 }
