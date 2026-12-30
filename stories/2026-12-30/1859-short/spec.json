@@ -1,0 +1,160 @@
+{
+ "id": "1859-short",
+ "flavor": "mystery",
+ "format": "short",
+ "style": "editorial",
+ "tone": "serious",
+ "comp": "studio",
+ "voice": "ms:en-US-SerenaMultilingualNeural",
+ "date": "Dec 30, 2026",
+ "region": "Mountain View",
+ "title": "Hacker Steals Google AI Code During Christmas #shorts",
+ "story": "Hacker steals Google's powerful AI code, feds search for attacker",
+ "sources": [
+  "Texas Public Radio: https://www.tpr.org/science-technology/2026-12-30/hacker-steals-googles-powerful-ai-code-feds-search-for-attacker",
+  "DW: https://www.dw.com/en/google-s-gemini-ai-code-stolen-by-unknown-hacker/a-80318827?maca=en-rss-en-all-1573-rdf",
+  "Daily Jang: https://jang.com.pk/en/78437-google-under-cybersecurity-scrutiny-after-hacker-steals-gemini-ai-code-news",
+  "Zee Business: https://www.zeebiz.com/technology/news-google-hack-gemini-ai-model-code-theft-cybersecurity-breach-407852",
+  "PBS News: https://www.pbs.org/newshour/nation/google-says-hacker-stole-gemini-4-ai-code-in-christmas-intrusion"
+ ],
+ "image_queries": [
+  "Googleplex Mountain View",
+  "Google logo sign"
+ ],
+ "footage_queries": [
+  "Googleplex Mountain View",
+  "Google headquarters",
+  "server room data center",
+  "cloud computing servers",
+  "computer code screen",
+  "cyber security hacker",
+  "Google sign Mountain View",
+  "Alphabet stock market",
+  "US Capitol building",
+  "law enforcement badge"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "An unknown hacker accessed a private cloud testing environment and stole secret software code for Google's Gemini 4 Hydrogen and Gemini 4 Carbon, report Texas Public Radio, Daily Jang, Zee Business, and PBS News.",
+   "src": "Texas Public Radio, Daily Jang, Zee Business, PBS News",
+   "vis": {
+    "type": "headline",
+    "kicker": "AI BREACH",
+    "big": "Hacker Steals | Google Code",
+    "sub": "Christmas Day hack",
+    "subAt": "Christmas",
+    "photo": "img-0.jpg",
+    "see": "Googleplex Mountain View",
+    "credit": "File photo: David Nagle, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "01-photo",
+   "text": "The attacker exploited a vulnerability involving an employee credential.",
+   "src": "Texas Public Radio, Daily Jang, Zee Business, PBS News",
+   "vis": {
+    "type": "photo",
+    "photo": "img-3.jpg",
+    "caption": "Private cloud testing environment",
+    "at": "credential",
+    "see": "server room data center",
+    "credit": "File photo: Robert Barlow, CC BY 3.0"
+   }
+  },
+  {
+   "id": "02-list",
+   "text": "The breach exposed software for Gemini 4 Hydrogen and Gemini 4 Carbon.",
+   "src": "Texas Public Radio, Daily Jang, Zee Business, PBS News",
+   "vis": {
+    "type": "list",
+    "title": "Stolen Models",
+    "items": [
+     {
+      "label": "Gemini 4 Hydrogen",
+      "at": "Hydrogen"
+     },
+     {
+      "label": "Gemini 4 Carbon",
+      "at": "Carbon"
+     }
+    ]
+   }
+  },
+  {
+   "id": "03-headline",
+   "text": "Sella Nevo, former Google employee and founding director of the RAND Center on AI, Security, and Technology, notes it remains unclear if underlying model weights were stolen or who is behind the attack.",
+   "src": "DW, Zee Business",
+   "vis": {
+    "type": "headline",
+    "kicker": "UNKNOWN MOTIVE",
+    "big": "Weights Status | Still Unclear",
+    "sub": "Investigation ongoing",
+    "subAt": "weights",
+    "photo": "img-1.jpg",
+    "see": "Google headquarters",
+    "credit": "File photo: William Murphy from Dublin, Ireland, CC BY-SA 2.0"
+   }
+  },
+  {
+   "id": "04-photo",
+   "text": "Google is working with law enforcement to investigate and identify the attacker, while Senate and House committees have requested CEOs of top AI companies to testify on Capitol Hill, according to Texas Public Radio, Daily Jang, Zee Business, and PBS News.",
+   "src": "Texas Public Radio, Daily Jang, Zee Business, PBS News",
+   "vis": {
+    "type": "photo",
+    "photo": "img-2.jpg",
+    "caption": "Law enforcement and Capitol Hill",
+    "at": "testify",
+    "see": "US Capitol building",
+    "credit": "File photo: Antny08, CC0"
+   }
+  },
+  {
+   "id": "05-outro",
+   "text": "How can major tech companies better protect their AI code? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How can major tech companies protect their AI code?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: David Nagle, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Outside_Googleplex_in_Mountain_View,_California.jpg",
+   "title": "Outside Googleplex in Mountain View, California.jpg",
+   "q": "Googleplex Mountain View"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: William Murphy from Dublin, Ireland, CC BY-SA 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Dublin_At_Night_-_Google_Headquarters_(6540578047).jpg",
+   "title": "Dublin At Night - Google Headquarters (6540578047).jpg",
+   "q": "Google headquarters"
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: Antny08, CC0",
+   "page": "https://commons.wikimedia.org/wiki/File:The_US_Capitol_Building_10-23-2026.jpg",
+   "title": "The US Capitol Building 10-23-2026.jpg",
+   "q": "US Capitol building"
+  },
+  {
+   "file": "img-3.jpg",
+   "credit": "File photo: Robert Barlow, CC BY 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:The_Googleplex._Mountain_View,_CA_-_panoramio.jpg",
+   "title": "The Googleplex. Mountain View, CA - panoramio.jpg",
+   "q": "Googleplex Mountain View"
+  }
+ ],
+ "clips": [],
+ "ms_voice": "en-US-Serena:DragonHDLatestNeural",
+ "ms_fallback": "en-US-SerenaMultilingualNeural",
+ "ms_rate": "+0%",
+ "ms_pitch": "+0Hz",
+ "ms_volume": "+0%",
+ "ms_punch": "soft"
+}
