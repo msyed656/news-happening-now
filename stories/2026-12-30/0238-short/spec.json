@@ -1,0 +1,331 @@
+{
+ "id": "0238-short",
+ "flavor": "care",
+ "format": "short",
+ "style": "editorial",
+ "tone": "conflict",
+ "comp": "studio",
+ "voice": "ms:en-US-BrianNeural",
+ "date": "Dec 30, 2026",
+ "region": "Havana, Cuba",
+ "title": "Trump Defends Cuba Attack After US Airstrikes Hit Havana #shorts",
+ "story": "Trump defends Cuba attack before Latin American group",
+ "sources": [
+  "The Hill: https://thehill.com/homenews/administration/6304225-trump-warns-cuba-military-strikes/",
+  "CBS News: https://www.cbsnews.com/news/men-beheaded-kidnapped-catholic-church-mozambique/",
+  "BBC: https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
+  "The Independent: https://www.independent.co.uk/news/world/americas/trump-israeli-intelligence-iran-drones-cuba-attack-b3109842.html",
+  "Fox News: https://www.foxnews.com/world/cuba-weighs-military-strike-against-us-iran-backing-trump-havana"
+ ],
+ "image_queries": [
+  "Havana skyline",
+  "Donald Trump"
+ ],
+ "footage_queries": [
+  "Havana harbor",
+  "Havana naval shipyard",
+  "US military aircraft",
+  "White House",
+  "United Nations Security Council",
+  "Havana streets",
+  "Florida coast",
+  "US Capitol",
+  "Havana military base",
+  "Latin America flags"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "The U.S. launched military airstrikes overnight on Monday hitting a naval shipyard in Havana.",
+   "src": "The Hill",
+   "vis": {
+    "type": "headline",
+    "kicker": "U.S. AIRSTRIKES",
+    "big": "Strikes Hit | Havana",
+    "sub": "Military facility targeted",
+    "subAt": "Havana",
+    "photo": "img-0.jpg",
+    "see": "Havana harbor",
+    "credit": "File photo: Unknown author, Public domain"
+   }
+  },
+  {
+   "id": "01-photo",
+   "text": "President Trump defended the military action at a dinner meeting of Latin American leaders.",
+   "src": "BBC",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-0.mp4",
+    "caption": "Trump defends strikes",
+    "at": "meeting",
+    "see": "Donald Trump",
+    "credit": "FILE FOOTAGE: White House, 2020, Public domain"
+   }
+  },
+  {
+   "id": "02-quote",
+   "text": "President Trump warned that broader attacks could follow if discussions do not progress.",
+   "src": "The Hill",
+   "vis": {
+    "type": "quote",
+    "quote": "we’re not finished",
+    "who": "President Trump",
+    "at": "discussions",
+    "photo": "clip-1.mp4",
+    "see": "White House",
+    "credit": "FILE FOOTAGE: White House, 2020, Public domain",
+    "bg": "clip-1.mp4"
+   }
+  },
+  {
+   "id": "03-headline",
+   "text": "Cuba responded by severing diplomatic relations and ordering U.S. staff to leave.",
+   "src": "Fox News",
+   "vis": {
+    "type": "headline",
+    "kicker": "CUBA RESPONDS",
+    "big": "Diplomatic Ties | Severed",
+    "sub": "Staff ordered out",
+    "subAt": "relations",
+    "photo": "img-2.jpg",
+    "see": "Havana streets",
+    "credit": "File photo: LuisMoro, CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "04-photo",
+   "text": "The UN Security Council held an emergency meeting where world powers criticized the strikes.",
+   "src": "BBC",
+   "vis": {
+    "type": "photo",
+    "photo": "img-3.jpg",
+    "caption": "UN emergency meeting",
+    "at": "Council",
+    "see": "United Nations Security Council",
+    "credit": "File photo: usepagov, Public domain"
+   }
+  },
+  {
+   "id": "05-photo",
+   "text": "Secretary of State Marco Rubio is scheduled to continue talks with top people in Cuba.",
+   "src": "The Hill",
+   "vis": {
+    "type": "photo",
+    "photo": "img-4.jpg",
+    "caption": "Talks to continue",
+    "at": "talks",
+    "see": "Marco Rubio",
+    "credit": "File photo: U.S. Department of State, Public domain"
+   }
+  },
+  {
+   "id": "06-outro",
+   "text": "What should diplomacy achieve now? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "What should diplomacy achieve now?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Unknown author, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Havana_-_The_USS_Maine_and_Kentucky_in_Havana_harbor.jpg",
+   "title": "Havana - The USS Maine and Kentucky in Havana harbor.jpg",
+   "q": "Havana harbor"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: The White House, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:White_House_Easter_Egg_Roll,_Monday,_April_21,_2025,_on_the_South_Lawn_of_the_White_House_-_5.jpg",
+   "title": "White House Easter Egg Roll, Monday, April 21, 2025, on the South Lawn of the White House - 5.jpg",
+   "q": "White House"
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: LuisMoro, CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:In_side_Havana_Streets_-_panoramio.jpg",
+   "title": "In side Havana Streets - panoramio.jpg",
+   "q": "Havana streets"
+  },
+  {
+   "file": "img-3.jpg",
+   "credit": "File photo: usepagov, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:United_Nations_Security_Council_on_Food_Security_and_Climate_Change_on_13_February_2024_-_32.jpg",
+   "title": "United Nations Security Council on Food Security and Climate Change on 13 February 2024 - 32.jpg",
+   "q": "United Nations Security Council"
+  },
+  {
+   "file": "img-4.jpg",
+   "credit": "File photo: U.S. Department of State, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Official_portrait_of_Secretary_Marco_Rubio.jpg",
+   "title": "Official portrait of Secretary Marco Rubio.jpg",
+   "q": "Marco Rubio"
+  },
+  {
+   "file": "img-5.jpg",
+   "credit": "File photo: Flickr User: Kuhnmi, CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Skyline_of_Vedado_Neighborhood_in_Havana,_Cuba.jpg",
+   "title": "Skyline of Vedado Neighborhood in Havana, Cuba.jpg",
+   "q": "Havana skyline"
+  },
+  {
+   "file": "img-6.jpg",
+   "credit": "File photo: Shealeah Craighead, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Donald_Trump_official_portrait.jpg",
+   "title": "Donald Trump official portrait.jpg",
+   "q": "Donald Trump"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: White House, 2020, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Donald_Trump_-_Hydroxychlroquine_%22I_Happen_to_Be_Taking_It%22.webm",
+   "title": "Donald Trump - Hydroxychlroquine \"I Happen to Be Taking It\".webm",
+   "q": "Donald Trump",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: White House, 2020, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Donald_Trump_-_Hydroxychlroquine_%22I_Happen_to_Be_Taking_It%22.webm",
+   "title": "Donald Trump - Hydroxychlroquine \"I Happen to Be Taking It\".webm",
+   "q": "Donald Trump",
+   "seg": 1
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "FILE FOOTAGE: U.S. Army video by Sgt. 1st Class Kenneth Tucceri, Take, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:U_S_Military_and_Royal_Moroccan_Armed_Forces_conduct_small_unmanned_aircraft_system_(sUAS)_cadre_course_(1027127).webm",
+   "title": "U S Military and Royal Moroccan Armed Forces conduct small unmanned aircraft system (sUAS) cadre course (1027127).webm",
+   "q": "US military aircraft",
+   "seg": 0
+  },
+  {
+   "file": "clip-3.mp4",
+   "credit": "FILE FOOTAGE: U.S. Army video by Sgt. 1st Class Kenneth Tucceri, Take, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:U_S_Military_and_Royal_Moroccan_Armed_Forces_conduct_small_unmanned_aircraft_system_(sUAS)_cadre_course_(1027127).webm",
+   "title": "U S Military and Royal Moroccan Armed Forces conduct small unmanned aircraft system (sUAS) cadre course (1027127).webm",
+   "q": "US military aircraft",
+   "seg": 1
+  },
+  {
+   "file": "clip-4.mp4",
+   "credit": "FILE FOOTAGE: U.S. Army video by Sgt. 1st Class Kenneth Tucceri, Take, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:U_S_Military_and_Royal_Moroccan_Armed_Forces_conduct_small_unmanned_aircraft_system_(sUAS)_cadre_course_(1027127).webm",
+   "title": "U S Military and Royal Moroccan Armed Forces conduct small unmanned aircraft system (sUAS) cadre course (1027127).webm",
+   "q": "US military aircraft",
+   "seg": 2
+  },
+  {
+   "file": "clip-5.mp4",
+   "credit": "FILE FOOTAGE: The Trump White House, 2025, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:The_White_House_FIFA_Task_Force,_May_6,_2025.webm",
+   "title": "The White House FIFA Task Force, May 6, 2025.webm",
+   "q": "White House",
+   "seg": 0
+  },
+  {
+   "file": "clip-6.mp4",
+   "credit": "FILE FOOTAGE: The Trump White House, 2025, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:The_White_House_FIFA_Task_Force,_May_6,_2025.webm",
+   "title": "The White House FIFA Task Force, May 6, 2025.webm",
+   "q": "White House",
+   "seg": 1
+  },
+  {
+   "file": "clip-7.mp4",
+   "credit": "FILE FOOTAGE: The Trump White House, 2025, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:The_White_House_FIFA_Task_Force,_May_6,_2025.webm",
+   "title": "The White House FIFA Task Force, May 6, 2025.webm",
+   "q": "White House",
+   "seg": 2
+  },
+  {
+   "file": "clip-8.mp4",
+   "credit": "FILE FOOTAGE: Flagler County Sheriff's Office, 2024, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Floridian_deputy_jumps_into_canal_to_rescue_stranded_dog_in_Palm_Coast,_Florida.webm",
+   "title": "Floridian deputy jumps into canal to rescue stranded dog in Palm Coast, Florida.webm",
+   "q": "Florida coast",
+   "seg": 0
+  },
+  {
+   "file": "clip-9.mp4",
+   "credit": "FILE FOOTAGE: Flagler County Sheriff's Office, 2024, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Floridian_deputy_jumps_into_canal_to_rescue_stranded_dog_in_Palm_Coast,_Florida.webm",
+   "title": "Floridian deputy jumps into canal to rescue stranded dog in Palm Coast, Florida.webm",
+   "q": "Florida coast",
+   "seg": 1
+  },
+  {
+   "file": "clip-10.mp4",
+   "credit": "FILE FOOTAGE: Flagler County Sheriff's Office, 2024, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Floridian_deputy_jumps_into_canal_to_rescue_stranded_dog_in_Palm_Coast,_Florida.webm",
+   "title": "Floridian deputy jumps into canal to rescue stranded dog in Palm Coast, Florida.webm",
+   "q": "Florida coast",
+   "seg": 2
+  },
+  {
+   "file": "clip-11.mp4",
+   "credit": "FILE FOOTAGE: FBI, 2021, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Capitol-violence-94-afo-010621.ogv",
+   "title": "Capitol-violence-94-afo-010621.ogv",
+   "q": "US Capitol",
+   "seg": 0
+  },
+  {
+   "file": "clip-12.mp4",
+   "credit": "FILE FOOTAGE: FBI, 2021, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Capitol-violence-94-afo-010621.ogv",
+   "title": "Capitol-violence-94-afo-010621.ogv",
+   "q": "US Capitol",
+   "seg": 1
+  },
+  {
+   "file": "clip-13.mp4",
+   "credit": "FILE FOOTAGE: FBI, 2021, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Capitol-violence-94-afo-010621.ogv",
+   "title": "Capitol-violence-94-afo-010621.ogv",
+   "q": "US Capitol",
+   "seg": 2
+  }
+ ],
+ "ms_voice": "en-US-Brian:DragonHDLatestNeural",
+ "ms_fallback": "en-US-BrianNeural",
+ "ms_rate": "+0%",
+ "ms_pitch": "+0Hz",
+ "ms_volume": "+0%",
+ "ms_punch": "soft"
+}
