@@ -1,17 +1,6 @@
 {
  "checks": [
   {
-   "at": "2026-12-25T08:30:11.431Z",
-   "ok": false,
-   "problems": [
-    {
-     "what": "4-hourly long-form is late",
-     "detail": "last one uploaded 12.4 h ago: https://youtube.com/shorts/PFJnAOt0CMM"
-    }
-   ],
-   "actions": []
-  },
-  {
    "at": "2026-12-25T08:51:45.749Z",
    "ok": false,
    "problems": [
@@ -9745,7 +9734,24 @@
     }
    ],
    "actions": []
+  },
+  {
+   "at": "2026-12-30T23:22:17.591Z",
+   "ok": false,
+   "problems": [
+    {
+     "what": "4-hourly long-form is late",
+     "detail": "last one uploaded 12.5 h ago: https://youtube.com/shorts/SPS_QSMAJR4"
+    },
+    {
+     "what": "Run 52842562408 failed",
+     "detail": "Azure voice failed: check AZURE_SPEECH_KEY / region, or the free monthly limit.",
+     "fix": "human",
+     "log": "make\tMake the video\t2026-12-30T22:45:50.4709607Z if (!out) throw new Error('script failed the format gate');\nmake\tMake the video\t2026-12-30T22:45:50.4710710Z Error: script failed the format gate\nmake\tMake the video\t2026-12-30T22:45:50.4811016Z ##[error]Process completed with exit code 1."
+    }
+   ],
+   "actions": []
   }
  ],
- "status": "4-hourly long-form is late; Run 52842562408 failed; Run 52829274590 failed"
+ "status": "4-hourly long-form is late; Run 52842562408 failed"
 }
