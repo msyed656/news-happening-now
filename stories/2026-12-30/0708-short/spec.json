@@ -1,0 +1,202 @@
+{
+ "id": "0708-short",
+ "flavor": "care",
+ "format": "short",
+ "style": "editorial",
+ "tone": "conflict",
+ "comp": "studio",
+ "voice": "ms:en-US-BrianNeural",
+ "date": "Dec 30, 2026",
+ "region": "Cuba",
+ "title": "Democrats Challenge Trump After US Airstrikes in Havana #shorts",
+ "story": "Democrats Rework Their Congressional Agenda After Attack on Cuba",
+ "sources": [
+  "The Hill: https://thehill.com/homenews/6305054-democrats-limit-trump-cuba-strikes/",
+  "New York Post: https://nypost.com/2026/12/29/us-news/most-democrats-avoid-trump-impeachment-talk-over-cuba-eye-push-to-restrict-war-powers/",
+  "PBS News: https://www.pbs.org/newshour/show/what-the-u-s-demanded-from-cuba-before-launching-military-attack"
+ ],
+ "image_queries": [
+  "Havana skyline",
+  "US Capitol building"
+ ],
+ "footage_queries": [
+  "Havana Cuba",
+  "US Capitol building",
+  "White House Washington DC",
+  "US F-35 jet",
+  "Havana shipyard",
+  "US Senate chamber",
+  "US House chamber",
+  "Havana harbor",
+  "Washington DC streets",
+  "US military aircraft"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "The New York Post reports four F-35 jets carried out U.S. military airstrikes in Havana, Cuba, on Monday, Dec. 28, 2026.",
+   "src": "New York Post",
+   "vis": {
+    "type": "headline",
+    "kicker": "HAVANA STRIKES",
+    "big": "4 F-35 Jets Hit | Havana, Cuba",
+    "sub": "Airstrikes target facility",
+    "subAt": "airstrikes",
+    "photo": "img-0.jpg",
+    "see": "Havana skyline",
+    "credit": "File photo: Flickr User: Kuhnmi, CC BY 2.0"
+   }
+  },
+  {
+   "id": "01-quote",
+   "text": "President Trump stated the targets were drone and missile production facilities that threatened national security, according to the New York Post.",
+   "src": "New York Post",
+   "vis": {
+    "type": "headline",
+    "big": "President Trump",
+    "sub": "",
+    "photo": "img-1.jpg",
+    "see": "President Trump",
+    "credit": "File photo: The White House, Public domain"
+   }
+  },
+  {
+   "id": "02-number",
+   "text": "The Hill reports that Democrats holding 56 Senate seats in the new Congress are preparing to challenge these actions.",
+   "src": "The Hill",
+   "vis": {
+    "type": "number",
+    "title": "Senate Democrats",
+    "items": [
+     {
+      "value": "56",
+      "label": "Senate seats held",
+      "at": "56"
+     }
+    ]
+   }
+  },
+  {
+   "id": "03-versus",
+   "text": "Representative Rashida Tlaib said the bombing is an \"immoral and illegal act of war,\" while Representative Greg Casar said Congress must \"take Trump to court to enforce\" war powers resolutions.",
+   "src": "The Hill; New York Post",
+   "vis": {
+    "type": "versus",
+    "left": {
+     "label": "Rep. Tlaib",
+     "value": "Immoral act of war",
+     "at": "war"
+    },
+    "right": {
+     "label": "Rep. Casar",
+     "value": "Take Trump to court",
+     "at": "court"
+    }
+   },
+   "say": "Representative Rashida Tlaib said the bombing is an \"immoral and illegal act of war,\" while Representative Greg Kuh-sar said Congress must \"take Trump to court to enforce\" war powers resolutions."
+  },
+  {
+   "id": "04-headline",
+   "text": "The Hill reports lawmakers plan a war powers resolution vote on January 5, 2027, and scheduled hearings for cabinet officials.",
+   "src": "The Hill",
+   "vis": {
+    "type": "headline",
+    "kicker": "VOTE PLANNED",
+    "big": "War Powers Vote | Set For Jan 5",
+    "sub": "Hearings scheduled",
+    "subAt": "vote",
+    "photo": "img-2.jpg",
+    "see": "US Capitol building",
+    "credit": "File photo: Inester726, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "05-outro",
+   "text": "How should Congress balance war powers with presidential authority? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How should Congress balance war powers?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Flickr User: Kuhnmi, CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Skyline_of_Vedado_Neighborhood_in_Havana,_Cuba.jpg",
+   "title": "Skyline of Vedado Neighborhood in Havana, Cuba.jpg",
+   "q": "Havana skyline"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: The White House, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:President_Trump_Holds_a_News_Conference_on_the_Coronavirus_-_49659240806.jpg",
+   "title": "President Trump Holds a News Conference on the Coronavirus - 49659240806.jpg",
+   "q": "President Trump"
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: Inester726, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:US_Capitol_Building_November_2011_02.jpg",
+   "title": "US Capitol Building November 2011 02.jpg",
+   "q": "US Capitol building"
+  },
+  {
+   "file": "img-3.jpg",
+   "credit": "File photo: Elizabeth K. Joseph from San Francisco, United States, CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Skyline_of_Havana_DSC01711_(37621328844).jpg",
+   "title": "Skyline of Havana DSC01711 (37621328844).jpg",
+   "q": "Havana skyline"
+  },
+  {
+   "file": "img-4.jpg",
+   "credit": "File photo: Antny08, CC0",
+   "page": "https://commons.wikimedia.org/wiki/File:The_US_Capitol_Building_10-23-2026.jpg",
+   "title": "The US Capitol Building 10-23-2026.jpg",
+   "q": "US Capitol building"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: U.S. Army video by Sgt. 1st Class Kenneth Tucceri, Take, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:U_S_Military_and_Royal_Moroccan_Armed_Forces_conduct_small_unmanned_aircraft_system_(sUAS)_cadre_course_(1027127).webm",
+   "title": "U S Military and Royal Moroccan Armed Forces conduct small unmanned aircraft system (sUAS) cadre course (1027127).webm",
+   "q": "US military aircraft",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: U.S. Army video by Sgt. 1st Class Kenneth Tucceri, Take, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:U_S_Military_and_Royal_Moroccan_Armed_Forces_conduct_small_unmanned_aircraft_system_(sUAS)_cadre_course_(1027127).webm",
+   "title": "U S Military and Royal Moroccan Armed Forces conduct small unmanned aircraft system (sUAS) cadre course (1027127).webm",
+   "q": "US military aircraft",
+   "seg": 1
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "FILE FOOTAGE: U.S. Army video by Sgt. 1st Class Kenneth Tucceri, Take, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:U_S_Military_and_Royal_Moroccan_Armed_Forces_conduct_small_unmanned_aircraft_system_(sUAS)_cadre_course_(1027127).webm",
+   "title": "U S Military and Royal Moroccan Armed Forces conduct small unmanned aircraft system (sUAS) cadre course (1027127).webm",
+   "q": "US military aircraft",
+   "seg": 2
+  }
+ ],
+ "ipa": {
+  "Kuh-sar": "kəˈsɑːɹ"
+ },
+ "ms_voice": "en-US-Brian:DragonHDLatestNeural",
+ "ms_fallback": "en-US-BrianNeural",
+ "ms_rate": "+0%",
+ "ms_pitch": "+0Hz",
+ "ms_volume": "+0%",
+ "ms_punch": "soft"
+}
