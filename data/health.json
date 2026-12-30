@@ -1,29 +1,6 @@
 {
  "checks": [
   {
-   "at": "2026-12-25T06:45:56.510Z",
-   "ok": false,
-   "problems": [
-    {
-     "what": "4-hourly long-form is late",
-     "detail": "last one uploaded 10.6 h ago: https://youtube.com/shorts/PFJnAOt0CMM"
-    },
-    {
-     "what": "Run 51731258312 failed",
-     "detail": "Azure voice failed: check AZURE_SPEECH_KEY / region, or the free monthly limit.",
-     "fix": "human",
-     "log": "make\tMake the video\t2026-12-25T06:44:03.9511821Z if (!out) throw new Error('script failed the format gate');\nmake\tMake the video\t2026-12-25T06:44:03.9512547Z Error: script failed the format gate\nmake\tMake the video\t2026-12-25T06:44:03.9573803Z ##[error]Process completed with exit code 1."
-    },
-    {
-     "what": "Run 51721275222 failed",
-     "detail": "Azure voice failed: check AZURE_SPEECH_KEY / region, or the free monthly limit.",
-     "fix": "human",
-     "log": "make\tUNKNOWN STEP\t2026-12-25T05:24:32.2066762Z research \"Partial dam failure sparks Christmas Eve evacuations in Georgia as life-threatening flooding looms\": 0 independent articles ()\nmake\tUNKNOWN STEP\t2026-12-25T05:30:48.0483080Z if (!out) throw new Error('script failed the format gate');\nmake\tUNKNOWN STEP\t2026-12-25T05:30:48.0484052Z Error: script failed the format gate\nmake\tUNKNOWN STEP\t2026-12-25T05:30:48.0599122Z ##[error]Process completed with exit code 1.\nmake\tUNKNOWN STEP\t2026-12-25T05:30:48.8813832Z ^[[36;1mgit commit -qm \"story: $(cat .last-story 2>/dev/null || echo failed run)\"^[[0m\nmake\tUNKNOWN STEP\t2026-12-25T05:30:48.8814486Z ^[[36;1m# several runs can finish together: retry, and on a clash keep this run's records (never fails the run)^[[0m"
-    }
-   ],
-   "actions": []
-  },
-  {
    "at": "2026-12-25T07:23:20.404Z",
    "ok": false,
    "problems": [
@@ -9709,7 +9686,36 @@
     }
    ],
    "actions": []
+  },
+  {
+   "at": "2026-12-30T21:27:53.162Z",
+   "ok": false,
+   "problems": [
+    {
+     "what": "4-hourly long-form is late",
+     "detail": "last one uploaded 10.6 h ago: https://youtube.com/shorts/SPS_QSMAJR4"
+    },
+    {
+     "what": "Run 52829274590 failed",
+     "detail": "The script did not pass the format gate.",
+     "fix": "retry",
+     "log": "make\tMake the video\t2026-12-30T21:26:20.2020313Z if (!out) throw new Error('script failed the format gate');\nmake\tMake the video\t2026-12-30T21:26:20.2022026Z Error: script failed the format gate\nmake\tMake the video\t2026-12-30T21:26:20.2150916Z ##[error]Process completed with exit code 1."
+    },
+    {
+     "what": "Run 52825068883 failed",
+     "detail": "No story passed the fact check this hour (fewer than 2 independent outlets). Nothing was published, on purpose.",
+     "fix": "retry",
+     "log": "make\tUNKNOWN STEP\t2026-12-30T20:08:36.4194570Z (node:3503) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.\nmake\tUNKNOWN STEP\t2026-12-30T20:09:03.5794612Z if (!story) throw new Error('no candidate had 2+ independent sources; nothing made');\nmake\tUNKNOWN STEP\t2026-12-30T20:09:03.5795670Z Error: no candidate had 2+ independent sources; nothing made\nmake\tUNKNOWN STEP\t2026-12-30T20:09:03.5881153Z ##[error]Process completed with exit code 1.\nmake\tUNKNOWN STEP\t2026-12-30T20:09:04.1022835Z ^[[36;1mgit commit -qm \"story: $(cat .last-story 2>/dev/null || echo failed run)\"^[[0m\nmake\tUNKNOWN STEP\t2026-12-30T20:09:04.1023179Z ^[[36;1m# several runs can finish together: retry, and on a clash keep this run's records (never fails the run)^[[0m"
+    },
+    {
+     "what": "Run 52815583446 failed",
+     "detail": "Network or Gemini rate-limit hiccup.",
+     "fix": "retry",
+     "log": "make\tUNKNOWN STEP\t2026-12-30T20:03:43.4430327Z (node:4341) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.\nmake\tUNKNOWN STEP\t2026-12-30T20:07:15.1119429Z   throw new Error('Gemini kept failing');\nmake\tUNKNOWN STEP\t2026-12-30T20:07:15.1120069Z Error: Gemini kept failing\nmake\tUNKNOWN STEP\t2026-12-30T20:07:15.1228938Z ##[error]Process completed with exit code 1.\nmake\tUNKNOWN STEP\t2026-12-30T20:07:16.1781299Z ^[[36;1mgit commit -qm \"story: $(cat .last-story 2>/dev/null || echo failed run)\"^[[0m\nmake\tUNKNOWN STEP\t2026-12-30T20:07:16.1781947Z ^[[36;1m# several runs can finish together: retry, and on a clash keep this run's records (never fails the run)^[[0m"
+    }
+   ],
+   "actions": []
   }
  ],
- "status": "4-hourly long-form is late; Run 52825068883 failed; Run 52815583446 failed"
+ "status": "4-hourly long-form is late; Run 52829274590 failed; Run 52825068883 failed; Run 52815583446 failed"
 }
