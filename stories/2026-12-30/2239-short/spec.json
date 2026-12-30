@@ -1,0 +1,211 @@
+{
+ "id": "2239-short",
+ "flavor": "news",
+ "format": "short",
+ "style": "journalism",
+ "tone": "conflict",
+ "comp": "studio",
+ "voice": "ms:en-US-SerenaMultilingualNeural",
+ "date": "Dec 30, 2026",
+ "region": "Cuba",
+ "title": "Netanyahu Denies Giving Trump Cuba Intel #shorts",
+ "story": "Netanyahu says reports he gave Trump intelligence on Cuba are ‘fake news’",
+ "sources": [
+  "The Independent: https://www.independent.co.uk/news/world/middle-east/netanyahu-trump-cuba-intelligence-strikes-b3110189.html",
+  "KMIB: https://www.kmib.co.kr/en/article/20261230501902",
+  "New York Post: https://nypost.com/2026/12/30/world-news/netanyahu-denies-warning-trump-about-cubas-drone-program-claims-israel-didnt-know-of-threat/",
+  "Newsweek: https://www.newsweek.com/netanyahu-responds-to-report-of-israeli-intelligence-behind-cuba-strikes-12898079",
+  "HuffPost: https://www.huffpost.com/entry/trump-israel-intelligence-cuba-drone-threat_n_6b342768e4b01dd576d7ec6b"
+ ],
+ "image_queries": [
+  "Benjamin Netanyahu",
+  "Port of Havana"
+ ],
+ "footage_queries": [
+  "Havana port Cuba",
+  "US military strikes",
+  "Benjamin Netanyahu office",
+  "Donald Trump Mar-a-Lago",
+  "Port of Havana",
+  "Havana shipyard",
+  "US air strikes Cuba",
+  "Mar-a-Lago resort",
+  "Havana military facility",
+  "White House Oval Office"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "Benjamin Netanyahu denied giving Donald Trump information on weapons in Cuba that led to US strikes.",
+   "src": "The Independent",
+   "vis": {
+    "type": "headline",
+    "kicker": "CUBA STRIKES",
+    "big": "Netanyahu Denies | Giving Trump Intel",
+    "sub": "Fake news claim",
+    "subAt": "denied",
+    "photo": "img-0.jpg",
+    "see": "Benjamin Netanyahu",
+    "credit": "File photo: Office of the Governor of Massachusetts, Public domain"
+   }
+  },
+  {
+   "id": "01-photo",
+   "text": "A Reuters report stated the US president received intelligence that Cuba might attack using Iranian drones.",
+   "src": "KMIB",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-2.mp4",
+    "caption": "Iranian drones reported",
+    "at": "intelligence",
+    "see": "Port of Havana",
+    "credit": "FILE FOOTAGE: Trump White House Archived, 2020, Public domain"
+   }
+  },
+  {
+   "id": "02-number",
+   "text": "US air strikes hit four warehouses at a military facility and naval shipyard in Havana.",
+   "src": "The Independent",
+   "number": 4,
+   "vis": {
+    "type": "number",
+    "title": "Warehouses hit",
+    "items": [
+     {
+      "value": "4",
+      "label": "warehouses",
+      "at": "four"
+     }
+    ],
+    "bg": "clip-3.mp4",
+    "credit": "FILE FOOTAGE: Trump White House Archived, 2020, Public domain"
+   }
+  },
+  {
+   "id": "03-quote",
+   "text": "Netanyahu stated he never spoke to President Trump about any threat from Cuba.",
+   "src": "New York Post",
+   "vis": {
+    "type": "quote",
+    "quote": "Prime Minister Netanyahu never spoke to President Trump about any threat from Cuba",
+    "who": "Netanyahu's office",
+    "at": "spoke",
+    "photo": "clip-0.mp4",
+    "see": "Benjamin Netanyahu",
+    "credit": "FILE FOOTAGE: U.S. Embassy Tel Aviv, 2025, Public domain (US government, DVIDS)",
+    "bg": "clip-0.mp4"
+   }
+  },
+  {
+   "id": "04-photo",
+   "text": "US intelligence reporting over the last year has not corroborated the Israeli report regarding delivered drones.",
+   "src": "HuffPost",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-1.mp4",
+    "caption": "Intelligence unconfirmed",
+    "at": "corroborated",
+    "see": "Donald Trump",
+    "credit": "FILE FOOTAGE: Trump White House Archived, 2020, Public domain"
+   }
+  },
+  {
+   "id": "05-outro",
+   "text": "How should leaders handle unconfirmed intelligence before launching military strikes? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How should leaders handle unconfirmed intelligence before strikes?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Office of the Governor of Massachusetts, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Governor-baker-meets-with-israeli-prime-minister-benjamin-netanyahu-121216_31507668591_o.jpg",
+   "title": "Governor-baker-meets-with-israeli-prime-minister-benjamin-netanyahu-121216 31507668591 o.jpg",
+   "q": "Benjamin Netanyahu"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: Detroit Publishing Co., Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Havana_-_Entrance_to_the_port_(1900).jpg",
+   "title": "Havana - Entrance to the port (1900).jpg",
+   "q": "Port of Havana"
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: Office of the Governor of Massachusetts, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Governor-baker-meets-with-israeli-prime-minister-benjamin-netanyahu-121216_31476799032_o.jpg",
+   "title": "Governor-baker-meets-with-israeli-prime-minister-benjamin-netanyahu-121216 31476799032 o.jpg",
+   "q": "Benjamin Netanyahu"
+  },
+  {
+   "file": "img-3.jpg",
+   "credit": "File photo: Wiki.cullin, CC0",
+   "page": "https://commons.wikimedia.org/wiki/File:Street_view_toward_the_Port_of_Havana_building,_Old_Havana.jpg",
+   "title": "Street view toward the Port of Havana building, Old Havana.jpg",
+   "q": "Port of Havana"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: U.S. Embassy Tel Aviv, 2025, Public domain (US government, DVIDS)",
+   "old": true,
+   "rel": true,
+   "page": "https://www.dvidshub.net/video/976823/us-secretary-state-marco-rubio-visits-western-wall-old-city-jerusalem-accompanied-israeli-prime",
+   "title": "U.S. Secretary of State Marco Rubio visits the Western Wall in the Old City of Jerusalem, accompanied by Israeli Prime Minister Benjamin Netanyahu, on September 14, 2025.",
+   "q": "Benjamin Netanyahu",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: Trump White House Archived, 2020, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:President_Donald_J._Trump_Attends_the_2020_Army_Navy_Game.webm",
+   "title": "President Donald J. Trump Attends the 2020 Army Navy Game.webm",
+   "q": "Donald Trump",
+   "seg": 0
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "FILE FOOTAGE: Trump White House Archived, 2020, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:President_Donald_J._Trump_Attends_the_2020_Army_Navy_Game.webm",
+   "title": "President Donald J. Trump Attends the 2020 Army Navy Game.webm",
+   "q": "Donald Trump",
+   "seg": 1
+  },
+  {
+   "file": "clip-3.mp4",
+   "credit": "FILE FOOTAGE: Trump White House Archived, 2020, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:President_Donald_J._Trump_Attends_the_2020_Army_Navy_Game.webm",
+   "title": "President Donald J. Trump Attends the 2020 Army Navy Game.webm",
+   "q": "Donald Trump",
+   "seg": 2
+  },
+  {
+   "file": "clip-4.mp4",
+   "credit": "FILE FOOTAGE: U.S. Embassy Tel Aviv, 2021, Public domain (US government, DVIDS)",
+   "old": true,
+   "rel": true,
+   "page": "https://www.dvidshub.net/video/796201/us-secretary-state-antony-blinken-arrives-israeli-prime-minister",
+   "title": "U.S. Secretary of State Antony Blinken arrives at the Israeli Prime Minister",
+   "q": "Benjamin Netanyahu office",
+   "seg": 0
+  }
+ ],
+ "ms_voice": "en-US-Serena:DragonHDLatestNeural",
+ "ms_fallback": "en-US-SerenaMultilingualNeural",
+ "ms_rate": "+0%",
+ "ms_pitch": "+0Hz",
+ "ms_volume": "+0%",
+ "ms_punch": "soft"
+}
