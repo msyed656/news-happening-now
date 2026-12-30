@@ -1,0 +1,166 @@
+{
+ "id": "0109-short",
+ "flavor": "care",
+ "format": "short",
+ "style": "journalism",
+ "tone": "conflict",
+ "comp": "studio",
+ "voice": "ms:en-US-BrianNeural",
+ "date": "Dec 30, 2026",
+ "region": "Havana, Cuba",
+ "title": "US Jets Strike Naval Shipyard in Havana As Tensions Rise #shorts",
+ "story": "Life goes on in Havana the day after : The Picture Show",
+ "sources": [
+  "CBS News: https://www.cbsnews.com/news/us-strikes-cuba-havana-photos/",
+  "The Independent: https://www.independent.co.uk/news/world/americas/cuba-trump-us-attack-map-bombed-strike-havana-b3109383.html"
+ ],
+ "image_queries": [
+  "Havana harbor Cuba",
+  "Port of Havana"
+ ],
+ "footage_queries": [
+  "Havana Cuba port",
+  "Havana naval shipyard",
+  "Havana streets Cuba",
+  "Havana cityscape",
+  "Havana coast",
+  "Havana waterfront",
+  "Havana buildings",
+  "Havana harbor",
+  "Cuba military",
+  "Havana Cuba"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "US jets launched an airstrike attacking a Cuban naval shipyard and military facility in Havana.",
+   "src": "CBS News, The Independent",
+   "vis": {
+    "type": "headline",
+    "kicker": "US STRIKE",
+    "big": "Jets Attack | Havana Shipyard",
+    "sub": "Targeting drone and missile program",
+    "subAt": "targeting",
+    "photo": "img-2.jpg",
+    "see": "Port of Havana",
+    "credit": "File photo: AnonymousUnknown author, Public domain"
+   }
+  },
+  {
+   "id": "01-quote",
+   "text": "Donald Trump said the strike was completely successful and all offensive weapons were eliminated.",
+   "src": "The Independent",
+   "vis": {
+    "type": "headline",
+    "big": "Donald Trump, U.S. President",
+    "sub": "",
+    "photo": "img-0.jpg",
+    "see": "Donald Trump",
+    "credit": "File photo: Shealeah Craighead, Public domain"
+   }
+  },
+  {
+   "id": "02-headline",
+   "text": "Cuban President Miguel Diaz-Canel called the move an act of cowardly aggression.",
+   "src": "The Independent",
+   "vis": {
+    "type": "headline",
+    "kicker": "CUBA RESPONDS",
+    "big": "Aggression | Says President",
+    "sub": "Denies developing offensive weapons",
+    "subAt": "agression",
+    "photo": "img-3.jpg",
+    "see": "Miguel Diaz-Canel",
+    "credit": "File photo: Detroit Publishing Co., Public domain"
+   }
+  },
+  {
+   "id": "03-number",
+   "text": "The Independent notes this is the most direct confrontation since the Bay of Pigs over six decades ago.",
+   "src": "The Independent",
+   "vis": {
+    "type": "number",
+    "title": "Decades Since Direct Clash",
+    "items": [
+     {
+      "value": "6",
+      "label": "decades since Bay of Pigs",
+      "at": "decades"
+     }
+    ]
+   }
+  },
+  {
+   "id": "04-quote",
+   "text": "Democratic senator Adam Schiff stated that Congress has not authorized the use of military force.",
+   "src": "The Independent",
+   "vis": {
+    "type": "quote",
+    "quote": "Congress has not authorized the use of military force against Cuba.",
+    "who": "Adam Schiff, Democratic Senator",
+    "at": "Congress"
+   },
+   "say": "Democratic senator Adam Shif stated that Congress has not authorized the use of military force."
+  },
+  {
+   "id": "05-photo",
+   "text": "A UK spokesperson said the government is concerned about the developments and not involved.",
+   "src": "The Independent",
+   "vis": {
+    "type": "photo",
+    "photo": "img-1.jpg",
+    "caption": "UK government responds to strikes",
+    "at": "concerned",
+    "see": "London skyline",
+    "credit": "File photo: Diliff, CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "06-outro",
+   "text": "How will Congress respond to these strikes? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How will Congress respond to these strikes?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Shealeah Craighead, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Donald_Trump_official_portrait.jpg",
+   "title": "Donald Trump official portrait.jpg",
+   "q": "Donald Trump"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: Diliff, CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:London_Skyline_from_Waterloo_Bridge,_London,_UK_-_Diliff.jpg",
+   "title": "London Skyline from Waterloo Bridge, London, UK - Diliff.jpg",
+   "q": "London skyline"
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: AnonymousUnknown author, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Havana_Harbor,_Cuba_-_1898.jpg",
+   "title": "Havana Harbor, Cuba - 1898.jpg",
+   "q": "Havana harbor Cuba"
+  },
+  {
+   "file": "img-3.jpg",
+   "credit": "File photo: Detroit Publishing Co., Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Havana_-_Entrance_to_the_port_(1900).jpg",
+   "title": "Havana - Entrance to the port (1900).jpg",
+   "q": "Port of Havana"
+  }
+ ],
+ "clips": [],
+ "ms_voice": "en-US-Brian:DragonHDLatestNeural",
+ "ms_fallback": "en-US-BrianNeural",
+ "ms_rate": "+0%",
+ "ms_pitch": "+0Hz",
+ "ms_volume": "+0%",
+ "ms_punch": "soft"
+}
