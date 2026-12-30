@@ -1,0 +1,220 @@
+{
+ "id": "0138-short",
+ "flavor": "news",
+ "format": "short",
+ "style": "editorial",
+ "tone": "conflict",
+ "comp": "studio",
+ "voice": "ms:en-US-SerenaMultilingualNeural",
+ "date": "Dec 30, 2026",
+ "region": "Havana, Cuba",
+ "title": "US Allies and Foes Unite at UN Against Trump's Cuba Strikes #shorts",
+ "story": "U.S. allies and foes unite at UN against Trump's Cuba strikes",
+ "sources": [
+  "The Hill: https://thehill.com/homenews/administration/6304225-trump-warns-cuba-military-strikes/",
+  "CBS News: https://www.cbsnews.com/news/cuba-us-military-strikes/",
+  "Euronews: https://www.euronews.com/2026/12/29/cuba-defiant-as-trump-threatens-to-go-all-the-way-with-more-us-air-strikes",
+  "The Independent: https://www.independent.co.uk/news/world/americas/us-politics/trump-cuba-attack-france-britain-un-meeting-mike-waltz-b3109776.html",
+  "BBC: https://www.bbc.co.uk/news/articles/cwe99ne5gngdo?at_medium=RSS&at_campaign=rss"
+ ],
+ "image_queries": [
+  "Havana skyline",
+  "United Nations Security Council"
+ ],
+ "footage_queries": [
+  "Havana Port",
+  "US F35 fighter jet",
+  "United Nations headquarters",
+  "Havana Cuba",
+  "US Capitol building",
+  "Mar a Lago",
+  "Cuban flag",
+  "White House",
+  "US Navy ship",
+  "Havana streets"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "U.S. fighter jets dropped 32 guided bombs on military facilities in Havana early Monday.",
+   "src": "CBS News",
+   "vis": {
+    "type": "headline",
+    "kicker": "CUBA STRIKES",
+    "big": "U.S. Bombs Havana | 32 Guided Bombs",
+    "sub": "Fighter jets targeted military facilities.",
+    "subAt": "Havana",
+    "photo": "img-0.jpg",
+    "see": "Havana skyline",
+    "credit": "File photo: Flickr User: Kuhnmi, CC BY 2.0"
+   }
+  },
+  {
+   "id": "01-quote",
+   "text": "Defense Secretary Pete Hegseth says the strikes destroyed a covert weapons program.",
+   "src": "CBS News",
+   "vis": {
+    "type": "quote",
+    "quote": "We know Cuba has been covertly procuring, assembling, storing, and testing these attack drones.",
+    "who": "Pete Hegseth, Defense Secretary",
+    "at": "destroyed",
+    "photo": "img-1.jpg",
+    "see": "Pete Hegseth",
+    "credit": "File photo: Gage Skidmore, CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "02-headline",
+   "text": "President Trump stated, \"Now we’ll be talking... And if it doesn’t happen to our satisfaction, we’re not finished.\"",
+   "src": "The Hill",
+   "vis": {
+    "type": "headline",
+    "kicker": "U.S. WARNING",
+    "big": "Trump Warns | We May Go All The Way",
+    "sub": "Further military actions are possible.",
+    "subAt": "way",
+    "photo": "img-4.jpg",
+    "see": "Donald Trump",
+    "credit": "File photo: Elizabeth K. Joseph from San Francisco, United States, CC BY 2.0"
+   }
+  },
+  {
+   "id": "03-quote",
+   "text": "Cuban President Miguel Díaz-Canel Bermúdez stated, \"Cuba has neither acquired nor developed offensive weapons to attack U.S. territory, and it will not do so in the future.\"",
+   "src": "CBS News",
+   "vis": {
+    "type": "quote",
+    "quote": "Cuba has neither acquired nor developed offensive weapons to attack U.S. territory, and it will not do so in the future.",
+    "who": "Miguel Díaz-Canel Bermúdez, Cuban President",
+    "photo": "img-2.jpg",
+    "see": "Miguel Diaz-Canel",
+    "credit": "File photo: Press Service of the President of the Republic of Azerbaijan, CC BY 4.0"
+   }
+  },
+  {
+   "id": "04-versus",
+   "text": "U.S. allies including Britain and France urged the U.S. to respect Cuban sovereignty.",
+   "src": "Euronews",
+   "vis": {
+    "type": "versus",
+    "left": {
+     "label": "U.S.",
+     "value": "Military strikes",
+     "at": "U.S."
+    },
+    "right": {
+     "label": "Allies",
+     "value": "Respect sovereignty",
+     "at": "Britain"
+    }
+   }
+  },
+  {
+   "id": "05-headline",
+   "text": "The UN Security Council held an emergency meeting requested by Russia and China.",
+   "src": "Euronews",
+   "vis": {
+    "type": "headline",
+    "kicker": "U.N. MEETING",
+    "big": "Security Council | Emergency Meeting",
+    "sub": "Russia and China called the session.",
+    "subAt": "meeting",
+    "photo": "img-3.jpg",
+    "see": "United Nations Security Council",
+    "credit": "File photo: usepagov, Public domain"
+   }
+  },
+  {
+   "id": "06-outro",
+   "text": "How should international allies respond when superpowers take unilateral military action? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How should allies respond to unilateral military action?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Flickr User: Kuhnmi, CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Skyline_of_Vedado_Neighborhood_in_Havana,_Cuba.jpg",
+   "title": "Skyline of Vedado Neighborhood in Havana, Cuba.jpg",
+   "q": "Havana skyline"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: Gage Skidmore, CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Pete_Hegseth_by_Gage_Skidmore_2.jpg",
+   "title": "Pete Hegseth by Gage Skidmore 2.jpg",
+   "q": "Pete Hegseth"
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: Press Service of the President of the Republic of Azerbaijan, CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Ilham_Aliyev_met_with_President_of_Cuba_Miguel_Diaz-Canel_02.jpg",
+   "title": "Ilham Aliyev met with President of Cuba Miguel Diaz-Canel 02.jpg",
+   "q": "Miguel Diaz-Canel"
+  },
+  {
+   "file": "img-3.jpg",
+   "credit": "File photo: usepagov, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:United_Nations_Security_Council_on_Food_Security_and_Climate_Change_on_13_February_2024_-_2.jpg",
+   "title": "United Nations Security Council on Food Security and Climate Change on 13 February 2024 - 2.jpg",
+   "q": "United Nations Security Council"
+  },
+  {
+   "file": "img-4.jpg",
+   "credit": "File photo: Elizabeth K. Joseph from San Francisco, United States, CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Skyline_of_Havana_DSC01711_(37621328844).jpg",
+   "title": "Skyline of Havana DSC01711 (37621328844).jpg",
+   "q": "Havana skyline"
+  },
+  {
+   "file": "img-5.jpg",
+   "credit": "File photo: usepagov, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:United_Nations_Security_Council_on_Food_Security_and_Climate_Change_on_13_February_2024_-_32.jpg",
+   "title": "United Nations Security Council on Food Security and Climate Change on 13 February 2024 - 32.jpg",
+   "q": "United Nations Security Council"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: Video by NAVCENT Public Affairs, 2022, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:U.S._Navy_footage_of_IRGC_ship_Shahid_Baziar_towing_a_Saildrone_Explorer.webm",
+   "title": "U.S. Navy footage of IRGC ship Shahid Baziar towing a Saildrone Explorer.webm",
+   "q": "US Navy ship",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: Video by NAVCENT Public Affairs, 2022, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:U.S._Navy_footage_of_IRGC_ship_Shahid_Baziar_towing_a_Saildrone_Explorer.webm",
+   "title": "U.S. Navy footage of IRGC ship Shahid Baziar towing a Saildrone Explorer.webm",
+   "q": "US Navy ship",
+   "seg": 1
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "FILE FOOTAGE: Video by NAVCENT Public Affairs, 2022, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:U.S._Navy_footage_of_IRGC_ship_Shahid_Baziar_towing_a_Saildrone_Explorer.webm",
+   "title": "U.S. Navy footage of IRGC ship Shahid Baziar towing a Saildrone Explorer.webm",
+   "q": "US Navy ship",
+   "seg": 2
+  }
+ ],
+ "ms_voice": "en-US-Serena:DragonHDLatestNeural",
+ "ms_fallback": "en-US-SerenaMultilingualNeural",
+ "ms_rate": "+0%",
+ "ms_pitch": "+0Hz",
+ "ms_volume": "+0%",
+ "ms_punch": "soft"
+}
