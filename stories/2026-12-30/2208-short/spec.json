@@ -1,0 +1,224 @@
+{
+ "id": "2208-short",
+ "flavor": "care",
+ "format": "short",
+ "style": "editorial",
+ "tone": "serious",
+ "comp": "studio",
+ "voice": "ms:en-US-BrianNeural",
+ "date": "Dec 30, 2026",
+ "region": "California",
+ "title": "Massive Winter Storm Brings Flash Flooding and Blizzard Conditions to California #shorts",
+ "story": "Blizzard conditions and flooding hit California while southern areas prepare for heavy rain",
+ "sources": [
+  "The Daily News: https://www.ironmountaindailynews.com/news/2026/12/blizzard-conditions-and-flooding-hit-california/",
+  "Yahoo: https://www.yahoo.com/news/weather-news/articles/massive-storm-slams-bay-area-181404768.html",
+  "The Sentinel: https://sentinelcolorado.com/nation-world/nation/massive-storm-lands-in-california-as-state-braces-for-flooding-and-blizzard-conditions/",
+  "CNN: https://www.cnn.com/weather/live-news/california-storms-rain-snow-el-nino"
+ ],
+ "image_queries": [
+  "Marin County flood California",
+  "Highway 1 Big Sur"
+ ],
+ "footage_queries": [
+  "California flash flooding",
+  "Marin County flood",
+  "Big Sur Highway 1",
+  "San Francisco International Airport",
+  "South Lake Tahoe snow",
+  "Russian River flood",
+  "San Jose flooding",
+  "Santa Cruz County rain",
+  "San Anselmo flood",
+  "Guadalupe River California"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "A massive winter storm brought flash flooding to California’s northern coast, and Marin County was deluged with streets under 3 feet of water.",
+   "src": "The Daily News",
+   "vis": {
+    "type": "headline",
+    "kicker": "CALIFORNIA FLOOD",
+    "big": "Streets Under | 3 Feet of Water",
+    "sub": "Massive winter storm hits",
+    "subAt": "storm",
+    "photo": "img-0.jpg",
+    "see": "Marin County California",
+    "credit": "File photo: Lukehewitt, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "01-number",
+   "text": "Nearly 6 inches of rain flooded rivers and roads, while mountain areas faced blinding snow.",
+   "src": "The Sentinel",
+   "vis": {
+    "type": "number",
+    "title": "Rainfall and Snow",
+    "items": [
+     {
+      "value": "6",
+      "label": "inches of rain",
+      "at": "inches"
+     }
+    ],
+    "bg": "clip-3.mp4",
+    "credit": "FILE FOOTAGE: U.S. Coast Guard Southwest, 2020, Public domain (US government, DVIDS)"
+   }
+  },
+  {
+   "id": "02-photo",
+   "text": "High winds caused flight delays at San Francisco International Airport, where the wettest hour ever was recorded.",
+   "src": "The Daily News",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-0.mp4",
+    "see": "San Francisco International Airport",
+    "caption": "Flight delays at SFO",
+    "at": "Airport",
+    "credit": "FILE FOOTAGE: U.S. Coast Guard Southwest, 2020, Public domain (US government, DVIDS)"
+   }
+  },
+  {
+   "id": "03-headline",
+   "text": "A nearly 50-mile stretch of Highway 1 was closed in Big Sur due to mudslides.",
+   "src": "The Daily News",
+   "vis": {
+    "type": "headline",
+    "kicker": "ROAD CLOSURES",
+    "big": "Highway 1 | Closed in Big Sur",
+    "sub": "Mudslides block travel",
+    "subAt": "Big",
+    "photo": "clip-1.mp4",
+    "see": "Big Sur California",
+    "credit": "Footage: Yelderberry (talk), 2026, CC BY-SA 4.0"
+   }
+  },
+  {
+   "text": "According to The Sentinel, Marin County temporarily issued an evacuation order for residents near San Anselmo Creek while Santa Cruz County received nearly 6 inches of rain.",
+   "src": "The Sentinel",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-2.mp4",
+    "caption": "Evacuation Orders Issued",
+    "see": "San Anselmo Creek",
+    "credit": "FILE FOOTAGE: U.S. Coast Guard PADET Tampa Bay, 2016, Public domain (US government, DVIDS)"
+   },
+   "id": "04-photo"
+  },
+  {
+   "id": "05-quote",
+   "text": "In Sonoma County, deputies rescued a woman and her cat from a floating car drifting into the Russian River. What do you think? Tell us in the comments. Follow for news every hour.",
+   "src": "CNN",
+   "vis": {
+    "type": "outro",
+    "quote": "Parks, the woman, and one very terrified cat were successfully rescued",
+    "who": "Sonoma County Sheriff's Office",
+    "at": "rescued",
+    "q": "What do you think?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Lukehewitt, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:California_Quail._Marin_County,_CA._02.jpg",
+   "title": "California Quail. Marin County, CA. 02.jpg",
+   "q": "Marin County California"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: Charles Kennard, CC BY 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Elliott_Preserve_San_Anselmo_Creek,_Fairfax,_CA_11.96_Charles_Kennard.jpg",
+   "title": "Elliott Preserve San Anselmo Creek, Fairfax, CA 11.96 Charles Kennard.jpg",
+   "q": "San Anselmo Creek"
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: Henrique Pinto from Recife, Brazil, CC0",
+   "page": "https://commons.wikimedia.org/wiki/File:Highway_1,_Big_Sur_(10936555564).jpg",
+   "title": "Highway 1, Big Sur (10936555564).jpg",
+   "q": "Highway 1 Big Sur"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: U.S. Coast Guard Southwest, 2020, Public domain (US government, DVIDS)",
+   "old": true,
+   "rel": true,
+   "page": "https://www.dvidshub.net/video/771206/coast-guard-rescues-2-adults-child-stranded-boat-marsh-near-fremont",
+   "title": "Coast Guard rescues 2 adults, child from stranded boat in marsh near Fremont",
+   "q": "San Francisco International Airport",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "Footage: Yelderberry (talk), 2026, CC BY-SA 4.0",
+   "old": false,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:California_Academy_of_Sciences_-_Steinhart_Aquarium_2026-12-26_7.webm",
+   "title": "California Academy of Sciences - Steinhart Aquarium 2026-12-26 7.webm",
+   "q": "Big Sur California",
+   "seg": 0
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "FILE FOOTAGE: U.S. Coast Guard PADET Tampa Bay, 2016, Public domain (US government, DVIDS)",
+   "old": true,
+   "rel": true,
+   "page": "https://www.dvidshub.net/video/482152/coast-guard-rescues-man-after-boat-takes-water",
+   "title": "Coast Guard rescues man after boat takes on water",
+   "q": "Marin County flood",
+   "seg": 0
+  },
+  {
+   "file": "clip-3.mp4",
+   "credit": "FILE FOOTAGE: U.S. Coast Guard Southwest, 2020, Public domain (US government, DVIDS)",
+   "old": true,
+   "rel": true,
+   "page": "https://www.dvidshub.net/video/770670/coast-guard-medevacs-51-year-old-man-fishing-boat-near-farallon-islands",
+   "title": "Coast Guard medevacs 51-year-old man from fishing boat near Farallon Islands",
+   "q": "San Francisco International Airport",
+   "seg": 0
+  },
+  {
+   "file": "clip-4.mp4",
+   "credit": "FILE FOOTAGE: Eric, 2015, CC BY 3.0",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Riding_Highway_84-35_near_Alice%27s_Restaurant.webm",
+   "title": "Riding Highway 84-35 near Alice's Restaurant.webm",
+   "q": "Highway 1 Big Sur",
+   "seg": 0
+  },
+  {
+   "file": "clip-5.mp4",
+   "credit": "FILE FOOTAGE: Eric, 2015, CC BY 3.0",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Riding_Highway_84-35_near_Alice%27s_Restaurant.webm",
+   "title": "Riding Highway 84-35 near Alice's Restaurant.webm",
+   "q": "Highway 1 Big Sur",
+   "seg": 1
+  },
+  {
+   "file": "clip-6.mp4",
+   "credit": "FILE FOOTAGE: Eric, 2015, CC BY 3.0",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Riding_Highway_84-35_near_Alice%27s_Restaurant.webm",
+   "title": "Riding Highway 84-35 near Alice's Restaurant.webm",
+   "q": "Highway 1 Big Sur",
+   "seg": 2
+  }
+ ],
+ "ms_voice": "en-US-Brian:DragonHDLatestNeural",
+ "ms_fallback": "en-US-BrianNeural",
+ "ms_rate": "+0%",
+ "ms_pitch": "+0Hz",
+ "ms_volume": "+0%",
+ "ms_punch": "soft"
+}
