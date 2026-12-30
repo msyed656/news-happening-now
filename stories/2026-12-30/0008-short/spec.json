@@ -1,0 +1,190 @@
+{
+ "id": "0008-short",
+ "flavor": "news",
+ "format": "short",
+ "style": "journalism",
+ "tone": "tragedy",
+ "comp": "studio",
+ "voice": "ms:en-US-SerenaMultilingualNeural",
+ "date": "Dec 30, 2026",
+ "region": "California",
+ "title": "California Storms Bring Up To 12 Feet Of Snow And Flooding #shorts",
+ "story": "12 feet of snow? California braces for 'unrelenting' storms",
+ "sources": [
+  "Yahoo: https://www.yahoo.com/news/weather-news/articles/california-storms-bring-heavy-rain-211500067.html?ncid=crm_47558-2122410-20261228-0--A",
+  "PBS News: https://www.pbs.org/newshour/nation/monster-storms-take-aim-at-california-with-huge-amounts-of-rain-and-snow-possible"
+ ],
+ "image_queries": [
+  "Sierra Nevada mountains snow",
+  "California flooding rain"
+ ],
+ "footage_queries": [
+  "California snowstorm",
+  "Sierra Nevada blizzard",
+  "California flooding",
+  "Caples Lake Resort",
+  "East Coast noreaster",
+  "Virginia power outages",
+  "Death Valley rain",
+  "Weed train derailment",
+  "Lake Tahoe snow",
+  "Los Angeles rain"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "Up to 12 feet of snow could pile up in California as relentless storms slam the state.",
+   "src": "Yahoo",
+   "vis": {
+    "type": "headline",
+    "kicker": "CALIFORNIA SNOW",
+    "big": "12 Feet Of Snow | Expected In Sierra",
+    "sub": "Up to 12 feet",
+    "subAt": "feet",
+    "photo": "img-1.jpg",
+    "see": "Sierra Nevada snow",
+    "credit": "File photo: GOES imagery: CSU/CIRA &amp; NOAA, Public domain"
+   }
+  },
+  {
+   "id": "01-photo",
+   "text": "Yahoo reports that atmospheric rivers are driving a prolonged siege of rain and blizzard conditions.",
+   "src": "Yahoo",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-0.mp4",
+    "caption": "Blizzard conditions in the Sierra",
+    "at": "blizzard",
+    "see": "Sierra Nevada blizzard",
+    "credit": "FILE FOOTAGE: Forest Service, 2025, Public domain (US government, DVIDS)"
+   }
+  },
+  {
+   "id": "02-photo",
+   "text": "PBS News says high winds caused about a dozen empty railcars to derail north of Weed.",
+   "src": "PBS News",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-1.mp4",
+    "caption": "Railcars derailed north of Weed",
+    "at": "Weed",
+    "see": "Weed train derailment",
+    "credit": "FILE FOOTAGE: Forest Service, 2025, Public domain (US government, DVIDS)"
+   }
+  },
+  {
+   "id": "03-quote",
+   "text": "Zack Taylor with the National Weather Service warns that some mountain communities will be cut off for a week.",
+   "src": "PBS News",
+   "vis": {
+    "type": "quote",
+    "quote": "some of these mountain communities will be effectively cut off for a week",
+    "who": "Zack Taylor, meteorologist",
+    "at": "week",
+    "photo": "img-0.jpg",
+    "see": "National Weather Service",
+    "credit": "FILE FOOTAGE: Forest Service, 2025, Public domain (US government, DVIDS)",
+    "bg": "clip-0.mp4"
+   }
+  },
+  {
+   "id": "04-photo",
+   "text": "Meanwhile, the East Coast continues digging out from a nor'easter that left at least five people dead.",
+   "src": "PBS News",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-2.mp4",
+    "caption": "East Coast nor'easter aftermath",
+    "at": "dead",
+    "see": "East Coast noreaster",
+    "credit": "FILE FOOTAGE: Marine Corps Base Camp Pendleton, 2017, Public domain (US government, DVIDS)"
+   },
+   "say": "Meanwhile, the East Coast continues digging out from a nor-eester that left at least five people dead."
+  },
+  {
+   "id": "05-number",
+   "text": "Over 500,000 customers lost power Tuesday afternoon due to the extreme weather.",
+   "src": "PBS News",
+   "vis": {
+    "type": "number",
+    "title": "Power Outages",
+    "items": [
+     {
+      "value": "500,000",
+      "label": "customers without power",
+      "at": "500,000"
+     }
+    ],
+    "bg": "clip-2.mp4",
+    "credit": "FILE FOOTAGE: Marine Corps Base Camp Pendleton, 2017, Public domain (US government, DVIDS)"
+   }
+  },
+  {
+   "id": "06-outro",
+   "text": "How do mountain communities best prepare for week long cutoffs? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How do mountain communities prepare for week long cutoffs?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Derek Bridges, CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Audubon_National_Weather_Service_station_(6898864570).jpg",
+   "title": "Audubon National Weather Service station (6898864570).jpg",
+   "q": "National Weather Service"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: GOES imagery: CSU/CIRA &amp; NOAA, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Snow_in_the_Sierra_Nevada_Mountains_Glistens_in_the_Morning_Sun_(CIRA_2025-10-16).png",
+   "title": "Snow in the Sierra Nevada Mountains Glistens in the Morning Sun (CIRA 2025-10-16).png",
+   "q": "Sierra Nevada mountains snow"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: Forest Service, 2025, Public domain (US government, DVIDS)",
+   "old": true,
+   "rel": true,
+   "page": "https://www.dvidshub.net/video/996457/aerial-view-snowy-landscape-near-peddler-hill",
+   "title": "Aerial View of Snowy Landscape near Peddler Hill",
+   "q": "Sierra Nevada snow",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: Forest Service, 2025, Public domain (US government, DVIDS)",
+   "old": true,
+   "rel": true,
+   "page": "https://www.dvidshub.net/video/1006201/peak-bagging-pilot-peak-b-roll",
+   "title": "Peak Bagging Pilot Peak (B-Roll)",
+   "q": "Sierra Nevada mountains snow",
+   "seg": 0
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "FILE FOOTAGE: Marine Corps Base Camp Pendleton, 2017, Public domain (US government, DVIDS)",
+   "old": true,
+   "rel": true,
+   "page": "https://www.dvidshub.net/video/511709/camp-pendleton-flooding",
+   "title": "Camp Pendleton Flooding",
+   "q": "California flooding rain",
+   "seg": 0
+  }
+ ],
+ "ipa": {
+  "nor-eester": "nɔɹˈiːstɚ"
+ },
+ "ms_voice": "en-US-Serena:DragonHDLatestNeural",
+ "ms_fallback": "en-US-SerenaMultilingualNeural",
+ "ms_rate": "+0%",
+ "ms_pitch": "+0Hz",
+ "ms_volume": "+0%",
+ "ms_punch": "soft"
+}
