@@ -1,0 +1,147 @@
+{
+ "id": "1108-short",
+ "flavor": "mystery",
+ "format": "short",
+ "style": "journalism",
+ "tone": "tragedy",
+ "comp": "studio",
+ "voice": "ms:en-US-SerenaMultilingualNeural",
+ "date": "Dec 30, 2026",
+ "region": "Burns, Oregon",
+ "title": "Unclear Bodycam Footage After Police Shoot Unarmed Katie Timmerman #shorts",
+ "story": "Two weeks after Burns officer fatally shot Katie Timmerman, bodycam release unclear",
+ "sources": [
+  "KATU: https://katu.com/news/local/two-weeks-after-burns-officer-fatally-shot-katie-timmerman-bodycam-release-unclear-harney-county-district-attorneys-office",
+  "Yahoo: https://www.yahoo.com/news/us/articles/katie-timmerman-unarmed-burns-officer-081837468.html",
+  "Oregon Public Broadcasting: https://www.opb.org/article/2026/12/28/investigators-confirm-katie-timmerman-unarmed-when-shot/",
+  "ABC News: https://abcnews.com/US/woman-fatally-shot-oregon-officer-weapon-police/story?id=139223757"
+ ],
+ "image_queries": [
+  "Burns Oregon",
+  "Oregon State Police"
+ ],
+ "footage_queries": [
+  "Burns Oregon police",
+  "Oregon State Police",
+  "Burns police car",
+  "Harney County courthouse",
+  "Oregon grocery store",
+  "police body camera",
+  "police administrative leave",
+  "police badge",
+  "Oregon highway",
+  "police patrol car"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "A 26-year-old unarmed woman was shot and killed by a police officer in an Oregon parking lot.",
+   "src": "Yahoo, OPB, ABC News",
+   "vis": {
+    "type": "headline",
+    "kicker": "POLICE SHOOTING",
+    "big": "Unarmed Woman Killed | In Oregon Parking Lot",
+    "sub": "Katie Timmerman",
+    "subAt": "Katie",
+    "photo": "img-0.jpg",
+    "see": "Burns Oregon",
+    "credit": "File photo: Richard Bauer, CC BY 2.0"
+   }
+  },
+  {
+   "id": "01-number",
+   "text": "Police say Officer Dustin Beers fired three shots after two verbal warnings on December 15.",
+   "src": "Yahoo, OPB, ABC News",
+   "vis": {
+    "type": "number",
+    "title": "Shots fired",
+    "items": [
+     {
+      "value": "3",
+      "label": "shots fired",
+      "at": "three"
+     }
+    ]
+   }
+  },
+  {
+   "id": "02-photo",
+   "text": "Bystander video shows the officer standing nearby while backup arrived two minutes later to render aid.",
+   "src": "Yahoo, OPB, ABC News",
+   "vis": {
+    "type": "photo",
+    "photo": "img-1.jpg",
+    "caption": "Backup arrived two minutes later",
+    "see": "Oregon State Police",
+    "credit": "File photo: Richard Bauer, CC BY 2.0"
+   }
+  },
+  {
+   "id": "03-headline",
+   "text": "State police expect to finish their investigation soon and hand findings to the district attorney.",
+   "src": "KATU, Yahoo, OPB, ABC News",
+   "vis": {
+    "type": "headline",
+    "kicker": "INVESTIGATION",
+    "big": "Findings Expected | In Coming Week",
+    "sub": "Harney County",
+    "subAt": "Harney",
+    "photo": "img-2.jpg",
+    "see": "Harney County Oregon",
+    "credit": "File photo: Richard Bauer, CC BY 2.0"
+   }
+  },
+  {
+   "text": "According to Yahoo, twenty-six-year-old Katherine Timmerman was traveling from Washington to Utah for the holidays when the incident occurred in Burns, Oregon.",
+   "src": "Yahoo",
+   "vis": {
+    "type": "photo",
+    "photo": "img-0.jpg",
+    "caption": "Holiday Trip Interrupted",
+    "see": "map of route",
+    "credit": "File photo: Richard Bauer, CC BY 2.0"
+   },
+   "id": "04-photo"
+  },
+  {
+   "id": "05-outro",
+   "text": "How can police transparency be improved after critical incidents? Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How can police transparency be improved?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Richard Bauer, CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Burns_Oregon_(12)_(5773399625).jpg",
+   "title": "Burns Oregon (12) (5773399625).jpg",
+   "q": "Burns Oregon"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: Richard Bauer, CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Burns_Oregon_(13)_(5773399693).jpg",
+   "title": "Burns Oregon (13) (5773399693).jpg",
+   "q": "Burns Oregon"
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: Richard Bauer, CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Oregon_State_Police_Dodge_Charger_with_new_livery.jpg",
+   "title": "Oregon State Police Dodge Charger with new livery.jpg",
+   "q": "Oregon State Police"
+  }
+ ],
+ "clips": [],
+ "ms_voice": "en-US-Serena:DragonHDLatestNeural",
+ "ms_fallback": "en-US-SerenaMultilingualNeural",
+ "ms_rate": "+0%",
+ "ms_pitch": "+0Hz",
+ "ms_volume": "+0%",
+ "ms_punch": "soft"
+}
