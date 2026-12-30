@@ -1,0 +1,288 @@
+{
+ "id": "2138-short",
+ "flavor": "mystery",
+ "format": "short",
+ "style": "journalism",
+ "tone": "conflict",
+ "comp": "studio",
+ "voice": "ms:en-US-SerenaMultilingualNeural",
+ "date": "Dec 30, 2026",
+ "region": "Sudan",
+ "title": "UK Calls Out RSF Offensive In Sudan From Ethiopia #shorts",
+ "story": "Foreign Secretary statement on the Rapid Support Forces offensive into Sudan from Ethiopian territory",
+ "sources": [
+  "Anadolu Agency: https://www.aa.com.tr/en/europe/uk-voices-concern-over-rsf-offensive-into-eastern-sudan-from-ethiopian-territory/4175690",
+  "Arab News: https://www.arabnews.com/world/uk-concerned-by-rsf-offensive-from-ethiopia-into-eastern-sudan-3018301",
+  "The Rio Times: https://www.riotimesonline.com/uk-urges-halt-rsf-offensive-gedaref-ethiopia/",
+  "Radio Tamazuj: https://www.radiotamazuj.org/en/news/article/ethiopia-challenges-uk-stance-on-rsf-offensive-into-sudan",
+  "Horseed Media: https://horseedmedia.net/en/uk-rsf-gedaref-ethiopia/429691/"
+ ],
+ "image_queries": [
+  "Sudan flag",
+  "Ethiopia map"
+ ],
+ "footage_queries": [
+  "Sudan conflict",
+  "Ethiopia border",
+  "UN Security Council",
+  "Gedaref State",
+  "Metema border crossing",
+  "Sudanese Armed Forces",
+  "Rapid Support Forces",
+  "Addis Ababa",
+  "Khartoum",
+  "African Union"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "Sudan recalled its ambassador after an offensive spilled across the border from Ethiopia.",
+   "src": "The Rio Times",
+   "vis": {
+    "type": "headline",
+    "kicker": "CROSS BORDER",
+    "big": "Sudan Recalls | Ambassador",
+    "sub": "Tensions rise at the border",
+    "subAt": "ambassador",
+    "photo": "clip-4.mp4",
+    "see": "Sudan flag",
+    "credit": "Footage: Abdel-Moneim Mustafa, Buil, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "01-quote",
+   "text": "UK Foreign Secretary Ed Miliband expressed deep concern over the Rapid Support Forces advance into Gedaref State.",
+   "src": "Arab News",
+   "vis": {
+    "type": "quote",
+    "quote": "I am deeply concerned by the ongoing RSF offensive into Sudan's Gedaref State from Ethiopian territory.",
+    "who": "Ed Miliband, UK Foreign Secretary",
+    "at": "concern",
+    "bg": "clip-0.mp4",
+    "credit": "FILE FOOTAGE: VOA Africa, 2018, Public domain"
+   }
+  },
+  {
+   "id": "02-headline",
+   "text": "Ethiopia's Foreign Ministry noted the attack comes despite Ethiopian Prime Minister Abiy Ahmed promising no such assaults would happen.",
+   "src": "Horseed Media",
+   "vis": {
+    "type": "headline",
+    "kicker": "DIPLOMATIC DISPUTE",
+    "big": "Broken | Promises",
+    "sub": "Assurances from leadership",
+    "subAt": "promises",
+    "photo": "clip-0.mp4",
+    "see": "Abiy Ahmed",
+    "credit": "FILE FOOTAGE: VOA Africa, 2018, Public domain"
+   },
+   "say": "Ethiopia's Foreign Ministry noted the attack comes despite Ethiopian Prime Minister uh-bee ah-med promising no such assaults would happen."
+  },
+  {
+   "id": "03-versus",
+   "text": "Ethiopia rejected the UK statement, saying it lacked fairness and ignored regional security concerns.",
+   "src": "Anadolu Agency",
+   "vis": {
+    "type": "versus",
+    "left": {
+     "label": "UK",
+     "value": "Deeply concerned",
+     "at": "UK"
+    },
+    "right": {
+     "label": "Ethiopia",
+     "value": "Lacked objectivity",
+     "at": "Ethiopia"
+    },
+    "bg": "clip-2.mp4",
+    "credit": "FILE FOOTAGE: VOA Africa, 2018, Public domain"
+   }
+  },
+  {
+   "id": "04-headline",
+   "text": "The UN Security Council held a private meeting as thousands of people fled the renewed fighting.",
+   "src": "Arab News",
+   "vis": {
+    "type": "headline",
+    "kicker": "UN BRIEFING",
+    "big": "Security Council | Meets",
+    "sub": "Thousands flee violence",
+    "subAt": "Council",
+    "photo": "clip-2.mp4",
+    "see": "UN Security Council",
+    "credit": "FILE FOOTAGE: VOA Africa, 2018, Public domain"
+   }
+  },
+  {
+   "id": "05-headline",
+   "text": "Associated Press states independent verification of these cross border claims is not yet possible.",
+   "src": "Horseed Media",
+   "vis": {
+    "type": "headline",
+    "kicker": "UNVERIFIED CLAIMS",
+    "big": "Independent | Verification Lacking",
+    "sub": "AP cannot confirm",
+    "subAt": "verification",
+    "photo": "clip-1.mp4",
+    "see": "Gedaref State",
+    "credit": "FILE FOOTAGE: VOA Africa, 2018, Public domain"
+   }
+  },
+  {
+   "id": "06-outro",
+   "text": "How can neighbouring nations prevent border conflicts from escalating? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How to stop border conflicts escalating?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: U.S. Department of State from United States, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Secretary_Blinken_Participates_in_the_UN_Security_Council_Meeting_on_Climate_and_Security_(51507096186).jpg",
+   "title": "Secretary Blinken Participates in the UN Security Council Meeting on Climate and Security (51507096186).jpg",
+   "q": "UN Security Council"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: Aerra Carnicom, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:CGI_Sudan_Flag.png",
+   "title": "CGI Sudan Flag.png",
+   "q": "Sudan flag"
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: Thomas Fuhrmann, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Sunrise_at_Ethiopia%C2%B4s_salt_flats.jpg",
+   "title": "Sunrise at Ethiopia´s salt flats.jpg",
+   "q": "Ethiopia map"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: VOA Africa, 2018, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Ethiopia%E2%80%99s_Abiy_Ahmed_and_the_Diaspora.webm",
+   "title": "Ethiopia’s Abiy Ahmed and the Diaspora.webm",
+   "q": "Abiy Ahmed",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: VOA Africa, 2018, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Ethiopia%E2%80%99s_Abiy_Ahmed_and_the_Diaspora.webm",
+   "title": "Ethiopia’s Abiy Ahmed and the Diaspora.webm",
+   "q": "Abiy Ahmed",
+   "seg": 1
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "FILE FOOTAGE: VOA Africa, 2018, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Ethiopia%E2%80%99s_Abiy_Ahmed_and_the_Diaspora.webm",
+   "title": "Ethiopia’s Abiy Ahmed and the Diaspora.webm",
+   "q": "Abiy Ahmed",
+   "seg": 2
+  },
+  {
+   "file": "clip-3.mp4",
+   "credit": "FILE FOOTAGE: U.S. Air Force video by Tech. Sgt. Giovanni Sims, Take, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Allied_Forces_integrate_rapid_HIMARS_capability_during_Cobra_Gold_2026_(997939).webm",
+   "title": "Allied Forces integrate rapid HIMARS capability during Cobra Gold 2026 (997939).webm",
+   "q": "Rapid Support Forces",
+   "seg": 0
+  },
+  {
+   "file": "clip-4.mp4",
+   "credit": "Footage: Abdel-Moneim Mustafa, Buil, CC BY-SA 4.0",
+   "old": false,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Bank_of_Khartoum_Headquarters_Khartoum_Sudan_1987_Designed_by_Abdel-Moneim_Mustafa_7.webm",
+   "title": "Bank of Khartoum Headquarters Khartoum Sudan 1987 Designed by Abdel-Moneim Mustafa 7.webm",
+   "q": "Khartoum",
+   "seg": 0
+  },
+  {
+   "file": "clip-5.mp4",
+   "credit": "FILE FOOTAGE: VOA Africa, 2010, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:New_African_Union_Leadership.webm",
+   "title": "New African Union Leadership.webm",
+   "q": "African Union",
+   "seg": 0
+  },
+  {
+   "file": "clip-6.mp4",
+   "credit": "FILE FOOTAGE: VOA Africa, 2010, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:New_African_Union_Leadership.webm",
+   "title": "New African Union Leadership.webm",
+   "q": "African Union",
+   "seg": 1
+  },
+  {
+   "file": "clip-7.mp4",
+   "credit": "FILE FOOTAGE: VOA Africa, 2010, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:New_African_Union_Leadership.webm",
+   "title": "New African Union Leadership.webm",
+   "q": "African Union",
+   "seg": 2
+  },
+  {
+   "file": "clip-8.mp4",
+   "credit": "FILE FOOTAGE: U.S. Air Force video by Airman 1st Class Olivia Marino, Take, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Social_Media_Reel_-_Ethiopia_Minister_of_Defense_on_ALCS_26_(1016467).webm",
+   "title": "Social Media Reel - Ethiopia Minister of Defense on ALCS 26 (1016467).webm",
+   "q": "Ethiopia map",
+   "seg": 0
+  },
+  {
+   "file": "clip-9.mp4",
+   "credit": "FILE FOOTAGE: U.S. Air Force video by Airman 1st Class Olivia Marino, Take, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Social_Media_Reel_-_Ethiopia_Minister_of_Defense_on_ALCS_26_(1016467).webm",
+   "title": "Social Media Reel - Ethiopia Minister of Defense on ALCS 26 (1016467).webm",
+   "q": "Ethiopia map",
+   "seg": 1
+  },
+  {
+   "file": "clip-10.mp4",
+   "credit": "FILE FOOTAGE: U.S. Air Force video by Airman 1st Class Olivia Marino, Take, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Social_Media_Reel_-_Ethiopia_Minister_of_Defense_on_ALCS_26_(1016467).webm",
+   "title": "Social Media Reel - Ethiopia Minister of Defense on ALCS 26 (1016467).webm",
+   "q": "Ethiopia map",
+   "seg": 2
+  }
+ ],
+ "ipa": {
+  "Gedaref": "ɡɛˈdɑːɹɛf",
+  "uh-bee": "əˈbiː",
+  "ah-med": "ɑːˈmɛd"
+ },
+ "ms_voice": "en-US-Serena:DragonHDLatestNeural",
+ "ms_fallback": "en-US-SerenaMultilingualNeural",
+ "ms_rate": "+0%",
+ "ms_pitch": "+0Hz",
+ "ms_volume": "+0%",
+ "ms_punch": "soft"
+}
