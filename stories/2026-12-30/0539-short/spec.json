@@ -1,0 +1,255 @@
+{
+ "id": "0539-short",
+ "flavor": "care",
+ "format": "short",
+ "style": "journalism",
+ "tone": "conflict",
+ "comp": "studio",
+ "voice": "ms:en-US-BrianNeural",
+ "date": "Dec 30, 2026",
+ "region": "Havana, Cuba",
+ "title": "US Strikes Havana Naval Facility; Cuba Severs Diplomatic Ties #shorts",
+ "story": "Trump says patience with 'Cuban dictatorship is not unlimited' as UN condemns American strikes",
+ "sources": [
+  "CNBC: https://www.cnbc.com/2026/12/30/us-cuba-attack-trump-un.html",
+  "Herald Business: https://biz.heraldcorp.com/article/10984217",
+  "The Economic Times: https://economictimes.indiatimes.com/news/international/world-news/trump-says-us-patience-with-cuba-is-not-unlimited/articleshow/137155154.cms",
+  "Euronews: https://www.euronews.com/2026/12/29/cuba-defiant-as-trump-threatens-to-go-all-the-way-with-more-us-air-strikes",
+  "The Hill: https://thehill.com/policy/defense/6304518-cuba-attack-trump-bomb-havana-dod/"
+ ],
+ "image_queries": [
+  "Havana harbor",
+  "Donald Trump"
+ ],
+ "footage_queries": [
+  "Havana naval shipyard",
+  "US Air Force F-35",
+  "Donald Trump",
+  "Miguel Diaz-Canel",
+  "United Nations headquarters",
+  "Havana military facility",
+  "US fighter aircraft",
+  "Marco Rubio",
+  "Havana cityscape",
+  "US military base"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "The United States military launched air strikes on a naval shipyard in Havana, Cuba, on Monday.",
+   "src": "Euronews, The Hill",
+   "vis": {
+    "type": "headline",
+    "kicker": "US STRIKES CUBA",
+    "big": "MILITARY FACILITY | TARGETED IN HAVANA",
+    "sub": "Diplomatic ties severed after operation",
+    "subAt": "severed",
+    "photo": "img-0.jpg",
+    "see": "Havana harbor",
+    "credit": "File photo: Unknown author, Public domain"
+   }
+  },
+  {
+   "id": "01-number",
+   "text": "Four F-35 aircraft dropped 32 bombs in an operation the U.S. claims destroyed an offensive drone and missile program.",
+   "src": "The Hill, Euronews",
+   "vis": {
+    "type": "number",
+    "title": "Operation stats",
+    "items": [
+     {
+      "value": "4",
+      "label": "F-35 aircraft",
+      "at": "Four"
+     },
+     {
+      "value": "32",
+      "label": "bombs dropped",
+      "at": "32"
+     }
+    ],
+    "bg": "clip-0.mp4",
+    "credit": "FILE FOOTAGE: 31st Marine Expeditionary Unit, 2024, Public domain (US government, DVIDS)"
+   }
+  },
+  {
+   "id": "02-quote",
+   "text": "President Trump said that America's patience in tolerating the Cuban dictatorship is not unlimited.",
+   "src": "CNBC, The Economic Times",
+   "vis": {
+    "type": "quote",
+    "quote": "America's patience in tolerating the Cuban dictatorship is not unlimited",
+    "who": "Donald Trump, President",
+    "at": "patience"
+   }
+  },
+  {
+   "id": "03-photo",
+   "text": "Cuban President Miguel Díaz-Canel responded to the strikes by saying, \"Nobody here surrenders, damn it!\"",
+   "src": "Euronews",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-0.mp4",
+    "caption": "Cuban President Miguel Díaz-Canel",
+    "at": "Díaz-Canel",
+    "see": "Miguel Díaz-Canel",
+    "credit": "FILE FOOTAGE: 31st Marine Expeditionary Unit, 2024, Public domain (US government, DVIDS)"
+   }
+  },
+  {
+   "id": "04-photo",
+   "text": "UN Secretary-General António Guterres stated the strike was a violation of international law.",
+   "src": "CNBC",
+   "vis": {
+    "type": "photo",
+    "photo": "img-2.jpg",
+    "caption": "United Nations Headquarters",
+    "at": "Guterres",
+    "see": "United Nations headquarters",
+    "credit": "File photo: John Samuel, CC BY-SA 4.0"
+   },
+   "say": "UN Secretary-General António Goo-ter-ess stated the strike was a violation of international law."
+  },
+  {
+   "id": "05-outro",
+   "text": "How can international diplomacy de-escalate this conflict now? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How can international diplomacy de-escalate this conflict?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Unknown author, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Havana_Harbor_-_View_of_cofferdam_work_at_%22Maine%22.jpg",
+   "title": "Havana Harbor - View of cofferdam work at \"Maine\".jpg",
+   "q": "Havana harbor"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: Khamenei.ir, CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Visit_by_Cuban_President_Miguel_D%C3%ADaz-Canel_to_Khamenei%27s_office_in_2023_(8)_(cropped).jpg",
+   "title": "Visit by Cuban President Miguel Díaz-Canel to Khamenei's office in 2023 (8) (cropped).jpg",
+   "q": "Miguel Díaz-Canel"
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: John Samuel, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:United_Nations_Headquarters,_Geneva.jpg",
+   "title": "United Nations Headquarters, Geneva.jpg",
+   "q": "United Nations headquarters"
+  },
+  {
+   "file": "img-3.jpg",
+   "credit": "File photo: J. C. Hemment, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Cuba_-_Shipping_in_Havana_Harbor.jpg",
+   "title": "Cuba - Shipping in Havana Harbor.jpg",
+   "q": "Havana harbor"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: 31st Marine Expeditionary Unit, 2024, Public domain (US government, DVIDS)",
+   "old": true,
+   "rel": true,
+   "page": "https://www.dvidshub.net/video/932583/31st-meu-visit-board-search-and-seizure-b-roll",
+   "title": "31st MEU | Visit, Board, Search and Seizure B-Roll",
+   "q": "Miguel Diaz-Canel",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: John James, 2017, CC BY 3.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Day_76-100_-_Marco_Rubio_endorses_John_James_for_Senate.webm",
+   "title": "Day 76-100 - Marco Rubio endorses John James for Senate.webm",
+   "q": "Marco Rubio",
+   "seg": 0
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "FILE FOOTAGE: John James, 2017, CC BY 3.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Day_76-100_-_Marco_Rubio_endorses_John_James_for_Senate.webm",
+   "title": "Day 76-100 - Marco Rubio endorses John James for Senate.webm",
+   "q": "Marco Rubio",
+   "seg": 1
+  },
+  {
+   "file": "clip-3.mp4",
+   "credit": "FILE FOOTAGE: John James, 2017, CC BY 3.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Day_76-100_-_Marco_Rubio_endorses_John_James_for_Senate.webm",
+   "title": "Day 76-100 - Marco Rubio endorses John James for Senate.webm",
+   "q": "Marco Rubio",
+   "seg": 2
+  },
+  {
+   "file": "clip-4.mp4",
+   "credit": "FILE FOOTAGE: U.S. Air Force video by Yasuo Osakabe, Take, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Yokota_Air_Base_celebrates_Month_of_the_Military_Child_(1000311).webm",
+   "title": "Yokota Air Base celebrates Month of the Military Child (1000311).webm",
+   "q": "US military base",
+   "seg": 0
+  },
+  {
+   "file": "clip-5.mp4",
+   "credit": "FILE FOOTAGE: U.S. Air Force video by Yasuo Osakabe, Take, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Yokota_Air_Base_celebrates_Month_of_the_Military_Child_(1000311).webm",
+   "title": "Yokota Air Base celebrates Month of the Military Child (1000311).webm",
+   "q": "US military base",
+   "seg": 1
+  },
+  {
+   "file": "clip-6.mp4",
+   "credit": "FILE FOOTAGE: U.S. Air Force video by Yasuo Osakabe, Take, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Yokota_Air_Base_celebrates_Month_of_the_Military_Child_(1000311).webm",
+   "title": "Yokota Air Base celebrates Month of the Military Child (1000311).webm",
+   "q": "US military base",
+   "seg": 2
+  },
+  {
+   "file": "clip-7.mp4",
+   "credit": "FILE FOOTAGE: The White House, 2020, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Donald_Trump_photo_op_at_St._John%27s_Church.webm",
+   "title": "Donald Trump photo op at St. John's Church.webm",
+   "q": "Donald Trump",
+   "seg": 0
+  },
+  {
+   "file": "clip-8.mp4",
+   "credit": "FILE FOOTAGE: The White House, 2020, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Donald_Trump_photo_op_at_St._John%27s_Church.webm",
+   "title": "Donald Trump photo op at St. John's Church.webm",
+   "q": "Donald Trump",
+   "seg": 1
+  }
+ ],
+ "ipa": {
+  "Goo-ter-ess": "ɡuːˈtɛɹɛs"
+ },
+ "ms_voice": "en-US-Brian:DragonHDLatestNeural",
+ "ms_fallback": "en-US-BrianNeural",
+ "ms_rate": "+0%",
+ "ms_pitch": "+0Hz",
+ "ms_volume": "+0%",
+ "ms_punch": "soft"
+}
