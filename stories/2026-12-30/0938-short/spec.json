@@ -1,0 +1,198 @@
+{
+ "id": "0938-short",
+ "flavor": "mystery",
+ "format": "short",
+ "style": "journalism",
+ "tone": "conflict",
+ "comp": "studio",
+ "voice": "ms:en-US-SerenaMultilingualNeural",
+ "date": "Dec 30, 2026",
+ "region": "Havana",
+ "title": "US Jets Drop 32 Bombs on Havana As Trump Vows Never to Apologize #shorts",
+ "story": "US-Cuba strikes latest: Trump says Washington ‘will never apologise’ as Rubio holds ‘good talks’ with Havana",
+ "sources": [
+  "The Independent: https://www.independent.co.uk/news/world/americas/us-cuba-trump-strikes-live-updates-attack-havana-b3109899.html",
+  "CBS News: https://www.cbsnews.com/live-updates/cuba-us-strikes-trump-un-world-response/",
+  "France 24: https://www.france24.com/en/americas/20261230-live-trump-says-washington-is-having-extremely-good-talks-with-cuba",
+  "BBC: https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
+  "The Guardian: https://www.theguardian.com/world/live/2026/dec/30/cuba-strikes-us-donald-trump-marco-rubio-latest-news-updates"
+ ],
+ "image_queries": [
+  "Havana harbor",
+  "Mar-a-Lago"
+ ],
+ "footage_queries": [
+  "Havana harbor",
+  "US military jets",
+  "Mar-a-Lago estate",
+  "United Nations Security Council",
+  "Marco Rubio",
+  "Donald Trump",
+  "Havana naval shipyard",
+  "Port of Havana",
+  "White House",
+  "Havana street"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "American military jets dropped 32 bombs targeting a port and naval shipyard in Havana.",
+   "src": "The Independent",
+   "vis": {
+    "type": "headline",
+    "kicker": "HAVANA STRIKES",
+    "big": "Jets Drop 32 Bombs | On Havana Port",
+    "sub": "American military jets targeted naval facilities.",
+    "subAt": "jets",
+    "photo": "clip-1.mp4",
+    "see": "Port of Havana",
+    "credit": "Footage: The White House, 2026, Public domain"
+   }
+  },
+  {
+   "id": "01-headline",
+   "text": "President Donald Trump said Washington will never apologise for using force, adding that patience is not unlimited.",
+   "src": "The Independent",
+   "vis": {
+    "type": "headline",
+    "kicker": "US RESPONSE",
+    "big": "Trump Vows | Never Apologise",
+    "sub": "President Trump spoke at Mar-a-Lago.",
+    "subAt": "Trump",
+    "photo": "clip-0.mp4",
+    "see": "Donald Trump",
+    "credit": "Footage: The White House, 2026, Public domain"
+   }
+  },
+  {
+   "id": "02-headline",
+   "text": "Secretary of State Marco Rubio engaged in talks with Havana to deliver terms on a daily basis.",
+   "src": "France 24",
+   "vis": {
+    "type": "headline",
+    "kicker": "DIPLOMACY",
+    "big": "Rubio Holds Talks | With Havana",
+    "sub": "Talks happen on a daily basis.",
+    "subAt": "Rubio",
+    "photo": "clip-2.mp4",
+    "see": "Marco Rubio",
+    "credit": "Footage: The White House, 2026, Public domain"
+   }
+  },
+  {
+   "id": "03-headline",
+   "text": "Cuba announced it was severing diplomatic ties with Washington after the bombing.",
+   "src": "The Guardian",
+   "vis": {
+    "type": "headline",
+    "kicker": "DIPLOMATIC BREAK",
+    "big": "Cuba Severs Ties | With Washington",
+    "sub": "Authorities detained seven opposition figures.",
+    "subAt": "Cuba",
+    "photo": "img-2.jpg",
+    "see": "Havana skyline",
+    "credit": "File photo: Flickr User: Kuhnmi, CC BY 2.0"
+   }
+  },
+  {
+   "id": "04-headline",
+   "text": "The United Nations Security Council held an emergency meeting as international leaders reacted to the escalation.",
+   "src": "BBC",
+   "vis": {
+    "type": "headline",
+    "kicker": "UN MEETING",
+    "big": "Security Council Holds | Emergency Talks",
+    "sub": "Leaders discussed the dangerous escalation.",
+    "subAt": "Nations",
+    "photo": "img-3.jpg",
+    "see": "United Nations Security Council",
+    "credit": "File photo: usepagov, Public domain"
+   }
+  },
+  {
+   "id": "05-outro",
+   "text": "How can diplomacy resolve this standoff before further escalation happens? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How can diplomacy resolve this standoff?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Detroit Publishing Co., Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Havana_-_Entrance_to_the_port_(1900).jpg",
+   "title": "Havana - Entrance to the port (1900).jpg",
+   "q": "Port of Havana"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: Artaxerxes, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Marco_Rubio_town_hall_Belknap_Mill_25_Beacon_Street_East_Laconia_NH_February_2016.jpg",
+   "title": "Marco Rubio town hall Belknap Mill 25 Beacon Street East Laconia NH February 2016.jpg",
+   "q": "Marco Rubio"
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: Flickr User: Kuhnmi, CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Skyline_of_Vedado_Neighborhood_in_Havana,_Cuba.jpg",
+   "title": "Skyline of Vedado Neighborhood in Havana, Cuba.jpg",
+   "q": "Havana skyline"
+  },
+  {
+   "file": "img-3.jpg",
+   "credit": "File photo: usepagov, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:United_Nations_Security_Council_on_Food_Security_and_Climate_Change_on_13_February_2024_-_39.jpg",
+   "title": "United Nations Security Council on Food Security and Climate Change on 13 February 2024 - 39.jpg",
+   "q": "United Nations Security Council"
+  },
+  {
+   "file": "img-4.jpg",
+   "credit": "File photo: Kevin McCarthy, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Kevin_McCarthy_visits_Mar-a-Lago_(January_3,_2020)_01.jpg",
+   "title": "Kevin McCarthy visits Mar-a-Lago (January 3, 2020) 01.jpg",
+   "q": "Mar-a-Lago"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "Footage: The White House, 2026, Public domain",
+   "old": false,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:President_Trump_Signs_the_Historic_Take_Care_of_America%E2%80%99s_Veterans_Act_Into_Law.webm",
+   "title": "President Trump Signs the Historic Take Care of America’s Veterans Act Into Law.webm",
+   "q": "Donald Trump",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "Footage: The White House, 2026, Public domain",
+   "old": false,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:President_Trump_Signs_the_Historic_Take_Care_of_America%E2%80%99s_Veterans_Act_Into_Law.webm",
+   "title": "President Trump Signs the Historic Take Care of America’s Veterans Act Into Law.webm",
+   "q": "Donald Trump",
+   "seg": 1
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "Footage: The White House, 2026, Public domain",
+   "old": false,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:President_Trump_Signs_the_Historic_Take_Care_of_America%E2%80%99s_Veterans_Act_Into_Law.webm",
+   "title": "President Trump Signs the Historic Take Care of America’s Veterans Act Into Law.webm",
+   "q": "Donald Trump",
+   "seg": 2
+  }
+ ],
+ "ms_voice": "en-US-Serena:DragonHDLatestNeural",
+ "ms_fallback": "en-US-SerenaMultilingualNeural",
+ "ms_rate": "+0%",
+ "ms_pitch": "+0Hz",
+ "ms_volume": "+0%",
+ "ms_punch": "soft"
+}
