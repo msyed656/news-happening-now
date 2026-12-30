@@ -1,0 +1,164 @@
+{
+ "id": "1208-short",
+ "flavor": "news",
+ "format": "short",
+ "style": "journalism",
+ "tone": "serious",
+ "comp": "studio",
+ "voice": "ms:en-US-SerenaMultilingualNeural",
+ "date": "Dec 30, 2026",
+ "region": "Hawaii",
+ "title": "Kona Brush Fire Forces Evacuations on Hawaii Big Island #shorts",
+ "story": "Kona Brush Fire Prompts Evacuations on Hawaii’s Big Island",
+ "sources": [
+  "PBS News: https://www.pbs.org/newshour/nation/brush-fire-on-hawaiis-big-island-grows-threatening-homes-and-forcing-evacuations",
+  "The Independent: https://www.independent.co.uk/news/world/americas/hawaii-brush-fire-kailua-evacuations-b3109703.html",
+  "APA.AZ: https://en.apa.az/america/brush-fire-in-us-state-of-hawaii-prompts-mandatory-evacuations-545283",
+  "Weatherboy: https://weatherboy.com/uncontained-kona-hawaii-brush-fire-tops-400-acres-forces-evacuations/",
+  "NTD News: https://www.ntd.com/hawaii-county-widens-evacuation-order-as-kona-brush-fire-stays-uncontained_1193891.html"
+ ],
+ "image_queries": [
+  "Hawaii Big Island landscape",
+  "Kailua Kona Hawaii"
+ ],
+ "footage_queries": [
+  "Hawaii Big Island brush fire",
+  "Kona wildfire",
+  "Hawaii fire department helicopter",
+  "Hawaii County fire",
+  "Kailua Kona highway",
+  "Hawaii emergency responders",
+  "West Hawaii Civic Center",
+  "Kona International Airport",
+  "Hawaii police vehicle",
+  "Hawaii bulldozer wildfire"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "An out-of-control brush fire on Hawaii's Big Island grew to over one thousand acres, forcing mandatory evacuations.",
+   "src": "PBS News",
+   "vis": {
+    "type": "headline",
+    "kicker": "HAWAII FIRE",
+    "big": "OVER 1,000 ACRES | BURNED",
+    "sub": "Mandatory evacuations ordered",
+    "subAt": "evacuations",
+    "photo": "img-0.jpg",
+    "see": "Kona Hawaii wildfire",
+    "credit": "File photo: dronepicr, CC BY 2.0"
+   }
+  },
+  {
+   "id": "01-photo",
+   "text": "The fire began on Monday afternoon, moving uphill toward Hina Lani Street and threatening homes in Kaloko Heights.",
+   "src": "Weatherboy",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-0.mp4",
+    "caption": "Fierce winds push flames",
+    "at": "homes",
+    "see": "Kaloko Heights Hawaii",
+    "credit": "FILE FOOTAGE: Subhashish Panigrahi, 2016, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "02-number",
+   "text": "More than six hundred homes and apartments were evacuated, while over four hundred people spent the night in emergency shelters.",
+   "src": "NTD News",
+   "vis": {
+    "type": "number",
+    "title": "Evacuations",
+    "items": [
+     {
+      "value": "600",
+      "label": "homes evacuated",
+      "at": "evacuated"
+     },
+     {
+      "value": "450",
+      "label": "people in shelters",
+      "at": "shelters"
+     }
+    ],
+    "bg": "clip-0.mp4",
+    "credit": "FILE FOOTAGE: Subhashish Panigrahi, 2016, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "03-quote",
+   "text": "County council member Manu Powers says residents are on high alert following the devastating fire in Lahaina.",
+   "src": "The Independent",
+   "vis": {
+    "type": "quote",
+    "quote": "After Lahaina, we’re all on high alert all the time,",
+    "who": "Manu Powers, county council member",
+    "at": "Lahaina",
+    "bg": "clip-1.mp4",
+    "credit": "FILE FOOTAGE: Subhashish Panigrahi, 2016, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "04-headline",
+   "text": "Mayor Kimo Alameda says firefighters and dozer operators worked through the night with no reports of lost life or damage.",
+   "src": "PBS News",
+   "vis": {
+    "type": "headline",
+    "kicker": "NO INJURIES REPORTED",
+    "big": "FIRST RESPONDERS | PRAISED",
+    "sub": "Bulldozers used for trenches",
+    "subAt": "damage",
+    "photo": "clip-1.mp4",
+    "see": "Kimo Alameda",
+    "credit": "FILE FOOTAGE: Subhashish Panigrahi, 2016, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "05-outro",
+   "text": "How do we better protect communities from fast-moving wildfires? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How do we protect communities from wildfires?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: dronepicr, CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Big_island_landscape_Hawaii_(32405462718).jpg",
+   "title": "Big island landscape Hawaii (32405462718).jpg",
+   "q": "Hawaii Big Island landscape"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: Subhashish Panigrahi, 2016, CC BY-SA 4.0",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Volcanic_rocks_and_shrubs_alongside_Queen_Ka%27ahumanu_Highway,_Kailua-Kona,_Hawaii.webm",
+   "title": "Volcanic rocks and shrubs alongside Queen Ka'ahumanu Highway, Kailua-Kona, Hawaii.webm",
+   "q": "Kailua Kona highway",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: Subhashish Panigrahi, 2016, CC BY-SA 4.0",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Volcanic_rocks_and_shrubs_alongside_Queen_Ka%27ahumanu_Highway,_Kailua-Kona,_Hawaii.webm",
+   "title": "Volcanic rocks and shrubs alongside Queen Ka'ahumanu Highway, Kailua-Kona, Hawaii.webm",
+   "q": "Kailua Kona highway",
+   "seg": 1
+  }
+ ],
+ "ms_voice": "en-US-Serena:DragonHDLatestNeural",
+ "ms_fallback": "en-US-SerenaMultilingualNeural",
+ "ms_rate": "+0%",
+ "ms_pitch": "+0Hz",
+ "ms_volume": "+0%",
+ "ms_punch": "soft"
+}
