@@ -1,0 +1,168 @@
+{
+ "id": "1845-short",
+ "flavor": "news",
+ "format": "short",
+ "style": "journalism",
+ "tone": "conflict",
+ "comp": "studio",
+ "voice": "ms:en-US-SerenaMultilingualNeural",
+ "date": "Dec 30, 2026",
+ "region": "Havana",
+ "title": "China Condemns US Attack On Cuba As Trump Vows Free Cuba #shorts",
+ "story": "China joins global condemnation of US attack as Trump vows a 'free Cuba'",
+ "sources": [
+  "The Guardian: https://www.theguardian.com/world/live/2026/dec/30/cuba-strikes-us-donald-trump-marco-rubio-latest-news-updates",
+  "Euronews: https://www.euronews.com/2026/12/30/china-and-north-korea-criticise-us-attack-on-cuba-as-us-allies-hold-back-condemnation",
+  "PBS News: https://www.pbs.org/newshour/show/what-the-u-s-demanded-from-cuba-before-launching-military-attack",
+  "France 24: https://www.france24.com/en/us-president-hails-extremely-good-talks-vows-free-cuba",
+  "The Hill: https://thehill.com/homenews/senate/6305810-china-taiwan-risk-cuba-intervention/"
+ ],
+ "image_queries": [
+  "Havana harbor",
+  "Donald Trump official portrait"
+ ],
+ "footage_queries": [
+  "Havana Cuba skyline",
+  "US military aircraft",
+  "Mar-a-Lago resort",
+  "United Nations Security Council",
+  "American Airlines plane",
+  "Havana shipyard",
+  "White House Washington DC",
+  "Beijing China flag",
+  "Havana street scene",
+  "US Capitol building"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "The United States launched military airstrikes on a shipyard in Havana, Cuba, on Monday.",
+   "src": "The Guardian",
+   "vis": {
+    "type": "headline",
+    "kicker": "US AIRSTRIKES",
+    "big": "Strikes Hit | Havana Shipyard",
+    "sub": "Havana, Cuba",
+    "subAt": "Havana",
+    "photo": "img-0.jpg",
+    "see": "Havana harbor",
+    "credit": "File photo: Curt Teich &amp; Co., Public domain"
+   }
+  },
+  {
+   "id": "01-photo",
+   "text": "China and North Korea joined global condemnation of the attack at the UN Security Council.",
+   "src": "Euronews",
+   "vis": {
+    "type": "photo",
+    "photo": "img-1.jpg",
+    "caption": "UN Security Council meets",
+    "see": "United Nations Security Council",
+    "at": "Council",
+    "credit": "File photo: usepagov, Public domain"
+   }
+  },
+  {
+   "id": "02-quote",
+   "text": "China's UN ambassador Fu Cong stated at the UN Security Council that “The abuse of force will only open Pandora’s box,” and dismissed allegations as groundless.",
+   "src": "Euronews",
+   "vis": {
+    "type": "quote",
+    "quote": "The abuse of force will only open Pandora’s box.",
+    "who": "Fu Cong, China UN Ambassador",
+    "see": "Beijing China flag",
+    "photo": "img-4.jpg",
+    "credit": "File photo: Kate Perez, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "03-headline",
+   "text": "US President Donald Trump defended the strike as necessary to \"drive communism out of our hemisphere,\" and stated: “We want to see a free Cuba, and I think it’s going to happen. Hopefully, quickly.”",
+   "src": "The Guardian",
+   "vis": {
+    "type": "headline",
+    "kicker": "US RESPONSE",
+    "big": "Trump Vows | Free Cuba",
+    "sub": "Mar-a-Lago, Florida",
+    "subAt": "Trump",
+    "photo": "img-2.jpg",
+    "see": "Donald Trump official portrait",
+    "credit": "File photo: Daniel Torok, Public domain"
+   }
+  },
+  {
+   "id": "04-photo",
+   "text": "American Airlines flights later resumed through Cuban airspace en route to Jamaica.",
+   "src": "The Guardian",
+   "vis": {
+    "type": "photo",
+    "photo": "img-3.jpg",
+    "caption": "American Airlines jet",
+    "see": "American Airlines plane",
+    "at": "airspace",
+    "credit": "File photo: K50 Dude, CC BY 3.0"
+   }
+  },
+  {
+   "id": "05-outro",
+   "text": "What should international leaders do to resolve this crisis? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "What should international leaders do to resolve this crisis?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Curt Teich &amp; Co., Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Havana_-_SS_Florida_entering_harbor.jpg",
+   "title": "Havana - SS Florida entering harbor.jpg",
+   "q": "Havana harbor"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: usepagov, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:United_Nations_Security_Council_on_Food_Security_and_Climate_Change_on_13_February_2024_-_20.jpg",
+   "title": "United Nations Security Council on Food Security and Climate Change on 13 February 2024 - 20.jpg",
+   "q": "United Nations Security Council"
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: Daniel Torok, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:President-Donald-Trump-Official-Presidential-Portrait.png",
+   "title": "President-Donald-Trump-Official-Presidential-Portrait.png",
+   "q": "Donald Trump official portrait"
+  },
+  {
+   "file": "img-3.jpg",
+   "credit": "File photo: K50 Dude, CC BY 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:American_Airlines_plane_at_Portland_International_Airport.JPG",
+   "title": "American Airlines plane at Portland International Airport.JPG",
+   "q": "American Airlines plane"
+  },
+  {
+   "file": "img-4.jpg",
+   "credit": "File photo: Kate Perez, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Boats_in_Havana_Harbor,_Cuba.jpg",
+   "title": "Boats in Havana Harbor, Cuba.jpg",
+   "q": "Havana harbor"
+  },
+  {
+   "file": "img-5.jpg",
+   "credit": "File photo: Shealeah Craighead, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Donald_Trump_official_portrait_(3x4a).jpg",
+   "title": "Donald Trump official portrait (3x4a).jpg",
+   "q": "Donald Trump official portrait"
+  }
+ ],
+ "clips": [],
+ "ms_voice": "en-US-Serena:DragonHDLatestNeural",
+ "ms_fallback": "en-US-SerenaMultilingualNeural",
+ "ms_rate": "+0%",
+ "ms_pitch": "+0Hz",
+ "ms_volume": "+0%",
+ "ms_punch": "soft"
+}
