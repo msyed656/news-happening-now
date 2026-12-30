@@ -1,19 +1,6 @@
 {
  "checks": [
   {
-   "at": "2026-12-24T23:19:01.303Z",
-   "ok": false,
-   "problems": [
-    {
-     "what": "Run 51669235472 failed",
-     "detail": "The script did not pass the format gate.",
-     "fix": "retry",
-     "log": "make\tMake the video\t2026-12-24T22:45:05.2730873Z if (!out) throw new Error('script failed the format gate');\nmake\tMake the video\t2026-12-24T22:45:05.2731535Z Error: script failed the format gate\nmake\tMake the video\t2026-12-24T22:45:05.2816979Z ##[error]Process completed with exit code 1."
-    }
-   ],
-   "actions": []
-  },
-  {
    "at": "2026-12-24T23:50:19.773Z",
    "ok": false,
    "problems": [
@@ -9659,7 +9646,20 @@
     }
    ],
    "actions": []
+  },
+  {
+   "at": "2026-12-30T15:03:17.008Z",
+   "ok": false,
+   "problems": [
+    {
+     "what": "Run 52758802513 failed",
+     "detail": "Azure voice failed: check AZURE_SPEECH_KEY / region, or the free monthly limit.",
+     "fix": "human",
+     "log": "make\tMake the video\t2026-12-30T14:53:23.8945134Z if (!out) throw new Error('script failed the format gate');\nmake\tMake the video\t2026-12-30T14:53:23.8946466Z Error: script failed the format gate\nmake\tMake the video\t2026-12-30T14:53:23.9075558Z ##[error]Process completed with exit code 1."
+    }
+   ],
+   "actions": []
   }
  ],
- "status": "Run 52758802513 failed; Run 52745773015 failed"
+ "status": "Run 52758802513 failed"
 }
