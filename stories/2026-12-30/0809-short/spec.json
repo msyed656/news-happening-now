@@ -1,0 +1,183 @@
+{
+ "id": "0809-short",
+ "flavor": "mystery",
+ "format": "short",
+ "style": "collage",
+ "tone": "light",
+ "comp": "studio",
+ "voice": "ms:en-US-SerenaMultilingualNeural",
+ "date": "Dec 30, 2026",
+ "region": "Boston",
+ "title": "Houseboat Drifts Onto Rocks Near Boston Logan Airport #shorts",
+ "story": "Loose houseboat drifts onto rocks near Logan Airport runway during Boston nor'easter",
+ "sources": [
+  "NBC New York: https://www.nbcnewyork.com/news/national-international/boston-logan-airport-houseboat-storm-picture/6589498/",
+  "WHDH 7News: https://whdh.com/news/houseboat-washes-ashore-near-logan-airport-runway-after-noreaster-roughed-up-seas/"
+ ],
+ "image_queries": [
+  "Boston Logan International Airport",
+  "Atlantis Marina Winthrop"
+ ],
+ "footage_queries": [
+  "Boston Logan Airport",
+  "Boston noreaster storm",
+  "Boston houseboat rocks",
+  "Boston Atlantis Marina",
+  "Boston harbor storm",
+  "Massachusetts nor'easter",
+  "Logan Airport runway",
+  "Boston harbormaster",
+  "Winthrop Massachusetts",
+  "Boston coastal storm"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "A large houseboat broke loose and washed up on rocks right by a runway at Boston Logan Airport.",
+   "src": "NBC New York; WHDH 7News",
+   "vis": {
+    "type": "headline",
+    "kicker": "BOSTON STORM",
+    "big": "Houseboat Drifts|Near Runway",
+    "sub": "Washed up on rocks",
+    "subAt": "rocks",
+    "photo": "img-0.jpg",
+    "see": "Boston Logan International Airport",
+    "credit": "File photo: Oleg Yunakov, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "01-photo",
+   "text": "NBC New York reports that nobody was on board the vessel when it drifted away from the Atlantis Marina.",
+   "src": "NBC New York",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-2.mp4",
+    "caption": "Atlantis Marina in Winthrop",
+    "at": "Marina",
+    "see": "Atlantis Marina Winthrop",
+    "credit": "FILE FOOTAGE: Adam S. Keck, 2018, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "02-number",
+   "text": "Logan Airport clocked hurricane-force wind gusts of 74 miles-per-hour during the height of the storm.",
+   "src": "WHDH 7News",
+   "vis": {
+    "type": "number",
+    "title": "Peak Wind Gusts",
+    "items": [
+     {
+      "value": "74",
+      "label": "MPH at Logan Airport",
+      "at": "74"
+     }
+    ],
+    "bg": "clip-3.mp4",
+    "credit": "FILE FOOTAGE: Adam S. Keck, 2018, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "03-headline",
+   "text": "A dock and another boat also broke free and washed up on the rocks with the house.",
+   "src": "WHDH 7News",
+   "vis": {
+    "type": "headline",
+    "kicker": "EXTRA DEBRIS",
+    "big": "Dock And Boat|Washed Ashore",
+    "sub": "Connected to the houseboat",
+    "subAt": "house",
+    "photo": "clip-1.mp4",
+    "see": "Boston harbor",
+    "credit": "FILE FOOTAGE: Adam S. Keck, 2018, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "04-photo",
+   "text": "Massport confirmed that flights at the airport were not being affected by the stray vessel.",
+   "src": "NBC New York",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-0.mp4",
+    "caption": "Logan Airport runway area",
+    "at": "airport",
+    "see": "Boston Logan International Airport",
+    "credit": "FILE FOOTAGE: U.S. Coast Guard Northeast, 2018, Public domain (US government, DVIDS)"
+   }
+  },
+  {
+   "id": "05-outro",
+   "text": "How can marinas better secure boats before major storms hit? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How can marinas better secure boats before storms?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Oleg Yunakov, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:BOSTON_sign_located_inside_Boston_Logan_International_Airport_(BOS).jpg",
+   "title": "BOSTON sign located inside Boston Logan International Airport (BOS).jpg",
+   "q": "Boston Logan International Airport"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: Sharon Hahn Darlin, CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Logan_International_Airport_(BOS),_Boston,_Massachusetts_June_2024_-_big_parking_lot.jpg",
+   "title": "Logan International Airport (BOS), Boston, Massachusetts June 2024 - big parking lot.jpg",
+   "q": "Boston Logan International Airport"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: U.S. Coast Guard Northeast, 2018, Public domain (US government, DVIDS)",
+   "old": true,
+   "rel": true,
+   "page": "https://www.dvidshub.net/video/579429/coast-guard-cutter-shackle-breaks-ice-near-boston-logan-international-airport",
+   "title": "Coast Guard Cutter Shackle breaks ice near Boston Logan International Airport",
+   "q": "Boston Logan International Airport",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: Adam S. Keck, 2018, CC BY-SA 4.0",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Waves_off_of_dock_at_Boston_harbor._1080P_60fps._No_Audio.ogg",
+   "title": "Waves off of dock at Boston harbor. 1080P 60fps. No Audio.ogg",
+   "q": "Boston harbor",
+   "seg": 0
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "FILE FOOTAGE: Adam S. Keck, 2018, CC BY-SA 4.0",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Waves_off_of_dock_at_Boston_harbor._1080P_60fps._No_Audio.ogg",
+   "title": "Waves off of dock at Boston harbor. 1080P 60fps. No Audio.ogg",
+   "q": "Boston harbor",
+   "seg": 1
+  },
+  {
+   "file": "clip-3.mp4",
+   "credit": "FILE FOOTAGE: Adam S. Keck, 2018, CC BY-SA 4.0",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Waves_off_of_dock_at_Boston_harbor._1080P_60fps._No_Audio.ogg",
+   "title": "Waves off of dock at Boston harbor. 1080P 60fps. No Audio.ogg",
+   "q": "Boston harbor",
+   "seg": 2
+  }
+ ],
+ "ms_voice": "en-US-Serena:DragonHDLatestNeural",
+ "ms_fallback": "en-US-SerenaMultilingualNeural",
+ "ms_rate": "+0%",
+ "ms_pitch": "+0Hz",
+ "ms_volume": "+0%",
+ "ms_punch": "soft"
+}
