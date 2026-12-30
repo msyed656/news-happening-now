@@ -1,19 +1,6 @@
 {
  "checks": [
   {
-   "at": "2026-12-24T19:21:33.873Z",
-   "ok": false,
-   "problems": [
-    {
-     "what": "Run 51640571248 failed",
-     "detail": "No story passed the fact check this hour (fewer than 2 independent outlets). Nothing was published, on purpose.",
-     "fix": "retry",
-     "log": "make\tMake the video\t2026-12-24T18:39:16.6385545Z if (!story) throw new Error('no candidate had 2+ independent sources; nothing made');\nmake\tMake the video\t2026-12-24T18:39:16.6386951Z Error: no candidate had 2+ independent sources; nothing made\nmake\tMake the video\t2026-12-24T18:39:16.6504357Z ##[error]Process completed with exit code 1."
-    }
-   ],
-   "actions": []
-  },
-  {
    "at": "2026-12-24T19:52:53.796Z",
    "ok": false,
    "problems": [
@@ -9684,6 +9671,17 @@
     {
      "what": "4-hourly long-form is late",
      "detail": "last one uploaded 17.7 h ago: https://youtube.com/shorts/E5qkFwyEb70"
+    }
+   ],
+   "actions": []
+  },
+  {
+   "at": "2026-12-30T10:20:09.364Z",
+   "ok": false,
+   "problems": [
+    {
+     "what": "4-hourly long-form is late",
+     "detail": "last one uploaded 18.0 h ago: https://youtube.com/shorts/E5qkFwyEb70"
     }
    ],
    "actions": []
