@@ -1,0 +1,180 @@
+{
+ "id": "2339-short",
+ "flavor": "care",
+ "format": "short",
+ "style": "journalism",
+ "tone": "conflict",
+ "comp": "studio",
+ "voice": "ms:en-US-BrianNeural",
+ "date": "Dec 30, 2026",
+ "region": "Havana, Cuba",
+ "title": "US Launches Airstrikes on Havana Harbor as Cuba Vows Never to Surrender #shorts",
+ "story": "Cuban president vows never to surrender as world leaders condemn Trump’s airstrikes",
+ "sources": [
+  "The Guardian: https://www.theguardian.com/world/2026/dec/30/cuban-president-vows-never-to-surrender-as-world-leaders-condemn-trumps-airstrike",
+  "KMIB: https://www.kmib.co.kr/en/article/20261229501808",
+  "Fox News: https://www.foxnews.com/world/surrender-never-defiant-cuban-dictator-mocks-trump-claims-us-bombed-pots-pans"
+ ],
+ "image_queries": [
+  "Havana harbor Cuba",
+  "Miguel Diaz Canel"
+ ],
+ "footage_queries": [
+  "Havana harbor",
+  "Havana naval shipyard",
+  "Cuba port military",
+  "Mar-a-Lago Palm Beach",
+  "White House Washington",
+  "United Nations Security Council",
+  "Havana street protests",
+  "Florida coast",
+  "F-35 fighter jet",
+  "US Navy shipyard"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "US F-35 fighter jets dropped 32 precision-guided bombs on a naval shipyard in Havana.",
+   "src": "Fox News",
+   "vis": {
+    "type": "headline",
+    "kicker": "HAVANA ATTACK",
+    "big": "US Airstrikes Hit | Havana Port",
+    "sub": "Fighter jets targeted shipyard",
+    "subAt": "shipyard",
+    "photo": "img-1.jpg",
+    "see": "Havana harbor",
+    "credit": "File photo: Panama Pacific Line, Public domain"
+   }
+  },
+  {
+   "id": "01-photo",
+   "text": "The Guardian reports the predawn strikes hit Havana on Monday.",
+   "src": "The Guardian",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-0.mp4",
+    "caption": "Monday morning attack",
+    "at": "Monday",
+    "see": "Havana coast",
+    "credit": "FILE FOOTAGE: U.S. Coast Guard Northwest, 2010, Public domain (US government, DVIDS)"
+   }
+  },
+  {
+   "id": "02-quote",
+   "text": "Cuban President Miguel Díaz-Canel declared that no one in Cuba surrenders.",
+   "src": "KMIB",
+   "vis": {
+    "type": "quote",
+    "quote": "Damn it, no one here surrenders",
+    "who": "Miguel Díaz-Canel, President",
+    "at": "surrenders",
+    "bg": "clip-0.mp4",
+    "credit": "FILE FOOTAGE: U.S. Coast Guard Northwest, 2010, Public domain (US government, DVIDS)"
+   }
+  },
+  {
+   "id": "03-list",
+   "text": "The attack prompted Cuba to break diplomatic relations with the United States.",
+   "src": "KMIB",
+   "vis": {
+    "type": "list",
+    "title": "Diplomatic Fallout",
+    "items": [
+     {
+      "label": "Ties broken after 11 years",
+      "at": "break"
+     },
+     {
+      "label": "UN meetings requested",
+      "at": "relations"
+     }
+    ],
+    "bg": "clip-1.mp4",
+    "credit": "FILE FOOTAGE: U.S. Coast Guard Pacific Area, 2017, Public domain (US government, DVIDS)"
+   }
+  },
+  {
+   "id": "04-photo",
+   "text": "Ten independent UN experts say the unilateral strike has no basis.",
+   "src": "The Guardian",
+   "vis": {
+    "type": "photo",
+    "photo": "img-0.jpg",
+    "caption": "International reaction",
+    "at": "experts",
+    "see": "United Nations headquarters",
+    "credit": "File photo: hibino, CC BY 2.0"
+   }
+  },
+  {
+   "id": "05-headline",
+   "text": "Donald Trump reserved the right to order fresh airstrikes while talks continue.",
+   "src": "The Guardian",
+   "vis": {
+    "type": "headline",
+    "kicker": "FUTURE ACTIONS",
+    "big": "More Strikes | Not Ruled Out",
+    "sub": "Talks continue hourly",
+    "subAt": "talks",
+    "photo": "clip-1.mp4",
+    "see": "Donald Trump",
+    "credit": "FILE FOOTAGE: U.S. Coast Guard Pacific Area, 2017, Public domain (US government, DVIDS)"
+   }
+  },
+  {
+   "id": "06-outro",
+   "text": "How can international diplomacy de-escalate tensions in the region now? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How can diplomacy de-escalate regional tensions?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: hibino, CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:United_Nations_Headquarters_(51543922).jpg",
+   "title": "United Nations Headquarters (51543922).jpg",
+   "q": "United Nations headquarters"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: Panama Pacific Line, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Cuba_-_SS_California_entering_Havana_Harbor.jpg",
+   "title": "Cuba - SS California entering Havana Harbor.jpg",
+   "q": "Havana harbor Cuba"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: U.S. Coast Guard Northwest, 2010, Public domain (US government, DVIDS)",
+   "old": true,
+   "rel": true,
+   "page": "https://www.dvidshub.net/video/317774/havana",
+   "title": "Havana",
+   "q": "Havana coast",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: U.S. Coast Guard Pacific Area, 2017, Public domain (US government, DVIDS)",
+   "old": true,
+   "rel": true,
+   "page": "https://www.dvidshub.net/video/545210/psu-305-crew-members-patrol-waters-off-guantanamo-bay-cuba",
+   "title": "PSU 305 crew members patrol waters off Guantanamo Bay, Cuba",
+   "q": "Cuba port military",
+   "seg": 0
+  }
+ ],
+ "ms_voice": "en-US-Brian:DragonHDLatestNeural",
+ "ms_fallback": "en-US-BrianNeural",
+ "ms_rate": "+0%",
+ "ms_pitch": "+0Hz",
+ "ms_volume": "+0%",
+ "ms_punch": "soft"
+}
