@@ -1,35 +1,6 @@
 {
  "checks": [
   {
-   "at": "2026-12-25T05:32:05.049Z",
-   "ok": false,
-   "problems": [
-    {
-     "what": "4-hourly long-form is late",
-     "detail": "last one uploaded 9.4 h ago: https://youtube.com/shorts/PFJnAOt0CMM"
-    },
-    {
-     "what": "Run 51721275222 failed",
-     "detail": "Azure voice failed: check AZURE_SPEECH_KEY / region, or the free monthly limit.",
-     "fix": "human",
-     "log": "make\tMake the video\t2026-12-25T05:24:27.7984713Z   -3.7  Partial dam failure sparks Christmas Eve evacuations in Georgia as life-threatening flooding looms (FOX Weather, WSAV-TV, WALB, Coastal Courier)\nmake\tMake the video\t2026-12-25T05:24:32.2066724Z research \"Partial dam failure sparks Christmas Eve evacuations in Georgia as life-threatening flooding looms\": 0 independent articles ()\nmake\tMake the video\t2026-12-25T05:30:48.0483074Z if (!out) throw new Error('script failed the format gate');\nmake\tMake the video\t2026-12-25T05:30:48.0484048Z Error: script failed the format gate\nmake\tMake the video\t2026-12-25T05:30:48.0599110Z ##[error]Process completed with exit code 1."
-    },
-    {
-     "what": "Run 51714418975 failed",
-     "detail": "No story passed the fact check this hour (fewer than 2 independent outlets). Nothing was published, on purpose.",
-     "fix": "retry",
-     "log": "make\tUNKNOWN STEP\t2026-12-25T03:39:33.8540996Z (node:3625) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.\nmake\tUNKNOWN STEP\t2026-12-25T03:39:55.9155114Z if (!story) throw new Error('no candidate had 2+ independent sources; nothing made');\nmake\tUNKNOWN STEP\t2026-12-25T03:39:55.9155872Z Error: no candidate had 2+ independent sources; nothing made\nmake\tUNKNOWN STEP\t2026-12-25T03:39:55.9223174Z ##[error]Process completed with exit code 1.\nmake\tUNKNOWN STEP\t2026-12-25T03:39:56.3957253Z ^[[36;1mgit commit -qm \"story: $(cat .last-story 2>/dev/null || echo failed run)\"^[[0m\nmake\tUNKNOWN STEP\t2026-12-25T03:39:56.3957711Z ^[[36;1m# several runs can finish together: retry, and on a clash keep this run's records (never fails the run)^[[0m"
-    },
-    {
-     "what": "Run 51711263752 failed",
-     "detail": "The script did not pass the format gate.",
-     "fix": "retry",
-     "log": "make\tUNKNOWN STEP\t2026-12-25T04:03:59.2531297Z if (!out) throw new Error('script failed the format gate');\nmake\tUNKNOWN STEP\t2026-12-25T04:03:59.2532360Z Error: script failed the format gate\nmake\tUNKNOWN STEP\t2026-12-25T04:03:59.2608713Z ##[error]Process completed with exit code 1.\nmake\tUNKNOWN STEP\t2026-12-25T04:03:59.9382498Z ^[[36;1mgit commit -qm \"story: $(cat .last-story 2>/dev/null || echo failed run)\"^[[0m\nmake\tUNKNOWN STEP\t2026-12-25T04:03:59.9383099Z ^[[36;1m# several runs can finish together: retry, and on a clash keep this run's records (never fails the run)^[[0m"
-    }
-   ],
-   "actions": []
-  },
-  {
    "at": "2026-12-25T05:50:53.864Z",
    "ok": false,
    "problems": [
@@ -9709,7 +9680,30 @@
     }
    ],
    "actions": []
+  },
+  {
+   "at": "2026-12-30T20:43:32.568Z",
+   "ok": false,
+   "problems": [
+    {
+     "what": "4-hourly long-form is late",
+     "detail": "last one uploaded 9.9 h ago: https://youtube.com/shorts/SPS_QSMAJR4"
+    },
+    {
+     "what": "Run 52825068883 failed",
+     "detail": "No story passed the fact check this hour (fewer than 2 independent outlets). Nothing was published, on purpose.",
+     "fix": "retry",
+     "log": "make\tMake the video\t2026-12-30T20:09:03.5794609Z if (!story) throw new Error('no candidate had 2+ independent sources; nothing made');\nmake\tMake the video\t2026-12-30T20:09:03.5795666Z Error: no candidate had 2+ independent sources; nothing made\nmake\tMake the video\t2026-12-30T20:09:03.5881144Z ##[error]Process completed with exit code 1."
+    },
+    {
+     "what": "Run 52815583446 failed",
+     "detail": "Network or Gemini rate-limit hiccup.",
+     "fix": "retry",
+     "log": "make\tMake the video\t2026-12-30T20:07:15.1119422Z   throw new Error('Gemini kept failing');\nmake\tMake the video\t2026-12-30T20:07:15.1120066Z Error: Gemini kept failing\nmake\tMake the video\t2026-12-30T20:07:15.1228924Z ##[error]Process completed with exit code 1."
+    }
+   ],
+   "actions": []
   }
  ],
- "status": "4-hourly long-form is late; Run 52825068883 failed; Run 52815583446 failed; Run 52801492814 failed"
+ "status": "4-hourly long-form is late; Run 52825068883 failed; Run 52815583446 failed"
 }
