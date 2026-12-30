@@ -1,29 +1,6 @@
 {
  "checks": [
   {
-   "at": "2026-12-25T02:19:07.614Z",
-   "ok": false,
-   "problems": [
-    {
-     "what": "4-hourly long-form is late",
-     "detail": "last one uploaded 6.2 h ago: https://youtube.com/shorts/PFJnAOt0CMM"
-    },
-    {
-     "what": "Run 51699093904 failed",
-     "detail": "Azure voice failed: check AZURE_SPEECH_KEY / region, or the free monthly limit.",
-     "fix": "human",
-     "log": "make\tMake the video\t2026-12-25T01:41:40.8809970Z footage failed for \"immigration detention facility exterior\": Commons busy (cirrussearch-too-busy-error)\nmake\tMake the video\t2026-12-25T01:47:43.6545734Z if (spec.pronunciation_hold?.length) throw new Error(`pronunciation still wrong for: ${spec.pronunciation_hold.join(', ')} (add a respelling to kit/qa/news-terms.tsv); not uploaded`);\nmake\tMake the video\t2026-12-25T01:47:43.6547109Z Error: pronunciation still wrong for: Virgien (add a respelling to kit/qa/news-terms.tsv); not uploaded\nmake\tMake the video\t2026-12-25T01:47:43.6606595Z UPLOAD FAILED: \nmake\tMake the video\t2026-12-25T01:47:43.7037977Z ##[error]Process completed with exit code 1."
-    },
-    {
-     "what": "Run 51690662252 failed",
-     "detail": "Azure voice failed: check AZURE_SPEECH_KEY / region, or the free monthly limit.",
-     "fix": "human",
-     "log": "make\tMake the video\t2026-12-25T01:25:20.9093314Z if (!out) throw new Error('script failed the format gate');\nmake\tMake the video\t2026-12-25T01:25:20.9094718Z Error: script failed the format gate\nmake\tMake the video\t2026-12-25T01:25:20.9162128Z ##[error]Process completed with exit code 1."
-    }
-   ],
-   "actions": []
-  },
-  {
    "at": "2026-12-25T02:41:17.449Z",
    "ok": false,
    "problems": [
@@ -9697,7 +9674,36 @@
     }
    ],
    "actions": []
+  },
+  {
+   "at": "2026-12-30T17:27:35.097Z",
+   "ok": false,
+   "problems": [
+    {
+     "what": "4-hourly long-form is late",
+     "detail": "last one uploaded 6.6 h ago: https://youtube.com/shorts/SPS_QSMAJR4"
+    },
+    {
+     "what": "Run 52793368535 failed",
+     "detail": "No story passed the fact check this hour (fewer than 2 independent outlets). Nothing was published, on purpose.",
+     "fix": "retry",
+     "log": "make\tMake the video\t2026-12-30T17:09:18.4852823Z if (!story) throw new Error('no candidate had 2+ independent sources; nothing made');\nmake\tMake the video\t2026-12-30T17:09:18.4853565Z Error: no candidate had 2+ independent sources; nothing made\nmake\tMake the video\t2026-12-30T17:09:18.4951944Z ##[error]Process completed with exit code 1."
+    },
+    {
+     "what": "Run 52786963958 failed",
+     "detail": "The script did not pass the format gate.",
+     "fix": "retry",
+     "log": "make\tMake the video\t2026-12-30T17:26:11.0929676Z if (!out) throw new Error('script failed the format gate');\nmake\tMake the video\t2026-12-30T17:26:11.0930959Z Error: script failed the format gate\nmake\tMake the video\t2026-12-30T17:26:11.1041765Z ##[error]Process completed with exit code 1."
+    },
+    {
+     "what": "Run 52777003292 failed",
+     "detail": "No story passed the fact check this hour (fewer than 2 independent outlets). Nothing was published, on purpose.",
+     "fix": "retry",
+     "log": "make\tUNKNOWN STEP\t2026-12-30T15:38:44.2709669Z (node:3608) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.\nmake\tUNKNOWN STEP\t2026-12-30T15:39:03.3917589Z if (!story) throw new Error('no candidate had 2+ independent sources; nothing made');\nmake\tUNKNOWN STEP\t2026-12-30T15:39:03.3919809Z Error: no candidate had 2+ independent sources; nothing made\nmake\tUNKNOWN STEP\t2026-12-30T15:39:03.3997736Z ##[error]Process completed with exit code 1.\nmake\tUNKNOWN STEP\t2026-12-30T15:39:03.9322932Z ^[[36;1mgit commit -qm \"story: $(cat .last-story 2>/dev/null || echo failed run)\"^[[0m\nmake\tUNKNOWN STEP\t2026-12-30T15:39:03.9323370Z ^[[36;1m# several runs can finish together: retry, and on a clash keep this run's records (never fails the run)^[[0m"
+    }
+   ],
+   "actions": []
   }
  ],
- "status": "4-hourly long-form is late; Run 52793368535 failed; Run 52777003292 failed; Run 52772532303 failed"
+ "status": "4-hourly long-form is late; Run 52793368535 failed; Run 52786963958 failed; Run 52777003292 failed"
 }
