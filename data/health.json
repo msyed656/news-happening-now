@@ -1,29 +1,6 @@
 {
  "checks": [
   {
-   "at": "2026-12-25T03:27:30.430Z",
-   "ok": false,
-   "problems": [
-    {
-     "what": "4-hourly long-form is late",
-     "detail": "last one uploaded 7.3 h ago: https://youtube.com/shorts/PFJnAOt0CMM"
-    },
-    {
-     "what": "Run 51701061749 failed",
-     "detail": "Azure voice failed: check AZURE_SPEECH_KEY / region, or the free monthly limit.",
-     "fix": "human",
-     "log": "make\tMake the video\t2026-12-25T02:45:20.6454355Z if (!out) throw new Error('script failed the format gate');\nmake\tMake the video\t2026-12-25T02:45:20.6455365Z Error: script failed the format gate\nmake\tMake the video\t2026-12-25T02:45:20.6534890Z ##[error]Process completed with exit code 1."
-    },
-    {
-     "what": "Run 51699093904 failed",
-     "detail": "Azure voice failed: check AZURE_SPEECH_KEY / region, or the free monthly limit.",
-     "fix": "human",
-     "log": "make\tUNKNOWN STEP\t2026-12-25T01:47:43.6547115Z Error: pronunciation still wrong for: Virgien (add a respelling to kit/qa/news-terms.tsv); not uploaded\nmake\tUNKNOWN STEP\t2026-12-25T01:47:43.6606642Z UPLOAD FAILED: \nmake\tUNKNOWN STEP\t2026-12-25T01:47:43.7038014Z ##[error]Process completed with exit code 1.\nmake\tUNKNOWN STEP\t2026-12-25T01:47:44.9215646Z (node:9198) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.\nmake\tUNKNOWN STEP\t2026-12-25T01:47:46.7532260Z ^[[36;1mgit commit -qm \"story: $(cat .last-story 2>/dev/null || echo failed run)\"^[[0m\nmake\tUNKNOWN STEP\t2026-12-25T01:47:46.7533136Z ^[[36;1m# several runs can finish together: retry, and on a clash keep this run's records (never fails the run)^[[0m"
-    }
-   ],
-   "actions": []
-  },
-  {
    "at": "2026-12-25T03:38:58.035Z",
    "ok": false,
    "problems": [
@@ -9703,7 +9680,36 @@
     }
    ],
    "actions": []
+  },
+  {
+   "at": "2026-12-30T18:47:26.392Z",
+   "ok": false,
+   "problems": [
+    {
+     "what": "4-hourly long-form is late",
+     "detail": "last one uploaded 7.9 h ago: https://youtube.com/shorts/SPS_QSMAJR4"
+    },
+    {
+     "what": "Run 52801492814 failed",
+     "detail": "The script did not pass the format gate.",
+     "fix": "retry",
+     "log": "make\tMake the video\t2026-12-30T18:45:50.0225825Z if (long ? spoken < 1100 : spoken < 80 || spoken > 160) throw new Error(`bad length ${spoken} words`);\nmake\tMake the video\t2026-12-30T18:45:50.0226787Z Error: bad length 965 words\nmake\tMake the video\t2026-12-30T18:45:50.0328112Z ##[error]Process completed with exit code 1."
+    },
+    {
+     "what": "Run 52793368535 failed",
+     "detail": "No story passed the fact check this hour (fewer than 2 independent outlets). Nothing was published, on purpose.",
+     "fix": "retry",
+     "log": "make\tUNKNOWN STEP\t2026-12-30T17:08:48.5560477Z (node:3543) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.\nmake\tUNKNOWN STEP\t2026-12-30T17:09:18.4852863Z if (!story) throw new Error('no candidate had 2+ independent sources; nothing made');\nmake\tUNKNOWN STEP\t2026-12-30T17:09:18.4853568Z Error: no candidate had 2+ independent sources; nothing made\nmake\tUNKNOWN STEP\t2026-12-30T17:09:18.4951971Z ##[error]Process completed with exit code 1.\nmake\tUNKNOWN STEP\t2026-12-30T17:09:19.2241880Z ^[[36;1mgit commit -qm \"story: $(cat .last-story 2>/dev/null || echo failed run)\"^[[0m\nmake\tUNKNOWN STEP\t2026-12-30T17:09:19.2242379Z ^[[36;1m# several runs can finish together: retry, and on a clash keep this run's records (never fails the run)^[[0m"
+    },
+    {
+     "what": "Run 52786963958 failed",
+     "detail": "The script did not pass the format gate.",
+     "fix": "retry",
+     "log": "make\tUNKNOWN STEP\t2026-12-30T17:26:11.0929684Z if (!out) throw new Error('script failed the format gate');\nmake\tUNKNOWN STEP\t2026-12-30T17:26:11.0930966Z Error: script failed the format gate\nmake\tUNKNOWN STEP\t2026-12-30T17:26:11.1041780Z ##[error]Process completed with exit code 1.\nmake\tUNKNOWN STEP\t2026-12-30T17:26:12.2053557Z ^[[36;1mgit commit -qm \"story: $(cat .last-story 2>/dev/null || echo failed run)\"^[[0m\nmake\tUNKNOWN STEP\t2026-12-30T17:26:12.2054214Z ^[[36;1m# several runs can finish together: retry, and on a clash keep this run's records (never fails the run)^[[0m"
+    }
+   ],
+   "actions": []
   }
  ],
- "status": "4-hourly long-form is late; Run 52793368535 failed; Run 52786963958 failed"
+ "status": "4-hourly long-form is late; Run 52801492814 failed; Run 52793368535 failed; Run 52786963958 failed"
 }
