@@ -1,0 +1,157 @@
+{
+ "id": "2039-short",
+ "flavor": "care",
+ "format": "short",
+ "style": "journalism",
+ "tone": "conflict",
+ "comp": "studio",
+ "voice": "ms:en-US-BrianNeural",
+ "date": "Dec 30, 2026",
+ "region": "Miami",
+ "title": "US Strikes Havana Naval Shipyard As Miami Shrine Prays #shorts",
+ "story": "At Miami’s Our Lady of Charity shrine, cheers for US strikes mix with fears for relatives in Cuba",
+ "sources": [
+  "PBS News: https://www.pbs.org/newshour/nation/at-miamis-our-lady-of-charity-shrine-cheers-for-u-s-strikes-mix-with-fears-for-relatives-in-cuba",
+  "BBC: https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
+  "DW: https://www.dw.com/en/african-states-condemn-us-strikes-on-cuba/a-80319339?maca=en-rss-en-all-1573-rdf",
+  "France 24: https://www.france24.com/en/legal-experts-say-us-strikes-on-cuba-may-be-unconstitutional"
+ ],
+ "image_queries": [
+  "Our Lady of Charity Miami",
+  "Port of Havana"
+ ],
+ "footage_queries": [
+  "Port of Havana",
+  "Havana shipyard",
+  "US F-35 fighter jet",
+  "Our Lady of Charity Miami",
+  "Havana street",
+  "US State Department",
+  "Havana coastline",
+  "Florida Straits",
+  "White House",
+  "Havana embassy"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "The United States carried out a precision strike destroying a military facility and naval shipyard in Havana.",
+   "src": "BBC",
+   "vis": {
+    "type": "headline",
+    "kicker": "US STRIKE",
+    "big": "US Strikes Havana | Naval Shipyard Destroyed",
+    "sub": "Operation began Monday",
+    "subAt": "Monday",
+    "photo": "img-2.jpg",
+    "see": "Port of Havana",
+    "credit": "File photo: Phillip Pessar, CC BY 2.0"
+   }
+  },
+  {
+   "id": "01-number",
+   "text": "Fighter jets dropped 32 bombs targeting a weapons program with aerial drones, missiles, and underwater systems.",
+   "src": "BBC",
+   "vis": {
+    "type": "number",
+    "title": "Bombs Dropped",
+    "items": [
+     {
+      "value": "32",
+      "label": "Bombs dropped by US jets",
+      "at": "32"
+     }
+    ]
+   }
+  },
+  {
+   "id": "02-photo",
+   "text": "In response, Cuba severed remaining diplomatic ties and ordered American diplomats out of Havana.",
+   "src": "PBS News",
+   "vis": {
+    "type": "photo",
+    "photo": "img-0.jpg",
+    "caption": "Cuba severs diplomatic ties",
+    "at": "diplomatic",
+    "see": "Havana skyline",
+    "credit": "File photo: Flickr User: Kuhnmi, CC BY 2.0"
+   }
+  },
+  {
+   "id": "03-photo",
+   "text": "Worshippers gathered at the Our Lady of Charity shrine in Miami to pray and react to the strikes.",
+   "src": "PBS News",
+   "vis": {
+    "type": "photo",
+    "photo": "img-1.jpg",
+    "caption": "Prayers at Miami shrine",
+    "at": "shrine",
+    "see": "Our Lady of Charity Miami",
+    "credit": "File photo: Phillip Pessar, CC BY 2.0"
+   }
+  },
+  {
+   "text": "According to the BBC, the operation began at 02:00 Eastern Standard Time on Monday, December 28, 2026, using F-35 fighter jets.",
+   "src": "BBC",
+   "vis": {
+    "type": "photo",
+    "photo": "img-3.jpg",
+    "caption": "Military Operation Begins",
+    "see": "F-35 fighter jets",
+    "credit": "File photo: Detroit Publishing Co., Public domain"
+   },
+   "id": "04-photo"
+  },
+  {
+   "id": "05-quote",
+   "text": "Yoandra Soto said families on the island rely on support and asked how else they are going to survive. What do you think? Tell us in the comments. Follow for news every hour.",
+   "src": "PBS News",
+   "vis": {
+    "type": "outro",
+    "quote": "how to keep helping our family, because they really rely on our support",
+    "who": "Yoandra Soto, citizen",
+    "at": "support",
+    "see": "Yoandra Soto",
+    "q": "What do you think?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Flickr User: Kuhnmi, CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Skyline_of_Vedado_Neighborhood_in_Havana,_Cuba.jpg",
+   "title": "Skyline of Vedado Neighborhood in Havana, Cuba.jpg",
+   "q": "Havana skyline"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: Phillip Pessar, CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Ermita_De_La_Caridad_-_National_Shrine_of_Our_Lady_of_Charity_in_Miami_FL,_2013_B.jpg",
+   "title": "Ermita De La Caridad - National Shrine of Our Lady of Charity in Miami FL, 2013 B.jpg",
+   "q": "Our Lady of Charity Miami"
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: Phillip Pessar, CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Ermita_De_La_Caridad_-_National_Shrine_of_Our_Lady_of_Charity_in_Miami_FL,_2013.jpg",
+   "title": "Ermita De La Caridad - National Shrine of Our Lady of Charity in Miami FL, 2013.jpg",
+   "q": "Our Lady of Charity Miami"
+  },
+  {
+   "file": "img-3.jpg",
+   "credit": "File photo: Detroit Publishing Co., Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Havana_-_Entrance_to_the_port_(1900).jpg",
+   "title": "Havana - Entrance to the port (1900).jpg",
+   "q": "Port of Havana"
+  }
+ ],
+ "clips": [],
+ "ms_voice": "en-US-Brian:DragonHDLatestNeural",
+ "ms_fallback": "en-US-BrianNeural",
+ "ms_rate": "+0%",
+ "ms_pitch": "+0Hz",
+ "ms_volume": "+0%",
+ "ms_punch": "soft"
+}
