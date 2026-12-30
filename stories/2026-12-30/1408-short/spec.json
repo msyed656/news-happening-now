@@ -1,0 +1,186 @@
+{
+ "id": "1408-short",
+ "flavor": "mystery",
+ "format": "short",
+ "style": "journalism",
+ "tone": "tragedy",
+ "comp": "studio",
+ "voice": "ms:en-US-SerenaMultilingualNeural",
+ "date": "Dec 30, 2026",
+ "region": "Dubai",
+ "title": "UAE Orders Trial For Flydubai Co-Pilot In Hijacking Plot #shorts",
+ "story": "UAE orders trial of flydubai co-pilot for attempted murder and hijacking",
+ "sources": [
+  "The Independent: https://www.independent.co.uk/news/world/middle-east/flydubai-copilot-court-case-dubai-b3110013.html",
+  "Yahoo: https://www.yahoo.com/news/world/articles/uae-orders-trial-flydubai-co-115106058.html",
+  "Cleveland Jewish News: https://www.clevelandjewishnews.com/jns/uae-orders-trial-of-flydubai-co-pilot-over-terrorist-plot-targeting-israel/article_22183774-3419-511f-9e25-b80d973796b7.html"
+ ],
+ "image_queries": [
+  "flydubai Boeing 737",
+  "Ben Gurion Airport"
+ ],
+ "footage_queries": [
+  "flydubai aircraft",
+  "Dubai International Airport",
+  "Ben Gurion Airport terminal",
+  "Saudi Arabia airspace",
+  "Tabuk airport Saudi Arabia",
+  "cockpit axe attack",
+  "al-Qaeda propaganda",
+  "UAE attorney general",
+  "Tel Aviv airport",
+  "Dubai to Tel Aviv flight"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "A flydubai co-pilot attacked his colleague with an axe over Saudi Arabia.",
+   "src": "The Independent",
+   "vis": {
+    "type": "headline",
+    "kicker": "AXE ATTACK",
+    "big": "Co-Pilot Strikes | In Cockpit",
+    "sub": "Flight plunges over Saudi airspace",
+    "subAt": "attacks",
+    "photo": "img-0.jpg",
+    "see": "flydubai aircraft",
+    "credit": "File photo: Kgbo, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "01-number",
+   "text": "The Independent reports the aircraft plunged over 14,000 feet in under 30 seconds.",
+   "src": "The Independent",
+   "vis": {
+    "type": "number",
+    "title": "Altitude Drop",
+    "items": [
+     {
+      "value": "14,000",
+      "label": "feet dropped in 30 seconds",
+      "at": "14,000"
+     }
+    ],
+    "photo": "img-1.jpg",
+    "see": "cockpit instrumentation",
+    "credit": "File photo: fw190a8 from Cheltenham, United Kingdom, CC BY-SA 2.0"
+   }
+  },
+  {
+   "id": "02-photo",
+   "text": "Yahoo reports more than 170 people were on board the flight from Dubai to Tel Aviv.",
+   "src": "Yahoo",
+   "vis": {
+    "type": "photo",
+    "photo": "img-2.jpg",
+    "see": "Dubai International Airport",
+    "caption": "Dubai to Tel Aviv flight",
+    "at": "board",
+    "credit": "File photo: Andy Mabbett, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "03-headline",
+   "text": "Passengers and the injured captain wrestled the attacker and stopped the plot.",
+   "src": "The Independent",
+   "vis": {
+    "type": "headline",
+    "kicker": "PASSENGERS FIGHT BACK",
+    "big": "Crew And Flyers | Stop Attacker",
+    "sub": "Emergency landing in Saudi Arabia",
+    "subAt": "wrestled",
+    "photo": "img-4.jpg",
+    "see": "Tabuk airport Saudi Arabia",
+    "credit": "File photo: Mohammadreza Farhadi Aref, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "04-headline",
+   "text": "Prosecutors say the accused prepared video material promoting al-Qaeda.",
+   "src": "The Independent",
+   "vis": {
+    "type": "headline",
+    "kicker": "TERROR CHARGES",
+    "big": "Videos Promote | Al-Qaeda",
+    "sub": "Trial ordered by UAE attorney general",
+    "subAt": "promoting",
+    "photo": "img-5.jpg",
+    "see": "al-Qaeda flags",
+    "credit": "File photo: Sarah Stierch, CC BY 4.0"
+   }
+  },
+  {
+   "text": "The United Arab Emirates attorney general ordered the Omani co-pilot to stand trial on charges including hijacking an aircraft, attempted murder, and promoting terrorism according to The Independent.",
+   "src": "The Independent",
+   "vis": {
+    "type": "photo",
+    "photo": "img-3.jpg",
+    "caption": "Co-pilot Trial Ordered",
+    "see": "UAE Attorney General",
+    "credit": "File photo: Post of Ajman, Public domain"
+   },
+   "id": "05-photo"
+  },
+  {
+   "id": "06-outro",
+   "text": "How do we stop cockpit security breaches from threatening lives? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How do we stop cockpit security breaches?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Kgbo, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Economy_class_cabin_interior_of_Boeing_737_MAX_aircraft_of_Flydubai,_2022.jpg",
+   "title": "Economy class cabin interior of Boeing 737 MAX aircraft of Flydubai, 2022.jpg",
+   "q": "flydubai aircraft"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: fw190a8 from Cheltenham, United Kingdom, CC BY-SA 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Typhoon_cockpit_instrumentation_(3276177313).jpg",
+   "title": "Typhoon cockpit instrumentation (3276177313).jpg",
+   "q": "cockpit instrumentation"
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: Andy Mabbett, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Dubai_International_Airport_-_2024-10-24_-_Andy_Mabbett_-_58.jpg",
+   "title": "Dubai International Airport - 2024-10-24 - Andy Mabbett - 58.jpg",
+   "q": "Dubai International Airport"
+  },
+  {
+   "file": "img-3.jpg",
+   "credit": "File photo: Post of Ajman, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Stamp_of_Ajman_-_1969_-_Colnect_585219_-_Robert_F_Kennedy_1925-1968_Senetor_Attorney_general_of.jpeg",
+   "title": "Stamp of Ajman - 1969 - Colnect 585219 - Robert F Kennedy 1925-1968 Senetor Attorney general of.jpeg",
+   "q": "UAE Attorney General"
+  },
+  {
+   "file": "img-4.jpg",
+   "credit": "File photo: Mohammadreza Farhadi Aref, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Flydubai_Boeing_737-800_(A6-FDN).jpg",
+   "title": "Flydubai Boeing 737-800 (A6-FDN).jpg",
+   "q": "flydubai Boeing 737"
+  },
+  {
+   "file": "img-5.jpg",
+   "credit": "File photo: Sarah Stierch, CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Ben_Gurion_International_Airport_Walkway_-_Sarah_Stierch.jpg",
+   "title": "Ben Gurion International Airport Walkway - Sarah Stierch.jpg",
+   "q": "Ben Gurion Airport"
+  }
+ ],
+ "clips": [],
+ "ms_voice": "en-US-Serena:DragonHDLatestNeural",
+ "ms_fallback": "en-US-SerenaMultilingualNeural",
+ "ms_rate": "+0%",
+ "ms_pitch": "+0Hz",
+ "ms_volume": "+0%",
+ "ms_punch": "soft"
+}
