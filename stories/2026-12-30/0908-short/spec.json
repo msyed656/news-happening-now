@@ -1,0 +1,209 @@
+{
+ "id": "0908-short",
+ "flavor": "news",
+ "format": "short",
+ "style": "editorial",
+ "tone": "conflict",
+ "comp": "studio",
+ "voice": "ms:en-US-SerenaMultilingualNeural",
+ "date": "Dec 30, 2026",
+ "region": "Havana, Cuba",
+ "title": "Kim Jong Un Calls US Cuba Strike Barbaric Amid Trump Ties #shorts",
+ "story": "North Korea's Kim calls US Cuba strike 'barbaric' despite 'good feelings' for Trump",
+ "sources": [
+  "CBS News: https://www.cbsnews.com/live-updates/cuba-us-strikes-trump-un-world-response/",
+  "CNBC: https://www.cnbc.com/2026/12/29/cuba-strike-markets-muted-trump.html",
+  "The Independent: https://www.independent.co.uk/news/world/americas/us-politics/trump-cuba-strike-truth-florida-americans-b3109613.html",
+  "Radio Free Asia: https://www.rfa.org/english/korea/2026/12/29/north-korea-nuclear-talks-cuba-strikes-trump/",
+  "DW: https://www.dw.com/en/by-attacking-cuba-what-is-trump-trying-to-achieve/a-80315816?maca=en-rss-en-all-1573-rdf"
+ ],
+ "image_queries": [
+  "Havana skyline",
+  "Kim Jong Un"
+ ],
+ "footage_queries": [
+  "Havana military installation",
+  "US fighter jets",
+  "Donald Trump speaking",
+  "Kim Jong Un speaking",
+  "Havana street",
+  "Mar-a-Lago resort",
+  "Havana coast",
+  "White House exterior",
+  "Pyongyang skyline",
+  "Havana harbor"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "North Korean leader Kim Jong Un called United States military strikes in Havana, Cuba, barbaric.",
+   "src": "Radio Free Asia",
+   "vis": {
+    "type": "headline",
+    "kicker": "CUBA STRIKE",
+    "big": "Kim Calls Strike | Barbaric",
+    "sub": "Radio Free Asia reports",
+    "subAt": "barbaric",
+    "photo": "img-0.jpg",
+    "see": "Kim Jong Un",
+    "credit": "File photo: Alexei Nikolsky, The Presidential Press and Information Offi, CC BY 4.0"
+   }
+  },
+  {
+   "id": "01-number",
+   "text": "U.S. fighter jets dropped 32 precision-guided bombs on military and missile facilities in Havana on Monday.",
+   "src": "The Independent",
+   "vis": {
+    "type": "number",
+    "title": "Bombs Dropped",
+    "items": [
+     {
+      "value": "32",
+      "label": "precision-guided bombs",
+      "at": "32"
+     }
+    ],
+    "bg": "clip-0.mp4",
+    "credit": "FILE FOOTAGE: The White House, 2018, Public domain"
+   }
+  },
+  {
+   "id": "02-headline",
+   "text": "Cuban President Miguel Diaz-Canel rejected U.S. justifications and announced that Cuba was severing diplomatic relations.",
+   "src": "Radio Free Asia",
+   "vis": {
+    "type": "headline",
+    "kicker": "DIPLOMATIC FALLOUT",
+    "big": "Cuba Severs | Relations",
+    "sub": "Radio Free Asia reports",
+    "subAt": "severing",
+    "photo": "clip-1.mp4",
+    "see": "Havana skyline",
+    "credit": "FILE FOOTAGE: The White House, 2018, Public domain"
+   }
+  },
+  {
+   "id": "03-photo",
+   "text": "Experts stated the U.S. strikes make it less likely that Kim Jong Un will come to the negotiating table.",
+   "src": "Radio Free Asia",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-0.mp4",
+    "caption": "Experts weigh in on talks",
+    "at": "table",
+    "see": "Kim Jong Un",
+    "credit": "FILE FOOTAGE: The White House, 2018, Public domain"
+   }
+  },
+  {
+   "text": "According to CNBC, crude oil prices saw a brief surge as investors weighed travel disruption risks following the military strike.",
+   "src": "CNBC",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-2.mp4",
+    "caption": "Crude Oil Surge",
+    "see": "Crude oil barrels",
+    "credit": "FILE FOOTAGE: The White House, 2018, Public domain"
+   },
+   "id": "04-photo"
+  },
+  {
+   "id": "05-outro",
+   "text": "How will North Korea respond to these events? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How will North Korea respond to these events?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Alexei Nikolsky, The Presidential Press and Information Offi, CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Kim_Jong-un_April_2019_(cropped).jpg",
+   "title": "Kim Jong-un April 2019 (cropped).jpg",
+   "q": "Kim Jong Un"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: Flickr User: Kuhnmi, CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Skyline_of_Vedado_Neighborhood_in_Havana,_Cuba.jpg",
+   "title": "Skyline of Vedado Neighborhood in Havana, Cuba.jpg",
+   "q": "Havana skyline"
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: U.S. Energy Information Administration, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Liquid_fuels_supply_and_demand_(million_barrels_per_day)_and_North_Sea_Brent_crude_oil_equilibrium_prices_in_three_cases,_2040_(28868907240).png",
+   "title": "Liquid fuels supply and demand (million barrels per day) and North Sea Brent crude oil equilibrium prices in three cases, 2040 (28868907240).png",
+   "q": "Crude oil barrels"
+  },
+  {
+   "file": "img-3.jpg",
+   "credit": "File photo: Elizabeth K. Joseph from San Francisco, United States, CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Skyline_of_Havana_DSC01711_(37621328844).jpg",
+   "title": "Skyline of Havana DSC01711 (37621328844).jpg",
+   "q": "Havana skyline"
+  },
+  {
+   "file": "img-4.jpg",
+   "credit": "File photo: Presidential Executive Office of Russia, CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Vladimir_Putin_and_Kim_Jong-un_(2024-06-19)_06.jpg",
+   "title": "Vladimir Putin and Kim Jong-un (2024-06-19) 06.jpg",
+   "q": "Kim Jong Un"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: The White House, 2018, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:President_Trump_and_North_Korean_Leader_Kim_Jong_Un_Signs_a_Declaration_of_Friendship.webm",
+   "title": "President Trump and North Korean Leader Kim Jong Un Signs a Declaration of Friendship.webm",
+   "q": "Kim Jong Un",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: The White House, 2018, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:President_Trump_and_North_Korean_Leader_Kim_Jong_Un_Signs_a_Declaration_of_Friendship.webm",
+   "title": "President Trump and North Korean Leader Kim Jong Un Signs a Declaration of Friendship.webm",
+   "q": "Kim Jong Un",
+   "seg": 1
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "FILE FOOTAGE: The White House, 2018, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:President_Trump_and_North_Korean_Leader_Kim_Jong_Un_Signs_a_Declaration_of_Friendship.webm",
+   "title": "President Trump and North Korean Leader Kim Jong Un Signs a Declaration of Friendship.webm",
+   "q": "Kim Jong Un",
+   "seg": 2
+  },
+  {
+   "file": "clip-3.mp4",
+   "credit": "FILE FOOTAGE: Trump White House, 2019, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:President_Trump_Meets_with_Chairman_Kim_Jong_Un.webm",
+   "title": "President Trump Meets with Chairman Kim Jong Un.webm",
+   "q": "Kim Jong Un",
+   "seg": 0
+  }
+ ],
+ "ipa": {
+  "Diaz-Canel": "diːˈɑːzkəˈnɛl"
+ },
+ "ms_voice": "en-US-Serena:DragonHDLatestNeural",
+ "ms_fallback": "en-US-SerenaMultilingualNeural",
+ "ms_rate": "+0%",
+ "ms_pitch": "+0Hz",
+ "ms_volume": "+0%",
+ "ms_punch": "soft"
+}
