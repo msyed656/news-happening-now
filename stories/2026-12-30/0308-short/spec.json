@@ -1,0 +1,243 @@
+{
+ "id": "0308-short",
+ "flavor": "news",
+ "format": "short",
+ "style": "journalism",
+ "tone": "conflict",
+ "comp": "studio",
+ "voice": "ms:en-US-SerenaMultilingualNeural",
+ "date": "Dec 30, 2026",
+ "region": "Cuba",
+ "title": "US Launches Strikes On Havana As Congress Plans Vote #shorts",
+ "story": "Congress Plans to Vote Next Week on Halting Military Action in Cuba",
+ "sources": [
+  "brethren: https://www.brethren.org/news/2026/action-alert-us-military-action-cuba/",
+  "France 24: https://www.france24.com/en/video/20261229-replay-un-chief-urges-end-to-military-action-in-cuba-after-us-strikes",
+  "PBS News: https://www.pbs.org/newshour/show/what-the-u-s-demanded-from-cuba-before-launching-military-attack",
+  "The Independent: https://www.independent.co.uk/news/world/americas/us-politics/trump-attack-cuba-why-us-strikes-what-next-b3109384.html"
+ ],
+ "image_queries": [
+  "Havana skyline",
+  "Capitol building Washington DC"
+ ],
+ "footage_queries": [
+  "Havana port",
+  "Port of Havana",
+  "US Capitol",
+  "White House",
+  "United Nations Security Council",
+  "F-35 fighter jet",
+  "Havana military facility",
+  "US Southern Command",
+  "US Congress",
+  "Havana harbor"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "The United States launched military strikes against Cuba, hitting a naval shipyard in Havana.",
+   "src": "The Independent",
+   "vis": {
+    "type": "headline",
+    "kicker": "US STRIKES CUBA",
+    "big": "Strikes Hit | Havana",
+    "sub": "Military facilities targeted",
+    "subAt": "facilities",
+    "photo": "img-0.jpg",
+    "see": "Port of Havana",
+    "credit": "File photo: Detroit Publishing Co., Public domain"
+   }
+  },
+  {
+   "id": "01-headline",
+   "text": "President Trump confirmed the operation, saying offensive weapons were eliminated.",
+   "src": "The Independent",
+   "vis": {
+    "type": "headline",
+    "kicker": "TRUMP CONFIRMS",
+    "big": "Weapons | Eliminated",
+    "sub": "Operation successful",
+    "subAt": "operation",
+    "photo": "clip-6.mp4",
+    "see": "Donald Trump",
+    "credit": "FILE FOOTAGE: U.S. Department of State, 2012, Public domain (US government, DVIDS)"
+   }
+  },
+  {
+   "id": "02-quote",
+   "text": "Defense Secretary Pete Hegseth warned Cuba that any retaliation will be met with overwhelming force.",
+   "src": "The Independent",
+   "vis": {
+    "type": "quote",
+    "quote": "The Cuban military knows that any retaliation will be met with overwhelming force.",
+    "who": "Pete Hegseth, Defense Secretary",
+    "at": "force",
+    "bg": "clip-0.mp4",
+    "credit": "FILE FOOTAGE: FBI, 2021, Public domain"
+   }
+  },
+  {
+   "id": "03-headline",
+   "text": "UN Secretary General Antonio Guterres called for halting any further military conflict during an emergency meeting.",
+   "src": "France 24",
+   "vis": {
+    "type": "headline",
+    "kicker": "UN RESPONSE",
+    "big": "Halt Conflict | Says UN",
+    "sub": "Emergency meeting held",
+    "subAt": "meeting",
+    "photo": "clip-1.mp4",
+    "see": "Antonio Guterres",
+    "credit": "FILE FOOTAGE: FBI, 2021, Public domain"
+   }
+  },
+  {
+   "id": "04-headline",
+   "text": "U.S. Senators Chris Coons and Jack Reed released a joint statement warning the administration to pull back.",
+   "src": "The Independent",
+   "vis": {
+    "type": "headline",
+    "kicker": "CONGRESS VOTE",
+    "big": "Lawmakers | Divided",
+    "sub": "Vote planned next week",
+    "subAt": "week",
+    "photo": "clip-0.mp4",
+    "see": "US Capitol",
+    "credit": "FILE FOOTAGE: FBI, 2021, Public domain"
+   }
+  },
+  {
+   "text": "The Independent reported that the Trump administration implemented broader sanctions and tariffs blocking crude oil and refined petroleum products in 2026.",
+   "src": "The Independent",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-2.mp4",
+    "caption": "Sanctions And Tariffs",
+    "see": "Crude oil sanctions",
+    "credit": "FILE FOOTAGE: FBI, 2021, Public domain"
+   },
+   "id": "05-photo"
+  },
+  {
+   "id": "06-outro",
+   "text": "How should Congress handle the Cuba strikes? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How should Congress handle the Cuba strikes?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Detroit Publishing Co., Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Havana_-_Entrance_to_the_port_(1900).jpg",
+   "title": "Havana - Entrance to the port (1900).jpg",
+   "q": "Port of Havana"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: Shealeah Craighead, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Donald_Trump_official_portrait.jpg",
+   "title": "Donald Trump official portrait.jpg",
+   "q": "Donald Trump"
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: Flickr User: Kuhnmi, CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Skyline_of_Vedado_Neighborhood_in_Havana,_Cuba.jpg",
+   "title": "Skyline of Vedado Neighborhood in Havana, Cuba.jpg",
+   "q": "Havana skyline"
+  },
+  {
+   "file": "img-3.jpg",
+   "credit": "File photo: Antny08, CC0",
+   "page": "https://commons.wikimedia.org/wiki/File:Shot_of_Washington_DC_with_the_Capitol_Building.jpg",
+   "title": "Shot of Washington DC with the Capitol Building.jpg",
+   "q": "Capitol building Washington DC"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: FBI, 2021, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Capitol-violence-94-afo-010621.ogv",
+   "title": "Capitol-violence-94-afo-010621.ogv",
+   "q": "US Capitol",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: FBI, 2021, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Capitol-violence-94-afo-010621.ogv",
+   "title": "Capitol-violence-94-afo-010621.ogv",
+   "q": "US Capitol",
+   "seg": 1
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "FILE FOOTAGE: FBI, 2021, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Capitol-violence-94-afo-010621.ogv",
+   "title": "Capitol-violence-94-afo-010621.ogv",
+   "q": "US Capitol",
+   "seg": 2
+  },
+  {
+   "file": "clip-3.mp4",
+   "credit": "FILE FOOTAGE: VOA Africa, 2023, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Stalemate_in_US_Congress_Blocks_Int%E2%80%99l_Funding.webm",
+   "title": "Stalemate in US Congress Blocks Int’l Funding.webm",
+   "q": "US Congress",
+   "seg": 0
+  },
+  {
+   "file": "clip-4.mp4",
+   "credit": "FILE FOOTAGE: VOA Africa, 2023, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Stalemate_in_US_Congress_Blocks_Int%E2%80%99l_Funding.webm",
+   "title": "Stalemate in US Congress Blocks Int’l Funding.webm",
+   "q": "US Congress",
+   "seg": 1
+  },
+  {
+   "file": "clip-5.mp4",
+   "credit": "FILE FOOTAGE: VOA Africa, 2023, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Stalemate_in_US_Congress_Blocks_Int%E2%80%99l_Funding.webm",
+   "title": "Stalemate in US Congress Blocks Int’l Funding.webm",
+   "q": "US Congress",
+   "seg": 2
+  },
+  {
+   "file": "clip-6.mp4",
+   "credit": "FILE FOOTAGE: U.S. Department of State, 2012, Public domain (US government, DVIDS)",
+   "old": true,
+   "rel": true,
+   "page": "https://www.dvidshub.net/video/346026/capitol-building-washington-dc-b-roll",
+   "title": "Capitol Building in Washington, D.C., B-Roll",
+   "q": "Capitol building Washington DC",
+   "seg": 0
+  }
+ ],
+ "ipa": {
+  "Guterres": "ɡuˈtɛɹɛs"
+ },
+ "ms_voice": "en-US-Serena:DragonHDLatestNeural",
+ "ms_fallback": "en-US-SerenaMultilingualNeural",
+ "ms_rate": "+0%",
+ "ms_pitch": "+0Hz",
+ "ms_volume": "+0%",
+ "ms_punch": "soft"
+}
