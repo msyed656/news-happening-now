@@ -1,0 +1,174 @@
+{
+ "id": "1439-short",
+ "flavor": "care",
+ "format": "short",
+ "style": "editorial",
+ "tone": "conflict",
+ "comp": "studio",
+ "voice": "ms:en-US-BrianNeural",
+ "date": "Dec 30, 2026",
+ "region": "Havana, Cuba",
+ "title": "US Bombs Havana Port As Cuba Threatens Direct Attack #shorts",
+ "story": "US-Cuba strikes live: Havana threatens direct attack after Trump refuses to apologize",
+ "sources": [
+  "The Independent: https://www.independent.co.uk/news/world/americas/us-cuba-trump-strikes-live-updates-attack-havana-b3109899.html",
+  "BBC: https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
+  "France 24: https://www.france24.com/en/donald-trump-defends-cuba-strikes-at-summit",
+  "The Hill: https://thehill.com/homenews/administration/6304833-trump-cuba-strikes-criticism/",
+  "CNBC: https://www.cnbc.com/2026/12/30/trump-cuba-rubio-vance-2028-republican-megadonors.html"
+ ],
+ "image_queries": [
+  "Port of Havana",
+  "Miguel Diaz-Canel"
+ ],
+ "footage_queries": [
+  "Havana harbor",
+  "Havana port shipyard",
+  "US military airstrike",
+  "White House Washington DC",
+  "Havana street Cuba",
+  "Havana skyline",
+  "Havana waterfront",
+  "US flag Washington",
+  "Havana buildings",
+  "Havana coastline"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "US forces dropped 32 bombs in pre-dawn airstrikes on the Port of Havana.",
+   "src": "The Independent",
+   "vis": {
+    "type": "headline",
+    "kicker": "HAVANA STRIKES",
+    "big": "32 Bombs Dropped | On Port",
+    "sub": "US forces hit shipyard and facilities",
+    "subAt": "Port",
+    "photo": "img-0.jpg",
+    "see": "Port of Havana",
+    "credit": "File photo: Detroit Publishing Co., Public domain"
+   }
+  },
+  {
+   "id": "01-photo",
+   "text": "Cuban leader Miguel Diaz-Canel said the American justification was utterly slanderous and false.",
+   "src": "The Independent",
+   "vis": {
+    "type": "photo",
+    "photo": "img-1.jpg",
+    "caption": "Cuban leader condemns US action",
+    "at": "false",
+    "see": "Miguel Diaz-Canel",
+    "credit": "File photo: El divo de placetas, CC BY-SA 4.0"
+   },
+   "say": "Cuban leader Miguel dee-az-kuh-nel said the American justification was utterly slanderous and false."
+  },
+  {
+   "id": "02-headline",
+   "text": "In response, Cuba threatened a direct military strike against the US and severed diplomatic ties.",
+   "src": "The Independent",
+   "vis": {
+    "type": "headline",
+    "kicker": "CUBA RESPONSE",
+    "big": "Ties Severed | Direct Threat",
+    "sub": "Cuba considers necessary response",
+    "subAt": "threatened",
+    "photo": "img-2.jpg",
+    "see": "Havana",
+    "credit": "File photo: American Photo Studios, Public domain"
+   }
+  },
+  {
+   "id": "03-number",
+   "text": "Spanish airline Air Europa cancelled all flights to Cuba until January 4, 2027.",
+   "src": "The Independent",
+   "vis": {
+    "type": "number",
+    "title": "Airspace Closure",
+    "items": [
+     {
+      "value": "2027",
+      "label": "flights cancelled until Jan 4",
+      "at": "2027"
+     }
+    ]
+   }
+  },
+  {
+   "text": "According to CNBC, Cuba also announced it was severing diplomatic ties with Washington following the pre-dawn military actions.",
+   "src": "CNBC",
+   "vis": {
+    "type": "photo",
+    "photo": "img-3.jpg",
+    "caption": "Diplomatic Ties Severed",
+    "see": "Cuban flag",
+    "credit": "File photo: Alison Newman, CC BY-SA 4.0"
+   },
+   "id": "04-photo"
+  },
+  {
+   "id": "05-outro",
+   "text": "How can diplomacy resume after direct military strikes and severed ties? Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How can diplomacy resume?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Detroit Publishing Co., Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Havana_-_Entrance_to_the_port_(1900).jpg",
+   "title": "Havana - Entrance to the port (1900).jpg",
+   "q": "Port of Havana"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: El divo de placetas, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Miguel_Diaz-Canel_on_July_7,_2025_(cropped).jpg",
+   "title": "Miguel Diaz-Canel on July 7, 2025 (cropped).jpg",
+   "q": "Miguel Diaz-Canel"
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: American Photo Studios, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Havana_-_Havana_from_Morro_Castle_01.jpg",
+   "title": "Havana - Havana from Morro Castle 01.jpg",
+   "q": "Havana"
+  },
+  {
+   "file": "img-3.jpg",
+   "credit": "File photo: Alison Newman, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Cuban_flag_waving_at_No_War_on_Cuba_rally,_Melbourne,_2026.jpg",
+   "title": "Cuban flag waving at No War on Cuba rally, Melbourne, 2026.jpg",
+   "q": "Cuban flag"
+  },
+  {
+   "file": "img-4.jpg",
+   "credit": "File photo: Wiki.cullin, CC0",
+   "page": "https://commons.wikimedia.org/wiki/File:Street_view_toward_the_Port_of_Havana_building,_Old_Havana.jpg",
+   "title": "Street view toward the Port of Havana building, Old Havana.jpg",
+   "q": "Port of Havana"
+  },
+  {
+   "file": "img-5.jpg",
+   "credit": "File photo: UNASUR SG, CC BY-SA 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Miguel_Diaz-Canel_en_UNASUR.jpg",
+   "title": "Miguel Diaz-Canel en UNASUR.jpg",
+   "q": "Miguel Diaz-Canel"
+  }
+ ],
+ "clips": [],
+ "ipa": {
+  "dee-az-kuh-nel": "diːˌɑːzkəˈnɛl"
+ },
+ "ms_voice": "en-US-Brian:DragonHDLatestNeural",
+ "ms_fallback": "en-US-BrianNeural",
+ "ms_rate": "+0%",
+ "ms_pitch": "+0Hz",
+ "ms_volume": "+0%",
+ "ms_punch": "soft"
+}
