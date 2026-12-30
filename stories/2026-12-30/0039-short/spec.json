@@ -1,0 +1,221 @@
+{
+ "id": "0039-short",
+ "flavor": "mystery",
+ "format": "short",
+ "style": "editorial",
+ "tone": "conflict",
+ "comp": "studio",
+ "voice": "ms:en-US-SerenaMultilingualNeural",
+ "date": "Dec 30, 2026",
+ "region": "Jerusalem",
+ "title": "Netanyahu Refuses To Vacate Apartment After Losing Election #shorts",
+ "story": "Netanyahu won’t vacate state-owned apartment after losing Israeli election",
+ "sources": [
+  "Middle East Eye: https://www.middleeasteye.net/news/netanyahu-refuses-vacate-state-owned-prime-ministerial-apartment",
+  "New York Post: https://nypost.com/2026/12/29/world-news/netanyahu-refuses-to-leave-state-owned-apartment-as-new-israel-prime-minister-waits-to-move-in-report/",
+  "Yahoo: https://www.yahoo.com/news/world/articles/netanyahu-wont-leave-state-apartment-152613426.html",
+  "hromadske: https://hromadske.ua/en/heopolityka/276711-netanyahu-reportedly-refuses-to-vacate-israeli-pms-residence-until-security-upgrades-at-his-home-are-completed"
+ ],
+ "image_queries": [
+  "Benjamin Netanyahu",
+  "Jerusalem street"
+ ],
+ "footage_queries": [
+  "Jerusalem street",
+  "Benjamin Netanyahu",
+  "Israeli prime minister office",
+  "Jerusalem residence",
+  "Caesarea home",
+  "Azza Street Jerusalem",
+  "Balfour Street Jerusalem",
+  "Gadi Eisenkot",
+  "Israel government building",
+  "Jerusalem city"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "Former Prime Minister Benjamin Netanyahu is reportedly refusing to leave a state-owned residence after losing the election.",
+   "src": "Middle East Eye, New York Post, Yahoo, hromadske",
+   "vis": {
+    "type": "headline",
+    "kicker": "ELECTION FALLOUT",
+    "big": "Netanyahu Refuses | To Leave Home",
+    "sub": "Apartment dispute in Jerusalem",
+    "subAt": "Jerusalem",
+    "photo": "img-0.jpg",
+    "see": "Benjamin Netanyahu",
+    "credit": "File photo: Hudson Institute, CC BY 2.0"
+   },
+   "say": "Former Prime Minister Benjamin Net-an-yah-hoo is reportedly refusing to leave a state-owned residence after losing the election."
+  },
+  {
+   "id": "01-number",
+   "text": "Reports say he was initially required to vacate the property by January 10.",
+   "src": "Middle East Eye, New York Post, Yahoo, hromadske",
+   "vis": {
+    "type": "number",
+    "title": "Vacate Deadline",
+    "items": [
+     {
+      "value": "January 10",
+      "label": "Required move date",
+      "at": "January"
+     }
+    ],
+    "bg": "clip-0.mp4",
+    "credit": "FILE FOOTAGE: YeshuaAgapao, 2015, CC BY 3.0"
+   }
+  },
+  {
+   "id": "02-photo",
+   "text": "Netanyahu informed his successor he will stay until security upgrades at his private home are completed.",
+   "src": "Middle East Eye, New York Post, Yahoo, hromadske",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-0.mp4",
+    "caption": "Private home on Azza Street",
+    "at": "home",
+    "see": "Jerusalem street",
+    "credit": "FILE FOOTAGE: YeshuaAgapao, 2015, CC BY 3.0"
+   },
+   "say": "Net-an-yah-hoo informed his successor he will stay until security upgrades at his private home are completed."
+  },
+  {
+   "id": "03-quote",
+   "text": "His office stated there is no renovation at the home, only security work required by the Shin Bet.",
+   "src": "Middle East Eye, New York Post, Yahoo, hromadske",
+   "vis": {
+    "type": "quote",
+    "quote": "Contrary to the claims, there is no renovation at the former prime minister's home",
+    "who": "Netanyahu's office",
+    "at": "renovation",
+    "bg": "clip-2.mp4",
+    "credit": "FILE FOOTAGE: YeshuaAgapao, 2015, CC BY 3.0"
+   }
+  },
+  {
+   "id": "04-photo",
+   "text": "New Prime Minister Gadi Eisenkot took office on December 10 and has been using temporary accommodations.",
+   "src": "Yahoo",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-1.mp4",
+    "caption": "New Prime Minister Gadi Eisenkot",
+    "at": "Eisenkot",
+    "see": "Gadi Eisenkot",
+    "credit": "FILE FOOTAGE: YeshuaAgapao, 2015, CC BY 3.0"
+   }
+  },
+  {
+   "id": "05-headline",
+   "text": "Officials hope the official Balfour Street residence will be ready for the new prime minister in 2027.",
+   "src": "Yahoo",
+   "vis": {
+    "type": "headline",
+    "kicker": "FUTURE PLANS",
+    "big": "Balfour Street | Renovations",
+    "sub": "Expected in 2027",
+    "subAt": "2027",
+    "photo": "clip-2.mp4",
+    "see": "Jerusalem residence",
+    "credit": "FILE FOOTAGE: YeshuaAgapao, 2015, CC BY 3.0"
+   }
+  },
+  {
+   "id": "06-outro",
+   "text": "How should governments handle housing transitions after elections? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How should governments handle housing transitions?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Hudson Institute, CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Benjamin_Netanyahu_30498881961.jpg",
+   "title": "Benjamin Netanyahu 30498881961.jpg",
+   "q": "Benjamin Netanyahu"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: Dor Shabashewitz, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Jerusalem_Old_City_Street.jpg",
+   "title": "Jerusalem Old City Street.jpg",
+   "q": "Jerusalem street"
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: DW News, The Economist, CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Gadi_Eisenkot_IMG_8010.png",
+   "title": "Gadi Eisenkot IMG 8010.png",
+   "q": "Gadi Eisenkot"
+  },
+  {
+   "file": "img-3.jpg",
+   "credit": "File photo: Danny Gershoni, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Consulates_Residence_-_Jerusalem_1.jpg",
+   "title": "Consulates Residence - Jerusalem 1.jpg",
+   "q": "Jerusalem residence"
+  },
+  {
+   "file": "img-4.jpg",
+   "credit": "File photo: Office of the Governor of Massachusetts, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Governor-baker-meets-with-israeli-prime-minister-benjamin-netanyahu-121216_31507668591_o.jpg",
+   "title": "Governor-baker-meets-with-israeli-prime-minister-benjamin-netanyahu-121216 31507668591 o.jpg",
+   "q": "Benjamin Netanyahu"
+  },
+  {
+   "file": "img-5.jpg",
+   "credit": "File photo: מקף־עברי, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Agripas_Street,_Jerusalem,_April_2025_03.jpg",
+   "title": "Agripas Street, Jerusalem, April 2025 03.jpg",
+   "q": "Jerusalem street"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: YeshuaAgapao, 2015, CC BY 3.0",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Jerusalem_Old_City_Walking_to_the_Western_Wall_4K.webm",
+   "title": "Jerusalem Old City Walking to the Western Wall 4K.webm",
+   "q": "Jerusalem city",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: YeshuaAgapao, 2015, CC BY 3.0",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Jerusalem_Old_City_Walking_to_the_Western_Wall_4K.webm",
+   "title": "Jerusalem Old City Walking to the Western Wall 4K.webm",
+   "q": "Jerusalem city",
+   "seg": 1
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "FILE FOOTAGE: YeshuaAgapao, 2015, CC BY 3.0",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Jerusalem_Old_City_Walking_to_the_Western_Wall_4K.webm",
+   "title": "Jerusalem Old City Walking to the Western Wall 4K.webm",
+   "q": "Jerusalem city",
+   "seg": 2
+  }
+ ],
+ "ipa": {
+  "Net-an-yah-hoo": "nˌɛtənjˈɑːhuː"
+ },
+ "ms_voice": "en-US-Serena:DragonHDLatestNeural",
+ "ms_fallback": "en-US-SerenaMultilingualNeural",
+ "ms_rate": "+0%",
+ "ms_pitch": "+0Hz",
+ "ms_volume": "+0%",
+ "ms_punch": "soft"
+}
