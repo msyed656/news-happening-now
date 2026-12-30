@@ -1,0 +1,162 @@
+{
+ "id": "1738-short",
+ "flavor": "care",
+ "format": "short",
+ "style": "editorial",
+ "tone": "serious",
+ "comp": "studio",
+ "voice": "ms:en-US-BrianNeural",
+ "date": "Dec 30, 2026",
+ "region": "California",
+ "title": "California Hit By Powerful Winter Storm Bringing Floods And Snow #shorts",
+ "story": "Tornado threat in L.A. area as days of heavy rain, snow loom for California from powerful storm",
+ "sources": [
+  "CNN: https://www.cnn.com/weather/live-news/california-storms-rain-snow-el-nino",
+  "The Independent: https://www.independent.co.uk/news/world/americas/california-winter-storm-sierra-snow-b3109963.html"
+ ],
+ "image_queries": [
+  "California winter storm",
+  "Sierra Nevada snow"
+ ],
+ "footage_queries": [
+  "California flooding",
+  "San Francisco storm",
+  "Big Sur mudslide",
+  "Los Angeles rain",
+  "Sierra Nevada snow storm",
+  "Donner Pass snow",
+  "Monterey tree damage",
+  "Yosemite National Park",
+  "San Francisco Airport",
+  "Death Valley rain"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "Over 100,000 utility customers lost power as a powerful winter storm swept through California.",
+   "src": "CNN",
+   "vis": {
+    "type": "headline",
+    "kicker": "STORM HITS",
+    "big": "100K+ LOSE | POWER",
+    "sub": "Over 100,000 customers lost power in the storm.",
+    "subAt": "100,000",
+    "photo": "img-0.jpg",
+    "see": "Pacific Gas and Electric Company truck",
+    "credit": "File photo: Judgefloro, CC0"
+   }
+  },
+  {
+   "id": "01-headline",
+   "text": "Flash flooding hit San Francisco and the Central Coast overnight, according to CNN.",
+   "src": "CNN",
+   "vis": {
+    "type": "headline",
+    "kicker": "FLASH FLOODS",
+    "big": "SAN FRANCISCO | FLOODED",
+    "sub": "Flash flooding hit San Francisco and the Central Coast.",
+    "subAt": "San",
+    "photo": "img-0.jpg",
+    "see": "San Francisco flooding",
+    "credit": "File photo: Judgefloro, CC0"
+   }
+  },
+  {
+   "id": "02-photo",
+   "text": "The Independent says Marin County briefly ordered evacuations near San Anselmo Creek due to flooding.",
+   "src": "The Independent",
+   "vis": {
+    "type": "photo",
+    "photo": "img-1.jpg",
+    "see": "Marin County California",
+    "caption": "Marin County evacuations",
+    "at": "Marin",
+    "credit": "File photo: Brocken Inaglory, CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "03-number",
+   "text": "Five homes were damaged by fallen trees in Monterey and one firefighter was hurt.",
+   "src": "CNN",
+   "vis": {
+    "type": "number",
+    "title": "Monterey Damage",
+    "items": [
+     {
+      "value": "5",
+      "label": "homes damaged by trees",
+      "at": "Five"
+     },
+     {
+      "value": "1",
+      "label": "firefighter hurt",
+      "at": "one"
+     }
+    ]
+   }
+  },
+  {
+   "id": "04-headline",
+   "text": "Waymo suspended its driverless ride-hailing service in the Bay Area.",
+   "src": "CNN",
+   "vis": {
+    "type": "headline",
+    "kicker": "WAYMO PAUSES",
+    "big": "DRIVERLESS | RIDES OFF",
+    "sub": "Waymo suspended its service in the Bay Area.",
+    "subAt": "Waymo",
+    "photo": "img-1.jpg",
+    "see": "Waymo autonomous car",
+    "credit": "File photo: Brocken Inaglory, CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "05-quote",
+   "text": "Gov Gavin Newsom said teams are working around the clock to protect lives and keep roads safe.",
+   "src": "CNN",
+   "vis": {
+    "type": "quote",
+    "quote": "Our teams are working around the clock",
+    "who": "Gov Gavin Newsom",
+    "at": "teams"
+   },
+   "say": "Gov Gavin Noosam said teams are working around the clock to protect lives and keep roads safe."
+  },
+  {
+   "id": "06-outro",
+   "text": "How do mountain communities prepare when storms cut them off for a week? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How do mountain communities prepare for storms?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Judgefloro, CC0",
+   "page": "https://commons.wikimedia.org/wiki/File:705Tidal_flooding_in_San_Francisco,_Macabebe,_Pampanga_01.jpg",
+   "title": "705Tidal flooding in San Francisco, Macabebe, Pampanga 01.jpg",
+   "q": "San Francisco flooding"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: Brocken Inaglory, CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Belvedere_Island_in_Marin_County_California_from_Tiburon.jpg",
+   "title": "Belvedere Island in Marin County California from Tiburon.jpg",
+   "q": "Marin County California"
+  }
+ ],
+ "clips": [],
+ "ipa": {
+  "Noosam": "ˈnuːsəm"
+ },
+ "ms_voice": "en-US-Brian:DragonHDLatestNeural",
+ "ms_fallback": "en-US-BrianNeural",
+ "ms_rate": "+0%",
+ "ms_pitch": "+0Hz",
+ "ms_volume": "+0%",
+ "ms_punch": "soft"
+}
