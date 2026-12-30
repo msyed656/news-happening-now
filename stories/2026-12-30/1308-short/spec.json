@@ -1,0 +1,175 @@
+{
+ "id": "1308-short",
+ "flavor": "care",
+ "format": "short",
+ "style": "journalism",
+ "tone": "tragedy",
+ "comp": "studio",
+ "voice": "ms:en-US-BrianNeural",
+ "date": "Dec 30, 2026",
+ "region": "Ukraine",
+ "title": "Russia Hits Ukraine With Massive Missile And Drone Attack Before Ceasefire #shorts",
+ "story": "Ukraine hit by huge missile and drone attack on eve of new year ceasefire",
+ "sources": [
+  "The Guardian: https://www.theguardian.com/world/2026/dec/30/ukraine-hit-by-huge-missile-and-drone-attack-on-eve-of-new-year-ceasefire",
+  "BBC: https://www.bbc.co.uk/news/articles/cm4gg0113lwwo?at_medium=RSS&at_campaign=rss",
+  "ABC (Australian Broadcasting Corporation): https://www.abc.net.au/news/2026-12-30/russia-strikes-ukraine-ahead-of-new-year-truce/107546466"
+ ],
+ "image_queries": [
+  "Kyiv skyline",
+  "Volodymyr Zelenskyy"
+ ],
+ "footage_queries": [
+  "Kyiv air raid",
+  "Ukraine power station",
+  "Kryvyi Rih",
+  "Kursk region",
+  "Zelenskyy speech",
+  "prisoner exchange",
+  "Donetsk oblast",
+  "Boryspil",
+  "Bryansk region",
+  "Ukrenergo"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "Russia launched more than 50 missiles and about 350 attack drones at Ukraine just before a holiday ceasefire, according to The Guardian, BBC, and ABC.",
+   "src": "The Guardian, BBC, ABC",
+   "vis": {
+    "type": "headline",
+    "kicker": "MASSIVE ATTACK",
+    "big": "Missiles And Drones Hit | Ukrainian Infrastructure",
+    "sub": "Attacks hit energy and water sites",
+    "subAt": "infrastructure",
+    "photo": "img-0.jpg",
+    "see": "Kyiv air raid",
+    "credit": "File photo: Kyiv City State Administration, CC BY 4.0"
+   }
+  },
+  {
+   "id": "01-photo",
+   "text": "The Guardian reports two hundred twenty-three miners were briefly trapped underground in Kryvyi Rih after a power cut.",
+   "src": "The Guardian",
+   "vis": {
+    "type": "photo",
+    "photo": "img-1.jpg",
+    "see": "Kryvyi Rih",
+    "caption": "Miners trapped by power cut",
+    "at": "miners",
+    "credit": "File photo: V&amp;A Dudush, CC BY 3.0"
+   },
+   "say": "The Guardian reports two hundred twenty-three miners were briefly trapped underground in Krivvy Rih after a power cut."
+  },
+  {
+   "id": "02-headline",
+   "text": "BBC reports ten people were killed in a Ukrainian drone attack on Russia's Kursk region.",
+   "src": "BBC",
+   "vis": {
+    "type": "headline",
+    "kicker": "KURSK REGION",
+    "big": "Ten Killed In | Ukrainian Strike",
+    "sub": "Grocery store and police station hit",
+    "subAt": "strike",
+    "photo": "img-2.jpg",
+    "see": "Kursk region",
+    "credit": "File photo: Special Operations Forces of the Armed Forces of Ukraine, CC BY 4.0"
+   }
+  },
+  {
+   "id": "03-number",
+   "text": "And the two nations are exchanging fourteen hundred prisoners of war over two days.",
+   "src": "ABC",
+   "vis": {
+    "type": "number",
+    "title": "Prisoner Swap",
+    "items": [
+     {
+      "value": "1,400",
+      "label": "total prisoners swapped",
+      "at": "fourteen"
+     }
+    ]
+   }
+  },
+  {
+   "id": "04-headline",
+   "text": "A forty-eight-hour ceasefire brokered by the US is set to start later on Wednesday.",
+   "src": "The Guardian",
+   "vis": {
+    "type": "headline",
+    "kicker": "TRUCE PLANNED",
+    "big": "US Brokered Ceasefire | Due To Begin",
+    "sub": "Pause in fighting for the new year",
+    "subAt": "Ceasefire",
+    "photo": "img-3.jpg",
+    "see": "Volodymyr Zelenskyy",
+    "credit": "File photo: President Of Ukraine from Україна, CC0"
+   }
+  },
+  {
+   "id": "05-outro",
+   "text": "How can temporary holiday truces lead to lasting peace talks? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How can temporary truces lead to peace?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Kyiv City State Administration, CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Air_raid_shelter_in_Kyiv,_2026-11-13.jpg",
+   "title": "Air raid shelter in Kyiv, 2026-11-13.jpg",
+   "q": "Kyiv air raid"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: V&amp;A Dudush, CC BY 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Kryvyi_Rih_Metalurh_Stadium_3.jpg",
+   "title": "Kryvyi Rih Metalurh Stadium 3.jpg",
+   "q": "Kryvyi Rih"
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: Special Operations Forces of the Armed Forces of Ukraine, CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Sample_of_locations_of_bridge_destruction_on_the_Seim_River_in_the_Kursk_region_by_Ukraine.jpg",
+   "title": "Sample of locations of bridge destruction on the Seim River in the Kursk region by Ukraine.jpg",
+   "q": "Kursk region"
+  },
+  {
+   "file": "img-3.jpg",
+   "credit": "File photo: President Of Ukraine from Україна, CC0",
+   "page": "https://commons.wikimedia.org/wiki/File:Easter_Greeting_by_the_President_of_Ukraine_Volodymyr_Zelenskyy_on_20_April_2025_in_Ukraine_-_(cropped).jpg",
+   "title": "Easter Greeting by the President of Ukraine Volodymyr Zelenskyy on 20 April 2025 in Ukraine - (cropped).jpg",
+   "q": "Volodymyr Zelenskyy"
+  },
+  {
+   "file": "img-4.jpg",
+   "credit": "File photo: Sergey Galyonkin from Raleigh, USA, CC BY-SA 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Kyiv_skyline_(15688086793).jpg",
+   "title": "Kyiv skyline (15688086793).jpg",
+   "q": "Kyiv skyline"
+  },
+  {
+   "file": "img-5.jpg",
+   "credit": "File photo: The Presidential Office of Ukraine, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Volodymyr_Zelenskyy_address_the_nation_following_the_Kramatorsk_railway_station_attack.jpg",
+   "title": "Volodymyr Zelenskyy address the nation following the Kramatorsk railway station attack.jpg",
+   "q": "Volodymyr Zelenskyy"
+  }
+ ],
+ "clips": [],
+ "ipa": {
+  "Krivvy": "kɹˈɪvi"
+ },
+ "ms_voice": "en-US-Brian:DragonHDLatestNeural",
+ "ms_fallback": "en-US-BrianNeural",
+ "ms_rate": "+0%",
+ "ms_pitch": "+0Hz",
+ "ms_volume": "+0%",
+ "ms_punch": "soft"
+}
