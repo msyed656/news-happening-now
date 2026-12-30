@@ -1,0 +1,225 @@
+{
+ "id": "0438-short",
+ "flavor": "news",
+ "format": "short",
+ "style": "editorial",
+ "tone": "conflict",
+ "comp": "studio",
+ "voice": "ms:en-US-SerenaMultilingualNeural",
+ "date": "Dec 30, 2026",
+ "region": "Cuba",
+ "title": "US Strikes Cuba Military Facility After Iran Drone Warnings #shorts",
+ "story": "Trump reportedly warned by Israeli intelligence of Iranian drones in Cuba that could attack Mar-a-Lago",
+ "sources": [
+  "The Independent: https://www.independent.co.uk/news/world/americas/trump-israeli-intelligence-iran-drones-cuba-attack-b3109842.html",
+  "Arutz Sheva: https://www.israelnationalnews.com/news/439930",
+  "The Hill: https://thehill.com/homenews/administration/6303571-trump-posts-images-of-what-he-says-are-cuban-attack-drones/",
+  "HuffPost: https://www.huffpost.com/entry/trump-israel-intelligence-cuba-drone-threat_n_6b342768e4b01dd576d7ec6b",
+  "BBC: https://www.bbc.co.uk/news/articles/c6d99q3lgje4o?at_medium=RSS&at_campaign=rss"
+ ],
+ "image_queries": [
+  "Mar-a-Lago",
+  "Port of Havana"
+ ],
+ "footage_queries": [
+  "Port of Havana",
+  "Mar-a-Lago Florida",
+  "Havana naval shipyard",
+  "Florida coastline",
+  "Havana military facility",
+  "US Southern Command",
+  "Guantanamo Bay",
+  "Truth Social logo",
+  "Havana harbor",
+  "White House Washington"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "President Donald Trump received intelligence briefings starting in the summer of 2025 indicating Iran had supplied drones to Cuba, with potential targets including Mar-a-Lago.",
+   "src": "The Independent, Arutz Sheva, HuffPost",
+   "vis": {
+    "type": "headline",
+    "kicker": "DRONE WARNING",
+    "big": "Iran Drones | In Cuba",
+    "sub": "Reported by Israeli intelligence",
+    "subAt": "Israeli",
+    "photo": "img-0.jpg",
+    "see": "Mar-a-Lago",
+    "credit": "File photo: Kevin McCarthy, Public domain"
+   },
+   "say": "President Donald Trump received intelligence briefings starting in the summer of 2025 indicating Iran had supplied drones to Cuba, with potential targets including Mar-a-Lahgo."
+  },
+  {
+   "id": "01-headline",
+   "text": "The U.S. military conducted strikes against Cuban military facilities, including a naval shipyard and drone factory in the Port of Havana.",
+   "src": "The Hill",
+   "vis": {
+    "type": "headline",
+    "kicker": "MILITARY STRIKES",
+    "big": "Port of Havana | Facilities Hit",
+    "sub": "U.S. military action",
+    "subAt": "Port",
+    "photo": "img-1.jpg",
+    "see": "Port of Havana",
+    "credit": "File photo: Detroit Publishing Co., Public domain"
+   }
+  },
+  {
+   "id": "02-photo",
+   "text": "President Donald Trump posted images of captured or destroyed drones and weapons on Truth Social.",
+   "src": "BBC",
+   "vis": {
+    "type": "photo",
+    "photo": "img-2.jpg",
+    "caption": "Weapons posted online",
+    "see": "Truth Social",
+    "at": "Truth",
+    "credit": "File photo: Donald Trump, Public domain"
+   }
+  },
+  {
+   "id": "03-quote",
+   "text": "Secretary of State Marco Rubio called Cuba's drone program \"dangerous\" and a \"threat\" to U.S. national security.",
+   "src": "The Hill",
+   "vis": {
+    "type": "headline",
+    "big": "Marco Rubio, Secretary of State",
+    "sub": "",
+    "photo": "img-3.jpg",
+    "see": "Marco Rubio",
+    "credit": "File photo: CalPoliticalNews, CC0"
+   }
+  },
+  {
+   "id": "04-headline",
+   "text": "American intelligence reporting has not corroborated the original Israeli intelligence report of an intended attack.",
+   "src": "The Independent",
+   "vis": {
+    "type": "headline",
+    "kicker": "INTEL DEBATE",
+    "big": "Reports Not | Corroborated",
+    "sub": "U.S. intelligence review",
+    "subAt": "report",
+    "photo": "clip-0.mp4",
+    "see": "White House",
+    "credit": "FILE FOOTAGE: G. Edward Johnson, 2025, CC BY 4.0"
+   }
+  },
+  {
+   "id": "05-outro",
+   "text": "How should leaders verify foreign intelligence before taking military action? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How should leaders verify foreign intelligence before taking military action?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Kevin McCarthy, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Kevin_McCarthy_visits_Mar-a-Lago_(January_3,_2020)_04.jpg",
+   "title": "Kevin McCarthy visits Mar-a-Lago (January 3, 2020) 04.jpg",
+   "q": "Mar-a-Lago"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: Detroit Publishing Co., Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Havana_-_Entrance_to_the_port_(1900).jpg",
+   "title": "Havana - Entrance to the port (1900).jpg",
+   "q": "Port of Havana"
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: Donald Trump, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Trump_Cancels_Islamabad_Talks_With_Iran_on_Truth_Social.jpg",
+   "title": "Trump Cancels Islamabad Talks With Iran on Truth Social.jpg",
+   "q": "Truth Social"
+  },
+  {
+   "file": "img-3.jpg",
+   "credit": "File photo: CalPoliticalNews, CC0",
+   "page": "https://commons.wikimedia.org/wiki/File:Secretary_of_State_Marco_Rubio_with_Dr._Nikan_Khatibi.jpg",
+   "title": "Secretary of State Marco Rubio with Dr. Nikan Khatibi.jpg",
+   "q": "Marco Rubio"
+  },
+  {
+   "file": "img-4.jpg",
+   "credit": "File photo: Kevin McCarthy, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Kevin_McCarthy_visits_Mar-a-Lago_(January_3,_2020)_01.jpg",
+   "title": "Kevin McCarthy visits Mar-a-Lago (January 3, 2020) 01.jpg",
+   "q": "Mar-a-Lago"
+  },
+  {
+   "file": "img-5.jpg",
+   "credit": "File photo: Wiki.cullin, CC0",
+   "page": "https://commons.wikimedia.org/wiki/File:Street_view_toward_the_Port_of_Havana_building,_Old_Havana.jpg",
+   "title": "Street view toward the Port of Havana building, Old Havana.jpg",
+   "q": "Port of Havana"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: G. Edward Johnson, 2025, CC BY 4.0",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:2025-12-17_White_House_ballroom_construction_Washington_DC_11-23-28_1.webm",
+   "title": "2025-12-17 White House ballroom construction Washington DC 11-23-28 1.webm",
+   "q": "White House",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: U.S. Navy NMRTC by Emily McCamy, Take, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Guantanamo_Bay_Honors_118_Years_of_Navy_Nurse_Corps_(1006686).webm",
+   "title": "Guantanamo Bay Honors 118 Years of Navy Nurse Corps (1006686).webm",
+   "q": "Guantanamo Bay",
+   "seg": 0
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "FILE FOOTAGE: The White House, Take, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Inside_the_White_House-_Solar_Panels.webm",
+   "title": "Inside the White House- Solar Panels.webm",
+   "q": "White House Washington",
+   "seg": 0
+  },
+  {
+   "file": "clip-3.mp4",
+   "credit": "FILE FOOTAGE: The White House, Take, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Inside_the_White_House-_Solar_Panels.webm",
+   "title": "Inside the White House- Solar Panels.webm",
+   "q": "White House Washington",
+   "seg": 1
+  },
+  {
+   "file": "clip-4.mp4",
+   "credit": "FILE FOOTAGE: The White House, Take, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Inside_the_White_House-_Solar_Panels.webm",
+   "title": "Inside the White House- Solar Panels.webm",
+   "q": "White House Washington",
+   "seg": 2
+  }
+ ],
+ "ipa": {
+  "Mar-a-Lahgo": "ˌmɑːɹəˈlɑːɡoʊ"
+ },
+ "ms_voice": "en-US-Serena:DragonHDLatestNeural",
+ "ms_fallback": "en-US-SerenaMultilingualNeural",
+ "ms_rate": "+0%",
+ "ms_pitch": "+0Hz",
+ "ms_volume": "+0%",
+ "ms_punch": "soft"
+}
