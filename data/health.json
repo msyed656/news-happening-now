@@ -1,19 +1,6 @@
 {
  "checks": [
   {
-   "at": "2026-12-25T11:12:11.271Z",
-   "ok": false,
-   "problems": [
-    {
-     "what": "Run 51762227870 failed",
-     "detail": "No story passed the fact check this hour (fewer than 2 independent outlets). Nothing was published, on purpose.",
-     "fix": "retry",
-     "log": "make\tMake the video\t2026-12-25T10:45:52.5549694Z topic scoring skipped: Gemini kept failing\nmake\tMake the video\t2026-12-25T10:46:24.0359558Z if (!story) throw new Error('no candidate had 2+ independent sources; nothing made');\nmake\tMake the video\t2026-12-25T10:46:24.0360636Z Error: no candidate had 2+ independent sources; nothing made\nmake\tMake the video\t2026-12-25T10:46:24.0475342Z ##[error]Process completed with exit code 1."
-    }
-   ],
-   "actions": []
-  },
-  {
    "at": "2026-12-25T11:22:54.525Z",
    "ok": false,
    "problems": [
@@ -9815,6 +9802,29 @@
     {
      "what": "4-hourly long-form is late",
      "detail": "last one uploaded 15.3 h ago: https://youtube.com/shorts/SPS_QSMAJR4"
+    },
+    {
+     "what": "Run 52879942817 failed",
+     "detail": "No story passed the fact check this hour (fewer than 2 independent outlets). Nothing was published, on purpose.",
+     "fix": "retry",
+     "log": "make\tMake the video\t2026-12-31T02:09:06.8225348Z if (!story) throw new Error('no candidate had 2+ independent sources; nothing made');\nmake\tMake the video\t2026-12-31T02:09:06.8226126Z Error: no candidate had 2+ independent sources; nothing made\nmake\tMake the video\t2026-12-31T02:09:06.8330737Z ##[error]Process completed with exit code 1."
+    },
+    {
+     "what": "Run 52866915464 failed",
+     "detail": "The script did not pass the format gate.",
+     "fix": "retry",
+     "log": "make\tMake the video\t2026-12-31T01:26:00.1321965Z if (!out) throw new Error('script failed the format gate');\nmake\tMake the video\t2026-12-31T01:26:00.1323771Z Error: script failed the format gate\nmake\tMake the video\t2026-12-31T01:26:00.1386315Z ##[error]Process completed with exit code 1."
+    }
+   ],
+   "actions": []
+  },
+  {
+   "at": "2026-12-31T02:24:18.186Z",
+   "ok": false,
+   "problems": [
+    {
+     "what": "4-hourly long-form is late",
+     "detail": "last one uploaded 15.5 h ago: https://youtube.com/shorts/SPS_QSMAJR4"
     },
     {
      "what": "Run 52879942817 failed",
