@@ -1,0 +1,173 @@
+{
+ "id": "0839-short",
+ "flavor": "care",
+ "format": "short",
+ "style": "poster",
+ "tone": "serious",
+ "comp": "studio",
+ "voice": "ms:en-US-BrianNeural",
+ "date": "Dec 31, 2026",
+ "region": "Washington",
+ "title": "Fed Minutes Hint At More Rate Hikes In 2027 #shorts",
+ "story": "Federal Reserve meeting minutes point to more rate hikes",
+ "sources": [
+  "Yahoo Finance: https://finance.yahoo.com/economy/policy/articles/federal-meeting-minutes-point-more-225338367.html",
+  "Mint: https://www.livemint.com/market/us-federal-reserve-december-meeting-minutes-takeaways-why-policymakers-believe-more-rate-hikes-may-be-needed-in-2027-11798678198017.html",
+  "The Business Times: https://www.businesstimes.com.sg/companies-markets/banking-finance/federal-reserves-december-meeting-minutes-show-strong-lean-more-rate-hikes-heightened-inflation",
+  "The Economic Times: https://economictimes.indiatimes.com/world/business/us-federal-reserve-interest-rate-prediction-after-fed-minutes-today-traders-project-multiple-hikes-in-2027-details-here/articleshow/137182261.cms",
+  "CNBC: https://www.cnbc.com/2026/12/30/fed-officials-see-more-rate-hikes-ahead-with-some-open-to-bigger-moves-minutes-show.html"
+ ],
+ "image_queries": [
+  "Federal Reserve Board Building",
+  "Federal Open Market Committee"
+ ],
+ "footage_queries": [
+  "Federal Reserve building",
+  "US Treasury building Washington",
+  "Wall Street New York",
+  "Federal Reserve chair",
+  "US financial district",
+  "Washington DC streets",
+  "Federal Reserve flag",
+  "Stock market floor",
+  "US currency bills",
+  "Federal Reserve boardroom"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "Federal Reserve officials signal more interest rate hikes are coming next year.",
+   "src": "Yahoo Finance",
+   "vis": {
+    "type": "headline",
+    "kicker": "RATE HIKES",
+    "big": "More Rate Hikes | Expected In 2027",
+    "sub": "Fed minutes point to higher rates",
+    "subAt": "rates",
+    "photo": "img-0.jpg",
+    "see": "Federal Reserve Building",
+    "credit": "File photo: Rhododendrites, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "01-number",
+   "text": "The FOMC raised its rate target to between 4% and 4.25% in December.",
+   "src": "The Business Times",
+   "vis": {
+    "type": "number",
+    "title": "Federal Funds Rate",
+    "items": [
+     {
+      "value": "4%",
+      "label": "target rate low",
+      "at": "4%"
+     },
+     {
+      "value": "4.25%",
+      "label": "target rate high",
+      "at": "4.25%"
+     }
+    ]
+   }
+  },
+  {
+   "id": "02-photo",
+   "text": "Inflation has stayed above the Fed target for nearly six years.",
+   "src": "CNBC",
+   "vis": {
+    "type": "photo",
+    "photo": "img-2.jpg",
+    "see": "US currency dollars",
+    "caption": "Inflation above target",
+    "at": "target",
+    "credit": "File photo: AgnosticPreachersKid, CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "03-quote",
+   "text": "Fed Chair Kevin Warsh said overall financial conditions are not tight yet.",
+   "src": "Yahoo Finance",
+   "vis": {
+    "type": "quote",
+    "quote": "I would be hard-pressed to characterize overall financial conditions as tight.",
+    "who": "Kevin Warsh, Fed Chair",
+    "at": "tight"
+   }
+  },
+  {
+   "id": "04-number",
+   "text": "Traders currently price an 85% chance of another rate hike in late January.",
+   "src": "Yahoo Finance",
+   "vis": {
+    "type": "number",
+    "title": "Trader Outlook",
+    "items": [
+     {
+      "value": "85%",
+      "label": "chance of January hike",
+      "at": "85%"
+     }
+    ]
+   }
+  },
+  {
+   "text": "The Business Times reported that the benchmark S&P 500 Index declined almost a percentage point following the release of the December meeting minutes in Washington.",
+   "src": "The Business Times",
+   "vis": {
+    "type": "photo",
+    "photo": "img-1.jpg",
+    "caption": "Market Reaction",
+    "see": "Stock market chart",
+    "credit": "File photo: Unknown authorUnknown author, CC0"
+   },
+   "id": "05-photo"
+  },
+  {
+   "id": "06-outro",
+   "text": "How will higher borrowing costs change your spending plans next year? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How will higher borrowing costs change your spending plans?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Rhododendrites, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Federal_Reserve_Bank_Building_(36344p).jpg",
+   "title": "Federal Reserve Bank Building (36344p).jpg",
+   "q": "Federal Reserve Building"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: Unknown authorUnknown author, CC0",
+   "page": "https://commons.wikimedia.org/wiki/File:Stock_market_charts_illustration.jpg",
+   "title": "Stock market charts illustration.jpg",
+   "q": "Stock market chart"
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: AgnosticPreachersKid, CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Marriner_S._Eccles_Federal_Reserve_Board_Building.jpg",
+   "title": "Marriner S. Eccles Federal Reserve Board Building.jpg",
+   "q": "Federal Reserve Board Building"
+  },
+  {
+   "file": "img-3.jpg",
+   "credit": "File photo: Federalreserve, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Federal_Open_Market_Committee_(FOMC)_in_Washington_DC_April_26-27,_2016.jpg",
+   "title": "Federal Open Market Committee (FOMC) in Washington DC April 26-27, 2016.jpg",
+   "q": "Federal Open Market Committee"
+  }
+ ],
+ "clips": [],
+ "ms_voice": "en-US-Brian:DragonHDLatestNeural",
+ "ms_fallback": "en-US-BrianNeural",
+ "ms_rate": "+0%",
+ "ms_pitch": "+0Hz",
+ "ms_volume": "+0%",
+ "ms_punch": "soft"
+}
