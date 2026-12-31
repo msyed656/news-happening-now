@@ -1,0 +1,195 @@
+{
+ "id": "0009-short",
+ "flavor": "news",
+ "format": "short",
+ "style": "editorial",
+ "tone": "serious",
+ "comp": "studio",
+ "voice": "ms:en-US-SerenaMultilingualNeural",
+ "date": "Dec 31, 2026",
+ "region": "California",
+ "title": "California Storms Force First Ever Rose Parade Postponement #shorts",
+ "story": "Catastrophic rain feared with New Year’s storm; Rose Parade is postponed",
+ "sources": [
+  "ABC7 KABC: https://abc7.com/live-updates/atmospheric-river-bring-days-rain-southern-california-new-years-week/20202083/entry/20208694/",
+  "BBC: https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
+  "CNN: https://www.cnn.com/weather/live-news/california-storms-rain-snow-el-nino"
+ ],
+ "image_queries": [
+  "Pasadena Rose Parade float",
+  "California flooding"
+ ],
+ "footage_queries": [
+  "California heavy rain",
+  "San Francisco flooding",
+  "Pasadena Tournament of Roses",
+  "Yosemite National Park snow",
+  "San Francisco International Airport",
+  "Marin County flooding",
+  "Southern California storm",
+  "Malibu rain",
+  "Los Angeles rain",
+  "Sierra Nevada snow"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "For the first time in history, the Rose Parade is postponed.",
+   "src": "BBC, CNN",
+   "vis": {
+    "type": "headline",
+    "kicker": "HISTORIC DELAY",
+    "big": "Rose Parade | Postponed",
+    "sub": "Severe weather hits California",
+    "subAt": "Postponed",
+    "photo": "img-0.jpg",
+    "see": "Pasadena Rose Parade",
+    "credit": "File photo: Los Angeles Times, CC BY 4.0"
+   }
+  },
+  {
+   "id": "01-quote",
+   "text": "The Pasadena Tournament of Roses says hosting the event on Friday is not safe.",
+   "src": "ABC7 KABC",
+   "vis": {
+    "type": "quote",
+    "quote": "hosting the parade that day is not a safe or viable option",
+    "who": "The Pasadena Tournament of Roses",
+    "at": "safe",
+    "bg": "clip-0.mp4",
+    "credit": "FILE FOOTAGE: NASA Earth Observatory/Lauren Dauphin, Take, Public domain"
+   }
+  },
+  {
+   "id": "02-photo",
+   "text": "Back-to-back atmospheric river storms are bringing flash flooding, high winds, and heavy rain.",
+   "src": "BBC, CNN",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-0.mp4",
+    "see": "California flooding",
+    "caption": "Atmospheric river hits California",
+    "at": "rain",
+    "credit": "FILE FOOTAGE: NASA Earth Observatory/Lauren Dauphin, Take, Public domain"
+   }
+  },
+  {
+   "id": "03-number",
+   "text": "Southern California faces a rare Level 4 risk for life-threatening floods.",
+   "src": "BBC, CNN",
+   "vis": {
+    "type": "number",
+    "title": "Flood Risk Level",
+    "items": [
+     {
+      "value": "4",
+      "label": "out of 4 risk level",
+      "at": "4"
+     }
+    ]
+   }
+  },
+  {
+   "id": "04-headline",
+   "text": "Organizers hope to hold the parade on Saturday, but that date is not yet confirmed.",
+   "src": "ABC7 KABC, CNN",
+   "vis": {
+    "type": "headline",
+    "kicker": "PENDING FORECASTS",
+    "big": "Saturday Goal | Unconfirmed",
+    "sub": "Safety guides the decision",
+    "subAt": "Saturday",
+    "photo": "img-2.jpg",
+    "see": "Colorado Boulevard Pasadena",
+    "credit": "File photo: Ken Lund from Reno, Nevada, USA, CC BY-SA 2.0"
+   }
+  },
+  {
+   "text": "BBC reports that search and rescue teams deployed by the state office undertook fourteen water rescues in Marin County during the severe storms.",
+   "src": "BBC",
+   "vis": {
+    "type": "photo",
+    "photo": "img-3.jpg",
+    "caption": "Marin County Water Rescues",
+    "see": "search and rescue team",
+    "credit": "File photo: Badan Nasional Pencarian dan Pertolongan, Public domain"
+   },
+   "id": "05-photo"
+  },
+  {
+   "id": "06-outro",
+   "text": "How should cities balance massive holiday traditions with severe weather safety? Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How should cities balance traditions with storm safety?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Los Angeles Times, CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Christmas_Day_float_in_the_Tournament_of_Roses_Parade,_Pasadena,_1930.jpg",
+   "title": "Christmas Day float in the Tournament of Roses Parade, Pasadena, 1930.jpg",
+   "q": "Pasadena Rose Parade"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: Planet Labs, Inc., CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Flooding_in_Outside_Colusa,_California_by_Planet_Labs.jpg",
+   "title": "Flooding in Outside Colusa, California by Planet Labs.jpg",
+   "q": "California flooding"
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: Ken Lund from Reno, Nevada, USA, CC BY-SA 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Colorado_Boulevard,_Old_Pasadena,_Pasadena,_California_(14331355317).jpg",
+   "title": "Colorado Boulevard, Old Pasadena, Pasadena, California (14331355317).jpg",
+   "q": "Colorado Boulevard Pasadena"
+  },
+  {
+   "file": "img-3.jpg",
+   "credit": "File photo: Badan Nasional Pencarian dan Pertolongan, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Search_and_rescue_teams_team_in_Yalimo_Papua.jpg",
+   "title": "Search and rescue teams team in Yalimo Papua.jpg",
+   "q": "search and rescue team"
+  },
+  {
+   "file": "img-4.jpg",
+   "credit": "File photo: Unknown authorUnknown author, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Horse-pulled_float_in_the_Pasadena_Tournament_of_Roses_parade,_1905_(CHS-1189).jpg",
+   "title": "Horse-pulled float in the Pasadena Tournament of Roses parade, 1905 (CHS-1189).jpg",
+   "q": "Pasadena Rose Parade float"
+  },
+  {
+   "file": "img-5.jpg",
+   "credit": "File photo: Planet Labs, Inc., CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Flooding_in_Outside_Colusa,_California_(before)_by_Planet_Labs.jpg",
+   "title": "Flooding in Outside Colusa, California (before) by Planet Labs.jpg",
+   "q": "California flooding"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: NASA Earth Observatory/Lauren Dauphin, Take, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Major_Storm_Soaks_Southern_California_(1531732).webm",
+   "title": "Major Storm Soaks Southern California (1531732).webm",
+   "q": "Southern California storm",
+   "seg": 0
+  }
+ ],
+ "ipa": {
+  "Marin": "məɹˈɪn"
+ },
+ "ms_voice": "en-US-Serena:DragonHDLatestNeural",
+ "ms_fallback": "en-US-SerenaMultilingualNeural",
+ "ms_rate": "+0%",
+ "ms_pitch": "+0Hz",
+ "ms_volume": "+0%",
+ "ms_punch": "soft"
+}
