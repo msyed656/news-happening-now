@@ -1,0 +1,278 @@
+{
+ "id": "0138-short",
+ "flavor": "news",
+ "format": "short",
+ "style": "journalism",
+ "tone": "conflict",
+ "comp": "studio",
+ "voice": "ms:en-US-SerenaMultilingualNeural",
+ "date": "Dec 31, 2026",
+ "region": "North Korea",
+ "title": "Kim Jong-un Vows More Long-Range Missiles After US Strike On Cuba #shorts",
+ "story": "After U.S. Strike on Cuba, Kim Jong-un Vows North Korea Will Deploy More Long-Range Missiles",
+ "sources": [
+  "CNBC: https://www.cnbc.com/2026/12/29/cuba-strike-markets-muted-trump.html",
+  "The Siasat Daily: https://www.siasat.com/kim-jong-un-vows-bigger-nuclear-arsenal-slams-us-strike-on-cuba-3610603/",
+  "Euronews: https://www.euronews.com/2026/12/30/diaz-canel-vows-cuba-will-never-surrender-despite-us-pressure-and-military-intervention",
+  "Fox News: https://www.foxnews.com/world/trumps-cuba-strikes-fuel-kim-jong-uns-case-expanding-north-koreas-nuclear-arsenal",
+  "CNBCTV18: https://www.cnbctv18.com/world/kim-jong-un-condemns-barbaric-us-strike-on-cuba-vows-to-deepen-ties-with-china-and-russia-20062482.htm"
+ ],
+ "image_queries": [
+  "Kim Jong-un",
+  "Pyongyang North Korea skyline"
+ ],
+ "footage_queries": [
+  "Pyongyang Supreme Peoples Assembly",
+  "North Korea ICBM missile",
+  "Havana Cuba street",
+  "US military strike Cuba",
+  "Donald Trump Mar a Lago",
+  "Kim Jong-un speech",
+  "North Korea military parade",
+  "Cuba flag Havana",
+  "US State Department Washington",
+  "White House briefing room"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "Kim Jong-un says North Korea will deploy more long-range missiles after a U.S. strike on Cuba.",
+   "src": "The Siasat Daily",
+   "vis": {
+    "type": "headline",
+    "kicker": "CUBA STRIKE",
+    "big": "Kim Jong-un Vows | More Missiles",
+    "sub": "North Korea responds to U.S. strike",
+    "subAt": "strike",
+    "photo": "img-0.jpg",
+    "see": "Kim Jong-un",
+    "credit": "File photo: Basile Morin, CC BY-SA 4.0"
+   }
+  },
+  {
+   "text": "The Siasat Daily reports the U.S. military hit Cuba targeting its drone and missile program.",
+   "src": "The Siasat Daily",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-0.mp4",
+    "caption": "U.S. strike on Cuba",
+    "at": "Cuba",
+    "see": "Havana Cuba",
+    "credit": "FILE FOOTAGE: RepresentUs, 2020, CC BY 3.0"
+   },
+   "id": "01-photo"
+  },
+  {
+   "text": "Two new strategic military units handling mobile ICBMs will enter combat alert status in January 2027.",
+   "src": "Fox News",
+   "vis": {
+    "type": "number",
+    "title": "Strategic Units",
+    "items": [
+     {
+      "value": "2",
+      "label": "new units on combat alert",
+      "at": "units"
+     }
+    ],
+    "bg": "clip-3.mp4",
+    "credit": "FILE FOOTAGE: Justin J. Weisbarth, Public domain"
+   },
+   "id": "02-number",
+   "say": "Two new strategic military units handling mobile eye-see-bee-EMHZ will enter combat alert status in January 2027."
+  },
+  {
+   "text": "The U.S. State Department said the United States remains open to dialogue with North Korea without preconditions.",
+   "src": "Fox News",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-1.mp4",
+    "caption": "U.S. State Department",
+    "at": "States",
+    "see": "US State Department Washington",
+    "credit": "FILE FOOTAGE: RepresentUs, 2020, CC BY 3.0"
+   },
+   "id": "03-photo"
+  },
+  {
+   "text": "Euronews reports that one person was injured in the initial UnitedSates operation in Havana.",
+   "src": "Euronews",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-2.mp4",
+    "caption": "Injury in Havana",
+    "see": "Havana Cuba",
+    "credit": "FILE FOOTAGE: RepresentUs, 2020, CC BY 3.0"
+   },
+   "id": "04-photo"
+  },
+  {
+   "text": "What changes now that North Korea is expanding its missile deployment? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "What changes now that North Korea is expanding its missile deployment?",
+    "cta": "Follow for news every hour"
+   },
+   "id": "05-outro"
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Basile Morin, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Kim_Jong-un_and_Donald_Trump_impersonators.jpg",
+   "title": "Kim Jong-un and Donald Trump impersonators.jpg",
+   "q": "Kim Jong-un"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: Bruno Rijsman, CC BY-SA 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Havana_(Cuba,_February_2023)_-_80.jpg",
+   "title": "Havana (Cuba, February 2023) - 80.jpg",
+   "q": "Havana Cuba"
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: U.S. Department of State, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Antony_Blinken_farewell_at_the_U.S._State_Department_in_Washington,_D.C._on_January_17_2025_-_408.jpg",
+   "title": "Antony Blinken farewell at the U.S. State Department in Washington, D.C. on January 17 2025 - 408.jpg",
+   "q": "US State Department Washington"
+  },
+  {
+   "file": "img-3.jpg",
+   "credit": "File photo: Bruno Rijsman, CC BY-SA 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Havana_(Cuba,_February_2023)_-_98.jpg",
+   "title": "Havana (Cuba, February 2023) - 98.jpg",
+   "q": "Havana Cuba"
+  },
+  {
+   "file": "img-4.jpg",
+   "credit": "File photo: Владимир Смирнов / ТАСС, CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Kim_Jong-un_and_Vladimir_Putin_(2023-09-13)_12_(cropped).jpg",
+   "title": "Kim Jong-un and Vladimir Putin (2023-09-13) 12 (cropped).jpg",
+   "q": "Kim Jong-un"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: RepresentUs, 2020, CC BY 3.0",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Dictators_-_Kim_Jong-Un_by_RepresentUs.webm",
+   "title": "Dictators - Kim Jong-Un by RepresentUs.webm",
+   "q": "Kim Jong-un",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: RepresentUs, 2020, CC BY 3.0",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Dictators_-_Kim_Jong-Un_by_RepresentUs.webm",
+   "title": "Dictators - Kim Jong-Un by RepresentUs.webm",
+   "q": "Kim Jong-un",
+   "seg": 1
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "FILE FOOTAGE: RepresentUs, 2020, CC BY 3.0",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Dictators_-_Kim_Jong-Un_by_RepresentUs.webm",
+   "title": "Dictators - Kim Jong-Un by RepresentUs.webm",
+   "q": "Kim Jong-un",
+   "seg": 2
+  },
+  {
+   "file": "clip-3.mp4",
+   "credit": "FILE FOOTAGE: Justin J. Weisbarth, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:North_Korea_ICBM_Launch_(1).webm",
+   "title": "North Korea ICBM Launch (1).webm",
+   "q": "North Korea ICBM missile",
+   "seg": 0
+  },
+  {
+   "file": "clip-4.mp4",
+   "credit": "FILE FOOTAGE: Justin J. Weisbarth, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:North_Korea_ICBM_Launch_(1).webm",
+   "title": "North Korea ICBM Launch (1).webm",
+   "q": "North Korea ICBM missile",
+   "seg": 1
+  },
+  {
+   "file": "clip-5.mp4",
+   "credit": "FILE FOOTAGE: Justin J. Weisbarth, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:North_Korea_ICBM_Launch_(1).webm",
+   "title": "North Korea ICBM Launch (1).webm",
+   "q": "North Korea ICBM missile",
+   "seg": 2
+  },
+  {
+   "file": "clip-6.mp4",
+   "credit": "FILE FOOTAGE: Margo Martin, 2025, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:President_@realDonaldTrump_and_@elonmusk_stop_by_an_event_at_Mar-a-Lago.webm",
+   "title": "President @realDonaldTrump and @elonmusk stop by an event at Mar-a-Lago.webm",
+   "q": "Donald Trump Mar a Lago",
+   "seg": 0
+  },
+  {
+   "file": "clip-7.mp4",
+   "credit": "FILE FOOTAGE: (stephan), 2011, CC BY-SA 2.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Parade_-_North_Korea.webm",
+   "title": "Parade - North Korea.webm",
+   "q": "North Korea military parade",
+   "seg": 0
+  },
+  {
+   "file": "clip-8.mp4",
+   "credit": "FILE FOOTAGE: Maxx Borisoff, 2019, CC BY 3.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:TEP70_with_train_of_Kim_Jong-un_in_Vladivostok.webm",
+   "title": "TEP70 with train of Kim Jong-un in Vladivostok.webm",
+   "q": "Kim Jong-un",
+   "seg": 0
+  },
+  {
+   "file": "clip-9.mp4",
+   "credit": "FILE FOOTAGE: Maxx Borisoff, 2019, CC BY 3.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:TEP70_with_train_of_Kim_Jong-un_in_Vladivostok.webm",
+   "title": "TEP70 with train of Kim Jong-un in Vladivostok.webm",
+   "q": "Kim Jong-un",
+   "seg": 1
+  },
+  {
+   "file": "clip-10.mp4",
+   "credit": "FILE FOOTAGE: Maxx Borisoff, 2019, CC BY 3.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:TEP70_with_train_of_Kim_Jong-un_in_Vladivostok.webm",
+   "title": "TEP70 with train of Kim Jong-un in Vladivostok.webm",
+   "q": "Kim Jong-un",
+   "seg": 2
+  }
+ ],
+ "ipa": {
+  "eye-see-bee-EMHZ": "ˌaɪsiːbiːˈɛmz"
+ },
+ "ms_voice": "en-US-Serena:DragonHDLatestNeural",
+ "ms_fallback": "en-US-SerenaMultilingualNeural",
+ "ms_rate": "+0%",
+ "ms_pitch": "+0Hz",
+ "ms_volume": "+0%",
+ "ms_punch": "soft"
+}
