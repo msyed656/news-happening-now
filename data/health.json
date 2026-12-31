@@ -1,19 +1,6 @@
 {
  "checks": [
   {
-   "at": "2026-12-25T12:00:44.467Z",
-   "ok": false,
-   "problems": [
-    {
-     "what": "Run 51762227870 failed",
-     "detail": "No story passed the fact check this hour (fewer than 2 independent outlets). Nothing was published, on purpose.",
-     "fix": "retry",
-     "log": "make\tUNKNOWN STEP\t2026-12-25T10:45:52.5549744Z topic scoring skipped: Gemini kept failing\nmake\tUNKNOWN STEP\t2026-12-25T10:46:24.0359621Z if (!story) throw new Error('no candidate had 2+ independent sources; nothing made');\nmake\tUNKNOWN STEP\t2026-12-25T10:46:24.0360648Z Error: no candidate had 2+ independent sources; nothing made\nmake\tUNKNOWN STEP\t2026-12-25T10:46:24.0475372Z ##[error]Process completed with exit code 1.\nmake\tUNKNOWN STEP\t2026-12-25T10:46:24.6539715Z ^[[36;1mgit commit -qm \"story: $(cat .last-story 2>/dev/null || echo failed run)\"^[[0m\nmake\tUNKNOWN STEP\t2026-12-25T10:46:24.6540207Z ^[[36;1m# several runs can finish together: retry, and on a clash keep this run's records (never fails the run)^[[0m"
-    }
-   ],
-   "actions": []
-  },
-  {
    "at": "2026-12-25T12:06:30.109Z",
    "ok": false,
    "problems": [
@@ -9835,6 +9822,35 @@
     {
      "what": "4-hourly long-form is late",
      "detail": "last one uploaded 15.9 h ago: https://youtube.com/shorts/SPS_QSMAJR4"
+    },
+    {
+     "what": "Run 52879942817 failed",
+     "detail": "No story passed the fact check this hour (fewer than 2 independent outlets). Nothing was published, on purpose.",
+     "fix": "retry",
+     "log": "make\tMake the video\t2026-12-31T02:09:06.8225348Z if (!story) throw new Error('no candidate had 2+ independent sources; nothing made');\nmake\tMake the video\t2026-12-31T02:09:06.8226126Z Error: no candidate had 2+ independent sources; nothing made\nmake\tMake the video\t2026-12-31T02:09:06.8330737Z ##[error]Process completed with exit code 1."
+    },
+    {
+     "what": "Run 52878003318 failed",
+     "detail": "No story passed the fact check this hour (fewer than 2 independent outlets). Nothing was published, on purpose.",
+     "fix": "retry",
+     "log": "make\tMake the video\t2026-12-31T02:44:51.1792661Z if (!cands.length && !process.env.BRIEF) throw new Error('no new trending world story found');\nmake\tMake the video\t2026-12-31T02:44:51.1793576Z Error: no new trending world story found\nmake\tMake the video\t2026-12-31T02:44:51.1845648Z ##[error]Process completed with exit code 1."
+    },
+    {
+     "what": "Run 52866915464 failed",
+     "detail": "The script did not pass the format gate.",
+     "fix": "retry",
+     "log": "make\tUNKNOWN STEP\t2026-12-31T01:26:00.1321976Z if (!out) throw new Error('script failed the format gate');\nmake\tUNKNOWN STEP\t2026-12-31T01:26:00.1323773Z Error: script failed the format gate\nmake\tUNKNOWN STEP\t2026-12-31T01:26:00.1386339Z ##[error]Process completed with exit code 1.\nmake\tUNKNOWN STEP\t2026-12-31T01:26:00.6788919Z ^[[36;1mgit commit -qm \"story: $(cat .last-story 2>/dev/null || echo failed run)\"^[[0m\nmake\tUNKNOWN STEP\t2026-12-31T01:26:00.6789380Z ^[[36;1m# several runs can finish together: retry, and on a clash keep this run's records (never fails the run)^[[0m"
+    }
+   ],
+   "actions": []
+  },
+  {
+   "at": "2026-12-31T02:51:30.955Z",
+   "ok": false,
+   "problems": [
+    {
+     "what": "4-hourly long-form is late",
+     "detail": "last one uploaded 16.0 h ago: https://youtube.com/shorts/SPS_QSMAJR4"
     },
     {
      "what": "Run 52879942817 failed",
