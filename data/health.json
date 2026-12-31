@@ -1,29 +1,6 @@
 {
  "checks": [
   {
-   "at": "2026-12-25T23:48:48.444Z",
-   "ok": false,
-   "problems": [
-    {
-     "what": "4-hourly long-form is late",
-     "detail": "last one uploaded 14.7 h ago: https://youtube.com/shorts/rUWpD8sm2pE"
-    },
-    {
-     "what": "Run 51849856470 failed",
-     "detail": "The script did not pass the format gate.",
-     "fix": "retry",
-     "log": "make\tUNKNOWN STEP\t2026-12-25T22:45:23.0583268Z if (!out) throw new Error('script failed the format gate');\nmake\tUNKNOWN STEP\t2026-12-25T22:45:23.0584256Z Error: script failed the format gate\nmake\tUNKNOWN STEP\t2026-12-25T22:45:23.0662261Z ##[error]Process completed with exit code 1.\nmake\tUNKNOWN STEP\t2026-12-25T22:45:23.7470156Z ^[[36;1mgit commit -qm \"story: $(cat .last-story 2>/dev/null || echo failed run)\"^[[0m\nmake\tUNKNOWN STEP\t2026-12-25T22:45:23.7470756Z ^[[36;1m# several runs can finish together: retry, and on a clash keep this run's records (never fails the run)^[[0m"
-    },
-    {
-     "what": "Run 51848083318 failed",
-     "detail": "No story passed the fact check this hour (fewer than 2 independent outlets). Nothing was published, on purpose.",
-     "fix": "retry",
-     "log": "make\tUNKNOWN STEP\t2026-12-25T21:39:12.0941656Z (node:3823) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.\nmake\tUNKNOWN STEP\t2026-12-25T21:39:37.7606972Z if (!story) throw new Error('no candidate had 2+ independent sources; nothing made');\nmake\tUNKNOWN STEP\t2026-12-25T21:39:37.7608462Z Error: no candidate had 2+ independent sources; nothing made\nmake\tUNKNOWN STEP\t2026-12-25T21:39:37.7723817Z ##[error]Process completed with exit code 1.\nmake\tUNKNOWN STEP\t2026-12-25T21:39:38.6618883Z ^[[36;1mgit commit -qm \"story: $(cat .last-story 2>/dev/null || echo failed run)\"^[[0m\nmake\tUNKNOWN STEP\t2026-12-25T21:39:38.6619802Z ^[[36;1m# several runs can finish together: retry, and on a clash keep this run's records (never fails the run)^[[0m"
-    }
-   ],
-   "actions": []
-  },
-  {
    "at": "2026-12-26T00:08:20.580Z",
    "ok": false,
    "problems": [
@@ -9911,6 +9888,19 @@
   },
   {
    "at": "2026-12-31T15:24:14.827Z",
+   "ok": false,
+   "problems": [
+    {
+     "what": "Run 52978668052 failed",
+     "detail": "No story passed the fact check this hour (fewer than 2 independent outlets). Nothing was published, on purpose.",
+     "fix": "retry",
+     "log": "make\tMake the video\t2026-12-31T14:40:41.9900051Z if (!cands.length && !process.env.BRIEF) throw new Error('no new trending world story found');\nmake\tMake the video\t2026-12-31T14:40:41.9900939Z Error: no new trending world story found\nmake\tMake the video\t2026-12-31T14:40:41.9958706Z ##[error]Process completed with exit code 1."
+    }
+   ],
+   "actions": []
+  },
+  {
+   "at": "2026-12-31T15:40:00.481Z",
    "ok": false,
    "problems": [
     {
