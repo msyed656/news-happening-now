@@ -1,25 +1,6 @@
 {
  "checks": [
   {
-   "at": "2026-12-25T10:48:21.169Z",
-   "ok": false,
-   "problems": [
-    {
-     "what": "Run 51762227870 failed",
-     "detail": "No story passed the fact check this hour (fewer than 2 independent outlets). Nothing was published, on purpose.",
-     "fix": "retry",
-     "log": "make\tMake the video\t2026-12-25T10:45:52.5549694Z topic scoring skipped: Gemini kept failing\nmake\tMake the video\t2026-12-25T10:46:24.0359558Z if (!story) throw new Error('no candidate had 2+ independent sources; nothing made');\nmake\tMake the video\t2026-12-25T10:46:24.0360636Z Error: no candidate had 2+ independent sources; nothing made\nmake\tMake the video\t2026-12-25T10:46:24.0475342Z ##[error]Process completed with exit code 1."
-    },
-    {
-     "what": "Run 51751871148 failed",
-     "detail": "The script did not pass the format gate.",
-     "fix": "retry",
-     "log": "make\tUNKNOWN STEP\t2026-12-25T09:27:44.6039603Z if (long ? spoken < 1100 : spoken < 80 || spoken > 160) throw new Error(`bad length ${spoken} words`);\nmake\tUNKNOWN STEP\t2026-12-25T09:27:44.6040396Z Error: bad length 1042 words\nmake\tUNKNOWN STEP\t2026-12-25T09:27:44.6115433Z ##[error]Process completed with exit code 1.\nmake\tUNKNOWN STEP\t2026-12-25T09:27:45.0251467Z ^[[36;1mgit commit -qm \"story: $(cat .last-story 2>/dev/null || echo failed run)\"^[[0m\nmake\tUNKNOWN STEP\t2026-12-25T09:27:45.0252128Z ^[[36;1m# several runs can finish together: retry, and on a clash keep this run's records (never fails the run)^[[0m"
-    }
-   ],
-   "actions": []
-  },
-  {
    "at": "2026-12-25T11:12:11.271Z",
    "ok": false,
    "problems": [
@@ -9826,7 +9807,30 @@
     }
    ],
    "actions": []
+  },
+  {
+   "at": "2026-12-31T02:09:58.338Z",
+   "ok": false,
+   "problems": [
+    {
+     "what": "4-hourly long-form is late",
+     "detail": "last one uploaded 15.3 h ago: https://youtube.com/shorts/SPS_QSMAJR4"
+    },
+    {
+     "what": "Run 52879942817 failed",
+     "detail": "No story passed the fact check this hour (fewer than 2 independent outlets). Nothing was published, on purpose.",
+     "fix": "retry",
+     "log": "make\tMake the video\t2026-12-31T02:09:06.8225348Z if (!story) throw new Error('no candidate had 2+ independent sources; nothing made');\nmake\tMake the video\t2026-12-31T02:09:06.8226126Z Error: no candidate had 2+ independent sources; nothing made\nmake\tMake the video\t2026-12-31T02:09:06.8330737Z ##[error]Process completed with exit code 1."
+    },
+    {
+     "what": "Run 52866915464 failed",
+     "detail": "The script did not pass the format gate.",
+     "fix": "retry",
+     "log": "make\tMake the video\t2026-12-31T01:26:00.1321965Z if (!out) throw new Error('script failed the format gate');\nmake\tMake the video\t2026-12-31T01:26:00.1323771Z Error: script failed the format gate\nmake\tMake the video\t2026-12-31T01:26:00.1386315Z ##[error]Process completed with exit code 1."
+    }
+   ],
+   "actions": []
   }
  ],
- "status": "4-hourly long-form is late; Run 52866915464 failed"
+ "status": "4-hourly long-form is late; Run 52879942817 failed; Run 52866915464 failed"
 }
