@@ -1,0 +1,334 @@
+{
+ "id": "0339-short",
+ "flavor": "mystery",
+ "format": "short",
+ "style": "editorial",
+ "tone": "conflict",
+ "comp": "studio",
+ "voice": "ms:en-US-SerenaMultilingualNeural",
+ "date": "Dec 31, 2026",
+ "region": "Iran",
+ "title": "Trump Considers New Military Strikes Against Iran #shorts",
+ "story": "Trump Weighing New Round of Major Strikes Against Iran",
+ "sources": [
+  "The Hill: https://thehill.com/homenews/administration/6309246-trump-weighing-iran-strikes/",
+  "Fox News: https://www.foxnews.com/world/cuba-weighs-military-strike-against-us-iran-backing-trump-havana",
+  "The Hindu BusinessLine: https://www.thehindubusinessline.com/news/world/trump-weighs-fresh-military-strikes-on-iran-as-white-house-holds-high-level-security-meeting/article71875192.ece",
+  "The Guardian: https://www.theguardian.com/world/2026/dec/31/trump-us-mulling-new-iran-strikes-reports"
+ ],
+ "image_queries": [
+  "Donald Trump",
+  "Iran flag"
+ ],
+ "footage_queries": [
+  "Mar-a-Lago",
+  "US Capitol",
+  "US military drone",
+  "Strait of Hormuz",
+  "US Navy ship",
+  "Tehran street",
+  "White House",
+  "JD Vance",
+  "Israeli flag",
+  "US military base"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "President Trump is considering a new round of major military strikes against Iran, according to Axios.",
+   "src": "Axios",
+   "vis": {
+    "type": "headline",
+    "kicker": "NEW STRIKES",
+    "big": "TRUMP WEIGHS | IRAN ATTACK",
+    "sub": "Administration officials discuss new military options",
+    "subAt": "options",
+    "photo": "img-0.jpg",
+    "see": "Donald Trump",
+    "credit": "File photo: Daniel Torok, Public domain"
+   },
+   "say": "President Trump is considering a new round of major military strikes against Iran, according to ak see ose."
+  },
+  {
+   "id": "01-photo",
+   "text": "High-level meetings took place at Mar-a-Lago with the national security team to review military options.",
+   "src": "Fact Sheet",
+   "vis": {
+    "type": "photo",
+    "photo": "img-1.jpg",
+    "caption": "Mar-a-Lago security meeting",
+    "at": "meetings",
+    "see": "Mar-a-Lago",
+    "credit": "File photo: Jud McCranie, CC BY-SA 4.0"
+   },
+   "say": "High-level meetings took place at Mar-a-Lah-go with the national security team to review military options."
+  },
+  {
+   "id": "02-photo",
+   "text": "Vice President JD Vance also met with Israeli officials in Ohio to discuss the situation.",
+   "src": "The Guardian",
+   "vis": {
+    "type": "photo",
+    "photo": "img-2.jpg",
+    "caption": "Vice President JD Vance",
+    "at": "Vance",
+    "see": "JD Vance",
+    "credit": "File photo: Daniel Torok, Public domain"
+   }
+  },
+  {
+   "id": "03-headline",
+   "text": "U.S. officials say potential targets include Pickaxe Mountain, a suspected underground nuclear facility.",
+   "src": "Fact Sheet",
+   "vis": {
+    "type": "headline",
+    "kicker": "POTENTIAL TARGETS",
+    "big": "UNDERGROUND | NUCLEAR SITE",
+    "sub": "Pickaxe Mountain under review",
+    "subAt": "Mountain",
+    "photo": "img-3.jpg",
+    "see": "Nuclear power plant",
+    "credit": "File photo: Sanvi Ahmed Saim, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "04-list",
+   "text": "U.S. administration officials say no final decision has been made, as advisers remain divided on the risks of retaliation.",
+   "src": "Fact Sheet",
+   "vis": {
+    "type": "list",
+    "title": "Status of Strikes",
+    "items": [
+     {
+      "label": "Final decision pending"
+     },
+     {
+      "label": "Advisers remain divided",
+      "at": "divided"
+     }
+    ]
+   }
+  },
+  {
+   "id": "05-number",
+   "text": "The war hit the 10-month mark in December, and Democrat Hakeem Jeffries promises a House vote as early as Tuesday to restrict further military action.",
+   "src": "Fact Sheet",
+   "vis": {
+    "type": "number",
+    "title": "War Duration",
+    "items": [
+     {
+      "value": "10",
+      "label": "months of conflict",
+      "at": "10-month"
+     }
+    ]
+   }
+  },
+  {
+   "id": "06-outro",
+   "text": "How should the U.S. balance military pressure with the risk of rising inflation? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How should the US balance pressure and inflation?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Daniel Torok, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:January_2025_Official_Presidential_Portrait_of_Donald_J._Trump.jpg",
+   "title": "January 2025 Official Presidential Portrait of Donald J. Trump.jpg",
+   "q": "Donald Trump"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: Jud McCranie, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Mar-a-Lago,_Palm_Beach._FL,_US.jpg",
+   "title": "Mar-a-Lago, Palm Beach. FL, US.jpg",
+   "q": "Mar-a-Lago"
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: Daniel Torok, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:January_2025_Official_Vice_Presidential_Portrait_of_JD_Vance.jpg",
+   "title": "January 2025 Official Vice Presidential Portrait of JD Vance.jpg",
+   "q": "JD Vance"
+  },
+  {
+   "file": "img-3.jpg",
+   "credit": "File photo: Sanvi Ahmed Saim, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Ruppur_Nuclear_Power_Plant_,_Ruppur,_Pabna.jpg",
+   "title": "Ruppur Nuclear Power Plant , Ruppur, Pabna.jpg",
+   "q": "Nuclear power plant"
+  },
+  {
+   "file": "img-4.jpg",
+   "credit": "File photo: Shealeah Craighead, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Donald_Trump_official_portrait.jpg",
+   "title": "Donald Trump official portrait.jpg",
+   "q": "Donald Trump"
+  },
+  {
+   "file": "img-5.jpg",
+   "credit": "File photo: IranAzadShod, CC0",
+   "page": "https://commons.wikimedia.org/wiki/File:Iran_flag_HQ.png",
+   "title": "Iran flag HQ.png",
+   "q": "Iran flag"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: Tennessee Valley Authority, 2008, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:PWR_nuclear_power_plant_animation.webm",
+   "title": "PWR nuclear power plant animation.webm",
+   "q": "Nuclear power plant",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: Tennessee Valley Authority, 2008, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:PWR_nuclear_power_plant_animation.webm",
+   "title": "PWR nuclear power plant animation.webm",
+   "q": "Nuclear power plant",
+   "seg": 1
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "FILE FOOTAGE: Tennessee Valley Authority, 2008, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:PWR_nuclear_power_plant_animation.webm",
+   "title": "PWR nuclear power plant animation.webm",
+   "q": "Nuclear power plant",
+   "seg": 2
+  },
+  {
+   "file": "clip-3.mp4",
+   "credit": "FILE FOOTAGE: FBI, 2021, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Capitol-violence-91-afo-010621.ogv",
+   "title": "Capitol-violence-91-afo-010621.ogv",
+   "q": "US Capitol",
+   "seg": 0
+  },
+  {
+   "file": "clip-4.mp4",
+   "credit": "FILE FOOTAGE: FBI, 2021, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Capitol-violence-91-afo-010621.ogv",
+   "title": "Capitol-violence-91-afo-010621.ogv",
+   "q": "US Capitol",
+   "seg": 1
+  },
+  {
+   "file": "clip-5.mp4",
+   "credit": "FILE FOOTAGE: Sgt. Malik Abdul, Staff Sgt. Zachary Heimbuch, Cpl. Chang Bi, Take, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:U_S_Military_Conducts_joint_Exercise,_Specializing_in_FPV_Kinetic_Drone_Strikes_(1018564).webm",
+   "title": "U S Military Conducts joint Exercise, Specializing in FPV Kinetic Drone Strikes (1018564).webm",
+   "q": "US military drone",
+   "seg": 0
+  },
+  {
+   "file": "clip-6.mp4",
+   "credit": "FILE FOOTAGE: Sgt. Malik Abdul, Staff Sgt. Zachary Heimbuch, Cpl. Chang Bi, Take, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:U_S_Military_Conducts_joint_Exercise,_Specializing_in_FPV_Kinetic_Drone_Strikes_(1018564).webm",
+   "title": "U S Military Conducts joint Exercise, Specializing in FPV Kinetic Drone Strikes (1018564).webm",
+   "q": "US military drone",
+   "seg": 1
+  },
+  {
+   "file": "clip-7.mp4",
+   "credit": "FILE FOOTAGE: Sgt. Malik Abdul, Staff Sgt. Zachary Heimbuch, Cpl. Chang Bi, Take, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:U_S_Military_Conducts_joint_Exercise,_Specializing_in_FPV_Kinetic_Drone_Strikes_(1018564).webm",
+   "title": "U S Military Conducts joint Exercise, Specializing in FPV Kinetic Drone Strikes (1018564).webm",
+   "q": "US military drone",
+   "seg": 2
+  },
+  {
+   "file": "clip-8.mp4",
+   "credit": "FILE FOOTAGE: NAVCENT Public Affairs, 2022, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:%22Unsafe_and_Unprofessional_Interaction_with_IRGCN_FIAC_in_Strait_of_Hormuz%22_May_10_2021_(2).webm",
+   "title": "\"Unsafe and Unprofessional Interaction with IRGCN FIAC in Strait of Hormuz\" May 10 2021 (2).webm",
+   "q": "Strait of Hormuz",
+   "seg": 0
+  },
+  {
+   "file": "clip-9.mp4",
+   "credit": "FILE FOOTAGE: Video by NAVCENT Public Affairs, 2022, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:U.S._Navy_footage_of_IRGC_ship_Shahid_Baziar_towing_a_Saildrone_Explorer.webm",
+   "title": "U.S. Navy footage of IRGC ship Shahid Baziar towing a Saildrone Explorer.webm",
+   "q": "US Navy ship",
+   "seg": 0
+  },
+  {
+   "file": "clip-10.mp4",
+   "credit": "FILE FOOTAGE: Video by NAVCENT Public Affairs, 2022, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:U.S._Navy_footage_of_IRGC_ship_Shahid_Baziar_towing_a_Saildrone_Explorer.webm",
+   "title": "U.S. Navy footage of IRGC ship Shahid Baziar towing a Saildrone Explorer.webm",
+   "q": "US Navy ship",
+   "seg": 1
+  },
+  {
+   "file": "clip-11.mp4",
+   "credit": "FILE FOOTAGE: Video by NAVCENT Public Affairs, 2022, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:U.S._Navy_footage_of_IRGC_ship_Shahid_Baziar_towing_a_Saildrone_Explorer.webm",
+   "title": "U.S. Navy footage of IRGC ship Shahid Baziar towing a Saildrone Explorer.webm",
+   "q": "US Navy ship",
+   "seg": 2
+  },
+  {
+   "file": "clip-12.mp4",
+   "credit": "FILE FOOTAGE: The Trump White House, 2025, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:The_White_House_FIFA_Task_Force,_May_6,_2025.webm",
+   "title": "The White House FIFA Task Force, May 6, 2025.webm",
+   "q": "White House",
+   "seg": 0
+  },
+  {
+   "file": "clip-13.mp4",
+   "credit": "FILE FOOTAGE: The Trump White House, 2025, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:The_White_House_FIFA_Task_Force,_May_6,_2025.webm",
+   "title": "The White House FIFA Task Force, May 6, 2025.webm",
+   "q": "White House",
+   "seg": 1
+  }
+ ],
+ "ipa": {
+  "Mar-a-Lah-go": "ˌmɑːɹəˈlɑːɡoʊ"
+ },
+ "ms_voice": "en-US-Serena:DragonHDLatestNeural",
+ "ms_fallback": "en-US-SerenaMultilingualNeural",
+ "ms_rate": "+0%",
+ "ms_pitch": "+0Hz",
+ "ms_volume": "+0%",
+ "ms_punch": "soft"
+}
