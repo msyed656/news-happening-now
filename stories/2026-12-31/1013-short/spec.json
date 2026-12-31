@@ -1,0 +1,319 @@
+{
+ "id": "1013-short",
+ "flavor": "care",
+ "format": "short",
+ "style": "editorial",
+ "tone": "conflict",
+ "comp": "studio",
+ "voice": "ms:en-US-BrianNeural",
+ "date": "Dec 31, 2026",
+ "region": "United States",
+ "title": "Trump Considers New Military Strikes Against Iran After Maritime Attack #shorts",
+ "story": "Trump reportedly mulling new attacks on Iran",
+ "sources": [
+  "The Guardian: https://www.theguardian.com/world/2026/dec/31/trump-us-mulling-new-iran-strikes-reports",
+  "Euronews: https://www.euronews.com/2026/12/31/trump-reportedly-considering-fresh-wave-of-military-strikes-on-iran-us-media-say",
+  "CNBC: https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html",
+  "The Independent: https://www.independent.co.uk/news/world/americas/us-politics/trump-iran-strikes-israel-negotiations-b3110535.html"
+ ],
+ "image_queries": [
+  "Donald Trump",
+  "Mar-a-Lago"
+ ],
+ "footage_queries": [
+  "Mar-a-Lago resort Florida",
+  "Strait of Hormuz",
+  "US Capitol building",
+  "Port of Havana",
+  "White House Washington DC",
+  "oil refinery tanks",
+  "US Navy warship",
+  "Iranian flag",
+  "Tel Aviv skyline",
+  "Ohio state capitol"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "An unnamed US official says President Trump is considering launching new military strikes in order to try and get the Iranians back to the negotiating table, and hasn't made a decision yet.",
+   "src": "The Guardian, Euronews",
+   "vis": {
+    "type": "headline",
+    "kicker": "NEW STRIKES",
+    "big": "Trump Mulling Strikes | Against Iran",
+    "sub": "Reports say",
+    "subAt": "Reports",
+    "photo": "img-0.jpg",
+    "see": "Donald Trump",
+    "credit": "File photo: Shealeah Craighead, Public domain"
+   }
+  },
+  {
+   "id": "01-photo",
+   "text": "Trump convened a national security meeting at his Mar-a-Lago residence on Wednesday.",
+   "src": "The Independent",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-0.mp4",
+    "see": "Mar-a-Lago resort Florida",
+    "caption": "Mar-a-Lago meeting",
+    "at": "Wednesday",
+    "credit": "FILE FOOTAGE: MSNBC, 2018, CC BY 3.0"
+   }
+  },
+  {
+   "id": "02-number",
+   "text": "Oil prices jumped after the reports, with Brent and WTI crude oil benchmarks increasing by up to 4.4%.",
+   "src": "CNBC",
+   "vis": {
+    "type": "number",
+    "title": "Oil Benchmark Increase",
+    "items": [
+     {
+      "value": "4.4%",
+      "label": "oil price jump",
+      "at": "4.4%"
+     }
+    ],
+    "bg": "clip-3.mp4",
+    "credit": "FILE FOOTAGE: NAVCENT Public Affairs, 2022, Public domain"
+   }
+  },
+  {
+   "id": "03-quote",
+   "text": "Iranian Foreign Minister Abbas Araghchi said their armed forces are loaded and locked to confront any new aggression.",
+   "src": "Euronews",
+   "vis": {
+    "type": "quote",
+    "quote": "Our powerful armed forces are loaded and locked to confront any new aggression.",
+    "who": "Abbas Araghchi, Iranian Foreign Minister",
+    "at": "said",
+    "bg": "clip-0.mp4",
+    "credit": "FILE FOOTAGE: MSNBC, 2018, CC BY 3.0"
+   }
+  },
+  {
+   "id": "04-headline",
+   "text": "Democrat Hakeem Jeffries promised a vote next week to restrict further military action.",
+   "src": "The Guardian",
+   "vis": {
+    "type": "headline",
+    "kicker": "CONGRESS ACTION",
+    "big": "Democrats Plan Vote | To Restrict War",
+    "sub": "House action",
+    "subAt": "vote",
+    "photo": "clip-1.mp4",
+    "see": "US Capitol building",
+    "credit": "FILE FOOTAGE: MSNBC, 2018, CC BY 3.0"
+   }
+  },
+  {
+   "id": "05-photo",
+   "text": "The Guardian reports a final decision has not been made yet.",
+   "src": "The Guardian",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-2.mp4",
+    "see": "White House Washington DC",
+    "caption": "Decision pending",
+    "at": "yet",
+    "credit": "FILE FOOTAGE: MSNBC, 2018, CC BY 3.0"
+   }
+  },
+  {
+   "id": "06-outro",
+   "text": "How can diplomacy prevent a new conflict in the region? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How can diplomacy prevent a new conflict?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Shealeah Craighead, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Donald_Trump_official_portrait.jpg",
+   "title": "Donald Trump official portrait.jpg",
+   "q": "Donald Trump"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: Noclip, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Capitol_Building_Full_View.jpg",
+   "title": "Capitol Building Full View.jpg",
+   "q": "US Capitol building"
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: Ad Meskens, CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:South_facade_of_the_White_House,_Washington_DC,_as_seen_from_the_Washington_Monument.jpg",
+   "title": "South facade of the White House, Washington DC, as seen from the Washington Monument.jpg",
+   "q": "White House Washington DC"
+  },
+  {
+   "file": "img-3.jpg",
+   "credit": "File photo: Basile Morin, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Kim_Jong-un_and_Donald_Trump_impersonators.jpg",
+   "title": "Kim Jong-un and Donald Trump impersonators.jpg",
+   "q": "Donald Trump"
+  },
+  {
+   "file": "img-4.jpg",
+   "credit": "File photo: J. Cook for US National Park Service, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Mar-A-Lago,_Palm_Beach,_Florida,_United_States_-_Exterior,_March_1999.jpg",
+   "title": "Mar-A-Lago, Palm Beach, Florida, United States - Exterior, March 1999.jpg",
+   "q": "Mar-a-Lago"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: MSNBC, 2018, CC BY 3.0",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:President_Donald_Trump-_Judge_Brett_Kavanaugh_Is_%27Anxious_To_Testify%27_-_Andrea_Mitchell_-_MSNBC.webm",
+   "title": "President Donald Trump- Judge Brett Kavanaugh Is 'Anxious To Testify' - Andrea Mitchell - MSNBC.webm",
+   "q": "Donald Trump",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: MSNBC, 2018, CC BY 3.0",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:President_Donald_Trump-_Judge_Brett_Kavanaugh_Is_%27Anxious_To_Testify%27_-_Andrea_Mitchell_-_MSNBC.webm",
+   "title": "President Donald Trump- Judge Brett Kavanaugh Is 'Anxious To Testify' - Andrea Mitchell - MSNBC.webm",
+   "q": "Donald Trump",
+   "seg": 1
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "FILE FOOTAGE: MSNBC, 2018, CC BY 3.0",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:President_Donald_Trump-_Judge_Brett_Kavanaugh_Is_%27Anxious_To_Testify%27_-_Andrea_Mitchell_-_MSNBC.webm",
+   "title": "President Donald Trump- Judge Brett Kavanaugh Is 'Anxious To Testify' - Andrea Mitchell - MSNBC.webm",
+   "q": "Donald Trump",
+   "seg": 2
+  },
+  {
+   "file": "clip-3.mp4",
+   "credit": "FILE FOOTAGE: NAVCENT Public Affairs, 2022, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:%22Unsafe_and_Unprofessional_Interaction_with_IRGCN_FIAC_in_Strait_of_Hormuz%22_May_10_2021_(2).webm",
+   "title": "\"Unsafe and Unprofessional Interaction with IRGCN FIAC in Strait of Hormuz\" May 10 2021 (2).webm",
+   "q": "Strait of Hormuz",
+   "seg": 0
+  },
+  {
+   "file": "clip-4.mp4",
+   "credit": "FILE FOOTAGE: Governor Earl Ray Tomblin, 2016, CC BY 3.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Gov._Tomblin_announces_Capitol_Building_Minecraft_Design-Build_Contest_winners.webm",
+   "title": "Gov. Tomblin announces Capitol Building Minecraft Design-Build Contest winners.webm",
+   "q": "US Capitol building",
+   "seg": 0
+  },
+  {
+   "file": "clip-5.mp4",
+   "credit": "FILE FOOTAGE: Governor Earl Ray Tomblin, 2016, CC BY 3.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Gov._Tomblin_announces_Capitol_Building_Minecraft_Design-Build_Contest_winners.webm",
+   "title": "Gov. Tomblin announces Capitol Building Minecraft Design-Build Contest winners.webm",
+   "q": "US Capitol building",
+   "seg": 1
+  },
+  {
+   "file": "clip-6.mp4",
+   "credit": "FILE FOOTAGE: Governor Earl Ray Tomblin, 2016, CC BY 3.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Gov._Tomblin_announces_Capitol_Building_Minecraft_Design-Build_Contest_winners.webm",
+   "title": "Gov. Tomblin announces Capitol Building Minecraft Design-Build Contest winners.webm",
+   "q": "US Capitol building",
+   "seg": 2
+  },
+  {
+   "file": "clip-7.mp4",
+   "credit": "FILE FOOTAGE: The White House, Take, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Inside_the_White_House-_Solar_Panels.webm",
+   "title": "Inside the White House- Solar Panels.webm",
+   "q": "White House Washington DC",
+   "seg": 0
+  },
+  {
+   "file": "clip-8.mp4",
+   "credit": "FILE FOOTAGE: The White House, Take, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Inside_the_White_House-_Solar_Panels.webm",
+   "title": "Inside the White House- Solar Panels.webm",
+   "q": "White House Washington DC",
+   "seg": 1
+  },
+  {
+   "file": "clip-9.mp4",
+   "credit": "FILE FOOTAGE: The White House, Take, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Inside_the_White_House-_Solar_Panels.webm",
+   "title": "Inside the White House- Solar Panels.webm",
+   "q": "White House Washington DC",
+   "seg": 2
+  },
+  {
+   "file": "clip-10.mp4",
+   "credit": "FILE FOOTAGE: [null Courtesy], Take, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:CENTCOM_Destroys_3_IRGC_Oil_Tankers_After_Iran_Targets_2_U_S_Navy_Warships_(1021952).webm",
+   "title": "CENTCOM Destroys 3 IRGC Oil Tankers After Iran Targets 2 U S Navy Warships (1021952).webm",
+   "q": "US Navy warship",
+   "seg": 0
+  },
+  {
+   "file": "clip-11.mp4",
+   "credit": "FILE FOOTAGE: [null Courtesy], Take, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:CENTCOM_Destroys_3_IRGC_Oil_Tankers_After_Iran_Targets_2_U_S_Navy_Warships_(1021952).webm",
+   "title": "CENTCOM Destroys 3 IRGC Oil Tankers After Iran Targets 2 U S Navy Warships (1021952).webm",
+   "q": "US Navy warship",
+   "seg": 1
+  },
+  {
+   "file": "clip-12.mp4",
+   "credit": "FILE FOOTAGE: [null Courtesy], Take, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:CENTCOM_Destroys_3_IRGC_Oil_Tankers_After_Iran_Targets_2_U_S_Navy_Warships_(1021952).webm",
+   "title": "CENTCOM Destroys 3 IRGC Oil Tankers After Iran Targets 2 U S Navy Warships (1021952).webm",
+   "q": "US Navy warship",
+   "seg": 2
+  },
+  {
+   "file": "clip-13.mp4",
+   "credit": "FILE FOOTAGE: USN, 2026, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:USS_Spruance_disabling_Iranian-flagged_cargo_ship._Arabian_Sea._4-19-26.webm",
+   "title": "USS Spruance disabling Iranian-flagged cargo ship. Arabian Sea. 4-19-26.webm",
+   "q": "Iranian flag",
+   "seg": 0
+  }
+ ],
+ "ms_voice": "en-US-Brian:DragonHDLatestNeural",
+ "ms_fallback": "en-US-BrianNeural",
+ "ms_rate": "+0%",
+ "ms_pitch": "+0Hz",
+ "ms_volume": "+0%",
+ "ms_punch": "soft"
+}
