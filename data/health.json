@@ -1,23 +1,6 @@
 {
  "checks": [
   {
-   "at": "2026-12-25T18:28:27.713Z",
-   "ok": false,
-   "problems": [
-    {
-     "what": "4-hourly long-form is late",
-     "detail": "last one uploaded 9.4 h ago: https://youtube.com/shorts/rUWpD8sm2pE"
-    },
-    {
-     "what": "Run 51811295783 failed",
-     "detail": "The script did not pass the format gate.",
-     "fix": "retry",
-     "log": "make\tUNKNOWN STEP\t2026-12-25T17:23:21.4883496Z (node:4068) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.\nmake\tUNKNOWN STEP\t2026-12-25T17:24:21.1523479Z if (!out) throw new Error('script failed the format gate');\nmake\tUNKNOWN STEP\t2026-12-25T17:24:21.1527118Z Error: script failed the format gate\nmake\tUNKNOWN STEP\t2026-12-25T17:24:21.1621329Z ##[error]Process completed with exit code 1.\nmake\tUNKNOWN STEP\t2026-12-25T17:24:21.7617917Z ^[[36;1mgit commit -qm \"story: $(cat .last-story 2>/dev/null || echo failed run)\"^[[0m\nmake\tUNKNOWN STEP\t2026-12-25T17:24:21.7618420Z ^[[36;1m# several runs can finish together: retry, and on a clash keep this run's records (never fails the run)^[[0m"
-    }
-   ],
-   "actions": []
-  },
-  {
    "at": "2026-12-25T18:47:09.386Z",
    "ok": false,
    "problems": [
@@ -10062,7 +10045,24 @@
     }
    ],
    "actions": []
+  },
+  {
+   "at": "2026-12-31T09:29:46.472Z",
+   "ok": false,
+   "problems": [
+    {
+     "what": "4-hourly long-form is late",
+     "detail": "last one uploaded 22.6 h ago: https://youtube.com/shorts/SPS_QSMAJR4"
+    },
+    {
+     "what": "Run 52917721183 failed",
+     "detail": "No story passed the fact check this hour (fewer than 2 independent outlets). Nothing was published, on purpose.",
+     "fix": "retry",
+     "log": "make\tUNKNOWN STEP\t2026-12-31T08:04:25.6282780Z if (!story) throw new Error('no candidate had 2+ independent sources; nothing made');\nmake\tUNKNOWN STEP\t2026-12-31T08:04:25.6283478Z Error: no candidate had 2+ independent sources; nothing made\nmake\tUNKNOWN STEP\t2026-12-31T08:04:25.6395016Z ##[error]Process completed with exit code 1.\nmake\tUNKNOWN STEP\t2026-12-31T08:04:26.4024550Z ^[[36;1mgit commit -qm \"story: $(cat .last-story 2>/dev/null || echo failed run)\"^[[0m\nmake\tUNKNOWN STEP\t2026-12-31T08:04:26.4025065Z ^[[36;1m# several runs can finish together: retry, and on a clash keep this run's records (never fails the run)^[[0m"
+    }
+   ],
+   "actions": []
   }
  ],
- "status": "4-hourly long-form is late; Run 52917721183 failed; Run 52913341850 failed"
+ "status": "4-hourly long-form is late; Run 52917721183 failed"
 }
