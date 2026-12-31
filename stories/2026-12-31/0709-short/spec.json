@@ -1,0 +1,178 @@
+{
+ "id": "0709-short",
+ "flavor": "care",
+ "format": "short",
+ "style": "poster",
+ "tone": "serious",
+ "comp": "studio",
+ "voice": "ms:en-US-BrianNeural",
+ "date": "Dec 31, 2026",
+ "region": "California",
+ "title": "California Hit By Five Atmospheric River Storms With Heavy Snow And Rain #shorts",
+ "story": "What makes this week's storms in California so powerful and dangerous",
+ "sources": [
+  "PBS News: https://www.pbs.org/newshour/show/what-makes-this-weeks-storms-in-california-so-powerful-and-dangerous",
+  "Phys.org: https://phys.org/news/2026-12-unrelenting-storms-slam-california.html"
+ ],
+ "image_queries": [
+  "Sierra Nevada mountains snow",
+  "San Francisco International Airport"
+ ],
+ "footage_queries": [
+  "California flooding",
+  "Sierra Nevada snow",
+  "San Francisco storm",
+  "Los Angeles rain",
+  "California atmospheric river",
+  "Donner Pass snow",
+  "Interstate 80 snow",
+  "Bay Area wind damage",
+  "California mudslides",
+  "National WeatherService California"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "San Francisco International Airport just recorded its wettest hour on record.",
+   "src": "PBS News, Phys.org",
+   "vis": {
+    "type": "headline",
+    "kicker": "RECORD RAIN",
+    "big": "Wettest Hour | On Record",
+    "sub": "San Francisco Airport",
+    "subAt": "Airport",
+    "photo": "img-0.jpg",
+    "see": "San Francisco International Airport",
+    "credit": "File photo: Andrew Choy from Santa Clara, California, CC BY-SA 2.0"
+   }
+  },
+  {
+   "id": "01-photo",
+   "text": "A conga line of five to six atmospheric river storms is hitting California right now.",
+   "src": "PBS News",
+   "vis": {
+    "type": "photo",
+    "photo": "img-1.jpg",
+    "caption": "Atmospheric river storms",
+    "at": "storms",
+    "see": "California storm clouds",
+    "credit": "File photo: Z3lvs, CC0"
+   }
+  },
+  {
+   "id": "02-number",
+   "text": "The Sierra Nevada could see up to 11 feet of snow in some spots.",
+   "src": "Phys.org",
+   "vis": {
+    "type": "number",
+    "title": "Snowfall",
+    "items": [
+     {
+      "value": "11",
+      "label": "feet of snow",
+      "at": "feet"
+     }
+    ],
+    "bg": "clip-0.mp4",
+    "credit": "FILE FOOTAGE: GOES imagery: CSU/CIRA &amp; NOAA, Take, Public domain"
+   }
+  },
+  {
+   "id": "03-number",
+   "text": "Winds reached gusts up to 70 miles per hour in the Bay Area.",
+   "src": "Phys.org",
+   "vis": {
+    "type": "number",
+    "title": "Wind Gusts",
+    "items": [
+     {
+      "value": "70",
+      "label": "mph in Bay Area",
+      "at": "70"
+     }
+    ]
+   }
+  },
+  {
+   "id": "04-quote",
+   "text": "The National Weather Service says, \"If you're not at where you need to be, you got to stay there through New Year's.\"",
+   "src": "PBS News",
+   "vis": {
+    "type": "quote",
+    "quote": "If you're not at where you need to be, you got to stay there through New Year's.",
+    "who": "National Weather Service",
+    "at": "stay"
+   }
+  },
+  {
+   "text": "According to PBS News, Southern California communities are bracing for up to 16 inches of rain by Saturday, while Los Angeles expects a total of 7 to 8 inches.",
+   "src": "PBS News",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-0.mp4",
+    "caption": "Southern California Rainfall",
+    "see": "flooded Los Angeles streets",
+    "credit": "FILE FOOTAGE: GOES imagery: CSU/CIRA &amp; NOAA, Take, Public domain"
+   },
+   "id": "05-photo"
+  },
+  {
+   "id": "06-outro",
+   "text": "How do we better prepare for these extreme winter storms? Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How do we prepare for these storms?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Andrew Choy from Santa Clara, California, CC BY-SA 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:San_Francisco_International_Airport_at_night.jpg",
+   "title": "San Francisco International Airport at night.jpg",
+   "q": "San Francisco International Airport"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: Z3lvs, CC0",
+   "page": "https://commons.wikimedia.org/wiki/File:Valley,_Town_and_Mountains_under_Storm_Clouds_-_North_Murrieta,_California.jpg",
+   "title": "Valley, Town and Mountains under Storm Clouds - North Murrieta, California.jpg",
+   "q": "California storm clouds"
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: MODIS Land Rapid Response Team, NASA GSFC, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Snow_and_Burn_Scars_in_the_Sierra_Nevada_Mountains_(MODIS_2022-09-26).jpg",
+   "title": "Snow and Burn Scars in the Sierra Nevada Mountains (MODIS 2022-09-26).jpg",
+   "q": "Sierra Nevada mountains snow"
+  },
+  {
+   "file": "img-3.jpg",
+   "credit": "File photo: Gregory Varnum, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:San_Francisco_International_Airport_-_April_2018_(0465).jpg",
+   "title": "San Francisco International Airport - April 2018 (0465).jpg",
+   "q": "San Francisco International Airport"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: GOES imagery: CSU/CIRA &amp; NOAA, Take, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Late_Season_Atmospheric_River_for_California_(CIRA_2024-04-01_-_nolabels).webm",
+   "title": "Late Season Atmospheric River for California (CIRA 2024-04-01 - nolabels).webm",
+   "q": "California atmospheric river",
+   "seg": 0
+  }
+ ],
+ "ms_voice": "en-US-Brian:DragonHDLatestNeural",
+ "ms_fallback": "en-US-BrianNeural",
+ "ms_rate": "+0%",
+ "ms_pitch": "+0Hz",
+ "ms_volume": "+0%",
+ "ms_punch": "soft"
+}
