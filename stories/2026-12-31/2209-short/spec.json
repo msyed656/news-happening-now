@@ -1,0 +1,181 @@
+{
+ "id": "2209-short",
+ "flavor": "care",
+ "format": "short",
+ "style": "poster",
+ "tone": "serious",
+ "comp": "studio",
+ "voice": "ms:en-US-BrianNeural",
+ "date": "Dec 31, 2026",
+ "region": "California",
+ "title": "California Storm And Blizzard Conditions Hit The Mountains #shorts",
+ "story": "Massive winter storm drenches Southern California and blizzard conditions hit the mountains",
+ "sources": [
+  "PBS News: https://www.pbs.org/newshour/nation/massive-winter-storm-drenches-southern-california-while-blizzard-conditions-hit-the-mountains",
+  "The Guardian: https://www.theguardian.com/us-news/2026/dec/31/southern-california-storm-new-year",
+  "Euronews: https://www.euronews.com/video/2026/12/30/powerful-winter-storm-unleashes-floods-across-northern-california",
+  "The Hill: https://thehill.com/homenews/state-watch/6309125-rose-parade-postponed-as-powerful-storm-slams-southern-california/"
+ ],
+ "image_queries": [
+  "California winter storm",
+  "Sierra Nevada blizzard"
+ ],
+ "footage_queries": [
+  "California atmospheric river",
+  "San Francisco rain flooding",
+  "Los Angeles storm rain",
+  "Santa Barbara mudslide",
+  "Highway 1 Big Sur",
+  "Marin County flood",
+  "Sierra Nevada snow blizzard",
+  "Lake Tahoe snow",
+  "Pasadena Rose Parade",
+  "National Weather Service California"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "The Rose Parade has been postponed for the first time in nearly 140 years as a massive storm hits California.",
+   "src": "PBS News",
+   "vis": {
+    "type": "headline",
+    "kicker": "PARADE POSTPONED",
+    "big": "Rose Parade | Postponed",
+    "sub": "Historic storm hits",
+    "subAt": "storm",
+    "photo": "img-0.jpg",
+    "see": "Pasadena Rose Parade",
+    "credit": "File photo: 3d U.S. Infantry Regiment (The Old Guard), Public domain"
+   }
+  },
+  {
+   "id": "01-quote",
+   "text": "California climate scientist Daniel Swain says Friday will bring severe thunderstorms and a real risk of tornadoes in Southern California.",
+   "src": "The Guardian",
+   "vis": {
+    "type": "quote",
+    "quote": "I would not be surprised to see multiple tornadoes",
+    "who": "Daniel Swain, Climate Scientist",
+    "at": "tornadoes",
+    "photo": "img-1.jpg",
+    "see": "Daniel Swain",
+    "credit": "FILE FOOTAGE: U.S. Coast Guard Southwest, 2010, Public domain (US government, DVIDS)",
+    "bg": "clip-0.mp4"
+   }
+  },
+  {
+   "id": "02-number",
+   "text": "San Francisco International Airport recorded about 1.5 inches of rain in a single wet hour.",
+   "src": "PBS News",
+   "vis": {
+    "type": "number",
+    "title": "Rainfall Record",
+    "items": [
+     {
+      "value": "1.5",
+      "label": "inches in an hour",
+      "at": "inches"
+     }
+    ]
+   }
+  },
+  {
+   "id": "03-number",
+   "text": "More than 800,000 structures are within areas covered by evacuation warnings.",
+   "src": "The Guardian",
+   "vis": {
+    "type": "number",
+    "title": "Evacuations",
+    "items": [
+     {
+      "value": "800,000",
+      "label": "structures under warning",
+      "at": "800,000"
+     }
+    ]
+   }
+  },
+  {
+   "text": "The Guardian reported that Yosemite National Park closed to most visitors while popular ski resorts temporarily shuttered during the severe winter storm.",
+   "src": "The Guardian",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-0.mp4",
+    "caption": "",
+    "see": "closed Yosemite National Park",
+    "credit": "FILE FOOTAGE: U.S. Coast Guard Southwest, 2010, Public domain (US government, DVIDS)"
+   },
+   "id": "04-photo"
+  },
+  {
+   "id": "05-photo",
+   "text": "Mountain areas face blizzard conditions with total snow accumulations reaching up to 12 feet. What do you think? Tell us in the comments. Follow for news every hour.",
+   "src": "PBS News",
+   "vis": {
+    "type": "outro",
+    "photo": "img-2.jpg",
+    "caption": "Blizzard hits the Sierra Nevada",
+    "at": "blizzard",
+    "see": "Sierra Nevada snow",
+    "q": "What do you think?",
+    "cta": "Follow for news every hour",
+    "credit": "File photo: Slaunger, CC BY-SA 3.0"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: 3d U.S. Infantry Regiment (The Old Guard), Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Soldiers_from_the_Old_Guard%27s_Fife_and_Drum_Corps_take_part_in_several_136th_Rose_Bowl_Parade_events_in_Pasadena,_California_on_December_30,_2024_to_January_1,_2025_-_23.jpg",
+   "title": "Soldiers from the Old Guard's Fife and Drum Corps take part in several 136th Rose Bowl Parade events in Pasadena, California on December 30, 2024 to January 1, 2025 - 23.jpg",
+   "q": "Pasadena Rose Parade"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: Waxmotson, CC0",
+   "page": "https://commons.wikimedia.org/wiki/File:Daniel_swain_2025.jpg",
+   "title": "Daniel swain 2025.jpg",
+   "q": "Daniel Swain"
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: Slaunger, CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Monument_of_Our_Lady_of_the_Snows_(Francisco_L%C3%B3pez_Burgos)_at_Pico_Veleta_-_Sierra_Nevada_-_2014-08-07_corrected.jpg",
+   "title": "Monument of Our Lady of the Snows (Francisco López Burgos) at Pico Veleta - Sierra Nevada - 2014-08-07 corrected.jpg",
+   "q": "Sierra Nevada snow"
+  },
+  {
+   "file": "img-3.jpg",
+   "credit": "File photo: BlueHypercane761, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:December_2026_California_winter_storm_path.png",
+   "title": "December 2026 California winter storm path.png",
+   "q": "California winter storm"
+  },
+  {
+   "file": "img-4.jpg",
+   "credit": "File photo: GOES imagery: CSU/CIRA &amp; NOAA, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Blizzard_Arrives_in_the_Sierra_Nevada_Mountains_(CIRA_2024-03-01).png",
+   "title": "Blizzard Arrives in the Sierra Nevada Mountains (CIRA 2024-03-01).png",
+   "q": "Sierra Nevada blizzard"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: U.S. Coast Guard Southwest, 2010, Public domain (US government, DVIDS)",
+   "old": true,
+   "rel": true,
+   "page": "https://www.dvidshub.net/video/314831/100119-g-3421d-southern-california-storm-footage",
+   "title": "100119-G-3421D-Southern-California-storm-footage",
+   "q": "California winter storm",
+   "seg": 0
+  }
+ ],
+ "ms_voice": "en-US-Brian:DragonHDLatestNeural",
+ "ms_fallback": "en-US-BrianNeural",
+ "ms_rate": "+0%",
+ "ms_pitch": "+0Hz",
+ "ms_volume": "+0%",
+ "ms_punch": "soft"
+}
