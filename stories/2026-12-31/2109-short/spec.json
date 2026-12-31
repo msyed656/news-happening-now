@@ -1,0 +1,283 @@
+{
+ "id": "2109-short",
+ "flavor": "news",
+ "format": "short",
+ "style": "editorial",
+ "tone": "chronicle",
+ "comp": "studio",
+ "voice": "ms:en-US-SerenaMultilingualNeural",
+ "date": "Dec 31, 2026",
+ "region": "Sydney",
+ "title": "World Welcomes 2027 With Massive Fireworks And Security #shorts",
+ "story": "PHOTOS: World greets 2027 with spectacular fireworks and celebrations",
+ "sources": [
+  "PBS News: https://www.pbs.org/newshour/world/photos-world-greets-2027-with-spectacular-fireworks-and-celebrations",
+  "France 24: https://www.france24.com/en/culture/20261231-the-world-ushers-in-2027-with-fireworks-and-festivities",
+  "KVAL: https://kval.com/news/nation-world/photos-auckland-new-zealand-and-sydney-australia-lead-the-world-into-2027-as-celebrations-begin-new-years-eve-kiritimati-christmas-island-seoul-japan-tokyo-paris-italy-new-york-city-times-square-security",
+  "BBC: https://www.bbc.com/news/live/cw4gny1m62y3t?post=asset%3A73813fb8-2cac-466b-85ba-88811d491ffc",
+  "DW: https://www.dw.com/en/new-year-s-eve-live-world-ushers-in-2027/live-80324032?maca=en-rss-en-all-1573-rdf"
+ ],
+ "image_queries": [
+  "Sydney Harbour fireworks",
+  "Times Square New York"
+ ],
+ "footage_queries": [
+  "Sydney Harbour fireworks",
+  "Times Square New York",
+  "Seoul bell ringing",
+  "Paris Eiffel Tower",
+  "Berlin Brandenburg Gate",
+  "Bangkok New Year",
+  "Dubai New Year fireworks",
+  "Jakarta New Year celebration",
+  "Tokyo temple bell",
+  "Denmark New Year swim"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "Sydney launched its largest ever fireworks display using nearly 10 tons of explosives to welcome 2027.",
+   "src": "PBS News",
+   "vis": {
+    "type": "headline",
+    "kicker": "NEW YEAR 2027",
+    "big": "Sydney Launches | 10 Tons Of Fireworks",
+    "sub": "Largest ever display",
+    "subAt": "display",
+    "photo": "clip-6.mp4",
+    "see": "Sydney Harbour Bridge fireworks",
+    "credit": "Footage: Roy Zuo, from, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "01-quote",
+   "text": "PBS News reports creative director Fortunato Foti said they used different sequences on the bridge this year.",
+   "src": "PBS News",
+   "vis": {
+    "type": "quote",
+    "quote": "We're doing a lot more different sequences on the bridge this year",
+    "who": "Fortunato Foti, creative director",
+    "at": "sequences",
+    "bg": "clip-1.mp4",
+    "credit": "FILE FOOTAGE: MdsShakil, 2022, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "02-number",
+   "text": "KVAL reports Paris deployed over 10000 security personnel and emergency responders for the festivities.",
+   "src": "KVAL",
+   "vis": {
+    "type": "number",
+    "title": "Paris Security",
+    "items": [
+     {
+      "value": "10,000",
+      "label": "security personnel",
+      "at": "10000"
+     }
+    ],
+    "bg": "clip-0.mp4",
+    "credit": "FILE FOOTAGE: MdsShakil, 2022, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "03-photo",
+   "text": "DW reports French President Emmanuel Macron described voting as an act of resistance in his address.",
+   "src": "DW",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-7.mp4",
+    "caption": "Emmanuel Macron New Year address",
+    "at": "Macron",
+    "see": "Emmanuel Macron",
+    "credit": "Footage: Roy Zuo, from, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "04-photo",
+   "text": "DW reports Chinese President Xi Jinping urged Taiwan compatriots to join the peaceful development of relations.",
+   "src": "DW",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-8.mp4",
+    "caption": "Xi Jinping address",
+    "at": "Xi",
+    "see": "Xi Jinping",
+    "credit": "Footage: Roy Zuo, from, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "05-headline",
+   "text": "Celebrations continue globally as the new year arrives in remaining time zones.",
+   "src": "France 24",
+   "vis": {
+    "type": "headline",
+    "kicker": "GLOBAL CELEBRATIONS",
+    "big": "Welcoming 2027 | Worldwide",
+    "sub": "Festivities continue",
+    "subAt": "continuing",
+    "photo": "clip-0.mp4",
+    "see": "New Year celebrations",
+    "credit": "FILE FOOTAGE: MdsShakil, 2022, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "06-outro",
+   "text": "How do large global cities balance massive public celebrations with strict security? Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How do cities balance celebrations with security?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: David Shapinsky from Washington, D.C., United States, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Fireworks,_Sydney_Harbour_Bridge,_2000_Summer_Olympics_closing_ceremony.jpg",
+   "title": "Fireworks, Sydney Harbour Bridge, 2000 Summer Olympics closing ceremony.jpg",
+   "q": "Sydney Harbour Bridge fireworks"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: Christophe Licoppe / European Union, 2024 / EC - Audiovisual, CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Emmanuel_Macron_-_May_2024.jpg",
+   "title": "Emmanuel Macron - May 2024.jpg",
+   "q": "Emmanuel Macron"
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: Presidencia de la República del Ecuador, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Xi_Jinping_in_2025.jpg",
+   "title": "Xi Jinping in 2025.jpg",
+   "q": "Xi Jinping"
+  },
+  {
+   "file": "img-3.jpg",
+   "credit": "File photo: Dicklyon, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Sydney_Harbour_fireworks_and_smoke_2023.jpg",
+   "title": "Sydney Harbour fireworks and smoke 2023.jpg",
+   "q": "Sydney Harbour fireworks"
+  },
+  {
+   "file": "img-4.jpg",
+   "credit": "File photo: Dietmar Rabich, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:New_York_City_(New_York,_USA),_Times_Square-Duffy_Square_--_2012_--_6380.jpg",
+   "title": "New York City (New York, USA), Times Square-Duffy Square -- 2012 -- 6380.jpg",
+   "q": "Times Square New York"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: MdsShakil, 2022, CC BY-SA 4.0",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:New_year_celebrations_in_Dhaka_05.webm",
+   "title": "New year celebrations in Dhaka 05.webm",
+   "q": "New Year celebrations",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: MdsShakil, 2022, CC BY-SA 4.0",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:New_year_celebrations_in_Dhaka_05.webm",
+   "title": "New year celebrations in Dhaka 05.webm",
+   "q": "New Year celebrations",
+   "seg": 1
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "FILE FOOTAGE: the Dronalist, 2022, CC BY 3.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Aerial_views_at_night_of_Times_Square,_Midtown_Manhattan,_Times_Square_Tower,_One_Times_Square,_One_Five_One,_New_York_City,_USA.webm",
+   "title": "Aerial views at night of Times Square, Midtown Manhattan, Times Square Tower, One Times Square, One Five One, New York City, USA.webm",
+   "q": "Times Square New York",
+   "seg": 0
+  },
+  {
+   "file": "clip-3.mp4",
+   "credit": "FILE FOOTAGE: the Dronalist, 2022, CC BY 3.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Aerial_views_at_night_of_Times_Square,_Midtown_Manhattan,_Times_Square_Tower,_One_Times_Square,_One_Five_One,_New_York_City,_USA.webm",
+   "title": "Aerial views at night of Times Square, Midtown Manhattan, Times Square Tower, One Times Square, One Five One, New York City, USA.webm",
+   "q": "Times Square New York",
+   "seg": 1
+  },
+  {
+   "file": "clip-4.mp4",
+   "credit": "FILE FOOTAGE: the Dronalist, 2022, CC BY 3.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Aerial_views_at_night_of_Times_Square,_Midtown_Manhattan,_Times_Square_Tower,_One_Times_Square,_One_Five_One,_New_York_City,_USA.webm",
+   "title": "Aerial views at night of Times Square, Midtown Manhattan, Times Square Tower, One Times Square, One Five One, New York City, USA.webm",
+   "q": "Times Square New York",
+   "seg": 2
+  },
+  {
+   "file": "clip-5.mp4",
+   "credit": "FILE FOOTAGE: Mythomen, 2015, CC0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Sunset_on_Eiffel_Tower_in_Paris_-_Vimeo.webm",
+   "title": "Sunset on Eiffel Tower in Paris - Vimeo.webm",
+   "q": "Paris Eiffel Tower",
+   "seg": 0
+  },
+  {
+   "file": "clip-6.mp4",
+   "credit": "Footage: Roy Zuo, from, CC BY-SA 4.0",
+   "old": false,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:(2024)_Crowd_celebrating_cannabis_legalisation_at_Brandenburg_Gate,_Berlin.webm",
+   "title": "(2024) Crowd celebrating cannabis legalisation at Brandenburg Gate, Berlin.webm",
+   "q": "Berlin Brandenburg Gate",
+   "seg": 0
+  },
+  {
+   "file": "clip-7.mp4",
+   "credit": "Footage: Roy Zuo, from, CC BY-SA 4.0",
+   "old": false,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:(2024)_Crowd_celebrating_cannabis_legalisation_at_Brandenburg_Gate,_Berlin.webm",
+   "title": "(2024) Crowd celebrating cannabis legalisation at Brandenburg Gate, Berlin.webm",
+   "q": "Berlin Brandenburg Gate",
+   "seg": 1
+  },
+  {
+   "file": "clip-8.mp4",
+   "credit": "Footage: Roy Zuo, from, CC BY-SA 4.0",
+   "old": false,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:(2024)_Crowd_celebrating_cannabis_legalisation_at_Brandenburg_Gate,_Berlin.webm",
+   "title": "(2024) Crowd celebrating cannabis legalisation at Brandenburg Gate, Berlin.webm",
+   "q": "Berlin Brandenburg Gate",
+   "seg": 2
+  },
+  {
+   "file": "clip-9.mp4",
+   "credit": "FILE FOOTAGE: Nesnad, 2017, CC BY-SA 4.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:TimesSquare-NewYork-may25-2017.webm",
+   "title": "TimesSquare-NewYork-may25-2017.webm",
+   "q": "Times Square New York",
+   "seg": 0
+  }
+ ],
+ "ipa": {
+  "Emmanuel": "ɪˈmænjuɛl"
+ },
+ "ms_voice": "en-US-Serena:DragonHDLatestNeural",
+ "ms_fallback": "en-US-SerenaMultilingualNeural",
+ "ms_rate": "+0%",
+ "ms_pitch": "+0Hz",
+ "ms_volume": "+0%",
+ "ms_punch": "soft"
+}
