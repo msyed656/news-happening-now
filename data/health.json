@@ -1,19 +1,6 @@
 {
  "checks": [
   {
-   "at": "2026-12-25T09:58:11.474Z",
-   "ok": false,
-   "problems": [
-    {
-     "what": "Run 51751871148 failed",
-     "detail": "The script did not pass the format gate.",
-     "fix": "retry",
-     "log": "make\tMake the video\t2026-12-25T09:27:44.6039590Z if (long ? spoken < 1100 : spoken < 80 || spoken > 160) throw new Error(`bad length ${spoken} words`);\nmake\tMake the video\t2026-12-25T09:27:44.6040393Z Error: bad length 1042 words\nmake\tMake the video\t2026-12-25T09:27:44.6115410Z ##[error]Process completed with exit code 1."
-    }
-   ],
-   "actions": []
-  },
-  {
    "at": "2026-12-25T10:16:13.641Z",
    "ok": false,
    "problems": [
@@ -9795,6 +9782,23 @@
     {
      "what": "4-hourly long-form is late",
      "detail": "last one uploaded 13.7 h ago: https://youtube.com/shorts/SPS_QSMAJR4"
+    },
+    {
+     "what": "Run 52855213533 failed",
+     "detail": "No story passed the fact check this hour (fewer than 2 independent outlets). Nothing was published, on purpose.",
+     "fix": "retry",
+     "log": "make\tMake the video\t2026-12-31T00:04:13.6259291Z if (!story) throw new Error('no candidate had 2+ independent sources; nothing made');\nmake\tMake the video\t2026-12-31T00:04:13.6262556Z Error: no candidate had 2+ independent sources; nothing made\nmake\tMake the video\t2026-12-31T00:04:13.6395182Z ##[error]Process completed with exit code 1."
+    }
+   ],
+   "actions": []
+  },
+  {
+   "at": "2026-12-31T00:50:46.208Z",
+   "ok": false,
+   "problems": [
+    {
+     "what": "4-hourly long-form is late",
+     "detail": "last one uploaded 14.0 h ago: https://youtube.com/shorts/SPS_QSMAJR4"
     },
     {
      "what": "Run 52855213533 failed",
