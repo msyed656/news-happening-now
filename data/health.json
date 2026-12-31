@@ -1,17 +1,6 @@
 {
  "checks": [
   {
-   "at": "2026-12-25T09:19:03.871Z",
-   "ok": false,
-   "problems": [
-    {
-     "what": "Hourly Short is late",
-     "detail": "last one uploaded 1.5 h ago: https://youtube.com/shorts/J803LB1iy8c"
-    }
-   ],
-   "actions": []
-  },
-  {
    "at": "2026-12-25T09:30:55.066Z",
    "ok": false,
    "problems": [
@@ -9768,7 +9757,30 @@
     }
    ],
    "actions": []
+  },
+  {
+   "at": "2026-12-31T00:05:51.573Z",
+   "ok": false,
+   "problems": [
+    {
+     "what": "4-hourly long-form is late",
+     "detail": "last one uploaded 13.2 h ago: https://youtube.com/shorts/SPS_QSMAJR4"
+    },
+    {
+     "what": "Run 52855213533 failed",
+     "detail": "No story passed the fact check this hour (fewer than 2 independent outlets). Nothing was published, on purpose.",
+     "fix": "retry",
+     "log": "make\tMake the video\t2026-12-31T00:04:13.6259291Z if (!story) throw new Error('no candidate had 2+ independent sources; nothing made');\nmake\tMake the video\t2026-12-31T00:04:13.6262556Z Error: no candidate had 2+ independent sources; nothing made\nmake\tMake the video\t2026-12-31T00:04:13.6395182Z ##[error]Process completed with exit code 1."
+    },
+    {
+     "what": "Run 52842562408 failed",
+     "detail": "Azure voice failed: check AZURE_SPEECH_KEY / region, or the free monthly limit.",
+     "fix": "human",
+     "log": "make\tUNKNOWN STEP\t2026-12-30T22:43:45.7683899Z (node:4134) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.\nmake\tUNKNOWN STEP\t2026-12-30T22:45:50.4709609Z if (!out) throw new Error('script failed the format gate');\nmake\tUNKNOWN STEP\t2026-12-30T22:45:50.4710713Z Error: script failed the format gate\nmake\tUNKNOWN STEP\t2026-12-30T22:45:50.4811031Z ##[error]Process completed with exit code 1.\nmake\tUNKNOWN STEP\t2026-12-30T22:45:51.2165690Z ^[[36;1mgit commit -qm \"story: $(cat .last-story 2>/dev/null || echo failed run)\"^[[0m\nmake\tUNKNOWN STEP\t2026-12-30T22:45:51.2166205Z ^[[36;1m# several runs can finish together: retry, and on a clash keep this run's records (never fails the run)^[[0m"
+    }
+   ],
+   "actions": []
   }
  ],
- "status": "4-hourly long-form is late; Run 52842562408 failed"
+ "status": "4-hourly long-form is late; Run 52855213533 failed; Run 52842562408 failed"
 }
