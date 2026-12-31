@@ -1,0 +1,166 @@
+{
+ "id": "1139-short",
+ "flavor": "care",
+ "format": "short",
+ "style": "journalism",
+ "tone": "conflict",
+ "comp": "studio",
+ "voice": "ms:en-US-SerenaMultilingualNeural",
+ "date": "Dec 31, 2026",
+ "region": "Cuba",
+ "title": "US Airstrikes Ground Flights Leaving 12,000 Americans Feared Trapped #shorts",
+ "story": "Up to 12,000 Americans feared trapped in Cuba after US airstrikes ground flights",
+ "sources": [
+  "The Hill: https://thehill.com/policy/transportation/6308355-cuba-commercial-flights-faa/",
+  "Euronews: https://www.euronews.com/2026/12/30/air-europa-halts-madridhavana-flights-until-4-january-after-us-airstrikes-on-cuba",
+  "CBS News: https://www.cbsnews.com/live-updates/cuba-trump-us-military-strikes-havana/"
+ ],
+ "image_queries": [
+  "Havana harbor",
+  "Jose Marti International Airport"
+ ],
+ "footage_queries": [
+  "Havana skyline",
+  "Havana harbor",
+  "Jose Marti International Airport",
+  "US Capitol building",
+  "Federal Aviation Administration building",
+  "Havana naval facility",
+  "Havana streets",
+  "Miami International Airport",
+  "Havana waterfront",
+  "Guantanamo Bay naval base"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "U.S. airstrikes grounded flights, following Monday's strikes ordered by President Trump that destroyed a military facility and naval shipyard in Havana.",
+   "src": "The Hill, CBS News",
+   "vis": {
+    "type": "headline",
+    "kicker": "CUBA TRAVEL",
+    "big": "12,000 Americans | Feared Trapped",
+    "sub": "Airstrikes halt flights",
+    "subAt": "trapped",
+    "photo": "img-0.jpg",
+    "see": "Havana skyline",
+    "credit": "File photo: Flickr User: Kuhnmi, CC BY 2.0"
+   }
+  },
+  {
+   "id": "01-photo",
+   "text": "President Trump ordered Monday's strikes on a Havana naval shipyard where officials say attack drones were built.",
+   "src": "The Hill",
+   "vis": {
+    "type": "photo",
+    "photo": "img-1.jpg",
+    "caption": "Naval shipyard targeted",
+    "see": "Havana harbor",
+    "at": "naval",
+    "credit": "File photo: Truman Ward Ingersoll, Public domain"
+   }
+  },
+  {
+   "id": "02-headline",
+   "text": "The FAA closed Cuban airspace on Monday, but eased restrictions on Tuesday and lifted them on Wednesday.",
+   "src": "Euronews",
+   "vis": {
+    "type": "headline",
+    "kicker": "AIRSPACE",
+    "big": "FAA Reopens | Cuban Airspace",
+    "sub": "Commercial flights resume",
+    "subAt": "Reopens",
+    "photo": "img-3.jpg",
+    "see": "Jose Marti International Airport",
+    "credit": "File photo: Unknown author, Public domain"
+   }
+  },
+  {
+   "id": "03-headline",
+   "text": "House Democrats planned war powers resolutions to restrict further military actions.",
+   "src": "CBS News",
+   "vis": {
+    "type": "headline",
+    "kicker": "CONGRESS",
+    "big": "War Powers | Resolution Planned",
+    "sub": "Lawmakers push to restrict",
+    "subAt": "Resolutions",
+    "photo": "img-2.jpg",
+    "see": "US Capitol building",
+    "credit": "File photo: Mathieu Landretti, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "04-photo",
+   "text": "President Trump has not ruled out further attacks if Cuba retaliates.",
+   "src": "The Hill",
+   "vis": {
+    "type": "photo",
+    "photo": "img-0.jpg",
+    "caption": "Further strikes possible",
+    "see": "Donald Trump",
+    "at": "out",
+    "credit": "File photo: Flickr User: Kuhnmi, CC BY 2.0"
+   }
+  },
+  {
+   "text": "Euronews reported that Air Europa cancelled its flights between Madrid and Havana from 30 December 2026 until 4 January 2027.",
+   "src": "Euronews",
+   "vis": {
+    "type": "photo",
+    "photo": "img-1.jpg",
+    "caption": "Air Europa Flight Cancellations",
+    "see": "Air Europa plane",
+    "credit": "File photo: Truman Ward Ingersoll, Public domain"
+   },
+   "id": "05-photo"
+  },
+  {
+   "id": "06-outro",
+   "text": "How can stranded travelers get home safely? Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How can stranded travelers get home safely?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Flickr User: Kuhnmi, CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Skyline_of_Vedado_Neighborhood_in_Havana,_Cuba.jpg",
+   "title": "Skyline of Vedado Neighborhood in Havana, Cuba.jpg",
+   "q": "Havana skyline"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: Truman Ward Ingersoll, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Havana-Harbor.jpg",
+   "title": "Havana-Harbor.jpg",
+   "q": "Havana harbor"
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: Mathieu Landretti, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Inside_the_US_Capitol_Building_Dome.jpg",
+   "title": "Inside the US Capitol Building Dome.jpg",
+   "q": "US Capitol building"
+  },
+  {
+   "file": "img-3.jpg",
+   "credit": "File photo: Unknown author, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Havana_-_USS_Maine_entering_Havana_harbor.jpg",
+   "title": "Havana - USS Maine entering Havana harbor.jpg",
+   "q": "Havana harbor"
+  }
+ ],
+ "clips": [],
+ "ms_voice": "en-US-Serena:DragonHDLatestNeural",
+ "ms_fallback": "en-US-SerenaMultilingualNeural",
+ "ms_rate": "+0%",
+ "ms_pitch": "+0Hz",
+ "ms_volume": "+0%",
+ "ms_punch": "soft"
+}
