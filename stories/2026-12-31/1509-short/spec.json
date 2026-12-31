@@ -1,0 +1,143 @@
+{
+ "id": "1509-short",
+ "flavor": "news",
+ "format": "short",
+ "style": "editorial",
+ "tone": "tragedy",
+ "comp": "studio",
+ "voice": "ms:en-US-BrianNeural",
+ "date": "Dec 31, 2026",
+ "region": "Kashmir",
+ "title": "Massive Avalanche Buries Remote Kashmir Village #shorts",
+ "story": "Deadly Avalanche Smothers Village in Kashmir, With Scores Feared Dead",
+ "sources": [
+  "DW: https://www.dw.com/en/india-news-scores-feared-dead-after-avalanche-buries-kashmir-village/live-80323748?maca=en-rss-en-all-1573-rdf",
+  "The Guardian: https://www.theguardian.com/world/2026/dec/31/people-dead-in-kashmir-avalanche-gg-sheikh-heaviest-snowfall-in-decades",
+  "BBC: https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
+  "ABC News: https://abcnews.com/International/wireStory/60-trapped-after-avalanche-sweeps-himalayan-village-kashmir-139277140"
+ ],
+ "image_queries": [
+  "Gurez Valley Kashmir",
+  "Kashmir snowstorm"
+ ],
+ "footage_queries": [
+  "Kashmir snow",
+  "Gurez Valley",
+  "Kashmir avalanche",
+  "Himalayas snow",
+  "Kashmir mountains",
+  "Jammu and Kashmir winter",
+  "Kashmir snowstorm",
+  "Line of Control Kashmir",
+  "Kashmir rescue",
+  "Bandipora Kashmir"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "A massive avalanche struck and buried a remote village in Kashmir.",
+   "src": "DW, The Guardian, BBC, ABC News",
+   "vis": {
+    "type": "headline",
+    "kicker": "KASHMIR TRAGEDY",
+    "big": "AVALANCHE BURIES | REMOTE VILLAGE",
+    "sub": "Residents trapped after heavy snow",
+    "subAt": "buried",
+    "photo": "img-0.jpg",
+    "see": "Gurez Valley Kashmir",
+    "credit": "File photo: Kausar Akhoon, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "01-photo",
+   "text": "The disaster hit GG Sheikh village in the mountainous Gurez Valley close to the Line of Control.",
+   "src": "DW, The Guardian, BBC, ABC News",
+   "vis": {
+    "type": "photo",
+    "photo": "img-0.jpg",
+    "caption": "Gurez Valley, Kashmir",
+    "see": "Gurez Valley Kashmir",
+    "at": "Gurez",
+    "credit": "File photo: Kausar Akhoon, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "02-quote",
+   "text": "Officials say over 65 people are feared killed, while rescue teams struggle to reach the area.",
+   "src": "DW, The Guardian, ABC News",
+   "vis": {
+    "type": "quote",
+    "quote": "More than 65 lives have been lost, and the recovery of the bodies is proving difficult.",
+    "who": "Jitendra Singh, Indian federal minister",
+    "at": "65"
+   }
+  },
+  {
+   "id": "03-headline",
+   "text": "Lawmaker Nazir Ahmad Khan says heavy snowfall and adverse weather are hampering rescue operations.",
+   "src": "DW, The Guardian",
+   "vis": {
+    "type": "headline",
+    "kicker": "RESCUE DELAYED",
+    "big": "HEAVY SNOW | BLOCKS TEAMS",
+    "sub": "Weather hampers response",
+    "subAt": "heavy",
+    "photo": "img-0.jpg",
+    "see": "Kashmir snowstorm",
+    "credit": "File photo: Kausar Akhoon, CC BY-SA 4.0"
+   },
+   "say": "Lawmaker nuh-ZEER ah-MAHD Khan says heavy snowfall and adverse weather are hampering rescue operations."
+  },
+  {
+   "id": "04-photo",
+   "text": "Teams from the army and police are working to reach the affected areas and move the injured.",
+   "src": "DW, The Guardian, BBC, ABC News",
+   "vis": {
+    "type": "photo",
+    "photo": "img-1.jpg",
+    "caption": "Rescue operations in Kashmir",
+    "see": "Kashmir mountains",
+    "at": "police",
+    "credit": "File photo: Maheshkumarrathi, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "05-outro",
+   "text": "How can emergency response be improved for remote mountain villages cut off by winter storms? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How can emergency response be improved for remote mountain villages?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Kausar Akhoon, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Markoot_Village,_Gurez_Valley,_Kashmir.jpg",
+   "title": "Markoot Village, Gurez Valley, Kashmir.jpg",
+   "q": "Gurez Valley Kashmir"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: Maheshkumarrathi, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Jammu_and_Kashmir_mountains_Seen185.jpg",
+   "title": "Jammu and Kashmir mountains Seen185.jpg",
+   "q": "Kashmir mountains"
+  }
+ ],
+ "clips": [],
+ "ipa": {
+  "Gurez": "ɡʊˈɹɛz",
+  "nuh-ZEER": "nəˈzɪɹ",
+  "ah-MAHD": "ɑːˈmɑːd"
+ },
+ "ms_voice": "en-US-Brian:DragonHDLatestNeural",
+ "ms_fallback": "en-US-BrianNeural",
+ "ms_rate": "+0%",
+ "ms_pitch": "+0Hz",
+ "ms_volume": "+0%",
+ "ms_punch": "soft"
+}
