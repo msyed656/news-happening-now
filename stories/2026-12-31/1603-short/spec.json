@@ -1,0 +1,240 @@
+{
+ "id": "1603-short",
+ "flavor": "care",
+ "format": "short",
+ "style": "journalism",
+ "tone": "conflict",
+ "comp": "studio",
+ "voice": "ms:en-US-SerenaMultilingualNeural",
+ "date": "Dec 31, 2026",
+ "region": "Mar-a-Lago",
+ "title": "Iran Says Ready For War As Trump Considers New U.S. Strikes #shorts",
+ "story": "Iran ‘Ready for War,’ Foreign Minister Says, as U.S. Considers Strikes",
+ "sources": [
+  "DW: https://www.dw.com/en/iran-loaded-locked-against-any-renewed-us-strikes-foreign-minister/a-80324554?maca=en-rss-en-all-1573-rdf",
+  "The Independent: https://www.independent.co.uk/news/world/americas/iran-united-states-donald-trump-tehran-israel-b3110587.html",
+  "Honolulu Star-Advertiser: https://www.staradvertiser.com/2026/12/31/breaking-news/iran-warns-it-is-ready-for-return-to-war-as-trump-considers-resuming-strikes/",
+  "Fakti.bg: https://fakti.bg/en/world/1116341-trump-considers-new-wave-of-strikes-against-iran",
+  "Yahoo: https://www.yahoo.com/news/politics/articles/trump-considers-strikes-against-iran-030652393.html"
+ ],
+ "image_queries": [
+  "Donald Trump Mar-a-Lago",
+  "Abbas Araghchi"
+ ],
+ "footage_queries": [
+  "Mar-a-Lago estate Florida",
+  "Strait of Hormuz tankers",
+  "Tehran street view",
+  "US Capitol building",
+  "White House exterior",
+  "Iranian flag Tehran",
+  "oil refinery tanks",
+  "Red Sea shipping",
+  "Persian Gulf waters",
+  "US Navy warship"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "Trump considered new military strikes on Iran during a meeting with his security team at Mar-a-Lago.",
+   "src": "DW",
+   "vis": {
+    "type": "headline",
+    "kicker": "IRAN STRIKES",
+    "big": "Trump Weighs | New Strikes",
+    "sub": "Meeting held at Mar-a-Lago",
+    "subAt": "Mar-a-Lago",
+    "photo": "img-2.jpg",
+    "see": "Mar-a-Lago estate Florida",
+    "credit": "File photo: The White House, Public domain"
+   },
+   "say": "Trump considered new military strikes on Iran during a meeting with his security team at Mahr-uh-lah-go."
+  },
+  {
+   "id": "01-quote",
+   "text": "Iranian Foreign Minister Abbas Araghchi stated, \"Do not threaten us. We are ready for war, more ready than at any other time.\"",
+   "src": "The Independent",
+   "vis": {
+    "type": "quote",
+    "quote": "Do not threaten us. We are ready for war, more ready than at any other time",
+    "who": "Abbas Araghchi, Foreign Minister",
+    "at": "war"
+   },
+   "say": "Iranian Foreign Minister Abbas Ah-rahg-chee stated, \"Do not threaten us. We are ready for war, more ready than at any other time.\""
+  },
+  {
+   "id": "02-number",
+   "text": "Honolulu Star-Advertiser and Fakti.bg report that seven to thirteen vessels hit sea mines and caught fire in the Strait of Hormuz.",
+   "src": "Honolulu Star-Advertiser, Fakti.bg",
+   "vis": {
+    "type": "number",
+    "title": "Strait Incidents",
+    "items": [
+     {
+      "value": "13",
+      "label": "vessels reported",
+      "at": "thirteen"
+     }
+    ]
+   },
+   "say": "Honolulu Star-Advertiser and Fakti.bg report that seven to thirteen vessels hit sea mines and caught fire in the Strait of hor-MOOZ."
+  },
+  {
+   "id": "03-number",
+   "text": "Oil prices jumped between five and six percent following the reports from the region.",
+   "src": "Fakti.bg",
+   "vis": {
+    "type": "number",
+    "title": "Market Impact",
+    "items": [
+     {
+      "value": "6%",
+      "label": "oil price rise",
+      "at": "six"
+     }
+    ]
+   }
+  },
+  {
+   "id": "04-headline",
+   "text": "U.S. House Democratic leader Hakeem Jeffries stated, \"The House can and will take action to stop the reckless and costly military adventurism,\"",
+   "src": "DW",
+   "vis": {
+    "type": "headline",
+    "kicker": "HOUSE ACTION",
+    "big": "Democrats Plan | Vote Next Week",
+    "sub": "Pledge to stop military action",
+    "subAt": "action",
+    "photo": "img-0.jpg",
+    "see": "US Capitol building",
+    "credit": "File photo: Noclip, Public domain"
+   }
+  },
+  {
+   "id": "05-photo",
+   "text": "Officials say no final decision has been made yet on whether to launch the strikes.",
+   "src": "DW",
+   "vis": {
+    "type": "photo",
+    "photo": "img-1.jpg",
+    "caption": "No final decision made yet",
+    "at": "decision",
+    "see": "Donald Trump Mar-a-Lago",
+    "credit": "File photo: The White House from Washington, DC, Public domain"
+   }
+  },
+  {
+   "id": "06-outro",
+   "text": "How can diplomacy prevent a wider war in the region? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How can diplomacy prevent a wider war?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Noclip, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Capitol_Building_Full_View.jpg",
+   "title": "Capitol Building Full View.jpg",
+   "q": "US Capitol building"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: The White House from Washington, DC, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Peng_Liyuan,_Xi_Jingping,_Donald_Trump_and_Melania_Trump_at_the_entrance_of_Mar-a-Lago,_April_2017.jpg",
+   "title": "Peng Liyuan, Xi Jingping, Donald Trump and Melania Trump at the entrance of Mar-a-Lago, April 2017.jpg",
+   "q": "Donald Trump Mar-a-Lago"
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: The White House, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:President_Donald_J._Trump_oversees_Operation_Epic_Fury_at_Mar-a-Lago_(55124355922)_(3x4_cropped).jpg",
+   "title": "President Donald J. Trump oversees Operation Epic Fury at Mar-a-Lago (55124355922) (3x4 cropped).jpg",
+   "q": "Donald Trump Mar-a-Lago"
+  },
+  {
+   "file": "img-3.jpg",
+   "credit": "File photo: IAEA Imagebank, CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Meeting_Dr._Seyed_Abbas_Araghchi_(01911596)_(51161561001).jpg",
+   "title": "Meeting Dr. Seyed Abbas Araghchi (01911596) (51161561001).jpg",
+   "q": "Abbas Araghchi"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: 火車柏, 2021, CC BY 3.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:2021-7-09%E9%87%8D%E8%BC%89%E9%81%8B%E8%BC%B8%E8%88%B9_BigLift_Shipping_HAPPY_BUCCANEER_(%E5%8F%B0%E8%88%B9%E7%A2%BC%E9%A0%AD1087%E2%86%92S2%E5%87%BA%E6%B8%AF)_%E8%88%B9%E7%B1%8D%E8%8D%B7%E8%98%AD_NLD_%E5%85%A9%E6%94%AF%E5%90%8A%E6%A1%BF%E8%8D%B7%E9%87%8D700%E5%99%B8%E5%96%AE%E7%8D%A8%E6%94%AF%E8%8D%B7%E9%87%8DSWL350%E5%99%B8.webm",
+   "title": "2021-7-09重載運輸船 BigLift Shipping HAPPY BUCCANEER (台船碼頭1087→S2出港) 船籍荷蘭 NLD 兩支吊桿荷重700噸單獨支荷重SWL350噸.webm",
+   "q": "Red Sea shipping",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: 火車柏, 2021, CC BY 3.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:2021-7-09%E9%87%8D%E8%BC%89%E9%81%8B%E8%BC%B8%E8%88%B9_BigLift_Shipping_HAPPY_BUCCANEER_(%E5%8F%B0%E8%88%B9%E7%A2%BC%E9%A0%AD1087%E2%86%92S2%E5%87%BA%E6%B8%AF)_%E8%88%B9%E7%B1%8D%E8%8D%B7%E8%98%AD_NLD_%E5%85%A9%E6%94%AF%E5%90%8A%E6%A1%BF%E8%8D%B7%E9%87%8D700%E5%99%B8%E5%96%AE%E7%8D%A8%E6%94%AF%E8%8D%B7%E9%87%8DSWL350%E5%99%B8.webm",
+   "title": "2021-7-09重載運輸船 BigLift Shipping HAPPY BUCCANEER (台船碼頭1087→S2出港) 船籍荷蘭 NLD 兩支吊桿荷重700噸單獨支荷重SWL350噸.webm",
+   "q": "Red Sea shipping",
+   "seg": 1
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "FILE FOOTAGE: 火車柏, 2021, CC BY 3.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:2021-7-09%E9%87%8D%E8%BC%89%E9%81%8B%E8%BC%B8%E8%88%B9_BigLift_Shipping_HAPPY_BUCCANEER_(%E5%8F%B0%E8%88%B9%E7%A2%BC%E9%A0%AD1087%E2%86%92S2%E5%87%BA%E6%B8%AF)_%E8%88%B9%E7%B1%8D%E8%8D%B7%E8%98%AD_NLD_%E5%85%A9%E6%94%AF%E5%90%8A%E6%A1%BF%E8%8D%B7%E9%87%8D700%E5%99%B8%E5%96%AE%E7%8D%A8%E6%94%AF%E8%8D%B7%E9%87%8DSWL350%E5%99%B8.webm",
+   "title": "2021-7-09重載運輸船 BigLift Shipping HAPPY BUCCANEER (台船碼頭1087→S2出港) 船籍荷蘭 NLD 兩支吊桿荷重700噸單獨支荷重SWL350噸.webm",
+   "q": "Red Sea shipping",
+   "seg": 2
+  },
+  {
+   "file": "clip-3.mp4",
+   "credit": "FILE FOOTAGE: [null Courtesy], Take, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:CENTCOM_Destroys_3_IRGC_Oil_Tankers_After_Iran_Targets_2_U_S_Navy_Warships_(1021952).webm",
+   "title": "CENTCOM Destroys 3 IRGC Oil Tankers After Iran Targets 2 U S Navy Warships (1021952).webm",
+   "q": "US Navy warship",
+   "seg": 0
+  },
+  {
+   "file": "clip-4.mp4",
+   "credit": "FILE FOOTAGE: [null Courtesy], Take, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:CENTCOM_Destroys_3_IRGC_Oil_Tankers_After_Iran_Targets_2_U_S_Navy_Warships_(1021952).webm",
+   "title": "CENTCOM Destroys 3 IRGC Oil Tankers After Iran Targets 2 U S Navy Warships (1021952).webm",
+   "q": "US Navy warship",
+   "seg": 1
+  },
+  {
+   "file": "clip-5.mp4",
+   "credit": "FILE FOOTAGE: [null Courtesy], Take, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:CENTCOM_Destroys_3_IRGC_Oil_Tankers_After_Iran_Targets_2_U_S_Navy_Warships_(1021952).webm",
+   "title": "CENTCOM Destroys 3 IRGC Oil Tankers After Iran Targets 2 U S Navy Warships (1021952).webm",
+   "q": "US Navy warship",
+   "seg": 2
+  }
+ ],
+ "ipa": {
+  "Mahr-uh-lah-go": "mɑːɹəˈlɑːɡoʊ",
+  "Ah-rahg-chee": "ˈɑːɹɑːɡtʃi",
+  "hor-MOOZ": "hɔːɹˈmuːz"
+ },
+ "ms_voice": "en-US-Serena:DragonHDLatestNeural",
+ "ms_fallback": "en-US-SerenaMultilingualNeural",
+ "ms_rate": "+0%",
+ "ms_pitch": "+0Hz",
+ "ms_volume": "+0%",
+ "ms_punch": "soft"
+}
