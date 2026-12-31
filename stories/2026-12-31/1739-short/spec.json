@@ -1,0 +1,333 @@
+{
+ "id": "1739-short",
+ "flavor": "care",
+ "format": "short",
+ "style": "editorial",
+ "tone": "conflict",
+ "comp": "studio",
+ "voice": "ms:en-US-BrianNeural",
+ "date": "Dec 31, 2026",
+ "region": "Washington",
+ "title": "Oil Prices Jump As U.S. Weighs Fresh Strikes On Iran #shorts",
+ "story": "Oil Prices Jump on Prospect of U.S. Strikes on Iran",
+ "sources": [
+  "CNBC: https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html",
+  "The Hill: https://thehill.com/policy/international/6309563-iran-warning-renewed-strikes-retaliation-oil-prices/",
+  "Yahoo Finance: https://finance.yahoo.com/energy/articles/brent-wti-set-biggest-annual-013449241.html",
+  "Daily Sabah: https://www.dailysabah.com/business/energy/oil-prices-jump-on-us-iran-worries-stocks-mixed-at-year-end",
+  "BBC: https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss"
+ ],
+ "image_queries": [
+  "Donald Trump",
+  "oil refinery"
+ ],
+ "footage_queries": [
+  "White House Washington",
+  "Tehran street",
+  "Strait of Hormuz tanker",
+  "oil pumpjack",
+  "US Capitol building",
+  "Mar a Lago club",
+  "oil rig ocean",
+  "commercial cargo ship",
+  "Saudi Arabia oil facility",
+  "Defense Department Washington"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "Oil prices jumped up to nearly ninety dollars a barrel after reports that President Trump is weighing new strikes on Iran.",
+   "src": "CNBC",
+   "vis": {
+    "type": "headline",
+    "kicker": "OIL PRICES JUMP",
+    "big": "Oil Jumps | On Iran Strike Reports",
+    "sub": "Crude prices rose sharply on Thursday",
+    "subAt": "jumped",
+    "photo": "img-0.jpg",
+    "see": "Donald Trump",
+    "credit": "File photo: Shealeah Craighead, Public domain"
+   }
+  },
+  {
+   "id": "01-photo",
+   "text": "The New York Times and Axios reported that President Trump met with top advisers at Mar-a-Lago to discuss potential new strikes against Iran.",
+   "src": "The New York Times, Axios",
+   "vis": {
+    "type": "photo",
+    "photo": "img-1.jpg",
+    "see": "Mar-a-Lago",
+    "caption": "Mar a Lago meetings",
+    "at": "President",
+    "credit": "File photo: J. Cook for US National Park Service, Public domain"
+   },
+   "say": "The New York Times and ak see ose reported that President Trump met with top advisers at Mar-a-Lago to discuss potential new strikes against Iran."
+  },
+  {
+   "id": "02-number",
+   "text": "Brent crude rose to over ninety dollars a barrel, while WTI crude climbed past eighty dollars.",
+   "src": "CNBC",
+   "vis": {
+    "type": "number",
+    "title": "Crude Prices",
+    "items": [
+     {
+      "value": "$90.05",
+      "label": "Brent crude per barrel",
+      "at": "barrel"
+     },
+     {
+      "value": "$81.53",
+      "label": "WTI crude per barrel",
+      "at": "past"
+     }
+    ]
+   }
+  },
+  {
+   "id": "03-quote",
+   "text": "Iranian Foreign Minister Abbas Araghchi warned that Iran is ready for war and loaded to confront any new aggression.",
+   "src": "CNBC",
+   "vis": {
+    "type": "quote",
+    "quote": "Our powerful armed forces are loaded and locked to confront any new aggression.",
+    "who": "Abbas Araghchi, Foreign Minister",
+    "at": "ready"
+   },
+   "say": "Iranian Foreign Minister Abbas Ah-rahtchee warned that Iran is ready for war and loaded to confront any new aggression."
+  },
+  {
+   "id": "04-photo",
+   "text": "House Minority Leader Hakeem Jeffries called the campaign a reckless war of choice and a complete disaster.",
+   "src": "The Hill",
+   "vis": {
+    "type": "photo",
+    "photo": "img-2.jpg",
+    "see": "Hakeem Jeffries",
+    "caption": "House Democrat response",
+    "at": "campaign",
+    "credit": "File photo: G. Edward Johnson, CC BY 4.0"
+   }
+  },
+  {
+   "id": "05-headline",
+   "text": "The BBC noted that President Trump has not yet made a final decision on whether to launch the strikes.",
+   "src": "BBC",
+   "vis": {
+    "type": "headline",
+    "kicker": "FINAL DECISION",
+    "big": "No Final Decision | On Strikes Yet",
+    "sub": "Exact timing remains unclear",
+    "subAt": "decision",
+    "photo": "img-3.jpg",
+    "see": "White House",
+    "credit": "File photo: White House, Public domain"
+   }
+  },
+  {
+   "id": "06-outro",
+   "text": "How will these potential strikes shape global energy markets? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How will potential strikes shape global energy markets?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Shealeah Craighead, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Donald_Trump_official_portrait.jpg",
+   "title": "Donald Trump official portrait.jpg",
+   "q": "Donald Trump"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: J. Cook for US National Park Service, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Mar-A-Lago,_Palm_Beach,_Florida,_United_States_-_Exterior,_March_1999.jpg",
+   "title": "Mar-A-Lago, Palm Beach, Florida, United States - Exterior, March 1999.jpg",
+   "q": "Mar-a-Lago"
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: G. Edward Johnson, CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:2025-03-26_Hakeem_Jeffries_Washington_DC_10-29-35_1.jpg",
+   "title": "2025-03-26 Hakeem Jeffries Washington DC 10-29-35 1.jpg",
+   "q": "Hakeem Jeffries"
+  },
+  {
+   "file": "img-3.jpg",
+   "credit": "File photo: White House, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:White_House_rainbow_for_SCOTUS_ruling_on_same-sex_marriage.jpg",
+   "title": "White House rainbow for SCOTUS ruling on same-sex marriage.jpg",
+   "q": "White House"
+  },
+  {
+   "file": "img-4.jpg",
+   "credit": "File photo: Basile Morin, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Kim_Jong-un_and_Donald_Trump_impersonators.jpg",
+   "title": "Kim Jong-un and Donald Trump impersonators.jpg",
+   "q": "Donald Trump"
+  },
+  {
+   "file": "img-5.jpg",
+   "credit": "File photo: W.carter, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Blue_hour_fog_over_Preemraff_oil_refinery_by_Brofjorden.jpg",
+   "title": "Blue hour fog over Preemraff oil refinery by Brofjorden.jpg",
+   "q": "oil refinery"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: The White House, Take, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Inside_the_White_House-_Solar_Panels.webm",
+   "title": "Inside the White House- Solar Panels.webm",
+   "q": "White House Washington",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: The White House, Take, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Inside_the_White_House-_Solar_Panels.webm",
+   "title": "Inside the White House- Solar Panels.webm",
+   "q": "White House Washington",
+   "seg": 1
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "FILE FOOTAGE: The White House, Take, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Inside_the_White_House-_Solar_Panels.webm",
+   "title": "Inside the White House- Solar Panels.webm",
+   "q": "White House Washington",
+   "seg": 2
+  },
+  {
+   "file": "clip-3.mp4",
+   "credit": "FILE FOOTAGE: Glimpse of Tehran, 2023, CC BY 3.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Tehran_Morning_Drive_in_Nowrooz,_Seoul_Street,_Chamran_%26_Sadr_Highway.webm",
+   "title": "Tehran Morning Drive in Nowrooz, Seoul Street, Chamran & Sadr Highway.webm",
+   "q": "Tehran street",
+   "seg": 0
+  },
+  {
+   "file": "clip-4.mp4",
+   "credit": "FILE FOOTAGE: Glimpse of Tehran, 2023, CC BY 3.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Tehran_Morning_Drive_in_Nowrooz,_Seoul_Street,_Chamran_%26_Sadr_Highway.webm",
+   "title": "Tehran Morning Drive in Nowrooz, Seoul Street, Chamran & Sadr Highway.webm",
+   "q": "Tehran street",
+   "seg": 1
+  },
+  {
+   "file": "clip-5.mp4",
+   "credit": "FILE FOOTAGE: Glimpse of Tehran, 2023, CC BY 3.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Tehran_Morning_Drive_in_Nowrooz,_Seoul_Street,_Chamran_%26_Sadr_Highway.webm",
+   "title": "Tehran Morning Drive in Nowrooz, Seoul Street, Chamran & Sadr Highway.webm",
+   "q": "Tehran street",
+   "seg": 2
+  },
+  {
+   "file": "clip-6.mp4",
+   "credit": "FILE FOOTAGE: ISS Expedition 29 crew, 2011, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Middle_East_to_the_South_Pacific_Ocean.ogv",
+   "title": "Middle East to the South Pacific Ocean.ogv",
+   "q": "oil rig ocean",
+   "seg": 0
+  },
+  {
+   "file": "clip-7.mp4",
+   "credit": "FILE FOOTAGE: ISS Expedition 29 crew, 2011, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Middle_East_to_the_South_Pacific_Ocean.ogv",
+   "title": "Middle East to the South Pacific Ocean.ogv",
+   "q": "oil rig ocean",
+   "seg": 1
+  },
+  {
+   "file": "clip-8.mp4",
+   "credit": "FILE FOOTAGE: ISS Expedition 29 crew, 2011, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Middle_East_to_the_South_Pacific_Ocean.ogv",
+   "title": "Middle East to the South Pacific Ocean.ogv",
+   "q": "oil rig ocean",
+   "seg": 2
+  },
+  {
+   "file": "clip-9.mp4",
+   "credit": "FILE FOOTAGE: NASA, 2017, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:U.S._Commercial_Cargo_Ship_Departs_Space_Station.webm",
+   "title": "U.S. Commercial Cargo Ship Departs Space Station.webm",
+   "q": "commercial cargo ship",
+   "seg": 0
+  },
+  {
+   "file": "clip-10.mp4",
+   "credit": "FILE FOOTAGE: NASA, 2017, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:U.S._Commercial_Cargo_Ship_Departs_Space_Station.webm",
+   "title": "U.S. Commercial Cargo Ship Departs Space Station.webm",
+   "q": "commercial cargo ship",
+   "seg": 1
+  },
+  {
+   "file": "clip-11.mp4",
+   "credit": "FILE FOOTAGE: NASA, 2017, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:U.S._Commercial_Cargo_Ship_Departs_Space_Station.webm",
+   "title": "U.S. Commercial Cargo Ship Departs Space Station.webm",
+   "q": "commercial cargo ship",
+   "seg": 2
+  },
+  {
+   "file": "clip-12.mp4",
+   "credit": "FILE FOOTAGE: Mehr News Agency, 2022, CC BY 4.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Ali-Akbar_Zamani_speaking_about_Kirkuk_Refinery_operation.webm",
+   "title": "Ali-Akbar Zamani speaking about Kirkuk Refinery operation.webm",
+   "q": "oil refinery",
+   "seg": 0
+  },
+  {
+   "file": "clip-13.mp4",
+   "credit": "FILE FOOTAGE: Mehr News Agency, 2022, CC BY 4.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Ali-Akbar_Zamani_speaking_about_Kirkuk_Refinery_operation.webm",
+   "title": "Ali-Akbar Zamani speaking about Kirkuk Refinery operation.webm",
+   "q": "oil refinery",
+   "seg": 1
+  }
+ ],
+ "ipa": {
+  "Ah-rahtchee": "ˈɑːɹɑːktʃi"
+ },
+ "ms_voice": "en-US-Brian:DragonHDLatestNeural",
+ "ms_fallback": "en-US-BrianNeural",
+ "ms_rate": "+0%",
+ "ms_pitch": "+0Hz",
+ "ms_volume": "+0%",
+ "ms_punch": "soft"
+}
