@@ -1,0 +1,224 @@
+{
+ "id": "1108-short",
+ "flavor": "mystery",
+ "format": "short",
+ "style": "poster",
+ "tone": "serious",
+ "comp": "studio",
+ "voice": "ms:en-US-SerenaMultilingualNeural",
+ "date": "Dec 31, 2026",
+ "region": "California",
+ "title": "California Storm Forces Historic Rose Parade Postponement #shorts",
+ "story": "Rains hit California as a major atmospheric river storm is set to soak New Year’s Eve",
+ "sources": [
+  "CBS News: https://www.cbsnews.com/losangeles/news/significant-southern-california-atmospheric-river-storm-new-years-iconic-events-limbo/",
+  "AS USA: https://en.as.com/latest_news/what-is-an-atmospheric-river-major-storm-threatens-california-where-heavy-rain-snow-and-flash-flooding-could-hit-this-week-f202612-n/",
+  "Gizmodo: https://gizmodo.com/san-francisco-records-1-in-500-year-downpour-as-atmospheric-river-slams-california-2000858765",
+  "PBS News: https://www.pbs.org/newshour/nation/powerful-california-storm-forces-unprecedented-delay-of-new-years-day-rose-parade"
+ ],
+ "image_queries": [
+  "Los Angeles skyline rain",
+  "California atmospheric river storm"
+ ],
+ "footage_queries": [
+  "California flooding rain",
+  "Los Angeles rain storm",
+  "San Francisco International Airport",
+  "Sierra Nevada snowstorm",
+  "Pasadena California street",
+  "Ventura County burn scar",
+  "Los Angeles rain puddle",
+  "California highway rain",
+  "Central Coast California power lines",
+  "Rose Parade Pasadena"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "The historic Rose Parade was postponed due to severe weather for the first time ever.",
+   "src": "CBS News",
+   "vis": {
+    "type": "headline",
+    "kicker": "HISTORIC DELAY",
+    "big": "Rose Parade | Postponed",
+    "sub": "First time due to weather",
+    "subAt": "weather",
+    "photo": "img-0.jpg",
+    "see": "Tournament of Roses",
+    "credit": "File photo: T.Kiya from Japan, CC BY-SA 2.0"
+   }
+  },
+  {
+   "id": "01-photo",
+   "text": "An atmospheric river storm hammered California with heavy rain and mountain snow.",
+   "src": "Gizmodo",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-0.mp4",
+    "see": "Sierra Nevada mountains snow",
+    "caption": "Atmospheric river hits state",
+    "at": "California",
+    "credit": "FILE FOOTAGE: 1st Cavalry Division, 2026, Public domain (US government, DVIDS)"
+   }
+  },
+  {
+   "id": "02-number",
+   "text": "San Francisco International Airport recorded 1.48 inches of rain in just one hour.",
+   "src": "Gizmodo",
+   "vis": {
+    "type": "number",
+    "title": "Hourly rainfall",
+    "items": [
+     {
+      "value": "1.48",
+      "label": "inches of rain",
+      "at": "1.48"
+     }
+    ],
+    "bg": "clip-3.mp4",
+    "credit": "FILE FOOTAGE: U.S. Army Central California Recruiting Battalion, 2025, Public domain (US government, DVIDS)"
+   }
+  },
+  {
+   "id": "03-number",
+   "text": "Officials say more than 89000 customers lost power along the Central Coast.",
+   "src": "Gizmodo",
+   "vis": {
+    "type": "number",
+    "title": "Power outages",
+    "items": [
+     {
+      "value": "89,000",
+      "label": "customers without power",
+      "at": "89000"
+     }
+    ],
+    "bg": "clip-0.mp4",
+    "credit": "FILE FOOTAGE: 1st Cavalry Division, 2026, Public domain (US government, DVIDS)"
+   }
+  },
+  {
+   "id": "04-quote",
+   "text": "Robert Gonzalez said they canceled the Grand Park celebration so everyone stays safe.",
+   "src": "CBS News",
+   "vis": {
+    "type": "headline",
+    "big": "Robert Gonzalez, director",
+    "sub": "",
+    "photo": "clip-1.mp4",
+    "see": "Robert Gonzalez",
+    "credit": "FILE FOOTAGE: Missvain, 2021, CC BY 4.0"
+   }
+  },
+  {
+   "id": "05-headline",
+   "text": "The National Weather Service warns that flash flooding and debris flows remain a threat.",
+   "src": "AS USA",
+   "vis": {
+    "type": "headline",
+    "kicker": "WEATHER WARNING",
+    "big": "Flash Flood | Threat Active",
+    "sub": "Level 3 risk in effect",
+    "subAt": "threat",
+    "photo": "clip-2.mp4",
+    "see": "National Weather Service building",
+    "credit": "FILE FOOTAGE: U.S. Army Central California Recruiting Battalion, 2025, Public domain (US government, DVIDS)"
+   }
+  },
+  {
+   "id": "06-outro",
+   "text": "How should cities better prepare for extreme storms? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How should cities prepare for extreme storms?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: T.Kiya from Japan, CC BY-SA 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Rose,_Tournament_of_Roses,_%E3%83%90%E3%83%A9,_%E3%83%88%E3%83%BC%E3%83%8A%E3%83%A1%E3%83%B3%E3%83%88_%E3%82%AA%E3%83%96_%E3%83%AD%E3%83%BC%E3%82%BC%E3%82%BA,_(9049316741).jpg",
+   "title": "Rose, Tournament of Roses, バラ, トーナメント オブ ローゼズ, (9049316741).jpg",
+   "q": "Tournament of Roses"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: MODIS Land Rapid Response Team, NASA GSFC, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Snow_and_Burn_Scars_in_the_Sierra_Nevada_Mountains_(MODIS_2022-09-26).jpg",
+   "title": "Snow and Burn Scars in the Sierra Nevada Mountains (MODIS 2022-09-26).jpg",
+   "q": "Sierra Nevada mountains snow"
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: 19h00s, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:%22Untitled%22_(Portrait_of_Robert_Vifian),_Felix_Gonzalez-Torres,_NPG.jpg",
+   "title": "\"Untitled\" (Portrait of Robert Vifian), Felix Gonzalez-Torres, NPG.jpg",
+   "q": "Robert Gonzalez"
+  },
+  {
+   "file": "img-3.jpg",
+   "credit": "File photo: Nsaum75, CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Galveston_County_Office_of_Emergency_Management_%26_Houston-Galveston_National_Weather_Service_Building.jpg",
+   "title": "Galveston County Office of Emergency Management & Houston-Galveston National Weather Service Building.jpg",
+   "q": "National Weather Service building"
+  },
+  {
+   "file": "img-4.jpg",
+   "credit": "File photo: NASA/JPL-Caltech, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:California_Atmospheric_River_Storms_Captured_by_NASA%27s_AIRS_(PIA25597).jpg",
+   "title": "California Atmospheric River Storms Captured by NASA's AIRS (PIA25597).jpg",
+   "q": "California atmospheric river storm"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: 1st Cavalry Division, 2026, Public domain (US government, DVIDS)",
+   "old": true,
+   "rel": true,
+   "page": "https://www.dvidshub.net/video/992105/1st-cavalry-division-horse-cavalry-detachment-tournament-roses-parade-2026-b-roll-package",
+   "title": "1st Cavalry Division Horse Cavalry Detachment Tournament of Roses Parade 2026 B-Roll Package",
+   "q": "Tournament of Roses",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: Missvain, 2021, CC BY 4.0",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:October_2021_California_rainstorm_-_Sonoma_-_2021-10-24_-_Sarah_Stierch_17.ogg",
+   "title": "October 2021 California rainstorm - Sonoma - 2021-10-24 - Sarah Stierch 17.ogg",
+   "q": "California flooding rain",
+   "seg": 0
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "FILE FOOTAGE: U.S. Army Central California Recruiting Battalion, 2025, Public domain (US government, DVIDS)",
+   "old": true,
+   "rel": true,
+   "page": "https://www.dvidshub.net/video/949564/us-army-tournament-roses-parade-float",
+   "title": "U.S. Army Tournament of Roses Parade Float",
+   "q": "Pasadena California street",
+   "seg": 0
+  },
+  {
+   "file": "clip-3.mp4",
+   "credit": "FILE FOOTAGE: U.S. Army Central California Recruiting Battalion, 2025, Public domain (US government, DVIDS)",
+   "old": true,
+   "rel": true,
+   "page": "https://www.dvidshub.net/video/949160/army-participates-2025-tournament-roses-parade",
+   "title": "Army Participates in 2025 tournament of Roses Parade",
+   "q": "Rose Parade Pasadena",
+   "seg": 0
+  }
+ ],
+ "ms_voice": "en-US-Serena:DragonHDLatestNeural",
+ "ms_fallback": "en-US-SerenaMultilingualNeural",
+ "ms_rate": "+0%",
+ "ms_pitch": "+0Hz",
+ "ms_volume": "+0%",
+ "ms_punch": "soft"
+}
