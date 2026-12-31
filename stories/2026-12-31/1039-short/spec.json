@@ -1,0 +1,199 @@
+{
+ "id": "1039-short",
+ "flavor": "news",
+ "format": "short",
+ "style": "journalism",
+ "tone": "serious",
+ "comp": "studio",
+ "voice": "ms:en-US-SerenaMultilingualNeural",
+ "date": "Dec 31, 2026",
+ "region": "California",
+ "title": "California Hit By Atmospheric River Storm For New Year #shorts",
+ "story": "Rains hit California as a major atmospheric river storm is set to soak New Year’s Eve",
+ "sources": [
+  "CBS News: https://www.cbsnews.com/losangeles/news/significant-southern-california-atmospheric-river-storm-new-years-iconic-events-limbo/",
+  "AS USA: https://en.as.com/latest_news/what-is-an-atmospheric-river-major-storm-threatens-california-where-heavy-rain-snow-and-flash-flooding-could-hit-this-week-f202612-n/",
+  "Gizmodo: https://gizmodo.com/san-francisco-records-1-in-500-year-downpour-as-atmospheric-river-slams-california-2000858765",
+  "PBS News: https://www.pbs.org/newshour/nation/powerful-california-storm-forces-unprecedented-delay-of-new-years-day-rose-parade"
+ ],
+ "image_queries": [
+  "San Francisco International Airport",
+  "Rose Parade Pasadena"
+ ],
+ "footage_queries": [
+  "California atmospheric river storm",
+  "San Francisco International Airport flooding",
+  "Los Angeles rain storm",
+  "Pasadena Rose Parade",
+  "Sierra Nevada snowstorm",
+  "California power outages",
+  "Ventura County burn scar",
+  "Gloria Molina Grand Park",
+  "Rose Bowl stadium",
+  "California flash flooding"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "San Francisco International Airport recorded 1.48 inches of rain in one hour, marking a record downpour.",
+   "src": "Gizmodo",
+   "vis": {
+    "type": "headline",
+    "kicker": "RECORD RAIN",
+    "big": "1.48 Inches In One Hour",
+    "sub": "San Francisco Airport",
+    "subAt": "Airport",
+    "photo": "img-0.jpg",
+    "see": "San Francisco International Airport",
+    "credit": "File photo: Gregory Varnum, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "01-photo",
+   "text": "An intense atmospheric river storm slammed California, bringing flash flooding and power outages.",
+   "src": "Gizmodo, CBS News",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-0.mp4",
+    "see": "California storm flooding",
+    "caption": "Storm slams California",
+    "at": "California",
+    "credit": "FILE FOOTAGE: 146 Airlift Wing, California Air National Guard, 2017, Public domain (US government, DVIDS)"
+   }
+  },
+  {
+   "id": "02-number",
+   "text": "More than 89,000 customers lost power as heavy winds and rain hit the region.",
+   "src": "Gizmodo",
+   "vis": {
+    "type": "number",
+    "title": "Power Outages",
+    "items": [
+     {
+      "value": "89,000",
+      "label": "Customers lost power",
+      "at": "89,000"
+     }
+    ],
+    "bg": "clip-0.mp4",
+    "credit": "FILE FOOTAGE: 146 Airlift Wing, California Air National Guard, 2017, Public domain (US government, DVIDS)"
+   }
+  },
+  {
+   "id": "03-headline",
+   "text": "Officials issued evacuation warnings for burn scar areas in Los Angeles County.",
+   "src": "CBS News, Gizmodo",
+   "vis": {
+    "type": "headline",
+    "kicker": "EVACUATIONS",
+    "big": "Burn Scar Warnings Issued",
+    "sub": "Los Angeles County",
+    "subAt": "County",
+    "photo": "clip-1.mp4",
+    "see": "Los Angeles County",
+    "credit": "FILE FOOTAGE: 60th Air Mobility Wing, 2020, Public domain (US government, DVIDS)"
+   }
+  },
+  {
+   "id": "04-quote",
+   "text": "The Tournament of Roses announced the weather postponement of the Rose Parade.",
+   "src": "CBS News, PBS News",
+   "vis": {
+    "type": "quote",
+    "quote": "The safety of our participants and guests remains our highest priority",
+    "who": "Tournament of Roses",
+    "at": "Postponement",
+    "bg": "clip-1.mp4",
+    "credit": "FILE FOOTAGE: 60th Air Mobility Wing, 2020, Public domain (US government, DVIDS)"
+   }
+  },
+  {
+   "id": "05-photo",
+   "text": "Organizers aim to hold the postponed parade on Saturday.",
+   "src": "PBS News",
+   "vis": {
+    "type": "photo",
+    "photo": "img-2.jpg",
+    "see": "Rose Parade Pasadena",
+    "caption": "Rose Parade postponed",
+    "at": "Saturday",
+    "credit": "File photo: Taylor Phifer, Public domain"
+   }
+  },
+  {
+   "id": "06-outro",
+   "vis": {
+    "type": "outro",
+    "q": "How should cities better prepare for extreme storms?",
+    "cta": "Follow for news every hour"
+   },
+   "text": "How should cities better prepare for extreme storms? Tell us in the comments. Follow for news every hour.",
+   "src": ""
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Gregory Varnum, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:San_Francisco_International_Airport_-_April_2018_(0465).jpg",
+   "title": "San Francisco International Airport - April 2018 (0465).jpg",
+   "q": "San Francisco International Airport"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: Unknown authorUnknown author, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Emperor_Akbar,_Los_Angeles_County_Museum_of_Art.jpg",
+   "title": "Emperor Akbar, Los Angeles County Museum of Art.jpg",
+   "q": "Los Angeles County"
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: Taylor Phifer, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Pasadena_City_College_Tournament_of_Roses_Honor_Band_marches_in_the_2018_Rose_Parade.jpg",
+   "title": "Pasadena City College Tournament of Roses Honor Band marches in the 2018 Rose Parade.jpg",
+   "q": "Rose Parade Pasadena"
+  },
+  {
+   "file": "img-3.jpg",
+   "credit": "File photo: Raimond Spekking, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:United_Airlines_-_N558UA_-_Boeing_757-222_-_San_Francisco_International_Airport-0713.jpg",
+   "title": "United Airlines - N558UA - Boeing 757-222 - San Francisco International Airport-0713.jpg",
+   "q": "San Francisco International Airport"
+  },
+  {
+   "file": "img-4.jpg",
+   "credit": "File photo: 3d U.S. Infantry Regiment (The Old Guard), Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Soldiers_from_the_Old_Guard%27s_Fife_and_Drum_Corps_take_part_in_several_136th_Rose_Bowl_Parade_events_in_Pasadena,_California_on_December_30,_2024_to_January_1,_2025_-_23.jpg",
+   "title": "Soldiers from the Old Guard's Fife and Drum Corps take part in several 136th Rose Bowl Parade events in Pasadena, California on December 30, 2024 to January 1, 2025 - 23.jpg",
+   "q": "Rose Parade Pasadena"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: 146 Airlift Wing, California Air National Guard, 2017, Public domain (US government, DVIDS)",
+   "old": true,
+   "rel": true,
+   "page": "https://www.dvidshub.net/video/510629/california-national-guard-3-140th-ss-battalion-mission-over-merced-county-assessing-flood-damage",
+   "title": "California National Guard 3-140th S&S Battalion Mission over Merced County Assessing Flood Damage",
+   "q": "California storm flooding",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: 60th Air Mobility Wing, 2020, Public domain (US government, DVIDS)",
+   "old": true,
+   "rel": true,
+   "page": "https://www.dvidshub.net/video/736821/atmospheric-river-mission",
+   "title": "Atmospheric River Mission",
+   "q": "California atmospheric river storm",
+   "seg": 0
+  }
+ ],
+ "ms_voice": "en-US-Serena:DragonHDLatestNeural",
+ "ms_fallback": "en-US-SerenaMultilingualNeural",
+ "ms_rate": "+0%",
+ "ms_pitch": "+0Hz",
+ "ms_volume": "+0%",
+ "ms_punch": "soft"
+}
