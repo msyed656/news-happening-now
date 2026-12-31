@@ -1,19 +1,6 @@
 {
  "checks": [
   {
-   "at": "2026-12-25T13:20:48.004Z",
-   "ok": false,
-   "problems": [
-    {
-     "what": "Run 51772217337 failed",
-     "detail": "No story passed the fact check this hour (fewer than 2 independent outlets). Nothing was published, on purpose.",
-     "fix": "retry",
-     "log": "02.3670096Z (node:4559) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.\nmake\tUNKNOWN STEP\t2026-12-25T12:04:29.1645489Z if (!story) throw new Error('no candidate had 2+ independent sources; nothing made');\nmake\tUNKNOWN STEP\t2026-12-25T12:04:29.1646225Z Error: no candidate had 2+ independent sources; nothing made\nmake\tUNKNOWN STEP\t2026-12-25T12:04:29.1745693Z ##[error]Process completed with exit code 1.\nmake\tUNKNOWN STEP\t2026-12-25T12:04:29.5870823Z ^[[36;1mgit commit -qm \"story: $(cat .last-story 2>/dev/null || echo failed run)\"^[[0m\nmake\tUNKNOWN STEP\t2026-12-25T12:04:29.5871165Z ^[[36;1m# several runs can finish together: retry, and on a clash keep this run's records (never fails the run)^[[0m"
-    }
-   ],
-   "actions": []
-  },
-  {
    "at": "2026-12-25T13:26:42.979Z",
    "ok": false,
    "problems": [
@@ -9922,7 +9909,24 @@
     }
    ],
    "actions": []
+  },
+  {
+   "at": "2026-12-31T04:49:36.618Z",
+   "ok": false,
+   "problems": [
+    {
+     "what": "4-hourly long-form is late",
+     "detail": "last one uploaded 18.0 h ago: https://youtube.com/shorts/SPS_QSMAJR4"
+    },
+    {
+     "what": "Run 52888251561 failed",
+     "detail": "No story passed the fact check this hour (fewer than 2 independent outlets). Nothing was published, on purpose.",
+     "fix": "retry",
+     "log": "make\tMake the video\t2026-12-31T04:04:35.5339374Z if (!story) throw new Error('no candidate had 2+ independent sources; nothing made');\nmake\tMake the video\t2026-12-31T04:04:35.5342021Z Error: no candidate had 2+ independent sources; nothing made\nmake\tMake the video\t2026-12-31T04:04:35.5420532Z ##[error]Process completed with exit code 1."
+    }
+   ],
+   "actions": []
   }
  ],
- "status": "4-hourly long-form is late; Run 52888251561 failed; Run 52879942817 failed; Run 52878003318 failed"
+ "status": "4-hourly long-form is late; Run 52888251561 failed"
 }
