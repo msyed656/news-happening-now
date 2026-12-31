@@ -1,0 +1,294 @@
+{
+ "id": "0439-short",
+ "flavor": "news",
+ "format": "short",
+ "style": "editorial",
+ "tone": "conflict",
+ "comp": "studio",
+ "voice": "ms:en-US-SerenaMultilingualNeural",
+ "date": "Dec 31, 2026",
+ "region": "Florida",
+ "title": "Trump Weighs Iran Strikes at Mar-a-Lago Meeting #shorts",
+ "story": "Trump meets with national security team to weigh fresh strikes on Iran",
+ "sources": [
+  "Fox News: https://www.foxnews.com/world/trump-convenes-cabinet-level-national-security-meeting-iran-mar-a-lago",
+  "The Guardian: https://www.theguardian.com/world/2026/dec/31/trump-us-mulling-new-iran-strikes-reports",
+  "The Hill: https://thehill.com/homenews/administration/6309246-trump-weighing-iran-strikes/"
+ ],
+ "image_queries": [
+  "Donald Trump",
+  "Mar-a-Lago"
+ ],
+ "footage_queries": [
+  "Mar-a-Lago",
+  "Donald Trump",
+  "JD Vance",
+  "US Capitol",
+  "US Navy ship",
+  "Strait of Hormuz",
+  "Israeli flag",
+  "Palm Beach Florida",
+  "White House",
+  "US military"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "President Trump gathered his national security team at Mar-a-Lago Wednesday to discuss potential military strikes against Iran.",
+   "src": "Fox News, The Guardian, The Hill",
+   "vis": {
+    "type": "headline",
+    "kicker": "TRUMP WEIGHS STRIKES",
+    "big": "NEW MILITARY OPTIONS | FOR IRAN",
+    "sub": "National security meeting held in Florida",
+    "subAt": "Florida",
+    "photo": "img-0.jpg",
+    "see": "Donald Trump",
+    "credit": "File photo: Shealeah Craighead, Public domain"
+   }
+  },
+  {
+   "id": "01-number",
+   "text": "This comes after a 10-month war that has caused regional instability and significant economic strain for the United States.",
+   "src": "The Guardian, The Hill",
+   "vis": {
+    "type": "number",
+    "title": "Conflict Duration",
+    "items": [
+     {
+      "value": "10",
+      "label": "months of war",
+      "at": "10-month"
+     }
+    ],
+    "bg": "clip-1.mp4",
+    "credit": "FILE FOOTAGE: White House, 2025, Public domain"
+   }
+  },
+  {
+   "id": "02-photo",
+   "text": "Vice President JD Vance met with an Israeli national security delegation in Ohio just this past Tuesday.",
+   "src": "Fox News, The Guardian, The Hill",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-0.mp4",
+    "caption": "Vance meets Israeli officials",
+    "at": "Tuesday",
+    "see": "JD Vance",
+    "credit": "FILE FOOTAGE: White House, 2025, Public domain"
+   }
+  },
+  {
+   "id": "03-quote",
+   "text": "An unnamed official said the president is weighing these strikes to get Iran back to the negotiating table.",
+   "src": "The Guardian",
+   "vis": {
+    "type": "quote",
+    "quote": "The president is weighing whether to launch new strikes in order to try and get the Iranians back to the negotiating table",
+    "who": "Unnamed U.S. official",
+    "at": "negotiating",
+    "bg": "clip-2.mp4",
+    "credit": "FILE FOOTAGE: White House, 2025, Public domain"
+   }
+  },
+  {
+   "id": "04-versus",
+   "text": "But Democrats taking control of Congress next week have promised to try and stop further military action.",
+   "src": "The Guardian",
+   "vis": {
+    "type": "versus",
+    "left": {
+     "label": "Trump Administration",
+     "value": "Weighing military strikes"
+    },
+    "right": {
+     "label": "Democrats",
+     "value": "Plan to block action"
+    },
+    "bg": "clip-0.mp4",
+    "credit": "FILE FOOTAGE: White House, 2025, Public domain"
+   }
+  },
+  {
+   "id": "05-outro",
+   "text": "How can the U.S. balance national security needs with the political pushback against long-term military involvement? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How can the US balance security and politics?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Shealeah Craighead, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Donald_Trump_official_portrait.jpg",
+   "title": "Donald Trump official portrait.jpg",
+   "q": "Donald Trump"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: Senator Vance Press Office, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Senator_JD_Vance_Official_Twitter_Header_Photo.jpg",
+   "title": "Senator JD Vance Official Twitter Header Photo.jpg",
+   "q": "JD Vance"
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: Basile Morin, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Kim_Jong-un_and_Donald_Trump_impersonators.jpg",
+   "title": "Kim Jong-un and Donald Trump impersonators.jpg",
+   "q": "Donald Trump"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: White House, 2025, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Donald_Trump_Greets_Vladimir_Putin_2025_in_Alaska.webm",
+   "title": "Donald Trump Greets Vladimir Putin 2025 in Alaska.webm",
+   "q": "Donald Trump",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: White House, 2025, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Donald_Trump_Greets_Vladimir_Putin_2025_in_Alaska.webm",
+   "title": "Donald Trump Greets Vladimir Putin 2025 in Alaska.webm",
+   "q": "Donald Trump",
+   "seg": 1
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "FILE FOOTAGE: White House, 2025, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Donald_Trump_Greets_Vladimir_Putin_2025_in_Alaska.webm",
+   "title": "Donald Trump Greets Vladimir Putin 2025 in Alaska.webm",
+   "q": "Donald Trump",
+   "seg": 2
+  },
+  {
+   "file": "clip-3.mp4",
+   "credit": "FILE FOOTAGE: Amerika'nın Sesi, 2017, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Donald_Trump_and_Barack_Obama_en_route_to_inauguration_-voainaug.webm",
+   "title": "Donald Trump and Barack Obama en route to inauguration -voainaug.webm",
+   "q": "Donald Trump",
+   "seg": 0
+  },
+  {
+   "file": "clip-4.mp4",
+   "credit": "FILE FOOTAGE: Amerika'nın Sesi, 2017, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Donald_Trump_and_Barack_Obama_en_route_to_inauguration_-voainaug.webm",
+   "title": "Donald Trump and Barack Obama en route to inauguration -voainaug.webm",
+   "q": "Donald Trump",
+   "seg": 1
+  },
+  {
+   "file": "clip-5.mp4",
+   "credit": "FILE FOOTAGE: Amerika'nın Sesi, 2017, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Donald_Trump_and_Barack_Obama_en_route_to_inauguration_-voainaug.webm",
+   "title": "Donald Trump and Barack Obama en route to inauguration -voainaug.webm",
+   "q": "Donald Trump",
+   "seg": 2
+  },
+  {
+   "file": "clip-6.mp4",
+   "credit": "FILE FOOTAGE: The White House, 2025, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Vice_President_JD_Vance_Swears_In_Sean_Duffy_as_Secretary_of_Transportation.webm",
+   "title": "Vice President JD Vance Swears In Sean Duffy as Secretary of Transportation.webm",
+   "q": "JD Vance",
+   "seg": 0
+  },
+  {
+   "file": "clip-7.mp4",
+   "credit": "FILE FOOTAGE: The White House, 2025, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Vice_President_JD_Vance_Swears_In_Sean_Duffy_as_Secretary_of_Transportation.webm",
+   "title": "Vice President JD Vance Swears In Sean Duffy as Secretary of Transportation.webm",
+   "q": "JD Vance",
+   "seg": 1
+  },
+  {
+   "file": "clip-8.mp4",
+   "credit": "FILE FOOTAGE: The White House, 2025, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Vice_President_JD_Vance_Swears_In_Sean_Duffy_as_Secretary_of_Transportation.webm",
+   "title": "Vice President JD Vance Swears In Sean Duffy as Secretary of Transportation.webm",
+   "q": "JD Vance",
+   "seg": 2
+  },
+  {
+   "file": "clip-9.mp4",
+   "credit": "FILE FOOTAGE: FBI, 2021, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Capitol-violence-91-afo-010621.ogv",
+   "title": "Capitol-violence-91-afo-010621.ogv",
+   "q": "US Capitol",
+   "seg": 0
+  },
+  {
+   "file": "clip-10.mp4",
+   "credit": "FILE FOOTAGE: FBI, 2021, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Capitol-violence-91-afo-010621.ogv",
+   "title": "Capitol-violence-91-afo-010621.ogv",
+   "q": "US Capitol",
+   "seg": 1
+  },
+  {
+   "file": "clip-11.mp4",
+   "credit": "FILE FOOTAGE: Video by NAVCENT Public Affairs, 2022, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:U.S._Navy_footage_of_IRGC_ship_Shahid_Baziar_towing_a_Saildrone_Explorer.webm",
+   "title": "U.S. Navy footage of IRGC ship Shahid Baziar towing a Saildrone Explorer.webm",
+   "q": "US Navy ship",
+   "seg": 0
+  },
+  {
+   "file": "clip-12.mp4",
+   "credit": "FILE FOOTAGE: Video by NAVCENT Public Affairs, 2022, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:U.S._Navy_footage_of_IRGC_ship_Shahid_Baziar_towing_a_Saildrone_Explorer.webm",
+   "title": "U.S. Navy footage of IRGC ship Shahid Baziar towing a Saildrone Explorer.webm",
+   "q": "US Navy ship",
+   "seg": 1
+  },
+  {
+   "file": "clip-13.mp4",
+   "credit": "FILE FOOTAGE: Video by NAVCENT Public Affairs, 2022, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:U.S._Navy_footage_of_IRGC_ship_Shahid_Baziar_towing_a_Saildrone_Explorer.webm",
+   "title": "U.S. Navy footage of IRGC ship Shahid Baziar towing a Saildrone Explorer.webm",
+   "q": "US Navy ship",
+   "seg": 2
+  }
+ ],
+ "ms_voice": "en-US-Serena:DragonHDLatestNeural",
+ "ms_fallback": "en-US-SerenaMultilingualNeural",
+ "ms_rate": "+0%",
+ "ms_pitch": "+0Hz",
+ "ms_volume": "+0%",
+ "ms_punch": "soft"
+}
