@@ -1,0 +1,260 @@
+{
+ "id": "0809-short",
+ "flavor": "mystery",
+ "format": "short",
+ "style": "editorial",
+ "tone": "conflict",
+ "comp": "studio",
+ "voice": "ms:en-US-SerenaMultilingualNeural",
+ "date": "Dec 31, 2026",
+ "region": "Cuba",
+ "title": "US Strikes Cuba Port of Havana Shipyard As Trump Claims Talks #shorts",
+ "story": "US-Cuba strikes latest: Cuban president says ‘we will not kneel before empire’ and calls drone threat ‘ridiculous’",
+ "sources": [
+  "The Independent: https://www.independent.co.uk/news/world/americas/us-cuba-trump-strikes-attack-havana-live-updates-b3110470.html",
+  "BBC: https://www.bbc.co.uk/news/articles/c5y448l1mv9ko?at_medium=RSS&at_campaign=rss",
+  "Euronews: https://www.euronews.com/2026/12/30/diaz-canel-vows-cuba-will-never-surrender-despite-us-pressure-and-military-intervention",
+  "The Hill: https://thehill.com/policy/international/6307693-dsa-trump-cuba-military-strikes/",
+  "France 24: https://www.france24.com/en/legal-experts-say-us-strikes-on-cuba-may-be-unconstitutional"
+ ],
+ "image_queries": [
+  "Port of Havana",
+  "Miguel Diaz-Canel"
+ ],
+ "footage_queries": [
+  "Port of Havana Cuba",
+  "Havana harbor shipyard",
+  "US Capitol building Washington",
+  "Mar-a-Lago Florida",
+  "White House briefing room"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "US jets dropped 32 bombs on a Havana shipyard, leaving one person injured.",
+   "src": "Euronews",
+   "vis": {
+    "type": "headline",
+    "kicker": "HAVANA STRIKES",
+    "big": "32 Bombs Dropped | On Shipyard",
+    "sub": "One person injured in the military operation",
+    "subAt": "one",
+    "photo": "clip-0.mp4",
+    "see": "Port of Havana",
+    "credit": "Footage: Gym Casa Blanca, 2026, Public domain"
+   }
+  },
+  {
+   "id": "01-quote",
+   "text": "Cuban President Miguel Díaz-Canel called the bombing “totally ridiculous”.",
+   "src": "The Independent, Euronews",
+   "vis": {
+    "type": "quote",
+    "quote": "totally ridiculous",
+    "who": "Miguel Díaz-Canel, Cuban President",
+    "at": "ridiculous",
+    "photo": "clip-1.mp4",
+    "see": "Miguel Diaz-Canel",
+    "credit": "Footage: Gym Casa Blanca, 2026, Public domain",
+    "bg": "clip-1.mp4"
+   }
+  },
+  {
+   "id": "02-headline",
+   "text": "President Donald Trump said the two sides were holding extremely good talks.",
+   "src": "BBC",
+   "vis": {
+    "type": "headline",
+    "kicker": "TALKS ONGOING",
+    "big": "Extremely Good | Talks Underway",
+    "sub": "Trump reports high level communication",
+    "subAt": "good",
+    "photo": "clip-2.mp4",
+    "see": "Donald Trump",
+    "credit": "Footage: Gym Casa Blanca, 2026, Public domain"
+   }
+  },
+  {
+   "id": "03-headline",
+   "text": "US Secretary of State Marco Rubio was sent as an interlocutor for talks, and President Donald Trump noted, “Secretary Rubio has been sent to convey our conditions, and he has been speaking to them every day, every hour.”",
+   "src": "BBC, Euronews",
+   "vis": {
+    "type": "headline",
+    "kicker": "DIPLOMACY",
+    "big": "Marco Rubio Sent | For Talks",
+    "sub": "Secretary engaged in daily communication",
+    "subAt": "Rubio",
+    "photo": "clip-3.mp4",
+    "see": "Marco Rubio",
+    "credit": "Footage: Gym Casa Blanca, 2026, Public domain"
+   }
+  },
+  {
+   "id": "04-headline",
+   "text": "House and Senate Democrats plan to file war powers resolutions next week.",
+   "src": "The Hill",
+   "vis": {
+    "type": "headline",
+    "kicker": "CONGRESS PUSHBACK",
+    "big": "War Powers | Resolution Next",
+    "sub": "Democrats move to restrict military actions",
+    "subAt": "resolutions",
+    "photo": "clip-4.mp4",
+    "see": "US Capitol",
+    "credit": "Footage: Gym Casa Blanca, 2026, Public domain"
+   }
+  },
+  {
+   "id": "05-outro",
+   "text": "How can diplomacy succeed after military strikes? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How can diplomacy succeed after military strikes?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: El divo de placetas, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Miguel_Diaz-Canel_on_July_7,_2025_(cropped).jpg",
+   "title": "Miguel Diaz-Canel on July 7, 2025 (cropped).jpg",
+   "q": "Miguel Diaz-Canel"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: Shealeah Craighead, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Donald_Trump_official_portrait.jpg",
+   "title": "Donald Trump official portrait.jpg",
+   "q": "Donald Trump"
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: Office of Senator Marco Rubio, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Marco_Rubio_and_Theresa_May.jpg",
+   "title": "Marco Rubio and Theresa May.jpg",
+   "q": "Marco Rubio"
+  },
+  {
+   "file": "img-3.jpg",
+   "credit": "File photo: Martin Falbisoner, CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:US_Capitol_west_side.JPG",
+   "title": "US Capitol west side.JPG",
+   "q": "US Capitol"
+  },
+  {
+   "file": "img-4.jpg",
+   "credit": "File photo: Detroit Publishing Co., Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Havana_-_Entrance_to_the_port_(1900).jpg",
+   "title": "Havana - Entrance to the port (1900).jpg",
+   "q": "Port of Havana"
+  },
+  {
+   "file": "img-5.jpg",
+   "credit": "File photo: UNASUR SG, CC BY-SA 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Miguel_Diaz-Canel_en_UNASUR.jpg",
+   "title": "Miguel Diaz-Canel en UNASUR.jpg",
+   "q": "Miguel Diaz-Canel"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "Footage: Gym Casa Blanca, 2026, Public domain",
+   "old": false,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:2026_Port_of_Havana_airstrike_(2).webm",
+   "title": "2026 Port of Havana airstrike (2).webm",
+   "q": "Port of Havana",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "Footage: Gym Casa Blanca, 2026, Public domain",
+   "old": false,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:2026_Port_of_Havana_airstrike_(2).webm",
+   "title": "2026 Port of Havana airstrike (2).webm",
+   "q": "Port of Havana",
+   "seg": 1
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "Footage: Gym Casa Blanca, 2026, Public domain",
+   "old": false,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:2026_Port_of_Havana_airstrike_(2).webm",
+   "title": "2026 Port of Havana airstrike (2).webm",
+   "q": "Port of Havana",
+   "seg": 2
+  },
+  {
+   "file": "clip-3.mp4",
+   "credit": "Footage: Gym Casa Blanca, 2026, Public domain",
+   "old": false,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:2026_Port_of_Havana_airstrike_(1).webm",
+   "title": "2026 Port of Havana airstrike (1).webm",
+   "q": "Port of Havana Cuba",
+   "seg": 0
+  },
+  {
+   "file": "clip-4.mp4",
+   "credit": "Footage: Gym Casa Blanca, 2026, Public domain",
+   "old": false,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:2026_Port_of_Havana_airstrike_(1).webm",
+   "title": "2026 Port of Havana airstrike (1).webm",
+   "q": "Port of Havana Cuba",
+   "seg": 1
+  },
+  {
+   "file": "clip-5.mp4",
+   "credit": "Footage: Gym Casa Blanca, 2026, Public domain",
+   "old": false,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:2026_Port_of_Havana_airstrike_(1).webm",
+   "title": "2026 Port of Havana airstrike (1).webm",
+   "q": "Port of Havana Cuba",
+   "seg": 2
+  },
+  {
+   "file": "clip-6.mp4",
+   "credit": "FILE FOOTAGE: The White House, 2026, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:President_Trump_Gaggles_with_Press_upon_Departure_at_the_Capitol_Building,_Jun._24,_2026.webm",
+   "title": "President Trump Gaggles with Press upon Departure at the Capitol Building, Jun. 24, 2026.webm",
+   "q": "US Capitol building Washington",
+   "seg": 0
+  },
+  {
+   "file": "clip-7.mp4",
+   "credit": "FILE FOOTAGE: The White House, 2026, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:President_Trump_Gaggles_with_Press_upon_Departure_at_the_Capitol_Building,_Jun._24,_2026.webm",
+   "title": "President Trump Gaggles with Press upon Departure at the Capitol Building, Jun. 24, 2026.webm",
+   "q": "US Capitol building Washington",
+   "seg": 1
+  },
+  {
+   "file": "clip-8.mp4",
+   "credit": "FILE FOOTAGE: The White House, 2026, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:President_Trump_Gaggles_with_Press_upon_Departure_at_the_Capitol_Building,_Jun._24,_2026.webm",
+   "title": "President Trump Gaggles with Press upon Departure at the Capitol Building, Jun. 24, 2026.webm",
+   "q": "US Capitol building Washington",
+   "seg": 2
+  }
+ ],
+ "ms_voice": "en-US-Serena:DragonHDLatestNeural",
+ "ms_fallback": "en-US-SerenaMultilingualNeural",
+ "ms_rate": "+0%",
+ "ms_pitch": "+0Hz",
+ "ms_volume": "+0%",
+ "ms_punch": "soft"
+}
