@@ -1,29 +1,6 @@
 {
  "checks": [
   {
-   "at": "2026-12-26T01:25:35.824Z",
-   "ok": false,
-   "problems": [
-    {
-     "what": "4-hourly long-form is late",
-     "detail": "last one uploaded 16.3 h ago: https://youtube.com/shorts/rUWpD8sm2pE"
-    },
-    {
-     "what": "Run 51868551299 failed",
-     "detail": "No story passed the fact check this hour (fewer than 2 independent outlets). Nothing was published, on purpose.",
-     "fix": "retry",
-     "log": "make\tMake the video\t2026-12-26T00:39:38.9927173Z if (!story) throw new Error('no candidate had 2+ independent sources; nothing made');\nmake\tMake the video\t2026-12-26T00:39:38.9927824Z Error: no candidate had 2+ independent sources; nothing made\nmake\tMake the video\t2026-12-26T00:39:39.0012071Z ##[error]Process completed with exit code 1."
-    },
-    {
-     "what": "Run 51859055756 failed",
-     "detail": "Azure voice failed: check AZURE_SPEECH_KEY / region, or the free monthly limit.",
-     "fix": "human",
-     "log": "make\tUNKNOWN STEP\t2026-12-26T00:06:09.4317198Z if (!out) throw new Error('script failed the format gate');\nmake\tUNKNOWN STEP\t2026-12-26T00:06:09.4318498Z Error: script failed the format gate\nmake\tUNKNOWN STEP\t2026-12-26T00:06:09.4433859Z ##[error]Process completed with exit code 1.\nmake\tUNKNOWN STEP\t2026-12-26T00:06:10.3283462Z ^[[36;1mgit commit -qm \"story: $(cat .last-story 2>/dev/null || echo failed run)\"^[[0m\nmake\tUNKNOWN STEP\t2026-12-26T00:06:10.3284161Z ^[[36;1m# several runs can finish together: retry, and on a clash keep this run's records (never fails the run)^[[0m"
-    }
-   ],
-   "actions": []
-  },
-  {
    "at": "2026-12-26T01:27:54.887Z",
    "ok": false,
    "problems": [
@@ -9875,6 +9852,25 @@
   },
   {
    "at": "2026-12-31T16:13:43.140Z",
+   "ok": false,
+   "problems": [
+    {
+     "what": "Run 52983823605 failed",
+     "detail": "No story passed the fact check this hour (fewer than 2 independent outlets). Nothing was published, on purpose.",
+     "fix": "retry",
+     "log": "make\tMake the video\t2026-12-31T16:05:06.4615008Z if (!story) throw new Error('no candidate had 2+ independent sources; nothing made');\nmake\tMake the video\t2026-12-31T16:05:06.4616162Z Error: no candidate had 2+ independent sources; nothing made\nmake\tMake the video\t2026-12-31T16:05:06.4739100Z ##[error]Process completed with exit code 1."
+    },
+    {
+     "what": "Run 52978668052 failed",
+     "detail": "No story passed the fact check this hour (fewer than 2 independent outlets). Nothing was published, on purpose.",
+     "fix": "retry",
+     "log": "make\tUNKNOWN STEP\t2026-12-31T14:39:29.2512869Z (node:3687) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.\nmake\tUNKNOWN STEP\t2026-12-31T14:40:41.9900053Z if (!cands.length && !process.env.BRIEF) throw new Error('no new trending world story found');\nmake\tUNKNOWN STEP\t2026-12-31T14:40:41.9900942Z Error: no new trending world story found\nmake\tUNKNOWN STEP\t2026-12-31T14:40:41.9958739Z ##[error]Process completed with exit code 1.\nmake\tUNKNOWN STEP\t2026-12-31T14:40:42.6045368Z ^[[36;1mgit commit -qm \"story: $(cat .last-story 2>/dev/null || echo failed run)\"^[[0m\nmake\tUNKNOWN STEP\t2026-12-31T14:40:42.6046083Z ^[[36;1m# several runs can finish together: retry, and on a clash keep this run's records (never fails the run)^[[0m"
+    }
+   ],
+   "actions": []
+  },
+  {
+   "at": "2026-12-31T16:25:55.926Z",
    "ok": false,
    "problems": [
     {
