@@ -1,0 +1,27 @@
+# Special meeting to speed up Trump’s construction projects can proceed, judge rules
+
+- **What happened:** A federal judge refused to block a special New Year's Eve meeting of the National Capital Planning Commission (NCPC) where votes on several Trump administration construction projects in Washington, D.C., are scheduled to take place. 
+- **Who:** U.S. District Judge Ana Reyes; D.C. Attorney General Brian Schwalb; D.C. Council Chair Phil Mendelson; NCPC acting Executive Director Diane Sullivan. (Outlets: WTOP, The Hill, The Independent)
+- **Where:** Washington, D.C. (U.S. District Court; NCPC virtual meeting via Zoom). (Outlets: The Hill, The Independent)
+- **When:** Wednesday, Dec. 30, 2026 (Judge’s ruling); Thursday, Dec. 31, 2026, at 10 a.m. EST (Special meeting). (Outlets: WTOP, The Hill, The Independent)
+- **Key numbers:** 
+  - 24 pages (Length of Judge Reyes's order). (Outlet: The Hill)
+  - 12 members (Total on the NCPC, including 6 Trump appointees, 4 D.C. representatives, and 2 congressional members). (Outlet: The Independent)
+  - 10 a.m. EST (Start time of the virtual meeting). (Outlet: The Hill)
+  - 65 percent of respondents (In a July Ipsos survey who said they were dissatisfied or upset with three of the projects: the ballroom, the arch, and the Lincoln Memorial Reflecting Pool renovation). (Outlet: The Independent)
+- **What officials said:**
+  - U.S. District Judge Ana Reyes: *"The NCPC's rushed votes may, as Plaintiffs insist, be unlawful,"* and, *"But while haste may make waste, it does not make standing. And without a substantial likelihood of standing, the Court cannot delay the December 31 'Special Meeting' as Plaintiffs request."* (Outlet: The Hill) Also noted that the compressed timeline *"seems untoward."* (Outlet: The Hill)
+  - D.C. Attorney General Brian Schwalb: *"We will continue fighting the Administration's attempts to force projects through in violation of the law, the will of the people, and the rights of District residents and their elected leaders to have a voice in massive construction projects that will impact the District now and for decades to come,"* and, *"We are considering all of our legal options, and we are prepared to act if these projects are actually approved through a rushed and illegal New Years Eve vote."* (Outlet: The Hill)
+  - NCPC acting Executive Director Diane Sullivan (via declaration): The date was selected *"to provide the Commission the opportunity to review and vote on pending projects that were of high importance to the President and to the applicant agencies in his administration prior to the shift in Commission Members which would follow the New Year."* (Outlet: The Hill)
+  - Commission's attorneys: *"There is nothing nefarious about NCPC’s scheduling decision,"* and, *"In fact, it is standard practice for agencies to attempt to finalize an administration’s priorities before a new administration, with different priorities, takes office."* (Outlet: The Independent) They also stated that blocking the vote *"would establish a dangerous precedent of courts inserting themselves into agencies’ deliberative processes, rather than waiting to correct any potential error committed by the agency after making its final decision."* (Outlet: The Independent)
+  - Interior Department spokesperson: *"President Donald J. Trump has done more to make our nation's capital a shining beacon than any other president in the history of this country."* (Outlet: The Independent)
+- **Confirmed vs. not yet confirmed:** 
+  - *Confirmed:* Judge Reyes denied the request for a temporary restraining order and ruled that the plaintiffs lacked standing to stop the Dec. 31 meeting, allowing the meeting to proceed. (Outlets: The Hill, The Independent)
+  - *Not yet confirmed:* Whether the projects on the agenda will ultimately receive final approval during the meeting, and what legal actions D.C. officials might take if the votes pass. (Outlets: The Hill, WTOP)
+- **What happens next:** The NCPC's special meeting is set to take place on Dec. 31 via Zoom, featuring public comments and votes on pending projects before a shift in commission members following the new year. (Outlets: WTOP, The Hill, The Independent)
+- **Brief background:** President Donald Trump’s administration has pushed a flurry of construction and renovation projects in Washington, D.C., which critics have decried as costly vanity projects bypassing usual approval processes. D.C. officials challenged the 11th-hour NCPC meeting, arguing it was an unlawful attempt to rush through approvals before environmental and historic preservation assessments are completed and before Democrats take control of Congress in January, which will reshape the panel. Agenda items include overhauling East Potomac Golf Course, redeveloping the Tidal Basin, building a promenade connecting the Lincoln Memorial to the Potomac River, painting the Eisenhower Executive Office Building to match the White House, and a proposed National Garden of American Heroes. (Outlets: WTOP, The Hill, The Independent)
+
+## Sources
+- WTOP: https://wtop.com/dc/2026/12/whats-next-for-trumps-controversial-construction-projects-in-dc/
+- The Hill: https://thehill.com/regulation/court-battles/6308917-trump-construction-projects-ncpc-federal-judge-ruling/
+- The Independent: https://www.independent.co.uk/news/world/americas/us-politics/trump-dc-projects-new-years-eve-meeting-b3110392.html

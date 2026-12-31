@@ -1,0 +1,147 @@
+{
+ "id": "0908-short",
+ "flavor": "news",
+ "format": "short",
+ "style": "journalism",
+ "tone": "conflict",
+ "comp": "studio",
+ "voice": "ms:en-US-SerenaMultilingualNeural",
+ "date": "Dec 31, 2026",
+ "region": "Washington, D.C.",
+ "title": "Judge Allows Special D.C. Planning Meeting for Trump Projects #shorts",
+ "story": "Special meeting to speed up Trump’s construction projects can proceed, judge rules",
+ "sources": [
+  "WTOP: https://wtop.com/dc/2026/12/whats-next-for-trumps-controversial-construction-projects-in-dc/",
+  "The Hill: https://thehill.com/regulation/court-battles/6308917-trump-construction-projects-ncpc-federal-judge-ruling/",
+  "The Independent: https://www.independent.co.uk/news/world/americas/us-politics/trump-dc-projects-new-years-eve-meeting-b3110392.html"
+ ],
+ "image_queries": [
+  "Washington D.C. skyline",
+  "White House Washington D.C."
+ ],
+ "footage_queries": [
+  "Washington D.C. court",
+  "U.S. Capitol building",
+  "Lincoln Memorial Washington D.C.",
+  "Tidal Basin Washington D.C.",
+  "White House Washington D.C.",
+  "Eisenhower Executive Office Building",
+  "National Mall Washington D.C.",
+  "Washington D.C. street",
+  "Potomac River Washington D.C.",
+  "Washington D.C. government building"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "A federal judge refused to block a special New Year's Eve meeting for Trump construction projects in Washington.",
+   "src": "The Hill",
+   "vis": {
+    "type": "headline",
+    "kicker": "D.C. MEETING",
+    "big": "Judge Allows | Trump Vote",
+    "sub": "Special session set to proceed",
+    "subAt": "proceed",
+    "photo": "img-0.jpg",
+    "see": "U.S. District Court for the District of Columbia",
+    "credit": "File photo: Harrison Keely, CC BY 4.0"
+   }
+  },
+  {
+   "id": "01-headline",
+   "text": "D.C. Attorney General Brian Schwalb said they are prepared to act if these projects are approved.",
+   "src": "The Hill",
+   "vis": {
+    "type": "headline",
+    "kicker": "LEGAL ACTION",
+    "big": "D.C. Officials | Fight Vote",
+    "sub": "Contesting rushed approvals",
+    "subAt": "approvals",
+    "photo": "img-0.jpg",
+    "see": "Brian Schwalb",
+    "credit": "File photo: Harrison Keely, CC BY 4.0"
+   }
+  },
+  {
+   "id": "02-list",
+   "text": "Commission attorneys said there is nothing nefarious about the scheduling decision.",
+   "src": "The Independent",
+   "vis": {
+    "type": "list",
+    "title": "NCPC Details",
+    "items": [
+     {
+      "label": "12 total members",
+      "at": "decision"
+     },
+     {
+      "label": "Standard practice",
+      "at": "decision"
+     }
+    ]
+   }
+  },
+  {
+   "id": "03-number",
+   "text": "The virtual meeting is set for 10 a.m. EST on December 31 via Zoom.",
+   "src": "WTOP",
+   "vis": {
+    "type": "photo",
+    "photo": "img-0.jpg",
+    "caption": "Meeting Time",
+    "credit": "File photo: Harrison Keely, CC BY 4.0"
+   }
+  },
+  {
+   "id": "04-photo",
+   "text": "Agenda items include redeveloping the Tidal Basin and a proposed National Garden of American Heroes.",
+   "src": "WTOP",
+   "vis": {
+    "type": "photo",
+    "photo": "img-0.jpg",
+    "see": "Tidal Basin Washington D.C.",
+    "caption": "Projects on the agenda",
+    "at": "agenda",
+    "credit": "File photo: Harrison Keely, CC BY 4.0"
+   }
+  },
+  {
+   "text": "The Independent reported that the National Capital Planning Commission consists of twelve members, including six Trump appointees, four District representatives, and two congressional members.",
+   "src": "The Independent",
+   "vis": {
+    "type": "photo",
+    "photo": "img-0.jpg",
+    "caption": "Commission Member Breakdown",
+    "see": "National Capital Planning Commission",
+    "credit": "File photo: Harrison Keely, CC BY 4.0"
+   },
+   "id": "05-photo"
+  },
+  {
+   "id": "06-outro",
+   "text": "How should cities balance federal projects and local voices? Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How should cities balance federal projects?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Harrison Keely, CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:The_east_garden_of_the_White_House_in_Washington,_D.C._2.jpg",
+   "title": "The east garden of the White House in Washington, D.C. 2.jpg",
+   "q": "White House Washington D.C."
+  }
+ ],
+ "clips": [],
+ "ms_voice": "en-US-Serena:DragonHDLatestNeural",
+ "ms_fallback": "en-US-SerenaMultilingualNeural",
+ "ms_rate": "+0%",
+ "ms_pitch": "+0Hz",
+ "ms_volume": "+0%",
+ "ms_punch": "soft"
+}
