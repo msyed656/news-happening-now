@@ -1,0 +1,311 @@
+{
+ "id": "0109-short",
+ "flavor": "care",
+ "format": "short",
+ "style": "editorial",
+ "tone": "serious",
+ "comp": "studio",
+ "voice": "ms:en-US-BrianNeural",
+ "date": "Dec 31, 2026",
+ "region": "Tucson",
+ "title": "Two F-16 Jets Catch Fire After Tucson Airport Collision #shorts",
+ "story": "2 Taiwanese military jets catch fire after ground collision at Tucson International Airport",
+ "sources": [
+  "WPXI: https://www.wpxi.com/news/trending/2-taiwanese-military-jets-catch-fire-after-ground-collision-tucson-airport/WLHXZNP7DREANHK3S4YJZDLPRQ/",
+  "NBC New York: https://www.nbcnewyork.com/news/national-international/taiwanese-military-jets-collide-tucson/6589887/",
+  "The Independent: https://www.independent.co.uk/news/world/americas/taiwanese-f16-jets-fire-crash-tucson-airport-arizona-b3109947.html",
+  "BNO News: https://bnonews.com/index.php/2026/12/2-taiwanese-f-16-fighter-jets-collide-and-catch-fire-at-airport-in-tucson-arizona/",
+  "KVOA 4: https://www.kvoa.com/news/local/both-pilots-safe-after-two-f-16s-collide-catch-fire-at-tucson-international-airport/article_f0280c12-b6b7-447d-8ec7-6fc102e6bfb8.html"
+ ],
+ "image_queries": [
+  "Tucson International Airport",
+  "F-16 fighting falcon"
+ ],
+ "footage_queries": [
+  "Tucson International Airport",
+  "F-16 fighter jet",
+  "Taiwan air force F-16",
+  "Morris Air National Guard Base",
+  "Arizona National Guard",
+  "F-16 fire",
+  "airport runway fire",
+  "emergency crews firetruck",
+  "military aircraft taxi",
+  "FAA investigation"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "Two fighter jets caught fire after crashing into each other on the ground.",
+   "src": "WPXI",
+   "vis": {
+    "type": "headline",
+    "kicker": "JET COLLISION",
+    "big": "Two F-16 Jets | Catch Fire",
+    "sub": "Tucson International Airport",
+    "subAt": "jets",
+    "photo": "clip-6.mp4",
+    "see": "F-16 fighting falcon",
+    "credit": "Footage: Stanislaus County sheriff’s deputies, 2026, Public domain"
+   }
+  },
+  {
+   "id": "01-photo",
+   "text": "The jets belonged to Taiwan's air force and collided while taxiing.",
+   "src": "The Independent",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-7.mp4",
+    "caption": "Taiwan air force F-16",
+    "see": "Taiwan air force",
+    "credit": "Footage: Stanislaus County sheriff’s deputies, 2026, Public domain"
+   }
+  },
+  {
+   "id": "02-headline",
+   "text": "The Federal Aviation Administration stated an air traffic controller instructed the lead F-16 to stop for another aircraft and the trailing F-16 struck its tail.",
+   "src": "The Independent",
+   "vis": {
+    "type": "headline",
+    "kicker": "TRAFFIC CONTROL",
+    "big": "Trailing Jet | Hits Tail",
+    "sub": "Tucson International Airport",
+    "subAt": "tail",
+    "photo": "clip-3.mp4",
+    "see": "Tucson International Airport",
+    "credit": "FILE FOOTAGE: 162nd Wing, 2016, Public domain (US government, DVIDS)"
+   }
+  },
+  {
+   "id": "03-photo",
+   "text": "Emergency crews quickly put out the fires.",
+   "src": "BNO News",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-8.mp4",
+    "caption": "Emergency crews respond",
+    "at": "fires",
+    "see": "fire engine airport",
+    "credit": "Footage: Stanislaus County sheriff’s deputies, 2026, Public domain"
+   }
+  },
+  {
+   "id": "04-quote",
+   "text": "An Arizona National Guard spokesperson stated in a written release, \"At this time, the pilots are undergoing medical evaluation.\"",
+   "src": "KVOA 4",
+   "vis": {
+    "type": "quote",
+    "quote": "At this time, the pilots are undergoing medical evaluation.",
+    "who": "Arizona National Guard",
+    "photo": "clip-0.mp4",
+    "see": "Arizona National Guard",
+    "credit": "FILE FOOTAGE: U.S. Air Force video by Senior Airman Leighton Lucero, Take, Public domain",
+    "bg": "clip-0.mp4"
+   }
+  },
+  {
+   "id": "05-headline",
+   "text": "The FAA is now investigating what went wrong.",
+   "src": "NBC New York",
+   "vis": {
+    "type": "headline",
+    "kicker": "FAA INVESTIGATION",
+    "big": "Federal Probe | Underway",
+    "sub": "Preliminary report soon",
+    "subAt": "investigating",
+    "photo": "clip-1.mp4",
+    "see": "Federal Aviation Administration",
+    "credit": "FILE FOOTAGE: U.S. Air Force video by Senior Airman Leighton Lucero, Take, Public domain"
+   }
+  },
+  {
+   "id": "06-outro",
+   "text": "How can ground collisions at busy airports be prevented? Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How can ground collisions be prevented?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Julian Herzog (Website), CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:RDAF_General_Dynamics_F-16AM_Fighting_Falcon_E-006_Royal_International_Air_Tattoo_2024_01.jpg",
+   "title": "RDAF General Dynamics F-16AM Fighting Falcon E-006 Royal International Air Tattoo 2024 01.jpg",
+   "q": "F-16 fighting falcon"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: 總統府, CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Military_people_of_Taiwanese_Air_force_at_the_Magong_Air_Force_Base_20190417.jpg",
+   "title": "Military people of Taiwanese Air force at the Magong Air Force Base 20190417.jpg",
+   "q": "Taiwan air force"
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: William Murphy from Dublin, Ireland, CC BY-SA 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Airport_fire_engine,_Dublin.jpg",
+   "title": "Airport fire engine, Dublin.jpg",
+   "q": "fire engine airport"
+  },
+  {
+   "file": "img-3.jpg",
+   "credit": "File photo: The National Guard Tech. Sgt. Michael Matkin/161st Air Refue, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Arizona_National_Guard_(49880395652).jpg",
+   "title": "Arizona National Guard (49880395652).jpg",
+   "q": "Arizona National Guard"
+  },
+  {
+   "file": "img-4.jpg",
+   "credit": "File photo: Richard Vandervord, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Federal_Aviation_Administration_Convair_ET-29C_N254.jpg",
+   "title": "Federal Aviation Administration Convair ET-29C N254.jpg",
+   "q": "Federal Aviation Administration"
+  },
+  {
+   "file": "img-5.jpg",
+   "credit": "File photo: Andrew Thomas from Shrewsbury, UK, CC BY-SA 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Retired_aircraft_at_Tucson_International_Airport_2007.jpg",
+   "title": "Retired aircraft at Tucson International Airport 2007.jpg",
+   "q": "Tucson International Airport"
+  },
+  {
+   "file": "img-6.jpg",
+   "credit": "File photo: Staff Sgt. Cherie A. Thurlby, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:F-16_Fighting_Falcon.jpg",
+   "title": "F-16 Fighting Falcon.jpg",
+   "q": "F-16 fighting falcon"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: U.S. Air Force video by Senior Airman Leighton Lucero, Take, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:F-16_Fighting_Falcon_Take_Offs_(1023753).webm",
+   "title": "F-16 Fighting Falcon Take Offs (1023753).webm",
+   "q": "F-16 fighting falcon",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: U.S. Air Force video by Senior Airman Leighton Lucero, Take, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:F-16_Fighting_Falcon_Take_Offs_(1023753).webm",
+   "title": "F-16 Fighting Falcon Take Offs (1023753).webm",
+   "q": "F-16 fighting falcon",
+   "seg": 1
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "FILE FOOTAGE: U.S. Air Force video by Senior Airman Leighton Lucero, Take, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:F-16_Fighting_Falcon_Take_Offs_(1023753).webm",
+   "title": "F-16 Fighting Falcon Take Offs (1023753).webm",
+   "q": "F-16 fighting falcon",
+   "seg": 2
+  },
+  {
+   "file": "clip-3.mp4",
+   "credit": "FILE FOOTAGE: 162nd Wing, 2016, Public domain (US government, DVIDS)",
+   "old": true,
+   "rel": true,
+   "page": "https://www.dvidshub.net/video/475880/f-16-b-role-take-off-with-after-burner",
+   "title": "F-16 B-role Take off with after burner",
+   "q": "Tucson International Airport",
+   "seg": 0
+  },
+  {
+   "file": "clip-4.mp4",
+   "credit": "FILE FOOTAGE: 162nd Wing, 2016, Public domain (US government, DVIDS)",
+   "old": true,
+   "rel": true,
+   "page": "https://www.dvidshub.net/video/475878/f-16-b-role-take-off-3",
+   "title": "F-16 B-role Take off 3",
+   "q": "Tucson International Airport",
+   "seg": 0
+  },
+  {
+   "file": "clip-5.mp4",
+   "credit": "FILE FOOTAGE: 123rd Mobile Public Affairs Detachment, 2023, Public domain (US government, DVIDS)",
+   "old": true,
+   "rel": true,
+   "page": "https://www.dvidshub.net/video/882722/161st-air-refueling-wing-kc-135-air-refuels-162nd-wing-f-16s",
+   "title": "161st Air Refueling Wing KC-135 air refuels 162nd Wing F-16s",
+   "q": "Morris Air National Guard Base",
+   "seg": 0
+  },
+  {
+   "file": "clip-6.mp4",
+   "credit": "Footage: Stanislaus County sheriff’s deputies, 2026, Public domain",
+   "old": false,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Gunfire_Erupts_During_CA_Human_Trafficking_Investigation_After_Detectives_Are_Mistaken_for_ICE.webm",
+   "title": "Gunfire Erupts During CA Human Trafficking Investigation After Detectives Are Mistaken for ICE.webm",
+   "q": "FAA investigation",
+   "seg": 0
+  },
+  {
+   "file": "clip-7.mp4",
+   "credit": "Footage: Stanislaus County sheriff’s deputies, 2026, Public domain",
+   "old": false,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Gunfire_Erupts_During_CA_Human_Trafficking_Investigation_After_Detectives_Are_Mistaken_for_ICE.webm",
+   "title": "Gunfire Erupts During CA Human Trafficking Investigation After Detectives Are Mistaken for ICE.webm",
+   "q": "FAA investigation",
+   "seg": 1
+  },
+  {
+   "file": "clip-8.mp4",
+   "credit": "Footage: Stanislaus County sheriff’s deputies, 2026, Public domain",
+   "old": false,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Gunfire_Erupts_During_CA_Human_Trafficking_Investigation_After_Detectives_Are_Mistaken_for_ICE.webm",
+   "title": "Gunfire Erupts During CA Human Trafficking Investigation After Detectives Are Mistaken for ICE.webm",
+   "q": "FAA investigation",
+   "seg": 2
+  },
+  {
+   "file": "clip-9.mp4",
+   "credit": "FILE FOOTAGE: 162nd Wing, 2016, Public domain (US government, DVIDS)",
+   "old": true,
+   "rel": true,
+   "page": "https://www.dvidshub.net/video/475875/f-16-b-role-take-off-2",
+   "title": "F-16 B-role Take off 2",
+   "q": "Tucson International Airport",
+   "seg": 0
+  },
+  {
+   "file": "clip-10.mp4",
+   "credit": "FILE FOOTAGE: Senior Airman Mason Hargrove, Take, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Kunsan_Airmen_Develop_3D_Printed_F-16_Fighting_Falcon_Rounds_Counter_(986599).webm",
+   "title": "Kunsan Airmen Develop 3D Printed F-16 Fighting Falcon Rounds Counter (986599).webm",
+   "q": "F-16 fighting falcon",
+   "seg": 0
+  },
+  {
+   "file": "clip-11.mp4",
+   "credit": "FILE FOOTAGE: Senior Airman Mason Hargrove, Take, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Kunsan_Airmen_Develop_3D_Printed_F-16_Fighting_Falcon_Rounds_Counter_(986599).webm",
+   "title": "Kunsan Airmen Develop 3D Printed F-16 Fighting Falcon Rounds Counter (986599).webm",
+   "q": "F-16 fighting falcon",
+   "seg": 1
+  }
+ ],
+ "ms_voice": "en-US-Brian:DragonHDLatestNeural",
+ "ms_fallback": "en-US-BrianNeural",
+ "ms_rate": "+0%",
+ "ms_pitch": "+0Hz",
+ "ms_volume": "+0%",
+ "ms_punch": "soft"
+}
