@@ -1,0 +1,160 @@
+{
+ "id": "0040-short",
+ "flavor": "mystery",
+ "format": "short",
+ "style": "journalism",
+ "tone": "tragedy",
+ "comp": "studio",
+ "voice": "ms:en-US-SerenaMultilingualNeural",
+ "date": "Dec 31, 2026",
+ "region": "Burns, Oregon",
+ "title": "Woman Asks Officer If He Has A Gun Before Fatal Shooting In Oregon #shorts",
+ "story": "Woman shot by Oregon police reportedly asked if officer had a gun",
+ "sources": [
+  "The American Bazaar: https://americanbazaaronline.com/2026/12/29/unarmed-utah-woman-fatally-shot-by-oregon-police-officer-495601/",
+  "MEAWW News: https://news.meaww.com/woman-shot-dead-by-oregon-officer-during-parking-lot-confrontation-was-unarmed-police-say",
+  "CBS News: https://www.cbsnews.com/news/katie-timmerman-shot-killed-oregon-police-officer-unarmed-investigators-say/",
+  "International Business Times Singapore: https://www.ibtimes.sg/katie-timmerman-oregon-woman-was-unarmed-when-officer-fatally-shot-her-grocery-store-parking-lot-98211"
+ ],
+ "image_queries": [
+  "Burns Oregon",
+  "Oregon State Police"
+ ],
+ "footage_queries": [
+  "Burns Oregon",
+  "Oregon police car",
+  "police patrol vehicle",
+  "Oregon courthouse",
+  "Oregon State Police",
+  "police badge",
+  "hospital building",
+  "store parking lot",
+  "police lights",
+  "investigation tape"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "A woman asked a police officer twice if he had a gun before he shot and killed her in Oregon.",
+   "src": "The American Bazaar, MEAWW News, CBS News, International Business Times Singapore",
+   "vis": {
+    "type": "headline",
+    "kicker": "POLICE SHOOTING",
+    "big": "Woman Asks Officer | About A Gun",
+    "sub": "Fatal shooting in Oregon",
+    "subAt": "Oregon",
+    "photo": "img-0.jpg",
+    "see": "Burns Oregon",
+    "credit": "File photo: Richard Bauer, CC BY 2.0"
+   }
+  },
+  {
+   "id": "01-photo",
+   "text": "26-year-old Katie Timmerman approached a patrol vehicle at a store parking lot on December 15, 2026.",
+   "src": "The American Bazaar, MEAWW News, CBS News, International Business Times Singapore",
+   "vis": {
+    "type": "photo",
+    "photo": "img-1.jpg",
+    "caption": "Store parking lot incident",
+    "at": "December",
+    "see": "Oregon State Police",
+    "credit": "File photo: Dickelbers, CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "02-number",
+   "text": "Authorities say Officer Dustin Beers gave two verbal warnings before firing three shots.",
+   "src": "The American Bazaar, MEAWW News, CBS News, International Business Times Singapore",
+   "vis": {
+    "type": "number",
+    "title": "Incident Details",
+    "items": [
+     {
+      "value": "2",
+      "label": "verbal warnings",
+      "at": "two"
+     },
+     {
+      "value": "3",
+      "label": "shots fired",
+      "at": "three"
+     }
+    ]
+   }
+  },
+  {
+   "id": "03-headline",
+   "text": "Authorities have not yet disclosed what prompted the approach or whether the use of deadly force was justified.",
+   "src": "The American Bazaar, MEAWW News, CBS News, International Business Times Singapore",
+   "vis": {
+    "type": "headline",
+    "kicker": "INVESTIGATION",
+    "big": "Motives Unclear | In Fatal Shooting",
+    "sub": "Investigation ongoing",
+    "subAt": "ongoing",
+    "photo": "img-2.jpg",
+    "see": "investigation tape",
+    "credit": "File photo: Richard Bauer, CC BY 2.0"
+   }
+  },
+  {
+   "text": "CBS News reported that Burns Police Department officer Dustin Beers joined the department in October 2022 and had just finished an unrelated traffic stop.",
+   "src": "CBS News",
+   "vis": {
+    "type": "photo",
+    "photo": "img-3.jpg",
+    "caption": "Officer Background",
+    "see": "Dustin Beers",
+    "credit": "File photo: Oregon Department of Transportation, CC BY 2.0"
+   },
+   "id": "04-photo"
+  },
+  {
+   "id": "05-outro",
+   "text": "How do we prevent tragic outcomes in fast-moving police encounters? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How to prevent tragic outcomes?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Richard Bauer, CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Burns_Oregon_(11)_(5773937536).jpg",
+   "title": "Burns Oregon (11) (5773937536).jpg",
+   "q": "Burns Oregon"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: Dickelbers, CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:USA_-_OREGON_-_State_police.jpg",
+   "title": "USA - OREGON - State police.jpg",
+   "q": "Oregon State Police"
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: Richard Bauer, CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Burns_Oregon_(10)_(5773399483).jpg",
+   "title": "Burns Oregon (10) (5773399483).jpg",
+   "q": "Burns Oregon"
+  },
+  {
+   "file": "img-3.jpg",
+   "credit": "File photo: Oregon Department of Transportation, CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Oregon_State_Police_on_patrol_on_Redwood_Highway_(51843277588).jpg",
+   "title": "Oregon State Police on patrol on Redwood Highway (51843277588).jpg",
+   "q": "Oregon State Police"
+  }
+ ],
+ "clips": [],
+ "ms_voice": "en-US-Serena:DragonHDLatestNeural",
+ "ms_fallback": "en-US-SerenaMultilingualNeural",
+ "ms_rate": "+0%",
+ "ms_pitch": "+0Hz",
+ "ms_volume": "+0%",
+ "ms_punch": "soft"
+}
