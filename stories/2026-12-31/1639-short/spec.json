@@ -1,0 +1,169 @@
+{
+ "id": "1639-short",
+ "flavor": "news",
+ "format": "short",
+ "style": "journalism",
+ "tone": "tragedy",
+ "comp": "studio",
+ "voice": "ms:en-US-SerenaMultilingualNeural",
+ "date": "Dec 31, 2026",
+ "region": "Indian Kashmir",
+ "title": "65 Dead In Indian Kashmir Avalanche Amid Worst Winter Storm #shorts",
+ "story": "At least 65 dead in avalanche in Indian Kashmir amid worst snowfall in decades",
+ "sources": [
+  "Yahoo: https://www.yahoo.com/news/world/articles/least-60-feared-dead-kashmir-091838740.html",
+  "RTÉ Ireland: https://www.rte.ie/news/world/2026/1231/1604415-avalanche-village-buried-kashmir/",
+  "BBC: https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
+  "The Guardian: https://www.theguardian.com/world/2026/dec/31/people-dead-in-kashmir-avalanche-gg-sheikh-heaviest-snowfall-in-decades",
+  "CBS News: https://www.cbsnews.com/news/india-avalanche-himalayas-kashmir-gurez-deaths-rescue-operation/"
+ ],
+ "image_queries": [
+  "Gurez Valley",
+  "Himalayas snow"
+ ],
+ "footage_queries": [
+  "Kashmir snow storm",
+  "Kashmir avalanche",
+  "Gurez Valley",
+  "Indian army rescue",
+  "Himalayan winter",
+  "Kashmir snow",
+  "Indian Kashmir",
+  "snowbound village",
+  "avalanche debris",
+  "Kashmir mountains"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "At least 65 people are feared dead after a massive avalanche buried a remote village in Indian Kashmir.",
+   "src": "Yahoo",
+   "vis": {
+    "type": "headline",
+    "kicker": "KASHMIR TRAGEDY",
+    "big": "65 Feared Dead | In Avalanche",
+    "sub": "Remote village buried under snow",
+    "subAt": "village",
+    "photo": "img-0.jpg",
+    "see": "Gurez Valley",
+    "credit": "File photo: Journo Mohsin, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "01-photo",
+   "text": "The disaster struck Gund Gul village in the Gurez valley amid the worst winter storm in decades.",
+   "src": "RTÉ Ireland",
+   "vis": {
+    "type": "photo",
+    "photo": "img-1.jpg",
+    "caption": "Gund Gul village buried",
+    "sub": "Worst winter in decades",
+    "at": "Gund",
+    "see": "Himalayas snow",
+    "credit": "File photo: Bhavesh260901, CC BY 4.0"
+   },
+   "say": "The disaster struck Gund Gul village in the goor-ez valley amid the worst winter storm in decades."
+  },
+  {
+   "id": "02-number",
+   "text": "Local officials say rescue teams have recovered 28 bodies so far from the snow.",
+   "src": "Yahoo",
+   "vis": {
+    "type": "number",
+    "title": "Bodies Recovered",
+    "items": [
+     {
+      "value": "28",
+      "label": "bodies found",
+      "at": "28"
+     }
+    ]
+   }
+  },
+  {
+   "id": "03-quote",
+   "text": "Heavy snowfall and blocked roads are severely hampering the rescue operations.",
+   "src": "The Guardian",
+   "vis": {
+    "type": "quote",
+    "quote": "heavy snowfall and adverse weather conditions are hampering rescue operations",
+    "who": "Nazir Ahmad Khan, lawmaker",
+    "at": "snowfall"
+   }
+  },
+  {
+   "id": "04-headline",
+   "text": "Chief Minister Omar Abdullah says the death toll is expected to climb to around 60.",
+   "src": "The Guardian",
+   "vis": {
+    "type": "headline",
+    "kicker": "OFFICIAL TOLL",
+    "big": "Death Toll Expected | To Cross 60",
+    "sub": "Search operations continue",
+    "subAt": "toll",
+    "photo": "img-2.jpg",
+    "see": "Omar Abdullah",
+    "credit": "File photo: Pauljemes, CC0"
+   },
+   "say": "Chief Minister Omar ab-duulla says the death toll is expected to climb to around 60."
+  },
+  {
+   "id": "05-outro",
+   "text": "How can authorities better protect mountain villages from sudden avalanches? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How do we protect mountain villages from avalanches?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Journo Mohsin, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Gurez_Valley_09.jpg",
+   "title": "Gurez Valley 09.jpg",
+   "q": "Gurez Valley"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: Bhavesh260901, CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Himalayas_snow_capped_peak.jpg",
+   "title": "Himalayas snow capped peak.jpg",
+   "q": "Himalayas snow"
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: Pauljemes, CC0",
+   "page": "https://commons.wikimedia.org/wiki/File:Chief_minster_omar_abdullah_GIVING_AWARD.jpg",
+   "title": "Chief minster omar abdullah GIVING AWARD.jpg",
+   "q": "Omar Abdullah"
+  },
+  {
+   "file": "img-3.jpg",
+   "credit": "File photo: Journo Mohsin, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Gurez_Valley_06.jpg",
+   "title": "Gurez Valley 06.jpg",
+   "q": "Gurez Valley"
+  },
+  {
+   "file": "img-4.jpg",
+   "credit": "File photo: Siva301in, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Garhwal_Himalayas_snow_layer.jpg",
+   "title": "Garhwal Himalayas snow layer.jpg",
+   "q": "Himalayas snow"
+  }
+ ],
+ "clips": [],
+ "ipa": {
+  "goor-ez": "ɡʊˈɹɛz",
+  "ab-duulla": "æbˈdʊlə"
+ },
+ "ms_voice": "en-US-Serena:DragonHDLatestNeural",
+ "ms_fallback": "en-US-SerenaMultilingualNeural",
+ "ms_rate": "+0%",
+ "ms_pitch": "+0Hz",
+ "ms_volume": "+0%",
+ "ms_punch": "soft"
+}
