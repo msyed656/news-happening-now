@@ -1,0 +1,193 @@
+{
+ "id": "1309-short",
+ "flavor": "care",
+ "format": "short",
+ "style": "editorial",
+ "tone": "conflict",
+ "comp": "studio",
+ "voice": "ms:en-US-SerenaMultilingualNeural",
+ "date": "Dec 31, 2026",
+ "region": "United States",
+ "title": "Trump Signs Law Banning Chinese Cars In US Until 2042 #shorts",
+ "story": "Trump signs legislation to ban Chinese cars through at least 2042",
+ "sources": [
+  "The Independent: https://www.independent.co.uk/news/world/americas/donald-trump-chinese-cars-ban-congress-b3110471.html",
+  "nine.com.au: https://www.nine.com.au/world-news/usa/trump-signs-ban-chinese-cars-us-2042-20261231-p61pk1.html",
+  "BBC: https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
+  "Yahoo: https://www.yahoo.com/news/politics/articles/trump-signs-law-banning-chinese-094509124.html",
+  "The Guardian: https://www.theguardian.com/world/2026/dec/31/us-bans-chinese-car-sales-until-at-least-2042-trump-signs-bill"
+ ],
+ "image_queries": [
+  "Donald Trump official portrait",
+  "Chinese cars exhibition"
+ ],
+ "footage_queries": [
+  "US Capitol building Washington DC",
+  "White House exterior Washington DC",
+  "Chinese electric vehicles showroom",
+  "Detroit auto show floor",
+  "cargo ships port container terminal",
+  "copper metal manufacturing factory",
+  "Beijing street scene Ministry of Foreign Affairs",
+  "Washington DC lawmakers press conference",
+  "auto assembly line robot arms",
+  "commercial highway traffic United States"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "President Donald Trump signed a law to ban Chinese cars in the United States through at least 2042.",
+   "src": "The Independent",
+   "vis": {
+    "type": "headline",
+    "kicker": "CAR BAN",
+    "big": "Chinese Cars | Banned To 2042",
+    "sub": "Connected Vehicle Security Act",
+    "subAt": "Act",
+    "photo": "img-0.jpg",
+    "see": "Donald Trump",
+    "credit": "File photo: Shealeah Craighead, Public domain"
+   }
+  },
+  {
+   "id": "01-photo",
+   "text": "The new rules also target vehicles and software linked to Russia, Iran, and North Korea.",
+   "src": "BBC",
+   "vis": {
+    "type": "photo",
+    "photo": "img-1.jpg",
+    "caption": "Global software restrictions",
+    "subAt": "software",
+    "see": "White House exterior Washington DC",
+    "credit": "File photo: Miscellaneous Items in High Demand, PPOC, Library of Congres, Public domain"
+   },
+   "say": "The new rules also target vehicles and software linked to Russia, Iran, and North Cuh-ree-uh."
+  },
+  {
+   "id": "02-quote",
+   "text": "American automakers and the Alliance for Automotive Innovation strongly supported the move.",
+   "src": "nine.com.au",
+   "vis": {
+    "type": "quote",
+    "quote": "America’s auto industry a chance to remain globally competitive",
+    "who": "Alliance for Automotive Innovation",
+    "photo": "clip-0.mp4",
+    "see": "Detroit auto show floor",
+    "credit": "FILE FOOTAGE: Donald J. Trump, 2017, Public domain",
+    "bg": "clip-0.mp4"
+   }
+  },
+  {
+   "id": "03-headline",
+   "text": "China said the US has violated market rules and overstretched the concept of national security.",
+   "src": "The Guardian",
+   "vis": {
+    "type": "headline",
+    "kicker": "BEIJING RESPONDS",
+    "big": "China Condemns | Trade Measures",
+    "sub": "Strong dissatisfaction expressed",
+    "subAt": "Measures",
+    "photo": "clip-1.mp4",
+    "see": "Beijing street scene Ministry of Foreign Affairs",
+    "credit": "FILE FOOTAGE: Donald J. Trump, 2017, Public domain"
+   }
+  },
+  {
+   "id": "04-number",
+   "text": "Trump also signed a proclamation to impose new tariffs on refined copper imports starting January 1.",
+   "src": "BBC",
+   "vis": {
+    "type": "number",
+    "title": "Copper Tariffs",
+    "items": [
+     {
+      "value": "15%",
+      "label": "Starting January 1"
+     },
+     {
+      "value": "30%",
+      "label": "Doubling a year later"
+     }
+    ],
+    "photo": "clip-2.mp4",
+    "see": "copper metal manufacturing factory",
+    "credit": "FILE FOOTAGE: Donald J. Trump, 2017, Public domain",
+    "bg": "clip-2.mp4"
+   }
+  },
+  {
+   "id": "05-outro",
+   "text": "What trade rules should nations use to keep auto markets fair for everyone? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How should nations keep auto markets fair?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Shealeah Craighead, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Donald_Trump_official_portrait.jpg",
+   "title": "Donald Trump official portrait.jpg",
+   "q": "Donald Trump"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: Miscellaneous Items in High Demand, PPOC, Library of Congres, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:D.C._Washington._White_House._Exterior._1911._View_from_Washington_Monument_LCCN2003680448.jpg",
+   "title": "D.C. Washington. White House. Exterior. 1911. View from Washington Monument LCCN2003680448.jpg",
+   "q": "White House exterior Washington DC"
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: Shealeah Craighead, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Donald_Trump_official_portrait_(3x4a).jpg",
+   "title": "Donald Trump official portrait (3x4a).jpg",
+   "q": "Donald Trump official portrait"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: Donald J. Trump, 2017, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Donald_J._Trump_-_THANK_YOU_to_all_of_the_great_men_and_women_at_the_U.S._Customs_and_Border_Protection_facility_in_Yuma,_Arizona_%26_around_the_United_States!.webm",
+   "title": "Donald J. Trump - THANK YOU to all of the great men and women at the U.S. Customs and Border Protection facility in Yuma, Arizona & around the United States!.webm",
+   "q": "Donald Trump",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: Donald J. Trump, 2017, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Donald_J._Trump_-_THANK_YOU_to_all_of_the_great_men_and_women_at_the_U.S._Customs_and_Border_Protection_facility_in_Yuma,_Arizona_%26_around_the_United_States!.webm",
+   "title": "Donald J. Trump - THANK YOU to all of the great men and women at the U.S. Customs and Border Protection facility in Yuma, Arizona & around the United States!.webm",
+   "q": "Donald Trump",
+   "seg": 1
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "FILE FOOTAGE: Donald J. Trump, 2017, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Donald_J._Trump_-_THANK_YOU_to_all_of_the_great_men_and_women_at_the_U.S._Customs_and_Border_Protection_facility_in_Yuma,_Arizona_%26_around_the_United_States!.webm",
+   "title": "Donald J. Trump - THANK YOU to all of the great men and women at the U.S. Customs and Border Protection facility in Yuma, Arizona & around the United States!.webm",
+   "q": "Donald Trump",
+   "seg": 2
+  }
+ ],
+ "ipa": {
+  "Cuh-ree-uh": "kəˈɹiːə"
+ },
+ "ms_voice": "en-US-Serena:DragonHDLatestNeural",
+ "ms_fallback": "en-US-SerenaMultilingualNeural",
+ "ms_rate": "+0%",
+ "ms_pitch": "+0Hz",
+ "ms_volume": "+0%",
+ "ms_punch": "soft"
+}
