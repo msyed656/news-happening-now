@@ -1,0 +1,175 @@
+{
+ "id": "0322-short",
+ "flavor": "news",
+ "format": "short",
+ "style": "journalism",
+ "tone": "tragedy",
+ "comp": "studio",
+ "voice": "ms:en-US-SerenaMultilingualNeural",
+ "date": "Dec 31, 2026",
+ "region": "Stanley, New Mexico",
+ "title": "New Mexico Report Blames Authorities For Epstein Ranch Abuse #shorts",
+ "story": "Institutional failure allowed for Epstein abuse at New Mexico ranch, new report shows",
+ "sources": [
+  "The Guardian: https://www.theguardian.com/us-news/2026/dec/30/jeffrey-epstein-report-new-mexico-ranch",
+  "FOX 26 Houston: https://www.fox26houston.com/news/jeffrey-epstein-new-mexico-ranch"
+ ],
+ "image_queries": [
+  "Stanley New Mexico",
+  "Zorro Ranch"
+ ],
+ "footage_queries": [
+  "New Mexico desert ranch",
+  "Stanley New Mexico landscape",
+  "New Mexico State Capitol",
+  "New Mexico court",
+  "Jeffrey Epstein estate",
+  "New Mexico flag",
+  "New Mexico police",
+  "New Mexico town",
+  "New Mexico government building",
+  "New Mexico road"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "Officials allowed decades of abuse at Jeffrey Epstein's ranch by looking the other way.",
+   "src": "The Guardian",
+   "vis": {
+    "type": "headline",
+    "kicker": "RANCH ABUSE",
+    "big": "Decades of Abuse | Unchecked at Ranch",
+    "sub": "New report blames officials",
+    "subAt": "report",
+    "photo": "img-4.jpg",
+    "see": "Stanley New Mexico",
+    "credit": "File photo: U.S. Department of Justice, Public domain"
+   }
+  },
+  {
+   "id": "01-photo",
+   "text": "The New Mexico Survivors Truth Commission released a nearly year long study on Wednesday.",
+   "src": "FOX 26 Houston",
+   "vis": {
+    "type": "photo",
+    "photo": "img-0.jpg",
+    "caption": "Commission releases final report",
+    "at": "commission",
+    "see": "New Mexico State Capitol",
+    "credit": "File photo: Ken Lund, CC BY-SA 2.0"
+   }
+  },
+  {
+   "id": "02-photo",
+   "text": "Reports say Epstein and Ghislaine Maxwell regularly brought young women and girls to Zorro Ranch for trafficking.",
+   "src": "The Guardian",
+   "vis": {
+    "type": "photo",
+    "photo": "img-1.jpg",
+    "caption": "Zorro Ranch in Stanley",
+    "at": "Zorro",
+    "see": "Zorro Ranch",
+    "credit": "File photo: U.S. Department of Justice, Public domain"
+   },
+   "say": "Reports say Epstein and Ghee-len Maxwell regularly brought young women and girls to Zorro Ranch for trafficking."
+  },
+  {
+   "id": "03-number",
+   "text": "The report includes 18 recommendations to tighten laws and extend the statute of limitations for victims.",
+   "src": "FOX 26 Houston",
+   "vis": {
+    "type": "number",
+    "title": "Report Recommendations",
+    "items": [
+     {
+      "value": "18",
+      "label": "recommendations made",
+      "at": "18"
+     }
+    ]
+   }
+  },
+  {
+   "id": "04-photo",
+   "text": "And the New Mexico Department of Justice asks any other witnesses to come forward now.",
+   "src": "FOX 26 Houston",
+   "vis": {
+    "type": "photo",
+    "photo": "img-2.jpg",
+    "caption": "Department of Justice investigation",
+    "at": "Justice",
+    "see": "New Mexico police",
+    "credit": "File photo: PatrykTBrown, CC0"
+   }
+  },
+  {
+   "text": "According to The Guardian, the commission issued at least two dozen subpoenas to federal and state agencies, banks, and businesses during their nearly year-long investigation into the ranch.",
+   "src": "The Guardian",
+   "vis": {
+    "type": "photo",
+    "photo": "img-3.jpg",
+    "caption": "Commission Issues Subpoenas",
+    "see": "New Mexico state building",
+    "credit": "File photo: AllenS, Public domain"
+   },
+   "id": "05-photo"
+  },
+  {
+   "id": "06-outro",
+   "text": "How do we stop powerful people from evading justice for decades? Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How do we stop powerful people evading justice?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Ken Lund, CC BY-SA 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:New_Mexico_State_Capitol,_Santa_Fe,_New_Mexico.jpg",
+   "title": "New Mexico State Capitol, Santa Fe, New Mexico.jpg",
+   "q": "New Mexico State Capitol"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: U.S. Department of Justice, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:GX-328_-_Zorro_Ranch,_NM_-_Dirt_road_under_a_wooden_gate_with_a_letter_Z_above_it.jpg",
+   "title": "GX-328 - Zorro Ranch, NM - Dirt road under a wooden gate with a letter Z above it.jpg",
+   "q": "Zorro Ranch"
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: PatrykTBrown, CC0",
+   "page": "https://commons.wikimedia.org/wiki/File:Albuquerque_New_Mexico_Police_Mounted_Unit_at_the_University_of_New_Mexico.jpg",
+   "title": "Albuquerque New Mexico Police Mounted Unit at the University of New Mexico.jpg",
+   "q": "New Mexico police"
+  },
+  {
+   "file": "img-3.jpg",
+   "credit": "File photo: AllenS, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:New_Mexico_State_University_Music_Building,_Armory%E2%80%93Gymnasium.jpg",
+   "title": "New Mexico State University Music Building, Armory–Gymnasium.jpg",
+   "q": "New Mexico state building"
+  },
+  {
+   "file": "img-4.jpg",
+   "credit": "File photo: U.S. Department of Justice, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:EFTA00028566_-_Aerial_view_of_Zorro_Ranch_mansion_in_New_Mexico.jpg",
+   "title": "EFTA00028566 - Aerial view of Zorro Ranch mansion in New Mexico.jpg",
+   "q": "Zorro Ranch"
+  }
+ ],
+ "clips": [],
+ "ipa": {
+  "Ghee-len": "ɡiːˈlɛn"
+ },
+ "ms_voice": "en-US-Serena:DragonHDLatestNeural",
+ "ms_fallback": "en-US-SerenaMultilingualNeural",
+ "ms_rate": "+0%",
+ "ms_pitch": "+0Hz",
+ "ms_volume": "+0%",
+ "ms_punch": "soft"
+}
