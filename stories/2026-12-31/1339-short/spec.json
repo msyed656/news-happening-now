@@ -1,0 +1,175 @@
+{
+ "id": "1339-short",
+ "flavor": "news",
+ "format": "short",
+ "style": "journalism",
+ "tone": "tragedy",
+ "comp": "studio",
+ "voice": "ms:en-US-BrianNeural",
+ "date": "Dec 31, 2026",
+ "region": "Kashmir",
+ "title": "Deadly Avalanche Buries Village in Kashmir #shorts",
+ "story": "Deadly Avalanche Smothers Village in Kashmir",
+ "sources": [
+  "BBC: https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
+  "The Guardian: https://www.theguardian.com/world/2026/dec/31/people-dead-in-kashmir-avalanche-gg-sheikh-heaviest-snowfall-in-decades",
+  "DW: https://www.dw.com/en/india-news-scores-feared-dead-after-avalanche-buries-kashmir-village/live-80323748?maca=en-rss-en-all-1573-rdf",
+  "ABC News: https://abcnews.com/International/wireStory/60-trapped-after-avalanche-sweeps-himalayan-village-kashmir-139277140",
+  "CBS News: https://www.cbsnews.com/news/india-avalanche-himalayas-kashmir-gurez-deaths-rescue-operation/"
+ ],
+ "image_queries": [
+  "Gurez Valley",
+  "Kashmir snowstorm"
+ ],
+ "footage_queries": [
+  "Gurez Valley snow",
+  "Kashmir avalanche rescue",
+  "Indian Army Kashmir",
+  "Kashmir winter storm",
+  "Himalayas snow",
+  "Kashmir mountains",
+  "NDRF rescue team",
+  "Gurez Kashmir",
+  "Kashmir snow",
+  "Jammu and Kashmir police"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "A massive avalanche struck and buried a remote village in Kashmir, trapping residents.",
+   "src": "BBC, The Guardian",
+   "vis": {
+    "type": "headline",
+    "kicker": "KASHMIR DISASTER",
+    "big": "Avalanche Buries|Remote Village",
+    "sub": "BBC reports heavy casualties",
+    "subAt": "avalanche",
+    "photo": "img-0.jpg",
+    "see": "Gurez Valley",
+    "credit": "File photo: Journo Mohsin, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "01-photo",
+   "text": "The disaster hit GG Sheikh village in the Gurez valley on Thursday.",
+   "src": "BBC, DW, CBS News",
+   "vis": {
+    "type": "photo",
+    "photo": "img-1.jpg",
+    "caption": "Gurez valley hit hard",
+    "at": "Gurez",
+    "see": "Kashmir mountains",
+    "credit": "File photo: Sahil Hossyan, CC BY 4.0"
+   },
+   "say": "The disaster hit GG Sheikh village in the goo-REHS valley on Thursday."
+  },
+  {
+   "id": "02-quote",
+   "text": "Lawmaker Nazir Ahmad Khan says the entire village came under the avalanche.",
+   "src": "BBC",
+   "vis": {
+    "type": "quote",
+    "quote": "The entire village has come under an avalanche.",
+    "who": "Nazir Ahmad Khan, Lawmaker",
+    "at": "says",
+    "photo": "img-2.jpg",
+    "see": "Gurez Valley",
+    "credit": "File photo: Journo Mohsin, CC BY-SA 4.0"
+   },
+   "say": "Lawmaker nuh-zeer ah-mahd Khan says the entire village came under the avalanche."
+  },
+  {
+   "id": "03-number",
+   "text": "DW and ABC News say at least 65 people have been killed, with dozens more missing.",
+   "src": "DW, ABC News",
+   "vis": {
+    "type": "number",
+    "title": "Reported Toll",
+    "items": [
+     {
+      "value": "65",
+      "label": "deaths reported",
+      "at": "65"
+     }
+    ]
+   }
+  },
+  {
+   "id": "04-photo",
+   "text": "Police say heavy snowfall and adverse weather are severely hampering rescue operations.",
+   "src": "The Guardian, DW",
+   "vis": {
+    "type": "photo",
+    "photo": "img-3.jpg",
+    "caption": "Rescue hampered by snow",
+    "at": "snowfall",
+    "see": "Kashmir snowstorm",
+    "credit": "File photo: Journo Mohsin, CC BY-SA 4.0"
+   }
+  },
+  {
+   "text": "According to BBC reports, more than one thousand tourists were evacuated from Sonamarg during the severe winter weather across the region.",
+   "src": "BBC",
+   "vis": {
+    "type": "photo",
+    "photo": "img-0.jpg",
+    "caption": "Tourist Evacuations",
+    "see": "evacuated tourists",
+    "credit": "File photo: Journo Mohsin, CC BY-SA 4.0"
+   },
+   "id": "05-photo"
+  },
+  {
+   "id": "06-outro",
+   "text": "How do rescue teams safely reach remote villages during historic winter storms? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How do rescue teams reach remote villages in storms?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Journo Mohsin, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Gurez_Valley_04.jpg",
+   "title": "Gurez Valley 04.jpg",
+   "q": "Gurez Valley"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: Sahil Hossyan, CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Mountains_in_Kashmir.jpg",
+   "title": "Mountains in Kashmir.jpg",
+   "q": "Kashmir mountains"
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: Journo Mohsin, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Gurez_Valley_03.jpg",
+   "title": "Gurez Valley 03.jpg",
+   "q": "Gurez Valley"
+  },
+  {
+   "file": "img-3.jpg",
+   "credit": "File photo: Journo Mohsin, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Gurez_Valley_08.jpg",
+   "title": "Gurez Valley 08.jpg",
+   "q": "Gurez Valley"
+  }
+ ],
+ "clips": [],
+ "ipa": {
+  "goo-REHS": "ɡʊˈɹɛz",
+  "nuh-zeer": "nəˈzɪɹ",
+  "ah-mahd": "ɑːˈmɑːd"
+ },
+ "ms_voice": "en-US-Brian:DragonHDLatestNeural",
+ "ms_fallback": "en-US-BrianNeural",
+ "ms_rate": "+0%",
+ "ms_pitch": "+0Hz",
+ "ms_volume": "+0%",
+ "ms_punch": "soft"
+}
