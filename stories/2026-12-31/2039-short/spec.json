@@ -1,0 +1,230 @@
+{
+ "id": "2039-short",
+ "flavor": "care",
+ "format": "short",
+ "style": "journalism",
+ "tone": "serious",
+ "comp": "studio",
+ "voice": "ms:en-US-BrianNeural",
+ "date": "Dec 31, 2026",
+ "region": "Virginia",
+ "title": "Virginia Declares Cyber Emergency After Hacks #shorts",
+ "story": "Virginia declares state of emergency, deploys National Guard over cyberattacks",
+ "sources": [
+  "UA.NEWS: https://ua.news/en/dovkolo-svitu/gubernatorka-virdzhiniyi-ogolosila-nadzvichainii-stan-cherez-kiberataki-upi",
+  "WTOP: https://wtop.com/virginia/2026/12/virginia-governor-declares-state-of-emergency-over-escalating-cyberattacks/",
+  "Fox News: https://www.foxnews.com/politics/virginia-governor-declares-state-of-emergency-cyberattacks-plague-government-agencies",
+  "Mashable: https://mashable.com/tech/wyoming-ai-cyberattack-state-of-emergency",
+  "Anadolu Agency: https://www.aa.com.tr/en/americas/us-state-of-virginia-declares-state-of-emergency-over-escalating-cyber-threats/4177380"
+ ],
+ "image_queries": [
+  "Virginia State Capitol",
+  "Abigail Spanberger"
+ ],
+ "footage_queries": [
+  "Virginia State Capitol building",
+  "Virginia National Guard soldiers",
+  "computer server racks",
+  "cybersecurity operations center",
+  "Virginia Department of Social Services",
+  "Governor Abigail Spanberger",
+  "digital security data",
+  "computer code screen",
+  "law enforcement computers",
+  "emergency command center"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "Virginia declared a state of emergency after a wave of cyberattacks hit government agencies.",
+   "src": "Fox News",
+   "vis": {
+    "type": "headline",
+    "kicker": "CYBER EMERGENCY",
+    "big": "Virginia Hit By | Wave Of Hacks",
+    "sub": "State of emergency declared",
+    "subAt": "emergency",
+    "photo": "img-3.jpg",
+    "see": "Virginia State Capitol",
+    "credit": "File photo: Martin Falbisoner, CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "01-photo",
+   "text": "Governor Abigail Spanberger signed the order after attacks targeted social services and wildlife systems.",
+   "src": "Fox News",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-0.mp4",
+    "see": "Abigail Spanberger",
+    "caption": "Governor Abigail Spanberger",
+    "at": "Spanberger",
+    "credit": "FILE FOOTAGE: NationalGuard, 2017, CC BY 3.0"
+   }
+  },
+  {
+   "id": "02-number",
+   "text": "Mashable reports a 3,000 percent increase in global breach incidents since December first.",
+   "src": "Mashable",
+   "vis": {
+    "type": "number",
+    "title": "Global Increase",
+    "items": [
+     {
+      "value": "3,000",
+      "label": "increase in breach incidents",
+      "at": "3,000"
+     }
+    ],
+    "bg": "clip-3.mp4",
+    "credit": "FILE FOOTAGE: 780th Military Intelligence Brigade (Cyber), 2024, Public domain (US government, DVIDS)"
+   }
+  },
+  {
+   "id": "03-photo",
+   "text": "The emergency order mobilizes resources and places Virginia National Guard members on active duty.",
+   "src": "Anadolu Agency",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-1.mp4",
+    "see": "Virginia National Guard",
+    "caption": "Virginia National Guard mobilized",
+    "at": "mobilizes",
+    "credit": "FILE FOOTAGE: NationalGuard, 2017, CC BY 3.0"
+   }
+  },
+  {
+   "id": "04-quote",
+   "text": "Governor Spanberger said the cyber threats are growing in frequency and sophistication.",
+   "src": "WTOP",
+   "vis": {
+    "type": "quote",
+    "quote": "The cyber threats facing our Commonwealth are growing in both frequency and sophistication",
+    "who": "Governor Abigail Spanberger",
+    "at": "growing",
+    "bg": "clip-4.mp4",
+    "credit": "FILE FOOTAGE: U.S. Army Network Enterprise Technology Command, 2024, Public domain (US government, DVIDS)"
+   }
+  },
+  {
+   "id": "05-headline",
+   "text": "State agencies must report all cyber incidents to Virginia's new Cyber Center.",
+   "src": "Fox News",
+   "vis": {
+    "type": "headline",
+    "kicker": "NEW DEFENSES",
+    "big": "State Agencies | Report All Threats",
+    "sub": "New Cyber Center steps in",
+    "subAt": "Center",
+    "photo": "clip-2.mp4",
+    "see": "computer server room",
+    "credit": "FILE FOOTAGE: NationalGuard, 2017, CC BY 3.0"
+   }
+  },
+  {
+   "id": "06-outro",
+   "text": "How can states better protect critical public services from digital attacks? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How can states stop cyberattacks?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Jefferson Lab, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Abigail_Spanberger_at_JLDC_Groundbreaking_Event.jpg",
+   "title": "Abigail Spanberger at JLDC Groundbreaking Event.jpg",
+   "q": "Abigail Spanberger"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: Capt. Jenny K.Hartsock, Virginia National Guard Public Affai, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Virginia_Defense_Force_and_National_Guard_communications_exercise.jpg",
+   "title": "Virginia Defense Force and National Guard communications exercise.jpg",
+   "q": "Virginia National Guard"
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: FOTO:Fortepan — ID 76098: Adományozó/Donor: Erdei Katalin. a, CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Computer,_server_room,_engineer_Fortepan_76098.jpg",
+   "title": "Computer, server room, engineer Fortepan 76098.jpg",
+   "q": "computer server room"
+  },
+  {
+   "file": "img-3.jpg",
+   "credit": "File photo: Martin Falbisoner, CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Virginia_State_Capitol_late_morning.JPG",
+   "title": "Virginia State Capitol late morning.JPG",
+   "q": "Virginia State Capitol"
+  },
+  {
+   "file": "img-4.jpg",
+   "credit": "File photo: U.S. House of Representatives, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Rep._Abigail_Spanberger_-_118th_Congress.jpg",
+   "title": "Rep. Abigail Spanberger - 118th Congress.jpg",
+   "q": "Abigail Spanberger"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: NationalGuard, 2017, CC BY 3.0",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Virginia_National_Guard_members_depart_for_the_U.S._Virgin_Islands_Hurricane_Maria_Response.webm",
+   "title": "Virginia National Guard members depart for the U.S. Virgin Islands Hurricane Maria Response.webm",
+   "q": "Virginia National Guard soldiers",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: NationalGuard, 2017, CC BY 3.0",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Virginia_National_Guard_members_depart_for_the_U.S._Virgin_Islands_Hurricane_Maria_Response.webm",
+   "title": "Virginia National Guard members depart for the U.S. Virgin Islands Hurricane Maria Response.webm",
+   "q": "Virginia National Guard soldiers",
+   "seg": 1
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "FILE FOOTAGE: NationalGuard, 2017, CC BY 3.0",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Virginia_National_Guard_members_depart_for_the_U.S._Virgin_Islands_Hurricane_Maria_Response.webm",
+   "title": "Virginia National Guard members depart for the U.S. Virgin Islands Hurricane Maria Response.webm",
+   "q": "Virginia National Guard soldiers",
+   "seg": 2
+  },
+  {
+   "file": "clip-3.mp4",
+   "credit": "FILE FOOTAGE: 780th Military Intelligence Brigade (Cyber), 2024, Public domain (US government, DVIDS)",
+   "old": true,
+   "rel": true,
+   "page": "https://www.dvidshub.net/video/914379/avengercon-viii-capt-jacob-heybey",
+   "title": "AvengerCon VIII - Capt. Jacob HeyBey",
+   "q": "cybersecurity operations center",
+   "seg": 0
+  },
+  {
+   "file": "clip-4.mp4",
+   "credit": "FILE FOOTAGE: U.S. Army Network Enterprise Technology Command, 2024, Public domain (US government, DVIDS)",
+   "old": true,
+   "rel": true,
+   "page": "https://www.dvidshub.net/video/910518/modernized-netcom-drives-digital-modernization-efforts-army",
+   "title": "Modernized NETCOM drives digital modernization efforts for Army",
+   "q": "digital security data",
+   "seg": 0
+  }
+ ],
+ "ms_voice": "en-US-Brian:DragonHDLatestNeural",
+ "ms_fallback": "en-US-BrianNeural",
+ "ms_rate": "+0%",
+ "ms_pitch": "+0Hz",
+ "ms_volume": "+0%",
+ "ms_punch": "soft"
+}
