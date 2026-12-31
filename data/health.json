@@ -1,23 +1,6 @@
 {
  "checks": [
   {
-   "at": "2026-12-25T16:32:19.102Z",
-   "ok": false,
-   "problems": [
-    {
-     "what": "4-hourly long-form is late",
-     "detail": "last one uploaded 7.5 h ago: https://youtube.com/shorts/rUWpD8sm2pE"
-    },
-    {
-     "what": "Run 51801406891 failed",
-     "detail": "The script did not pass the format gate.",
-     "fix": "retry",
-     "log": "make\tMake the video\t2026-12-25T16:14:13.2019913Z if (long ? spoken < 1100 : spoken < 80 || spoken > 160) throw new Error(`bad length ${spoken} words`);\nmake\tMake the video\t2026-12-25T16:14:13.2020627Z Error: bad length 1094 words\nmake\tMake the video\t2026-12-25T16:14:13.2121338Z ##[error]Process completed with exit code 1."
-    }
-   ],
-   "actions": []
-  },
-  {
    "at": "2026-12-25T16:55:17.402Z",
    "ok": false,
    "problems": [
@@ -10026,7 +10009,30 @@
     }
    ],
    "actions": []
+  },
+  {
+   "at": "2026-12-31T07:53:29.360Z",
+   "ok": false,
+   "problems": [
+    {
+     "what": "4-hourly long-form is late",
+     "detail": "last one uploaded 21.0 h ago: https://youtube.com/shorts/SPS_QSMAJR4"
+    },
+    {
+     "what": "Run 52913341850 failed",
+     "detail": "No story passed the fact check this hour (fewer than 2 independent outlets). Nothing was published, on purpose.",
+     "fix": "retry",
+     "log": "make\tUNKNOWN STEP\t2026-12-31T06:39:09.1767885Z if (!story) throw new Error('no candidate had 2+ independent sources; nothing made');\nmake\tUNKNOWN STEP\t2026-12-31T06:39:09.1769864Z Error: no candidate had 2+ independent sources; nothing made\nmake\tUNKNOWN STEP\t2026-12-31T06:39:09.1878618Z ##[error]Process completed with exit code 1.\nmake\tUNKNOWN STEP\t2026-12-31T06:39:09.8712162Z ^[[36;1mgit commit -qm \"story: $(cat .last-story 2>/dev/null || echo failed run)\"^[[0m\nmake\tUNKNOWN STEP\t2026-12-31T06:39:09.8712685Z ^[[36;1m# several runs can finish together: retry, and on a clash keep this run's records (never fails the run)^[[0m"
+    },
+    {
+     "what": "Run 52907975096 failed",
+     "detail": "Azure voice failed: check AZURE_SPEECH_KEY / region, or the free monthly limit.",
+     "fix": "human",
+     "log": "make\tUNKNOWN STEP\t2026-12-31T06:45:01.9730576Z if (!out) throw new Error('script failed the format gate');\nmake\tUNKNOWN STEP\t2026-12-31T06:45:01.9731647Z Error: script failed the format gate\nmake\tUNKNOWN STEP\t2026-12-31T06:45:01.9855204Z ##[error]Process completed with exit code 1.\nmake\tUNKNOWN STEP\t2026-12-31T06:45:02.6303273Z ^[[36;1mgit commit -qm \"story: $(cat .last-story 2>/dev/null || echo failed run)\"^[[0m\nmake\tUNKNOWN STEP\t2026-12-31T06:45:02.6303863Z ^[[36;1m# several runs can finish together: retry, and on a clash keep this run's records (never fails the run)^[[0m"
+    }
+   ],
+   "actions": []
   }
  ],
- "status": "4-hourly long-form is late; Run 52913341850 failed; Run 52907975096 failed; Run 52902562270 failed"
+ "status": "4-hourly long-form is late; Run 52913341850 failed; Run 52907975096 failed"
 }
