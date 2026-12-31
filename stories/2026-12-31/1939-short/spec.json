@@ -1,0 +1,176 @@
+{
+ "id": "1939-short",
+ "flavor": "news",
+ "format": "short",
+ "style": "editorial",
+ "tone": "tragedy",
+ "comp": "studio",
+ "voice": "ms:en-US-SerenaMultilingualNeural",
+ "date": "Dec 31, 2026",
+ "region": "Cuenca",
+ "title": "Military Plane Crashes Into Building In Ecuador Leaving Two Dead #shorts",
+ "story": "Military plane crashes into building in Ecuador, killing at least 2 airmen",
+ "sources": [
+  "CBS News: https://www.cbsnews.com/news/ecuador-military-plane-crash-building-deaths/",
+  "BNO News: https://bnonews.com/index.php/2026/12/victims-reported-after-military-plane-crashes-into-building-in-cuenca-ecuador/",
+  "News24: https://news24online.com/world/video-massive-fireball-erupts-as-ecuador-military-plane-crashes-into-buildings-at-cuenca-airport/967381/",
+  "Newsweek: https://www.newsweek.com/military-plane-slams-into-ecuador-building-sparking-massive-fire-12899997",
+  "Yahoo: https://www.yahoo.com/news/world/articles/ecuador-military-plane-crashes-buildings-222507258.html"
+ ],
+ "image_queries": [
+  "Mariscal La Mar Airport",
+  "Cuenca Ecuador"
+ ],
+ "footage_queries": [
+  "Cuenca airport",
+  "Cuenca Ecuador building fire",
+  "Ecuador military plane crash",
+  "Mariscal La Mar Airport Cuenca",
+  "Ecuador air force plane",
+  "Cuenca street fire",
+  "Ecuador emergency services",
+  "Cuenca city view",
+  "Ecuador accident site",
+  "Cuenca smoke plume"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "A military plane crashed into a building in southern Ecuador after overshooting the runway.",
+   "src": "BNO News",
+   "vis": {
+    "type": "headline",
+    "kicker": "PLANE CRASH",
+    "big": "Military Plane | Hits Building",
+    "sub": "Southern Ecuador crash",
+    "subAt": "Ecuador",
+    "photo": "img-0.jpg",
+    "see": "Mariscal La Mar Airport",
+    "credit": "File photo: PAULOGARCIA2005, CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "01-quote",
+   "text": "City hall in Cuenca says the aircraft declared an emergency due to a total loss of flight controls.",
+   "src": "CBS News",
+   "vis": {
+    "type": "quote",
+    "quote": "total loss of flight controls",
+    "who": "Cuenca city hall",
+    "at": "controls"
+   },
+   "say": "City hall in Kwenkuh says the aircraft declared an emergency due to a total loss of flight controls."
+  },
+  {
+   "id": "02-photo",
+   "text": "The crash sparked a massive fire in a business zone near the airport in Cuenca.",
+   "src": "News24",
+   "vis": {
+    "type": "photo",
+    "photo": "img-1.jpg",
+    "caption": "Massive fire near airport",
+    "subAt": "fire",
+    "see": "Cuenca Ecuador",
+    "credit": "File photo: Bernard Gagnon, CC BY-SA 3.0"
+   },
+   "say": "The crash sparked a massive fire in a business zone near the airport in Kwenkuh."
+  },
+  {
+   "id": "03-number",
+   "text": "The air force confirmed that five crew members were on board the flight.",
+   "src": "Newsweek",
+   "vis": {
+    "type": "number",
+    "title": "Crew On Board",
+    "items": [
+     {
+      "value": "5",
+      "label": "crew members",
+      "at": "five"
+     }
+    ]
+   }
+  },
+  {
+   "id": "04-headline",
+   "text": "CBS News confirms that Major Morejón Hidalgo Paúl Vicente and 1st Cpl. Cando Pillapa Omar Israel died.",
+   "src": "CBS News",
+   "vis": {
+    "type": "headline",
+    "kicker": "VICTIMS",
+    "big": "Two Airmen | Confirmed Dead",
+    "sub": "Major and corporal killed",
+    "subAt": "dead",
+    "photo": "img-0.jpg",
+    "see": "Mariscal La Mar Airport",
+    "credit": "File photo: PAULOGARCIA2005, CC BY-SA 3.0"
+   },
+   "say": "CBS News confirms that Major Morejón Hidalgo Paúl Vih-sen-tay and 1st Cpl. Cando Pillapa Omar Israel died."
+  },
+  {
+   "id": "05-photo",
+   "text": "Investigators have formed an accident board to determine the cause of the tragedy.",
+   "src": "BNO News",
+   "vis": {
+    "type": "photo",
+    "photo": "img-2.jpg",
+    "caption": "Investigation underway",
+    "subAt": "cause",
+    "see": "Cuenca Ecuador",
+    "credit": "File photo: Cayambe, CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "06-outro",
+   "vis": {
+    "type": "outro",
+    "q": "How do we stop mechanical failures?",
+    "cta": "Follow for news every hour"
+   },
+   "text": "How do we stop mechanical failures? Follow for news every hour.",
+   "src": ""
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: PAULOGARCIA2005, CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:TAME_A320_Mariscal_Lamar_Airport_Cuenca_Ecuador.jpg",
+   "title": "TAME A320 Mariscal Lamar Airport Cuenca Ecuador.jpg",
+   "q": "Mariscal La Mar Airport"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: Bernard Gagnon, CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Cuenca,_Ecuador_01.jpg",
+   "title": "Cuenca, Ecuador 01.jpg",
+   "q": "Cuenca Ecuador"
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: Cayambe, CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Cuenca_Ecuador_pl_de_las_flores.jpg",
+   "title": "Cuenca Ecuador pl de las flores.jpg",
+   "q": "Cuenca Ecuador"
+  },
+  {
+   "file": "img-3.jpg",
+   "credit": "File photo: Bernard Gagnon, CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Cuenca,_Ecuador_02.jpg",
+   "title": "Cuenca, Ecuador 02.jpg",
+   "q": "Cuenca Ecuador"
+  }
+ ],
+ "clips": [],
+ "ipa": {
+  "Kwenkuh": "ˈkwɛŋkə",
+  "Morej": "moʊˈɹɛx",
+  "Vih-sen-tay": "vɪˈsɛnteɪ"
+ },
+ "ms_voice": "en-US-Serena:DragonHDLatestNeural",
+ "ms_fallback": "en-US-SerenaMultilingualNeural",
+ "ms_rate": "+0%",
+ "ms_pitch": "+0Hz",
+ "ms_volume": "+0%",
+ "ms_punch": "soft"
+}
