@@ -1,0 +1,300 @@
+{
+ "id": "1615-short",
+ "flavor": "care",
+ "format": "short",
+ "style": "editorial",
+ "tone": "conflict",
+ "comp": "studio",
+ "voice": "ms:en-US-BrianNeural",
+ "date": "Dec 31, 2026",
+ "region": "Havana, Cuba",
+ "title": "US Intelligence Finds No Cuban Missile Program After Havana Strikes #shorts",
+ "story": "US intelligence has not found that Cuba is developing missiles cited by Trump, sources say",
+ "sources": [
+  "France 24: https://www.france24.com/en/video/20261231-us-intelligence-contradicts-trump-s-justification-for-cuba-strikes",
+  "The Independent: https://www.independent.co.uk/news/world/americas/us-politics/us-intelligence-trump-cuba-missiles-b3110517.html",
+  "International Business Times UK: https://www.ibtimes.co.uk/cia-assessment-cuba-drones-us-mainland-1842117",
+  "Outlook India: https://www.outlookindia.com/international/trump-cuba-strikes-us-intelligence-missile-threat-evidence"
+ ],
+ "image_queries": [
+  "Havana harbor",
+  "Donald Trump"
+ ],
+ "footage_queries": [
+  "Havana Port",
+  "US military",
+  "White House",
+  "Havana skyline",
+  "US Capitol",
+  "CIA headquarters",
+  "Pentagon",
+  "United Nations",
+  "Cuba flags",
+  "Havana streets"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "US intelligence agencies have found no evidence that Cuba is developing missiles to strike the mainland.",
+   "src": "The Independent",
+   "vis": {
+    "type": "headline",
+    "kicker": "NO MISSILES",
+    "big": "Intelligence Found | No Cuban Missiles",
+    "sub": "US agencies report",
+    "subAt": "agencies",
+    "photo": "img-0.jpg",
+    "see": "Havana harbor",
+    "credit": "File photo: Gorupdebesanez, CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "01-photo",
+   "text": "President Trump ordered early morning military strikes on naval sites at the Port of Havana.",
+   "src": "The Independent",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-1.mp4",
+    "see": "Havana harbor",
+    "caption": "Port of Havana strikes",
+    "at": "strikes",
+    "credit": "FILE FOOTAGE: Central Intelligence Agency, Take, Public domain"
+   }
+  },
+  {
+   "id": "02-headline",
+   "text": "Photographs released by officials showed aerial drones and a torpedo shaped weapon, but no missiles.",
+   "src": "International Business Times UK",
+   "vis": {
+    "type": "headline",
+    "kicker": "PHOTOS RELEASED",
+    "big": "Drones Seen | But No Missiles",
+    "sub": "Officials show weapons",
+    "subAt": "show",
+    "photo": "clip-2.mp4",
+    "see": "Donald Trump",
+    "credit": "FILE FOOTAGE: Central Intelligence Agency, Take, Public domain"
+   }
+  },
+  {
+   "id": "03-photo",
+   "text": "A CIA assessment indicated Cuba built drones to defend against a potential incursion, not for an attack.",
+   "src": "International Business Times UK",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-0.mp4",
+    "see": "CIA headquarters",
+    "caption": "CIA drone assessment",
+    "at": "assessment",
+    "credit": "FILE FOOTAGE: Central Intelligence Agency, Take, Public domain"
+   }
+  },
+  {
+   "id": "04-headline",
+   "text": "Benjamin Netanyahu denied giving Trump information on weapons in Cuba, calling such claims fake news.",
+   "src": "The Independent",
+   "vis": {
+    "type": "headline",
+    "kicker": "NETANYAHU DENIES",
+    "big": "Claims Called | Fake News",
+    "sub": "Netanyahu speaks",
+    "subAt": "denied",
+    "photo": "img-3.jpg",
+    "see": "Benjamin Netanyahu",
+    "credit": "File photo: Avi Ohayon, CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "05-outro",
+   "text": "What changes when intelligence and official statements clash like this? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "What changes when official statements clash?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Gorupdebesanez, CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Chevrolet_classic_car_in_Havana_Harbor_(April_2003).jpg",
+   "title": "Chevrolet classic car in Havana Harbor (April 2003).jpg",
+   "q": "Havana harbor"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: Bibliographisches Institut Leipzig, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Havana_Harbor_entrance_(no_caption).jpg",
+   "title": "Havana Harbor entrance (no caption).jpg",
+   "q": "Havana harbor"
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: Shealeah Craighead, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Donald_Trump_official_portrait.jpg",
+   "title": "Donald Trump official portrait.jpg",
+   "q": "Donald Trump"
+  },
+  {
+   "file": "img-3.jpg",
+   "credit": "File photo: Avi Ohayon, CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Benjamin_Netanyahu,_February_2023.jpg",
+   "title": "Benjamin Netanyahu, February 2023.jpg",
+   "q": "Benjamin Netanyahu"
+  },
+  {
+   "file": "img-4.jpg",
+   "credit": "File photo: Wikimedia Commons, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Havana_Harbor_from_a_wharf_I.jpg",
+   "title": "Havana Harbor from a wharf I.jpg",
+   "q": "Havana harbor"
+  },
+  {
+   "file": "img-5.jpg",
+   "credit": "File photo: Basile Morin, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Kim_Jong-un_and_Donald_Trump_impersonators.jpg",
+   "title": "Kim Jong-un and Donald Trump impersonators.jpg",
+   "q": "Donald Trump"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: Central Intelligence Agency, Take, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:President_Carter_Speaking_at_CIA_Headquarters,_16_August_1978.webm",
+   "title": "President Carter Speaking at CIA Headquarters, 16 August 1978.webm",
+   "q": "CIA headquarters",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: Central Intelligence Agency, Take, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:President_Carter_Speaking_at_CIA_Headquarters,_16_August_1978.webm",
+   "title": "President Carter Speaking at CIA Headquarters, 16 August 1978.webm",
+   "q": "CIA headquarters",
+   "seg": 1
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "FILE FOOTAGE: Central Intelligence Agency, Take, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:President_Carter_Speaking_at_CIA_Headquarters,_16_August_1978.webm",
+   "title": "President Carter Speaking at CIA Headquarters, 16 August 1978.webm",
+   "q": "CIA headquarters",
+   "seg": 2
+  },
+  {
+   "file": "clip-3.mp4",
+   "credit": "FILE FOOTAGE: FBI, 2021, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Capitol-violence-91-afo-010621.ogv",
+   "title": "Capitol-violence-91-afo-010621.ogv",
+   "q": "US Capitol",
+   "seg": 0
+  },
+  {
+   "file": "clip-4.mp4",
+   "credit": "FILE FOOTAGE: FBI, 2021, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Capitol-violence-91-afo-010621.ogv",
+   "title": "Capitol-violence-91-afo-010621.ogv",
+   "q": "US Capitol",
+   "seg": 1
+  },
+  {
+   "file": "clip-5.mp4",
+   "credit": "FILE FOOTAGE: U.S. Army video by Capt. Jennifer French, Take, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:SOCIAL-_Screaming_Eagles_Experience_WWII-Era_Military_Breakfast_at_Historic_502nd_PIR_Headquarters_in_Bastogne_(1032987).webm",
+   "title": "SOCIAL- Screaming Eagles Experience WWII-Era Military Breakfast at Historic 502nd PIR Headquarters in Bastogne (1032987).webm",
+   "q": "CIA headquarters",
+   "seg": 0
+  },
+  {
+   "file": "clip-6.mp4",
+   "credit": "FILE FOOTAGE: U.S. Army video by Capt. Jennifer French, Take, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:SOCIAL-_Screaming_Eagles_Experience_WWII-Era_Military_Breakfast_at_Historic_502nd_PIR_Headquarters_in_Bastogne_(1032987).webm",
+   "title": "SOCIAL- Screaming Eagles Experience WWII-Era Military Breakfast at Historic 502nd PIR Headquarters in Bastogne (1032987).webm",
+   "q": "CIA headquarters",
+   "seg": 1
+  },
+  {
+   "file": "clip-7.mp4",
+   "credit": "FILE FOOTAGE: BotaPuntua, 2020, CC BY-SA 4.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:GEOMETRIA_PENTAGONO.webm",
+   "title": "GEOMETRIA PENTAGONO.webm",
+   "q": "Pentagon",
+   "seg": 0
+  },
+  {
+   "file": "clip-8.mp4",
+   "credit": "FILE FOOTAGE: BotaPuntua, 2020, CC BY-SA 4.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:GEOMETRIA_PENTAGONO.webm",
+   "title": "GEOMETRIA PENTAGONO.webm",
+   "q": "Pentagon",
+   "seg": 1
+  },
+  {
+   "file": "clip-9.mp4",
+   "credit": "FILE FOOTAGE: BotaPuntua, 2020, CC BY-SA 4.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:GEOMETRIA_PENTAGONO.webm",
+   "title": "GEOMETRIA PENTAGONO.webm",
+   "q": "Pentagon",
+   "seg": 2
+  },
+  {
+   "file": "clip-10.mp4",
+   "credit": "FILE FOOTAGE: U.S. Army video by Spc. Joshua Holladay, Take, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Tango_Security_Joins_United_Nations_Command_(965548).webm",
+   "title": "Tango Security Joins United Nations Command (965548).webm",
+   "q": "United Nations",
+   "seg": 0
+  },
+  {
+   "file": "clip-11.mp4",
+   "credit": "FILE FOOTAGE: U.S. Army video by Spc. Joshua Holladay, Take, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Tango_Security_Joins_United_Nations_Command_(965548).webm",
+   "title": "Tango Security Joins United Nations Command (965548).webm",
+   "q": "United Nations",
+   "seg": 1
+  },
+  {
+   "file": "clip-12.mp4",
+   "credit": "FILE FOOTAGE: U.S. Army video by Spc. Joshua Holladay, Take, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Tango_Security_Joins_United_Nations_Command_(965548).webm",
+   "title": "Tango Security Joins United Nations Command (965548).webm",
+   "q": "United Nations",
+   "seg": 2
+  }
+ ],
+ "ms_voice": "en-US-Brian:DragonHDLatestNeural",
+ "ms_fallback": "en-US-BrianNeural",
+ "ms_rate": "+0%",
+ "ms_pitch": "+0Hz",
+ "ms_volume": "+0%",
+ "ms_punch": "soft"
+}
