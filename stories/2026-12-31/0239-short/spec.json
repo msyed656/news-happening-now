@@ -1,0 +1,183 @@
+{
+ "id": "0239-short",
+ "flavor": "care",
+ "format": "short",
+ "style": "editorial",
+ "tone": "tragedy",
+ "comp": "studio",
+ "voice": "ms:en-US-BrianNeural",
+ "date": "Dec 31, 2026",
+ "region": "Russia",
+ "title": "At Least 15 Killed in Ukrainian Strike on Kursk Region #shorts",
+ "story": "At Least 15 Killed in Ukrainian Strike on Kursk Region",
+ "sources": [
+  "Meduza: https://meduza.io/en/news/2026/12/30/ukrainian-strike-on-russia-s-kursk-region-kills-at-least-10-people",
+  "Dubai Eye 103.8: https://www.dubaieye1038.com/news/international/15-killed-in-ukrainian-drone-attack-on-russias-kursk-region-governor-says/",
+  "anews: https://www.anews.com.tr/world/2026/12/30/10-killed-in-strike-on-russias-kursk-region-governor"
+ ],
+ "image_queries": [
+  "Kursk region map",
+  "Lgov town"
+ ],
+ "footage_queries": [
+  "Kursk region",
+  "Lgov Russia",
+  "Kursk map",
+  "Russia border",
+  "Kurks town",
+  "Russia region",
+  "Kursk railway",
+  "Lgov station",
+  "Russia substation",
+  "Kursk rescue"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "At least 15 people died after a strike hit the Russian town of Lgov in the Kursk region.",
+   "src": "Dubai Eye 103.8",
+   "vis": {
+    "type": "headline",
+    "kicker": "KURSK STRIKE",
+    "big": "15 Killed in Lgov | Strike Hits Russia",
+    "sub": "Dubai Eye 103.8 reports casualties",
+    "subAt": "Dubai",
+    "photo": "img-0.jpg",
+    "see": "Kursk region",
+    "credit": "File photo: Kremlin.ru, CC BY 4.0"
+   }
+  },
+  {
+   "id": "01-photo",
+   "text": "Meduza reports the attack targeted a police station, a grocery store, and a bus station.",
+   "src": "Meduza",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-0.mp4",
+    "see": "Lgov Russia",
+    "caption": "Locations targeted in Lgov",
+    "at": "targeted",
+    "credit": "FILE FOOTAGE: Wikimedia Commons, mid-, Public domain"
+   }
+  },
+  {
+   "id": "02-quote",
+   "text": "Officials say the victims include a four-year-old girl and her mother who were shopping for New Year.",
+   "src": "Dubai Eye 103.8",
+   "vis": {
+    "type": "quote",
+    "quote": "In the grocery store, packed with people before the holiday, the dead included a four-year-old girl and her mom",
+    "who": "Alexander Khinshtein, Kursk Governor",
+    "at": "include",
+    "bg": "clip-2.mp4",
+    "credit": "FILE FOOTAGE: Wikimedia Commons, mid-, Public domain"
+   }
+  },
+  {
+   "id": "03-number",
+   "text": "An energy facility was also hit, leaving nearly 35,000 customers without electricity across five districts.",
+   "src": "anews",
+   "vis": {
+    "type": "number",
+    "title": "Power Outages",
+    "items": [
+     {
+      "value": "35,000",
+      "label": "customers affected",
+      "at": "35,000"
+     }
+    ],
+    "bg": "clip-0.mp4",
+    "credit": "FILE FOOTAGE: Wikimedia Commons, mid-, Public domain"
+   }
+  },
+  {
+   "id": "04-quote",
+   "text": "Kursk Governor Alexander Khinshtein called the attacks a targeted genocide, anews says.",
+   "src": "anews",
+   "vis": {
+    "type": "quote",
+    "quote": "Strikes on a police station and a store on the square near the train station are a deliberate genocide",
+    "who": "Alexander Khinshtein, Kursk Governor",
+    "at": "genocide",
+    "bg": "clip-2.mp4",
+    "credit": "FILE FOOTAGE: Wikimedia Commons, mid-, Public domain"
+   },
+   "say": "Kursk Governor Alexander Hinshtyne called the attacks a targeted genocide, anews says."
+  },
+  {
+   "id": "05-photo",
+   "text": "Rescuers continue clearing the rubble as emergency crews work in the area.",
+   "src": "Meduza",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-1.mp4",
+    "see": "Kursk rescue",
+    "caption": "Rescuers clear rubble",
+    "at": "rubble",
+    "credit": "FILE FOOTAGE: Wikimedia Commons, mid-, Public domain"
+   }
+  },
+  {
+   "id": "06-outro",
+   "text": "How do we protect civilians when towns near borders become active conflict zones? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How do we protect civilians near borders?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Kremlin.ru, CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Meeting_with_Acting_Governor_of_the_Kursk_Region_-_02.jpg",
+   "title": "Meeting with Acting Governor of the Kursk Region - 02.jpg",
+   "q": "Kursk region"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: Wikimedia Commons, mid-, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Ukrainian_assault_on_Russian_position,_possibly_in_Kursk.webm",
+   "title": "Ukrainian assault on Russian position, possibly in Kursk.webm",
+   "q": "Kursk map",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: Wikimedia Commons, mid-, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Ukrainian_assault_on_Russian_position,_possibly_in_Kursk.webm",
+   "title": "Ukrainian assault on Russian position, possibly in Kursk.webm",
+   "q": "Kursk map",
+   "seg": 1
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "FILE FOOTAGE: Wikimedia Commons, mid-, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Ukrainian_assault_on_Russian_position,_possibly_in_Kursk.webm",
+   "title": "Ukrainian assault on Russian position, possibly in Kursk.webm",
+   "q": "Kursk map",
+   "seg": 2
+  }
+ ],
+ "ipa": {
+  "Lgov": "əlɡˈoʊv",
+  "Hinshtyne": "hˈɪnʃtaɪn"
+ },
+ "ms_voice": "en-US-Brian:DragonHDLatestNeural",
+ "ms_fallback": "en-US-BrianNeural",
+ "ms_rate": "+0%",
+ "ms_pitch": "+0Hz",
+ "ms_volume": "+0%",
+ "ms_punch": "soft"
+}
