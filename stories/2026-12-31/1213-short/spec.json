@@ -1,0 +1,177 @@
+{
+ "id": "1213-short",
+ "flavor": "news",
+ "format": "short",
+ "style": "editorial",
+ "tone": "tragedy",
+ "comp": "studio",
+ "voice": "ms:en-US-BrianNeural",
+ "date": "Dec 31, 2026",
+ "region": "Kashmir",
+ "title": "Around 60 Feared Dead After Massive Avalanche Buries Village In Kashmir #shorts",
+ "story": "Around 60 feared killed in avalanche in Indian Kashmir, official says",
+ "sources": [
+  "The Sydney Morning Herald: https://www.smh.com.au/world/asia/around-60-feared-killed-in-avalanche-in-indian-kashmir-20261231-p61pkr.html",
+  "The Daily Star: https://www.thedailystar.net/news/world/news/least-60-feared-killed-avalanche-indian-kashmi-4374401",
+  "Yahoo: https://www.yahoo.com/news/world/articles/60-feared-dead-avalanche-buries-100318193.html",
+  "Anadolu Agency: https://www.aa.com.tr/en/asia-pacific/over-65-feared-dead-after-massive-avalanche-hits-indian-administered-kashmir/4176704",
+  "DW: https://www.dw.com/en/india-news-scores-feared-dead-after-avalanche-buries-kashmir-village/live-80323748?maca=en-rss-en-all-1573-rdf"
+ ],
+ "image_queries": [
+  "Gurez Valley snow",
+  "Kashmir avalanche rescue"
+ ],
+ "footage_queries": [
+  "Kashmir snowstorm",
+  "Gurez valley winter",
+  "Indian Kashmir mountains",
+  "snow avalanche disaster",
+  "Kashmir rescue operation",
+  "Bandipora district snow",
+  "Kashmir winter weather",
+  "NDRF rescue team snow",
+  "Kashmir snow blockage",
+  "Himalayan avalanche area"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "An avalanche buried a remote village in Indian-administered Kashmir.",
+   "src": "The Sydney Morning Herald",
+   "vis": {
+    "type": "headline",
+    "kicker": "KASHMIR DISASTER",
+    "big": "AVALANCHE BURIES\nREMOTE VILLAGE",
+    "sub": "remote village in Kashmir",
+    "subAt": "remote",
+    "photo": "img-0.jpg",
+    "see": "Gurez Valley snow",
+    "credit": "File photo: Sveinn Birkir Björnsson sveinnbirkir, CC0"
+   }
+  },
+  {
+   "id": "01-number",
+   "text": "Yahoo reports about 60 people are feared dead after snow and debris hit GG Sheikh village.",
+   "src": "Yahoo",
+   "vis": {
+    "type": "number",
+    "title": "feared dead",
+    "items": [
+     {
+      "value": "60",
+      "label": "people feared dead",
+      "at": "60"
+     }
+    ]
+   }
+  },
+  {
+   "id": "02-number",
+   "text": "Official figures show 28 bodies have been found so far.",
+   "src": "Yahoo",
+   "vis": {
+    "type": "number",
+    "title": "bodies recovered",
+    "items": [
+     {
+      "value": "28",
+      "label": "bodies found",
+      "at": "28"
+     }
+    ]
+   }
+  },
+  {
+   "id": "03-quote",
+   "text": "Chief Minister Omar Abdullah says all indications are that the death toll will cross 60.",
+   "src": "The Daily Star",
+   "vis": {
+    "type": "quote",
+    "quote": "all indications are that it will cross 60",
+    "who": "Omar Abdullah, Chief Minister",
+    "at": "indications"
+   }
+  },
+  {
+   "id": "04-photo",
+   "text": "Local lawmaker Nazir Ahmad Khan says heavy snowfall is hampering rescue operations.",
+   "src": "The Sydney Morning Herald",
+   "vis": {
+    "type": "photo",
+    "photo": "img-0.jpg",
+    "caption": "heavy snowfall hampers rescue",
+    "at": "heavy",
+    "see": "Kashmir winter storm",
+    "credit": "File photo: Sveinn Birkir Björnsson sveinnbirkir, CC0"
+   },
+   "say": "Local lawmaker Nuh-zeer Ahmad Khan says heavy snowfall is hampering rescue operations."
+  },
+  {
+   "id": "05-list",
+   "text": "Rescue teams from the army, police, and disaster forces are attempting to reach the area.",
+   "src": "DW",
+   "vis": {
+    "type": "list",
+    "title": "rescue teams",
+    "items": [
+     {
+      "label": "army personnel",
+      "at": "army"
+     },
+     {
+      "label": "police forces",
+      "at": "police"
+     },
+     {
+      "label": "disaster teams",
+      "at": "teams"
+     }
+    ]
+   }
+  },
+  {
+   "text": "The Sydney Morning Herald reports that the disaster occurred nearly 200 kilometres from Srinagar at an altitude of about 2400 metres.",
+   "src": "The Sydney Morning Herald",
+   "vis": {
+    "type": "photo",
+    "photo": "img-0.jpg",
+    "caption": "High Altitude Disaster",
+    "see": "Snowy mountain village",
+    "credit": "File photo: Sveinn Birkir Björnsson sveinnbirkir, CC0"
+   },
+   "id": "06-photo",
+   "say": "The Sydney Morning Herald reports that the disaster occurred nearly 200 Kuh-lom-i-terz from Srinagar at an altitude of about 2400 metres."
+  },
+  {
+   "id": "07-outro",
+   "text": "How can rescue teams reach remote snowbound villages faster? Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How can rescue teams reach remote villages faster?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Sveinn Birkir Björnsson sveinnbirkir, CC0",
+   "page": "https://commons.wikimedia.org/wiki/File:The_reflection_of_a_snowy_mountain_village_(Unsplash).jpg",
+   "title": "The reflection of a snowy mountain village (Unsplash).jpg",
+   "q": "Snowy mountain village"
+  }
+ ],
+ "clips": [],
+ "ipa": {
+  "Abdullah": "əbˈdʊlə",
+  "Nuh-zeer": "nəˈzɪɹ",
+  "Kuh-lom-i-terz": "kɪˈlɑːmɪtɚz"
+ },
+ "ms_voice": "en-US-Brian:DragonHDLatestNeural",
+ "ms_fallback": "en-US-BrianNeural",
+ "ms_rate": "+0%",
+ "ms_pitch": "+0Hz",
+ "ms_volume": "+0%",
+ "ms_punch": "soft"
+}
