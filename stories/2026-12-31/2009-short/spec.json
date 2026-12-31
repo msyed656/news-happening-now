@@ -1,0 +1,158 @@
+{
+ "id": "2009-short",
+ "flavor": "mystery",
+ "format": "short",
+ "style": "collage",
+ "tone": "light",
+ "comp": "studio",
+ "voice": "ms:en-US-SerenaMultilingualNeural",
+ "date": "Dec 31, 2026",
+ "region": "Auckland",
+ "title": "Auckland and Sydney Welcome 2027 With Massive Fireworks #shorts",
+ "story": "Fireworks light up Sydney and Auckland as the world welcomes 2027 amid heightened security",
+ "sources": [
+  "Euronews: https://www.euronews.com/video/2026/12/31/new-zealand-welcomes-2027-with-fireworks-over-aucklands-sky-tower",
+  "Daily Sabah: https://www.dailysabah.com/world/asia-pacific/south-pacific-rings-in-2027-fireworks-light-up-auckland-sydney",
+  "France 24: https://www.france24.com/en/culture/20261231-the-world-ushers-in-2027-with-fireworks-and-festivities",
+  "Killeen Daily Herald: https://kdhnews.com/news/world/south-pacific-islands-first-to-welcome-2027-as-fireworks-set-to-light-up-auckland-and/article_ebcd1f43-a756-51ca-a9e4-f1f2e3695867.html",
+  "DW: https://www.dw.com/en/new-year-s-eve-live-world-ushers-in-2027/live-80324032?maca=en-rss-en-all-1573-rdf"
+ ],
+ "image_queries": [
+  "Sydney Harbour Bridge fireworks",
+  "Auckland Sky Tower fireworks"
+ ],
+ "footage_queries": [
+  "Sydney fireworks New Year",
+  "Auckland Sky Tower New Year",
+  "Sydney Harbour Bridge fireworks",
+  "Auckland celebrations",
+  "Sydney New Year Eve",
+  "Auckland New Year fireworks",
+  "Sydney fireworks display",
+  "Auckland Sky Tower",
+  "Sydney Harbour New Year",
+  "Auckland New Year event"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "Auckland and Sydney kicked off global New Year celebrations for 2027 with massive fireworks displays.",
+   "src": "Euronews, Daily Sabah, France 24, Killeen Daily Herald, DW",
+   "vis": {
+    "type": "headline",
+    "kicker": "NEW YEAR 2027",
+    "big": "Auckland And Sydney | Welcome 2027",
+    "sub": "Spectacular fireworks light up the skies",
+    "subAt": "fireworks",
+    "photo": "img-0.jpg",
+    "see": "Sydney Harbour Bridge fireworks",
+    "credit": "File photo: David Shapinsky from Washington, D.C., United States, Public domain"
+   }
+  },
+  {
+   "id": "01-number",
+   "text": "Sydney used more than 9 metric tons of fireworks for a 12-minute midnight display.",
+   "src": "Daily Sabah, France 24, Killeen Daily Herald, DW",
+   "vis": {
+    "type": "number",
+    "title": "Sydney Fireworks",
+    "items": [
+     {
+      "value": "9",
+      "label": "metric tons of fireworks",
+      "at": "9"
+     },
+     {
+      "value": "12",
+      "label": "minute display duration"
+     }
+    ]
+   }
+  },
+  {
+   "id": "02-quote",
+   "text": "Fortunato Foti said the scale of this year is the largest one so far.",
+   "src": "Daily Sabah",
+   "vis": {
+    "type": "quote",
+    "quote": "The scale of this year's New Year's Eve is the largest one so far",
+    "who": "Fortunato Foti, creative director",
+    "at": "largest"
+   }
+  },
+  {
+   "id": "03-photo",
+   "text": "These celebrations took place amid heightened security measures across international locations.",
+   "src": "Euronews, Daily Sabah, France 24, Killeen Daily Herald, DW",
+   "vis": {
+    "type": "photo",
+    "photo": "img-0.jpg",
+    "see": "Sydney New Year crowd security",
+    "caption": "Celebrations amid heightened security",
+    "at": "security",
+    "credit": "File photo: David Shapinsky from Washington, D.C., United States, Public domain"
+   }
+  },
+  {
+   "id": "04-number",
+   "text": "Sydney's display came 16 hours before the ball drop in New York.",
+   "src": "Daily Sabah, Killeen Daily Herald",
+   "vis": {
+    "type": "number",
+    "title": "Time Difference",
+    "items": [
+     {
+      "value": "16",
+      "label": "hours before New York",
+      "at": "16"
+     }
+    ]
+   }
+  },
+  {
+   "text": "France 24 reported that Auckland has a population of about 1.7 million people as the city welcomed the new year on Thursday, December 31, 2026.",
+   "src": "France 24",
+   "vis": {
+    "type": "photo",
+    "photo": "img-1.jpg",
+    "caption": "Auckland New Year",
+    "see": "Auckland city skyline",
+    "credit": "File photo: AnnWoolliams, CC BY-SA 4.0"
+   },
+   "id": "05-photo"
+  },
+  {
+   "id": "06-outro",
+   "text": "How do cities balance massive public celebrations with heightened security? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How do cities balance celebrations with security?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: David Shapinsky from Washington, D.C., United States, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Fireworks,_Sydney_Harbour_Bridge,_2000_Summer_Olympics_closing_ceremony.jpg",
+   "title": "Fireworks, Sydney Harbour Bridge, 2000 Summer Olympics closing ceremony.jpg",
+   "q": "Sydney Harbour Bridge fireworks"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: AnnWoolliams, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Auckland_City_skyline_from_Auckland_Harbour_Bridge.jpg",
+   "title": "Auckland City skyline from Auckland Harbour Bridge.jpg",
+   "q": "Auckland city skyline"
+  }
+ ],
+ "clips": [],
+ "ms_voice": "en-US-Serena:DragonHDLatestNeural",
+ "ms_fallback": "en-US-SerenaMultilingualNeural",
+ "ms_rate": "+0%",
+ "ms_pitch": "+0Hz",
+ "ms_volume": "+0%",
+ "ms_punch": "soft"
+}
