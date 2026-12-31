@@ -1,23 +1,6 @@
 {
  "checks": [
   {
-   "at": "2026-12-25T19:55:30.154Z",
-   "ok": false,
-   "problems": [
-    {
-     "what": "4-hourly long-form is late",
-     "detail": "last one uploaded 10.8 h ago: https://youtube.com/shorts/rUWpD8sm2pE"
-    },
-    {
-     "what": "Run 51821185884 failed",
-     "detail": "The script did not pass the format gate.",
-     "fix": "retry",
-     "log": "make\tUNKNOWN STEP\t2026-12-25T18:44:20.6295687Z (node:4206) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.\nmake\tUNKNOWN STEP\t2026-12-25T18:45:29.0462363Z if (!out) throw new Error('script failed the format gate');\nmake\tUNKNOWN STEP\t2026-12-25T18:45:29.0463200Z Error: script failed the format gate\nmake\tUNKNOWN STEP\t2026-12-25T18:45:29.0556095Z ##[error]Process completed with exit code 1.\nmake\tUNKNOWN STEP\t2026-12-25T18:45:29.6330552Z ^[[36;1mgit commit -qm \"story: $(cat .last-story 2>/dev/null || echo failed run)\"^[[0m\nmake\tUNKNOWN STEP\t2026-12-25T18:45:29.6331040Z ^[[36;1m# several runs can finish together: retry, and on a clash keep this run's records (never fails the run)^[[0m"
-    }
-   ],
-   "actions": []
-  },
-  {
    "at": "2026-12-25T20:06:48.950Z",
    "ok": false,
    "problems": [
@@ -10056,7 +10039,26 @@
     }
    ],
    "actions": []
+  },
+  {
+   "at": "2026-12-31T10:54:07.356Z",
+   "ok": false,
+   "problems": [
+    {
+     "what": "Hourly Short is late",
+     "detail": "last one uploaded 2.1 h ago: https://youtube.com/shorts/kZg_7V8oPeE"
+    },
+    {
+     "what": "Run 52936725473 failed",
+     "detail": "No story passed the fact check this hour (fewer than 2 independent outlets). Nothing was published, on purpose.",
+     "fix": "retry",
+     "log": "make\tUNKNOWN STEP\t2026-12-31T09:38:55.9870121Z (node:3553) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.\nmake\tUNKNOWN STEP\t2026-12-31T09:40:12.9738804Z if (!cands.length && !process.env.BRIEF) throw new Error('no new trending world story found');\nmake\tUNKNOWN STEP\t2026-12-31T09:40:12.9739977Z Error: no new trending world story found\nmake\tUNKNOWN STEP\t2026-12-31T09:40:12.9788482Z ##[error]Process completed with exit code 1.\nmake\tUNKNOWN STEP\t2026-12-31T09:40:13.5261112Z ^[[36;1mgit commit -qm \"story: $(cat .last-story 2>/dev/null || echo failed run)\"^[[0m\nmake\tUNKNOWN STEP\t2026-12-31T09:40:13.5261945Z ^[[36;1m# several runs can finish together: retry, and on a clash keep this run's records (never fails the run)^[[0m"
+    }
+   ],
+   "actions": [
+    "restarted the hourly Short chain"
+   ]
   }
  ],
- "status": "4-hourly long-form is late; Run 52936725473 failed"
+ "status": "Hourly Short is late; Run 52936725473 failed"
 }
