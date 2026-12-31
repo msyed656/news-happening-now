@@ -1,0 +1,243 @@
+{
+ "id": "0408-short",
+ "flavor": "care",
+ "format": "short",
+ "style": "journalism",
+ "tone": "conflict",
+ "comp": "studio",
+ "voice": "ms:en-US-BrianNeural",
+ "date": "Dec 31, 2026",
+ "region": "Cuba",
+ "title": "Trump Sends War Powers Notice To Congress After Cuba Airstrikes #shorts",
+ "story": "Trump sends formal war powers notification on Cuba to Congress",
+ "sources": [
+  "bgnes: https://www.bgnes.com/politics/trump-sends-congress-formal-notification-of-military-operation-in-cuba",
+  "PBS News: https://www.pbs.org/newshour/politics/trump-calls-cuba-strikes-limited-measured-planned-in-formal-notification-to-congress",
+  "The Hill: https://thehill.com/homenews/administration/6308505-donald-trump-war-power-formal-notification-cuba-strikes-congress/"
+ ],
+ "image_queries": [
+  "Havana naval shipyard",
+  "US Capitol building"
+ ],
+ "footage_queries": [
+  "Havana naval shipyard",
+  "US Capitol building",
+  "F-35 fighter jet",
+  "Guantanamo Bay naval base",
+  "US Embassy Havana",
+  "White House Washington",
+  "US Senate chamber"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "Four F-35 fighter jets carried out precision airstrikes against Cuba on Monday, targeting facilities used to develop unmanned weapons systems in Havana.",
+   "src": "bgnes",
+   "vis": {
+    "type": "headline",
+    "kicker": "CUBA AIRSTRIKES",
+    "big": "4 F-35 Jets Strike | Havana Facilities",
+    "sub": "No ground forces involved",
+    "subAt": "Havana",
+    "photo": "img-0.jpg",
+    "see": "Havana naval shipyard",
+    "credit": "File photo: David, CC BY 2.0"
+   }
+  },
+  {
+   "id": "01-quote",
+   "text": "President Trump sent a formal war powers notification to Congress, stating the strikes were consistent with his responsibility to protect American interests.",
+   "src": "PBS News",
+   "vis": {
+    "type": "quote",
+    "quote": "consistent with my responsibility to protect Americans and the United States' interests",
+    "who": "President Donald Trump",
+    "at": "protect",
+    "photo": "clip-0.mp4",
+    "see": "Donald Trump",
+    "credit": "FILE FOOTAGE: Trump White House Archived, Take, Public domain",
+    "bg": "clip-0.mp4"
+   }
+  },
+  {
+   "id": "02-photo",
+   "text": "Secretary of State Marco Rubio briefed the Gang of Eight on Monday and continues daily talks delivering U.S. terms to the Cuban government.",
+   "src": "PBS News",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-3.mp4",
+    "caption": "Marco Rubio briefs lawmakers",
+    "at": "briefed",
+    "see": "Marco Rubio",
+    "credit": "FILE FOOTAGE: U.S. Civilian USETA by Ziv Sokolov, Take, Public domain"
+   }
+  },
+  {
+   "id": "03-versus",
+   "text": "Senate Minority Leader Chuck Schumer called the administration's claims a lie, stating Americans cannot believe anything said about this new war.",
+   "src": "The Hill",
+   "vis": {
+    "type": "versus",
+    "left": {
+     "label": "Trump",
+     "value": "Protect national security"
+    },
+    "right": {
+     "label": "Schumer",
+     "value": "That is a lie",
+     "at": "lie"
+    },
+    "bg": "clip-1.mp4",
+    "credit": "FILE FOOTAGE: Trump White House Archived, Take, Public domain"
+   }
+  },
+  {
+   "id": "04-number",
+   "text": "Democrats intend to use provisions of the 1973 War Powers Resolution after taking control of Congress on January 3 to try to restrict further military action. What do you think? Tell us in the comments. Follow for news every hour.",
+   "src": "bgnes",
+   "vis": {
+    "type": "outro",
+    "title": "War Powers Act Window",
+    "items": [
+     {
+      "value": "48",
+      "label": "Hours to notify Congress"
+     },
+     {
+      "value": "60",
+      "label": "Days before approval needed"
+     }
+    ],
+    "q": "What do you think?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: David, CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:US_Capitol_Building,_East_Front_towards_the_House_of_Representatives_Chamber.jpg",
+   "title": "US Capitol Building, East Front towards the House of Representatives Chamber.jpg",
+   "q": "US Capitol building"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: Trump White House Archived, Take, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:President_Donald_J._Trump_Departure_Ceremony.webm",
+   "title": "President Donald J. Trump Departure Ceremony.webm",
+   "q": "Donald Trump",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: Trump White House Archived, Take, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:President_Donald_J._Trump_Departure_Ceremony.webm",
+   "title": "President Donald J. Trump Departure Ceremony.webm",
+   "q": "Donald Trump",
+   "seg": 1
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "FILE FOOTAGE: Trump White House Archived, Take, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:President_Donald_J._Trump_Departure_Ceremony.webm",
+   "title": "President Donald J. Trump Departure Ceremony.webm",
+   "q": "Donald Trump",
+   "seg": 2
+  },
+  {
+   "file": "clip-3.mp4",
+   "credit": "FILE FOOTAGE: U.S. Civilian USETA by Ziv Sokolov, Take, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:U_S_Secretary_of_State_Marco_Rubio_before_departing_Ben_Gurion_Airport,_September_16,_2025_(977028).webm",
+   "title": "U S Secretary of State Marco Rubio before departing Ben Gurion Airport, September 16, 2025 (977028).webm",
+   "q": "Marco Rubio",
+   "seg": 0
+  },
+  {
+   "file": "clip-4.mp4",
+   "credit": "FILE FOOTAGE: U.S. Civilian USETA by Ziv Sokolov, Take, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:U_S_Secretary_of_State_Marco_Rubio_before_departing_Ben_Gurion_Airport,_September_16,_2025_(977028).webm",
+   "title": "U S Secretary of State Marco Rubio before departing Ben Gurion Airport, September 16, 2025 (977028).webm",
+   "q": "Marco Rubio",
+   "seg": 1
+  },
+  {
+   "file": "clip-5.mp4",
+   "credit": "FILE FOOTAGE: The White House, 2026, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:President_Trump_Gaggles_with_Press_upon_Departure_at_the_Capitol_Building,_Jun._24,_2026.webm",
+   "title": "President Trump Gaggles with Press upon Departure at the Capitol Building, Jun. 24, 2026.webm",
+   "q": "US Capitol building",
+   "seg": 0
+  },
+  {
+   "file": "clip-6.mp4",
+   "credit": "FILE FOOTAGE: The White House, 2026, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:President_Trump_Gaggles_with_Press_upon_Departure_at_the_Capitol_Building,_Jun._24,_2026.webm",
+   "title": "President Trump Gaggles with Press upon Departure at the Capitol Building, Jun. 24, 2026.webm",
+   "q": "US Capitol building",
+   "seg": 1
+  },
+  {
+   "file": "clip-7.mp4",
+   "credit": "FILE FOOTAGE: The White House, 2026, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:President_Trump_Gaggles_with_Press_upon_Departure_at_the_Capitol_Building,_Jun._24,_2026.webm",
+   "title": "President Trump Gaggles with Press upon Departure at the Capitol Building, Jun. 24, 2026.webm",
+   "q": "US Capitol building",
+   "seg": 2
+  },
+  {
+   "file": "clip-8.mp4",
+   "credit": "FILE FOOTAGE: Governor Earl Ray Tomblin, 2016, CC BY 3.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Gov._Tomblin_announces_Capitol_Building_Minecraft_Design-Build_Contest_winners.webm",
+   "title": "Gov. Tomblin announces Capitol Building Minecraft Design-Build Contest winners.webm",
+   "q": "US Capitol building",
+   "seg": 0
+  },
+  {
+   "file": "clip-9.mp4",
+   "credit": "FILE FOOTAGE: Governor Earl Ray Tomblin, 2016, CC BY 3.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Gov._Tomblin_announces_Capitol_Building_Minecraft_Design-Build_Contest_winners.webm",
+   "title": "Gov. Tomblin announces Capitol Building Minecraft Design-Build Contest winners.webm",
+   "q": "US Capitol building",
+   "seg": 1
+  },
+  {
+   "file": "clip-10.mp4",
+   "credit": "FILE FOOTAGE: Governor Earl Ray Tomblin, 2016, CC BY 3.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Gov._Tomblin_announces_Capitol_Building_Minecraft_Design-Build_Contest_winners.webm",
+   "title": "Gov. Tomblin announces Capitol Building Minecraft Design-Build Contest winners.webm",
+   "q": "US Capitol building",
+   "seg": 2
+  }
+ ],
+ "ms_voice": "en-US-Brian:DragonHDLatestNeural",
+ "ms_fallback": "en-US-BrianNeural",
+ "ms_rate": "+0%",
+ "ms_pitch": "+0Hz",
+ "ms_volume": "+0%",
+ "ms_punch": "soft"
+}
