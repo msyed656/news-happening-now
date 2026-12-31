@@ -1,0 +1,308 @@
+{
+ "id": "2239-short",
+ "flavor": "news",
+ "format": "short",
+ "style": "journalism",
+ "tone": "conflict",
+ "comp": "studio",
+ "voice": "ms:en-US-SerenaMultilingualNeural",
+ "date": "Dec 31, 2026",
+ "region": "United States and Canada",
+ "title": "Trump Raises Tariffs on Canadian Cars in New Trade War #shorts",
+ "story": "Trump Raises Tariffs on Canadian Cars, Reigniting Trade War",
+ "sources": [
+  "The White House: https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-takes-action-to-bolster-the-american-automobile-sector-by-increasing-tariffs-on-canadian-passenger-vehicles-and-core-automobile-parts/",
+  "CNBC: https://www.cnbc.com/2026/12/31/trump-canada-auto-tariffs.html"
+ ],
+ "image_queries": [
+  "Donald Trump",
+  "White House"
+ ],
+ "footage_queries": [
+  "Donald Trump White House",
+  "White House exterior",
+  "US Capitol",
+  "Canadian cars",
+  "cars manufacturing",
+  "automobile factory",
+  "freight transport",
+  "trade dispute",
+  "customs border",
+  "economic summit"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "President Donald J. Trump signed a proclamation increasing tariffs on Canadian passenger vehicles.",
+   "src": "The White House, CNBC",
+   "vis": {
+    "type": "headline",
+    "kicker": "TARIFF INCREASE",
+    "big": "Trump Raises Tariffs | on Canadian Cars",
+    "sub": "Rate increases to 35%",
+    "subAt": "tariffs",
+    "photo": "clip-0.mp4",
+    "see": "Donald Trump",
+    "credit": "Footage: The Trump White House, Publ, Public domain"
+   }
+  },
+  {
+   "id": "01-number",
+   "text": "The rate for Canadian passenger vehicles will jump from 25% to 35%.",
+   "src": "CNBC",
+   "vis": {
+    "type": "number",
+    "title": "Tariff Rates",
+    "items": [
+     {
+      "value": "25%",
+      "label": "Previous rate",
+      "at": "25%"
+     },
+     {
+      "value": "35%",
+      "label": "New rate",
+      "at": "35%"
+     }
+    ],
+    "bg": "clip-0.mp4",
+    "credit": "Footage: The Trump White House, Publ, Public domain"
+   }
+  },
+  {
+   "id": "02-quote",
+   "text": "The White House stated the action was taken in response to actions taken by Canada that undermine American national security.",
+   "src": "The White House, CNBC",
+   "vis": {
+    "type": "quote",
+    "quote": "in response to actions taken by Canada that undermine the national security of the American automotive industry",
+    "who": "The White House",
+    "at": "response",
+    "bg": "clip-2.mp4",
+    "credit": "Footage: The Trump White House, Publ, Public domain"
+   }
+  },
+  {
+   "id": "03-headline",
+   "text": "This new rate is lower than the 50% duty Trump previously vowed to impose.",
+   "src": "CNBC",
+   "vis": {
+    "type": "headline",
+    "kicker": "DUTY RATE",
+    "big": "Avoided 50% Duty | Deadline",
+    "sub": "Lower than vowed",
+    "subAt": "50%",
+    "photo": "clip-1.mp4",
+    "see": "White House",
+    "credit": "Footage: The Trump White House, Publ, Public domain"
+   }
+  },
+  {
+   "id": "04-photo",
+   "text": "It remains unclear when the new tariff levels will take effect.",
+   "src": "CNBC",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-2.mp4",
+    "caption": "Timeline unclear",
+    "at": "unclear",
+    "see": "US Capitol",
+    "credit": "Footage: The Trump White House, Publ, Public domain"
+   }
+  },
+  {
+   "text": "CNBC reported on Thursday, Dec. 31, 2026, that the new rates are scheduled to start no more than a week after the Commerce Department publishes a notice in the Federal Register.",
+   "src": "CNBC",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-3.mp4",
+    "caption": "Federal Register Notice",
+    "see": "Commerce Department",
+    "credit": "FILE FOOTAGE: Fort McCoy Multimedia Visual Information Branch, 2024, Public domain (US government, DVIDS)"
+   },
+   "id": "05-photo"
+  },
+  {
+   "id": "06-outro",
+   "text": "What does this new trade war mean for the automotive industry? Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "What does this new trade war change?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Shealeah Craighead, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Donald_Trump_official_portrait.jpg",
+   "title": "Donald Trump official portrait.jpg",
+   "q": "Donald Trump"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: Acabashi, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Red_and_white_tulip_at_Myddelton_House,_Enfield,_London.jpg",
+   "title": "Red and white tulip at Myddelton House, Enfield, London.jpg",
+   "q": "White House"
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: Martin Falbisoner, CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:US_Capitol_west_side.JPG",
+   "title": "US Capitol west side.JPG",
+   "q": "US Capitol"
+  },
+  {
+   "file": "img-3.jpg",
+   "credit": "File photo: G. Edward Johnson, CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Department_of_Commerce_flag_flying_Washington_DC_2025-03-26_12-19-48.jpg",
+   "title": "Department of Commerce flag flying Washington DC 2025-03-26 12-19-48.jpg",
+   "q": "Commerce Department"
+  },
+  {
+   "file": "img-4.jpg",
+   "credit": "File photo: Basile Morin, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Kim_Jong-un_and_Donald_Trump_impersonators.jpg",
+   "title": "Kim Jong-un and Donald Trump impersonators.jpg",
+   "q": "Donald Trump"
+  },
+  {
+   "file": "img-5.jpg",
+   "credit": "File photo: The White House, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:White_House_Easter_Egg_Roll,_Monday,_April_21,_2025,_on_the_South_Lawn_of_the_White_House_-_5.jpg",
+   "title": "White House Easter Egg Roll, Monday, April 21, 2025, on the South Lawn of the White House - 5.jpg",
+   "q": "White House"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "Footage: The Trump White House, Publ, Public domain",
+   "old": false,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:2026-03-30_President_Donald_J._Trump_Announces_the_Official_White_House_App.webm",
+   "title": "2026-03-30 President Donald J. Trump Announces the Official White House App.webm",
+   "q": "Donald Trump White House",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "Footage: The Trump White House, Publ, Public domain",
+   "old": false,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:2026-03-30_President_Donald_J._Trump_Announces_the_Official_White_House_App.webm",
+   "title": "2026-03-30 President Donald J. Trump Announces the Official White House App.webm",
+   "q": "Donald Trump White House",
+   "seg": 1
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "Footage: The Trump White House, Publ, Public domain",
+   "old": false,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:2026-03-30_President_Donald_J._Trump_Announces_the_Official_White_House_App.webm",
+   "title": "2026-03-30 President Donald J. Trump Announces the Official White House App.webm",
+   "q": "Donald Trump White House",
+   "seg": 2
+  },
+  {
+   "file": "clip-3.mp4",
+   "credit": "FILE FOOTAGE: Fort McCoy Multimedia Visual Information Branch, 2024, Public domain (US government, DVIDS)",
+   "old": true,
+   "rel": true,
+   "page": "https://www.dvidshub.net/video/941629/subway-mass-casualty-cactf-facility-fort-mccoy-wis",
+   "title": "Subway Mass Casualty at CACTF facility, Fort McCoy Wis.",
+   "q": "Canadian cars",
+   "seg": 0
+  },
+  {
+   "file": "clip-4.mp4",
+   "credit": "FILE FOOTAGE: Pinky sl, 2024, CC BY 4.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Helicopter_freight_transport_Pokljuka.webm",
+   "title": "Helicopter freight transport Pokljuka.webm",
+   "q": "freight transport",
+   "seg": 0
+  },
+  {
+   "file": "clip-5.mp4",
+   "credit": "FILE FOOTAGE: Pinky sl, 2024, CC BY 4.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Helicopter_freight_transport_Pokljuka.webm",
+   "title": "Helicopter freight transport Pokljuka.webm",
+   "q": "freight transport",
+   "seg": 1
+  },
+  {
+   "file": "clip-6.mp4",
+   "credit": "FILE FOOTAGE: Pinky sl, 2024, CC BY 4.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Helicopter_freight_transport_Pokljuka.webm",
+   "title": "Helicopter freight transport Pokljuka.webm",
+   "q": "freight transport",
+   "seg": 2
+  },
+  {
+   "file": "clip-7.mp4",
+   "credit": "FILE FOOTAGE: The Black Vault Originals, 2023, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:UFO_video_release_1_by_U.S._Customs_and_Border_Protection_in_2023.webm",
+   "title": "UFO video release 1 by U.S. Customs and Border Protection in 2023.webm",
+   "q": "customs border",
+   "seg": 0
+  },
+  {
+   "file": "clip-8.mp4",
+   "credit": "FILE FOOTAGE: The Black Vault Originals, 2023, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:UFO_video_release_1_by_U.S._Customs_and_Border_Protection_in_2023.webm",
+   "title": "UFO video release 1 by U.S. Customs and Border Protection in 2023.webm",
+   "q": "customs border",
+   "seg": 1
+  },
+  {
+   "file": "clip-9.mp4",
+   "credit": "FILE FOOTAGE: The Black Vault Originals, 2023, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:UFO_video_release_1_by_U.S._Customs_and_Border_Protection_in_2023.webm",
+   "title": "UFO video release 1 by U.S. Customs and Border Protection in 2023.webm",
+   "q": "customs border",
+   "seg": 2
+  },
+  {
+   "file": "clip-10.mp4",
+   "credit": "FILE FOOTAGE: The Trump White House, 2025, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Prime_Minister_of_Canada_Visits_the_White_House_(20251008).webm",
+   "title": "Prime Minister of Canada Visits the White House (20251008).webm",
+   "q": "White House",
+   "seg": 0
+  },
+  {
+   "file": "clip-11.mp4",
+   "credit": "FILE FOOTAGE: The Trump White House, 2025, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Prime_Minister_of_Canada_Visits_the_White_House_(20251008).webm",
+   "title": "Prime Minister of Canada Visits the White House (20251008).webm",
+   "q": "White House",
+   "seg": 1
+  }
+ ],
+ "ms_voice": "en-US-Serena:DragonHDLatestNeural",
+ "ms_fallback": "en-US-SerenaMultilingualNeural",
+ "ms_rate": "+0%",
+ "ms_pitch": "+0Hz",
+ "ms_volume": "+0%",
+ "ms_punch": "soft"
+}
