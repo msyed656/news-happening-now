@@ -1,0 +1,214 @@
+{
+ "id": "1809-short",
+ "flavor": "news",
+ "format": "short",
+ "style": "journalism",
+ "tone": "tragedy",
+ "comp": "studio",
+ "voice": "ms:en-US-SerenaMultilingualNeural",
+ "date": "Dec 31, 2026",
+ "region": "Ukraine",
+ "title": "Ukraine And Russia Complete Prisoner Exchange During New Year Ceasefire #shorts",
+ "story": "Inside Ukraine’s Largest Counteroffensive of the Year",
+ "sources": [
+  "BBC: https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+  "France 24: https://www.france24.com/en/video/20261231-russia-ukraine-new-year-s-truce-appears-to-hold",
+  "CBS News: https://www.cbsnews.com/news/ukraine-russia-war-ceasefire-new-year-prisoner-exchange/",
+  "ABC News: https://abcnews.com/International/wireStory/russia-ukraine-enter-2-day-new-year-ceasefire-139277131",
+  "The Independent: https://www.independent.co.uk/news/world/europe/ukraine-russia-war-live-putin-zelensky-ceasefire-strikes-pow-b3110467.html"
+ ],
+ "image_queries": [
+  "Kyiv skyline",
+  "Moscow Kremlin"
+ ],
+ "footage_queries": [
+  "Kyiv winter",
+  "Ukraine front line",
+  "Russia Ukraine border",
+  "Belarus border crossing",
+  "Kharkiv street",
+  "Kursk region",
+  "Ukraine prisoners of war",
+  "Russia defense ministry",
+  "Abu Dhabi buildings",
+  "Orthodox Christmas church"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "Russia and Ukraine began a 48-hour ceasefire as hundreds of prisoners were exchanged.",
+   "src": "BBC",
+   "vis": {
+    "type": "headline",
+    "kicker": "TRUCE AND SWAP",
+    "big": "48-Hour Truce | And Prisoner Swap",
+    "sub": "Ceasefire begins",
+    "subAt": "ceasefire",
+    "photo": "img-0.jpg",
+    "see": "Belarus border",
+    "credit": "File photo: Rakoon, CC0"
+   }
+  },
+  {
+   "id": "01-number",
+   "text": "The Russian Defense Ministry counted 420 violations during the holiday truce.",
+   "src": "The Independent",
+   "vis": {
+    "type": "number",
+    "title": "Recorded Violations",
+    "items": [
+     {
+      "value": "420",
+      "label": "violations counted",
+      "at": "420"
+     }
+    ],
+    "bg": "clip-0.mp4",
+    "credit": "FILE FOOTAGE: VOA, 2022, Public domain"
+   }
+  },
+  {
+   "id": "02-photo",
+   "text": "Officials say a child was killed in a drone attack in Kharkiv.",
+   "src": "The Independent",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-1.mp4",
+    "caption": "Kharkiv drone attack",
+    "see": "Kharkiv street",
+    "at": "child",
+    "credit": "FILE FOOTAGE: VOA, 2022, Public domain"
+   }
+  },
+  {
+   "id": "03-number",
+   "text": "And BBC reports a Ukrainian drone strike killed 23 people in Lgov, Russia.",
+   "src": "BBC",
+   "vis": {
+    "type": "number",
+    "title": "Lgov Casualties",
+    "items": [
+     {
+      "value": "23",
+      "label": "people killed",
+      "at": "23"
+     }
+    ],
+    "bg": "clip-2.mp4",
+    "credit": "FILE FOOTAGE: VOA, 2022, Public domain"
+   }
+  },
+  {
+   "id": "04-headline",
+   "text": "Another holiday ceasefire is scheduled for Orthodox Christmas in January.",
+   "src": "ABC News",
+   "vis": {
+    "type": "headline",
+    "kicker": "NEXT STEPS",
+    "big": "More Talks | In January",
+    "sub": "Orthodox Christmas truce",
+    "subAt": "Christmas",
+    "photo": "clip-2.mp4",
+    "see": "Orthodox church Moscow",
+    "credit": "FILE FOOTAGE: VOA, 2022, Public domain"
+   }
+  },
+  {
+   "text": "CBS News reports that 700 prisoners of war were released on Thursday as part of a mass exchange in Belarus.",
+   "src": "CBS News",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-0.mp4",
+    "caption": "Prisoner Exchange",
+    "see": "detainees in Belarus",
+    "credit": "FILE FOOTAGE: VOA, 2022, Public domain"
+   },
+   "id": "05-photo"
+  },
+  {
+   "id": "06-outro",
+   "text": "What diplomatic steps could actually secure a lasting peace? Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "What diplomatic steps could secure lasting peace?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Rakoon, CC0",
+   "page": "https://commons.wikimedia.org/wiki/File:Vitebsk_voblast-belarus-russia-border_april-2009.jpg",
+   "title": "Vitebsk voblast-belarus-russia-border april-2009.jpg",
+   "q": "Belarus border"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: Lystopad, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:13,_Darwin_Street_-_Kharkiv_-_2.jpg",
+   "title": "13, Darwin Street - Kharkiv - 2.jpg",
+   "q": "Kharkiv street"
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: Buka, CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Location_of_Moscow_Patriarchate_(Ukrainian_Orthodox_Church).png",
+   "title": "Location of Moscow Patriarchate (Ukrainian Orthodox Church).png",
+   "q": "Orthodox church Moscow"
+  },
+  {
+   "file": "img-3.jpg",
+   "credit": "File photo: Sergey Galyonkin from Raleigh, USA, CC BY-SA 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Kyiv_skyline_(15688086793).jpg",
+   "title": "Kyiv skyline (15688086793).jpg",
+   "q": "Kyiv skyline"
+  },
+  {
+   "file": "img-4.jpg",
+   "credit": "File photo: Alvesgaspar edit by Böhringer, CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Northern_door_of_the_Assumption_Cathedral_in_Moscow_Kremlin,_Moscow_July_2011-3d.jpg",
+   "title": "Northern door of the Assumption Cathedral in Moscow Kremlin, Moscow July 2011-3d.jpg",
+   "q": "Moscow Kremlin"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: VOA, 2022, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Mixed_Feelings_on_the_Russian_Side_of_the_Ukraine_Border_Over_Potential_War.webmhd.webm",
+   "title": "Mixed Feelings on the Russian Side of the Ukraine Border Over Potential War.webmhd.webm",
+   "q": "Russia Ukraine border",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: VOA, 2022, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Mixed_Feelings_on_the_Russian_Side_of_the_Ukraine_Border_Over_Potential_War.webmhd.webm",
+   "title": "Mixed Feelings on the Russian Side of the Ukraine Border Over Potential War.webmhd.webm",
+   "q": "Russia Ukraine border",
+   "seg": 1
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "FILE FOOTAGE: VOA, 2022, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Mixed_Feelings_on_the_Russian_Side_of_the_Ukraine_Border_Over_Potential_War.webmhd.webm",
+   "title": "Mixed Feelings on the Russian Side of the Ukraine Border Over Potential War.webmhd.webm",
+   "q": "Russia Ukraine border",
+   "seg": 2
+  }
+ ],
+ "ms_voice": "en-US-Serena:DragonHDLatestNeural",
+ "ms_fallback": "en-US-SerenaMultilingualNeural",
+ "ms_rate": "+0%",
+ "ms_pitch": "+0Hz",
+ "ms_volume": "+0%",
+ "ms_punch": "soft"
+}
