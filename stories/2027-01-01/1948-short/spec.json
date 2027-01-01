@@ -1,0 +1,143 @@
+{
+ "id": "1948-short",
+ "flavor": "news",
+ "format": "short",
+ "style": "journalism",
+ "tone": "conflict",
+ "comp": "studio",
+ "voice": "ms:en-US-BrianNeural",
+ "date": "Jan 1, 2027",
+ "region": "Cuba",
+ "title": "US Intelligence Warns Of Cuba Drone Program And Strikes #shorts",
+ "story": "U.S. intelligence chiefs warn of Cuba's growing drone capabilities",
+ "sources": [
+  "Yahoo: https://www.yahoo.com/news/us/articles/us-intelligence-says-cuba-expanded-193316042.html",
+  "Fox News: https://www.foxnews.com/world/declassified-intelligence-reveals-cubas-aerial-maritime-drone-buildup-us-strikes"
+ ],
+ "image_queries": [
+  "Havana coastline",
+  "U.S. Capitol"
+ ],
+ "footage_queries": [
+  "Havana harbor",
+  "Cuba naval base",
+  "US military drone",
+  "White House",
+  "Havana shipyard"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "U.S. intelligence chiefs warn that Cuba is expanding its military drone capabilities.",
+   "src": "Yahoo",
+   "vis": {
+    "type": "headline",
+    "kicker": "DRONE WARNING",
+    "big": "Cuba Expands | Drone Program",
+    "sub": "intelligence assessment released",
+    "subAt": "assessment",
+    "photo": "img-0.jpg",
+    "see": "Havana skyline",
+    "credit": "File photo: Flickr User: Kuhnmi, CC BY 2.0"
+   }
+  },
+  {
+   "id": "01-quote",
+   "text": "President Donald Trump says weaponized drones could reach U.S. shores in a matter of minutes.",
+   "src": "Fox News",
+   "vis": {
+    "type": "headline",
+    "big": "Donald Trump, President",
+    "sub": "",
+    "photo": "img-0.jpg",
+    "see": "Donald Trump",
+    "credit": "File photo: Flickr User: Kuhnmi, CC BY 2.0"
+   }
+  },
+  {
+   "id": "02-headline",
+   "text": "The military conducted targeted airstrikes against Cuba's drone and missile programs.",
+   "src": "Yahoo",
+   "vis": {
+    "type": "headline",
+    "kicker": "AIRSTRIKES",
+    "big": "U.S. Strikes | Cuba Programs",
+    "sub": "ordered by Trump",
+    "subAt": "Trump",
+    "photo": "img-1.jpg",
+    "see": "US military",
+    "credit": "File photo: WeatherWriter, CC BY-SA 2.0"
+   }
+  },
+  {
+   "id": "03-number",
+   "text": "Cuba acknowledged up to 30 air and 50 naval drones at the bombed Havana shipyard.",
+   "src": "Yahoo",
+   "vis": {
+    "type": "number",
+    "title": "Acknowledged Drones",
+    "items": [
+     {
+      "value": "30",
+      "label": "air drones",
+      "at": "30"
+     },
+     {
+      "value": "50",
+      "label": "naval drones",
+      "at": "50"
+     }
+    ]
+   }
+  },
+  {
+   "id": "04-quote",
+   "text": "Cuban Deputy Foreign Minister Carlos Fernández de Cossío dismissed the justification for the attack as a lie.",
+   "src": "Yahoo",
+   "vis": {
+    "type": "quote",
+    "quote": "a lie",
+    "who": "Carlos Fernández de Cossío, Deputy Foreign Minister",
+    "at": "lie",
+    "photo": "img-1.jpg",
+    "see": "Carlos Fernández de Cossío",
+    "credit": "File photo: WeatherWriter, CC BY-SA 2.0"
+   }
+  },
+  {
+   "id": "05-outro",
+   "text": "What should the international community do about rising drone proliferation? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How do we stop drone proliferation?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Flickr User: Kuhnmi, CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Skyline_of_Vedado_Neighborhood_in_Havana,_Cuba.jpg",
+   "title": "Skyline of Vedado Neighborhood in Havana, Cuba.jpg",
+   "q": "Havana skyline",
+   "kind": "view"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: WeatherWriter, CC BY-SA 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:U.S._Military_Deployment_during_the_2025_United_States%E2%80%93Caribbean_Drug_Cartel_Conflict.png",
+   "title": "U.S. Military Deployment during the 2025 United States–Caribbean Drug Cartel Conflict.png",
+   "q": "US military",
+   "kind": "view"
+  }
+ ],
+ "clips": [],
+ "ms_voice": "en-US-Brian:DragonHDLatestNeural",
+ "ms_fallback": "en-US-BrianNeural",
+ "ms_rate": "+0%",
+ "ms_pitch": "+0Hz",
+ "ms_volume": "+0%",
+ "ms_punch": "soft"
+}
