@@ -1,31 +1,6 @@
 {
  "checks": [
   {
-   "at": "2026-12-27T03:51:12.751Z",
-   "ok": false,
-   "problems": [
-    {
-     "what": "Run 52048454980 failed",
-     "detail": "No story passed the fact check this hour (fewer than 2 independent outlets). Nothing was published, on purpose.",
-     "fix": "retry",
-     "log": "make\tMake the video\t2026-12-27T03:38:31.1873748Z if (!story) throw new Error('no candidate had 2+ independent sources; nothing made');\nmake\tMake the video\t2026-12-27T03:38:31.1874872Z Error: no candidate had 2+ independent sources; nothing made\nmake\tMake the video\t2026-12-27T03:38:31.1997740Z ##[error]Process completed with exit code 1."
-    },
-    {
-     "what": "Run 52045380427 failed",
-     "detail": "No story passed the fact check this hour (fewer than 2 independent outlets). Nothing was published, on purpose.",
-     "fix": "retry",
-     "log": "make\tMake the video\t2026-12-27T03:09:18.9230816Z if (!cands.length && !process.env.BRIEF) throw new Error('no new trending world story found');\nmake\tMake the video\t2026-12-27T03:09:18.9231521Z Error: no new trending world story found\nmake\tMake the video\t2026-12-27T03:09:18.9277987Z ##[error]Process completed with exit code 1."
-    },
-    {
-     "what": "Run 52037437087 failed",
-     "detail": "The script did not pass the format gate.",
-     "fix": "retry",
-     "log": "make\tUNKNOWN STEP\t2026-12-27T02:43:22.0191674Z (node:4602) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.\nmake\tUNKNOWN STEP\t2026-12-27T02:44:13.7540470Z if (!out) throw new Error('script failed the format gate');\nmake\tUNKNOWN STEP\t2026-12-27T02:44:13.7542636Z Error: script failed the format gate\nmake\tUNKNOWN STEP\t2026-12-27T02:44:13.7643863Z ##[error]Process completed with exit code 1.\nmake\tUNKNOWN STEP\t2026-12-27T02:44:15.7815772Z ^[[36;1mgit commit -qm \"story: $(cat .last-story 2>/dev/null || echo failed run)\"^[[0m\nmake\tUNKNOWN STEP\t2026-12-27T02:44:15.7816354Z ^[[36;1m# several runs can finish together: retry, and on a clash keep this run's records (never fails the run)^[[0m"
-    }
-   ],
-   "actions": []
-  },
-  {
    "at": "2026-12-27T04:06:12.100Z",
    "ok": false,
    "problems": [
@@ -9740,6 +9715,12 @@
   },
   {
    "at": "2027-01-01T17:57:54.374Z",
+   "ok": true,
+   "problems": [],
+   "actions": []
+  },
+  {
+   "at": "2027-01-01T18:20:43.337Z",
    "ok": true,
    "problems": [],
    "actions": []
