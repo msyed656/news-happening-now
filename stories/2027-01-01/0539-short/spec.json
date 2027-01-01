@@ -1,0 +1,199 @@
+{
+ "id": "0539-short",
+ "flavor": "care",
+ "format": "short",
+ "style": "editorial",
+ "tone": "serious",
+ "comp": "studio",
+ "voice": "ms:en-US-BrianNeural",
+ "date": "Jan 1, 2027",
+ "region": "California",
+ "title": "California Blizzard Forecast Up To 11 Feet Of Snow #shorts",
+ "story": "California Sierra blizzard could dump up to 11 feet of snow",
+ "sources": [
+  "Yahoo: https://www.yahoo.com/news/weather-news/articles/california-sierra-blizzard-could-dump-173000566.html",
+  "KTLA: https://ktla.com/news/california/northern-california-storm-rain-snow-photos/"
+ ],
+ "image_queries": [
+  "Sierra Nevada mountains snow",
+  "Lake Tahoe winter storm"
+ ],
+ "footage_queries": [
+  "California snowstorm",
+  "Sierra Nevada blizzard",
+  "Lake Tahoe snow",
+  "California flooding",
+  "Mount Shasta snow",
+  "Bay Area rain",
+  "Interstate 80 snow",
+  "Heavenly Mountain Resort",
+  "Southern California high country",
+  "Monterey County flood"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "California faces up to 11 feet of snow in a massive Sierra blizzard.",
+   "src": "Yahoo",
+   "vis": {
+    "type": "headline",
+    "kicker": "CALIFORNIA BLIZZARD",
+    "big": "Up To 11 Feet | Of Snow",
+    "sub": "Sierra Nevada storm",
+    "subAt": "snow",
+    "photo": "img-0.jpg",
+    "see": "Sierra Nevada mountains",
+    "credit": "File photo: James Stuby based on NASA image, Public domain"
+   }
+  },
+  {
+   "id": "01-number",
+   "text": "A powerful atmospheric river brought heavy snow, flooding, and winds up to 110 miles per hour.",
+   "src": "Yahoo",
+   "vis": {
+    "type": "number",
+    "title": "Wind Gusts",
+    "items": [
+     {
+      "value": "110",
+      "label": "mph ridgetop gusts",
+      "at": "hour"
+     }
+    ],
+    "bg": "clip-2.mp4",
+    "credit": "FILE FOOTAGE: GOES imagery: CSU/CIRA &amp; NOAA, Take, Public domain"
+   }
+  },
+  {
+   "id": "02-photo",
+   "text": "Marin County streets are under 3 feet of water, and Monterey County saw over 6 inches of rain.",
+   "src": "KTLA",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-0.mp4",
+    "caption": "Flooding in California",
+    "at": "water",
+    "see": "Marin County California",
+    "credit": "FILE FOOTAGE: GOES imagery: CSU/CIRA &amp; NOAA, Take, Public domain"
+   },
+   "say": "Marin County streets are under 3 feet of water, and Mahn-tuh-ray County saw over 6 inches of rain."
+  },
+  {
+   "id": "03-quote",
+   "text": "Officials say some mountain communities may be inaccessible for up to a week after this storm.",
+   "src": "Yahoo",
+   "vis": {
+    "type": "quote",
+    "quote": "some mountain communities may be inaccessible for up to a week after this storm.",
+    "who": "NOAA Weather Prediction Center",
+    "at": "inaccessible",
+    "bg": "clip-3.mp4",
+    "credit": "FILE FOOTAGE: Forest Service, 2026, Public domain (US government, DVIDS)"
+   }
+  },
+  {
+   "id": "04-photo",
+   "text": "More snow is forecast starting Saturday night, and stretches of Interstate 80 and U.S. 50 will likely remain closed for several days.",
+   "src": "Yahoo",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-1.mp4",
+    "caption": "Road closures in Sierra",
+    "at": "forecast",
+    "see": "Interstate 80 California",
+    "credit": "FILE FOOTAGE: Marine Corps Air Ground Combat Center, 2023, Public domain (US government, DVIDS)"
+   }
+  },
+  {
+   "id": "05-outro",
+   "text": "How long will California towns stay cut off? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How long will California towns stay cut off?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: James Stuby based on NASA image, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Sierra_Nevada_mountains_AS09-20-3134.jpg",
+   "title": "Sierra Nevada mountains AS09-20-3134.jpg",
+   "q": "Sierra Nevada mountains"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: Lukehewitt, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:California_Quail._Marin_County,_CA._03.jpg",
+   "title": "California Quail. Marin County, CA. 03.jpg",
+   "q": "Marin County California"
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: Crapload, CC BY-SA 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Rest_area,_Donner_Summit,_California,_USA_(Interstate_80_Westbound).jpg",
+   "title": "Rest area, Donner Summit, California, USA (Interstate 80 Westbound).jpg",
+   "q": "Interstate 80 California"
+  },
+  {
+   "file": "img-3.jpg",
+   "credit": "File photo: MODIS Land Rapid Response Team, NASA GSFC, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Snow_and_Burn_Scars_in_the_Sierra_Nevada_Mountains_(MODIS_2022-09-26).jpg",
+   "title": "Snow and Burn Scars in the Sierra Nevada Mountains (MODIS 2022-09-26).jpg",
+   "q": "Sierra Nevada mountains snow"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: GOES imagery: CSU/CIRA &amp; NOAA, Take, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Blizzard_Arrives_in_the_Sierra_Nevada_Mountains_(CIRA_2024-03-01_-_nolabels).webm",
+   "title": "Blizzard Arrives in the Sierra Nevada Mountains (CIRA 2024-03-01 - nolabels).webm",
+   "q": "Sierra Nevada mountains",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: Marine Corps Air Ground Combat Center, 2023, Public domain (US government, DVIDS)",
+   "old": true,
+   "rel": true,
+   "page": "https://www.dvidshub.net/video/889429/marines-bring-mwtc-back-into-working-order-after-historic-snowstorm",
+   "title": "Marines bring MWTC back into working order after historic snowstorm",
+   "q": "California snowstorm",
+   "seg": 0
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "FILE FOOTAGE: GOES imagery: CSU/CIRA &amp; NOAA, Take, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Blizzard_Arrives_in_the_Sierra_Nevada_Mountains_(CIRA_2024-03-01_-_labels).webm",
+   "title": "Blizzard Arrives in the Sierra Nevada Mountains (CIRA 2024-03-01 - labels).webm",
+   "q": "Sierra Nevada blizzard",
+   "seg": 0
+  },
+  {
+   "file": "clip-3.mp4",
+   "credit": "FILE FOOTAGE: Forest Service, 2026, Public domain (US government, DVIDS)",
+   "old": true,
+   "rel": true,
+   "page": "https://www.dvidshub.net/video/998725/aerial-view-bunny-flat-trailhead-and-snowy-landscape",
+   "title": "Aerial View of Bunny Flat Trailhead and Snowy Landscape",
+   "q": "Mount Shasta snow",
+   "seg": 0
+  }
+ ],
+ "ipa": {
+  "Mahn-tuh-ray": "ˈmɑntəˌɹeɪ"
+ },
+ "ms_voice": "en-US-Brian:DragonHDLatestNeural",
+ "ms_fallback": "en-US-BrianNeural",
+ "ms_rate": "+0%",
+ "ms_pitch": "+0Hz",
+ "ms_volume": "+0%",
+ "ms_punch": "soft"
+}

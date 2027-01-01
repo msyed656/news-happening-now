@@ -1,0 +1,842 @@
+{
+ "fps": 30,
+ "total": 41.912,
+ "width": 1080,
+ "height": 1920,
+ "style": "editorial",
+ "tone": "serious",
+ "backdrop": "img-0.jpg",
+ "scenes": [
+  {
+   "id": "00-headline",
+   "start": 0,
+   "voStart": 0.55,
+   "dur": 6.613,
+   "text": "California faces up to 11 feet of snow in a massive Sierra blizzard.",
+   "src": "Yahoo",
+   "file": "stories/2027-01-01/0539-short/vo/scene-0.wav",
+   "sentences": [
+    {
+     "text": "California faces up to 11 feet of snow in a massive Sierra blizzard.",
+     "start": 0.55,
+     "end": 6.393
+    }
+   ],
+   "words": [
+    {
+     "w": "California",
+     "k": "california",
+     "start": 0.55,
+     "end": 1.495
+    },
+    {
+     "w": "faces",
+     "k": "faces",
+     "start": 1.495,
+     "end": 2.011
+    },
+    {
+     "w": "up",
+     "k": "up",
+     "start": 2.011,
+     "end": 2.269
+    },
+    {
+     "w": "to",
+     "k": "to",
+     "start": 2.269,
+     "end": 2.526
+    },
+    {
+     "w": "11",
+     "k": "11",
+     "start": 2.526,
+     "end": 2.784
+    },
+    {
+     "w": "feet",
+     "k": "feet",
+     "start": 2.784,
+     "end": 3.214
+    },
+    {
+     "w": "of",
+     "k": "of",
+     "start": 3.214,
+     "end": 3.472
+    },
+    {
+     "w": "snow",
+     "k": "snow",
+     "start": 3.472,
+     "end": 3.901
+    },
+    {
+     "w": "in",
+     "k": "in",
+     "start": 3.901,
+     "end": 4.159
+    },
+    {
+     "w": "a",
+     "k": "a",
+     "start": 4.159,
+     "end": 4.331
+    },
+    {
+     "w": "massive",
+     "k": "massive",
+     "start": 4.331,
+     "end": 5.018
+    },
+    {
+     "w": "Sierra",
+     "k": "sierra",
+     "start": 5.018,
+     "end": 5.62
+    },
+    {
+     "w": "blizzard.",
+     "k": "blizzard",
+     "start": 5.62,
+     "end": 6.393
+    }
+   ],
+   "vis": {
+    "type": "headline",
+    "kicker": "CALIFORNIA BLIZZARD",
+    "big": "Up To 11 Feet | Of Snow",
+    "sub": "Sierra Nevada storm",
+    "subAt": "snow",
+    "photo": "img-0.jpg",
+    "see": "Sierra Nevada mountains",
+    "credit": "File photo: James Stuby based on NASA image, Public domain"
+   }
+  },
+  {
+   "id": "01-number",
+   "start": 6.613,
+   "voStart": 6.713,
+   "dur": 7.078,
+   "text": "A powerful atmospheric river brought heavy snow, flooding, and winds up to 110 miles per hour.",
+   "src": "Yahoo",
+   "file": "stories/2027-01-01/0539-short/vo/scene-1.wav",
+   "sentences": [
+    {
+     "text": "A powerful atmospheric river brought heavy snow, flooding, and winds up to 110 miles per hour.",
+     "start": 6.713,
+     "end": 13.471
+    }
+   ],
+   "words": [
+    {
+     "w": "A",
+     "k": "a",
+     "start": 6.713,
+     "end": 6.857
+    },
+    {
+     "w": "powerful",
+     "k": "powerful",
+     "start": 6.857,
+     "end": 7.504
+    },
+    {
+     "w": "atmospheric",
+     "k": "atmospheric",
+     "start": 7.504,
+     "end": 8.367
+    },
+    {
+     "w": "river",
+     "k": "river",
+     "start": 8.367,
+     "end": 8.798
+    },
+    {
+     "w": "brought",
+     "k": "brought",
+     "start": 8.798,
+     "end": 9.373
+    },
+    {
+     "w": "heavy",
+     "k": "heavy",
+     "start": 9.373,
+     "end": 9.804
+    },
+    {
+     "w": "snow,",
+     "k": "snow",
+     "start": 9.804,
+     "end": 10.236
+    },
+    {
+     "w": "flooding,",
+     "k": "flooding",
+     "start": 10.236,
+     "end": 10.955
+    },
+    {
+     "w": "and",
+     "k": "and",
+     "start": 10.955,
+     "end": 11.242
+    },
+    {
+     "w": "winds",
+     "k": "winds",
+     "start": 11.242,
+     "end": 11.674
+    },
+    {
+     "w": "up",
+     "k": "up",
+     "start": 11.674,
+     "end": 11.889
+    },
+    {
+     "w": "to",
+     "k": "to",
+     "start": 11.889,
+     "end": 12.105
+    },
+    {
+     "w": "110",
+     "k": "110",
+     "start": 12.105,
+     "end": 12.393
+    },
+    {
+     "w": "miles",
+     "k": "miles",
+     "start": 12.393,
+     "end": 12.824
+    },
+    {
+     "w": "per",
+     "k": "per",
+     "start": 12.824,
+     "end": 13.112
+    },
+    {
+     "w": "hour.",
+     "k": "hour",
+     "start": 13.112,
+     "end": 13.471
+    }
+   ],
+   "vis": {
+    "type": "number",
+    "title": "Wind Gusts",
+    "items": [
+     {
+      "value": "110",
+      "label": "mph ridgetop gusts",
+      "at": "hour"
+     }
+    ],
+    "bg": "clip-2.mp4",
+    "credit": "FILE FOOTAGE: GOES imagery: CSU/CIRA &amp; NOAA, Take, Public domain"
+   }
+  },
+  {
+   "id": "02-photo",
+   "start": 13.691,
+   "voStart": 13.791,
+   "dur": 6.425,
+   "text": "Marin County streets are under 3 feet of water, and Monterey County saw over 6 inches of rain.",
+   "src": "KTLA",
+   "file": "stories/2027-01-01/0539-short/vo/scene-2.wav",
+   "sentences": [
+    {
+     "text": "Marin County streets are under 3 feet of water, and Monterey County saw over 6 inches of rain.",
+     "start": 13.791,
+     "end": 19.896
+    }
+   ],
+   "words": [
+    {
+     "w": "Marin",
+     "k": "marin",
+     "start": 13.791,
+     "end": 14.181
+    },
+    {
+     "w": "County",
+     "k": "county",
+     "start": 14.181,
+     "end": 14.635
+    },
+    {
+     "w": "streets",
+     "k": "streets",
+     "start": 14.635,
+     "end": 15.155
+    },
+    {
+     "w": "are",
+     "k": "are",
+     "start": 15.155,
+     "end": 15.415
+    },
+    {
+     "w": "under",
+     "k": "under",
+     "start": 15.415,
+     "end": 15.804
+    },
+    {
+     "w": "3",
+     "k": "3",
+     "start": 15.804,
+     "end": 15.934
+    },
+    {
+     "w": "feet",
+     "k": "feet",
+     "start": 15.934,
+     "end": 16.259
+    },
+    {
+     "w": "of",
+     "k": "of",
+     "start": 16.259,
+     "end": 16.454
+    },
+    {
+     "w": "water,",
+     "k": "water",
+     "start": 16.454,
+     "end": 16.908
+    },
+    {
+     "w": "and",
+     "k": "and",
+     "start": 16.908,
+     "end": 17.168
+    },
+    {
+     "w": "Monterey",
+     "k": "monterey",
+     "start": 17.168,
+     "end": 17.753
+    },
+    {
+     "w": "County",
+     "k": "county",
+     "start": 17.753,
+     "end": 18.207
+    },
+    {
+     "w": "saw",
+     "k": "saw",
+     "start": 18.207,
+     "end": 18.467
+    },
+    {
+     "w": "over",
+     "k": "over",
+     "start": 18.467,
+     "end": 18.792
+    },
+    {
+     "w": "6",
+     "k": "6",
+     "start": 18.792,
+     "end": 18.922
+    },
+    {
+     "w": "inches",
+     "k": "inches",
+     "start": 18.922,
+     "end": 19.376
+    },
+    {
+     "w": "of",
+     "k": "of",
+     "start": 19.376,
+     "end": 19.571
+    },
+    {
+     "w": "rain.",
+     "k": "rain",
+     "start": 19.571,
+     "end": 19.896
+    }
+   ],
+   "vis": {
+    "type": "photo",
+    "photo": "clip-0.mp4",
+    "caption": "Flooding in California",
+    "at": "water",
+    "see": "Marin County California",
+    "credit": "FILE FOOTAGE: GOES imagery: CSU/CIRA &amp; NOAA, Take, Public domain"
+   }
+  },
+  {
+   "id": "03-quote",
+   "start": 20.116,
+   "voStart": 20.216,
+   "dur": 5.521,
+   "text": "Officials say some mountain communities may be inaccessible for up to a week after this storm.",
+   "src": "Yahoo",
+   "file": "stories/2027-01-01/0539-short/vo/scene-3.wav",
+   "sentences": [
+    {
+     "text": "Officials say some mountain communities may be inaccessible for up to a week after this storm.",
+     "start": 20.216,
+     "end": 25.417
+    }
+   ],
+   "words": [
+    {
+     "w": "Officials",
+     "k": "officials",
+     "start": 20.216,
+     "end": 20.769
+    },
+    {
+     "w": "say",
+     "k": "say",
+     "start": 20.769,
+     "end": 20.991
+    },
+    {
+     "w": "some",
+     "k": "some",
+     "start": 20.991,
+     "end": 21.267
+    },
+    {
+     "w": "mountain",
+     "k": "mountain",
+     "start": 21.267,
+     "end": 21.765
+    },
+    {
+     "w": "communities",
+     "k": "communities",
+     "start": 21.765,
+     "end": 22.429
+    },
+    {
+     "w": "may",
+     "k": "may",
+     "start": 22.429,
+     "end": 22.651
+    },
+    {
+     "w": "be",
+     "k": "be",
+     "start": 22.651,
+     "end": 22.817
+    },
+    {
+     "w": "inaccessible",
+     "k": "inaccessible",
+     "start": 22.817,
+     "end": 23.536
+    },
+    {
+     "w": "for",
+     "k": "for",
+     "start": 23.536,
+     "end": 23.757
+    },
+    {
+     "w": "up",
+     "k": "up",
+     "start": 23.757,
+     "end": 23.923
+    },
+    {
+     "w": "to",
+     "k": "to",
+     "start": 23.923,
+     "end": 24.089
+    },
+    {
+     "w": "a",
+     "k": "a",
+     "start": 24.089,
+     "end": 24.2
+    },
+    {
+     "w": "week",
+     "k": "week",
+     "start": 24.2,
+     "end": 24.476
+    },
+    {
+     "w": "after",
+     "k": "after",
+     "start": 24.476,
+     "end": 24.808
+    },
+    {
+     "w": "this",
+     "k": "this",
+     "start": 24.808,
+     "end": 25.085
+    },
+    {
+     "w": "storm.",
+     "k": "storm",
+     "start": 25.085,
+     "end": 25.417
+    }
+   ],
+   "vis": {
+    "type": "quote",
+    "quote": "some mountain communities may be inaccessible for up to a week after this storm.",
+    "who": "NOAA Weather Prediction Center",
+    "at": "inaccessible",
+    "bg": "clip-3.mp4",
+    "credit": "FILE FOOTAGE: Forest Service, 2026, Public domain (US government, DVIDS)"
+   }
+  },
+  {
+   "id": "04-photo",
+   "start": 25.637,
+   "voStart": 25.737,
+   "dur": 8.802,
+   "text": "More snow is forecast starting Saturday night, and stretches of Interstate 80 and U.S. 50 will likely remain closed for several days.",
+   "src": "Yahoo",
+   "file": "stories/2027-01-01/0539-short/vo/scene-4.wav",
+   "sentences": [
+    {
+     "text": "More snow is forecast starting Saturday night, and stretches of Interstate 80 and U.S. 50 will likely remain closed for several days.",
+     "start": 25.737,
+     "end": 34.219
+    }
+   ],
+   "words": [
+    {
+     "w": "More",
+     "k": "more",
+     "start": 25.737,
+     "end": 26.056
+    },
+    {
+     "w": "snow",
+     "k": "snow",
+     "start": 26.056,
+     "end": 26.375
+    },
+    {
+     "w": "is",
+     "k": "is",
+     "start": 26.375,
+     "end": 26.566
+    },
+    {
+     "w": "forecast",
+     "k": "forecast",
+     "start": 26.566,
+     "end": 27.14
+    },
+    {
+     "w": "starting",
+     "k": "starting",
+     "start": 27.14,
+     "end": 27.714
+    },
+    {
+     "w": "Saturday",
+     "k": "saturday",
+     "start": 27.714,
+     "end": 28.288
+    },
+    {
+     "w": "night,",
+     "k": "night",
+     "start": 28.288,
+     "end": 28.734
+    },
+    {
+     "w": "and",
+     "k": "and",
+     "start": 28.734,
+     "end": 28.989
+    },
+    {
+     "w": "stretches",
+     "k": "stretches",
+     "start": 28.989,
+     "end": 29.627
+    },
+    {
+     "w": "of",
+     "k": "of",
+     "start": 29.627,
+     "end": 29.819
+    },
+    {
+     "w": "Interstate",
+     "k": "interstate",
+     "start": 29.819,
+     "end": 30.52
+    },
+    {
+     "w": "80",
+     "k": "80",
+     "start": 30.52,
+     "end": 30.711
+    },
+    {
+     "w": "and",
+     "k": "and",
+     "start": 30.711,
+     "end": 30.967
+    },
+    {
+     "w": "U.S.",
+     "k": "us",
+     "start": 30.967,
+     "end": 31.285
+    },
+    {
+     "w": "50",
+     "k": "50",
+     "start": 31.285,
+     "end": 31.477
+    },
+    {
+     "w": "will",
+     "k": "will",
+     "start": 31.477,
+     "end": 31.796
+    },
+    {
+     "w": "likely",
+     "k": "likely",
+     "start": 31.796,
+     "end": 32.242
+    },
+    {
+     "w": "remain",
+     "k": "remain",
+     "start": 32.242,
+     "end": 32.688
+    },
+    {
+     "w": "closed",
+     "k": "closed",
+     "start": 32.688,
+     "end": 33.135
+    },
+    {
+     "w": "for",
+     "k": "for",
+     "start": 33.135,
+     "end": 33.39
+    },
+    {
+     "w": "several",
+     "k": "several",
+     "start": 33.39,
+     "end": 33.9
+    },
+    {
+     "w": "days.",
+     "k": "days",
+     "start": 33.9,
+     "end": 34.219
+    }
+   ],
+   "vis": {
+    "type": "photo",
+    "photo": "clip-1.mp4",
+    "caption": "Road closures in Sierra",
+    "at": "forecast",
+    "see": "Interstate 80 California",
+    "credit": "FILE FOOTAGE: Marine Corps Air Ground Combat Center, 2023, Public domain (US government, DVIDS)"
+   }
+  },
+  {
+   "id": "05-outro",
+   "start": 34.439,
+   "voStart": 34.539,
+   "dur": 7.473,
+   "text": "How long will California towns stay cut off? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "file": "stories/2027-01-01/0539-short/vo/scene-5.wav",
+   "sentences": [
+    {
+     "text": "How long will California towns stay cut off? Tell us in the comments. Follow for news every hour.",
+     "start": 34.539,
+     "end": 40.812
+    }
+   ],
+   "words": [
+    {
+     "w": "How",
+     "k": "how",
+     "start": 34.539,
+     "end": 34.798
+    },
+    {
+     "w": "long",
+     "k": "long",
+     "start": 34.798,
+     "end": 35.121
+    },
+    {
+     "w": "will",
+     "k": "will",
+     "start": 35.121,
+     "end": 35.444
+    },
+    {
+     "w": "California",
+     "k": "california",
+     "start": 35.444,
+     "end": 36.156
+    },
+    {
+     "w": "towns",
+     "k": "towns",
+     "start": 36.156,
+     "end": 36.544
+    },
+    {
+     "w": "stay",
+     "k": "stay",
+     "start": 36.544,
+     "end": 36.867
+    },
+    {
+     "w": "cut",
+     "k": "cut",
+     "start": 36.867,
+     "end": 37.126
+    },
+    {
+     "w": "off?",
+     "k": "off",
+     "start": 37.126,
+     "end": 37.449
+    },
+    {
+     "w": "Tell",
+     "k": "tell",
+     "start": 37.449,
+     "end": 37.773
+    },
+    {
+     "w": "us",
+     "k": "us",
+     "start": 37.773,
+     "end": 37.967
+    },
+    {
+     "w": "in",
+     "k": "in",
+     "start": 37.967,
+     "end": 38.161
+    },
+    {
+     "w": "the",
+     "k": "the",
+     "start": 38.161,
+     "end": 38.419
+    },
+    {
+     "w": "comments.",
+     "k": "comments",
+     "start": 38.419,
+     "end": 39.066
+    },
+    {
+     "w": "Follow",
+     "k": "follow",
+     "start": 39.066,
+     "end": 39.519
+    },
+    {
+     "w": "for",
+     "k": "for",
+     "start": 39.519,
+     "end": 39.777
+    },
+    {
+     "w": "news",
+     "k": "news",
+     "start": 39.777,
+     "end": 40.101
+    },
+    {
+     "w": "every",
+     "k": "every",
+     "start": 40.101,
+     "end": 40.489
+    },
+    {
+     "w": "hour.",
+     "k": "hour",
+     "start": 40.489,
+     "end": 40.812
+    }
+   ],
+   "vis": {
+    "type": "outro",
+    "q": "How long will California towns stay cut off?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "cues": {
+  "boom": {
+   "t": 0,
+   "sfx": "boom"
+  },
+  "01-number.in": {
+   "t": 6.613,
+   "sfx": "whoosh"
+  },
+  "01-number.n0": {
+   "t": 13.112,
+   "sfx": "ticks12"
+  },
+  "01-number.n0end": {
+   "t": 14.112,
+   "sfx": "stamp"
+  },
+  "02-photo.in": {
+   "t": 13.691,
+   "sfx": "whoosh"
+  },
+  "03-quote.in": {
+   "t": 20.116,
+   "sfx": "whoosh"
+  },
+  "03-quote.q": {
+   "t": 22.817,
+   "sfx": "stamp"
+  },
+  "04-photo.in": {
+   "t": 25.637,
+   "sfx": "whoosh"
+  },
+  "05-outro.in": {
+   "t": 34.439,
+   "sfx": "whoosh"
+  },
+  "05-outro.q": {
+   "t": 34.539,
+   "sfx": "stamp"
+  },
+  "05-outro.cta": {
+   "t": 34.539,
+   "sfx": "pop"
+  }
+ },
+ "sources": [
+  "Yahoo: https://www.yahoo.com/news/weather-news/articles/california-sierra-blizzard-could-dump-173000566.html",
+  "KTLA: https://ktla.com/news/california/northern-california-storm-rain-snow-photos/"
+ ],
+ "date": "Jan 1, 2027",
+ "region": "California",
+ "tension": "03-quote"
+}
