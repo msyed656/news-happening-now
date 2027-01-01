@@ -1,25 +1,6 @@
 {
  "checks": [
   {
-   "at": "2026-12-27T01:49:31.199Z",
-   "ok": false,
-   "problems": [
-    {
-     "what": "Run 52029243001 failed",
-     "detail": "No story passed the fact check this hour (fewer than 2 independent outlets). Nothing was published, on purpose.",
-     "fix": "retry",
-     "log": "make\tUNKNOWN STEP\t2026-12-27T00:38:48.8742969Z (node:3474) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.\nmake\tUNKNOWN STEP\t2026-12-27T00:39:14.0268049Z if (!story) throw new Error('no candidate had 2+ independent sources; nothing made');\nmake\tUNKNOWN STEP\t2026-12-27T00:39:14.0268960Z Error: no candidate had 2+ independent sources; nothing made\nmake\tUNKNOWN STEP\t2026-12-27T00:39:14.0364455Z ##[error]Process completed with exit code 1.\nmake\tUNKNOWN STEP\t2026-12-27T00:39:14.6673515Z ^[[36;1mgit commit -qm \"story: $(cat .last-story 2>/dev/null || echo failed run)\"^[[0m\nmake\tUNKNOWN STEP\t2026-12-27T00:39:14.6674283Z ^[[36;1m# several runs can finish together: retry, and on a clash keep this run's records (never fails the run)^[[0m"
-    },
-    {
-     "what": "Run 52028679848 failed",
-     "detail": "The script did not pass the format gate.",
-     "fix": "retry",
-     "log": "make\tMake the video\t2026-12-27T01:25:27.5220571Z if (!out) throw new Error('script failed the format gate');\nmake\tMake the video\t2026-12-27T01:25:27.5222002Z Error: script failed the format gate\nmake\tMake the video\t2026-12-27T01:25:27.5324858Z ##[error]Process completed with exit code 1."
-    }
-   ],
-   "actions": []
-  },
-  {
    "at": "2026-12-27T01:58:59.570Z",
    "ok": false,
    "problems": [
@@ -9789,6 +9770,25 @@
      "detail": "The script did not pass the format gate.",
      "fix": "retry",
      "log": "make\tMake the video\t2027-01-01T14:48:49.8740913Z if (long ? spoken < 1100 : spoken < 80 || spoken > 160) throw new Error(`bad length ${spoken} words`);\nmake\tMake the video\t2027-01-01T14:48:49.8741833Z Error: bad length 998 words\nmake\tMake the video\t2027-01-01T14:48:49.8809480Z ##[error]Process completed with exit code 1."
+    }
+   ],
+   "actions": []
+  },
+  {
+   "at": "2027-01-01T15:58:40.389Z",
+   "ok": false,
+   "problems": [
+    {
+     "what": "Run 53146063676 failed",
+     "detail": "No story passed the fact check this hour (fewer than 2 independent outlets). Nothing was published, on purpose.",
+     "fix": "retry",
+     "log": "make\tUNKNOWN STEP\t2027-01-01T14:09:25.8378736Z (node:3540) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.\nmake\tUNKNOWN STEP\t2027-01-01T14:09:47.0847551Z if (!story) throw new Error('no candidate had 2+ independent sources; nothing made');\nmake\tUNKNOWN STEP\t2027-01-01T14:09:47.0848750Z Error: no candidate had 2+ independent sources; nothing made\nmake\tUNKNOWN STEP\t2027-01-01T14:09:47.0954105Z ##[error]Process completed with exit code 1.\nmake\tUNKNOWN STEP\t2027-01-01T14:09:47.8768203Z ^[[36;1mgit commit -qm \"story: $(cat .last-story 2>/dev/null || echo failed run)\"^[[0m\nmake\tUNKNOWN STEP\t2027-01-01T14:09:47.8768949Z ^[[36;1m# several runs can finish together: retry, and on a clash keep this run's records (never fails the run)^[[0m"
+    },
+    {
+     "what": "Run 53144405211 failed",
+     "detail": "The script did not pass the format gate.",
+     "fix": "retry",
+     "log": "make\tUNKNOWN STEP\t2027-01-01T14:48:49.8740944Z if (long ? spoken < 1100 : spoken < 80 || spoken > 160) throw new Error(`bad length ${spoken} words`);\nmake\tUNKNOWN STEP\t2027-01-01T14:48:49.8741836Z Error: bad length 998 words\nmake\tUNKNOWN STEP\t2027-01-01T14:48:49.8809498Z ##[error]Process completed with exit code 1.\nmake\tUNKNOWN STEP\t2027-01-01T14:48:50.4943071Z ^[[36;1mgit commit -qm \"story: $(cat .last-story 2>/dev/null || echo failed run)\"^[[0m\nmake\tUNKNOWN STEP\t2027-01-01T14:48:50.4943520Z ^[[36;1m# several runs can finish together: retry, and on a clash keep this run's records (never fails the run)^[[0m"
     }
    ],
    "actions": []
