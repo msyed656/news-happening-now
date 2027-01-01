@@ -1,31 +1,6 @@
 {
  "checks": [
   {
-   "at": "2026-12-26T16:35:38.793Z",
-   "ok": false,
-   "problems": [
-    {
-     "what": "Run 51969244271 failed",
-     "detail": "No story passed the fact check this hour (fewer than 2 independent outlets). Nothing was published, on purpose.",
-     "fix": "retry",
-     "log": "make\tMake the video\t2026-12-26T16:09:15.0585324Z if (!cands.length && !process.env.BRIEF) throw new Error('no new trending world story found');\nmake\tMake the video\t2026-12-26T16:09:15.0586298Z Error: no new trending world story found\nmake\tMake the video\t2026-12-26T16:09:15.0629862Z ##[error]Process completed with exit code 1."
-    },
-    {
-     "what": "Run 51965685913 failed",
-     "detail": "No story passed the fact check this hour (fewer than 2 independent outlets). Nothing was published, on purpose.",
-     "fix": "retry",
-     "log": "make\tMake the video\t2026-12-26T15:38:52.9558316Z if (!story) throw new Error('no candidate had 2+ independent sources; nothing made');\nmake\tMake the video\t2026-12-26T15:38:52.9560261Z Error: no candidate had 2+ independent sources; nothing made\nmake\tMake the video\t2026-12-26T15:38:52.9677213Z ##[error]Process completed with exit code 1."
-    },
-    {
-     "what": "Run 51962797917 failed",
-     "detail": "No story passed the fact check this hour (fewer than 2 independent outlets). Nothing was published, on purpose.",
-     "fix": "retry",
-     "log": "make\tMake the video\t2026-12-26T16:03:17.6714697Z if (!story) throw new Error('no candidate had 2+ independent sources; nothing made');\nmake\tMake the video\t2026-12-26T16:03:17.6715620Z Error: no candidate had 2+ independent sources; nothing made\nmake\tMake the video\t2026-12-26T16:03:17.6838553Z ##[error]Process completed with exit code 1."
-    }
-   ],
-   "actions": []
-  },
-  {
    "at": "2026-12-26T16:56:30.195Z",
    "ok": false,
    "problems": [
@@ -9842,6 +9817,31 @@
     }
    ],
    "actions": []
+  },
+  {
+   "at": "2027-01-01T06:52:22.855Z",
+   "ok": false,
+   "problems": [
+    {
+     "what": "Hourly Short is late",
+     "detail": "last one uploaded 1.5 h ago: https://youtube.com/shorts/6qAKtxtYHQw"
+    },
+    {
+     "what": "Run 53098439525 failed",
+     "detail": "No story passed the fact check this hour (fewer than 2 independent outlets). Nothing was published, on purpose.",
+     "fix": "retry",
+     "log": "make\tMake the video\t2027-01-01T06:40:18.3772995Z if (!story) throw new Error('no candidate had 2+ independent sources; nothing made');\nmake\tMake the video\t2027-01-01T06:40:18.3774776Z Error: no candidate had 2+ independent sources; nothing made\nmake\tMake the video\t2027-01-01T06:40:18.3863552Z ##[error]Process completed with exit code 1."
+    },
+    {
+     "what": "Run 53093920854 failed",
+     "detail": "The script did not pass the format gate.",
+     "fix": "retry",
+     "log": "make\tMake the video\t2027-01-01T06:46:11.9192248Z if (!out) throw new Error('script failed the format gate');\nmake\tMake the video\t2027-01-01T06:46:11.9193204Z Error: script failed the format gate\nmake\tMake the video\t2027-01-01T06:46:11.9290526Z ##[error]Process completed with exit code 1."
+    }
+   ],
+   "actions": [
+    "restarted the hourly Short chain"
+   ]
   }
  ],
  "status": "Hourly Short is late; Run 53098439525 failed; Run 53093920854 failed"
