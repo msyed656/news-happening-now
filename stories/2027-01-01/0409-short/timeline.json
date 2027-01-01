@@ -1,0 +1,942 @@
+{
+ "fps": 30,
+ "total": 50.06,
+ "width": 1080,
+ "height": 1920,
+ "style": "journalism",
+ "tone": "tragedy",
+ "backdrop": "img-0.jpg",
+ "scenes": [
+  {
+   "id": "00-headline",
+   "start": 0,
+   "voStart": 0.55,
+   "dur": 5.589,
+   "text": "A tornado ripped through Altadena with winds of at least 75 mph.",
+   "src": "BBC",
+   "file": "stories/2027-01-01/0409-short/vo/scene-0.wav",
+   "sentences": [
+    {
+     "text": "A tornado ripped through Altadena with winds of at least 75 mph.",
+     "start": 0.55,
+     "end": 5.369
+    }
+   ],
+   "words": [
+    {
+     "w": "A",
+     "k": "a",
+     "start": 0.55,
+     "end": 0.701
+    },
+    {
+     "w": "tornado",
+     "k": "tornado",
+     "start": 0.701,
+     "end": 1.303
+    },
+    {
+     "w": "ripped",
+     "k": "ripped",
+     "start": 1.303,
+     "end": 1.83
+    },
+    {
+     "w": "through",
+     "k": "through",
+     "start": 1.83,
+     "end": 2.432
+    },
+    {
+     "w": "Altadena",
+     "k": "altadena",
+     "start": 2.432,
+     "end": 3.11
+    },
+    {
+     "w": "with",
+     "k": "with",
+     "start": 3.11,
+     "end": 3.487
+    },
+    {
+     "w": "winds",
+     "k": "winds",
+     "start": 3.487,
+     "end": 3.938
+    },
+    {
+     "w": "of",
+     "k": "of",
+     "start": 3.938,
+     "end": 4.164
+    },
+    {
+     "w": "at",
+     "k": "at",
+     "start": 4.164,
+     "end": 4.39
+    },
+    {
+     "w": "least",
+     "k": "least",
+     "start": 4.39,
+     "end": 4.842
+    },
+    {
+     "w": "75",
+     "k": "75",
+     "start": 4.842,
+     "end": 5.068
+    },
+    {
+     "w": "mph.",
+     "k": "mph",
+     "start": 5.068,
+     "end": 5.369
+    }
+   ],
+   "vis": {
+    "type": "headline",
+    "kicker": "TORNADO STRIKES",
+    "big": "75 MPH WINDS | HIT ALTADENA",
+    "sub": "Tornado hits Altadena",
+    "subAt": "Altadena",
+    "photo": "img-0.jpg",
+    "see": "Altadena California",
+    "credit": "File photo: Person-with-No Name, CC BY 2.0"
+   }
+  },
+  {
+   "id": "01-number",
+   "start": 5.589,
+   "voStart": 5.689,
+   "dur": 4.433,
+   "text": "Neil Smith was inside an RV that was carried 30 yards by the tornado.",
+   "src": "BNO News",
+   "file": "stories/2027-01-01/0409-short/vo/scene-1.wav",
+   "sentences": [
+    {
+     "text": "Neil Smith was inside an RV that was carried 30 yards by the tornado.",
+     "start": 5.689,
+     "end": 9.802
+    }
+   ],
+   "words": [
+    {
+     "w": "Neil",
+     "k": "neil",
+     "start": 5.689,
+     "end": 5.987
+    },
+    {
+     "w": "Smith",
+     "k": "smith",
+     "start": 5.987,
+     "end": 6.345
+    },
+    {
+     "w": "was",
+     "k": "was",
+     "start": 6.345,
+     "end": 6.583
+    },
+    {
+     "w": "inside",
+     "k": "inside",
+     "start": 6.583,
+     "end": 7
+    },
+    {
+     "w": "an",
+     "k": "an",
+     "start": 7,
+     "end": 7.179
+    },
+    {
+     "w": "RV",
+     "k": "rv",
+     "start": 7.179,
+     "end": 7.358
+    },
+    {
+     "w": "that",
+     "k": "that",
+     "start": 7.358,
+     "end": 7.656
+    },
+    {
+     "w": "was",
+     "k": "was",
+     "start": 7.656,
+     "end": 7.895
+    },
+    {
+     "w": "carried",
+     "k": "carried",
+     "start": 7.895,
+     "end": 8.371
+    },
+    {
+     "w": "30",
+     "k": "30",
+     "start": 8.371,
+     "end": 8.55
+    },
+    {
+     "w": "yards",
+     "k": "yards",
+     "start": 8.55,
+     "end": 8.908
+    },
+    {
+     "w": "by",
+     "k": "by",
+     "start": 8.908,
+     "end": 9.087
+    },
+    {
+     "w": "the",
+     "k": "the",
+     "start": 9.087,
+     "end": 9.325
+    },
+    {
+     "w": "tornado.",
+     "k": "tornado",
+     "start": 9.325,
+     "end": 9.802
+    }
+   ],
+   "vis": {
+    "type": "number",
+    "title": "RV Carried",
+    "items": [
+     {
+      "value": "30 yards",
+      "label": "Distance carried",
+      "at": "30"
+     }
+    ],
+    "bg": "clip-0.mp4",
+    "credit": "FILE FOOTAGE: U.S. Army Corps of Engineers, Los Angeles District, 2025, Public domain (US government, DVIDS)"
+   }
+  },
+  {
+   "id": "02-quote",
+   "start": 10.022,
+   "voStart": 10.122,
+   "dur": 4.18,
+   "text": "He survived unharmed after going down on the floor in a crouch position.",
+   "src": "BNO News",
+   "file": "stories/2027-01-01/0409-short/vo/scene-2.wav",
+   "sentences": [
+    {
+     "text": "He survived unharmed after going down on the floor in a crouch position.",
+     "start": 10.122,
+     "end": 13.982
+    }
+   ],
+   "words": [
+    {
+     "w": "He",
+     "k": "he",
+     "start": 10.122,
+     "end": 10.283
+    },
+    {
+     "w": "survived",
+     "k": "survived",
+     "start": 10.283,
+     "end": 10.765
+    },
+    {
+     "w": "unharmed",
+     "k": "unharmed",
+     "start": 10.765,
+     "end": 11.248
+    },
+    {
+     "w": "after",
+     "k": "after",
+     "start": 11.248,
+     "end": 11.57
+    },
+    {
+     "w": "going",
+     "k": "going",
+     "start": 11.57,
+     "end": 11.891
+    },
+    {
+     "w": "down",
+     "k": "down",
+     "start": 11.891,
+     "end": 12.159
+    },
+    {
+     "w": "on",
+     "k": "on",
+     "start": 12.159,
+     "end": 12.32
+    },
+    {
+     "w": "the",
+     "k": "the",
+     "start": 12.32,
+     "end": 12.535
+    },
+    {
+     "w": "floor",
+     "k": "floor",
+     "start": 12.535,
+     "end": 12.856
+    },
+    {
+     "w": "in",
+     "k": "in",
+     "start": 12.856,
+     "end": 13.017
+    },
+    {
+     "w": "a",
+     "k": "a",
+     "start": 13.017,
+     "end": 13.124
+    },
+    {
+     "w": "crouch",
+     "k": "crouch",
+     "start": 13.124,
+     "end": 13.5
+    },
+    {
+     "w": "position.",
+     "k": "position",
+     "start": 13.5,
+     "end": 13.982
+    }
+   ],
+   "vis": {
+    "type": "quote",
+    "quote": "There was nothing I could do.",
+    "who": "Neil Smith, survivor",
+    "at": "survived"
+   }
+  },
+  {
+   "id": "03-photo",
+   "start": 14.202,
+   "voStart": 14.302,
+   "dur": 5.444,
+   "text": "A powerful winter storm brought heavy rain and flooding across Southern California.",
+   "src": "hngn",
+   "file": "stories/2027-01-01/0409-short/vo/scene-3.wav",
+   "sentences": [
+    {
+     "text": "A powerful winter storm brought heavy rain and flooding across Southern California.",
+     "start": 14.302,
+     "end": 19.426
+    }
+   ],
+   "words": [
+    {
+     "w": "A",
+     "k": "a",
+     "start": 14.302,
+     "end": 14.425
+    },
+    {
+     "w": "powerful",
+     "k": "powerful",
+     "start": 14.425,
+     "end": 14.981
+    },
+    {
+     "w": "winter",
+     "k": "winter",
+     "start": 14.981,
+     "end": 15.413
+    },
+    {
+     "w": "storm",
+     "k": "storm",
+     "start": 15.413,
+     "end": 15.784
+    },
+    {
+     "w": "brought",
+     "k": "brought",
+     "start": 15.784,
+     "end": 16.278
+    },
+    {
+     "w": "heavy",
+     "k": "heavy",
+     "start": 16.278,
+     "end": 16.648
+    },
+    {
+     "w": "rain",
+     "k": "rain",
+     "start": 16.648,
+     "end": 16.957
+    },
+    {
+     "w": "and",
+     "k": "and",
+     "start": 16.957,
+     "end": 17.204
+    },
+    {
+     "w": "flooding",
+     "k": "flooding",
+     "start": 17.204,
+     "end": 17.759
+    },
+    {
+     "w": "across",
+     "k": "across",
+     "start": 17.759,
+     "end": 18.191
+    },
+    {
+     "w": "Southern",
+     "k": "southern",
+     "start": 18.191,
+     "end": 18.747
+    },
+    {
+     "w": "California.",
+     "k": "california",
+     "start": 18.747,
+     "end": 19.426
+    }
+   ],
+   "vis": {
+    "type": "photo",
+    "photo": "img-1.jpg",
+    "see": "Los Angeles storm flooding",
+    "caption": "Heavy rain and flooding",
+    "at": "flooding",
+    "credit": "File photo: The Los Angeles Times, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "04-headline",
+   "start": 19.646,
+   "voStart": 19.746,
+   "dur": 6.579,
+   "text": "The severe weather forced the historic first ever postponement of the Rose Parade to Saturday.",
+   "src": "ABC7 KABC",
+   "file": "stories/2027-01-01/0409-short/vo/scene-4.wav",
+   "sentences": [
+    {
+     "text": "The severe weather forced the historic first ever postponement of the Rose Parade to Saturday.",
+     "start": 19.746,
+     "end": 26.005
+    }
+   ],
+   "words": [
+    {
+     "w": "The",
+     "k": "the",
+     "start": 19.746,
+     "end": 20.012
+    },
+    {
+     "w": "severe",
+     "k": "severe",
+     "start": 20.012,
+     "end": 20.478
+    },
+    {
+     "w": "weather",
+     "k": "weather",
+     "start": 20.478,
+     "end": 21.011
+    },
+    {
+     "w": "forced",
+     "k": "forced",
+     "start": 21.011,
+     "end": 21.477
+    },
+    {
+     "w": "the",
+     "k": "the",
+     "start": 21.477,
+     "end": 21.744
+    },
+    {
+     "w": "historic",
+     "k": "historic",
+     "start": 21.744,
+     "end": 22.343
+    },
+    {
+     "w": "first",
+     "k": "first",
+     "start": 22.343,
+     "end": 22.742
+    },
+    {
+     "w": "ever",
+     "k": "ever",
+     "start": 22.742,
+     "end": 23.075
+    },
+    {
+     "w": "postponement",
+     "k": "postponement",
+     "start": 23.075,
+     "end": 23.941
+    },
+    {
+     "w": "of",
+     "k": "of",
+     "start": 23.941,
+     "end": 24.141
+    },
+    {
+     "w": "the",
+     "k": "the",
+     "start": 24.141,
+     "end": 24.407
+    },
+    {
+     "w": "Rose",
+     "k": "rose",
+     "start": 24.407,
+     "end": 24.74
+    },
+    {
+     "w": "Parade",
+     "k": "parade",
+     "start": 24.74,
+     "end": 25.206
+    },
+    {
+     "w": "to",
+     "k": "to",
+     "start": 25.206,
+     "end": 25.406
+    },
+    {
+     "w": "Saturday.",
+     "k": "saturday",
+     "start": 25.406,
+     "end": 26.005
+    }
+   ],
+   "vis": {
+    "type": "headline",
+    "kicker": "ROSE PARADE",
+    "big": "HISTORIC DELAY | MOVED TO SATURDAY",
+    "sub": "Rose Parade postponed",
+    "subAt": "postponement",
+    "photo": "img-2.jpg",
+    "see": "Rose Parade Pasadena",
+    "credit": "File photo: Los Angeles Times, CC BY 4.0"
+   }
+  },
+  {
+   "id": "05-number",
+   "start": 26.225,
+   "voStart": 26.325,
+   "dur": 5.321,
+   "text": "State officials deployed 12,020 emergency personnel across California.",
+   "src": "hngn",
+   "file": "stories/2027-01-01/0409-short/vo/scene-5.wav",
+   "sentences": [
+    {
+     "text": "State officials deployed 12,020 emergency personnel across California.",
+     "start": 26.325,
+     "end": 31.326
+    }
+   ],
+   "words": [
+    {
+     "w": "State",
+     "k": "state",
+     "start": 26.325,
+     "end": 26.754
+    },
+    {
+     "w": "officials",
+     "k": "officials",
+     "start": 26.754,
+     "end": 27.468
+    },
+    {
+     "w": "deployed",
+     "k": "deployed",
+     "start": 27.468,
+     "end": 28.111
+    },
+    {
+     "w": "12,020",
+     "k": "12020",
+     "start": 28.111,
+     "end": 28.611
+    },
+    {
+     "w": "emergency",
+     "k": "emergency",
+     "start": 28.611,
+     "end": 29.326
+    },
+    {
+     "w": "personnel",
+     "k": "personnel",
+     "start": 29.326,
+     "end": 30.04
+    },
+    {
+     "w": "across",
+     "k": "across",
+     "start": 30.04,
+     "end": 30.54
+    },
+    {
+     "w": "California.",
+     "k": "california",
+     "start": 30.54,
+     "end": 31.326
+    }
+   ],
+   "vis": {
+    "type": "number",
+    "title": "Emergency Staff",
+    "items": [
+     {
+      "value": "12,020",
+      "label": "Personnel deployed",
+      "at": "12,020"
+     }
+    ]
+   }
+  },
+  {
+   "id": "06-photo",
+   "start": 31.546,
+   "voStart": 31.646,
+   "dur": 10.509,
+   "text": "State authorities deployed 1,989 pieces of equipment across California during the winter storm as reported by hngn.",
+   "src": "hngn",
+   "file": "stories/2027-01-01/0409-short/vo/scene-6.wav",
+   "sentences": [
+    {
+     "text": "State authorities deployed 1,989 pieces of equipment across California during the winter storm as reported by hngn.",
+     "start": 31.646,
+     "end": 41.835
+    }
+   ],
+   "words": [
+    {
+     "w": "State",
+     "k": "state",
+     "start": 31.646,
+     "end": 32.178
+    },
+    {
+     "w": "authorities",
+     "k": "authorities",
+     "start": 32.178,
+     "end": 33.241
+    },
+    {
+     "w": "deployed",
+     "k": "deployed",
+     "start": 33.241,
+     "end": 34.038
+    },
+    {
+     "w": "1,989",
+     "k": "1989",
+     "start": 34.038,
+     "end": 34.57
+    },
+    {
+     "w": "pieces",
+     "k": "pieces",
+     "start": 34.57,
+     "end": 35.19
+    },
+    {
+     "w": "of",
+     "k": "of",
+     "start": 35.19,
+     "end": 35.456
+    },
+    {
+     "w": "equipment",
+     "k": "equipment",
+     "start": 35.456,
+     "end": 36.342
+    },
+    {
+     "w": "across",
+     "k": "across",
+     "start": 36.342,
+     "end": 36.962
+    },
+    {
+     "w": "California",
+     "k": "california",
+     "start": 36.962,
+     "end": 37.937
+    },
+    {
+     "w": "during",
+     "k": "during",
+     "start": 37.937,
+     "end": 38.557
+    },
+    {
+     "w": "the",
+     "k": "the",
+     "start": 38.557,
+     "end": 38.911
+    },
+    {
+     "w": "winter",
+     "k": "winter",
+     "start": 38.911,
+     "end": 39.531
+    },
+    {
+     "w": "storm",
+     "k": "storm",
+     "start": 39.531,
+     "end": 40.063
+    },
+    {
+     "w": "as",
+     "k": "as",
+     "start": 40.063,
+     "end": 40.329
+    },
+    {
+     "w": "reported",
+     "k": "reported",
+     "start": 40.329,
+     "end": 41.126
+    },
+    {
+     "w": "by",
+     "k": "by",
+     "start": 41.126,
+     "end": 41.392
+    },
+    {
+     "w": "hngn.",
+     "k": "hngn",
+     "start": 41.392,
+     "end": 41.835
+    }
+   ],
+   "vis": {
+    "type": "photo",
+    "photo": "clip-0.mp4",
+    "caption": "Emergency Equipment Deployed",
+    "see": "road and safety equipment",
+    "credit": "FILE FOOTAGE: U.S. Army Corps of Engineers, Los Angeles District, 2025, Public domain (US government, DVIDS)"
+   }
+  },
+  {
+   "id": "07-outro",
+   "start": 42.055,
+   "voStart": 42.155,
+   "dur": 8.005,
+   "text": "How can communities better protect burn scar areas from sudden mudslides? Follow for news every hour.",
+   "src": "",
+   "file": "stories/2027-01-01/0409-short/vo/scene-7.wav",
+   "sentences": [
+    {
+     "text": "How can communities better protect burn scar areas from sudden mudslides? Follow for news every hour.",
+     "start": 42.155,
+     "end": 48.96
+    }
+   ],
+   "words": [
+    {
+     "w": "How",
+     "k": "how",
+     "start": 42.155,
+     "end": 42.425
+    },
+    {
+     "w": "can",
+     "k": "can",
+     "start": 42.425,
+     "end": 42.694
+    },
+    {
+     "w": "communities",
+     "k": "communities",
+     "start": 42.694,
+     "end": 43.503
+    },
+    {
+     "w": "better",
+     "k": "better",
+     "start": 43.503,
+     "end": 43.974
+    },
+    {
+     "w": "protect",
+     "k": "protect",
+     "start": 43.974,
+     "end": 44.513
+    },
+    {
+     "w": "burn",
+     "k": "burn",
+     "start": 44.513,
+     "end": 44.85
+    },
+    {
+     "w": "scar",
+     "k": "scar",
+     "start": 44.85,
+     "end": 45.187
+    },
+    {
+     "w": "areas",
+     "k": "areas",
+     "start": 45.187,
+     "end": 45.591
+    },
+    {
+     "w": "from",
+     "k": "from",
+     "start": 45.591,
+     "end": 45.928
+    },
+    {
+     "w": "sudden",
+     "k": "sudden",
+     "start": 45.928,
+     "end": 46.4
+    },
+    {
+     "w": "mudslides?",
+     "k": "mudslides",
+     "start": 46.4,
+     "end": 47.141
+    },
+    {
+     "w": "Follow",
+     "k": "follow",
+     "start": 47.141,
+     "end": 47.612
+    },
+    {
+     "w": "for",
+     "k": "for",
+     "start": 47.612,
+     "end": 47.882
+    },
+    {
+     "w": "news",
+     "k": "news",
+     "start": 47.882,
+     "end": 48.219
+    },
+    {
+     "w": "every",
+     "k": "every",
+     "start": 48.219,
+     "end": 48.623
+    },
+    {
+     "w": "hour.",
+     "k": "hour",
+     "start": 48.623,
+     "end": 48.96
+    }
+   ],
+   "vis": {
+    "type": "outro",
+    "q": "How can communities better protect burn scars?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "cues": {
+  "boom": {
+   "t": 0,
+   "sfx": "boom"
+  },
+  "01-number.in": {
+   "t": 5.589,
+   "sfx": "whoosh"
+  },
+  "01-number.n0": {
+   "t": 8.371,
+   "sfx": "ticks12"
+  },
+  "01-number.n0end": {
+   "t": 9.371,
+   "sfx": "stamp"
+  },
+  "02-quote.in": {
+   "t": 10.022,
+   "sfx": "whoosh"
+  },
+  "02-quote.q": {
+   "t": 10.283,
+   "sfx": "stamp"
+  },
+  "03-photo.in": {
+   "t": 14.202,
+   "sfx": "whoosh"
+  },
+  "04-headline.in": {
+   "t": 19.646,
+   "sfx": "whoosh"
+  },
+  "04-headline.big": {
+   "t": 19.696,
+   "sfx": "thud"
+  },
+  "05-number.in": {
+   "t": 26.225,
+   "sfx": "whoosh"
+  },
+  "05-number.n0": {
+   "t": 28.111,
+   "sfx": "ticks12"
+  },
+  "05-number.n0end": {
+   "t": 29.111,
+   "sfx": "stamp"
+  },
+  "06-photo.in": {
+   "t": 31.546,
+   "sfx": "whoosh"
+  },
+  "07-outro.in": {
+   "t": 42.055,
+   "sfx": "whoosh"
+  },
+  "07-outro.q": {
+   "t": 42.155,
+   "sfx": "stamp"
+  },
+  "07-outro.cta": {
+   "t": 42.155,
+   "sfx": "pop"
+  }
+ },
+ "sources": [
+  "BBC: https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
+  "hngn: https://www.hngn.com/articles/274281/20261231/california-storm-swamps-bay-area-threatens-la-new-years.htm",
+  "ABC7 KABC: https://abc7.com/live-updates/atmospheric-river-bring-days-rain-southern-california-new-years-week/20202083/entry/20215122/",
+  "BNO News: https://bnonews.com/index.php/2026/12/tornado-hits-altadena-california-flipping-rv-with-wildfire-survivor-inside/"
+ ],
+ "date": "Jan 1, 2027",
+ "region": "Los Angeles",
+ "tension": "04-headline"
+}

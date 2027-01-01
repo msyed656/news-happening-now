@@ -1,0 +1,195 @@
+{
+ "id": "0409-short",
+ "flavor": "care",
+ "format": "short",
+ "style": "journalism",
+ "tone": "tragedy",
+ "comp": "studio",
+ "voice": "ms:en-US-BrianNeural",
+ "date": "Jan 1, 2027",
+ "region": "Los Angeles",
+ "title": "Tornado Rips Through Altadena as Powerful Storm Hits Los Angeles #shorts",
+ "story": "Tornado hits Altadena in Los Angeles as storm upends New Year celebrations",
+ "sources": [
+  "BBC: https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
+  "hngn: https://www.hngn.com/articles/274281/20261231/california-storm-swamps-bay-area-threatens-la-new-years.htm",
+  "ABC7 KABC: https://abc7.com/live-updates/atmospheric-river-bring-days-rain-southern-california-new-years-week/20202083/entry/20215122/",
+  "BNO News: https://bnonews.com/index.php/2026/12/tornado-hits-altadena-california-flipping-rv-with-wildfire-survivor-inside/"
+ ],
+ "image_queries": [
+  "Altadena California",
+  "Los Angeles storm flooding"
+ ],
+ "footage_queries": [
+  "Altadena tornado",
+  "Los Angeles storm",
+  "Pasadena Rose Parade",
+  "California flooding",
+  "Ventura County rain",
+  "Sierra Nevada snow",
+  "Yosemite National Park storm",
+  "San Jose flood",
+  "Pacific Coast Highway closure",
+  "Oxnard weather office"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "A tornado ripped through Altadena with winds of at least 75 mph.",
+   "src": "BBC",
+   "vis": {
+    "type": "headline",
+    "kicker": "TORNADO STRIKES",
+    "big": "75 MPH WINDS | HIT ALTADENA",
+    "sub": "Tornado hits Altadena",
+    "subAt": "Altadena",
+    "photo": "img-0.jpg",
+    "see": "Altadena California",
+    "credit": "File photo: Person-with-No Name, CC BY 2.0"
+   }
+  },
+  {
+   "id": "01-number",
+   "text": "Neil Smith was inside an RV that was carried 30 yards by the tornado.",
+   "src": "BNO News",
+   "vis": {
+    "type": "number",
+    "title": "RV Carried",
+    "items": [
+     {
+      "value": "30 yards",
+      "label": "Distance carried",
+      "at": "30"
+     }
+    ],
+    "bg": "clip-0.mp4",
+    "credit": "FILE FOOTAGE: U.S. Army Corps of Engineers, Los Angeles District, 2025, Public domain (US government, DVIDS)"
+   }
+  },
+  {
+   "id": "02-quote",
+   "text": "He survived unharmed after going down on the floor in a crouch position.",
+   "src": "BNO News",
+   "vis": {
+    "type": "quote",
+    "quote": "There was nothing I could do.",
+    "who": "Neil Smith, survivor",
+    "at": "survived"
+   }
+  },
+  {
+   "id": "03-photo",
+   "text": "A powerful winter storm brought heavy rain and flooding across Southern California.",
+   "src": "hngn",
+   "vis": {
+    "type": "photo",
+    "photo": "img-1.jpg",
+    "see": "Los Angeles storm flooding",
+    "caption": "Heavy rain and flooding",
+    "at": "flooding",
+    "credit": "File photo: The Los Angeles Times, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "04-headline",
+   "text": "The severe weather forced the historic first ever postponement of the Rose Parade to Saturday.",
+   "src": "ABC7 KABC",
+   "vis": {
+    "type": "headline",
+    "kicker": "ROSE PARADE",
+    "big": "HISTORIC DELAY | MOVED TO SATURDAY",
+    "sub": "Rose Parade postponed",
+    "subAt": "postponement",
+    "photo": "img-2.jpg",
+    "see": "Rose Parade Pasadena",
+    "credit": "File photo: Los Angeles Times, CC BY 4.0"
+   }
+  },
+  {
+   "id": "05-number",
+   "text": "State officials deployed 12,020 emergency personnel across California.",
+   "src": "hngn",
+   "vis": {
+    "type": "number",
+    "title": "Emergency Staff",
+    "items": [
+     {
+      "value": "12,020",
+      "label": "Personnel deployed",
+      "at": "12,020"
+     }
+    ]
+   }
+  },
+  {
+   "text": "State authorities deployed 1,989 pieces of equipment across California during the winter storm as reported by hngn.",
+   "src": "hngn",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-0.mp4",
+    "caption": "Emergency Equipment Deployed",
+    "see": "road and safety equipment",
+    "credit": "FILE FOOTAGE: U.S. Army Corps of Engineers, Los Angeles District, 2025, Public domain (US government, DVIDS)"
+   },
+   "id": "06-photo"
+  },
+  {
+   "id": "07-outro",
+   "text": "How can communities better protect burn scar areas from sudden mudslides? Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How can communities better protect burn scars?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Person-with-No Name, CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Old_cars_in_Altadena,_California.jpg",
+   "title": "Old cars in Altadena, California.jpg",
+   "q": "Altadena California"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: The Los Angeles Times, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Glendale_bridge_destroyed_by_storm_flooding_in_the_Los_Angeles_River,_Los_Angeles,_1927.jpg",
+   "title": "Glendale bridge destroyed by storm flooding in the Los Angeles River, Los Angeles, 1927.jpg",
+   "q": "Los Angeles storm flooding"
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: Los Angeles Times, CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Christmas_Day_float_in_the_Tournament_of_Roses_Parade,_Pasadena,_1930.jpg",
+   "title": "Christmas Day float in the Tournament of Roses Parade, Pasadena, 1930.jpg",
+   "q": "Rose Parade Pasadena"
+  },
+  {
+   "file": "img-3.jpg",
+   "credit": "File photo: Person-with-No Name, CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Red_vintage_car_in_Altadena,_California.jpg",
+   "title": "Red vintage car in Altadena, California.jpg",
+   "q": "Altadena California"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: U.S. Army Corps of Engineers, Los Angeles District, 2025, Public domain (US government, DVIDS)",
+   "old": true,
+   "rel": true,
+   "page": "https://www.dvidshub.net/video/970926/b-roll-eliot-school-altadena-4k-30p",
+   "title": "b-roll Eliot School Altadena 4k 30p",
+   "q": "Altadena California",
+   "seg": 0
+  }
+ ],
+ "ms_voice": "en-US-Brian:DragonHDLatestNeural",
+ "ms_fallback": "en-US-BrianNeural",
+ "ms_rate": "+0%",
+ "ms_pitch": "+0Hz",
+ "ms_volume": "+0%",
+ "ms_punch": "soft"
+}
