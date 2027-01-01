@@ -1,29 +1,6 @@
 {
  "checks": [
   {
-   "at": "2026-12-27T07:19:37.033Z",
-   "ok": false,
-   "problems": [
-    {
-     "what": "4-hourly long-form is late",
-     "detail": "last one uploaded 7.4 h ago: https://youtube.com/shorts/g64-UtsWJeE"
-    },
-    {
-     "what": "Run 52066935705 failed",
-     "detail": "No story passed the fact check this hour (fewer than 2 independent outlets). Nothing was published, on purpose.",
-     "fix": "retry",
-     "log": "make\tMake the video\t2026-12-27T06:38:44.2874330Z if (!story) throw new Error('no candidate had 2+ independent sources; nothing made');\nmake\tMake the video\t2026-12-27T06:38:44.2875793Z Error: no candidate had 2+ independent sources; nothing made\nmake\tMake the video\t2026-12-27T06:38:44.2981322Z ##[error]Process completed with exit code 1."
-    },
-    {
-     "what": "Run 52062223891 failed",
-     "detail": "Render crashed (browser/memory).",
-     "fix": "retry",
-     "log": "make\tMake the video\t2026-12-27T06:44:15.1903629Z if (!out) throw new Error('script failed the format gate');\nmake\tMake the video\t2026-12-27T06:44:15.1904378Z Error: script failed the format gate\nmake\tMake the video\t2026-12-27T06:44:15.2004654Z ##[error]Process completed with exit code 1."
-    }
-   ],
-   "actions": []
-  },
-  {
    "at": "2026-12-27T07:36:38.375Z",
    "ok": false,
    "problems": [
@@ -9613,6 +9590,31 @@
   },
   {
    "at": "2027-01-01T20:16:38.347Z",
+   "ok": false,
+   "problems": [
+    {
+     "what": "Run 53192272265 failed",
+     "detail": "No story passed the fact check this hour (fewer than 2 independent outlets). Nothing was published, on purpose.",
+     "fix": "retry",
+     "log": "make\tMake the video\t2027-01-01T20:07:45.6123260Z if (!story) throw new Error('no candidate had 2+ independent sources; nothing made');\nmake\tMake the video\t2027-01-01T20:07:45.6124978Z Error: no candidate had 2+ independent sources; nothing made\nmake\tMake the video\t2027-01-01T20:07:45.6228429Z ##[error]Process completed with exit code 1."
+    },
+    {
+     "what": "Run 53190115339 failed",
+     "detail": "The script did not pass the format gate.",
+     "fix": "retry",
+     "log": "make\tMake the video\t2027-01-01T19:50:43.2321604Z if (!out) throw new Error('script failed the format gate');\nmake\tMake the video\t2027-01-01T19:50:43.2322265Z Error: script failed the format gate\nmake\tMake the video\t2027-01-01T19:50:43.2434564Z ##[error]Process completed with exit code 1."
+    },
+    {
+     "what": "Run 53182317958 failed",
+     "detail": "No story passed the fact check this hour (fewer than 2 independent outlets). Nothing was published, on purpose.",
+     "fix": "retry",
+     "log": "make\tMake the video\t2027-01-01T20:04:48.7923758Z if (!story) throw new Error('no candidate had 2+ independent sources; nothing made');\nmake\tMake the video\t2027-01-01T20:04:48.7925681Z Error: no candidate had 2+ independent sources; nothing made\nmake\tMake the video\t2027-01-01T20:04:48.8003983Z ##[error]Process completed with exit code 1."
+    }
+   ],
+   "actions": []
+  },
+  {
+   "at": "2027-01-01T20:22:06.297Z",
    "ok": false,
    "problems": [
     {
