@@ -100,11 +100,14 @@ const big = (th: Theme, P: boolean, n: number) => (th.display === 'Anton' ? n * 
 const Headline: React.FC<SP> = ({ sc, t, th, pal, W, H, P }) => {
   const v = sc.vis; const lines: string[] = String(v.big || '').split('|');
   const photoBox: [number, number, number, number] = P ? [70, 820, W - 140, 520] : [W * 0.52, 150, W * 0.42, H * 0.6];
-  const fs = big(th, P, lines.some((l) => l.length > 11) ? 112 : 150);
+  const bare = !v.photo; // no picture: the words take the whole screen
+  const long = Math.max(...lines.map((l) => l.length)); const word = Math.max(...lines.flatMap((l) => l.split(/\s+/)).map((w) => w.length), 1);
+  const fs0 = big(th, P, long > 11 ? 112 : 150); const em = th.display === 'Unbounded' ? 0.84 : 0.56; // the longest word always fits on one line
+  const fs = bare ? Math.min(fs0 * (!P ? 1.6 : long > 15 ? 1.1 : 1.3), (W - 140) / (word * em)) : fs0;
   return (<>
     {v.photo && <Photo file={v.photo} th={th} t={t} t0={sc.start + 0.25} box={photoBox} cutout={th.motif === 'dots'} pal={pal} />}
-    {v.kicker && <Slam t={t} t0={sc.start} dir="left" style={{ position: 'absolute', left: 70, top: P ? 200 : 120 }}><div style={{ fontFamily: th.mono, fontWeight: 700, fontSize: 34, letterSpacing: 3, color: pal.bg, background: pal.acc, padding: '8px 18px' }}>{v.kicker.toUpperCase()}</div></Slam>}
-    <div style={{ position: 'absolute', left: 70, top: P ? 290 : 220, width: P ? W - 140 : W * 0.46 }}>
+    {v.kicker && <Slam t={t} t0={sc.start} dir="left" style={{ position: 'absolute', left: 70, top: bare ? (P ? 380 : 150) : P ? 200 : 120 }}><div style={{ fontFamily: th.mono, fontWeight: 700, fontSize: 34, letterSpacing: 3, color: pal.bg, background: pal.acc, padding: '8px 18px' }}>{v.kicker.toUpperCase()}</div></Slam>}
+    <div style={{ position: 'absolute', left: 70, top: bare ? (P ? 480 : 260) : P ? 290 : 220, width: P || bare ? W - 140 : W * 0.46 }}>
       {lines.map((l, i) => <Slam key={i} t={t} t0={sc.start + 0.05 + i * 0.12} back dist={120} style={{ fontFamily: th.display, fontWeight: th.dw, fontSize: fs, lineHeight: 0.98, color: i === lines.length - 1 && lines.length > 1 ? pal.acc : pal.fg, letterSpacing: th.display === 'Anton' ? 1 : -3 }}>{T(th, l)}</Slam>)}
       {v.sub && <Slam t={t} t0={at(sc, v.subAt, 0.6)} style={{ marginTop: 26, fontFamily: th.body, fontWeight: 800, fontSize: P ? 50 : 42, color: pal.fg, opacity: 0.85 }}>{v.sub}</Slam>}
     </div>
