@@ -1,0 +1,273 @@
+{
+ "id": "2110-short",
+ "flavor": "news",
+ "format": "short",
+ "style": "editorial",
+ "tone": "conflict",
+ "comp": "studio",
+ "voice": "ms:en-US-BrianNeural",
+ "date": "Jan 1, 2027",
+ "region": "Iran",
+ "title": "UK Withdraws Diplomats From Iran As US Considers Strikes #shorts",
+ "story": "UK withdraws diplomats from Iran as fears rise of new US military strikes",
+ "sources": [
+  "CNBC: https://www.cnbc.com/2027/01/01/iran-war-uk-embassy-trump-strait-hormuz-oil.html",
+  "Fox News: https://www.foxnews.com/world/iran-declares-its-ready-war-trump-reportedly-weighs-renewed-military-strikes",
+  "PBS News: https://www.pbs.org/newshour/world/where-things-stand-as-u-s-iran-tensions-rise-again"
+ ],
+ "image_queries": [
+  "British Embassy Tehran",
+  "Donald Trump Mar-a-Lago"
+ ],
+ "footage_queries": [
+  "British Embassy Tehran",
+  "Mar-a-Lago resort Florida",
+  "Strait of Hormuz tanker",
+  "Tehran cityscape Iran",
+  "White House Washington DC",
+  "Persian Gulf ships",
+  "U.S. Capitol Washington DC",
+  "Tehran streets Iran",
+  "US military aircraft",
+  "Iranian flag Tehran"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "The United Kingdom has temporarily withdrawn its embassy staff from Iran.",
+   "src": "CNBC",
+   "vis": {
+    "type": "headline",
+    "kicker": "EMBASSY ACTION",
+    "big": "UK Withdraws Staff | From Iran",
+    "sub": "Staff withdrawn",
+    "subAt": "withdrawn",
+    "photo": "img-0.jpg",
+    "see": "British Embassy Tehran",
+    "credit": "File photo: Standardwhale, CC BY-SA 4.0"
+   },
+   "say": "The United Kingdom has Tem-puh-rair-uh-lee withdrawn its embassy staff from Iran."
+  },
+  {
+   "id": "01-headline",
+   "text": "US President Donald Trump is weighing major military strikes against Iran.",
+   "src": "Fox News",
+   "vis": {
+    "type": "headline",
+    "kicker": "MILITARY OPTIONS",
+    "big": "Trump Weighs | New Strikes",
+    "sub": "Strikes considered",
+    "subAt": "Strikes",
+    "photo": "clip-0.mp4",
+    "see": "Donald Trump Mar-a-Lago",
+    "credit": "FILE FOOTAGE: The White House, 2026, Public domain"
+   }
+  },
+  {
+   "id": "02-quote",
+   "text": "Iran warned the United States that its military is ready for war.",
+   "src": "Fox News",
+   "vis": {
+    "type": "quote",
+    "quote": "We are ready for war, more prepared than ever, with firm resolve and capabilities that will surprise you again",
+    "who": "Abbas Araghchi, Foreign Minister",
+    "at": "war",
+    "photo": "clip-5.mp4",
+    "see": "Abbas Araghchi",
+    "credit": "FILE FOOTAGE: Street Food Tourists, 2024, CC BY 3.0",
+    "bg": "clip-5.mp4"
+   }
+  },
+  {
+   "id": "03-number",
+   "text": "Brent crude prices surged past $90 a barrel following the rising tensions.",
+   "src": "CNBC",
+   "vis": {
+    "type": "number",
+    "title": "Brent Crude Surge",
+    "items": [
+     {
+      "value": "$90",
+      "label": "per barrel threshold",
+      "at": "$90"
+     }
+    ],
+    "bg": "clip-6.mp4",
+    "credit": "FILE FOOTAGE: Street Food Tourists, 2024, CC BY 3.0"
+   }
+  },
+  {
+   "id": "04-photo",
+   "text": "Iran has also stepped up attacks on commercial shipping.",
+   "src": "PBS News",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-3.mp4",
+    "caption": "Commercial shipping attacks",
+    "subAt": "shipping",
+    "at": "shipping",
+    "see": "Strait of Hormuz tanker",
+    "credit": "FILE FOOTAGE: U.S. Navy, 2012, Public domain (US government, DVIDS)"
+   }
+  },
+  {
+   "text": "According to CNBC, Brent crude prices surged seven percent to top ninety dollars a barrel on Thursday amidst regional tensions.",
+   "src": "CNBC",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-4.mp4",
+    "caption": "Oil Prices Surge",
+    "see": "Brent crude prices",
+    "credit": "FILE FOOTAGE: U.S. Navy, 2016, Public domain (US government, DVIDS)"
+   },
+   "id": "05-photo"
+  },
+  {
+   "id": "06-outro",
+   "text": "How can diplomatic talks succeed when regional tensions run this high? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How can diplomatic talks succeed when regional tensions run this high?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Standardwhale, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:%D8%B4%D8%B9%D8%A7%D8%B1%D9%86%D9%88%DB%8C%D8%B3%DB%8C_%D8%B1%D9%88%DB%8C%E2%80%8C_%D8%AF%DB%8C%D9%88%D8%A7%D8%B1_%D8%B3%D9%81%D8%A7%D8%B1%D8%AA_%D8%A8%D8%B1%DB%8C%D8%AA%D8%A7%D9%86%DB%8C%D8%A7_-_%D8%AF%DB%8C_%DB%B1%DB%B4%DB%B0%DB%B1_4.jpg",
+   "title": "شعارنویسی روی‌ دیوار سفارت بریتانیا - دی ۱۴۰۱ 4.jpg",
+   "q": "British Embassy Tehran",
+   "kind": "view",
+   "whole": false
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: IAEA Imagebank, CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Meeting_Dr._Seyed_Abbas_Araghchi_(01911587)_(51162349234).jpg",
+   "title": "Meeting Dr. Seyed Abbas Araghchi (01911587) (51162349234).jpg",
+   "q": "Abbas Araghchi",
+   "kind": "portrait",
+   "whole": false
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: Standardwhale, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:%D8%B4%D8%B9%D8%A7%D8%B1%D9%86%D9%88%DB%8C%D8%B3%DB%8C_%D8%B1%D9%88%DB%8C%E2%80%8C_%D8%AF%DB%8C%D9%88%D8%A7%D8%B1_%D8%B3%D9%81%D8%A7%D8%B1%D8%AA_%D8%A8%D8%B1%DB%8C%D8%AA%D8%A7%D9%86%DB%8C%D8%A7_-_%D8%AF%DB%8C_%DB%B1%DB%B4%DB%B0%DB%B1_5.jpg",
+   "title": "شعارنویسی روی‌ دیوار سفارت بریتانیا - دی ۱۴۰۱ 5.jpg",
+   "q": "British Embassy Tehran",
+   "kind": "view",
+   "whole": false
+  },
+  {
+   "file": "img-3.jpg",
+   "credit": "File photo: The White House, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:President_Donald_J._Trump_oversees_Operation_Epic_Fury_at_Mar-a-Lago,_Palm_Beach,_FL,_Feb._28,_2026._(White_House_photo_by_Daniel_Torok)_(55121342816).jpg",
+   "title": "President Donald J. Trump oversees Operation Epic Fury at Mar-a-Lago, Palm Beach, FL, Feb. 28, 2026. (White House photo by Daniel Torok) (55121342816).jpg",
+   "q": "Donald Trump Mar-a-Lago",
+   "kind": "portrait",
+   "whole": false
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: The White House, 2026, Public domain",
+   "old": true,
+   "rel": true,
+   "kind": "portrait",
+   "page": "https://commons.wikimedia.org/wiki/File:Operation_Epic_Fury_Update,_President_Donald_J._Trump.webm",
+   "title": "Operation Epic Fury Update, President Donald J. Trump.webm",
+   "q": "Donald Trump Mar-a-Lago",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: The White House, 2026, Public domain",
+   "old": true,
+   "rel": true,
+   "kind": "portrait",
+   "page": "https://commons.wikimedia.org/wiki/File:Operation_Epic_Fury_Update,_President_Donald_J._Trump.webm",
+   "title": "Operation Epic Fury Update, President Donald J. Trump.webm",
+   "q": "Donald Trump Mar-a-Lago",
+   "seg": 1
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "FILE FOOTAGE: The White House, 2026, Public domain",
+   "old": true,
+   "rel": true,
+   "kind": "portrait",
+   "page": "https://commons.wikimedia.org/wiki/File:Operation_Epic_Fury_Update,_President_Donald_J._Trump.webm",
+   "title": "Operation Epic Fury Update, President Donald J. Trump.webm",
+   "q": "Donald Trump Mar-a-Lago",
+   "seg": 2
+  },
+  {
+   "file": "clip-3.mp4",
+   "credit": "FILE FOOTAGE: U.S. Navy, 2012, Public domain (US government, DVIDS)",
+   "old": true,
+   "rel": true,
+   "kind": "view",
+   "page": "https://www.dvidshub.net/video/151660/uss-porter-after-collision",
+   "title": "USS Porter After the Collision",
+   "q": "Strait of Hormuz tanker",
+   "seg": 0
+  },
+  {
+   "file": "clip-4.mp4",
+   "credit": "FILE FOOTAGE: U.S. Navy, 2016, Public domain (US government, DVIDS)",
+   "old": true,
+   "rel": true,
+   "kind": "view",
+   "page": "https://www.dvidshub.net/video/514288/vertrep",
+   "title": "VERTREP",
+   "q": "Persian Gulf ships",
+   "seg": 0
+  },
+  {
+   "file": "clip-5.mp4",
+   "credit": "FILE FOOTAGE: Street Food Tourists, 2024, CC BY 3.0",
+   "old": true,
+   "rel": true,
+   "kind": "view",
+   "page": "https://commons.wikimedia.org/wiki/File:Amazing_Falafel_Shop_in_Tehran_-_IRAN_Street_Food_-_%D9%81%D9%84%D8%A7%D9%81%D9%84.webm",
+   "title": "Amazing Falafel Shop in Tehran - IRAN Street Food - فلافل.webm",
+   "q": "Tehran streets Iran",
+   "seg": 0
+  },
+  {
+   "file": "clip-6.mp4",
+   "credit": "FILE FOOTAGE: Street Food Tourists, 2024, CC BY 3.0",
+   "old": true,
+   "rel": true,
+   "kind": "view",
+   "page": "https://commons.wikimedia.org/wiki/File:Amazing_Falafel_Shop_in_Tehran_-_IRAN_Street_Food_-_%D9%81%D9%84%D8%A7%D9%81%D9%84.webm",
+   "title": "Amazing Falafel Shop in Tehran - IRAN Street Food - فلافل.webm",
+   "q": "Tehran streets Iran",
+   "seg": 1
+  },
+  {
+   "file": "clip-7.mp4",
+   "credit": "FILE FOOTAGE: Street Food Tourists, 2024, CC BY 3.0",
+   "old": true,
+   "rel": true,
+   "kind": "view",
+   "page": "https://commons.wikimedia.org/wiki/File:Amazing_Falafel_Shop_in_Tehran_-_IRAN_Street_Food_-_%D9%81%D9%84%D8%A7%D9%81%D9%84.webm",
+   "title": "Amazing Falafel Shop in Tehran - IRAN Street Food - فلافل.webm",
+   "q": "Tehran streets Iran",
+   "seg": 2
+  }
+ ],
+ "ipa": {
+  "Tem-puh-rair-uh-lee": "ˈtɛmpəˌɹɛɹəli"
+ },
+ "ms_voice": "en-US-Brian:DragonHDLatestNeural",
+ "ms_fallback": "en-US-BrianNeural",
+ "ms_rate": "+0%",
+ "ms_pitch": "+0Hz",
+ "ms_volume": "+0%",
+ "ms_punch": "soft"
+}
