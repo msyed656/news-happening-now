@@ -1,0 +1,177 @@
+{
+ "id": "2143-short",
+ "flavor": "mystery",
+ "format": "short",
+ "style": "journalism",
+ "tone": "tragedy",
+ "comp": "studio",
+ "voice": "ms:en-US-SerenaMultilingualNeural",
+ "date": "Jan 1, 2027",
+ "region": "Wisconsin",
+ "title": "Making a Murderer Subject Brendan Dassey Sentence Commuted #shorts",
+ "story": "‘Making a Murderer’ subject gets life prison sentence commuted by lame-duck Wisconsin governor",
+ "sources": [
+  "CBS News: https://www.cbsnews.com/news/making-a-murderer-brendan-dassey-life-prison-sentence-commuted/",
+  "Yahoo: https://www.yahoo.com/news/us/articles/making-murderer-brendan-dassey-gets-212011425.html",
+  "The Independent: https://www.independent.co.uk/news/world/americas/crime/brendan-dassey-commutation-making-a-murderer-release-date-b3111169.html"
+ ],
+ "image_queries": [
+  "Brendan Dassey",
+  "Wisconsin State Capitol"
+ ],
+ "footage_queries": [
+  "Wisconsin courthouse",
+  "Wisconsin State Capitol",
+  "Manitowoc County courthouse",
+  "Wisconsin prison",
+  "Making a Murderer poster",
+  "courtroom sketch",
+  "Wisconsin flag",
+  "news conference",
+  "police interrogation room",
+  "lawyer press conference"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "The Wisconsin governor just commuted the life sentence of Brendan Dassey from Making a Murderer.",
+   "src": "CBS News",
+   "vis": {
+    "type": "headline",
+    "kicker": "SENTENCE COMMUTED",
+    "big": "Brendan Dassey | Sentence Commuted",
+    "sub": "Governor Evers acts",
+    "subAt": "governor",
+    "photo": "img-1.jpg",
+    "see": "Brendan Dassey",
+    "credit": "File photo: Michael Barera, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "01-number",
+   "text": "Yahoo reports Dassey was just 16 years old at the time of the 2005 murder of Teresa Halbach.",
+   "src": "Yahoo",
+   "vis": {
+    "type": "number",
+    "title": "Age at time of crime",
+    "items": [
+     {
+      "value": "16",
+      "label": "years old",
+      "at": "16"
+     }
+    ]
+   },
+   "say": "Yahoo reports Dassey was just 16 years old at the time of the 2005 murder of Teresa Hahlbahk."
+  },
+  {
+   "id": "02-quote",
+   "text": "Dassey said at a hearing he made up a story because he was scared.",
+   "src": "The Independent",
+   "vis": {
+    "type": "quote",
+    "quote": "I made up a story because I thought I would get in trouble",
+    "who": "Brendan Dassey, subject",
+    "at": "story"
+   }
+  },
+  {
+   "id": "03-number",
+   "text": "CBS News reports his parole eligibility is now moved up to 2036 instead of 2048.",
+   "src": "CBS News",
+   "vis": {
+    "type": "number",
+    "title": "Parole eligibility",
+    "items": [
+     {
+      "value": "2036",
+      "label": "new year",
+      "at": "2036"
+     },
+     {
+      "value": "2048",
+      "label": "previous year",
+      "at": "2048"
+     }
+    ]
+   }
+  },
+  {
+   "id": "04-photo",
+   "text": "The Independent reports the victim's cousin called the reduced sentence deeply upsetting.",
+   "src": "The Independent",
+   "vis": {
+    "type": "photo",
+    "photo": "img-0.jpg",
+    "caption": "Family reacts to decision",
+    "at": "cousin",
+    "see": "Manitowoc County courthouse",
+    "credit": "File photo: Asher Heimermann, CC BY 3.0"
+   }
+  },
+  {
+   "id": "05-headline",
+   "text": "Officials confirm it is not yet known whether a new trial will happen.",
+   "src": "CBS News",
+   "vis": {
+    "type": "headline",
+    "kicker": "LEGAL STATUS",
+    "big": "New Trial | Not Confirmed",
+    "sub": "Awaiting judge decision",
+    "subAt": "trial",
+    "photo": "img-2.jpg",
+    "see": "Wisconsin State Capitol",
+    "credit": "File photo: Michael Barera, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "06-outro",
+   "text": "What does this commutation mean for the justice system? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "What does this commutation mean for the justice system?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Asher Heimermann, CC BY 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Manitowoc_County_Courthouse.jpg",
+   "title": "Manitowoc County Courthouse.jpg",
+   "q": "Manitowoc County courthouse",
+   "kind": "view",
+   "whole": false
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: Michael Barera, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Manitowoc_June_2023_010_(Manitowoc_County_Courthouse).jpg",
+   "title": "Manitowoc June 2023 010 (Manitowoc County Courthouse).jpg",
+   "q": "Manitowoc County courthouse",
+   "kind": "view",
+   "whole": false
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: Michael Barera, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Manitowoc_June_2023_009_(Manitowoc_County_Courthouse).jpg",
+   "title": "Manitowoc June 2023 009 (Manitowoc County Courthouse).jpg",
+   "q": "Manitowoc County courthouse",
+   "kind": "view",
+   "whole": false
+  }
+ ],
+ "clips": [],
+ "ipa": {
+  "Hahlbahk": "ˈhɑːlbɑːk"
+ },
+ "ms_voice": "en-US-Serena:DragonHDLatestNeural",
+ "ms_fallback": "en-US-SerenaMultilingualNeural",
+ "ms_rate": "+0%",
+ "ms_pitch": "+0Hz",
+ "ms_volume": "+0%",
+ "ms_punch": "soft"
+}
