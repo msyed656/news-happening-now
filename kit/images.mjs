@@ -1,6 +1,6 @@
 // Free, credited pictures from Wikimedia Commons (public domain / CC0 / CC BY / CC BY-SA only). No key, $0.
 // usage: node kit/images.mjs <storyDir>   spec.image_queries -> img-N.jpg; fills vis.photo on scenes that ask for "photo": "auto"
-import fs from 'node:fs'; import path from 'node:path'; import { execFileSync } from 'node:child_process'; import './ai-fallback.mjs';
+import fs from 'node:fs'; import path from 'node:path'; import { execFileSync } from 'node:child_process'; import './ai-fallback.mjs'; import { check } from './picture-check.mjs';
 const D = path.resolve(process.argv[2]); const spec = JSON.parse(fs.readFileSync(`${D}/spec.json`, 'utf8'));
 const UA = { 'User-Agent': 'NewsHappeningNowBot/1.0 (https://github.com/msyed656/news-happening-now)' };
 const OK = /^(public domain|pd|cc0|cc by(-sa)? ?[1-4]\.0|cc by(-sa)?)/i;
@@ -14,7 +14,7 @@ async function search(q) {
   const u = `https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=30&gsrsearch=${encodeURIComponent(q + ' filetype:bitmap')}&prop=imageinfo&iiprop=url|extmetadata|size|mime&iiurlwidth=1600`;
   const j = await commons(u);
   return Object.values(j.query?.pages || {}).sort((a, b) => a.index - b.index).map((p) => { const ii = p.imageinfo?.[0] || {}; const m = ii.extmetadata || {};
-    return { title: p.title, url: ii.thumburl || ii.url, w: ii.width, h: ii.height, mime: ii.mime, lic: strip(m.LicenseShortName?.value), artist: strip(m.Artist?.value).slice(0, 60), page: ii.descriptionurl }; })
+    return { title: p.title, thumb: String(ii.thumburl || ii.url).replace(/(\/(?:loss(?:y|less)-)?(?:page\d+-)?)\d+px-(?=[^/]*$)/, '$1330px-'), desc: strip(m.ImageDescription?.value).slice(0, 400), date: strip(m.DateTimeOriginal?.value).slice(0, 20), url: ii.thumburl || ii.url, w: ii.width, h: ii.height, mime: ii.mime, lic: strip(m.LicenseShortName?.value), artist: strip(m.Artist?.value).slice(0, 60), page: ii.descriptionurl }; })
     .filter((x) => x.url && /jpeg|png/.test(x.mime) && x.w >= 900 && OK.test(x.lic) && !/logo|flag of|coat of arms|emblem|seal of|map|diagram|signature/i.test(x.title));
 }
 // REAL FOOTAGE (operator 11 Dec: "don't be afraid of using actual footage, especially with things like Gaza").
@@ -27,12 +27,12 @@ const CLIP = spec.format === 'long' ? 16 : 10;
 const TALK = /\b(speaks?|speech|remarks|address(es)?|statement|live|livestream|session|interview|lecture|talks?|conference|summit|podcast|debate|panel|press briefing|press conference|q&a|discusses|explains|on the war|genocide is)\b|\bcornel|finkelstein|pappe|maté\b/i;
 const GORE = /\b(bodies|body of|corpse|killing|killed|martyrs?|dead|massacre|beheading|execution|graphic)\b/i;
 async function searchVideoPage(gsr) {
-  const u = `https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=50&${gsr}&prop=videoinfo&viprop=url|extmetadata|size|mime|derivatives`;
+  const u = `https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=50&${gsr}&prop=videoinfo&viprop=url|extmetadata|size|mime|derivatives&viurlwidth=330`;
   const j = await commons(u);
   return Object.values(j.query?.pages || {}).sort((a, b) => a.index - b.index).map((p) => { const v = p.videoinfo?.[0] || {}; const m = v.extmetadata || {};
     // smallest derivative that is still >= 720 high (or the original), so a runner downloads megabytes, not gigabytes
     const der = (v.derivatives || []).filter((d) => /webm/.test(d.type) && d.height >= 480).sort((a, b) => a.height - b.height);
-    return { title: p.title, url: (der.find((d) => d.height >= 720) || der[der.length - 1] || {}).src || v.url, w: v.width, h: v.height, dur: +v.duration || 0,
+    return { title: p.title, thumb: v.thumburl, url: (der.find((d) => d.height >= 720) || der[der.length - 1] || {}).src || v.url, w: v.width, h: v.height, dur: +v.duration || 0,
       lic: strip(m.LicenseShortName?.value), artist: strip(m.Artist?.value).slice(0, 60), page: v.descriptionurl, date: strip(m.DateTimeOriginal?.value).slice(0, 10), desc: strip(m.ImageDescription?.value).slice(0, 400) }; })
     .filter((x) => x.url && x.h >= 480 && x.dur >= CLIP + 2 && x.dur <= 900 && OK.test(x.lic) && !TALK.test(x.title) && !GORE.test(x.title));
 }
@@ -114,7 +114,7 @@ async function searchYouTube(q) {
     if (pub[1] === 'cc' && !/creative commons/i.test(m.license || '')) continue;
     const date = m.upload_date ? `${m.upload_date.slice(0, 4)}-${m.upload_date.slice(4, 6)}-${m.upload_date.slice(6, 8)}` : '';
     if (!date || Date.now() - Date.parse(date) > 21 * 86400e3) continue; // news footage must be from the last 3 weeks
-    out.push({ yt: true, title: m.title, url: page, h: m.height || 720, dur: +m.duration || 0, lic: pub[1] === 'cc' ? 'CC BY' : 'Public domain (US government)', artist: ch.slice(0, 60), page, date });
+    out.push({ yt: true, title: m.title, thumb: m.thumbnail, desc: String(m.description || '').slice(0, 300), url: page, h: m.height || 720, dur: +m.duration || 0, lic: pub[1] === 'cc' ? 'CC BY' : 'Public domain (US government)', artist: ch.slice(0, 60), page, date });
   }
   return out.filter((x) => x.dur >= CLIP + 2 && x.dur <= 3600 && !TALK.test(x.title) && !GORE.test(x.title));
 }
@@ -131,29 +131,39 @@ async function relevant(items, subj) {
   } catch (e) { console.log(`relevance ${model}: ${e.message}`); }
   return new Set(); // no answer -> the clip is not used (never guess relevance)
 }
-// Photos are found by name only, so a strict check reads the file name first (25 Dec: 9 of 10 known cases right, every wrong
-// picture rejected; the clip check above let the London school through on the free model). Used for the atlas look's extras.
-async function photosFit(items) {
-  const K = process.env.GEMINI_API_KEY; if (!K || !items.length) return new Set();
-  const ask = `NEWS STORY: ${spec.title}\n${String(spec.story || '').slice(0, 400)}\n\nPHOTO FILE NAMES:\n${items.map((t, i) => `${i}. ${t}`).join('\n')}\n\nYou check pictures for a TV news desk. The file name is all you know. For EACH photo write "shows": exactly what and WHERE the name says it is, reading every word (a school, hotel, street, ship, museum or company that carries a famous name is NOT the famous place), and "country" if the name implies one. Then "ok": true only if a viewer of this story would agree the picture shows this story's own people, place, organisation or equipment. ok is false if any word points to another building, institution, country, armed force, event or era, or if you are unsure. Return ONLY JSON: [{"i":0,"shows":"...","country":"...","ok":true}]`;
-  for (const model of ['gemini-3.5-flash-lite', 'gemini-3.1-flash-lite']) try {
-    const r = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent`, { method: 'POST', headers: { 'Content-Type': 'application/json', 'x-goog-api-key': K }, body: JSON.stringify({ contents: [{ role: 'user', parts: [{ text: ask }] }], generationConfig: { responseMimeType: 'application/json', temperature: 0 } }) });
-    const j = await r.json(); if (!r.ok) { console.log(`photo check ${model}: HTTP ${r.status}`); continue; }
-    const a = JSON.parse((j.candidates?.[0]?.content?.parts || []).map((p) => p.text || '').join('').replace(/^```(json)?|```$/gm, '')); a.forEach((x) => console.log(`photo ${x.ok === true ? 'ok' : 'NO'}: ${items[x.i]} = ${x.shows}`));
-    return new Set(a.filter((x) => x.ok === true).map((x) => x.i));
-  } catch (e) { console.log(`photo check ${model}: ${e.message}`); }
-  return new Set(); // no answer = no extra photo
-}
 // ONE relevance call for all clips of a video (23 Dec, free AI allowance): every planned search runs first, and all its
 // hits are judged together (60 at a time). A search not planned here is judged on its own, at most 3 times.
 const dvHits = async (q) => { const j = await (await fetch(`https://api.dvidshub.net/search?api_key=${encodeURIComponent(DVK)}&q=${encodeURIComponent(q)}&type[]=video&max_results=15&sort=date`, { headers: UA })).json();
   return (j.results || []).filter((x) => x.category === 'B-Roll' && x.duration >= CLIP + 2 && x.duration <= 1800 && !TALK.test(x.title) && !GORE.test(x.title)).slice(0, 8); };
+// EVERY PICTURE IS LOOKED AT (operator 1 Jan 2027, picture-check.mjs): all searches run first, the best few finds of each are
+// judged together, and only approved ones are ever downloaded. seenAs: "title|search" -> kind when approved, '' when not.
+const seenAs = new Map(); const kid = (x, q) => `${plain(x.title)}|${q}`; const passed = (x, q) => seenAs.get(kid(x, q));
+const sayOf = (q) => spec.scenes.find((s) => s.vis?.see && String(s.vis.see).trim() === q)?.text;
+async function look(list) { const todo = list.filter(({ x, q }) => !seenAs.has(kid(x, q))); if (!todo.length) return;
+  const ok = await check({ title: spec.title, text: spec.story, tone: spec.tone }, todo.map(({ x, q, video }) => ({ title: x.title.replace(/^File:/, ''), desc: x.desc, date: x.date, thumb: x.thumb, q, say: sayOf(q), video })), 12);
+  todo.forEach(({ x, q }, i) => seenAs.set(kid(x, q), ok.get(i) || '')); }
+const memo = (f) => { const m = new Map(); return (q) => { if (!m.has(q)) m.set(q, f(q).catch((e) => { console.log(`search failed for "${q}": ${e.message}`); return []; })); return m.get(q); }; };
+// the finds worth judging: title fits the search, not shown lately first
+const photoPool = memo(async (q) => { const a = (await search(q)).filter((x) => (isTrump(q) ? /\b(donald (j\.? )?|president )trump\b(?!,? jr)/i.test(x.title) : names(q, x)) && fits(x.title)); return [...a.filter((x) => !recentP.has(plain(x.title))), ...a.filter((x) => recentP.has(plain(x.title)))].slice(0, LONG ? 4 : 6); });
+const clipPool = memo(async (q) => { const keys = keysOf(q); const fresh = (x) => !recentV.has(plain(x.title)) && fits(x.title); const match = (x) => fresh(x) && names(q, x);
+  // MORE ON-TOPIC FOOTAGE (operator 17 Dec): a 3+ word search may drop ONE word, but never its first (the place or subject)
+  const near = (x) => keys.length >= 3 && fresh(x) && x.title.toLowerCase().includes(keys[0]) && keys.filter((k) => x.title.toLowerCase().includes(k)).length >= keys.length - 1;
+  const found = await searchVideo(q, match); let m = found.filter(match); if (isTrump(q)) m = m.map((x, i) => ({ x, i, n: closeness(x.title) })).sort((a, b) => b.n - a.n || a.i - b.i).map((o) => o.x);
+  return [...m, ...found.filter((x) => !m.includes(x) && near(x))].slice(0, isTrump(q) ? 8 : 3); });
+async function lookAll(queries) { const list = [];
+  for (const q of new Set(queries.filter((x) => x && keysOf(x).length))) { for (const x of await photoPool(q)) list.push({ x, q }); for (const x of await clipPool(q)) list.push({ x, q, video: true }); }
+  await look(list); console.log(`pictures: ${list.length} looked at, ${list.filter(({ x, q }) => passed(x, q)).length} approved`); }
 const dvLabel = (x) => `${x.title}: ${String(x.short_description || '').slice(0, 300)}`;
-const verdict = new Map(); let extraJudge = 3; let oldChecks = LONG ? 8 : 3; // unchecked old clips are never shown
+const verdict = new Map(); let extraJudge = 3;
+// military clips that pass on their words are looked at too ("Air Force Trials" came back for the Ukrainian army)
+const dvThumb = (h) => [h.thumbnail, h.thumbnail?.url, h.image, h.thumb_url].find((u) => /^https?:/.test(typeof u === 'string' ? u : ''));
+async function lookDV(hits) { const list = hits.filter((h) => dvThumb(h)); if (list.length < hits.length) console.log(`dvids: ${hits.length - list.length} clips have no still, judged on words only`); if (!list.length) return;
+  const ok = await check({ title: spec.title, text: spec.story, tone: spec.tone }, list.map((h) => ({ title: h.title, desc: h.short_description, date: h.date, thumb: dvThumb(h), q: h.q, say: sayOf(h.q), video: true })), 12); list.forEach((h, i) => verdict.set(h.id, ok.get(i) || false)); }
 async function judgeAll(queries) {
   if (!DVK) return; const all = new Map();
-  for (const q of new Set(queries.filter(Boolean))) for (const h of await dvHits(q).catch(() => [])) all.set(h.id, h);
+  for (const q of new Set(queries.filter(Boolean))) for (const h of await dvHits(q).catch(() => [])) if (!all.has(h.id)) all.set(h.id, { ...h, q });
   const list = [...all.values()]; for (let i = 0; i < list.length; i += 60) { const part = list.slice(i, i + 60); const keep = await relevant(part.map(dvLabel)); part.forEach((h, k) => verdict.set(h.id, keep.has(k))); }
+  await lookDV(list.filter((h) => verdict.get(h.id)));
   console.log(`dvids: ${list.length} clips judged together, ${[...verdict.values()].filter(Boolean).length} on topic`);
 }
 async function searchDVIDS(q) {
@@ -164,11 +174,11 @@ async function searchDVIDS(q) {
     // show the story's own people, place, objects or event (17 Dec test: a Marine band retirement and a base boxing
     // feature matched "Minot Air Force Base" for a UFO-email Short)
     const hits = await dvHits(q); const fresh = hits.filter((h) => !verdict.has(h.id));
-    if (fresh.length && extraJudge-- > 0) { const keep = await relevant(fresh.map(dvLabel)); fresh.forEach((h, i) => verdict.set(h.id, keep.has(i))); }
+    if (fresh.length && extraJudge-- > 0) { const keep = await relevant(fresh.map(dvLabel)); fresh.forEach((h, i) => verdict.set(h.id, keep.has(i))); await lookDV(fresh.filter((h) => verdict.get(h.id)).map((h) => ({ ...h, q }))); }
     for (const h of hits.filter((x) => verdict.get(x.id))) {
       const a = (await (await fetch(`https://api.dvidshub.net/asset?api_key=${encodeURIComponent(DVK)}&id=${encodeURIComponent(h.id)}`, { headers: UA })).json()).results; if (!a || DVNO.test(a.description || '')) continue;
       const f = (a.files || []).filter((x) => /mp4/.test(x.type) && x.height >= 480).sort((x, y) => Math.abs(x.height - 720) - Math.abs(y.height - 720))[0]; if (!f) continue;
-      out.push({ dv: true, title: a.title, url: f.src, h: f.height, dur: +a.duration || 0, lic: 'Public domain (US government, DVIDS)', artist: (a.unit_name || 'DVIDS').slice(0, 60), page: a.url, date: String(a.date || '').slice(0, 10) });
+      out.push({ dv: true, kind: typeof verdict.get(h.id) === 'string' ? verdict.get(h.id) : 'view', title: a.title, url: f.src, h: f.height, dur: +a.duration || 0, lic: 'Public domain (US government, DVIDS)', artist: (a.unit_name || 'DVIDS').slice(0, 60), page: a.url, date: String(a.date || '').slice(0, 10) });
     }
     return out;
   } catch (e) { console.log(`dvids search failed for "${q}": ${e.message}`); return []; }
@@ -176,20 +186,12 @@ async function searchDVIDS(q) {
 // the file title must contain every key word searched for, so a search for one person never returns another
 async function getClip(q, subj = false) {
   if (clips.length >= MAXCLIPS) return null; const keys = keysOf(q); if (!keys.length) return null;
-  const match = (x) => !usedV.has(x.title) && !recentV.has(plain(x.title)) && names(q, x) && fits(x.title);
-  // MORE ON-TOPIC FOOTAGE (operator 17 Dec: "more relevant videos ... if they are related to the topic"): when no title
-  // names every key word, a 3+ word query may drop ONE word, but never its first (the place or subject, write.mjs puts
-  // it first), and the clip must still pass fits(). "Gaza aid trucks" can return "Gaza aid convoy", never "aid trucks Sudan".
-  const near = (x) => keys.length >= 3 && !usedV.has(x.title) && !recentV.has(plain(x.title)) && fits(x.title) && x.title.toLowerCase().includes(keys[0])
-    && keys.filter((k) => x.title.toLowerCase().includes(k)).length >= keys.length - 1;
-  try { const found = await searchVideo(q, match); let r = isTrump(q) ? closest(found.filter(match)) : found.find(match); if (!r) r = (await searchYouTube(q)).find(match);
-    const dv = r ? [] : await searchDVIDS(q); if (!r) r = dv.find((x) => !usedV.has(x.title) && !recentV.has(plain(x.title)) && fits(x.title)) || found.find(near); // DVIDS clips are already AI-checked for relevance
-    if (!r) { console.log(`no free footage for "${q}"`); return null; }
-    // older Commons/YouTube footage may fill scenes only once the same strict editor check says it shows this story
-    if (!r.dv && old(r.date)) r.relOK = oldChecks-- > 0 && (await relevant([`${r.title.replace(/^File:/, '').replace(/\.\w+$/, '')}${r.desc ? `: ${r.desc}` : ''}`], subj ? q : null)).has(0);
-    const judged = r.relOK !== undefined && oldChecks >= 0; if (r.relOK !== undefined) console.log(`relevance ${r.relOK ? "YES" : "NO "} (old) ${r.title}`);
-    // a clip the check turned down is never shown: do not download it or let it fill the clip limit (24 Dec)
-    if (judged && !r.relOK) { usedV.add(r.title); return null; }
+  try { const found = await clipPool(q); const free = (x) => !usedV.has(x.title);
+    if (found.length) await look(found.map((x) => ({ x, q, video: true }))); // nothing to do when lookAll already saw them
+    let r = found.find((x) => free(x) && passed(x, q));
+    if (!r) { const yt = (await searchYouTube(q)).filter((x) => free(x) && !recentV.has(plain(x.title)) && names(q, x) && fits(x.title)); await look(yt.map((x) => ({ x, q, video: true }))); r = yt.find((x) => passed(x, q)); }
+    if (!r) r = (await searchDVIDS(q)).find((x) => free(x) && !recentV.has(plain(x.title)) && fits(x.title));
+    if (!r) { console.log(`no fitting free footage for "${q}"`); return null; }
     usedV.add(r.title); const n0 = clips.length, raw = `${D}/.raw-${n0}${r.yt || r.dv ? '.mp4' : '.webm'}`;
     if (r.yt) execFileSync('yt-dlp', ['-q', '--no-warnings', '--js-runtimes', 'node', '-f', 'bv*[height<=720][ext=mp4]/bv*[height<=720]/b[height<=720]/b', '--download-sections', `*0-${Math.min(r.dur, 240)}`, '--force-keyframes-at-cuts', '-o', raw, r.page], { stdio: 'ignore', timeout: 300000 });
     else fs.writeFileSync(raw, Buffer.from(await (await fetch(r.url, { headers: UA })).arrayBuffer()));
@@ -202,7 +204,7 @@ async function getClip(q, subj = false) {
       const file = `clip-${clips.length}.mp4`;
       try { execFileSync('ffmpeg', ['-y', '-loglevel', 'error', '-ss', ss, '-i', raw, '-t', String(CLIP), '-an', '-vf', 'crop=iw:trunc(ih*0.63/2)*2:0:0,scale=1080:-2,fps=30', '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '20', '-pix_fmt', 'yuv420p', `${D}/${file}`]); }
       catch { continue; }
-      const g = { file, credit: `${old(r.date) ? 'FILE FOOTAGE' : 'Footage'}: ${r.artist || 'Wikimedia Commons'}${r.date ? `, ${r.date.slice(0, 4)}` : ''}, ${r.lic}`, old: old(r.date), rel: !!(r.dv || r.relOK), page: r.page, title: r.title.replace(/^File:/, ''), q, seg: s };
+      const g = { file, credit: `${old(r.date) ? 'FILE FOOTAGE' : 'Footage'}: ${r.artist || 'Wikimedia Commons'}${r.date ? `, ${r.date.slice(0, 4)}` : ''}, ${r.lic}`, old: old(r.date), rel: true, kind: r.kind || passed(r, q), page: r.page, title: r.title.replace(/^File:/, ''), q, seg: s };
       clips.push(g); first ||= g; console.log(file, r.lic, r.title, `@${ss}s`);
     }
     fs.rmSync(raw, { force: true }); return first;
@@ -210,9 +212,9 @@ async function getClip(q, subj = false) {
 }
 async function getPhoto(q) {
   const keys = keysOf(q); if (!keys.length) return null;
-  try { const fit = (await search(q)).filter((x) => !used.has(x.title) && (isTrump(q) ? /\b(donald (j\.? )?|president )trump\b(?!,? jr)/i.test(x.title) : names(q, x)) && fits(x.title)); const r = fit.find((x) => !recentP.has(plain(x.title))) || fit[0]; if (!r) { console.log(`no free image for "${q}"`); return null; }
+  try { const pool = await photoPool(q); await look(pool.map((x) => ({ x, q }))); const r = pool.find((x) => !used.has(x.title) && passed(x, q)); if (!r) { console.log(`no fitting free image for "${q}"`); return null; }
     used.add(r.title); const file = `img-${got.length}.jpg`; fs.writeFileSync(`${D}/${file}`, Buffer.from(await (await fetch(r.url, { headers: UA })).arrayBuffer()));
-    const g = { file, credit: `File photo: ${r.artist || 'Wikimedia Commons'}, ${r.lic}`, page: r.page, title: r.title.replace(/^File:/, ''), q }; got.push(g); console.log(file, r.lic, r.title); return g;
+    const g = { file, credit: `File photo: ${r.artist || 'Wikimedia Commons'}, ${r.lic}`, page: r.page, title: r.title.replace(/^File:/, ''), q, kind: passed(r, q) }; got.push(g); console.log(file, r.lic, r.title); return g;
   } catch (e) { console.log(`image search failed for "${q}": ${e.message}`); return null; }
 }
 const taken = new Set(); const set = (v, g) => { v.photo = g.file; v.credit = g.credit; taken.add(g.file); if (/\.mp4$/.test(g.file)) use(g.file); };
@@ -222,7 +224,10 @@ const use = (f) => uses.set(f, (uses.get(f) || 0) + 1);
 // 1) operator 11 Dec: "show images or video of the person or thing you are talking about". A scene that names its
 // subject ("see") gets that subject: footage of it first, else a photo of it. One subject keeps one picture across
 // scenes only after its other finds are used up, so a person named in five scenes is shown five ways where possible.
-await judgeAll([...spec.scenes.map((x) => x.vis?.photo === 'auto' && x.vis.see && String(x.vis.see).trim()), ...(spec.footage_queries || []), ...(spec.image_queries || [])].slice(0, LONG ? 80 : 20));
+const wanted = [...spec.scenes.map((x) => x.vis?.photo === 'auto' && x.vis.see && String(x.vis.see).trim()), ...(spec.footage_queries || []), ...(spec.image_queries || [])].slice(0, LONG ? 80 : 20);
+await judgeAll(wanted); await lookAll(wanted);
+// a picture of a person only fills a scene that is about that person (or a story that is), never somebody else's sentence
+const mayFill = (x, sc) => x.kind !== 'portrait' || `${spec.title} ${sc.text}`.toLowerCase().includes(keysOf(x.q).pop() || '-');
 const bySee = new Map();
 for (const sc of spec.scenes) { const v = sc.vis || {}; if (v.photo !== 'auto' || !v.see) continue;
   const q = String(v.see).trim(); const first = sc === spec.scenes[0]; const have = bySee.get(q) || []; bySee.set(q, have);
@@ -242,40 +247,41 @@ for (const sc of spec.scenes) { const v = sc.vis || {}; if (v.photo !== 'auto') 
   const first = sc === spec.scenes[0];
   // old footage from a GENERAL search is never filler: a "Wisconsin police car" search gave a 2025 police chase for a
   // 2026 mosque shooting (12 Dec). Old clips appear only as their named subject (step 1); the pool uses current footage.
-  const g = freshest(clips, (x) => !taken.has(x.file) && usable(x, first)) || got.find((x) => !taken.has(x.file)) || got[k++ % Math.max(1, got.length)];
+  const again = got.filter((x) => mayFill(x, sc) && spec.scenes.filter((o) => o.vis?.photo === x.file).length < 2); // a photo shows at most twice
+  const g = freshest(clips, (x) => !taken.has(x.file) && usable(x, first) && mayFill(x, sc)) || got.find((x) => !taken.has(x.file) && mayFill(x, sc)) || again[k++ % Math.max(1, again.length)];
   if (g) set(v, g); else delete v.photo; }
 // VIDEO OVER PHOTOS (operator 15 Dec): a scene still on a photo takes an unused clip of the SAME subject, or current
 // footage of the story; old place footage only replaces a photo that is itself a place picture (not a person).
 for (const sc of spec.scenes) { const v = sc.vis || {}; if (!v.photo || /\.mp4$/.test(v.photo)) continue;
   const first = sc === spec.scenes[0]; const same = (x) => v.see && x.q === String(v.see).trim();
   const ph = got.find((x) => x.file === v.photo); const placePic = ph && PLACE.test(ph.title);
-  const g = clips.find((x) => !taken.has(x.file) && (!x.old || (!first && x.rel)) && same(x)) || clips.find((x) => !taken.has(x.file) && !x.old) || clips.find((x) => !taken.has(x.file) && !first && x.rel) || (placePic && clips.find((x) => !taken.has(x.file) && usable(x, first)));
+  const g = clips.find((x) => !taken.has(x.file) && (!x.old || (!first && x.rel)) && same(x)) || clips.find((x) => !taken.has(x.file) && !x.old && mayFill(x, sc)) || clips.find((x) => !taken.has(x.file) && !first && x.rel && mayFill(x, sc)) || (placePic && clips.find((x) => !taken.has(x.file) && usable(x, first) && mayFill(x, sc)));
   if (g) set(v, g); }
 // LONG: list / versus scenes have no picture of their own, so the story's footage plays behind them
 if (LONG) { const cur = clips.filter((x) => usable(x, false)); let j = 0;
   for (const sc of spec.scenes) { const v = sc.vis || {}; if (!['list', 'versus'].includes(v.type) || v.photo || sc === spec.scenes[0]) continue;
-    const g = freshest(cur, (x) => !taken.has(x.file)) || reuse(cur, j++); if (g) { v.bg = g.file; taken.add(g.file); use(g.file); v.credit = g.credit; } } }
+    const own = cur.filter((x) => mayFill(x, sc)); const g = freshest(own, (x) => !taken.has(x.file)) || reuse(own, j++); if (g) { v.bg = g.file; taken.add(g.file); use(g.file); v.credit = g.credit; } } }
 // Shorts: number / quote / list / versus scenes hide their side picture in portrait, so they get the story's
 // footage playing BEHIND the graphic instead (vis.bg), unused clips first. Maps and the outro stay clean.
 if (!LONG) { const cur = clips.filter((x) => usable(x, false)); let j = 0;
   for (const sc of spec.scenes) { const v = sc.vis || {}; if (['map', 'outro'].includes(v.type)) continue;
     if (['headline', 'photo'].includes(v.type) && v.photo) continue;
     if (v.photo && /\.mp4$/.test(v.photo)) { v.bg = v.photo; continue; }
-    const pool = sc === spec.scenes[0] ? cur.filter((x) => !x.old) : cur;
+    const pool = (sc === spec.scenes[0] ? cur.filter((x) => !x.old) : cur).filter((x) => mayFill(x, sc));
     const g = freshest(pool, (x) => !taken.has(x.file)) || reuse(pool, j++);
     if (g) { v.bg = g.file; taken.add(g.file); use(g.file); v.credit = g.credit; } } }
 // ATLAS look (operator 25 Dec: "keep using more videos and images when necessary"): finds that passed the checks above but
 // were not shown yet give long scenes a second picture, and the closing question some footage. Nothing off-topic is added.
 if (!LONG && spec.comp !== 'studio') { let n = 0;
-  // photos are only matched by name: a London school ("The Pentagon Building") opened a Pentagon story on 25 Dec. An
-  // extra photo must pass photosFit; no answer = no extra photo.
-  const left = got.filter((x) => !taken.has(x.file)); const okP = await photosFit(left.map((x) => x.title)); const fine = new Set(left.filter((x, i) => okP.has(i)).map((x) => x.file));
-  if (left.length) console.log(`atlas: ${fine.size} of ${left.length} spare photos on topic`);
-  const spare = (first) => freshest(clips, (x) => !taken.has(x.file) && usable(x, first)) || got.find((x) => !taken.has(x.file) && fine.has(x.file));
+  const spare = (first, sc) => freshest(clips, (x) => !taken.has(x.file) && usable(x, first) && mayFill(x, sc)) || got.find((x) => !taken.has(x.file) && mayFill(x, sc));
   for (const sc of spec.scenes) { const v = sc.vis || {}; const first = sc === spec.scenes[0];
     if (!['headline', 'photo'].includes(v.type) || !v.photo || sc.text.split(/\s+/).length < 13) continue;
-    const g = spare(first); if (!g) continue; v.photo2 = g.file; v.credit2 = g.credit; taken.add(g.file); if (/\.mp4$/.test(g.file)) use(g.file); n++; }
-  const o = spec.scenes.at(-1); const cur = clips.filter((x) => usable(x, false)); const g = o.vis?.type === 'outro' && (spare(false) || reuse(cur, 0));
+    const g = spare(first, sc); if (!g) continue; v.photo2 = g.file; v.credit2 = g.credit; taken.add(g.file); if (/\.mp4$/.test(g.file)) use(g.file); n++; }
+  const o = spec.scenes.at(-1); const cur = clips.filter((x) => usable(x, false)); const g = o.vis?.type === 'outro' && (spare(false, o) || reuse(cur, 0));
   if (g) { o.vis.bg = g.file; o.vis.credit = g.credit; taken.add(g.file); n++; }
   console.log(`atlas: ${n} extra pictures`); }
+// a picture scene left without a picture becomes a plain headline graphic, so the screen is never empty
+for (const sc of spec.scenes) { const v = sc.vis || {}; if (v.type !== 'photo' || v.photo) continue; const w = String(v.caption || v.see || spec.region || '').split(/\s+/).filter(Boolean); if (!w.length) continue;
+  const cut = w.length > 2 ? Math.ceil(w.length / 2) : w.length; sc.vis = { type: 'headline', big: [w.slice(0, cut).join(' '), w.slice(cut).join(' ')].filter(Boolean).join('|'), ...(v.bg ? { bg: v.bg, credit: v.credit } : {}) }; }
+console.log(`scenes: ${spec.scenes.filter((s) => s.vis?.photo || s.vis?.bg).length} with a picture, ${spec.scenes.filter((s) => !s.vis?.photo && !s.vis?.bg).length} graphic only`);
 spec.photos = got; spec.clips = clips; fs.writeFileSync(`${D}/spec.json`, JSON.stringify(spec, null, 1));
