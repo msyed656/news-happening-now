@@ -1,0 +1,245 @@
+{
+ "id": "0009-short",
+ "flavor": "news",
+ "format": "short",
+ "style": "journalism",
+ "tone": "conflict",
+ "comp": "studio",
+ "voice": "ms:en-US-SerenaMultilingualNeural",
+ "date": "Jan 1, 2027",
+ "region": "United States",
+ "title": "Trump Names EPA Chief Lee Zeldin as New UN Ambassador #shorts",
+ "story": "Trump names Lee Zeldin as new UN ambassador",
+ "sources": [
+  "The Guardian: https://www.theguardian.com/us-news/2026/dec/31/trump-lee-zeldin-united-nations",
+  "The Hill: https://thehill.com/homenews/administration/6309250-live-updates-trump-dc-projects-cuba/",
+  "NTD News: https://www.ntd.com/trump-names-lee-zeldin-to-serve-as-acting-ambassador-to-un_1194432.html",
+  "The Media Line: https://themedialine.org/headlines/president-trump-names-epa-chief-lee-zeldin-acting-us-ambassador-to-un/",
+  "TRT World: https://www.trtworld.com/article/963806a02e29"
+ ],
+ "image_queries": [
+  "Lee Zeldin",
+  "United Nations Headquarters"
+ ],
+ "footage_queries": [
+  "US Capitol building",
+  "United Nations flag",
+  "Environmental Protection Agency building",
+  "White House exterior",
+  "US Senate chamber",
+  "New York City skyline",
+  "Washington DC streets",
+  "UN General Assembly hall",
+  "US Capitol dome",
+  "Oval Office desk"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "President Donald Trump appointed EPA Administrator Lee Zeldin as the acting US ambassador to the United Nations.",
+   "src": "The Guardian, The Hill, NTD News, The Media Line, TRT World",
+   "vis": {
+    "type": "headline",
+    "kicker": "UN ROLE",
+    "big": "Lee Zeldin | Named UN Envoy",
+    "sub": "Effective immediately",
+    "subAt": "acting",
+    "photo": "clip-4.mp4",
+    "see": "Lee Zeldin",
+    "credit": "Footage: The White House, 2026, Public domain"
+   }
+  },
+  {
+   "id": "01-photo",
+   "text": "Reports say Zeldin will continue to run the Environmental Protection Agency alongside his new diplomatic role.",
+   "src": "The Guardian, The Hill, NTD News, The Media Line, TRT World",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-1.mp4",
+    "caption": "Dual roles for Zeldin",
+    "see": "Environmental Protection Agency headquarters",
+    "at": "run",
+    "credit": "FILE FOOTAGE: U.S. Environmental Protection Agency, 2017, Public domain (US government, DVIDS)"
+   }
+  },
+  {
+   "id": "02-photo",
+   "text": "He replaces Mike Waltz, who is leaving the UN envoy role to become the White House press secretary.",
+   "src": "The Guardian, The Hill, NTD News, The Media Line",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-0.mp4",
+    "caption": "Mike Waltz transition",
+    "see": "Mike Waltz",
+    "at": "replaces",
+    "credit": "FILE FOOTAGE: U.S. Army Corps of Engineers, Baltimore District, 2026, Public domain (US government, DVIDS)"
+   }
+  },
+  {
+   "id": "03-quote",
+   "text": "Trump stated that Zeldin will ensure America is given credit for bringing peace through strength.",
+   "src": "The Guardian, The Media Line, TRT World",
+   "vis": {
+    "type": "quote",
+    "quote": "ensure that America is given credit for bringing PEACE THROUGH STRENGTH!",
+    "who": "Donald Trump, US President",
+    "at": "strength",
+    "photo": "clip-2.mp4",
+    "see": "Donald Trump",
+    "credit": "Footage: The White House, 2026, Public domain",
+    "bg": "clip-2.mp4"
+   }
+  },
+  {
+   "id": "04-quote",
+   "text": "Zeldin added that officials will hold the United Nations accountable for every last cent of US taxpayer resources.",
+   "src": "The Guardian, The Media Line, TRT World",
+   "vis": {
+    "type": "quote",
+    "quote": "hold the United Nations accountable for EVERY last cent of U.S. taxpayer resources.",
+    "who": "Lee Zeldin, EPA Administrator",
+    "at": "accountable",
+    "photo": "clip-3.mp4",
+    "see": "United Nations headquarters",
+    "credit": "Footage: The White House, 2026, Public domain",
+    "bg": "clip-3.mp4"
+   }
+  },
+  {
+   "id": "05-number",
+   "text": "Control of the US Senate will switch from Republicans to Democrats on January 3, 2027.",
+   "src": "The Guardian",
+   "vis": {
+    "type": "number",
+    "title": "Senate Shift Date",
+    "items": [
+     {
+      "value": "2027",
+      "label": "Year control changes",
+      "at": "2027"
+     }
+    ],
+    "bg": "clip-5.mp4",
+    "credit": "FILE FOOTAGE: U.S. Environmental Protection Agency, 2013, Public domain (US government, DVIDS)"
+   }
+  },
+  {
+   "id": "06-outro",
+   "text": "How will juggling two major roles affect Zeldin's leadership at the EPA? Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How will juggling two roles affect Zeldin?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Unknown authorUnknown author, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Lee-Zeldin-EPA-Official-Portrait.jpg",
+   "title": "Lee-Zeldin-EPA-Official-Portrait.jpg",
+   "q": "Lee Zeldin"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: Congressman Waltz Press, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Mike_Waltz_retiring_from_the_U.S._Army.jpg",
+   "title": "Mike Waltz retiring from the U.S. Army.jpg",
+   "q": "Mike Waltz"
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: Gage Skidmore from Surprise, AZ, United States of America, CC BY-SA 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Lee_Zeldin_(53807905597).jpg",
+   "title": "Lee Zeldin (53807905597).jpg",
+   "q": "Lee Zeldin"
+  },
+  {
+   "file": "img-3.jpg",
+   "credit": "File photo: Jakub Hałun, CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Headquarters_of_the_United_Nations,_New_York_City,_20231001_1103_1006.jpg",
+   "title": "Headquarters of the United Nations, New York City, 20231001 1103 1006.jpg",
+   "q": "United Nations Headquarters"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: U.S. Army Corps of Engineers, Baltimore District, 2026, Public domain (US government, DVIDS)",
+   "old": true,
+   "rel": true,
+   "page": "https://www.dvidshub.net/video/997516/epa-administrator-visits-us-army-corps-engineers-baltimore-district-potomac-interceptor-emergency-response-site",
+   "title": "EPA Administrator Visits U.S. Army Corps of Engineers, Baltimore District Potomac Interceptor Emergency Response Site",
+   "q": "Lee Zeldin",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: U.S. Environmental Protection Agency, 2017, Public domain (US government, DVIDS)",
+   "old": true,
+   "rel": true,
+   "page": "https://www.dvidshub.net/video/522828/hunt-valley-md-company-ea-engineering-wins-prestigious-epa-administrators-small-business-award",
+   "title": "Hunt Valley, Md. Company EA Engineering Wins Prestigious EPA Administrator’s Small Business Award",
+   "q": "Environmental Protection Agency headquarters",
+   "seg": 0
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "Footage: The White House, 2026, Public domain",
+   "old": false,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:President_Trump_Signs_Executive_Orders,_Nov._26,_2026.webm",
+   "title": "President Trump Signs Executive Orders, Nov. 26, 2026.webm",
+   "q": "Donald Trump",
+   "seg": 0
+  },
+  {
+   "file": "clip-3.mp4",
+   "credit": "Footage: The White House, 2026, Public domain",
+   "old": false,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:President_Trump_Signs_Executive_Orders,_Nov._26,_2026.webm",
+   "title": "President Trump Signs Executive Orders, Nov. 26, 2026.webm",
+   "q": "Donald Trump",
+   "seg": 1
+  },
+  {
+   "file": "clip-4.mp4",
+   "credit": "Footage: The White House, 2026, Public domain",
+   "old": false,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:President_Trump_Signs_Executive_Orders,_Nov._26,_2026.webm",
+   "title": "President Trump Signs Executive Orders, Nov. 26, 2026.webm",
+   "q": "Donald Trump",
+   "seg": 2
+  },
+  {
+   "file": "clip-5.mp4",
+   "credit": "FILE FOOTAGE: U.S. Environmental Protection Agency, 2013, Public domain (US government, DVIDS)",
+   "old": true,
+   "rel": true,
+   "page": "https://www.dvidshub.net/video/299685/us-environmental-protection-agency-b-roll-exteriors",
+   "title": "U.S. Environmental Protection Agency (B-roll of exteriors)",
+   "q": "Environmental Protection Agency building",
+   "seg": 0
+  },
+  {
+   "file": "clip-6.mp4",
+   "credit": "FILE FOOTAGE: U.S. Environmental Protection Agency, 2017, Public domain (US government, DVIDS)",
+   "old": true,
+   "rel": true,
+   "page": "https://www.dvidshub.net/video/543677/epa-provides-grant-funding-dc-water-projects",
+   "title": "EPA Provides Grant Funding for DC Water Projects",
+   "q": "Washington DC streets",
+   "seg": 0
+  }
+ ],
+ "ms_voice": "en-US-Serena:DragonHDLatestNeural",
+ "ms_fallback": "en-US-SerenaMultilingualNeural",
+ "ms_rate": "+0%",
+ "ms_pitch": "+0Hz",
+ "ms_volume": "+0%",
+ "ms_punch": "soft"
+}
