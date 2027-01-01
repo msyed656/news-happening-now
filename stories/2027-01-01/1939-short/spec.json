@@ -1,0 +1,161 @@
+{
+ "id": "1939-short",
+ "flavor": "news",
+ "format": "short",
+ "style": "journalism",
+ "tone": "tragedy",
+ "comp": "studio",
+ "voice": "ms:en-US-BrianNeural",
+ "date": "Jan 1, 2027",
+ "region": "New York City",
+ "title": "East Village Box Truck Explosion Injures 7 People #shorts",
+ "story": "East Village box truck explosion injures 7 on East 10th Street",
+ "sources": [
+  "PBS News: https://www.pbs.org/newshour/nation/small-truck-explosion-on-new-york-street-injures-8-fdny-says",
+  "Yahoo: https://www.yahoo.com/news/videos/footage-shows-aftermath-box-truck-181609227.html",
+  "BBC: https://www.bbc.co.uk/news/articles/ck3008qlzrg3o?at_medium=RSS&at_campaign=rss",
+  "Newsweek: https://www.newsweek.com/box-truck-explosion-manhattan-east-village-new-years-day-12910329"
+ ],
+ "image_queries": [
+  "East Village Manhattan",
+  "FDNY emergency response"
+ ],
+ "footage_queries": [
+  "New York City East Village",
+  "FDNY response",
+  "Manhattan street",
+  "New York emergency vehicles",
+  "East Village street",
+  "New York police tape",
+  "Manhattan building damage",
+  "FDNY firefighters",
+  "New York ambulance",
+  "East Village New York"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "A box truck exploded in Manhattan's East Village on New Year's Day, injuring seven or eight people.",
+   "src": "PBS News; Yahoo; BBC; Newsweek",
+   "vis": {
+    "type": "headline",
+    "kicker": "NYC EXPLOSION",
+    "big": "Box Truck Blast | Injures Seven",
+    "sub": "East Village",
+    "subAt": "Village",
+    "photo": "img-0.jpg",
+    "see": "East Village Manhattan",
+    "credit": "File photo: Don Ramey Logan, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "01-photo",
+   "text": "The blast shattered windows across five different buildings and shook the whole neighborhood.",
+   "src": "BBC; Newsweek",
+   "vis": {
+    "type": "photo",
+    "photo": "img-1.jpg",
+    "see": "Manhattan street",
+    "caption": "Windows blown out",
+    "at": "shattered",
+    "credit": "File photo: Deans Charbal, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "02-number",
+   "text": "BBC reports that one hundred thirty fire and ambulance workers rushed to the scene within four minutes.",
+   "src": "BBC",
+   "vis": {
+    "type": "number",
+    "title": "Emergency Response",
+    "items": [
+     {
+      "value": "130",
+      "label": "workers deployed",
+      "at": "hundred"
+     },
+     {
+      "value": "4",
+      "label": "minute response",
+      "at": "four"
+     }
+    ]
+   }
+  },
+  {
+   "id": "03-photo",
+   "text": "The Fire Department reports that five patients were taken to area hospitals.",
+   "src": "PBS News; BBC",
+   "vis": {
+    "type": "photo",
+    "photo": "img-2.jpg",
+    "see": "New York ambulance",
+    "caption": "Patients transported",
+    "at": "five",
+    "credit": "File photo: Jakub Hałun, CC BY 4.0"
+   }
+  },
+  {
+   "id": "04-headline",
+   "text": "PBS News and BBC report the cause is not yet confirmed while the bomb squad examines the site.",
+   "src": "PBS News; BBC",
+   "vis": {
+    "type": "headline",
+    "kicker": "INVESTIGATION",
+    "big": "Cause Not Confirmed | Bomb Squad Probes",
+    "sub": "East Village",
+    "subAt": "confirmed",
+    "photo": "img-3.jpg",
+    "see": "New York police tape",
+    "credit": "File photo: Kidfly182, CC BY 4.0"
+   }
+  },
+  {
+   "id": "05-outro",
+   "text": "How do we stop portable equipment causing urban explosions? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How do we stop portable equipment causing urban explosions?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Don Ramey Logan, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:East_Village_Manhattan_New_York_by_Don_Ramey_Logan.jpg",
+   "title": "East Village Manhattan New York by Don Ramey Logan.jpg",
+   "q": "East Village Manhattan"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: Deans Charbal, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:42nd_Street,_from_Park_Avenue_looking_west,_Manhattan,_New_York.jpg",
+   "title": "42nd Street, from Park Avenue looking west, Manhattan, New York.jpg",
+   "q": "Manhattan street"
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: Jakub Hałun, CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:New_York_Fire_Department_Ambulance_at_Pulaski_Day_Parade,_20231001_1350_1160.jpg",
+   "title": "New York Fire Department Ambulance at Pulaski Day Parade, 20231001 1350 1160.jpg",
+   "q": "New York ambulance"
+  },
+  {
+   "file": "img-3.jpg",
+   "credit": "File photo: Kidfly182, CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:East_Village_Manhattan_October_2024.jpg",
+   "title": "East Village Manhattan October 2024.jpg",
+   "q": "East Village Manhattan"
+  }
+ ],
+ "clips": [],
+ "ms_voice": "en-US-Brian:DragonHDLatestNeural",
+ "ms_fallback": "en-US-BrianNeural",
+ "ms_rate": "+0%",
+ "ms_pitch": "+0Hz",
+ "ms_volume": "+0%",
+ "ms_punch": "soft"
+}
