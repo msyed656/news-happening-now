@@ -1,0 +1,159 @@
+{
+ "id": "0909-short",
+ "flavor": "news",
+ "format": "short",
+ "style": "editorial",
+ "tone": "tragedy",
+ "comp": "studio",
+ "voice": "ms:en-US-SerenaMultilingualNeural",
+ "date": "Jan 1, 2027",
+ "region": "Global",
+ "title": "World Rings In 2027 With Flights Back In Time And Synthesizer Honors #shorts",
+ "story": "The year ahead: What the world can expect in 2027",
+ "sources": [
+  "CBS News: https://www.cbsnews.com/news/new-years-eve-2027-world-celebrations-photos/",
+  "DW: https://www.dw.com/en/why-the-synthesizer-is-the-2027-instrument-of-the-year/a-80273830?maca=en-rss-en-all-1573-rdf",
+  "France 24: https://www.france24.com/en/culture/20261231-the-world-ushers-in-2027-with-fireworks-and-festivities",
+  "Euronews: https://www.euronews.com/2027/01/01/new-year-new-me-european-health-retreats-and-new-wellness-hotels-for-2027",
+  "Fox News: https://www.foxnews.com/world/new-years-twice-37-flights-cross-clock-2027-2026"
+ ],
+ "image_queries": [
+  "Sydney Harbour Bridge fireworks",
+  "German synthesizer"
+ ],
+ "footage_queries": [
+  "Sydney New Year fireworks",
+  "Auckland Sky Tower fireworks",
+  "Rio de Janeiro New Year",
+  "New York Times Square New Year",
+  "Berlin electronic music",
+  "Tokyo cityscape",
+  "International Date Line",
+  "Kiritimati island",
+  "Seoul night view",
+  "Valparaiso fireworks"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "Tomorrow, passengers on 37 flights will literally travel back in time by crossing the International Date Line to celebrate New Year's Eve twice.",
+   "src": "Fox News",
+   "vis": {
+    "type": "headline",
+    "kicker": "TIME TRAVEL",
+    "big": "Celebrate twice | across the date line",
+    "sub": "37 flights scheduled",
+    "subAt": "37",
+    "photo": "img-0.jpg",
+    "see": "International Date Line map",
+    "credit": "File photo: user:Jailbird, CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "01-photo",
+   "text": "The world rang in 2027 with global fireworks displays, concerts, and ceremonies.",
+   "src": "CBS News",
+   "vis": {
+    "type": "photo",
+    "photo": "img-1.jpg",
+    "caption": "Global celebrations",
+    "see": "Sydney New Year fireworks",
+    "at": "world",
+    "credit": "File photo: Ashishlohorung, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "02-number",
+   "text": "In Sydney, people launched over 9 tons of fireworks.",
+   "src": "CBS News",
+   "vis": {
+    "type": "number",
+    "title": "Sydney Fireworks",
+    "items": [
+     {
+      "value": "9",
+      "label": "tons launched",
+      "at": "9"
+     }
+    ]
+   }
+  },
+  {
+   "id": "03-quote",
+   "text": "Fortunato Foti told The Daily Telegraph: \"We're doing a lot more different sequences on the bridge this year and different ways of shooting the fireworks.\"",
+   "src": "CBS News",
+   "vis": {
+    "type": "quote",
+    "quote": "We're doing a lot more different sequences on the bridge this year and different ways of shooting the fireworks.",
+    "who": "Fortunato Foti, creative director",
+    "at": "Fortunato"
+   }
+  },
+  {
+   "id": "04-headline",
+   "text": "Meanwhile, the synthesizer was named Germany's 2027 Instrument of the Year.",
+   "src": "DW",
+   "vis": {
+    "type": "headline",
+    "kicker": "GERMANY",
+    "big": "Synthesizer is | Instrument of the Year",
+    "sub": "Music program for 2027",
+    "subAt": "synthesizer",
+    "photo": "img-2.jpg",
+    "see": "German synthesizer",
+    "credit": "File photo: David Shapinsky from Washington, D.C., United States, Public domain"
+   }
+  },
+  {
+   "id": "05-quote",
+   "text": "Rita Sosedow said Berlin is considered the capital of electronic music so the synthesizer is a perfect fit.",
+   "src": "DW",
+   "vis": {
+    "type": "quote",
+    "quote": "Berlin is considered the capital of electronic music",
+    "who": "Rita Sosedow, project manager",
+    "at": "Rita"
+   }
+  },
+  {
+   "id": "06-outro",
+   "text": "How will these new celebrations change how we welcome the new year? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How will these new celebrations change the new year?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: user:Jailbird, CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:International_Date_Line_South_Pacific.png",
+   "title": "International Date Line South Pacific.png",
+   "q": "International Date Line map"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: Ashishlohorung, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Sydney_new_year_eve_fireworks_2016.jpg",
+   "title": "Sydney new year eve fireworks 2016.jpg",
+   "q": "Sydney New Year fireworks"
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: David Shapinsky from Washington, D.C., United States, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Fireworks,_Sydney_Harbour_Bridge,_2000_Summer_Olympics_closing_ceremony.jpg",
+   "title": "Fireworks, Sydney Harbour Bridge, 2000 Summer Olympics closing ceremony.jpg",
+   "q": "Sydney Harbour Bridge fireworks"
+  }
+ ],
+ "clips": [],
+ "ms_voice": "en-US-Serena:DragonHDLatestNeural",
+ "ms_fallback": "en-US-SerenaMultilingualNeural",
+ "ms_rate": "+0%",
+ "ms_pitch": "+0Hz",
+ "ms_volume": "+0%",
+ "ms_punch": "soft"
+}
