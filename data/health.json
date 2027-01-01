@@ -1,35 +1,6 @@
 {
  "checks": [
   {
-   "at": "2026-12-27T08:05:05.596Z",
-   "ok": false,
-   "problems": [
-    {
-     "what": "4-hourly long-form is late",
-     "detail": "last one uploaded 8.1 h ago: https://youtube.com/shorts/g64-UtsWJeE"
-    },
-    {
-     "what": "Run 52070361672 failed",
-     "detail": "No story passed the fact check this hour (fewer than 2 independent outlets). Nothing was published, on purpose.",
-     "fix": "retry",
-     "log": "make\tMake the video\t2026-12-27T08:03:59.7512674Z if (!story) throw new Error('no candidate had 2+ independent sources; nothing made');\nmake\tMake the video\t2026-12-27T08:03:59.7513789Z Error: no candidate had 2+ independent sources; nothing made\nmake\tMake the video\t2026-12-27T08:03:59.7616457Z ##[error]Process completed with exit code 1."
-    },
-    {
-     "what": "Run 52066935705 failed",
-     "detail": "No story passed the fact check this hour (fewer than 2 independent outlets). Nothing was published, on purpose.",
-     "fix": "retry",
-     "log": "make\tUNKNOWN STEP\t2026-12-27T06:38:20.5681423Z (node:3710) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.\nmake\tUNKNOWN STEP\t2026-12-27T06:38:44.2874339Z if (!story) throw new Error('no candidate had 2+ independent sources; nothing made');\nmake\tUNKNOWN STEP\t2026-12-27T06:38:44.2875799Z Error: no candidate had 2+ independent sources; nothing made\nmake\tUNKNOWN STEP\t2026-12-27T06:38:44.2981335Z ##[error]Process completed with exit code 1.\nmake\tUNKNOWN STEP\t2026-12-27T06:38:45.1819148Z ^[[36;1mgit commit -qm \"story: $(cat .last-story 2>/dev/null || echo failed run)\"^[[0m\nmake\tUNKNOWN STEP\t2026-12-27T06:38:45.1820118Z ^[[36;1m# several runs can finish together: retry, and on a clash keep this run's records (never fails the run)^[[0m"
-    },
-    {
-     "what": "Run 52062223891 failed",
-     "detail": "Render crashed (browser/memory).",
-     "fix": "retry",
-     "log": "make\tUNKNOWN STEP\t2026-12-27T06:43:06.9618153Z (node:5086) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.\nmake\tUNKNOWN STEP\t2026-12-27T06:44:15.1903632Z if (!out) throw new Error('script failed the format gate');\nmake\tUNKNOWN STEP\t2026-12-27T06:44:15.1904381Z Error: script failed the format gate\nmake\tUNKNOWN STEP\t2026-12-27T06:44:15.2004679Z ##[error]Process completed with exit code 1.\nmake\tUNKNOWN STEP\t2026-12-27T06:44:16.1799462Z ^[[36;1mgit commit -qm \"story: $(cat .last-story 2>/dev/null || echo failed run)\"^[[0m\nmake\tUNKNOWN STEP\t2026-12-27T06:44:16.1800532Z ^[[36;1m# several runs can finish together: retry, and on a clash keep this run's records (never fails the run)^[[0m"
-    }
-   ],
-   "actions": []
-  },
-  {
    "at": "2026-12-27T08:15:39.994Z",
    "ok": false,
    "problems": [
@@ -9619,6 +9590,31 @@
   },
   {
    "at": "2027-01-01T21:13:59.178Z",
+   "ok": false,
+   "problems": [
+    {
+     "what": "Run 53194480579 failed",
+     "detail": "The script did not pass the format gate.",
+     "fix": "retry",
+     "log": "make\tMake the video\t2027-01-01T20:40:32.1576788Z if (!out) throw new Error('script failed the format gate');\nmake\tMake the video\t2027-01-01T20:40:32.1577510Z Error: script failed the format gate\nmake\tMake the video\t2027-01-01T20:40:32.1640132Z ##[error]Process completed with exit code 1."
+    },
+    {
+     "what": "Run 53192272265 failed",
+     "detail": "No story passed the fact check this hour (fewer than 2 independent outlets). Nothing was published, on purpose.",
+     "fix": "retry",
+     "log": "make\tUNKNOWN STEP\t2027-01-01T20:06:59.5710112Z (node:3559) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.\nmake\tUNKNOWN STEP\t2027-01-01T20:07:45.6123273Z if (!story) throw new Error('no candidate had 2+ independent sources; nothing made');\nmake\tUNKNOWN STEP\t2027-01-01T20:07:45.6124981Z Error: no candidate had 2+ independent sources; nothing made\nmake\tUNKNOWN STEP\t2027-01-01T20:07:45.6228446Z ##[error]Process completed with exit code 1.\nmake\tUNKNOWN STEP\t2027-01-01T20:07:46.7595704Z ^[[36;1mgit commit -qm \"story: $(cat .last-story 2>/dev/null || echo failed run)\"^[[0m\nmake\tUNKNOWN STEP\t2027-01-01T20:07:46.7596370Z ^[[36;1m# several runs can finish together: retry, and on a clash keep this run's records (never fails the run)^[[0m"
+    },
+    {
+     "what": "Run 53190115339 failed",
+     "detail": "The script did not pass the format gate.",
+     "fix": "retry",
+     "log": "make\tUNKNOWN STEP\t2027-01-01T19:49:03.9437294Z (node:3280) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.\nmake\tUNKNOWN STEP\t2027-01-01T19:50:43.2321606Z if (!out) throw new Error('script failed the format gate');\nmake\tUNKNOWN STEP\t2027-01-01T19:50:43.2322267Z Error: script failed the format gate\nmake\tUNKNOWN STEP\t2027-01-01T19:50:43.2434592Z ##[error]Process completed with exit code 1.\nmake\tUNKNOWN STEP\t2027-01-01T19:50:43.8401174Z ^[[36;1mgit commit -qm \"story: $(cat .last-story 2>/dev/null || echo failed run)\"^[[0m\nmake\tUNKNOWN STEP\t2027-01-01T19:50:43.8401529Z ^[[36;1m# several runs can finish together: retry, and on a clash keep this run's records (never fails the run)^[[0m"
+    }
+   ],
+   "actions": []
+  },
+  {
+   "at": "2027-01-01T21:23:10.510Z",
    "ok": false,
    "problems": [
     {
