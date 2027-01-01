@@ -1,19 +1,6 @@
 {
  "checks": [
   {
-   "at": "2026-12-26T14:18:09.281Z",
-   "ok": false,
-   "problems": [
-    {
-     "what": "Run 51944803512 failed",
-     "detail": "The script did not pass the format gate.",
-     "fix": "retry",
-     "log": "make\tMake the video\t2026-12-26T13:25:33.2472679Z if (!out) throw new Error('script failed the format gate');\nmake\tMake the video\t2026-12-26T13:25:33.2475347Z Error: script failed the format gate\nmake\tMake the video\t2026-12-26T13:25:33.2551683Z ##[error]Process completed with exit code 1."
-    }
-   ],
-   "actions": []
-  },
-  {
    "at": "2026-12-26T14:43:11.232Z",
    "ok": false,
    "problems": [
@@ -9838,6 +9825,29 @@
      "detail": "No story passed the fact check this hour (fewer than 2 independent outlets). Nothing was published, on purpose.",
      "fix": "retry",
      "log": "make\tMake the video\t2027-01-01T03:40:04.3517766Z if (!story) throw new Error('no candidate had 2+ independent sources; nothing made');\nmake\tMake the video\t2027-01-01T03:40:04.3518611Z Error: no candidate had 2+ independent sources; nothing made\nmake\tMake the video\t2027-01-01T03:40:04.3595495Z ##[error]Process completed with exit code 1."
+    },
+    {
+     "what": "Run 53077427915 failed",
+     "detail": "The script did not pass the format gate.",
+     "fix": "retry",
+     "log": "make\tMake the video\t2027-01-01T04:05:23.4148033Z if (!out) throw new Error('script failed the format gate');\nmake\tMake the video\t2027-01-01T04:05:23.4149327Z Error: script failed the format gate\nmake\tMake the video\t2027-01-01T04:05:23.4256899Z ##[error]Process completed with exit code 1."
+    }
+   ],
+   "actions": []
+  },
+  {
+   "at": "2027-01-01T04:45:51.801Z",
+   "ok": false,
+   "problems": [
+    {
+     "what": "4-hourly long-form is late",
+     "detail": "last one uploaded 13.1 h ago: https://youtube.com/shorts/ofXmhSJRC94"
+    },
+    {
+     "what": "Run 53080023181 failed",
+     "detail": "No story passed the fact check this hour (fewer than 2 independent outlets). Nothing was published, on purpose.",
+     "fix": "retry",
+     "log": "make\tUNKNOWN STEP\t2027-01-01T03:39:20.9295135Z (node:3662) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.\nmake\tUNKNOWN STEP\t2027-01-01T03:40:04.3517772Z if (!story) throw new Error('no candidate had 2+ independent sources; nothing made');\nmake\tUNKNOWN STEP\t2027-01-01T03:40:04.3518614Z Error: no candidate had 2+ independent sources; nothing made\nmake\tUNKNOWN STEP\t2027-01-01T03:40:04.3595522Z ##[error]Process completed with exit code 1.\nmake\tUNKNOWN STEP\t2027-01-01T03:40:04.9153705Z ^[[36;1mgit commit -qm \"story: $(cat .last-story 2>/dev/null || echo failed run)\"^[[0m\nmake\tUNKNOWN STEP\t2027-01-01T03:40:04.9154339Z ^[[36;1m# several runs can finish together: retry, and on a clash keep this run's records (never fails the run)^[[0m"
     },
     {
      "what": "Run 53077427915 failed",
