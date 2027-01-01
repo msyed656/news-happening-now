@@ -1,0 +1,191 @@
+{
+ "id": "2211-short",
+ "flavor": "care",
+ "format": "short",
+ "style": "editorial",
+ "tone": "conflict",
+ "comp": "studio",
+ "voice": "ms:en-US-SerenaMultilingualNeural",
+ "date": "Jan 1, 2027",
+ "region": "Cuba",
+ "title": "US Strikes Cuba Naval Shipyard Over Drones #shorts",
+ "story": "Trump officials say China, possibly Russia are helping Cuba with drones",
+ "sources": [
+  "Yahoo: https://www.yahoo.com/news/us/articles/trump-officials-china-possibly-russia-153151047.html",
+  "The Independent: https://www.independent.co.uk/news/world/americas/cuba-trump-strikes-havana-live-updates-b3110941.html",
+  "BBC: https://www.bbc.co.uk/news/articles/c94ggked2rzjo?at_medium=RSS&at_campaign=rss",
+  "The Guardian: https://www.theguardian.com/us-news/2026/dec/31/trump-cuba-americans-stranded",
+  "France 24: https://www.france24.com/en/trump-raises-castro-family-on-cuba"
+ ],
+ "image_queries": [
+  "Port of Havana",
+  "Miguel Diaz-Canel"
+ ],
+ "footage_queries": [
+  "Cuba military",
+  "Port of Havana",
+  "Havana harbor",
+  "US military",
+  "White House",
+  "US Capitol",
+  "US State Department",
+  "Guantanamo Bay Naval Base",
+  "Havana naval shipyard",
+  "Havana coastline"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "The U.S. military launched a surprise strike against a naval shipyard in Cuba after officials said the site was used to develop drones.",
+   "src": "Yahoo",
+   "vis": {
+    "type": "headline",
+    "kicker": "CUBA STRIKE",
+    "big": "US Strikes | Cuba Shipyard",
+    "sub": "surprise military action",
+    "subAt": "strike",
+    "photo": "img-0.jpg",
+    "see": "Port of Havana",
+    "credit": "File photo: Wiki.cullin, CC0"
+   }
+  },
+  {
+   "id": "01-headline",
+   "text": "Intelligence memos state that China and possibly Russia are helping Cuba build these uncrewed systems.",
+   "src": "Yahoo",
+   "vis": {
+    "type": "headline",
+    "kicker": "DRONE PROGRAM",
+    "big": "China Helping | Cuba Drones",
+    "sub": "intelligence reports",
+    "subAt": "China",
+    "photo": "img-1.jpg",
+    "see": "Miguel Diaz-Canel",
+    "credit": "File photo: El divo de placetas, CC BY-SA 4.0",
+    "whole": true
+   }
+  },
+  {
+   "id": "02-number",
+   "text": "Captain Lazaro Hernandez Gomez stated that the Granma military-industrial complex housed up to 30 aerial drones and 50 naval drones.",
+   "src": "BBC",
+   "vis": {
+    "type": "number",
+    "title": "Housed at site",
+    "items": [
+     {
+      "value": "30",
+      "label": "aerial drones",
+      "at": "30"
+     },
+     {
+      "value": "50",
+      "label": "naval drones",
+      "at": "50"
+     }
+    ]
+   },
+   "say": "Captain Lazahro Hernandez Gomez stated that the Granma military-industrial complex housed up to 30 aerial drones and 50 naval drones."
+  },
+  {
+   "id": "03-quote",
+   "text": "Cuban President Miguel Díaz-Canel called Trump's claims utterly slanderous and false.",
+   "src": "BBC",
+   "vis": {
+    "type": "quote",
+    "quote": "utterly slanderous and false",
+    "who": "Miguel Díaz-Canel, Cuban President",
+    "at": "false"
+   }
+  },
+  {
+   "id": "04-headline",
+   "text": "Following the military action, Cuba formally severed diplomatic ties with the United States and set a firm deadline for staff to leave.",
+   "src": "The Independent",
+   "vis": {
+    "type": "headline",
+    "kicker": "DIPLOMACY",
+    "big": "Cuba Severs | US Ties",
+    "sub": "deadline set for staff",
+    "subAt": "ties",
+    "photo": "img-2.jpg",
+    "see": "Havana",
+    "credit": "File photo: kuhnmi, CC BY 2.0"
+   }
+  },
+  {
+   "id": "05-number",
+   "text": "The State Department issued security alerts for thousands of U.S. citizens currently stranded or in Cuba.",
+   "src": "The Guardian",
+   "vis": {
+    "type": "number",
+    "title": "Citizens in Cuba",
+    "items": [
+     {
+      "value": "12,000",
+      "label": "estimated Americans",
+      "at": "citizens"
+     }
+    ]
+   }
+  },
+  {
+   "id": "06-outro",
+   "text": "How can diplomacy resume after this? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How can diplomacy resume after this?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Wiki.cullin, CC0",
+   "page": "https://commons.wikimedia.org/wiki/File:Street_view_toward_the_Port_of_Havana_building,_Old_Havana.jpg",
+   "title": "Street view toward the Port of Havana building, Old Havana.jpg",
+   "q": "Port of Havana",
+   "kind": "view",
+   "whole": false
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: El divo de placetas, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Miguel_Diaz-Canel_on_July_7,_2025_(cropped).jpg",
+   "title": "Miguel Diaz-Canel on July 7, 2025 (cropped).jpg",
+   "q": "Miguel Diaz-Canel",
+   "kind": "portrait",
+   "whole": true
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: kuhnmi, CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Havana_Port_(40389777970).jpg",
+   "title": "Havana Port (40389777970).jpg",
+   "q": "Port of Havana",
+   "kind": "view",
+   "whole": false
+  },
+  {
+   "file": "img-3.jpg",
+   "credit": "File photo: UNASUR SG, CC BY-SA 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Miguel_Diaz-Canel_en_UNASUR.jpg",
+   "title": "Miguel Diaz-Canel en UNASUR.jpg",
+   "q": "Miguel Diaz-Canel",
+   "kind": "portrait",
+   "whole": true
+  }
+ ],
+ "clips": [],
+ "ipa": {
+  "Lazahro": "lɑːzˈɑːɹoʊ"
+ },
+ "ms_voice": "en-US-Serena:DragonHDLatestNeural",
+ "ms_fallback": "en-US-SerenaMultilingualNeural",
+ "ms_rate": "+0%",
+ "ms_pitch": "+0Hz",
+ "ms_volume": "+0%",
+ "ms_punch": "soft"
+}
