@@ -1,0 +1,338 @@
+{
+ "id": "1239-short",
+ "flavor": "mystery",
+ "format": "short",
+ "style": "journalism",
+ "tone": "tragedy",
+ "comp": "studio",
+ "voice": "ms:en-US-SerenaMultilingualNeural",
+ "date": "Jan 1, 2027",
+ "region": "Iran",
+ "title": "Mystery Explosions Hit Iran As Trump Warns Tehran #shorts",
+ "story": "Mystery explosions rock Iran as Trump accuses Tehran of 'misbehaving'",
+ "sources": [
+  "Euronews: https://www.euronews.com/2027/01/01/mystery-explosions-rock-iran-on-new-years-night-as-trump-accuses-tehran-of-misbehaving",
+  "Fox News: https://www.foxnews.com/world/tehran-says-revenge-khamenei-killing-certain-trump-weighs-iran-dust-off"
+ ],
+ "image_queries": [
+  "Bandar Abbas",
+  "Strait of Hormuz"
+ ],
+ "footage_queries": [
+  "Bandar Abbas port",
+  "Strait of Hormuz sea",
+  "Isfahan city",
+  "Qeshm Island",
+  "Tehran street",
+  "US aircraft carrier",
+  "Mar-a-Lago resort",
+  "Persian Gulf waters",
+  "White House Washington",
+  "Iran map"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "Multiple unidentified explosions were reported in Bandar Abbas, Qeshm Island, and near Isfahan.",
+   "src": "Euronews",
+   "vis": {
+    "type": "headline",
+    "kicker": "MYSTERY BLASTS",
+    "big": "Explosions Rock | Iranian Cities",
+    "sub": "Bandar Abbas and Isfahan targeted",
+    "subAt": "Bandar",
+    "photo": "clip-4.mp4",
+    "see": "Bandar Abbas",
+    "credit": "Footage: The White House, 2026, Public domain"
+   },
+   "say": "Multiple unidentified explosions were reported in Bandar Abaas, Qeshm Island, and near Isfahan."
+  },
+  {
+   "id": "01-photo",
+   "text": "Iran claimed two oil tankers were hit by sea mines in the Strait of Hormuz.",
+   "src": "Euronews",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-0.mp4",
+    "see": "Strait of Hormuz",
+    "caption": "Tankers hit in Hormuz",
+    "at": "Strait",
+    "credit": "FILE FOOTAGE: U.S. Central Command Public Affairs, 2026, Public domain (US government, DVIDS)"
+   },
+   "say": "Eye-rahn claimed two oil tankers were hit by sea mines in the Strait of Horm-ooz."
+  },
+  {
+   "id": "02-headline",
+   "text": "Both Iran and the US denied military activity regarding the blasts.",
+   "src": "Euronews",
+   "vis": {
+    "type": "headline",
+    "kicker": "DENIALS ISSUED",
+    "big": "No Military | Activity Claimed",
+    "sub": "Central Command calls reports fake news",
+    "subAt": "Command",
+    "photo": "clip-1.mp4",
+    "see": "United States Central Command",
+    "credit": "FILE FOOTAGE: U.S. Central Command Public Affairs, 2026, Public domain (US government, DVIDS)"
+   },
+   "say": "Both Eye-rahn and the US denied military activity regarding the blasts."
+  },
+  {
+   "id": "03-quote",
+   "text": "President Donald Trump said Iran is misbehaving and weighed new strikes.",
+   "src": "Euronews, Fox News",
+   "vis": {
+    "type": "quote",
+    "quote": "Nothing imminent, but Iran is misbehaving.",
+    "who": "Donald Trump, US President",
+    "at": "Trump",
+    "photo": "clip-2.mp4",
+    "see": "Donald Trump",
+    "credit": "Footage: The White House, 2026, Public domain",
+    "bg": "clip-2.mp4"
+   },
+   "say": "President Donald Trump said Eye-rahn is misbehaving and weighed new strikes."
+  },
+  {
+   "id": "04-quote",
+   "text": "Iranian authorities warned that any aggression will meet an immediate response.",
+   "src": "Fox News",
+   "vis": {
+    "type": "quote",
+    "quote": "We are ready for war, more ready than any time before",
+    "who": "Abbas Araghchi, Foreign Minister",
+    "at": "authorities",
+    "photo": "clip-6.mp4",
+    "see": "Abbas Araghchi",
+    "credit": "FILE FOOTAGE: JAAM, 2016, Public domain",
+    "bg": "clip-6.mp4"
+   }
+  },
+  {
+   "id": "05-headline",
+   "text": "Iran announced a regional security summit with foreign ministers in the coming days.",
+   "src": "Euronews",
+   "vis": {
+    "type": "headline",
+    "kicker": "DIPLOMACY",
+    "big": "Iran Hosts | Security Summit",
+    "sub": "Regional talks planned",
+    "subAt": "summit",
+    "photo": "clip-5.mp4",
+    "see": "Tehran",
+    "credit": "FILE FOOTAGE: JAAM, 2016, Public domain"
+   },
+   "say": "Eye-rahn announced a regional security summit with foreign ministers in the coming days."
+  },
+  {
+   "text": "Euronews reported that one hundred fifty-six people, including one hundred twenty children, were killed in the Minab school tragedy during the first days of the Iran war.",
+   "src": "Euronews",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-3.mp4",
+    "caption": "Minab School Tragedy",
+    "see": "Minab school tragedy",
+    "credit": "Footage: The White House, 2026, Public domain"
+   },
+   "id": "06-photo",
+   "say": "Euronews reported that one hundred fifty-six people, including one hundred twenty children, were killed in the Min-ahb school tragedy during the first days of the Eye-rahn war."
+  },
+  {
+   "id": "07-outro",
+   "text": "Can diplomatic talks prevent a wider conflict in the region? Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "Can talks prevent a wider conflict?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Valdemar Bednarz, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Bandar_Abbas,_Iran_1999_VB_(3).jpg",
+   "title": "Bandar Abbas, Iran 1999 VB (3).jpg",
+   "q": "Bandar Abbas"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: IAEA Imagebank, CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Meeting_Dr._Seyed_Abbas_Araghchi_(01911596)_(51161561001).jpg",
+   "title": "Meeting Dr. Seyed Abbas Araghchi (01911596) (51161561001).jpg",
+   "q": "Abbas Araghchi"
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: Valdemar Bednarz, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Bandar_Abbas,_Iran_1999_VB_(1).jpg",
+   "title": "Bandar Abbas, Iran 1999 VB (1).jpg",
+   "q": "Bandar Abbas"
+  },
+  {
+   "file": "img-3.jpg",
+   "credit": "File photo: Almajidy, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Strait_of_Hormuz_ARZ.png",
+   "title": "Strait of Hormuz ARZ.png",
+   "q": "Strait of Hormuz"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: U.S. Central Command Public Affairs, 2026, Public domain (US government, DVIDS)",
+   "old": true,
+   "rel": true,
+   "page": "https://www.dvidshub.net/video/1014392/centcom-completes-another-wave-strikes-against-iran",
+   "title": "CENTCOM Completes Another Wave of Strikes Against Iran",
+   "q": "Strait of Hormuz",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: U.S. Central Command Public Affairs, 2026, Public domain (US government, DVIDS)",
+   "old": true,
+   "rel": true,
+   "page": "https://www.dvidshub.net/video/997733/us-forces-launch-operation-epic-fury",
+   "title": "U.S. Forces Launch Operation Epic Fury",
+   "q": "United States Central Command",
+   "seg": 0
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "Footage: The White House, 2026, Public domain",
+   "old": false,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:President_Trump_Gaggles_with_Press_Upon_Arrival_at_Miami,_FL,_Dec._13,_2026.webm",
+   "title": "President Trump Gaggles with Press Upon Arrival at Miami, FL, Dec. 13, 2026.webm",
+   "q": "Donald Trump",
+   "seg": 0
+  },
+  {
+   "file": "clip-3.mp4",
+   "credit": "Footage: The White House, 2026, Public domain",
+   "old": false,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:President_Trump_Gaggles_with_Press_Upon_Arrival_at_Miami,_FL,_Dec._13,_2026.webm",
+   "title": "President Trump Gaggles with Press Upon Arrival at Miami, FL, Dec. 13, 2026.webm",
+   "q": "Donald Trump",
+   "seg": 1
+  },
+  {
+   "file": "clip-4.mp4",
+   "credit": "Footage: The White House, 2026, Public domain",
+   "old": false,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:President_Trump_Gaggles_with_Press_Upon_Arrival_at_Miami,_FL,_Dec._13,_2026.webm",
+   "title": "President Trump Gaggles with Press Upon Arrival at Miami, FL, Dec. 13, 2026.webm",
+   "q": "Donald Trump",
+   "seg": 2
+  },
+  {
+   "file": "clip-5.mp4",
+   "credit": "FILE FOOTAGE: JAAM, 2016, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Tehran_in_1941_(musical_video).webm",
+   "title": "Tehran in 1941 (musical video).webm",
+   "q": "Tehran",
+   "seg": 0
+  },
+  {
+   "file": "clip-6.mp4",
+   "credit": "FILE FOOTAGE: JAAM, 2016, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Tehran_in_1941_(musical_video).webm",
+   "title": "Tehran in 1941 (musical video).webm",
+   "q": "Tehran",
+   "seg": 1
+  },
+  {
+   "file": "clip-7.mp4",
+   "credit": "FILE FOOTAGE: JAAM, 2016, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Tehran_in_1941_(musical_video).webm",
+   "title": "Tehran in 1941 (musical video).webm",
+   "q": "Tehran",
+   "seg": 2
+  },
+  {
+   "file": "clip-8.mp4",
+   "credit": "FILE FOOTAGE: U.S. Central Command Public Affairs, 2026, Public domain (US government, DVIDS)",
+   "old": true,
+   "rel": true,
+   "page": "https://www.dvidshub.net/video/1014441/us-sea-drones-strike-submarine-and-ship-maintenance-facility-iran",
+   "title": "U.S. Sea Drones Strike Submarine and Ship Maintenance Facility in Iran",
+   "q": "Bandar Abbas port",
+   "seg": 0
+  },
+  {
+   "file": "clip-9.mp4",
+   "credit": "FILE FOOTAGE: U.S. Marine Corps Forces Central Command, 2019, Public domain (US government, DVIDS)",
+   "old": true,
+   "rel": true,
+   "page": "https://www.dvidshub.net/video/731617/spmagtf-cr-cc-192-protecting-chesty-b-roll",
+   "title": "SPMAGTF-CR-CC 19.2: Protecting Chesty (B-Roll)",
+   "q": "Strait of Hormuz sea",
+   "seg": 0
+  },
+  {
+   "file": "clip-10.mp4",
+   "credit": "FILE FOOTAGE: Glimpse of Tehran, 2023, CC BY 3.0",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Tehran_Morning_Drive_in_Nowrooz,_Seoul_Street,_Chamran_%26_Sadr_Highway.webm",
+   "title": "Tehran Morning Drive in Nowrooz, Seoul Street, Chamran & Sadr Highway.webm",
+   "q": "Tehran street",
+   "seg": 0
+  },
+  {
+   "file": "clip-11.mp4",
+   "credit": "FILE FOOTAGE: Glimpse of Tehran, 2023, CC BY 3.0",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Tehran_Morning_Drive_in_Nowrooz,_Seoul_Street,_Chamran_%26_Sadr_Highway.webm",
+   "title": "Tehran Morning Drive in Nowrooz, Seoul Street, Chamran & Sadr Highway.webm",
+   "q": "Tehran street",
+   "seg": 1
+  },
+  {
+   "file": "clip-12.mp4",
+   "credit": "FILE FOOTAGE: Glimpse of Tehran, 2023, CC BY 3.0",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Tehran_Morning_Drive_in_Nowrooz,_Seoul_Street,_Chamran_%26_Sadr_Highway.webm",
+   "title": "Tehran Morning Drive in Nowrooz, Seoul Street, Chamran & Sadr Highway.webm",
+   "q": "Tehran street",
+   "seg": 2
+  },
+  {
+   "file": "clip-13.mp4",
+   "credit": "FILE FOOTAGE: The White House, Take, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Inside_the_White_House-_Solar_Panels.webm",
+   "title": "Inside the White House- Solar Panels.webm",
+   "q": "White House Washington",
+   "seg": 0
+  }
+ ],
+ "ipa": {
+  "Abaas": "əbˈɑːs",
+  "Horm-ooz": "hɔːɹmˈuːz",
+  "Eye-rahn": "aɪɹˈɑːn",
+  "Min-ahb": "mɪnˈɑːb"
+ },
+ "pronunciation_hold": [
+  "Qeshm"
+ ],
+ "ms_voice": "en-US-Serena:DragonHDLatestNeural",
+ "ms_fallback": "en-US-SerenaMultilingualNeural",
+ "ms_rate": "+0%",
+ "ms_pitch": "+0Hz",
+ "ms_volume": "+0%",
+ "ms_punch": "soft"
+}
