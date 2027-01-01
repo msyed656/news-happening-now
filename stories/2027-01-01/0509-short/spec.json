@@ -1,0 +1,269 @@
+{
+ "id": "0509-short",
+ "flavor": "mystery",
+ "format": "short",
+ "style": "journalism",
+ "tone": "conflict",
+ "comp": "studio",
+ "voice": "ms:en-US-SerenaMultilingualNeural",
+ "date": "Jan 1, 2027",
+ "region": "Ukraine",
+ "title": "Russia And Ukraine Trade Accusations During New Year Truce #shorts",
+ "story": "Russia, Ukraine mark the New Year after trading accusations of breaking their truce",
+ "sources": [
+  "RNZ: https://www.rnz.co.nz/news/world/3397486/russia-ukraine-mark-new-year-after-trading-accusations-of-breaking-truce",
+  "Euronews: https://www.euronews.com/2026/12/31/ukraine-and-russia-swap-350-pows-each-in-latest-exchange-as-new-year-truce-appears-to-hold",
+  "Radio Free Europe/Radio Liberty: https://www.rferl.org/a/ukraine-russia-holiday-ceasefire-violations-prisoner-exchange/33931418.html",
+  "ABC News: https://abcnews.com/International/wireStory/russia-ukraine-enter-2-day-new-year-ceasefire-139277131"
+ ],
+ "image_queries": [
+  "Volodymyr Zelenskiy",
+  "Kyiv skyline"
+ ],
+ "footage_queries": [
+  "Kyiv street",
+  "Ukraine soldiers",
+  "Moscow Kremlin",
+  "prisoner exchange",
+  "frontline Ukraine",
+  "Russia border",
+  "military checkpoint",
+  "Kyiv buildings",
+  "Ukraine flag",
+  "winter trench"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "Seven hundred prisoners were swapped in two days as Russia and Ukraine entered a holiday truce.",
+   "src": "RNZ",
+   "vis": {
+    "type": "headline",
+    "kicker": "PRISONER SWAP",
+    "big": "700 Fighters | Swapped",
+    "sub": "New Year truce",
+    "subAt": "truce",
+    "photo": "img-0.jpg",
+    "see": "prisoner exchange",
+    "credit": "File photo: Unknown authorUnknown author, CC BY 4.0"
+   }
+  },
+  {
+   "id": "01-versus",
+   "text": "Both sides accused each other of violating the ceasefire after massive strikes hit infrastructure.",
+   "src": "ABC News",
+   "vis": {
+    "type": "versus",
+    "left": {
+     "label": "Russia",
+     "value": "420 violations",
+     "valueAt": "420"
+    },
+    "right": {
+     "label": "Ukraine",
+     "value": "3,940 infringements",
+     "valueAt": "3,940"
+    },
+    "bg": "clip-0.mp4",
+    "credit": "FILE FOOTAGE: The Presidential Press and Information Office, 2016, CC BY 4.0"
+   }
+  },
+  {
+   "id": "02-quote",
+   "text": "President Volodymyr Zelenskiy told compatriots to take pride in wartime achievements.",
+   "src": "RNZ",
+   "vis": {
+    "type": "quote",
+    "quote": "truly become a phenomenon",
+    "who": "Volodymyr Zelenskiy, Ukrainian President",
+    "photo": "clip-1.mp4",
+    "see": "Volodymyr Zelenskiy",
+    "credit": "FILE FOOTAGE: The Presidential Press and Information Office, 2016, CC BY 4.0",
+    "bg": "clip-1.mp4"
+   }
+  },
+  {
+   "id": "03-quote",
+   "text": "President Vladimir Putin praised the patriotism and solidarity of his countrymen.",
+   "src": "ABC",
+   "vis": {
+    "type": "quote",
+    "quote": "patriotism, solidarity (and) pride in the motherland",
+    "who": "Vladimir Putin, Russian President",
+    "at": "patriotism",
+    "photo": "clip-0.mp4",
+    "see": "Vladimir Putin",
+    "credit": "FILE FOOTAGE: The Presidential Press and Information Office, 2016, CC BY 4.0",
+    "bg": "clip-0.mp4"
+   }
+  },
+  {
+   "id": "04-headline",
+   "text": "U.S. officials say peace talks could be held in Abu Dhabi as early as January.",
+   "src": "Euronews",
+   "vis": {
+    "type": "headline",
+    "kicker": "DIPLOMACY",
+    "big": "Peace Talks | Eyed For January",
+    "sub": "Abu Dhabi meeting",
+    "subAt": "Abu",
+    "photo": "clip-8.mp4",
+    "see": "Abu Dhabi skyline",
+    "credit": "FILE FOOTAGE: Natochannel, 2017, Public domain (US government, DVIDS)"
+   }
+  },
+  {
+   "id": "05-headline",
+   "text": "Another holiday ceasefire is set for Russian Orthodox Christmas from January 6 to January 8.",
+   "src": "RFE/RL",
+   "vis": {
+    "type": "headline",
+    "kicker": "NEXT TRUCE",
+    "big": "Orthodox Christmas | Ceasefire Set",
+    "sub": "January sixth",
+    "subAt": "sixth",
+    "photo": "img-2.jpg",
+    "see": "Russian Orthodox Church",
+    "credit": "File photo: User:JeremyA, CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "06-outro",
+   "text": "How can international mediators ensure these holiday ceasefires hold permanently? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How can mediators ensure holiday ceasefires hold?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Unknown authorUnknown author, CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Exchange_of_prisoners_between_Russia_and_the_West_(2024)_Russia.jpg",
+   "title": "Exchange of prisoners between Russia and the West (2024) Russia.jpg",
+   "q": "prisoner exchange"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: Wadiia, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Abu_dhabi_skylines_2014.jpg",
+   "title": "Abu dhabi skylines 2014.jpg",
+   "q": "Abu Dhabi skyline"
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: User:JeremyA, CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Holy_Trinity_Russian_Orthodox_Church_071215.jpg",
+   "title": "Holy Trinity Russian Orthodox Church 071215.jpg",
+   "q": "Russian Orthodox Church"
+  },
+  {
+   "file": "img-3.jpg",
+   "credit": "File photo: Sergey Galyonkin from Raleigh, USA, CC BY-SA 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Kyiv_skyline_(15688086793).jpg",
+   "title": "Kyiv skyline (15688086793).jpg",
+   "q": "Kyiv skyline"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: The Presidential Press and Information Office, 2016, CC BY 4.0",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Vladimir_Putin_about_USA_(2016-06-17).ogv",
+   "title": "Vladimir Putin about USA (2016-06-17).ogv",
+   "q": "Vladimir Putin",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: The Presidential Press and Information Office, 2016, CC BY 4.0",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Vladimir_Putin_about_USA_(2016-06-17).ogv",
+   "title": "Vladimir Putin about USA (2016-06-17).ogv",
+   "q": "Vladimir Putin",
+   "seg": 1
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "FILE FOOTAGE: Ministry of Defence of the Russian Federation, 2023, CC BY 4.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Soldiers_from_Central_Military_District_repair_unit_carry_out_the_restoration_for_a_2A65_howitzer_-_Ukraine,_February_2023.webm",
+   "title": "Soldiers from Central Military District repair unit carry out the restoration for a 2A65 howitzer - Ukraine, February 2023.webm",
+   "q": "Ukraine soldiers",
+   "seg": 0
+  },
+  {
+   "file": "clip-3.mp4",
+   "credit": "FILE FOOTAGE: Ministry of Defence of the Russian Federation, 2023, CC BY 4.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Soldiers_from_Central_Military_District_repair_unit_carry_out_the_restoration_for_a_2A65_howitzer_-_Ukraine,_February_2023.webm",
+   "title": "Soldiers from Central Military District repair unit carry out the restoration for a 2A65 howitzer - Ukraine, February 2023.webm",
+   "q": "Ukraine soldiers",
+   "seg": 1
+  },
+  {
+   "file": "clip-4.mp4",
+   "credit": "FILE FOOTAGE: Ministry of Defence of the Russian Federation, 2023, CC BY 4.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Soldiers_from_Central_Military_District_repair_unit_carry_out_the_restoration_for_a_2A65_howitzer_-_Ukraine,_February_2023.webm",
+   "title": "Soldiers from Central Military District repair unit carry out the restoration for a 2A65 howitzer - Ukraine, February 2023.webm",
+   "q": "Ukraine soldiers",
+   "seg": 2
+  },
+  {
+   "file": "clip-5.mp4",
+   "credit": "FILE FOOTAGE: Erwin Rol, 2011, CC BY 3.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Visit_to_the_Norwegian-Russian_Border.webm",
+   "title": "Visit to the Norwegian-Russian Border.webm",
+   "q": "Russia border",
+   "seg": 0
+  },
+  {
+   "file": "clip-6.mp4",
+   "credit": "FILE FOOTAGE: Erwin Rol, 2011, CC BY 3.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Visit_to_the_Norwegian-Russian_Border.webm",
+   "title": "Visit to the Norwegian-Russian Border.webm",
+   "q": "Russia border",
+   "seg": 1
+  },
+  {
+   "file": "clip-7.mp4",
+   "credit": "FILE FOOTAGE: Erwin Rol, 2011, CC BY 3.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Visit_to_the_Norwegian-Russian_Border.webm",
+   "title": "Visit to the Norwegian-Russian Border.webm",
+   "q": "Russia border",
+   "seg": 2
+  },
+  {
+   "file": "clip-8.mp4",
+   "credit": "FILE FOOTAGE: Natochannel, 2017, Public domain (US government, DVIDS)",
+   "old": true,
+   "rel": true,
+   "page": "https://www.dvidshub.net/video/522621/rehabilitating-ukraines-injured-soldiers-road-invictus-games-b-roll",
+   "title": "Rehabilitating Ukraine’s injured soldiers – the road to the Invictus Games, B-Roll",
+   "q": "Kyiv buildings",
+   "seg": 0
+  }
+ ],
+ "ms_voice": "en-US-Serena:DragonHDLatestNeural",
+ "ms_fallback": "en-US-SerenaMultilingualNeural",
+ "ms_rate": "+0%",
+ "ms_pitch": "+0Hz",
+ "ms_volume": "+0%",
+ "ms_punch": "soft"
+}
