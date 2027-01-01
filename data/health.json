@@ -1,23 +1,6 @@
 {
  "checks": [
   {
-   "at": "2026-12-26T23:09:33.182Z",
-   "ok": false,
-   "problems": [
-    {
-     "what": "4-hourly long-form is late",
-     "detail": "last one uploaded 10.3 h ago: https://youtube.com/shorts/NgXqgUmSfuE"
-    },
-    {
-     "what": "Run 52019177341 failed",
-     "detail": "No story passed the fact check this hour (fewer than 2 independent outlets). Nothing was published, on purpose.",
-     "fix": "retry",
-     "log": "make\tMake the video\t2026-12-26T23:08:33.5358917Z if (!story) throw new Error('no candidate had 2+ independent sources; nothing made');\nmake\tMake the video\t2026-12-26T23:08:33.5359622Z Error: no candidate had 2+ independent sources; nothing made\nmake\tMake the video\t2026-12-26T23:08:33.5452467Z ##[error]Process completed with exit code 1."
-    }
-   ],
-   "actions": []
-  },
-  {
    "at": "2026-12-26T23:48:01.132Z",
    "ok": false,
    "problems": [
@@ -9783,6 +9766,31 @@
      "detail": "The script did not pass the format gate.",
      "fix": "retry",
      "log": "make\tMake the video\t2027-01-01T12:06:02.1721001Z if (!out) throw new Error('script failed the format gate');\nmake\tMake the video\t2027-01-01T12:06:02.1722078Z Error: script failed the format gate\nmake\tMake the video\t2027-01-01T12:06:02.1835446Z ##[error]Process completed with exit code 1."
+    }
+   ],
+   "actions": []
+  },
+  {
+   "at": "2027-01-01T13:22:32.063Z",
+   "ok": false,
+   "problems": [
+    {
+     "what": "Run 53136131586 failed",
+     "detail": "Azure voice failed: check AZURE_SPEECH_KEY / region, or the free monthly limit.",
+     "fix": "human",
+     "log": "make\tMake the video\t2027-01-01T12:46:00.6857903Z ERROR: [youtube] XRVQMbPGzGI: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies\nmake\tMake the video\t2027-01-01T12:46:01.7423705Z ERROR: [youtube] LhvTsuJEbIA: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies\nmake\tMake the video\t2027-01-01T12:52:10.0093292Z if (spec.pronunciation_hold?.length) throw new Error(`pronunciation still wrong for: ${spec.pronunciation_hold.join(', ')} (add a respelling to kit/qa/news-terms.tsv); not uploaded`);\nmake\tMake the video\t2027-01-01T12:52:10.0095166Z Error: pronunciation still wrong for: Qeshm (add a respelling to kit/qa/news-terms.tsv); not uploaded\nmake\tMake the video\t2027-01-01T12:52:10.0168264Z UPLOAD FAILED: \nmake\tMake the video\t2027-01-01T12:52:10.0612392Z ##[error]Process completed with exit code 1."
+    },
+    {
+     "what": "Run 53132982285 failed",
+     "detail": "The script did not pass the format gate.",
+     "fix": "retry",
+     "log": "make\tUNKNOWN STEP\t2027-01-01T12:09:06.8836178Z (node:3828) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.\nmake\tUNKNOWN STEP\t2027-01-01T12:09:35.0898381Z if (!out) throw new Error('script failed the format gate');\nmake\tUNKNOWN STEP\t2027-01-01T12:09:35.0902168Z Error: script failed the format gate\nmake\tUNKNOWN STEP\t2027-01-01T12:09:35.0992694Z ##[error]Process completed with exit code 1.\nmake\tUNKNOWN STEP\t2027-01-01T12:09:36.2923100Z ^[[36;1mgit commit -qm \"story: $(cat .last-story 2>/dev/null || echo failed run)\"^[[0m\nmake\tUNKNOWN STEP\t2027-01-01T12:09:36.2923737Z ^[[36;1m# several runs can finish together: retry, and on a clash keep this run's records (never fails the run)^[[0m"
+    },
+    {
+     "what": "Run 53127412100 failed",
+     "detail": "The script did not pass the format gate.",
+     "fix": "retry",
+     "log": "make\tUNKNOWN STEP\t2027-01-01T12:06:02.1721005Z if (!out) throw new Error('script failed the format gate');\nmake\tUNKNOWN STEP\t2027-01-01T12:06:02.1722083Z Error: script failed the format gate\nmake\tUNKNOWN STEP\t2027-01-01T12:06:02.1835467Z ##[error]Process completed with exit code 1.\nmake\tUNKNOWN STEP\t2027-01-01T12:06:03.1387247Z ^[[36;1mgit commit -qm \"story: $(cat .last-story 2>/dev/null || echo failed run)\"^[[0m\nmake\tUNKNOWN STEP\t2027-01-01T12:06:03.1387937Z ^[[36;1m# several runs can finish together: retry, and on a clash keep this run's records (never fails the run)^[[0m"
     }
    ],
    "actions": []
