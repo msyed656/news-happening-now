@@ -22,6 +22,7 @@ function claude(prompt) {
 globalThis.fetch = async (u, o) => {
   const r = await real(u, o); const url = String(u?.url || u);
   if (r.ok || !url.includes('generativelanguage.googleapis.com') || !url.includes(`/${FREE}:`)) return r;
+  if (String(o?.body || '').includes('"inline_data"')) return r; // pictures: the helpers below only read text (picture-check.mjs has its own list)
   const why = await r.clone().text(); if (!(r.status === 402 || (r.status === 429 && /per ?day/i.test(why)))) return r;
   const b = JSON.parse(o.body); const wantsJson = b.generationConfig?.responseMimeType === 'application/json';
   const prompt = b.contents.flatMap((c) => c.parts.map((p) => p.text || '')).join('\n');

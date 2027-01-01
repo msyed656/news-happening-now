@@ -68,7 +68,7 @@ const Motif: React.FC<{ th: Theme; t: number; W: number; H: number; pal: Pal }> 
   return (<svg width={W} height={H} style={{ position: 'absolute', inset: 0, opacity: 0.35 }}>{Array.from({ length: 14 }, (_, i) => { const x = ((i * 157) % W); const y = (H - ((t * (18 + (i % 4) * 9) + i * 211) % (H + 80))); return <circle key={i} cx={x} cy={y} r={8 + (i % 3) * 7} fill={i % 2 ? pal.acc : pal.fg} opacity={0.35} />; })}</svg>);
 };
 
-const Photo: React.FC<{ file: string; th: Theme; t: number; t0: number; box: [number, number, number, number]; cutout?: boolean; pal: Pal }> = ({ file, th, t, t0, box, cutout, pal }) => {
+const Photo: React.FC<{ file: string; th: Theme; t: number; t0: number; box: [number, number, number, number]; cutout?: boolean; whole?: boolean; pal: Pal }> = ({ file, th, t, t0, box, cutout, whole, pal }) => {
   const { fps } = useVideoConfig(); const [x, y, w, h] = box; const p = outExpo(clamp((t - t0) / 0.6)); const push = 1.06 + (t - t0) * 0.012;
   const tilt = cutout ? -2.5 + Math.sin(t * 0.7) * 0.6 : 0;
   return (
@@ -76,6 +76,8 @@ const Photo: React.FC<{ file: string; th: Theme; t: number; t0: number; box: [nu
       {/\.mp4$/.test(file)
         // real footage (operator 11 Dec): licensed clip, muted, starts when the scene's picture comes in
         ? <Sequence from={Math.max(0, Math.round(t0 * fps))} layout="none"><OffthreadVideo src={staticFile(file)} muted style={{ width: '100%', height: '100%', objectFit: 'cover', filter: th.photo.replace(/brightness\([^)]*\)/, 'brightness(0.85)'), transform: `scale(${1.02 + (t - t0) * 0.004})` }} /></Sequence>
+        // whole: a tall picture of a person in a wide frame is shown complete over a blurred copy, never cut at the mouth
+        : whole ? <><Img src={staticFile(file)} style={{ position: 'absolute', width: '100%', height: '100%', objectFit: 'cover', filter: `${th.photo} blur(24px)`, transform: 'scale(1.2)' }} /><Img src={staticFile(file)} style={{ position: 'absolute', width: '100%', height: '100%', objectFit: 'contain', filter: th.photo }} /></>
         : <Img src={staticFile(file)} style={{ width: '100%', height: '100%', objectFit: 'cover', objectPosition: '50% 22%', filter: th.photo, transform: `scale(${push})` }} />}
       {cutout && <div style={{ position: 'absolute', top: -20, left: w / 2 - 80, width: 160, height: 48, background: `${pal.acc}cc`, transform: 'rotate(-4deg)' }} />}
     </div>
@@ -100,11 +102,14 @@ const big = (th: Theme, P: boolean, n: number) => (th.display === 'Anton' ? n * 
 const Headline: React.FC<SP> = ({ sc, t, th, pal, W, H, P }) => {
   const v = sc.vis; const lines: string[] = String(v.big || '').split('|');
   const photoBox: [number, number, number, number] = P ? [70, 820, W - 140, 520] : [W * 0.52, 150, W * 0.42, H * 0.6];
-  const fs = big(th, P, lines.some((l) => l.length > 11) ? 112 : 150);
+  const bare = !v.photo; // no picture: the words take the whole screen
+  const long = Math.max(...lines.map((l) => l.length)); const word = Math.max(...lines.flatMap((l) => l.split(/\s+/)).map((w) => w.length), 1);
+  const fs0 = big(th, P, long > 11 ? 112 : 150); const em = th.display === 'Unbounded' ? 0.84 : 0.56; // the longest word always fits on one line
+  const fs = bare ? Math.min(fs0 * (!P ? 1.6 : long > 15 ? 1.1 : 1.3), (W - 140) / (word * em)) : fs0;
   return (<>
-    {v.photo && <Photo file={v.photo} th={th} t={t} t0={sc.start + 0.25} box={photoBox} cutout={th.motif === 'dots'} pal={pal} />}
-    {v.kicker && <Slam t={t} t0={sc.start} dir="left" style={{ position: 'absolute', left: 70, top: P ? 200 : 120 }}><div style={{ fontFamily: th.mono, fontWeight: 700, fontSize: 34, letterSpacing: 3, color: pal.bg, background: pal.acc, padding: '8px 18px' }}>{v.kicker.toUpperCase()}</div></Slam>}
-    <div style={{ position: 'absolute', left: 70, top: P ? 290 : 220, width: P ? W - 140 : W * 0.46 }}>
+    {v.photo && <Photo file={v.photo} th={th} t={t} t0={sc.start + 0.25} whole={v.whole} box={photoBox} cutout={th.motif === 'dots'} pal={pal} />}
+    {v.kicker && <Slam t={t} t0={sc.start} dir="left" style={{ position: 'absolute', left: 70, top: bare ? (P ? 380 : 150) : P ? 200 : 120 }}><div style={{ fontFamily: th.mono, fontWeight: 700, fontSize: 34, letterSpacing: 3, color: pal.bg, background: pal.acc, padding: '8px 18px' }}>{v.kicker.toUpperCase()}</div></Slam>}
+    <div style={{ position: 'absolute', left: 70, top: bare ? (P ? 480 : 260) : P ? 290 : 220, width: P || bare ? W - 140 : W * 0.46 }}>
       {lines.map((l, i) => <Slam key={i} t={t} t0={sc.start + 0.05 + i * 0.12} back dist={120} style={{ fontFamily: th.display, fontWeight: th.dw, fontSize: fs, lineHeight: 0.98, color: i === lines.length - 1 && lines.length > 1 ? pal.acc : pal.fg, letterSpacing: th.display === 'Anton' ? 1 : -3 }}>{T(th, l)}</Slam>)}
       {v.sub && <Slam t={t} t0={at(sc, v.subAt, 0.6)} style={{ marginTop: 26, fontFamily: th.body, fontWeight: 800, fontSize: P ? 50 : 42, color: pal.fg, opacity: 0.85 }}>{v.sub}</Slam>}
     </div>
@@ -141,7 +146,8 @@ const MapS: React.FC<SP> = ({ sc, t, th, pal, W, H, P }) => {
 
 const QuoteS: React.FC<SP> = ({ sc, t, th, pal, W: W0, H, P }) => {
   // the speaker's picture beside their words (landscape long-forms)
-  const v = sc.vis; const t0 = at(sc, v.at, 0.2); const side = !!v.photo && !P; const W = side ? W0 * 0.62 : W0;
+  const v = sc.vis; const t0 = Math.min(at(sc, v.at, 0.2), sc.start + 0.9); // the words never wait behind an empty screen
+  const side = !!v.photo && !P; const W = side ? W0 * 0.62 : W0;
   return (<>{side && <Photo file={v.photo} th={th} t={t} t0={sc.start + 0.2} box={[W0 * 0.63, 140, W0 * 0.33, H * 0.66]} pal={pal} cutout={false} />}<div style={{ position: 'absolute', left: 80, top: P ? 300 : 170, width: W - 160 }}>
     <Slam t={t} t0={sc.start} style={{ fontFamily: 'Tinos', fontSize: 260, lineHeight: 0.6, color: pal.acc }}>“</Slam>
     <Slam t={t} t0={t0} back style={{ fontFamily: th.serifQuote ? 'Tinos' : th.display, fontStyle: th.serifQuote ? 'italic' : 'normal', fontWeight: th.serifQuote ? 400 : th.dw, fontSize: big(th, P, String(v.quote).length > 70 ? 64 : 84), lineHeight: 1.12, color: pal.fg }}>{T(th, v.quote)}</Slam>
