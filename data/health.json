@@ -1,29 +1,6 @@
 {
  "checks": [
   {
-   "at": "2026-12-26T20:20:38.750Z",
-   "ok": false,
-   "problems": [
-    {
-     "what": "4-hourly long-form is late",
-     "detail": "last one uploaded 7.5 h ago: https://youtube.com/shorts/NgXqgUmSfuE"
-    },
-    {
-     "what": "Run 51991562844 failed",
-     "detail": "The script did not pass the format gate.",
-     "fix": "retry",
-     "log": "make\tMake the video\t2026-12-26T20:06:25.2367423Z if (!out) throw new Error('script failed the format gate');\nmake\tMake the video\t2026-12-26T20:06:25.2368736Z Error: script failed the format gate\nmake\tMake the video\t2026-12-26T20:06:25.2475935Z ##[error]Process completed with exit code 1."
-    },
-    {
-     "what": "Run 51981883794 failed",
-     "detail": "The script did not pass the format gate.",
-     "fix": "retry",
-     "log": "make\tUNKNOWN STEP\t2026-12-26T18:43:05.8737233Z (node:4118) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.\nmake\tUNKNOWN STEP\t2026-12-26T18:46:13.8316052Z if (!out) throw new Error('script failed the format gate');\nmake\tUNKNOWN STEP\t2026-12-26T18:46:13.8317017Z Error: script failed the format gate\nmake\tUNKNOWN STEP\t2026-12-26T18:46:13.8416913Z ##[error]Process completed with exit code 1.\nmake\tUNKNOWN STEP\t2026-12-26T18:46:14.4922239Z ^[[36;1mgit commit -qm \"story: $(cat .last-story 2>/dev/null || echo failed run)\"^[[0m\nmake\tUNKNOWN STEP\t2026-12-26T18:46:14.4922728Z ^[[36;1m# several runs can finish together: retry, and on a clash keep this run's records (never fails the run)^[[0m"
-    }
-   ],
-   "actions": []
-  },
-  {
    "at": "2026-12-26T20:30:59.980Z",
    "ok": false,
    "problems": [
@@ -9775,7 +9752,13 @@
     }
    ],
    "actions": []
+  },
+  {
+   "at": "2027-01-01T10:50:25.346Z",
+   "ok": true,
+   "problems": [],
+   "actions": []
   }
  ],
- "status": "Hourly Short is late"
+ "status": "healthy"
 }
