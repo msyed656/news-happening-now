@@ -1,0 +1,171 @@
+{
+ "id": "1810-short",
+ "flavor": "news",
+ "format": "short",
+ "style": "journalism",
+ "tone": "tragedy",
+ "comp": "studio",
+ "voice": "ms:en-US-SerenaMultilingualNeural",
+ "date": "Jan 1, 2027",
+ "region": "Kashmir",
+ "title": "Avalanche Buries Village in Kashmir #shorts",
+ "story": "Deep snow hampers rescue efforts at avalanche-hit Kashmir village",
+ "sources": [
+  "The Guardian: https://www.theguardian.com/world/2027/jan/01/rescue-efforts-avalanche-gund-gul-sheikh-kashmir",
+  "Taipei Times: https://www.taipeitimes.com/News/front/archives/2027/01/02/2003870487",
+  "The Express Tribune: https://tribune.com.pk/story/2648450/deep-snow-bad-weather-hamper-rescue-efforts-at-iiojk-avalanche-site",
+  "Yahoo: https://www.yahoo.com/news/world/articles/rescue-search-continues-kashmir-avalanche-121830830.html",
+  "Down To Earth: https://www.downtoearth.org.in/natural-disasters/kashmir-avalanche-leaves-gurez-village-buried-dozens-feared-dead"
+ ],
+ "image_queries": [
+  "Gurez Valley snow",
+  "Kashmir avalanche damage"
+ ],
+ "footage_queries": [
+  "Kashmir snowstorm",
+  "Gurez Valley mountains",
+  "Indian Air Force helicopter",
+  "snow rescue operation",
+  "Kashmir mountains winter",
+  "Gurez valley winter",
+  "snow covered village",
+  "Kashmir disaster",
+  "helicopter rescue snow",
+  "Himalayas snow"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "At least 65 people have been killed by the avalanche that buried Gund Gul Sheikh village, in the Gurez valley in the Himalayas.",
+   "src": "The Guardian",
+   "vis": {
+    "type": "headline",
+    "kicker": "AVALANCHE TRAGEDY",
+    "big": "65 Killed In|Remote Village",
+    "sub": "The Guardian reports disaster in Kashmir",
+    "subAt": "Guardian",
+    "photo": "img-0.jpg",
+    "see": "Gurez Valley",
+    "credit": "File photo: Abhirup Paul, CC BY-SA 4.0"
+   },
+   "say": "At least 65 people have been killed by the avalanche that buried Gund Gul Sheikh village, in the Goor-ez valley in the Himalayas."
+  },
+  {
+   "id": "01-number",
+   "text": "Teams of rescuers had to cross areas of snow 4 metres (14ft) deep, slowing access to remote locations.",
+   "src": "The Guardian",
+   "vis": {
+    "type": "number",
+    "title": "Snow Depth",
+    "items": [
+     {
+      "value": "4",
+      "label": "metres of snow",
+      "at": "metres"
+     }
+    ],
+    "bg": "clip-0.mp4",
+    "credit": "FILE FOOTAGE: Rajani Gairshail, 2026, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "02-photo",
+   "text": "The Indian Air Force evacuated 81 people by helicopter from Gurez.",
+   "src": "The Guardian",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-0.mp4",
+    "see": "Indian Air Force helicopter",
+    "caption": "Evacuations by helicopter",
+    "at": "evacuated",
+    "credit": "FILE FOOTAGE: Rajani Gairshail, 2026, CC BY-SA 4.0"
+   },
+   "say": "The Indian Air Force evacuated 81 people by helicopter from Goor-ez."
+  },
+  {
+   "id": "03-number",
+   "text": "Police state that 72 bodies have been recovered while search operations continue.",
+   "src": "Yahoo",
+   "vis": {
+    "type": "number",
+    "title": "Bodies Recovered",
+    "items": [
+     {
+      "value": "72",
+      "label": "bodies found",
+      "at": "72"
+     }
+    ]
+   }
+  },
+  {
+   "text": "According to The Express Tribune, fifteen injured people including a child were airlifted to Srinagar following the disaster.",
+   "src": "The Express Tribune",
+   "vis": {
+    "type": "photo",
+    "photo": "img-2.jpg",
+    "caption": "Injured Airlifted",
+    "see": "Helicopter evacuation",
+    "credit": "File photo: SP5 Robert C. Lafoon, Public domain"
+   },
+   "id": "04-photo",
+   "say": "According to The Express trib-YUNE, fifteen injured people including a child were airlifted to Sree-nuh-gar following the disaster."
+  },
+  {
+   "id": "05-outro",
+   "text": "How can authorities better protect remote mountain villages from extreme avalanches? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How can remote mountain villages be protected?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Abhirup Paul, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:A_river_sight_from_Gurez-Tulail_Valley.jpg",
+   "title": "A river sight from Gurez-Tulail Valley.jpg",
+   "q": "Gurez Valley"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: Adbh266, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Indian_Air_force_Helicopter_Model.jpg",
+   "title": "Indian Air force Helicopter Model.jpg",
+   "q": "Indian Air Force helicopter"
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: SP5 Robert C. Lafoon, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:UH-1D_medevac_helicopter_lands_at_the_93rd_Evacuation_Hospital,_Long_Binh.jpg",
+   "title": "UH-1D medevac helicopter lands at the 93rd Evacuation Hospital, Long Binh.jpg",
+   "q": "Helicopter evacuation"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: Rajani Gairshail, 2026, CC BY-SA 4.0",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Heavy_Snowfall_in_a_Village_in_Bharmour_Region,_Chamba_District,_Himachal_Pradesh.webm",
+   "title": "Heavy Snowfall in a Village in Bharmour Region, Chamba District, Himachal Pradesh.webm",
+   "q": "snow covered village",
+   "seg": 0
+  }
+ ],
+ "ipa": {
+  "Goor-ez": "ɡʊˈɹɛz",
+  "trib-YUNE": "tɹɪˈbjuːn",
+  "Sree-nuh-gar": "ˌsɹiːnəˈɡɑːɹ"
+ },
+ "ms_voice": "en-US-Serena:DragonHDLatestNeural",
+ "ms_fallback": "en-US-SerenaMultilingualNeural",
+ "ms_rate": "+0%",
+ "ms_pitch": "+0Hz",
+ "ms_volume": "+0%",
+ "ms_punch": "soft"
+}
