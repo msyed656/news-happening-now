@@ -1,0 +1,205 @@
+{
+ "id": "1609-short",
+ "flavor": "care",
+ "format": "short",
+ "style": "journalism",
+ "tone": "serious",
+ "comp": "studio",
+ "voice": "ms:en-US-BrianNeural",
+ "date": "Jan 1, 2027",
+ "region": "Altadena",
+ "title": "Storm Demolishes Man's RV In Altadena #shorts",
+ "story": "Southern California storm: Man who lost home in Eaton Fire has RV demolished by tornado in Altadena",
+ "sources": [
+  "France 24: https://www.france24.com/en/powerful-storm-batters-california",
+  "WSVN 7News: https://wsvn.com/news/us-world/southern-california-storms-destruction/",
+  "ABC7 KABC: https://abc7.com/live-updates/atmospheric-river-bring-days-rain-southern-california-new-years-week/20202083/entry/20215557/",
+  "BBC: https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
+  "CNN: https://www.cnn.com/weather/live-news/california-storms-rain-snow-el-nino"
+ ],
+ "image_queries": [
+  "Altadena California",
+  "Eaton Fire damage"
+ ],
+ "footage_queries": [
+  "Altadena storm",
+  "California flooding",
+  "National Weather Service radar",
+  "Los Angeles rain",
+  "severe weather storm",
+  "California storm damage",
+  "Altadena neighborhood",
+  "emergency services California",
+  "weather radar map",
+  "storm clouds California"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "A winter storm sent a tornado crashing into Altadena, destroying an RV belonging to a man who already lost his home in the Eaton Fire.",
+   "src": "WSVN 7News, ABC7 KABC",
+   "vis": {
+    "type": "headline",
+    "kicker": "TORNADO STRIKES",
+    "big": "RV Demolished | By Tornado",
+    "sub": "Altadena resident hit twice",
+    "subAt": "Altadena",
+    "photo": "img-0.jpg",
+    "see": "Altadena California",
+    "credit": "File photo: Person-with-No Name, CC BY 2.0"
+   }
+  },
+  {
+   "id": "01-number",
+   "text": "The National Weather Service confirmed the tornado struck Thursday shortly after noon with winds of at least 75 mph.",
+   "src": "BBC, CNN",
+   "vis": {
+    "type": "number",
+    "title": "Tornado Winds",
+    "items": [
+     {
+      "value": "75",
+      "label": "mph winds",
+      "at": "75"
+     }
+    ],
+    "bg": "clip-0.mp4",
+    "credit": "FILE FOOTAGE: U.S. Army Corps of Engineers, Los Angeles District, 2025, Public domain (US government, DVIDS)"
+   }
+  },
+  {
+   "id": "02-photo",
+   "text": "The EF0 tornado swept up Neil Smith's RV and carried it nearly 100 feet.",
+   "src": "WSVN 7News, ABC7 KABC",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-0.mp4",
+    "caption": "RV carried 100 feet",
+    "subAt": "feet",
+    "see": "Altadena California",
+    "credit": "FILE FOOTAGE: U.S. Army Corps of Engineers, Los Angeles District, 2025, Public domain (US government, DVIDS)"
+   }
+  },
+  {
+   "id": "03-headline",
+   "text": "Neil Smith was inside the vehicle when it was destroyed, but reports say he was uninjured.",
+   "src": "WSVN 7News",
+   "vis": {
+    "type": "headline",
+    "kicker": "NO INJURIES",
+    "big": "Resident Safe | Inside RV",
+    "sub": "Miraculously unhurt",
+    "subAt": "uninjured",
+    "photo": "clip-1.mp4",
+    "see": "Neil Smith Altadena",
+    "credit": "FILE FOOTAGE: U.S. Army Corps of Engineers, Los Angeles District, 2025, Public domain (US government, DVIDS)"
+   }
+  },
+  {
+   "id": "04-photo",
+   "text": "Officials say no other properties or people were impacted by the tornado in that instance.",
+   "src": "WSVN 7News",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-2.mp4",
+    "caption": "No other damage reported",
+    "subAt": "instance",
+    "see": "Altadena neighborhood",
+    "credit": "FILE FOOTAGE: Forest Service, 2025, Public domain (US government, DVIDS)"
+   }
+  },
+  {
+   "id": "05-headline",
+   "text": "Forecasters warn that the worst conditions of the storm will continue through the day with severe flood risks.",
+   "src": "BBC, CNN",
+   "vis": {
+    "type": "headline",
+    "kicker": "STORM WARNING",
+    "big": "Heavy Rain | And Floods Ahead",
+    "sub": "Worst conditions continue",
+    "subAt": "day",
+    "photo": "img-2.jpg",
+    "see": "California storm clouds",
+    "credit": "File photo: Z3lvs, CC0"
+   }
+  },
+  {
+   "id": "06-outro",
+   "text": "How should cities better protect people recovering from disasters? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How should cities protect disaster survivors?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Person-with-No Name, CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Red_vintage_car_in_Altadena,_California.jpg",
+   "title": "Red vintage car in Altadena, California.jpg",
+   "q": "Altadena California"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: RightCowLeftCoast, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Altadena_neighborhood_sign.jpg",
+   "title": "Altadena neighborhood sign.jpg",
+   "q": "Altadena neighborhood"
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: Z3lvs, CC0",
+   "page": "https://commons.wikimedia.org/wiki/File:Meadow,_Valley_and_a_Peak_under_Storm_Clouds_-_North_Murrieta,_California.jpg",
+   "title": "Meadow, Valley and a Peak under Storm Clouds - North Murrieta, California.jpg",
+   "q": "California storm clouds"
+  },
+  {
+   "file": "img-3.jpg",
+   "credit": "File photo: Pierce, C.C. (Charles C.), 1861-1946, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Poppy_field_in_Altadena,_California,_ca.1920_(CHS-1293).jpg",
+   "title": "Poppy field in Altadena, California, ca.1920 (CHS-1293).jpg",
+   "q": "Altadena California"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: U.S. Army Corps of Engineers, Los Angeles District, 2025, Public domain (US government, DVIDS)",
+   "old": true,
+   "rel": true,
+   "page": "https://www.dvidshub.net/video/959902/usace-debris-removal-operations-altadena-california",
+   "title": "USACE debris removal operations in Altadena, California",
+   "q": "Altadena California",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: U.S. Army Corps of Engineers, Los Angeles District, 2025, Public domain (US government, DVIDS)",
+   "old": true,
+   "rel": true,
+   "page": "https://www.dvidshub.net/video/957530/altadena-golf-course-concrete-crushing-b-roll",
+   "title": "Altadena Golf Course Concrete Crushing B-roll",
+   "q": "Altadena California",
+   "seg": 0
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "FILE FOOTAGE: Forest Service, 2025, Public domain (US government, DVIDS)",
+   "old": true,
+   "rel": true,
+   "page": "https://www.dvidshub.net/video/1033518/altadena-after-eaton-fire",
+   "title": "Altadena after the Eaton Fire",
+   "q": "Eaton Fire damage",
+   "seg": 0
+  }
+ ],
+ "ms_voice": "en-US-Brian:DragonHDLatestNeural",
+ "ms_fallback": "en-US-BrianNeural",
+ "ms_rate": "+0%",
+ "ms_pitch": "+0Hz",
+ "ms_volume": "+0%",
+ "ms_punch": "soft"
+}
