@@ -1,0 +1,134 @@
+{
+ "id": "1909-short",
+ "flavor": "care",
+ "format": "short",
+ "style": "journalism",
+ "tone": "tragedy",
+ "comp": "studio",
+ "voice": "ms:en-US-BrianNeural",
+ "date": "Jan 1, 2027",
+ "region": "Idaho",
+ "title": "Bryan Kohberger Sister Learned Of Arrest During FBI Interview #shorts",
+ "story": "Bryan Kohberger’s sister learned of his arrest during FBI interview: Audio",
+ "sources": [
+  "Yahoo: https://www.yahoo.com/news/us/articles/bryan-kohberger-acting-weird-arrest-131951590.html",
+  "Daily Mail: https://www.dailymail.com/crime-desk/article-16404517/bryan-kohberger-sister-amanda-fbi-interview.html"
+ ],
+ "image_queries": [
+  "Bryan Kohberger",
+  "Moscow Idaho police department"
+ ],
+ "footage_queries": [
+  "Latah County Courthouse Idaho",
+  "Moscow Idaho street",
+  "Washington State University Pullman",
+  "Idaho Maximum Security Institution",
+  "Albrightsville Pennsylvania",
+  "white Hyundai Elantra",
+  "FBI badge",
+  "police interview room",
+  "courtroom gavel",
+  "prison bars"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "Reports say Amanda Kohberger learned of her brother Bryan Kohberger's arrest during an FBI interview.",
+   "src": "Daily Mail",
+   "vis": {
+    "type": "headline",
+    "kicker": "FBI INTERVIEW",
+    "big": "Sister Learned Of Arrest | During Questioning",
+    "sub": "Amanda Kohberger interviewed by FBI agents",
+    "subAt": "Kohberger",
+    "photo": "img-0.jpg",
+    "see": "Bryan Kohberger",
+    "credit": "File photo: Robert Ashworth, CC BY 2.0"
+   }
+  },
+  {
+   "id": "01-photo",
+   "text": "Daily Mail reports the interview happened in the early hours of December 30, 2022, at her boyfriend's home.",
+   "src": "Daily Mail",
+   "vis": {
+    "type": "photo",
+    "photo": "img-0.jpg",
+    "caption": "FBI interview audio obtained",
+    "at": "home",
+    "see": "FBI headquarters",
+    "credit": "File photo: Robert Ashworth, CC BY 2.0"
+   }
+  },
+  {
+   "id": "02-headline",
+   "text": "Yahoo notes that family members had grown suspicious of Bryan Kohberger's possible involvement in the murders.",
+   "src": "Yahoo",
+   "vis": {
+    "type": "headline",
+    "kicker": "FAMILY SUSPICIONS",
+    "big": "Relatives Noticed | Possible Involvement",
+    "sub": "Holiday conversations led to suspicion",
+    "subAt": "suspicious",
+    "photo": "img-0.jpg",
+    "see": "Washington State University Pullman",
+    "credit": "File photo: Robert Ashworth, CC BY 2.0"
+   }
+  },
+  {
+   "id": "03-number",
+   "text": "Four University of Idaho students were murdered in a rental home near the Moscow campus on November 13, 2022.",
+   "src": "Yahoo",
+   "vis": {
+    "type": "number",
+    "title": "Students Murdered",
+    "items": [
+     {
+      "value": "4",
+      "label": "students killed",
+      "at": "Four"
+     }
+    ]
+   }
+  },
+  {
+   "id": "04-quote",
+   "text": "Yahoo confirms Bryan Kohberger is serving four consecutive life sentences after pleading guilty to avoid the death penalty.",
+   "src": "Yahoo",
+   "vis": {
+    "type": "quote",
+    "quote": "Received exactly what he asked for: a deal that spared his life.",
+    "who": "The Goncalves family",
+    "at": "serving"
+   }
+  },
+  {
+   "id": "05-outro",
+   "text": "So how do families cope when a relative is accused of such crimes? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How do families cope with unexpected crimes?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Robert Ashworth, CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Student_political_signs_on_the_west_lawn_of_Holland_Library;_Note_Nature_Boy_sculpture;_Washington_State_University;_Pullman,_Washington;_1964_(52548338969).jpg",
+   "title": "Student political signs on the west lawn of Holland Library; Note Nature Boy sculpture; Washington State University; Pullman, Washington; 1964 (52548338969).jpg",
+   "q": "Washington State University Pullman"
+  }
+ ],
+ "clips": [],
+ "ipa": {
+  "Kohberger": "ˈkoʊbɝɡɚ"
+ },
+ "ms_voice": "en-US-Brian:DragonHDLatestNeural",
+ "ms_fallback": "en-US-BrianNeural",
+ "ms_rate": "+0%",
+ "ms_pitch": "+0Hz",
+ "ms_volume": "+0%",
+ "ms_punch": "soft"
+}

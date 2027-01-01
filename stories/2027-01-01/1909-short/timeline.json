@@ -1,0 +1,880 @@
+{
+ "fps": 30,
+ "total": 46.112,
+ "width": 1080,
+ "height": 1920,
+ "style": "journalism",
+ "tone": "tragedy",
+ "backdrop": "img-0.jpg",
+ "scenes": [
+  {
+   "id": "00-headline",
+   "start": 0,
+   "voStart": 0.55,
+   "dur": 6.218,
+   "text": "Reports say Amanda Kohberger learned of her brother Bryan Kohberger's arrest during an FBI interview.",
+   "src": "Daily Mail",
+   "file": "stories/2027-01-01/1909-short/vo/scene-0.wav",
+   "sentences": [
+    {
+     "text": "Reports say Amanda Kohberger learned of her brother Bryan Kohberger's arrest during an FBI interview.",
+     "start": 0.55,
+     "end": 5.998
+    }
+   ],
+   "words": [
+    {
+     "w": "Reports",
+     "k": "reports",
+     "start": 0.55,
+     "end": 0.982
+    },
+    {
+     "w": "say",
+     "k": "say",
+     "start": 0.982,
+     "end": 1.197
+    },
+    {
+     "w": "Amanda",
+     "k": "amanda",
+     "start": 1.197,
+     "end": 1.575
+    },
+    {
+     "w": "Kohberger",
+     "k": "kohberger",
+     "start": 1.575,
+     "end": 2.114
+    },
+    {
+     "w": "learned",
+     "k": "learned",
+     "start": 2.114,
+     "end": 2.546
+    },
+    {
+     "w": "of",
+     "k": "of",
+     "start": 2.546,
+     "end": 2.708
+    },
+    {
+     "w": "her",
+     "k": "her",
+     "start": 2.708,
+     "end": 2.923
+    },
+    {
+     "w": "brother",
+     "k": "brother",
+     "start": 2.923,
+     "end": 3.355
+    },
+    {
+     "w": "Bryan",
+     "k": "bryan",
+     "start": 3.355,
+     "end": 3.679
+    },
+    {
+     "w": "Kohberger's",
+     "k": "kohbergers",
+     "start": 3.679,
+     "end": 4.326
+    },
+    {
+     "w": "arrest",
+     "k": "arrest",
+     "start": 4.326,
+     "end": 4.703
+    },
+    {
+     "w": "during",
+     "k": "during",
+     "start": 4.703,
+     "end": 5.081
+    },
+    {
+     "w": "an",
+     "k": "an",
+     "start": 5.081,
+     "end": 5.243
+    },
+    {
+     "w": "FBI",
+     "k": "fbi",
+     "start": 5.243,
+     "end": 5.459
+    },
+    {
+     "w": "interview.",
+     "k": "interview",
+     "start": 5.459,
+     "end": 5.998
+    }
+   ],
+   "vis": {
+    "type": "headline",
+    "kicker": "FBI INTERVIEW",
+    "big": "Sister Learned Of Arrest | During Questioning",
+    "sub": "Amanda Kohberger interviewed by FBI agents",
+    "subAt": "Kohberger",
+    "photo": "img-0.jpg",
+    "see": "Bryan Kohberger",
+    "credit": "File photo: Robert Ashworth, CC BY 2.0"
+   }
+  },
+  {
+   "id": "01-photo",
+   "start": 6.218,
+   "voStart": 6.318,
+   "dur": 8.109,
+   "text": "Daily Mail reports the interview happened in the early hours of December 30, 2022, at her boyfriend's home.",
+   "src": "Daily Mail",
+   "file": "stories/2027-01-01/1909-short/vo/scene-1.wav",
+   "sentences": [
+    {
+     "text": "Daily Mail reports the interview happened in the early hours of December 30, 2022, at her boyfriend's home.",
+     "start": 6.318,
+     "end": 14.107
+    }
+   ],
+   "words": [
+    {
+     "w": "Daily",
+     "k": "daily",
+     "start": 6.318,
+     "end": 6.755
+    },
+    {
+     "w": "Mail",
+     "k": "mail",
+     "start": 6.755,
+     "end": 7.119
+    },
+    {
+     "w": "reports",
+     "k": "reports",
+     "start": 7.119,
+     "end": 7.701
+    },
+    {
+     "w": "the",
+     "k": "the",
+     "start": 7.701,
+     "end": 7.992
+    },
+    {
+     "w": "interview",
+     "k": "interview",
+     "start": 7.992,
+     "end": 8.72
+    },
+    {
+     "w": "happened",
+     "k": "happened",
+     "start": 8.72,
+     "end": 9.375
+    },
+    {
+     "w": "in",
+     "k": "in",
+     "start": 9.375,
+     "end": 9.594
+    },
+    {
+     "w": "the",
+     "k": "the",
+     "start": 9.594,
+     "end": 9.885
+    },
+    {
+     "w": "early",
+     "k": "early",
+     "start": 9.885,
+     "end": 10.322
+    },
+    {
+     "w": "hours",
+     "k": "hours",
+     "start": 10.322,
+     "end": 10.758
+    },
+    {
+     "w": "of",
+     "k": "of",
+     "start": 10.758,
+     "end": 10.977
+    },
+    {
+     "w": "December",
+     "k": "december",
+     "start": 10.977,
+     "end": 11.632
+    },
+    {
+     "w": "30,",
+     "k": "30",
+     "start": 11.632,
+     "end": 11.923
+    },
+    {
+     "w": "2022,",
+     "k": "2022",
+     "start": 11.923,
+     "end": 12.36
+    },
+    {
+     "w": "at",
+     "k": "at",
+     "start": 12.36,
+     "end": 12.578
+    },
+    {
+     "w": "her",
+     "k": "her",
+     "start": 12.578,
+     "end": 12.869
+    },
+    {
+     "w": "boyfriend's",
+     "k": "boyfriends",
+     "start": 12.869,
+     "end": 13.743
+    },
+    {
+     "w": "home.",
+     "k": "home",
+     "start": 13.743,
+     "end": 14.107
+    }
+   ],
+   "vis": {
+    "type": "photo",
+    "photo": "img-0.jpg",
+    "caption": "FBI interview audio obtained",
+    "at": "home",
+    "see": "FBI headquarters",
+    "credit": "File photo: Robert Ashworth, CC BY 2.0"
+   }
+  },
+  {
+   "id": "02-headline",
+   "start": 14.327,
+   "voStart": 14.427,
+   "dur": 7.431,
+   "text": "Yahoo notes that family members had grown suspicious of Bryan Kohberger's possible involvement in the murders.",
+   "src": "Yahoo",
+   "file": "stories/2027-01-01/1909-short/vo/scene-2.wav",
+   "sentences": [
+    {
+     "text": "Yahoo notes that family members had grown suspicious of Bryan Kohberger's possible involvement in the murders.",
+     "start": 14.427,
+     "end": 21.538
+    }
+   ],
+   "words": [
+    {
+     "w": "Yahoo",
+     "k": "yahoo",
+     "start": 14.427,
+     "end": 14.815
+    },
+    {
+     "w": "notes",
+     "k": "notes",
+     "start": 14.815,
+     "end": 15.203
+    },
+    {
+     "w": "that",
+     "k": "that",
+     "start": 15.203,
+     "end": 15.526
+    },
+    {
+     "w": "family",
+     "k": "family",
+     "start": 15.526,
+     "end": 15.978
+    },
+    {
+     "w": "members",
+     "k": "members",
+     "start": 15.978,
+     "end": 16.496
+    },
+    {
+     "w": "had",
+     "k": "had",
+     "start": 16.496,
+     "end": 16.754
+    },
+    {
+     "w": "grown",
+     "k": "grown",
+     "start": 16.754,
+     "end": 17.142
+    },
+    {
+     "w": "suspicious",
+     "k": "suspicious",
+     "start": 17.142,
+     "end": 17.853
+    },
+    {
+     "w": "of",
+     "k": "of",
+     "start": 17.853,
+     "end": 18.047
+    },
+    {
+     "w": "Bryan",
+     "k": "bryan",
+     "start": 18.047,
+     "end": 18.435
+    },
+    {
+     "w": "Kohberger's",
+     "k": "kohbergers",
+     "start": 18.435,
+     "end": 19.211
+    },
+    {
+     "w": "possible",
+     "k": "possible",
+     "start": 19.211,
+     "end": 19.793
+    },
+    {
+     "w": "involvement",
+     "k": "involvement",
+     "start": 19.793,
+     "end": 20.568
+    },
+    {
+     "w": "in",
+     "k": "in",
+     "start": 20.568,
+     "end": 20.762
+    },
+    {
+     "w": "the",
+     "k": "the",
+     "start": 20.762,
+     "end": 21.021
+    },
+    {
+     "w": "murders.",
+     "k": "murders",
+     "start": 21.021,
+     "end": 21.538
+    }
+   ],
+   "vis": {
+    "type": "headline",
+    "kicker": "FAMILY SUSPICIONS",
+    "big": "Relatives Noticed | Possible Involvement",
+    "sub": "Holiday conversations led to suspicion",
+    "subAt": "suspicious",
+    "photo": "img-0.jpg",
+    "see": "Washington State University Pullman",
+    "credit": "File photo: Robert Ashworth, CC BY 2.0"
+   }
+  },
+  {
+   "id": "03-number",
+   "start": 21.758,
+   "voStart": 21.858,
+   "dur": 8.31,
+   "text": "Four University of Idaho students were murdered in a rental home near the Moscow campus on November 13, 2022.",
+   "src": "Yahoo",
+   "file": "stories/2027-01-01/1909-short/vo/scene-3.wav",
+   "sentences": [
+    {
+     "text": "Four University of Idaho students were murdered in a rental home near the Moscow campus on November 13, 2022.",
+     "start": 21.858,
+     "end": 29.848
+    }
+   ],
+   "words": [
+    {
+     "w": "Four",
+     "k": "four",
+     "start": 21.858,
+     "end": 22.225
+    },
+    {
+     "w": "University",
+     "k": "university",
+     "start": 22.225,
+     "end": 23.031
+    },
+    {
+     "w": "of",
+     "k": "of",
+     "start": 23.031,
+     "end": 23.251
+    },
+    {
+     "w": "Idaho",
+     "k": "idaho",
+     "start": 23.251,
+     "end": 23.691
+    },
+    {
+     "w": "students",
+     "k": "students",
+     "start": 23.691,
+     "end": 24.35
+    },
+    {
+     "w": "were",
+     "k": "were",
+     "start": 24.35,
+     "end": 24.717
+    },
+    {
+     "w": "murdered",
+     "k": "murdered",
+     "start": 24.717,
+     "end": 25.377
+    },
+    {
+     "w": "in",
+     "k": "in",
+     "start": 25.377,
+     "end": 25.596
+    },
+    {
+     "w": "a",
+     "k": "a",
+     "start": 25.596,
+     "end": 25.743
+    },
+    {
+     "w": "rental",
+     "k": "rental",
+     "start": 25.743,
+     "end": 26.256
+    },
+    {
+     "w": "home",
+     "k": "home",
+     "start": 26.256,
+     "end": 26.623
+    },
+    {
+     "w": "near",
+     "k": "near",
+     "start": 26.623,
+     "end": 26.989
+    },
+    {
+     "w": "the",
+     "k": "the",
+     "start": 26.989,
+     "end": 27.282
+    },
+    {
+     "w": "Moscow",
+     "k": "moscow",
+     "start": 27.282,
+     "end": 27.796
+    },
+    {
+     "w": "campus",
+     "k": "campus",
+     "start": 27.796,
+     "end": 28.309
+    },
+    {
+     "w": "on",
+     "k": "on",
+     "start": 28.309,
+     "end": 28.529
+    },
+    {
+     "w": "November",
+     "k": "november",
+     "start": 28.529,
+     "end": 29.188
+    },
+    {
+     "w": "13,",
+     "k": "13",
+     "start": 29.188,
+     "end": 29.481
+    },
+    {
+     "w": "2022.",
+     "k": "2022",
+     "start": 29.481,
+     "end": 29.848
+    }
+   ],
+   "vis": {
+    "type": "number",
+    "title": "Students Murdered",
+    "items": [
+     {
+      "value": "4",
+      "label": "students killed",
+      "at": "Four"
+     }
+    ]
+   }
+  },
+  {
+   "id": "04-quote",
+   "start": 30.068,
+   "voStart": 30.168,
+   "dur": 7.935,
+   "text": "Yahoo confirms Bryan Kohberger is serving four consecutive life sentences after pleading guilty to avoid the death penalty.",
+   "src": "Yahoo",
+   "file": "stories/2027-01-01/1909-short/vo/scene-4.wav",
+   "sentences": [
+    {
+     "text": "Yahoo confirms Bryan Kohberger is serving four consecutive life sentences after pleading guilty to avoid the death penalty.",
+     "start": 30.168,
+     "end": 37.783
+    }
+   ],
+   "words": [
+    {
+     "w": "Yahoo",
+     "k": "yahoo",
+     "start": 30.168,
+     "end": 30.539
+    },
+    {
+     "w": "confirms",
+     "k": "confirms",
+     "start": 30.539,
+     "end": 31.097
+    },
+    {
+     "w": "Bryan",
+     "k": "bryan",
+     "start": 31.097,
+     "end": 31.468
+    },
+    {
+     "w": "Kohberger",
+     "k": "kohberger",
+     "start": 31.468,
+     "end": 32.087
+    },
+    {
+     "w": "is",
+     "k": "is",
+     "start": 32.087,
+     "end": 32.273
+    },
+    {
+     "w": "serving",
+     "k": "serving",
+     "start": 32.273,
+     "end": 32.768
+    },
+    {
+     "w": "four",
+     "k": "four",
+     "start": 32.768,
+     "end": 33.078
+    },
+    {
+     "w": "consecutive",
+     "k": "consecutive",
+     "start": 33.078,
+     "end": 33.821
+    },
+    {
+     "w": "life",
+     "k": "life",
+     "start": 33.821,
+     "end": 34.13
+    },
+    {
+     "w": "sentences",
+     "k": "sentences",
+     "start": 34.13,
+     "end": 34.749
+    },
+    {
+     "w": "after",
+     "k": "after",
+     "start": 34.749,
+     "end": 35.121
+    },
+    {
+     "w": "pleading",
+     "k": "pleading",
+     "start": 35.121,
+     "end": 35.678
+    },
+    {
+     "w": "guilty",
+     "k": "guilty",
+     "start": 35.678,
+     "end": 36.111
+    },
+    {
+     "w": "to",
+     "k": "to",
+     "start": 36.111,
+     "end": 36.297
+    },
+    {
+     "w": "avoid",
+     "k": "avoid",
+     "start": 36.297,
+     "end": 36.669
+    },
+    {
+     "w": "the",
+     "k": "the",
+     "start": 36.669,
+     "end": 36.916
+    },
+    {
+     "w": "death",
+     "k": "death",
+     "start": 36.916,
+     "end": 37.288
+    },
+    {
+     "w": "penalty.",
+     "k": "penalty",
+     "start": 37.288,
+     "end": 37.783
+    }
+   ],
+   "vis": {
+    "type": "quote",
+    "quote": "Received exactly what he asked for: a deal that spared his life.",
+    "who": "The Goncalves family",
+    "at": "serving"
+   }
+  },
+  {
+   "id": "05-outro",
+   "start": 38.003,
+   "voStart": 38.103,
+   "dur": 8.109,
+   "text": "So how do families cope when a relative is accused of such crimes? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "file": "stories/2027-01-01/1909-short/vo/scene-5.wav",
+   "sentences": [
+    {
+     "text": "So how do families cope when a relative is accused of such crimes? Tell us in the comments. Follow for news every hour.",
+     "start": 38.103,
+     "end": 45.012
+    }
+   ],
+   "words": [
+    {
+     "w": "So",
+     "k": "so",
+     "start": 38.103,
+     "end": 38.277
+    },
+    {
+     "w": "how",
+     "k": "how",
+     "start": 38.277,
+     "end": 38.509
+    },
+    {
+     "w": "do",
+     "k": "do",
+     "start": 38.509,
+     "end": 38.684
+    },
+    {
+     "w": "families",
+     "k": "families",
+     "start": 38.684,
+     "end": 39.206
+    },
+    {
+     "w": "cope",
+     "k": "cope",
+     "start": 39.206,
+     "end": 39.496
+    },
+    {
+     "w": "when",
+     "k": "when",
+     "start": 39.496,
+     "end": 39.787
+    },
+    {
+     "w": "a",
+     "k": "a",
+     "start": 39.787,
+     "end": 39.903
+    },
+    {
+     "w": "relative",
+     "k": "relative",
+     "start": 39.903,
+     "end": 40.425
+    },
+    {
+     "w": "is",
+     "k": "is",
+     "start": 40.425,
+     "end": 40.6
+    },
+    {
+     "w": "accused",
+     "k": "accused",
+     "start": 40.6,
+     "end": 41.064
+    },
+    {
+     "w": "of",
+     "k": "of",
+     "start": 41.064,
+     "end": 41.238
+    },
+    {
+     "w": "such",
+     "k": "such",
+     "start": 41.238,
+     "end": 41.528
+    },
+    {
+     "w": "crimes?",
+     "k": "crimes",
+     "start": 41.528,
+     "end": 41.993
+    },
+    {
+     "w": "Tell",
+     "k": "tell",
+     "start": 41.993,
+     "end": 42.283
+    },
+    {
+     "w": "us",
+     "k": "us",
+     "start": 42.283,
+     "end": 42.457
+    },
+    {
+     "w": "in",
+     "k": "in",
+     "start": 42.457,
+     "end": 42.632
+    },
+    {
+     "w": "the",
+     "k": "the",
+     "start": 42.632,
+     "end": 42.864
+    },
+    {
+     "w": "comments.",
+     "k": "comments",
+     "start": 42.864,
+     "end": 43.444
+    },
+    {
+     "w": "Follow",
+     "k": "follow",
+     "start": 43.444,
+     "end": 43.851
+    },
+    {
+     "w": "for",
+     "k": "for",
+     "start": 43.851,
+     "end": 44.083
+    },
+    {
+     "w": "news",
+     "k": "news",
+     "start": 44.083,
+     "end": 44.373
+    },
+    {
+     "w": "every",
+     "k": "every",
+     "start": 44.373,
+     "end": 44.722
+    },
+    {
+     "w": "hour.",
+     "k": "hour",
+     "start": 44.722,
+     "end": 45.012
+    }
+   ],
+   "vis": {
+    "type": "outro",
+    "q": "How do families cope with unexpected crimes?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "cues": {
+  "boom": {
+   "t": 0,
+   "sfx": "boom"
+  },
+  "01-photo.in": {
+   "t": 6.218,
+   "sfx": "whoosh"
+  },
+  "02-headline.in": {
+   "t": 14.327,
+   "sfx": "whoosh"
+  },
+  "02-headline.big": {
+   "t": 14.377,
+   "sfx": "thud"
+  },
+  "03-number.in": {
+   "t": 21.758,
+   "sfx": "whoosh"
+  },
+  "03-number.n0": {
+   "t": 21.858,
+   "sfx": "ticks12"
+  },
+  "03-number.n0end": {
+   "t": 22.858,
+   "sfx": "stamp"
+  },
+  "04-quote.in": {
+   "t": 30.068,
+   "sfx": "whoosh"
+  },
+  "04-quote.q": {
+   "t": 32.273,
+   "sfx": "stamp"
+  },
+  "05-outro.in": {
+   "t": 38.003,
+   "sfx": "whoosh"
+  },
+  "05-outro.q": {
+   "t": 38.103,
+   "sfx": "stamp"
+  },
+  "05-outro.cta": {
+   "t": 38.103,
+   "sfx": "pop"
+  }
+ },
+ "sources": [
+  "Yahoo: https://www.yahoo.com/news/us/articles/bryan-kohberger-acting-weird-arrest-131951590.html",
+  "Daily Mail: https://www.dailymail.com/crime-desk/article-16404517/bryan-kohberger-sister-amanda-fbi-interview.html"
+ ],
+ "date": "Jan 1, 2027",
+ "region": "Idaho",
+ "tension": "03-number"
+}
