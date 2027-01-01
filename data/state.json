@@ -1,13 +1,6 @@
 {
  "covered": [
   {
-   "title": "Israeli attacks on Gaza kill at least 11 Palestinians, including child",
-   "topic": "",
-   "kind": "short",
-   "flavor": "mystery",
-   "at": "2026-12-26T20:19:36.814Z"
-  },
-  {
    "title": "US lawmakers increasingly warn Trump against taking military action in Cuba",
    "topic": "",
    "kind": "short",
@@ -1399,22 +1392,19 @@
    "kind": "short",
    "flavor": "care",
    "at": "2027-01-01T01:20:58.663Z"
+  },
+  {
+   "title": "Federal planning panel approves Trump's D.C. golf course plans, but legal hurdles remain",
+   "topic": "trump dc golf course",
+   "kind": "short",
+   "flavor": "news",
+   "at": "2027-01-01T01:53:55.012Z"
   }
  ],
- "styleIdx": 2,
- "lastStyle": "editorial",
- "voice": "brian",
+ "styleIdx": 0,
+ "lastStyle": "journalism",
+ "voice": "serena",
  "log": [
-  {
-   "at": "2026-12-24T08:02:09.776Z",
-   "kind": "short",
-   "flavor": "mystery",
-   "dir": "stories/2026-12-24/0752-short",
-   "style": "journalism",
-   "voice": "serena",
-   "youtube": null,
-   "upload_error": "' + (tok.error || 'no token'));\n                             ^\n\nError: YouTube auth failed: invalid_grant\n    at file:///home/runner/work/news-happening-now/news-happening-now/tools/upload.mjs:14:30\n    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)\n\nNode.js v24.24.0\n"
-  },
   {
    "at": "2026-12-24T09:37:36.841Z",
    "kind": "long",
@@ -4704,6 +4694,17 @@
    "comp": "studio",
    "voice": "brian",
    "youtube": "https://youtube.com/shorts/707LGTuiorE",
+   "upload_error": null
+  },
+  {
+   "at": "2027-01-01T01:53:55.012Z",
+   "kind": "short",
+   "flavor": "news",
+   "dir": "stories/2027-01-01/0139-short",
+   "style": "journalism",
+   "comp": "studio",
+   "voice": "serena",
+   "youtube": "https://youtube.com/shorts/sbZXRRWbWWI",
    "upload_error": null
   }
  ]
