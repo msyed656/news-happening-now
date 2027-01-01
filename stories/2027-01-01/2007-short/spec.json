@@ -1,0 +1,166 @@
+{
+ "id": "2007-short",
+ "flavor": "mystery",
+ "format": "short",
+ "style": "editorial",
+ "tone": "conflict",
+ "comp": "studio",
+ "voice": "ms:en-US-SerenaMultilingualNeural",
+ "date": "Jan 1, 2027",
+ "region": "Havana, Cuba",
+ "title": "US Intelligence Details Cuba Drone Buildup After Havana Strikes #shorts",
+ "story": "Read what intelligence agencies told Congress about Cuba after U.S. strikes",
+ "sources": [
+  "PBS News: https://www.pbs.org/newshour/politics/read-what-intelligence-agencies-told-congress-about-cuba-after-u-s-strikes",
+  "Fox News: https://www.foxnews.com/world/declassified-intelligence-reveals-cubas-aerial-maritime-drone-buildup-us-strikes",
+  "BBC: https://www.bbc.co.uk/news/articles/c94ggked2rzjo?at_medium=RSS&at_campaign=rss"
+ ],
+ "image_queries": [
+  "Havana Cuba",
+  "US Capitol building"
+ ],
+ "footage_queries": [
+  "Havana coastline",
+  "Havana naval shipyard",
+  "US Capitol",
+  "White House",
+  "military drone",
+  "naval drone",
+  "F-35 jet",
+  "Havana streets",
+  "US Congress",
+  "Cuba military"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "U.S. intelligence agencies say Cuba built up aerial and naval drones since at least 2019.",
+   "src": "Fox News",
+   "vis": {
+    "type": "headline",
+    "kicker": "CUBA DRONES",
+    "big": "U.S. Reveals | Drone Buildup",
+    "sub": "Since at least 2019",
+    "subAt": "2019",
+    "photo": "img-3.jpg",
+    "see": "military drone",
+    "credit": "File photo: Bruno Rijsman, CC BY-SA 2.0"
+   }
+  },
+  {
+   "id": "01-headline",
+   "text": "President Trump announced military strikes against Cuban military targets in Havana on December 28.",
+   "src": "Fox News",
+   "vis": {
+    "type": "headline",
+    "kicker": "MILITARY STRIKES",
+    "big": "U.S. Strikes | Havana Targets",
+    "sub": "Announced December 28",
+    "subAt": "28",
+    "photo": "img-0.jpg",
+    "see": "Havana Cuba",
+    "credit": "File photo: Bruno Rijsman, CC BY-SA 2.0"
+   }
+  },
+  {
+   "id": "02-headline",
+   "text": "Intelligence officials told Congress that Havana improved defenses against potential U.S. action.",
+   "src": "Fox News",
+   "vis": {
+    "type": "headline",
+    "kicker": "INTELLIGENCE REPORT",
+    "big": "Havana Improves | Defenses",
+    "sub": "Reported to Congress",
+    "subAt": "Congress",
+    "photo": "img-1.jpg",
+    "see": "US Capitol building",
+    "credit": "File photo: Antny08, CC0"
+   }
+  },
+  {
+   "id": "03-headline",
+   "text": "Cuban President Miguel Díaz-Canel called the U.S. attack an international crime.",
+   "src": "PBS News",
+   "vis": {
+    "type": "headline",
+    "kicker": "CUBA REACTION",
+    "big": "Díaz-Canel | Calls Attack Crime",
+    "sub": "International crime",
+    "subAt": "crime",
+    "photo": "img-2.jpg",
+    "see": "Miguel Diaz-Canel",
+    "credit": "File photo: El divo de placetas, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "04-quote",
+   "text": "Sen. Mark Warner said the administration failed to establish a credible national security justification for the strikes.",
+   "src": "PBS News",
+   "vis": {
+    "type": "quote",
+    "quote": "failed to establish a credible national security justification for these military strikes",
+    "who": "Sen. Mark Warner",
+    "at": "justification"
+   }
+  },
+  {
+   "id": "05-outro",
+   "text": "What does this intelligence shift mean for U.S. and Cuba relations? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "What does this intelligence shift change?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Bruno Rijsman, CC BY-SA 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Havana_(Cuba,_February_2023)_-_98.jpg",
+   "title": "Havana (Cuba, February 2023) - 98.jpg",
+   "q": "Havana Cuba",
+   "kind": "view"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: Antny08, CC0",
+   "page": "https://commons.wikimedia.org/wiki/File:US_Capitol_Building_Panorama.jpg",
+   "title": "US Capitol Building Panorama.jpg",
+   "q": "US Capitol building",
+   "kind": "view"
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: El divo de placetas, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Miguel_Diaz-Canel_on_July_7,_2025_(cropped).jpg",
+   "title": "Miguel Diaz-Canel on July 7, 2025 (cropped).jpg",
+   "q": "Miguel Diaz-Canel",
+   "kind": "portrait"
+  },
+  {
+   "file": "img-3.jpg",
+   "credit": "File photo: Bruno Rijsman, CC BY-SA 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Havana_(Cuba,_February_2023)_-_102.jpg",
+   "title": "Havana (Cuba, February 2023) - 102.jpg",
+   "q": "Havana Cuba",
+   "kind": "view"
+  },
+  {
+   "file": "img-4.jpg",
+   "credit": "File photo: Noclip, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Capitol_Building_Full_View.jpg",
+   "title": "Capitol Building Full View.jpg",
+   "q": "US Capitol building",
+   "kind": "view"
+  }
+ ],
+ "clips": [],
+ "ms_voice": "en-US-Serena:DragonHDLatestNeural",
+ "ms_fallback": "en-US-SerenaMultilingualNeural",
+ "ms_rate": "+0%",
+ "ms_pitch": "+0Hz",
+ "ms_volume": "+0%",
+ "ms_punch": "soft"
+}
