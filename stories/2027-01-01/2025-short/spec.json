@@ -1,0 +1,163 @@
+{
+ "id": "2025-short",
+ "flavor": "care",
+ "format": "short",
+ "style": "journalism",
+ "tone": "serious",
+ "comp": "studio",
+ "voice": "ms:en-US-SerenaMultilingualNeural",
+ "date": "Jan 1, 2027",
+ "region": "Pasadena, California",
+ "title": "Rose Bowl Postponed For First Time In History Due To Severe Southern California Flooding #shorts",
+ "story": "Rose Bowl moved to 4 p.m. ET Saturday because of torrential rain in Southern California",
+ "sources": [
+  "Yahoo Sports: https://sports.yahoo.com/college-football/breaking-news/article/rose-bowl-moved-to-4-pm-et-saturday-because-of-torrential-rain-in-southern-california-185254173.html",
+  "Honolulu Star-Advertiser: https://www.staradvertiser.com/2027/01/01/sports/sports-breaking/rose-bowl-postponed-to-saturday-due-to-heavy-rain-flooding/",
+  "Pasadena Now: https://pasadenanow.com/main/rose-bowl-game-postponed-to-saturday-because-of-storm",
+  "PBS News: https://www.pbs.org/newshour/nation/rose-bowl-postponed-until-saturday-due-to-southern-california-storms-and-flooding",
+  "NOLA.com: https://www.nola.com/sports/lsu/football/lsu-liberty-bowl-iowa-state-abc-rose-bowl-texas-wake-forest/article_3e348f7f-6e79-4f50-aa27-b05ec732c48e.html"
+ ],
+ "image_queries": [
+  "Rose Bowl Stadium",
+  "Pasadena California rain"
+ ],
+ "footage_queries": [
+  "Rose Bowl Stadium Pasadena",
+  "Pasadena California flood rain",
+  "Rose Bowl stadium exterior",
+  "Southern California rain storm",
+  "Los Angeles flood streets",
+  "Rose Bowl football field",
+  "Pasadena street flooding",
+  "Rose Bowl Stadium aerial",
+  "California heavy rain",
+  "Rose Bowl stadium sign"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "For the first time in history, the Rose Bowl has been postponed due to torrential rain.",
+   "src": "Yahoo Sports",
+   "vis": {
+    "type": "headline",
+    "kicker": "HISTORIC DELAY",
+    "big": "Rose Bowl | Postponed",
+    "sub": "Historic weather delay in Pasadena",
+    "subAt": "historic",
+    "photo": "img-0.jpg",
+    "see": "Rose Bowl Stadium",
+    "credit": "File photo: Ted Eytan, CC BY-SA 2.0"
+   }
+  },
+  {
+   "id": "01-number",
+   "text": "Southern California got up to eighteen inches of rain in five days, bringing heavy floods.",
+   "src": "Yahoo Sports",
+   "vis": {
+    "type": "number",
+    "title": "Rainfall total",
+    "items": [
+     {
+      "value": "18",
+      "label": "inches of rain",
+      "at": "eighteen"
+     }
+    ],
+    "bg": "clip-0.mp4",
+    "credit": "FILE FOOTAGE: GOES imagery: CSU/CIRA &amp; NOAA, Take, Public domain"
+   }
+  },
+  {
+   "id": "02-quote",
+   "text": "ESPN reporter Katie George said officials warned people to stay off the roads.",
+   "src": "Honolulu Star-Advertiser",
+   "vis": {
+    "type": "quote",
+    "quote": "L.A. County Sheriff's Office is saying to stay off the roads",
+    "who": "Katie George, ESPN reporter",
+    "at": "said",
+    "bg": "clip-1.mp4",
+    "credit": "FILE FOOTAGE: GOES imagery: CSU/CIRA &amp; NOAA, Take, Public domain"
+   }
+  },
+  {
+   "id": "03-headline",
+   "text": "The Rose Bowl stated in a statement, \"The safety of everyone involved is paramount.\"",
+   "src": "Yahoo Sports",
+   "vis": {
+    "type": "headline",
+    "kicker": "SAFETY FIRST",
+    "big": "Officials | Cite Safety",
+    "sub": "New storm band forces delay",
+    "subAt": "safety",
+    "photo": "clip-0.mp4",
+    "see": "Rose Bowl Stadium",
+    "credit": "FILE FOOTAGE: GOES imagery: CSU/CIRA &amp; NOAA, Take, Public domain"
+   }
+  },
+  {
+   "id": "04-photo",
+   "text": "The matchup between Texas and Wake Forest will now kick off Saturday at one local time.",
+   "src": "Pasadena Now",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-1.mp4",
+    "caption": "Texas versus Wake Forest",
+    "at": "Saturday",
+    "see": "Rose Bowl Stadium",
+    "credit": "FILE FOOTAGE: GOES imagery: CSU/CIRA &amp; NOAA, Take, Public domain"
+   }
+  },
+  {
+   "id": "05-outro",
+   "text": "How will this historic schedule change impact travel plans for fans? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How will this schedule change impact travel?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Ted Eytan, CC BY-SA 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:2018.06.17_Over_the_Rose_Bowl,_Pasadena,_CA_USA_0046_(42855686701).jpg",
+   "title": "2018.06.17 Over the Rose Bowl, Pasadena, CA USA 0046 (42855686701).jpg",
+   "q": "Rose Bowl Stadium Pasadena",
+   "kind": "view",
+   "whole": false
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: GOES imagery: CSU/CIRA &amp; NOAA, Take, Public domain",
+   "old": true,
+   "rel": true,
+   "kind": "view",
+   "page": "https://commons.wikimedia.org/wiki/File:Mid-Latitude_Cyclone_Pummels_Southern_California_with_Heavy_Rain_and_Snow_(CIRA_2023-02-26_-_nolabels).webm",
+   "title": "Mid-Latitude Cyclone Pummels Southern California with Heavy Rain and Snow (CIRA 2023-02-26 - nolabels).webm",
+   "q": "Southern California rain storm",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: GOES imagery: CSU/CIRA &amp; NOAA, Take, Public domain",
+   "old": true,
+   "rel": true,
+   "kind": "view",
+   "page": "https://commons.wikimedia.org/wiki/File:GOES-17_(now_operational_as_GOES-West)_monitors_an_atmospheric_river_bringing_heavy_rain_and_snow_to_California_(CIRA_2019-02-13).webm",
+   "title": "GOES-17 (now operational as GOES-West) monitors an atmospheric river bringing heavy rain and snow to California (CIRA 2019-02-13).webm",
+   "q": "California heavy rain",
+   "seg": 0
+  }
+ ],
+ "ms_voice": "en-US-Serena:DragonHDLatestNeural",
+ "ms_fallback": "en-US-SerenaMultilingualNeural",
+ "ms_rate": "+0%",
+ "ms_pitch": "+0Hz",
+ "ms_volume": "+0%",
+ "ms_punch": "soft"
+}
