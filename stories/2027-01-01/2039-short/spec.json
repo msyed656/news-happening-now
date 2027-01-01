@@ -1,0 +1,207 @@
+{
+ "id": "2039-short",
+ "flavor": "care",
+ "format": "short",
+ "style": "journalism",
+ "tone": "conflict",
+ "comp": "studio",
+ "voice": "ms:en-US-SerenaMultilingualNeural",
+ "date": "Jan 1, 2027",
+ "region": "Havana, Cuba",
+ "title": "U.S. Intelligence Releases Letter to Congress on Cuba Drone Buildup #shorts",
+ "story": "Read what intelligence agencies told Congress about Cuba after U.S. strikes",
+ "sources": [
+  "PBS News: https://www.pbs.org/newshour/politics/read-what-intelligence-agencies-told-congress-about-cuba-after-u-s-strikes",
+  "Fox News: https://www.foxnews.com/world/declassified-intelligence-reveals-cubas-aerial-maritime-drone-buildup-us-strikes",
+  "BBC: https://www.bbc.co.uk/news/articles/c94ggked2rzjo?at_medium=RSS&at_campaign=rss"
+ ],
+ "image_queries": [
+  "Havana naval shipyard",
+  "Granma military-industrial complex"
+ ],
+ "footage_queries": [
+  "Havana naval shipyard",
+  "Granma military-industrial complex",
+  "U.S. Capitol Washington DC",
+  "Donald Trump Washington DC",
+  "Havana Cuba aerial",
+  "Cuban military",
+  "US intelligence DNI",
+  "White House Washington DC",
+  "Havana harbor",
+  "US military strikes"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "Fox News reports U.S. intelligence observed naval drones at the Havana naval shipyard in December.",
+   "src": "Fox News",
+   "vis": {
+    "type": "headline",
+    "kicker": "CUBA DRONES",
+    "big": "Naval Drones Spotted | In Havana Shipyard",
+    "sub": "Fox News reports intelligence findings",
+    "subAt": "Fox",
+    "photo": "img-0.jpg",
+    "see": "La Habana naval shipyard",
+    "credit": "File photo: Unknown authorUnknown author, Public domain"
+   }
+  },
+  {
+   "id": "01-number",
+   "text": "PBS News says agencies gave Congress a declassified five-page letter detailing the drone buildup.",
+   "src": "PBS News",
+   "vis": {
+    "type": "number",
+    "title": "Intelligence Letter",
+    "items": [
+     {
+      "value": "5",
+      "label": "pages in letter"
+     }
+    ]
+   }
+  },
+  {
+   "id": "02-number",
+   "text": "BBC reports the Granma military-industrial complex housed 30 aerial drones and 50 naval drones.",
+   "src": "BBC",
+   "vis": {
+    "type": "number",
+    "title": "Housed Drones",
+    "items": [
+     {
+      "value": "30",
+      "label": "aerial drones",
+      "at": "30"
+     },
+     {
+      "value": "50",
+      "label": "naval drones",
+      "at": "50"
+     }
+    ]
+   }
+  },
+  {
+   "id": "03-headline",
+   "text": "Cuban President Miguel Díaz-Canel said the U.S. attack was an international crime.",
+   "src": "PBS News, BBC",
+   "vis": {
+    "type": "headline",
+    "kicker": "CUBA RESPONDS",
+    "big": "Attack Called | International Crime",
+    "sub": "Cuban President Díaz-Canel speaks",
+    "subAt": "President",
+    "photo": "img-1.jpg",
+    "see": "Miguel Díaz-Canel",
+    "credit": "File photo: duma.gov.ru, CC BY 4.0"
+   }
+  },
+  {
+   "id": "04-quote",
+   "text": "Sen. Mark Warner said the administration is attempting to draw a straight line to an imminent threat.",
+   "src": "PBS News",
+   "vis": {
+    "type": "quote",
+    "quote": "draw a straight line from those well-established facts to the conclusion that Cuba posed an imminent threat",
+    "who": "Sen. Mark Warner",
+    "at": "straight"
+   }
+  },
+  {
+   "text": "Fox News reports that in December 2024 Cuba established a drone pilot training program.",
+   "src": "Fox News",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-0.mp4",
+    "caption": "Drone Training Program",
+    "see": "drone training program",
+    "credit": "FILE FOOTAGE: Fort McCoy Multimedia Visual Information Branch, 2026, Public domain (US government, DVIDS)"
+   },
+   "id": "05-photo"
+  },
+  {
+   "id": "06-outro",
+   "text": "What changes after these strikes? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "What changes after these strikes?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Unknown authorUnknown author, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Photograph_of_the_La_Habana_Naval_Shipyard_2.jpg",
+   "title": "Photograph of the La Habana Naval Shipyard 2.jpg",
+   "q": "La Habana naval shipyard",
+   "kind": "view",
+   "whole": false
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: duma.gov.ru, CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Miguel_D%C3%ADaz-Canel_and_Vyacheslav_Volodin_(2022-11-22)_03.jpg",
+   "title": "Miguel Díaz-Canel and Vyacheslav Volodin (2022-11-22) 03.jpg",
+   "q": "Miguel Díaz-Canel",
+   "kind": "portrait",
+   "whole": false
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: Fort McCoy Multimedia Visual Information Branch, 2026, Public domain (US government, DVIDS)",
+   "old": true,
+   "rel": true,
+   "kind": "portrait",
+   "page": "https://www.dvidshub.net/video/1024742/426th-rti-uas-training-fort-mccoy-wi",
+   "title": "426th RTI UAS Training at Fort McCoy WI.",
+   "q": "drone training program",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: The White House, 2025, Public domain",
+   "old": true,
+   "rel": true,
+   "kind": "portrait",
+   "page": "https://commons.wikimedia.org/wiki/File:Donald_Trump_signs_executive_orders_on_January_30,_2025.webm",
+   "title": "Donald Trump signs executive orders on January 30, 2025.webm",
+   "q": "Donald Trump Washington DC",
+   "seg": 0
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "FILE FOOTAGE: The White House, 2025, Public domain",
+   "old": true,
+   "rel": true,
+   "kind": "portrait",
+   "page": "https://commons.wikimedia.org/wiki/File:Donald_Trump_signs_executive_orders_on_January_30,_2025.webm",
+   "title": "Donald Trump signs executive orders on January 30, 2025.webm",
+   "q": "Donald Trump Washington DC",
+   "seg": 1
+  },
+  {
+   "file": "clip-3.mp4",
+   "credit": "FILE FOOTAGE: The White House, 2025, Public domain",
+   "old": true,
+   "rel": true,
+   "kind": "portrait",
+   "page": "https://commons.wikimedia.org/wiki/File:Donald_Trump_signs_executive_orders_on_January_30,_2025.webm",
+   "title": "Donald Trump signs executive orders on January 30, 2025.webm",
+   "q": "Donald Trump Washington DC",
+   "seg": 2
+  }
+ ],
+ "ms_voice": "en-US-Serena:DragonHDLatestNeural",
+ "ms_fallback": "en-US-SerenaMultilingualNeural",
+ "ms_rate": "+0%",
+ "ms_pitch": "+0Hz",
+ "ms_volume": "+0%",
+ "ms_punch": "soft"
+}
