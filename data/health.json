@@ -1,23 +1,6 @@
 {
  "checks": [
   {
-   "at": "2026-12-27T10:25:13.103Z",
-   "ok": false,
-   "problems": [
-    {
-     "what": "4-hourly long-form is late",
-     "detail": "last one uploaded 10.5 h ago: https://youtube.com/shorts/g64-UtsWJeE"
-    },
-    {
-     "what": "Run 52085725010 failed",
-     "detail": "The script did not pass the format gate.",
-     "fix": "retry",
-     "log": "make\tMake the video\t2026-12-27T09:39:12.6161853Z if (!out) throw new Error('script failed the format gate');\nmake\tMake the video\t2026-12-27T09:39:12.6163284Z Error: script failed the format gate\nmake\tMake the video\t2026-12-27T09:39:12.6270552Z ##[error]Process completed with exit code 1."
-    }
-   ],
-   "actions": []
-  },
-  {
    "at": "2026-12-27T10:31:11.942Z",
    "ok": false,
    "problems": [
@@ -9655,7 +9638,24 @@
     }
    ],
    "actions": []
+  },
+  {
+   "at": "2027-01-01T23:51:20.935Z",
+   "ok": false,
+   "problems": [
+    {
+     "what": "4-hourly long-form is late",
+     "detail": "last one uploaded 5.2 h ago: https://youtube.com/shorts/pAyM1ehzObE"
+    },
+    {
+     "what": "Run 53201583842 failed",
+     "detail": "The script did not pass the format gate.",
+     "fix": "retry",
+     "log": "make\tUNKNOWN STEP\t2027-01-01T22:47:39.3873511Z if (!out) throw new Error('script failed the format gate');\nmake\tUNKNOWN STEP\t2027-01-01T22:47:39.3874434Z Error: script failed the format gate\nmake\tUNKNOWN STEP\t2027-01-01T22:47:39.3988739Z ##[error]Process completed with exit code 1.\nmake\tUNKNOWN STEP\t2027-01-01T22:47:40.2130525Z ^[[36;1mgit commit -qm \"story: $(cat .last-story 2>/dev/null || echo failed run)\"^[[0m\nmake\tUNKNOWN STEP\t2027-01-01T22:47:40.2131051Z ^[[36;1m# several runs can finish together: retry, and on a clash keep this run's records (never fails the run)^[[0m"
+    }
+   ],
+   "actions": []
   }
  ],
- "status": "4-hourly long-form is late; Run 53201583842 failed; Run 53194480579 failed"
+ "status": "4-hourly long-form is late; Run 53201583842 failed"
 }
