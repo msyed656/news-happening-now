@@ -1,29 +1,6 @@
 {
  "checks": [
   {
-   "at": "2026-12-26T18:28:31.695Z",
-   "ok": false,
-   "problems": [
-    {
-     "what": "4-hourly long-form is late",
-     "detail": "last one uploaded 5.6 h ago: https://youtube.com/shorts/NgXqgUmSfuE"
-    },
-    {
-     "what": "Run 51972180328 failed",
-     "detail": "The script did not pass the format gate.",
-     "fix": "retry",
-     "log": "make\tUNKNOWN STEP\t2026-12-26T17:24:57.3560785Z if (!out) throw new Error('script failed the format gate');\nmake\tUNKNOWN STEP\t2026-12-26T17:24:57.3561463Z Error: script failed the format gate\nmake\tUNKNOWN STEP\t2026-12-26T17:24:57.3635435Z ##[error]Process completed with exit code 1.\nmake\tUNKNOWN STEP\t2026-12-26T17:24:57.8790452Z ^[[36;1mgit commit -qm \"story: $(cat .last-story 2>/dev/null || echo failed run)\"^[[0m\nmake\tUNKNOWN STEP\t2026-12-26T17:24:57.8790900Z ^[[36;1m# several runs can finish together: retry, and on a clash keep this run's records (never fails the run)^[[0m"
-    },
-    {
-     "what": "Run 51969244271 failed",
-     "detail": "No story passed the fact check this hour (fewer than 2 independent outlets). Nothing was published, on purpose.",
-     "fix": "retry",
-     "log": "make\tUNKNOWN STEP\t2026-12-26T16:08:06.2135345Z (node:3690) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.\nmake\tUNKNOWN STEP\t2026-12-26T16:09:15.0585328Z if (!cands.length && !process.env.BRIEF) throw new Error('no new trending world story found');\nmake\tUNKNOWN STEP\t2026-12-26T16:09:15.0586301Z Error: no new trending world story found\nmake\tUNKNOWN STEP\t2026-12-26T16:09:15.0629883Z ##[error]Process completed with exit code 1.\nmake\tUNKNOWN STEP\t2026-12-26T16:09:15.5501714Z ^[[36;1mgit commit -qm \"story: $(cat .last-story 2>/dev/null || echo failed run)\"^[[0m\nmake\tUNKNOWN STEP\t2026-12-26T16:09:15.5502168Z ^[[36;1m# several runs can finish together: retry, and on a clash keep this run's records (never fails the run)^[[0m"
-    }
-   ],
-   "actions": []
-  },
-  {
    "at": "2026-12-26T18:47:24.584Z",
    "ok": false,
    "problems": [
@@ -9796,6 +9773,31 @@
   },
   {
    "at": "2027-01-01T08:46:36.167Z",
+   "ok": false,
+   "problems": [
+    {
+     "what": "Run 53107869715 failed",
+     "detail": "No story passed the fact check this hour (fewer than 2 independent outlets). Nothing was published, on purpose.",
+     "fix": "retry",
+     "log": "make\tMake the video\t2027-01-01T08:09:49.1768433Z if (!story) throw new Error('no candidate had 2+ independent sources; nothing made');\nmake\tMake the video\t2027-01-01T08:09:49.1769445Z Error: no candidate had 2+ independent sources; nothing made\nmake\tMake the video\t2027-01-01T08:09:49.1869401Z ##[error]Process completed with exit code 1."
+    },
+    {
+     "what": "Run 53102113944 failed",
+     "detail": "No story passed the fact check this hour (fewer than 2 independent outlets). Nothing was published, on purpose.",
+     "fix": "retry",
+     "log": "make\tMake the video\t2027-01-01T08:05:14.5374447Z if (!story) throw new Error('no candidate had 2+ independent sources; nothing made');\nmake\tMake the video\t2027-01-01T08:05:14.5376012Z Error: no candidate had 2+ independent sources; nothing made\nmake\tMake the video\t2027-01-01T08:05:14.5465558Z ##[error]Process completed with exit code 1."
+    },
+    {
+     "what": "Run 53098439525 failed",
+     "detail": "No story passed the fact check this hour (fewer than 2 independent outlets). Nothing was published, on purpose.",
+     "fix": "retry",
+     "log": ":39:15.9057168Z (node:3593) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.\nmake\tUNKNOWN STEP\t2027-01-01T06:40:18.3773000Z if (!story) throw new Error('no candidate had 2+ independent sources; nothing made');\nmake\tUNKNOWN STEP\t2027-01-01T06:40:18.3774780Z Error: no candidate had 2+ independent sources; nothing made\nmake\tUNKNOWN STEP\t2027-01-01T06:40:18.3863562Z ##[error]Process completed with exit code 1.\nmake\tUNKNOWN STEP\t2027-01-01T06:40:19.1337854Z ^[[36;1mgit commit -qm \"story: $(cat .last-story 2>/dev/null || echo failed run)\"^[[0m\nmake\tUNKNOWN STEP\t2027-01-01T06:40:19.1338696Z ^[[36;1m# several runs can finish together: retry, and on a clash keep this run's records (never fails the run)^[[0m"
+    }
+   ],
+   "actions": []
+  },
+  {
+   "at": "2027-01-01T08:53:03.194Z",
    "ok": false,
    "problems": [
     {
