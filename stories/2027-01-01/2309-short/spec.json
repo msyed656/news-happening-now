@@ -1,0 +1,193 @@
+{
+ "id": "2309-short",
+ "flavor": "mystery",
+ "format": "short",
+ "style": "editorial",
+ "tone": "tragedy",
+ "comp": "studio",
+ "voice": "ms:en-US-SerenaMultilingualNeural",
+ "date": "Jan 1, 2027",
+ "region": "New York City",
+ "title": "NYC Box Truck Explosion Injures 8 in East Village #shorts",
+ "story": "Truck explosion in New York City injures 8; mayor says blast appears accidental",
+ "sources": [
+  "Anadolu Agency: https://www.aa.com.tr/en/americas/8-injured-in-accidental-truck-explosion-in-new-york-city/4178248",
+  "BBC: https://www.bbc.co.uk/news/articles/ck3008qlzrg3o?at_medium=RSS&at_campaign=rss",
+  "One America News Network: https://www.oann.com/newsroom/nypd-box-truck-explosion-in-east-village-injures-8/",
+  "The Guardian: https://www.theguardian.com/us-news/2027/jan/01/new-york-explosion-truck-street"
+ ],
+ "image_queries": [
+  "East Village Manhattan street",
+  "FDNY emergency response"
+ ],
+ "footage_queries": [
+  "New York City street",
+  "East Village Manhattan",
+  "Manhattan street debris",
+  "NYC police tape",
+  "FDNY truck",
+  "New York emergency vehicles",
+  "Manhattan building windows",
+  "East 10th Street NYC",
+  "New York fire department",
+  "NYC box truck"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "A box truck blew apart on a Manhattan street, injuring eight people on Friday.",
+   "src": "Anadolu Agency; BBC; One America News Network; The Guardian",
+   "vis": {
+    "type": "headline",
+    "kicker": "NYC BLAST",
+    "big": "Truck Explodes | 8 Injured",
+    "sub": "East Village",
+    "subAt": "East",
+    "photo": "img-4.jpg",
+    "see": "East Village Manhattan",
+    "credit": "File photo: Kidfly182, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "01-photo",
+   "text": "Reports say a 60-year-old man was living in the truck and cooking in the back.",
+   "src": "Anadolu Agency; One America News Network",
+   "vis": {
+    "type": "photo",
+    "photo": "img-0.jpg",
+    "caption": "Box truck on East 10th Street",
+    "at": "truck",
+    "see": "box truck",
+    "credit": "File photo: Eric Polk, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "02-quote",
+   "text": "FDNY Assistant Chief David Simms says windows were blown out in about five different buildings.",
+   "src": "Anadolu Agency; BBC; One America News Network; The Guardian",
+   "vis": {
+    "type": "quote",
+    "quote": "There are several windows blown out in about five different buildings.",
+    "who": "David Simms, FDNY Assistant Chief",
+    "at": "windows",
+    "see": "David Simms"
+   }
+  },
+  {
+   "id": "03-headline",
+   "text": "Police say the explosion appears accidental with no evidence of nefarious intent.",
+   "src": "Anadolu Agency; BBC; One America News Network; The Guardian",
+   "vis": {
+    "type": "headline",
+    "kicker": "INVESTIGATION",
+    "big": "Blast Appears | Accidental",
+    "sub": "No nefarious intent",
+    "subAt": "Accidental",
+    "photo": "img-1.jpg",
+    "see": "New York Police Department",
+    "credit": "File photo: Don Ramey Logan, CC BY 4.0"
+   }
+  },
+  {
+   "id": "04-photo",
+   "text": "And the individual operating the stove is currently in NYPD custody.",
+   "src": "Anadolu Agency; BBC; One America News Network; The Guardian",
+   "vis": {
+    "type": "photo",
+    "photo": "img-2.jpg",
+    "caption": "NYPD officers on scene",
+    "at": "custody",
+    "see": "New York City Police Department",
+    "credit": "File photo: Elbert Hampton, CC0"
+   }
+  },
+  {
+   "id": "05-headline",
+   "text": "Department of Buildings crews are now canvassing neighboring buildings for structural damage.",
+   "src": "BBC; One America News Network; The Guardian",
+   "vis": {
+    "type": "headline",
+    "kicker": "NEXT STEPS",
+    "big": "Checking For | Structural Damage",
+    "sub": "Buildings canvassed",
+    "subAt": "structural",
+    "photo": "img-3.jpg",
+    "see": "New York City Department of Buildings",
+    "credit": "File photo: 4300streetcar, CC BY 4.0"
+   }
+  },
+  {
+   "id": "06-outro",
+   "text": "How do we prevent makeshift living arrangements from causing urban disasters? Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How do we prevent makeshift living disasters?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Eric Polk, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Belfor_box_truck.jpg",
+   "title": "Belfor box truck.jpg",
+   "q": "box truck",
+   "kind": "view",
+   "whole": false
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: Don Ramey Logan, CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:New_York_City_Police_Department_Mounted_Police_Officers_Time_Square_photo_Don_Ramey_Logan.jpg",
+   "title": "New York City Police Department Mounted Police Officers Time Square photo Don Ramey Logan.jpg",
+   "q": "New York Police Department",
+   "kind": "view",
+   "whole": false
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: Elbert Hampton, CC0",
+   "page": "https://commons.wikimedia.org/wiki/File:Three-wheeled_motor_vehicles_of_the_New_York_City_Police_Department.jpg",
+   "title": "Three-wheeled motor vehicles of the New York City Police Department.jpg",
+   "q": "New York City Police Department",
+   "kind": "view",
+   "whole": false
+  },
+  {
+   "file": "img-3.jpg",
+   "credit": "File photo: 4300streetcar, CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:NYC_Department_of_Buildings_2022-2023_Chevrolet_Bolt_on_Sixth_Avenue_June_2026.jpg",
+   "title": "NYC Department of Buildings 2022-2023 Chevrolet Bolt on Sixth Avenue June 2026.jpg",
+   "q": "New York City Department of Buildings",
+   "kind": "view",
+   "whole": false
+  },
+  {
+   "file": "img-4.jpg",
+   "credit": "File photo: Kidfly182, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:East_Village_Manhattan_October_2022.jpg",
+   "title": "East Village Manhattan October 2022.jpg",
+   "q": "East Village Manhattan street",
+   "kind": "view",
+   "whole": false
+  },
+  {
+   "file": "img-5.jpg",
+   "credit": "File photo: Tony Hisgett from Birmingham, UK, CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:FDNY_HAZMAT_(27819297962).jpg",
+   "title": "FDNY HAZMAT (27819297962).jpg",
+   "q": "FDNY emergency response",
+   "kind": "view",
+   "whole": false
+  }
+ ],
+ "clips": [],
+ "ms_voice": "en-US-Serena:DragonHDLatestNeural",
+ "ms_fallback": "en-US-SerenaMultilingualNeural",
+ "ms_rate": "+0%",
+ "ms_pitch": "+0Hz",
+ "ms_volume": "+0%",
+ "ms_punch": "soft"
+}
