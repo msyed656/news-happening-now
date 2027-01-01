@@ -1,23 +1,6 @@
 {
  "checks": [
   {
-   "at": "2026-12-26T22:51:21.017Z",
-   "ok": false,
-   "problems": [
-    {
-     "what": "4-hourly long-form is late",
-     "detail": "last one uploaded 10.0 h ago: https://youtube.com/shorts/NgXqgUmSfuE"
-    },
-    {
-     "what": "Run 52001077113 failed",
-     "detail": "The script did not pass the format gate.",
-     "fix": "retry",
-     "log": "make\tUNKNOWN STEP\t2026-12-26T21:23:28.2161004Z research \"IDF, Shin Bet destroy Hamas weapon production facilities, kill Oct 7 terrorists in Gaza strikes\": 1 independent articles (france24.com)\nmake\tUNKNOWN STEP\t2026-12-26T21:24:13.7989438Z if (!out) throw new Error('script failed the format gate');\nmake\tUNKNOWN STEP\t2026-12-26T21:24:13.7990081Z Error: script failed the format gate\nmake\tUNKNOWN STEP\t2026-12-26T21:24:13.8076594Z ##[error]Process completed with exit code 1.\nmake\tUNKNOWN STEP\t2026-12-26T21:24:14.2658888Z ^[[36;1mgit commit -qm \"story: $(cat .last-story 2>/dev/null || echo failed run)\"^[[0m\nmake\tUNKNOWN STEP\t2026-12-26T21:24:14.2659238Z ^[[36;1m# several runs can finish together: retry, and on a clash keep this run's records (never fails the run)^[[0m"
-    }
-   ],
-   "actions": []
-  },
-  {
    "at": "2026-12-26T23:09:33.182Z",
    "ok": false,
    "problems": [
@@ -9778,7 +9761,32 @@
     }
    ],
    "actions": []
+  },
+  {
+   "at": "2027-01-01T12:54:08.253Z",
+   "ok": false,
+   "problems": [
+    {
+     "what": "Run 53136131586 failed",
+     "detail": "Azure voice failed: check AZURE_SPEECH_KEY / region, or the free monthly limit.",
+     "fix": "human",
+     "log": "make\tMake the video\t2027-01-01T12:46:00.6857903Z ERROR: [youtube] XRVQMbPGzGI: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies\nmake\tMake the video\t2027-01-01T12:46:01.7423705Z ERROR: [youtube] LhvTsuJEbIA: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies\nmake\tMake the video\t2027-01-01T12:52:10.0093292Z if (spec.pronunciation_hold?.length) throw new Error(`pronunciation still wrong for: ${spec.pronunciation_hold.join(', ')} (add a respelling to kit/qa/news-terms.tsv); not uploaded`);\nmake\tMake the video\t2027-01-01T12:52:10.0095166Z Error: pronunciation still wrong for: Qeshm (add a respelling to kit/qa/news-terms.tsv); not uploaded\nmake\tMake the video\t2027-01-01T12:52:10.0168264Z UPLOAD FAILED: \nmake\tMake the video\t2027-01-01T12:52:10.0612392Z ##[error]Process completed with exit code 1."
+    },
+    {
+     "what": "Run 53132982285 failed",
+     "detail": "The script did not pass the format gate.",
+     "fix": "retry",
+     "log": "make\tMake the video\t2027-01-01T12:09:35.0898371Z if (!out) throw new Error('script failed the format gate');\nmake\tMake the video\t2027-01-01T12:09:35.0902152Z Error: script failed the format gate\nmake\tMake the video\t2027-01-01T12:09:35.0992672Z ##[error]Process completed with exit code 1."
+    },
+    {
+     "what": "Run 53127412100 failed",
+     "detail": "The script did not pass the format gate.",
+     "fix": "retry",
+     "log": "make\tMake the video\t2027-01-01T12:06:02.1721001Z if (!out) throw new Error('script failed the format gate');\nmake\tMake the video\t2027-01-01T12:06:02.1722078Z Error: script failed the format gate\nmake\tMake the video\t2027-01-01T12:06:02.1835446Z ##[error]Process completed with exit code 1."
+    }
+   ],
+   "actions": []
   }
  ],
- "status": "Run 53132982285 failed; Run 53127412100 failed; Run 53126605594 failed"
+ "status": "Run 53136131586 failed; Run 53132982285 failed; Run 53127412100 failed"
 }
