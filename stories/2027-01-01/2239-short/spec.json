@@ -1,0 +1,180 @@
+{
+ "id": "2239-short",
+ "flavor": "news",
+ "format": "short",
+ "style": "journalism",
+ "tone": "conflict",
+ "comp": "studio",
+ "voice": "ms:en-US-BrianNeural",
+ "date": "Jan 1, 2027",
+ "region": "Washington and Beijing",
+ "title": "China Threatens Countermeasures After Trump Signs Car Import Ban #shorts",
+ "story": "China threatens countermeasures after Trump signs car import ban",
+ "sources": [
+  "Yahoo: https://www.yahoo.com/news/politics/articles/china-threatens-countermeasures-trump-signs-200826975.html",
+  "Arise News: https://www.arise.tv/china-threatens-retaliation-after-trump-signs-law-restricting-chinese-cars-in-us/"
+ ],
+ "image_queries": [
+  "Donald Trump",
+  "Chinese Ministry of Commerce"
+ ],
+ "footage_queries": [
+  "White House Washington DC",
+  "US Capitol building",
+  "Beijing cityscape",
+  "Chinese Ministry of Foreign Affairs",
+  "BYD electric vehicle",
+  "General Motors headquarters",
+  "World Trade Organization building",
+  "US Commerce Department",
+  "Washington DC traffic",
+  "Beijing traffic"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "China is threatening countermeasures after President Trump signed a ban on Chinese-linked cars.",
+   "src": "Yahoo",
+   "vis": {
+    "type": "headline",
+    "kicker": "TRADE BAN",
+    "big": "China Threatens | Countermeasures",
+    "sub": "Trump signs car import ban",
+    "subAt": "ban",
+    "photo": "img-0.jpg",
+    "see": "Donald Trump",
+    "credit": "File photo: Shealeah Craighead, Public domain",
+    "whole": true
+   }
+  },
+  {
+   "id": "01-number",
+   "text": "Yahoo and Arise News report the law blocks vehicles and tech linked to China for 15 years.",
+   "src": "Yahoo; Arise News",
+   "vis": {
+    "type": "number",
+    "title": "Import Ban Duration",
+    "items": [
+     {
+      "value": "15",
+      "label": "years ban duration",
+      "at": "15"
+     }
+    ]
+   }
+  },
+  {
+   "id": "02-quote",
+   "text": "Yahoo reports the Chinese Commerce Ministry slammed the measure as unilateralism and protectionism.",
+   "src": "Yahoo",
+   "vis": {
+    "type": "quote",
+    "quote": "an example of unilateralism and protectionism",
+    "who": "Chinese Commerce Ministry spokesperson",
+    "subAt": "unilateralism",
+    "at": "unilateralism"
+   }
+  },
+  {
+   "id": "03-number",
+   "text": "Arise News reports the rules apply to manufacturers with Chinese ownership exceeding 25 percent.",
+   "src": "Arise News",
+   "vis": {
+    "type": "number",
+    "title": "Ownership Threshold",
+    "items": [
+     {
+      "value": "25%",
+      "label": "Chinese ownership limit",
+      "at": "percent"
+     }
+    ]
+   }
+  },
+  {
+   "id": "04-headline",
+   "text": "Arise News reports U.S. officials defended the move on national security and privacy grounds.",
+   "src": "Arise News",
+   "vis": {
+    "type": "headline",
+    "kicker": "SECURITY",
+    "big": "U.S. Defends | Restrictions",
+    "sub": "Citing national security risks",
+    "subAt": "security",
+    "photo": "img-1.jpg",
+    "see": "White House Washington DC",
+    "credit": "File photo: G. Edward Johnson, CC BY 4.0"
+   }
+  },
+  {
+   "id": "05-headline",
+   "text": "And the exact form of China's retaliatory measures is not yet specified.",
+   "src": "Arise News",
+   "vis": {
+    "type": "headline",
+    "kicker": "WHAT NEXT",
+    "big": "Retaliation Plans | Unspecified",
+    "sub": "Response details pending",
+    "subAt": "specified",
+    "photo": "img-2.jpg",
+    "see": "Beijing cityscape",
+    "credit": "File photo: Daniel Case, CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "06-outro",
+   "text": "How will global automakers navigate this new trade barrier? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How will automakers navigate this new trade barrier?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Shealeah Craighead, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Donald_Trump_official_portrait_(cropped_2).jpg",
+   "title": "Donald Trump official portrait (cropped 2).jpg",
+   "q": "Donald Trump",
+   "kind": "portrait",
+   "whole": true
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: G. Edward Johnson, CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:2026-07-10_helipad_construction_White_House_Washington_DC_11-41-39.jpg",
+   "title": "2026-07-10 helipad construction White House Washington DC 11-41-39.jpg",
+   "q": "White House Washington DC",
+   "kind": "view",
+   "whole": false
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: Daniel Case, CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Smoggy_cityscape_in_Beijing%27s_Dongcheng_District.jpg",
+   "title": "Smoggy cityscape in Beijing's Dongcheng District.jpg",
+   "q": "Beijing cityscape",
+   "kind": "view",
+   "whole": false
+  },
+  {
+   "file": "img-3.jpg",
+   "credit": "File photo: Shealeah Craighead, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Donald_Trump_official_portrait.jpg",
+   "title": "Donald Trump official portrait.jpg",
+   "q": "Donald Trump",
+   "kind": "portrait",
+   "whole": true
+  }
+ ],
+ "clips": [],
+ "ms_voice": "en-US-Brian:DragonHDLatestNeural",
+ "ms_fallback": "en-US-BrianNeural",
+ "ms_rate": "+0%",
+ "ms_pitch": "+0Hz",
+ "ms_volume": "+0%",
+ "ms_punch": "soft"
+}
