@@ -1,0 +1,282 @@
+{
+ "id": "1009-short",
+ "flavor": "care",
+ "format": "short",
+ "style": "editorial",
+ "tone": "conflict",
+ "comp": "studio",
+ "voice": "ms:en-US-BrianNeural",
+ "date": "Jan 1, 2027",
+ "region": "United States and Canada",
+ "title": "US Raises Tariffs on Canadian Cars to 35% As Trade War Deepens #shorts",
+ "story": "The U.S. raises tariffs on vehicles and auto parts from Canada to 35%",
+ "sources": [
+  "DW: https://www.dw.com/en/us-raises-tariffs-on-canadian-vehicles-auto-parts/a-80329986?maca=en-rss-en-all-1573-rdf",
+  "BBC: https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+  "The Guardian: https://www.theguardian.com/world/2026/dec/31/trump-raises-tariffs-canadian-cars-auto-parts",
+  "Yahoo Finance: https://finance.yahoo.com/economy/policy/articles/trump-hikes-tariffs-cars-auto-232449837.html",
+  "CNBC: https://www.cnbc.com/2026/12/31/trump-canada-auto-tariffs.html"
+ ],
+ "image_queries": [
+  "Donald Trump",
+  "Mark Carney"
+ ],
+ "footage_queries": [
+  "White House Washington DC",
+  "Canadian Parliament Ottawa",
+  "Detroit auto assembly line",
+  "Stellantis auto plant",
+  "US Canada border bridge",
+  "Cargo trucks border crossing",
+  "Washington DC federal building",
+  "US Commerce Department",
+  "Automotive factory workers",
+  "Car manufacturing plant"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "Trump signed a proclamation raising tariffs on Canadian vehicles and auto parts to 35%.",
+   "src": "DW, BBC, The Guardian, Yahoo Finance, CNBC",
+   "vis": {
+    "type": "headline",
+    "kicker": "TARIFF HIKE",
+    "big": "US raises tariffs | on Canada to 35%",
+    "sub": "Proclamation signed on Thursday",
+    "subAt": "Thursday",
+    "photo": "clip-0.mp4",
+    "see": "Donald Trump",
+    "credit": "Footage: The White House, 2026, Public domain"
+   }
+  },
+  {
+   "id": "01-number",
+   "text": "The previous duty rate of 25% was increased after trade negotiations broke down.",
+   "src": "DW, BBC, Yahoo Finance, CNBC",
+   "vis": {
+    "type": "number",
+    "title": "Tariff Rate Change",
+    "items": [
+     {
+      "value": "25%",
+      "label": "Previous duty rate",
+      "at": "25%"
+     },
+     {
+      "value": "35%",
+      "label": "New tariff rate"
+     }
+    ],
+    "bg": "clip-3.mp4",
+    "credit": "Footage: The White House, 2026, Public domain"
+   }
+  },
+  {
+   "id": "02-quote",
+   "text": "Trump said Canada has been ripping us off for years and charging the United States tariffs at record numbers.",
+   "src": "DW, Yahoo Finance",
+   "vis": {
+    "type": "quote",
+    "quote": "Canada has been ripping us off for years, but we won't allow it to continue",
+    "who": "Donald Trump, U.S. President",
+    "at": "ripping",
+    "bg": "clip-4.mp4",
+    "credit": "Footage: The White House, 2026, Public domain"
+   }
+  },
+  {
+   "id": "03-headline",
+   "text": "Canadian Prime Minister Mark Carney called the new measures entirely unjustified under their trade agreement.",
+   "src": "DW",
+   "vis": {
+    "type": "headline",
+    "kicker": "CANADA REPLIES",
+    "big": "Carney calls move | entirely unjustified",
+    "sub": "Violation of trade obligations",
+    "subAt": "agreement",
+    "photo": "clip-1.mp4",
+    "see": "Mark Carney",
+    "credit": "Footage: The White House, 2026, Public domain"
+   }
+  },
+  {
+   "id": "04-number",
+   "text": "Carney warned the tariffs will harm 125,000 workers in Canada, 800,000 in Mexico, and 1 million in the United States.",
+   "src": "BBC",
+   "vis": {
+    "type": "number",
+    "title": "Affected Auto Workers",
+    "items": [
+     {
+      "value": "125,000",
+      "label": "Workers in Canada",
+      "at": "125,000"
+     },
+     {
+      "value": "800,000",
+      "label": "Workers in Mexico",
+      "at": "800,000"
+     },
+     {
+      "value": "1 million",
+      "label": "Workers in the US",
+      "at": "1"
+     }
+    ],
+    "bg": "clip-5.mp4",
+    "credit": "Footage: The White House, 2026, Public domain"
+   }
+  },
+  {
+   "id": "05-photo",
+   "text": "The Commerce Department will publish the notice in the Federal Register before the duties take effect within a week.",
+   "src": "BBC, The Guardian, Yahoo Finance, CNBC",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-2.mp4",
+    "caption": "Federal Register notice pending",
+    "at": "Register",
+    "see": "US Commerce Department",
+    "credit": "Footage: The White House, 2026, Public domain"
+   }
+  },
+  {
+   "id": "06-outro",
+   "text": "How can North American car manufacturers survive this ongoing trade conflict? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How can automakers survive this trade conflict?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Policy Exchange, CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Mark_Carney.jpg",
+   "title": "Mark Carney.jpg",
+   "q": "Mark Carney"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: G. Edward Johnson, CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Department_of_Commerce_flag_flying_Washington_DC_2025-03-26_12-19-48.jpg",
+   "title": "Department of Commerce flag flying Washington DC 2025-03-26 12-19-48.jpg",
+   "q": "US Commerce Department"
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: The White House, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Donald_Trump_swearing_in_ceremony.jpg",
+   "title": "Donald Trump swearing in ceremony.jpg",
+   "q": "Donald Trump"
+  },
+  {
+   "file": "img-3.jpg",
+   "credit": "File photo: Policy Exchange, CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Mark_Carney_(cropped).jpg",
+   "title": "Mark Carney (cropped).jpg",
+   "q": "Mark Carney"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "Footage: The White House, 2026, Public domain",
+   "old": false,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:President_Trump_Greets_the_President_of_the_Republic_of_Korea,_2026-12-18.webm",
+   "title": "President Trump Greets the President of the Republic of Korea, 2026-12-18.webm",
+   "q": "Donald Trump",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "Footage: The White House, 2026, Public domain",
+   "old": false,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:President_Trump_Greets_the_President_of_the_Republic_of_Korea,_2026-12-18.webm",
+   "title": "President Trump Greets the President of the Republic of Korea, 2026-12-18.webm",
+   "q": "Donald Trump",
+   "seg": 1
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "Footage: The White House, 2026, Public domain",
+   "old": false,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:President_Trump_Greets_the_President_of_the_Republic_of_Korea,_2026-12-18.webm",
+   "title": "President Trump Greets the President of the Republic of Korea, 2026-12-18.webm",
+   "q": "Donald Trump",
+   "seg": 2
+  },
+  {
+   "file": "clip-3.mp4",
+   "credit": "Footage: The White House, 2026, Public domain",
+   "old": false,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:President_Trump_and_the_First_Lady_Greet_G20_Leaders_and_Spouses,_Dec._15,_2026.webm",
+   "title": "President Trump and the First Lady Greet G20 Leaders and Spouses, Dec. 15, 2026.webm",
+   "q": "Donald Trump",
+   "seg": 0
+  },
+  {
+   "file": "clip-4.mp4",
+   "credit": "Footage: The White House, 2026, Public domain",
+   "old": false,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:President_Trump_and_the_First_Lady_Greet_G20_Leaders_and_Spouses,_Dec._15,_2026.webm",
+   "title": "President Trump and the First Lady Greet G20 Leaders and Spouses, Dec. 15, 2026.webm",
+   "q": "Donald Trump",
+   "seg": 1
+  },
+  {
+   "file": "clip-5.mp4",
+   "credit": "Footage: The White House, 2026, Public domain",
+   "old": false,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:President_Trump_and_the_First_Lady_Greet_G20_Leaders_and_Spouses,_Dec._15,_2026.webm",
+   "title": "President Trump and the First Lady Greet G20 Leaders and Spouses, Dec. 15, 2026.webm",
+   "q": "Donald Trump",
+   "seg": 2
+  },
+  {
+   "file": "clip-6.mp4",
+   "credit": "FILE FOOTAGE: Philippine Government - Radio Television Malacañang, 2026, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Arrival_of_President_Bongbong_Marcos_and_Tete-a-Tete_with_Prime_Minister_Mark_Carney_of_Canada_%E2%80%93_2_July_2026.webm",
+   "title": "Arrival of President Bongbong Marcos and Tete-a-Tete with Prime Minister Mark Carney of Canada – 2 July 2026.webm",
+   "q": "Mark Carney",
+   "seg": 0
+  },
+  {
+   "file": "clip-7.mp4",
+   "credit": "FILE FOOTAGE: Philippine Government - Radio Television Malacañang, 2026, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Arrival_of_President_Bongbong_Marcos_and_Tete-a-Tete_with_Prime_Minister_Mark_Carney_of_Canada_%E2%80%93_2_July_2026.webm",
+   "title": "Arrival of President Bongbong Marcos and Tete-a-Tete with Prime Minister Mark Carney of Canada – 2 July 2026.webm",
+   "q": "Mark Carney",
+   "seg": 1
+  },
+  {
+   "file": "clip-8.mp4",
+   "credit": "FILE FOOTAGE: Philippine Government - Radio Television Malacañang, 2026, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Arrival_of_President_Bongbong_Marcos_and_Tete-a-Tete_with_Prime_Minister_Mark_Carney_of_Canada_%E2%80%93_2_July_2026.webm",
+   "title": "Arrival of President Bongbong Marcos and Tete-a-Tete with Prime Minister Mark Carney of Canada – 2 July 2026.webm",
+   "q": "Mark Carney",
+   "seg": 2
+  }
+ ],
+ "ms_voice": "en-US-Brian:DragonHDLatestNeural",
+ "ms_fallback": "en-US-BrianNeural",
+ "ms_rate": "+0%",
+ "ms_pitch": "+0Hz",
+ "ms_volume": "+0%",
+ "ms_punch": "soft"
+}
