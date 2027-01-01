@@ -1,29 +1,6 @@
 {
  "checks": [
   {
-   "at": "2026-12-27T05:49:22.286Z",
-   "ok": false,
-   "problems": [
-    {
-     "what": "4-hourly long-form is late",
-     "detail": "last one uploaded 5.9 h ago: https://youtube.com/shorts/g64-UtsWJeE"
-    },
-    {
-     "what": "Run 52054107586 failed",
-     "detail": "Azure voice failed: check AZURE_SPEECH_KEY / region, or the free monthly limit.",
-     "fix": "human",
-     "log": "make\tMake the video\t2026-12-27T05:24:38.3673405Z if (!out) throw new Error('script failed the format gate');\nmake\tMake the video\t2026-12-27T05:24:38.3674500Z Error: script failed the format gate\nmake\tMake the video\t2026-12-27T05:24:38.3754669Z ##[error]Process completed with exit code 1."
-    },
-    {
-     "what": "Run 52048454980 failed",
-     "detail": "No story passed the fact check this hour (fewer than 2 independent outlets). Nothing was published, on purpose.",
-     "fix": "retry",
-     "log": "make\tUNKNOWN STEP\t2026-12-27T03:38:13.2144798Z (node:3667) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.\nmake\tUNKNOWN STEP\t2026-12-27T03:38:31.1873753Z if (!story) throw new Error('no candidate had 2+ independent sources; nothing made');\nmake\tUNKNOWN STEP\t2026-12-27T03:38:31.1874876Z Error: no candidate had 2+ independent sources; nothing made\nmake\tUNKNOWN STEP\t2026-12-27T03:38:31.1997762Z ##[error]Process completed with exit code 1.\nmake\tUNKNOWN STEP\t2026-12-27T03:38:31.9572017Z ^[[36;1mgit commit -qm \"story: $(cat .last-story 2>/dev/null || echo failed run)\"^[[0m\nmake\tUNKNOWN STEP\t2026-12-27T03:38:31.9572560Z ^[[36;1m# several runs can finish together: retry, and on a clash keep this run's records (never fails the run)^[[0m"
-    }
-   ],
-   "actions": []
-  },
-  {
    "at": "2026-12-27T06:23:43.698Z",
    "ok": false,
    "problems": [
@@ -9623,6 +9600,25 @@
   },
   {
    "at": "2027-01-01T19:24:11.732Z",
+   "ok": false,
+   "problems": [
+    {
+     "what": "Run 53177975972 failed",
+     "detail": "Render crashed (browser/memory).",
+     "fix": "retry",
+     "log": "make\tMake the video\t2027-01-01T18:50:47.1894140Z image search failed for \"Swiss Alps\": Commons busy (cirrussearch-too-busy-error)\nmake\tMake the video\t2027-01-01T18:51:02.9241001Z 6 6.932 How do we stop simple safety failures from costing\nmake\tMake the video\t2027-01-01T18:53:55.9343726Z if (spec.pronunciation_hold?.length) throw new Error(`pronunciation still wrong for: ${spec.pronunciation_hold.join(', ')} (add a respelling to kit/qa/news-terms.tsv); not uploaded`);\nmake\tMake the video\t2027-01-01T18:53:55.9345368Z Error: pronunciation still wrong for: Crans-Montana (add a respelling to kit/qa/news-terms.tsv); not uploaded\nmake\tMake the video\t2027-01-01T18:53:55.9377902Z UPLOAD FAILED: \nmake\tMake the video\t2027-01-01T18:53:55.9759553Z ##[error]Process completed with exit code 1."
+    },
+    {
+     "what": "Run 53172541288 failed",
+     "detail": "The script did not pass the format gate.",
+     "fix": "retry",
+     "log": "make\tMake the video\t2027-01-01T18:48:20.5041867Z if (!out) throw new Error('script failed the format gate');\nmake\tMake the video\t2027-01-01T18:48:20.5042842Z Error: script failed the format gate\nmake\tMake the video\t2027-01-01T18:48:20.5115359Z ##[error]Process completed with exit code 1."
+    }
+   ],
+   "actions": []
+  },
+  {
+   "at": "2027-01-01T19:37:05.096Z",
    "ok": false,
    "problems": [
     {
