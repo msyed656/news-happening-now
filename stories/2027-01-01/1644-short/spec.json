@@ -1,0 +1,186 @@
+{
+ "id": "1644-short",
+ "flavor": "news",
+ "format": "short",
+ "style": "editorial",
+ "tone": "serious",
+ "comp": "studio",
+ "voice": "ms:en-US-SerenaMultilingualNeural",
+ "date": "Jan 1, 2027",
+ "region": "Southern California",
+ "title": "Severe El Niño Storms Slam Southern California With Floods And Tornadoes #shorts",
+ "story": "Extreme storms slam into Southern California",
+ "sources": [
+  "Los Angeles Times: https://www.latimes.com/california/live/extreme-storms-slam-into-southern-california",
+  "France 24: https://www.france24.com/en/americas/20261231-floods-mudslides-and-a-tornado-new-year-s-storms-cause-chaos-across-california"
+ ],
+ "image_queries": [
+  "Southern California storm flooding",
+  "Los Angeles rain storm"
+ ],
+ "footage_queries": [
+  "Southern California storm",
+  "Los Angeles flood",
+  "Pacifica Pier damage",
+  "California mudslide",
+  "Altadena tornado damage",
+  "Moorpark sinkhole",
+  "Santa Barbara river flood",
+  "Sierra Nevada snow",
+  "Avila Beach Pier",
+  "California heavy rain"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "An atmospheric river storm slammed Southern California with a tornado, flash floods, and 30-foot waves.",
+   "src": "Los Angeles Times; France 24",
+   "vis": {
+    "type": "headline",
+    "kicker": "SEVERE STORM",
+    "big": "Storm Slams | California",
+    "sub": "Tornado and floods hit the coast",
+    "subAt": "floods",
+    "photo": "img-0.jpg",
+    "see": "Southern California storm",
+    "credit": "File photo: NASA, Public domain"
+   }
+  },
+  {
+   "id": "01-photo",
+   "text": "The Los Angeles Times and France 24 report a tornado touched down in Altadena and destroyed an RV.",
+   "src": "Los Angeles Times; France 24",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-1.mp4",
+    "caption": "Tornado touches down in Altadena",
+    "at": "Altadena",
+    "see": "Altadena California",
+    "credit": "FILE FOOTAGE: GOES imagery: CSU/CIRA &amp; NOAA, Take, Public domain"
+   }
+  },
+  {
+   "id": "02-number",
+   "text": "Rainfall totals reached up to 8 inches in some lower lands and passed 10 inches in the mountains.",
+   "src": "France 24",
+   "vis": {
+    "type": "number",
+    "title": "Rainfall Totals",
+    "items": [
+     {
+      "value": "10",
+      "label": "inches in the mountains",
+      "at": "10"
+     }
+    ],
+    "bg": "clip-0.mp4",
+    "credit": "FILE FOOTAGE: 403rd Wing, 2023, Public domain (US government, DVIDS)"
+   }
+  },
+  {
+   "id": "03-photo",
+   "text": "Officials say 30-foot sections collapsed at Pacifica Pier and Avila Beach Pier.",
+   "src": "Los Angeles Times; France 24",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-0.mp4",
+    "caption": "Pier sections collapse",
+    "at": "Pacifica",
+    "see": "Pacifica Pier",
+    "credit": "FILE FOOTAGE: 403rd Wing, 2023, Public domain (US government, DVIDS)"
+   },
+   "say": "Officials say 30-foot sections collapsed at Pacifica Pier and Ahviluh Beach Pier."
+  },
+  {
+   "id": "04-quote",
+   "text": "Santa Barbara fire officials say crews worked to safely rescue a man trapped on a river island.",
+   "src": "Los Angeles Times",
+   "vis": {
+    "type": "quote",
+    "quote": "The person is reporting no injuries",
+    "who": "Santa Barbara fire officials",
+    "bg": "clip-1.mp4",
+    "credit": "FILE FOOTAGE: GOES imagery: CSU/CIRA &amp; NOAA, Take, Public domain"
+   }
+  },
+  {
+   "id": "05-headline",
+   "text": "Forecasters warn that more severe weather will land overnight into the first hours of January 1.",
+   "src": "Los Angeles Times; France 24",
+   "vis": {
+    "type": "headline",
+    "kicker": "MORE STORMS",
+    "big": "Severe Weather | Expected",
+    "sub": "Main act lands overnight",
+    "subAt": "overnight",
+    "photo": "img-2.jpg",
+    "see": "California rain storm",
+    "credit": "File photo: GOES imagery: CSU/CIRA &amp; NOAA, Public domain"
+   }
+  },
+  {
+   "id": "06-outro",
+   "text": "How can coastal communities better prepare for extreme super El Niño rainfall events? Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How can communities prepare for super El Niño events?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: NASA, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:ISS-36_Storm_clouds_over_Southern_California.jpg",
+   "title": "ISS-36 Storm clouds over Southern California.jpg",
+   "q": "Southern California storm"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: Pierce, C.C. (Charles C.), 1861-1946, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Poppy_field_in_Altadena,_California,_ca.1920_(CHS-1293).jpg",
+   "title": "Poppy field in Altadena, California, ca.1920 (CHS-1293).jpg",
+   "q": "Altadena California"
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: GOES imagery: CSU/CIRA &amp; NOAA, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Storm_System_Brings_Heavy_Rain_and_Snow_to_California_(CIRA_2023-02-24).png",
+   "title": "Storm System Brings Heavy Rain and Snow to California (CIRA 2023-02-24).png",
+   "q": "California rain storm"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: 403rd Wing, 2023, Public domain (US government, DVIDS)",
+   "old": true,
+   "rel": true,
+   "page": "https://www.dvidshub.net/video/894455/hurricane-hilary",
+   "title": "Hurricane Hilary",
+   "q": "Southern California storm",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: GOES imagery: CSU/CIRA &amp; NOAA, Take, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Mid-Latitude_Cyclone_Pummels_Southern_California_with_Heavy_Rain_and_Snow_(CIRA_2023-02-26_-_labels).webm",
+   "title": "Mid-Latitude Cyclone Pummels Southern California with Heavy Rain and Snow (CIRA 2023-02-26 - labels).webm",
+   "q": "Southern California storm",
+   "seg": 0
+  }
+ ],
+ "ipa": {
+  "Ahviluh": "ˈɑːvɪlə"
+ },
+ "ms_voice": "en-US-Serena:DragonHDLatestNeural",
+ "ms_fallback": "en-US-SerenaMultilingualNeural",
+ "ms_rate": "+0%",
+ "ms_pitch": "+0Hz",
+ "ms_volume": "+0%",
+ "ms_punch": "soft"
+}
