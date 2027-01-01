@@ -1,0 +1,210 @@
+{
+ "id": "0439-short",
+ "flavor": "news",
+ "format": "short",
+ "style": "editorial",
+ "tone": "serious",
+ "comp": "studio",
+ "voice": "ms:en-US-SerenaMultilingualNeural",
+ "date": "Jan 1, 2027",
+ "region": "California",
+ "title": "California Supreme Court Rejects Governor Newsom Death Penalty Commutations #shorts",
+ "story": "California Supreme Court rejects Gov. Newsom’s request to commute hundreds of death penalty sentences",
+ "sources": [
+  "El-Balad: https://www.el-balad.com/17081936",
+  "NBC Los Angeles: https://www.nbclosangeles.com/news/california-news/california-supreme-court-newsom-death-penalty-commutations/3988231/",
+  "KCCI 8 News: https://www.kcci.com/article/california-supreme-court-denies-newsom-death-row-commutations/74825820",
+  "MyNewsLA.com: https://mynewsla.com/crime/2026/12/31/ca-high-court-blocks-commutation-of-hundreds-of-death-sentences-2/"
+ ],
+ "image_queries": [
+  "California Supreme Court building",
+  "Gavin Newsom"
+ ],
+ "footage_queries": [
+  "California Supreme Court",
+  "Gavin Newsom",
+  "San Quentin State Prison",
+  "California State Capitol"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "The California Supreme Court rejected Governor Newsom's request to commute hundreds of death row sentences.",
+   "src": "El-Balad",
+   "vis": {
+    "type": "headline",
+    "kicker": "DEATH ROW RULING",
+    "big": "Court Rejects Newsom | Commutation Bid",
+    "sub": "Decision issued Thursday",
+    "subAt": "Thursday",
+    "photo": "img-0.jpg",
+    "see": "California Supreme Court",
+    "credit": "File photo: California Supreme Court Archives, Public domain"
+   }
+  },
+  {
+   "id": "01-number",
+   "text": "Justices voted three to two against the plan on December 31, 2026.",
+   "src": "KCCI 8 News",
+   "vis": {
+    "type": "number",
+    "title": "Supreme Court Vote",
+    "items": [
+     {
+      "value": "548",
+      "label": "total on death row"
+     }
+    ],
+    "bg": "clip-1.mp4",
+    "credit": "FILE FOOTAGE: Office of the Governor of California, 2020, Public domain"
+   }
+  },
+  {
+   "id": "02-quote",
+   "text": "Chief Justice Patricia Guerrero said the court cannot acquiesce in the Governor's attempt to nullify the death penalty.",
+   "src": "KCCI 8 News",
+   "vis": {
+    "type": "quote",
+    "quote": "this court cannot acquiesce in the Governor’s attempt to subvert these clear and repeated statements by the voters",
+    "who": "Patricia Guerrero, Chief Justice",
+    "at": "Guerrero",
+    "bg": "clip-2.mp4",
+    "credit": "FILE FOOTAGE: Office of the Governor of California, 2020, Public domain"
+   }
+  },
+  {
+   "id": "03-photo",
+   "text": "Governor Newsom said he is now moving forward to commute the remaining sentences that do not require court approval.",
+   "src": "NBC Los Angeles",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-0.mp4",
+    "caption": "Newsom plans remaining commutations",
+    "at": "Newsom",
+    "see": "Gavin Newsom",
+    "credit": "FILE FOOTAGE: Office of the Governor of California, 2020, Public domain"
+   }
+  },
+  {
+   "id": "04-quote",
+   "text": "Los Angeles County District Attorney Nathan Hochman called the move the most radical mass commutation in state history.",
+   "src": "MyNewsLA.com",
+   "vis": {
+    "type": "quote",
+    "quote": "the most radical, unprecedented, mass universal commutation of death sentences in California history",
+    "who": "Nathan Hochman, Los Angeles County District Attorney",
+    "at": "Hochman",
+    "bg": "clip-0.mp4",
+    "credit": "FILE FOOTAGE: Office of the Governor of California, 2020, Public domain"
+   }
+  },
+  {
+   "id": "05-outro",
+   "text": "What does this legal battle mean for the future of California justice? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "What does this legal battle change?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: California Supreme Court Archives, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:California_Supreme_Court_1890.jpg",
+   "title": "California Supreme Court 1890.jpg",
+   "q": "California Supreme Court"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: Office of the Lieutenant Governor of California, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Gavin_Newsom_official_photo.jpg",
+   "title": "Gavin Newsom official photo.jpg",
+   "q": "Gavin Newsom"
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: Tobias Kleinlercher / Wikipedia, CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Supreme_Court_of_California_-_California_State_Building,_San_Francisco.JPG",
+   "title": "Supreme Court of California - California State Building, San Francisco.JPG",
+   "q": "California Supreme Court building"
+  },
+  {
+   "file": "img-3.jpg",
+   "credit": "File photo: Charles Ommanney – Office of the Governor of California, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Governor_of_California_Gavin_Newsom,_2026_Official_Portrait_2.jpg",
+   "title": "Governor of California Gavin Newsom, 2026 Official Portrait 2.jpg",
+   "q": "Gavin Newsom"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: Office of the Governor of California, 2020, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Gavin_Newsom_on_30th_anniversary_of_the_ADA.ogv",
+   "title": "Gavin Newsom on 30th anniversary of the ADA.ogv",
+   "q": "Gavin Newsom",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: Office of the Governor of California, 2020, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Gavin_Newsom_on_30th_anniversary_of_the_ADA.ogv",
+   "title": "Gavin Newsom on 30th anniversary of the ADA.ogv",
+   "q": "Gavin Newsom",
+   "seg": 1
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "FILE FOOTAGE: Office of the Governor of California, 2020, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Gavin_Newsom_on_30th_anniversary_of_the_ADA.ogv",
+   "title": "Gavin Newsom on 30th anniversary of the ADA.ogv",
+   "q": "Gavin Newsom",
+   "seg": 2
+  },
+  {
+   "file": "clip-3.mp4",
+   "credit": "FILE FOOTAGE: Office of the Governor of California, 2020, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Gavin_Newsom_speaking_about_systemic_racism_in_2020.ogv",
+   "title": "Gavin Newsom speaking about systemic racism in 2020.ogv",
+   "q": "Gavin Newsom",
+   "seg": 0
+  },
+  {
+   "file": "clip-4.mp4",
+   "credit": "FILE FOOTAGE: Office of the Governor of California, 2020, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Gavin_Newsom_speaking_about_systemic_racism_in_2020.ogv",
+   "title": "Gavin Newsom speaking about systemic racism in 2020.ogv",
+   "q": "Gavin Newsom",
+   "seg": 1
+  },
+  {
+   "file": "clip-5.mp4",
+   "credit": "FILE FOOTAGE: Office of the Governor of California, 2020, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Gavin_Newsom_speaking_about_systemic_racism_in_2020.ogv",
+   "title": "Gavin Newsom speaking about systemic racism in 2020.ogv",
+   "q": "Gavin Newsom",
+   "seg": 2
+  }
+ ],
+ "ms_voice": "en-US-Serena:DragonHDLatestNeural",
+ "ms_fallback": "en-US-SerenaMultilingualNeural",
+ "ms_rate": "+0%",
+ "ms_pitch": "+0Hz",
+ "ms_volume": "+0%",
+ "ms_punch": "soft"
+}
