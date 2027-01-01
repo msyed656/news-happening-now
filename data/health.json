@@ -1,19 +1,6 @@
 {
  "checks": [
   {
-   "at": "2026-12-26T15:21:35.922Z",
-   "ok": false,
-   "problems": [
-    {
-     "what": "Run 51953726706 failed",
-     "detail": "The script did not pass the format gate.",
-     "fix": "retry",
-     "log": "make\tMake the video\t2026-12-26T14:44:49.4708057Z if (!out) throw new Error('script failed the format gate');\nmake\tMake the video\t2026-12-26T14:44:49.4708654Z Error: script failed the format gate\nmake\tMake the video\t2026-12-26T14:44:49.4808506Z ##[error]Process completed with exit code 1."
-    }
-   ],
-   "actions": []
-  },
-  {
    "at": "2026-12-26T15:39:37.014Z",
    "ok": false,
    "problems": [
@@ -9860,6 +9847,23 @@
     {
      "what": "4-hourly long-form is late",
      "detail": "last one uploaded 14.1 h ago: https://youtube.com/shorts/ofXmhSJRC94"
+    },
+    {
+     "what": "Run 53080023181 failed",
+     "detail": "No story passed the fact check this hour (fewer than 2 independent outlets). Nothing was published, on purpose.",
+     "fix": "retry",
+     "log": "make\tUNKNOWN STEP\t2027-01-01T03:39:20.9295135Z (node:3662) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.\nmake\tUNKNOWN STEP\t2027-01-01T03:40:04.3517772Z if (!story) throw new Error('no candidate had 2+ independent sources; nothing made');\nmake\tUNKNOWN STEP\t2027-01-01T03:40:04.3518614Z Error: no candidate had 2+ independent sources; nothing made\nmake\tUNKNOWN STEP\t2027-01-01T03:40:04.3595522Z ##[error]Process completed with exit code 1.\nmake\tUNKNOWN STEP\t2027-01-01T03:40:04.9153705Z ^[[36;1mgit commit -qm \"story: $(cat .last-story 2>/dev/null || echo failed run)\"^[[0m\nmake\tUNKNOWN STEP\t2027-01-01T03:40:04.9154339Z ^[[36;1m# several runs can finish together: retry, and on a clash keep this run's records (never fails the run)^[[0m"
+    }
+   ],
+   "actions": []
+  },
+  {
+   "at": "2027-01-01T05:55:07.206Z",
+   "ok": false,
+   "problems": [
+    {
+     "what": "4-hourly long-form is late",
+     "detail": "last one uploaded 14.2 h ago: https://youtube.com/shorts/ofXmhSJRC94"
     },
     {
      "what": "Run 53080023181 failed",
