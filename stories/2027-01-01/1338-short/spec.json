@@ -1,0 +1,165 @@
+{
+ "id": "1338-short",
+ "flavor": "news",
+ "format": "short",
+ "style": "journalism",
+ "tone": "serious",
+ "comp": "studio",
+ "voice": "ms:en-US-BrianNeural",
+ "date": "Jan 1, 2027",
+ "region": "Vatican",
+ "title": "Pope Leo Warns Against Worship of Power in New Year Message #shorts",
+ "story": "Pope Leo Issues Warning About Power in New Year Message",
+ "sources": [
+  "ABC News: https://abcnews.com/International/wireStory/pope-new-years-message-urges-peace-salvation-world-139296418",
+  "The Punch: https://punchng.com/new-year-pope-calls-for-end-to-global-conflicts/"
+ ],
+ "image_queries": [
+  "Pope Leo XIV",
+  "St Peters Basilica"
+ ],
+ "footage_queries": [
+  "Vatican St Peters Basilica",
+  "Pope Leo XIV",
+  "St Peters Square Vatican",
+  "Vatican Christmas Nativity scene"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "Pope Leo warned the world against the worship of power on New Year's Day.",
+   "src": "ABC News",
+   "vis": {
+    "type": "headline",
+    "kicker": "VATICAN WARNING",
+    "big": "POWER | WARNING",
+    "sub": "New Year message",
+    "subAt": "message",
+    "photo": "img-0.jpg",
+    "see": "Pope Leo XIV",
+    "credit": "File photo: Edgar Beltrán, The Pillar, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "01-photo",
+   "text": "Hundreds of worshippers gathered at St. Peter's Basilica, according to The Punch.",
+   "src": "The Punch",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-0.mp4",
+    "caption": "St. Peter's Basilica service",
+    "sessionId": "",
+    "at": "Basilica",
+    "see": "St Peters Basilica",
+    "credit": "FILE FOOTAGE: The White House, 2025, Public domain"
+   }
+  },
+  {
+   "id": "02-headline",
+   "text": "He previously issued a message calling for binding international rules on AI and an outright ban on lethal autonomous weapons.",
+   "src": "ABC News",
+   "vis": {
+    "type": "headline",
+    "kicker": "AI RULES",
+    "big": "BANNING | WEAPONS",
+    "sub": "Disarming technology",
+    "subAt": "technology",
+    "photo": "img-1.jpg",
+    "see": "Vatican City",
+    "credit": "File photo: Dietmar Rabich, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "03-photo",
+   "text": "ABC News reports he also visited a life-sized Nativity scene in St. Peter's Square.",
+   "src": "ABC News",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-1.mp4",
+    "caption": "Nativity scene visit",
+    "at": "Square",
+    "see": "St Peters Square Vatican",
+    "credit": "FILE FOOTAGE: The White House, 2025, Public domain"
+   }
+  },
+  {
+   "id": "04-number",
+   "text": "Pope Leo has two remaining Christmas season appointments, including an Epiphany Mass on January 6.",
+   "src": "ABC News",
+   "vis": {
+    "type": "photo",
+    "photo": "img-2.jpg",
+    "caption": "Upcoming Dates",
+    "credit": "File photo: Edgar Beltrán, The Pillar, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "05-outro",
+   "text": "Can international rules stop the risks of artificial intelligence? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "Can rules stop AI risks?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Edgar Beltrán, The Pillar, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Pope_Leo_XIV_2_(4x5_cropped).png",
+   "title": "Pope Leo XIV 2 (4x5 cropped).png",
+   "q": "Pope Leo XIV"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: Dietmar Rabich, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Vatican_City_(Vaticano),_Petersdom_--_2013_--_4330.jpg",
+   "title": "Vatican City (Vaticano), Petersdom -- 2013 -- 4330.jpg",
+   "q": "Vatican City"
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: Edgar Beltrán, The Pillar, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Pope_Leo_XIV_3_(3x4_cropped).png",
+   "title": "Pope Leo XIV 3 (3x4 cropped).png",
+   "q": "Pope Leo XIV"
+  },
+  {
+   "file": "img-3.jpg",
+   "credit": "File photo: VasuVR, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:IT2_13_14_Road_to_St_Peters_Basilica_small.jpg",
+   "title": "IT2 13 14 Road to St Peters Basilica small.jpg",
+   "q": "St Peters Basilica"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: The White House, 2025, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Pope_Leo_XIV_Greets_VP_JD_Vance_%26_Sec._Marco_Rubio_After_His_Inaugural_Mass_at_the_Vatican.webm",
+   "title": "Pope Leo XIV Greets VP JD Vance & Sec. Marco Rubio After His Inaugural Mass at the Vatican.webm",
+   "q": "Pope Leo XIV",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: The White House, 2025, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Pope_Leo_XIV_Greets_VP_JD_Vance_%26_Sec._Marco_Rubio_After_His_Inaugural_Mass_at_the_Vatican.webm",
+   "title": "Pope Leo XIV Greets VP JD Vance & Sec. Marco Rubio After His Inaugural Mass at the Vatican.webm",
+   "q": "Pope Leo XIV",
+   "seg": 1
+  }
+ ],
+ "ms_voice": "en-US-Brian:DragonHDLatestNeural",
+ "ms_fallback": "en-US-BrianNeural",
+ "ms_rate": "+0%",
+ "ms_pitch": "+0Hz",
+ "ms_volume": "+0%",
+ "ms_punch": "soft"
+}
