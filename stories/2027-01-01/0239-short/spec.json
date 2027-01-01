@@ -1,0 +1,273 @@
+{
+ "id": "0239-short",
+ "flavor": "care",
+ "format": "short",
+ "style": "journalism",
+ "tone": "conflict",
+ "comp": "studio",
+ "voice": "ms:en-US-BrianNeural",
+ "date": "Jan 1, 2027",
+ "region": "Washington D.C.",
+ "title": "Trump Golf Course Plan Approved by Board Led by Allies #shorts",
+ "story": "Trump’s D.C. Golf Course Wins Approval by Board That His Allies Control",
+ "sources": [
+  "Yahoo: https://www.yahoo.com/news/politics/articles/trump-backed-golf-course-wins-000129009.html",
+  "HuffPost: https://www.huffpost.com/entry/trump-dc-golf-course-approved-by-commission-packed-with-loyalists_n_6b36e6f3e4b0871b5abf6a4c",
+  "The Independent: https://www.independent.co.uk/news/world/americas/us-politics/trump-dc-golf-course-planning-meeting-b3110885.html",
+  "KMUW: https://www.kmuw.org/2026-12-31/federal-planning-panel-approves-trumps-d-c-golf-course-plans-but-legal-hurdles-remain",
+  "International Business Times Singapore: https://www.ibtimes.sg/trumps-washington-makeover-golf-course-statue-garden-promenade-plans-explained-98302"
+ ],
+ "image_queries": [
+  "East Potomac Park",
+  "National Capital Planning Commission"
+ ],
+ "footage_queries": [
+  "Washington DC skyline",
+  "East Potomac Park golf",
+  "US Capitol building",
+  "White House Washington DC",
+  "Washington DC traffic",
+  "Potomac River Washington",
+  "District of Columbia flag",
+  "Washington Monument view",
+  "National Mall Washington",
+  "Lincoln Memorial Washington"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "Thousands of local residents opposed a Trump golf course plan, but an allied board approved it anyway.",
+   "src": "Yahoo",
+   "vis": {
+    "type": "headline",
+    "kicker": "D.C. GOLF COURSE",
+    "big": "Trump Allies | Approve Plan",
+    "sub": "Approved by board",
+    "subAt": "approved",
+    "photo": "img-0.jpg",
+    "see": "East Potomac Park",
+    "credit": "File photo: Tim Evanson, CC BY-SA 2.0"
+   }
+  },
+  {
+   "id": "01-number",
+   "text": "The National Capital Planning Commission voted 7 to 4 on Thursday to pass preliminary and final plans for East Potomac Park.",
+   "src": "The Independent",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-3.mp4",
+    "caption": "Commission Vote",
+    "credit": "Footage: 고려, ‎202, CC BY 4.0"
+   }
+  },
+  {
+   "id": "02-quote",
+   "text": "Over 4,200 written comments opposed the project, with critics calling the vote an illegal attempt to force through massive changes.",
+   "src": "HuffPost",
+   "vis": {
+    "type": "quote",
+    "quote": "This is an illegal attempt to force through massive projects at the eleventh hour.",
+    "who": "Brian Schwalb, D.C. Attorney General",
+    "at": "illegal",
+    "bg": "clip-1.mp4",
+    "credit": "FILE FOOTAGE: G. Edward Johnson, 2024, CC BY 4.0"
+   }
+  },
+  {
+   "id": "03-photo",
+   "text": "Commission Chairman Mark Paoletta said the panel is fully within its rights to advance projects before the change.",
+   "src": "KMUW",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-0.mp4",
+    "caption": "Project advances",
+    "see": "National Capital Planning Commission",
+    "credit": "FILE FOOTAGE: G. Edward Johnson, 2024, CC BY 4.0"
+   }
+  },
+  {
+   "id": "04-headline",
+   "text": "A U.S. district judge has placed a temporary halt on the project while legal battles continue in court.",
+   "src": "International Business Times Singapore",
+   "vis": {
+    "type": "headline",
+    "kicker": "COURT ACTION",
+    "big": "Judge Halts | Golf Project",
+    "sub": "Legal battles continue",
+    "subAt": "project",
+    "photo": "clip-2.mp4",
+    "see": "US District Court",
+    "credit": "Footage: 고려, ‎202, CC BY 4.0"
+   },
+   "say": "AU.S. district judge has placed a temporary halt on the project while legal battles continue in court."
+  },
+  {
+   "id": "05-outro",
+   "text": "How should cities balance public parks with private sports proposals? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How should cities balance public parks and sports?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Tim Evanson, CC BY-SA 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Golfers_on_Red_Course_-_East_Potomac_Park_Golf_Course_-_East_Potomac_Park_-_2013-08-25.jpg",
+   "title": "Golfers on Red Course - East Potomac Park Golf Course - East Potomac Park - 2013-08-25.jpg",
+   "q": "East Potomac Park"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: PoolSafely, CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Maryland-National_Capital_Park_and_Planning_Commission,_Department_of_Parks_and_Recreation_(15250678432).jpg",
+   "title": "Maryland-National Capital Park and Planning Commission, Department of Parks and Recreation (15250678432).jpg",
+   "q": "National Capital Planning Commission"
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: Tim Evanson, CC BY-SA 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Looking_across_White_and_Red_Courses_-_East_Potomac_Park_Golf_Course_-_East_Potomac_Park_-_2013-08-25.jpg",
+   "title": "Looking across White and Red Courses - East Potomac Park Golf Course - East Potomac Park - 2013-08-25.jpg",
+   "q": "East Potomac Park"
+  },
+  {
+   "file": "img-3.jpg",
+   "credit": "File photo: PoolSafely, CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Maryland-National_Capital_Park_and_Planning_Commission,_Department_of_Parks_and_Recreation_(15250680042).jpg",
+   "title": "Maryland-National Capital Park and Planning Commission, Department of Parks and Recreation (15250680042).jpg",
+   "q": "National Capital Planning Commission"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: G. Edward Johnson, 2024, CC BY 4.0",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:East_Potomac_Park_tidal_flooding_Washington_DC_2024-01-13_08-21-37_1.webm",
+   "title": "East Potomac Park tidal flooding Washington DC 2024-01-13 08-21-37 1.webm",
+   "q": "East Potomac Park",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: G. Edward Johnson, 2024, CC BY 4.0",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:East_Potomac_Park_tidal_flooding_Washington_DC_2024-01-13_08-21-37_1.webm",
+   "title": "East Potomac Park tidal flooding Washington DC 2024-01-13 08-21-37 1.webm",
+   "q": "East Potomac Park",
+   "seg": 1
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "Footage: 고려, ‎202, CC BY 4.0",
+   "old": false,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:In_front_of_the_Seoul_Southern_District_Court_on_a_Geunjo_Wreath_sent_by_citizens_is_placed_in_memory_of_Jeong-In,_a_16-month-old_infant_who_died_of_abuse_by_her_adoptive_parents_(a_floral_tribute).webm",
+   "title": "In front of the Seoul Southern District Court on a Geunjo Wreath sent by citizens is placed in memory of Jeong-In, a 16-month-old infant who died of abuse by her adoptive parents (a floral tribute).webm",
+   "q": "US District Court",
+   "seg": 0
+  },
+  {
+   "file": "clip-3.mp4",
+   "credit": "Footage: 고려, ‎202, CC BY 4.0",
+   "old": false,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:In_front_of_the_Seoul_Southern_District_Court_on_a_Geunjo_Wreath_sent_by_citizens_is_placed_in_memory_of_Jeong-In,_a_16-month-old_infant_who_died_of_abuse_by_her_adoptive_parents_(a_floral_tribute).webm",
+   "title": "In front of the Seoul Southern District Court on a Geunjo Wreath sent by citizens is placed in memory of Jeong-In, a 16-month-old infant who died of abuse by her adoptive parents (a floral tribute).webm",
+   "q": "US District Court",
+   "seg": 1
+  },
+  {
+   "file": "clip-4.mp4",
+   "credit": "FILE FOOTAGE: G. Edward Johnson, 2024, CC BY 4.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Rough_water_on_the_Potomac_River_Washington_DC_2024-01-14_11-25-03_1.webm",
+   "title": "Rough water on the Potomac River Washington DC 2024-01-14 11-25-03 1.webm",
+   "q": "Potomac River Washington",
+   "seg": 0
+  },
+  {
+   "file": "clip-5.mp4",
+   "credit": "FILE FOOTAGE: G. Edward Johnson, 2024, CC BY 4.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Rough_water_on_the_Potomac_River_Washington_DC_2024-01-14_11-25-03_1.webm",
+   "title": "Rough water on the Potomac River Washington DC 2024-01-14 11-25-03 1.webm",
+   "q": "Potomac River Washington",
+   "seg": 1
+  },
+  {
+   "file": "clip-6.mp4",
+   "credit": "FILE FOOTAGE: G. Edward Johnson, 2022, CC BY 4.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Washington_Monument_flags_2022-03-28_18-48-12_1.webm",
+   "title": "Washington Monument flags 2022-03-28 18-48-12 1.webm",
+   "q": "Washington Monument view",
+   "seg": 0
+  },
+  {
+   "file": "clip-7.mp4",
+   "credit": "FILE FOOTAGE: The White House, 2009, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:President_Obama_at_the_Lincoln_Memorial_Concert.webm",
+   "title": "President Obama at the Lincoln Memorial Concert.webm",
+   "q": "Lincoln Memorial Washington",
+   "seg": 0
+  },
+  {
+   "file": "clip-8.mp4",
+   "credit": "FILE FOOTAGE: The White House, 2009, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:President_Obama_at_the_Lincoln_Memorial_Concert.webm",
+   "title": "President Obama at the Lincoln Memorial Concert.webm",
+   "q": "Lincoln Memorial Washington",
+   "seg": 1
+  },
+  {
+   "file": "clip-9.mp4",
+   "credit": "FILE FOOTAGE: The White House, 2009, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:President_Obama_at_the_Lincoln_Memorial_Concert.webm",
+   "title": "President Obama at the Lincoln Memorial Concert.webm",
+   "q": "Lincoln Memorial Washington",
+   "seg": 2
+  },
+  {
+   "file": "clip-10.mp4",
+   "credit": "FILE FOOTAGE: G. Edward Johnson, 2024, CC BY 4.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Flooded_trees_East_Potomac_Park_Washington_DC_2024-01-14_10-59-07_1.webm",
+   "title": "Flooded trees East Potomac Park Washington DC 2024-01-14 10-59-07 1.webm",
+   "q": "East Potomac Park",
+   "seg": 0
+  },
+  {
+   "file": "clip-11.mp4",
+   "credit": "FILE FOOTAGE: G. Edward Johnson, 2024, CC BY 4.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Flooded_trees_East_Potomac_Park_Washington_DC_2024-01-14_10-59-07_1.webm",
+   "title": "Flooded trees East Potomac Park Washington DC 2024-01-14 10-59-07 1.webm",
+   "q": "East Potomac Park",
+   "seg": 1
+  }
+ ],
+ "ms_voice": "en-US-Brian:DragonHDLatestNeural",
+ "ms_fallback": "en-US-BrianNeural",
+ "ms_rate": "+0%",
+ "ms_pitch": "+0Hz",
+ "ms_volume": "+0%",
+ "ms_punch": "soft"
+}
