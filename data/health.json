@@ -1,23 +1,6 @@
 {
  "checks": [
   {
-   "at": "2026-12-26T22:13:17.396Z",
-   "ok": false,
-   "problems": [
-    {
-     "what": "4-hourly long-form is late",
-     "detail": "last one uploaded 9.3 h ago: https://youtube.com/shorts/NgXqgUmSfuE"
-    },
-    {
-     "what": "Run 52001077113 failed",
-     "detail": "The script did not pass the format gate.",
-     "fix": "retry",
-     "log": "make\tMake the video\t2026-12-26T21:23:23.9786383Z   6.0  IDF, Shin Bet destroy Hamas weapon production facilities, kill Oct 7 terrorists in Gaza strikes (The Jerusalem Post, Reuters, The Times of Israel, Middle East Eye)\nmake\tMake the video\t2026-12-26T21:23:28.2160977Z research \"IDF, Shin Bet destroy Hamas weapon production facilities, kill Oct 7 terrorists in Gaza strikes\": 1 independent articles (france24.com)\nmake\tMake the video\t2026-12-26T21:24:13.7989431Z if (!out) throw new Error('script failed the format gate');\nmake\tMake the video\t2026-12-26T21:24:13.7990078Z Error: script failed the format gate\nmake\tMake the video\t2026-12-26T21:24:13.8076570Z ##[error]Process completed with exit code 1."
-    }
-   ],
-   "actions": []
-  },
-  {
    "at": "2026-12-26T22:19:28.943Z",
    "ok": false,
    "problems": [
@@ -9762,7 +9745,32 @@
     }
    ],
    "actions": []
+  },
+  {
+   "at": "2027-01-01T12:11:29.538Z",
+   "ok": false,
+   "problems": [
+    {
+     "what": "Run 53132982285 failed",
+     "detail": "The script did not pass the format gate.",
+     "fix": "retry",
+     "log": "make\tMake the video\t2027-01-01T12:09:35.0898371Z if (!out) throw new Error('script failed the format gate');\nmake\tMake the video\t2027-01-01T12:09:35.0902152Z Error: script failed the format gate\nmake\tMake the video\t2027-01-01T12:09:35.0992672Z ##[error]Process completed with exit code 1."
+    },
+    {
+     "what": "Run 53127412100 failed",
+     "detail": "The script did not pass the format gate.",
+     "fix": "retry",
+     "log": "make\tMake the video\t2027-01-01T12:06:02.1721001Z if (!out) throw new Error('script failed the format gate');\nmake\tMake the video\t2027-01-01T12:06:02.1722078Z Error: script failed the format gate\nmake\tMake the video\t2027-01-01T12:06:02.1835446Z ##[error]Process completed with exit code 1."
+    },
+    {
+     "what": "Run 53126605594 failed",
+     "detail": "No story passed the fact check this hour (fewer than 2 independent outlets). Nothing was published, on purpose.",
+     "fix": "retry",
+     "log": "make\tUNKNOWN STEP\t2027-01-01T11:09:36.7782090Z (node:4078) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.\nmake\tUNKNOWN STEP\t2027-01-01T11:10:48.8043031Z if (!story) throw new Error('no candidate had 2+ independent sources; nothing made');\nmake\tUNKNOWN STEP\t2027-01-01T11:10:48.8044502Z Error: no candidate had 2+ independent sources; nothing made\nmake\tUNKNOWN STEP\t2027-01-01T11:10:48.8132577Z ##[error]Process completed with exit code 1.\nmake\tUNKNOWN STEP\t2027-01-01T11:10:49.5795372Z ^[[36;1mgit commit -qm \"story: $(cat .last-story 2>/dev/null || echo failed run)\"^[[0m\nmake\tUNKNOWN STEP\t2027-01-01T11:10:49.5795852Z ^[[36;1m# several runs can finish together: retry, and on a clash keep this run's records (never fails the run)^[[0m"
+    }
+   ],
+   "actions": []
   }
  ],
- "status": "Run 53127412100 failed; Run 53126605594 failed; Run 53118707766 failed"
+ "status": "Run 53132982285 failed; Run 53127412100 failed; Run 53126605594 failed"
 }
