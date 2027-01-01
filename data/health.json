@@ -1,31 +1,6 @@
 {
  "checks": [
   {
-   "at": "2026-12-27T00:06:14.775Z",
-   "ok": false,
-   "problems": [
-    {
-     "what": "Hourly Short is late",
-     "detail": "last one uploaded 1.8 h ago: https://youtube.com/shorts/s_W8Cfmo2U4"
-    },
-    {
-     "what": "Run 52019733141 failed",
-     "detail": "The script did not pass the format gate.",
-     "fix": "retry",
-     "log": "make\tMake the video\t2026-12-27T00:04:35.8948852Z if (!out) throw new Error('script failed the format gate');\nmake\tMake the video\t2026-12-27T00:04:35.8949709Z Error: script failed the format gate\nmake\tMake the video\t2026-12-27T00:04:35.9032550Z ##[error]Process completed with exit code 1."
-    },
-    {
-     "what": "Run 52019177341 failed",
-     "detail": "No story passed the fact check this hour (fewer than 2 independent outlets). Nothing was published, on purpose.",
-     "fix": "retry",
-     "log": "make\tMake the video\t2026-12-26T23:08:33.5358917Z if (!story) throw new Error('no candidate had 2+ independent sources; nothing made');\nmake\tMake the video\t2026-12-26T23:08:33.5359622Z Error: no candidate had 2+ independent sources; nothing made\nmake\tMake the video\t2026-12-26T23:08:33.5452467Z ##[error]Process completed with exit code 1."
-    }
-   ],
-   "actions": [
-    "restarted the hourly Short chain"
-   ]
-  },
-  {
    "at": "2026-12-27T00:10:26.214Z",
    "ok": false,
    "problems": [
@@ -9802,7 +9777,32 @@
     }
    ],
    "actions": []
+  },
+  {
+   "at": "2027-01-01T14:11:41.114Z",
+   "ok": false,
+   "problems": [
+    {
+     "what": "Run 53146063676 failed",
+     "detail": "No story passed the fact check this hour (fewer than 2 independent outlets). Nothing was published, on purpose.",
+     "fix": "retry",
+     "log": "make\tMake the video\t2027-01-01T14:09:47.0847536Z if (!story) throw new Error('no candidate had 2+ independent sources; nothing made');\nmake\tMake the video\t2027-01-01T14:09:47.0848746Z Error: no candidate had 2+ independent sources; nothing made\nmake\tMake the video\t2027-01-01T14:09:47.0953775Z ##[error]Process completed with exit code 1."
+    },
+    {
+     "what": "Run 53136131586 failed",
+     "detail": "Azure voice failed: check AZURE_SPEECH_KEY / region, or the free monthly limit.",
+     "fix": "human",
+     "log": "make\tUNKNOWN STEP\t2027-01-01T12:52:10.0095169Z Error: pronunciation still wrong for: Qeshm (add a respelling to kit/qa/news-terms.tsv); not uploaded\nmake\tUNKNOWN STEP\t2027-01-01T12:52:10.0168296Z UPLOAD FAILED: \nmake\tUNKNOWN STEP\t2027-01-01T12:52:10.0612414Z ##[error]Process completed with exit code 1.\nmake\tUNKNOWN STEP\t2027-01-01T12:52:11.9222711Z (node:10512) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.\nmake\tUNKNOWN STEP\t2027-01-01T12:52:14.4377155Z ^[[36;1mgit commit -qm \"story: $(cat .last-story 2>/dev/null || echo failed run)\"^[[0m\nmake\tUNKNOWN STEP\t2027-01-01T12:52:14.4377821Z ^[[36;1m# several runs can finish together: retry, and on a clash keep this run's records (never fails the run)^[[0m"
+    },
+    {
+     "what": "Run 53132982285 failed",
+     "detail": "The script did not pass the format gate.",
+     "fix": "retry",
+     "log": "make\tUNKNOWN STEP\t2027-01-01T12:09:06.8836178Z (node:3828) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.\nmake\tUNKNOWN STEP\t2027-01-01T12:09:35.0898381Z if (!out) throw new Error('script failed the format gate');\nmake\tUNKNOWN STEP\t2027-01-01T12:09:35.0902168Z Error: script failed the format gate\nmake\tUNKNOWN STEP\t2027-01-01T12:09:35.0992694Z ##[error]Process completed with exit code 1.\nmake\tUNKNOWN STEP\t2027-01-01T12:09:36.2923100Z ^[[36;1mgit commit -qm \"story: $(cat .last-story 2>/dev/null || echo failed run)\"^[[0m\nmake\tUNKNOWN STEP\t2027-01-01T12:09:36.2923737Z ^[[36;1m# several runs can finish together: retry, and on a clash keep this run's records (never fails the run)^[[0m"
+    }
+   ],
+   "actions": []
   }
  ],
- "status": "Run 53136131586 failed; Run 53132982285 failed"
+ "status": "Run 53146063676 failed; Run 53136131586 failed; Run 53132982285 failed"
 }
