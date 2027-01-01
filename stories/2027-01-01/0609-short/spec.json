@@ -1,0 +1,223 @@
+{
+ "id": "0609-short",
+ "flavor": "news",
+ "format": "short",
+ "style": "collage",
+ "tone": "light",
+ "comp": "studio",
+ "voice": "ms:en-US-SerenaMultilingualNeural",
+ "date": "Jan 1, 2027",
+ "region": "Global",
+ "title": "Global Crowds Ring In 2027 With Fireworks And Hopes For Peace #shorts",
+ "story": "From Australia to Kenya to South Korea, crowds ring in 2027 with fireworks and hopes for peace - WBAL-TV",
+ "sources": [
+  "The Boston Globe: https://www.bostonglobe.com/2026/12/31/world/fireworks-light-up-sydney-auckland-world-welcomes-2027-with-heightened-security/",
+  "Euronews: https://www.euronews.com/2027/01/01/europe-welcomes-2027-with-fireworks-grapes-and-hopes-for-peace",
+  "France 24: https://www.france24.com/en/culture/20261231-the-world-ushers-in-2027-with-fireworks-and-festivities"
+ ],
+ "image_queries": [
+  "Sydney Opera House fireworks",
+  "Lotte World Tower Seoul"
+ ],
+ "footage_queries": [
+  "Sydney Harbour fireworks",
+  "Paris Eiffel Tower fireworks",
+  "New York Times Square crowds",
+  "Seoul Lotte World Tower",
+  "Nairobi New Years Eve",
+  "Rome New Years Eve",
+  "Berlin New Years Eve",
+  "Tokyo skyline",
+  "London New Years Eve",
+  "Madrid New Years Eve"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "Rome's fireworks went ahead despite a mayoral ban.",
+   "src": "Euronews",
+   "vis": {
+    "type": "headline",
+    "kicker": "ROME BAN",
+    "big": "Fireworks Go Ahead | Despite Ban",
+    "subAt": "Rome's",
+    "photo": "img-0.jpg",
+    "see": "Colosseum Rome",
+    "credit": "File photo: Diliff, CC BY-SA 2.5"
+   }
+  },
+  {
+   "id": "01-number",
+   "text": "Sydney used 9 metric tons of pyrotechnics for a 12-minute display.",
+   "src": "The Boston Globe",
+   "vis": {
+    "type": "number",
+    "title": "Sydney Pyrotechnics",
+    "items": [
+     {
+      "value": "9",
+      "label": "metric tons",
+      "at": "9"
+     }
+    ],
+    "bg": "clip-2.mp4",
+    "credit": "FILE FOOTAGE: Long Vũ, 2019, CC BY 3.0"
+   }
+  },
+  {
+   "id": "02-headline",
+   "text": "Tokyo canceled a drone show countdown due to weather.",
+   "src": "The Boston Globe, France 24",
+   "vis": {
+    "type": "headline",
+    "kicker": "TOKYO WEATHER",
+    "big": "Drone Show Canceled | Due To Weather",
+    "subAt": "Tokyo",
+    "photo": "clip-0.mp4",
+    "see": "Tokyo skyline",
+    "credit": "FILE FOOTAGE: Long Vũ, 2019, CC BY 3.0"
+   }
+  },
+  {
+   "id": "03-number",
+   "text": "Paris mobilized 93,000 police across France.",
+   "src": "Euronews",
+   "vis": {
+    "type": "number",
+    "title": "French Security",
+    "items": [
+     {
+      "value": "93,000",
+      "label": "police mobilized",
+      "at": "93,000"
+     }
+    ],
+    "bg": "clip-0.mp4",
+    "credit": "FILE FOOTAGE: Long Vũ, 2019, CC BY 3.0"
+   }
+  },
+  {
+   "id": "04-quote",
+   "text": "Police say there were no specific credible threats to the New York event.",
+   "src": "The Boston Globe",
+   "vis": {
+    "type": "quote",
+    "quote": "There were no specific, credible threats to the event.",
+    "who": "Jessica Tisch, NYC Police Commissioner",
+    "at": "threats",
+    "bg": "clip-2.mp4",
+    "credit": "FILE FOOTAGE: Long Vũ, 2019, CC BY 3.0"
+   }
+  },
+  {
+   "id": "05-quote",
+   "text": "And Ukrainian President Volodymyr Zelensky said, Even a wounded Ukraine is still a lioness.",
+   "src": "Euronews",
+   "vis": {
+    "type": "quote",
+    "quote": "Even a wounded Ukraine is still a lioness.",
+    "who": "Volodymyr Zelensky, Ukrainian President",
+    "at": "said",
+    "bg": "clip-1.mp4",
+    "credit": "FILE FOOTAGE: Long Vũ, 2019, CC BY 3.0"
+   }
+  },
+  {
+   "text": "According to The Boston Globe, security personnel in New York City increased operations due to concerns stemming from the Iran war during the December 31, 2026 celebrations.",
+   "src": "The Boston Globe",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-1.mp4",
+    "caption": "New York City Security",
+    "see": "Times Square police",
+    "credit": "FILE FOOTAGE: Long Vũ, 2019, CC BY 3.0"
+   },
+   "id": "06-photo"
+  },
+  {
+   "id": "07-outro",
+   "text": "How do major cities balance massive celebrations with public security? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How do cities balance celebrations with security?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Diliff, CC BY-SA 2.5",
+   "page": "https://commons.wikimedia.org/wiki/File:Colosseum_in_Rome-April_2007-1-_copie_2B.jpg",
+   "title": "Colosseum in Rome-April 2007-1- copie 2B.jpg",
+   "q": "Colosseum Rome"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: Ruthsic, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Tokyo_skyline_seen_from_Tokyo_Skytree.jpg",
+   "title": "Tokyo skyline seen from Tokyo Skytree.jpg",
+   "q": "Tokyo skyline"
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: Mike Goren from New York, CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Police_Surround_Times_Square_1.jpg",
+   "title": "Police Surround Times Square 1.jpg",
+   "q": "Times Square police"
+  },
+  {
+   "file": "img-3.jpg",
+   "credit": "File photo: Greenpark79, CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:New_Year%E2%80%99s_fireworks_at_the_Sydney_Opera_House_(2).jpg",
+   "title": "New Year’s fireworks at the Sydney Opera House (2).jpg",
+   "q": "Sydney Opera House fireworks"
+  },
+  {
+   "file": "img-4.jpg",
+   "credit": "File photo: Tristan Surtel, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Seoul_Olympic_Park_from_Lotte_World_Tower_(cropped2).jpg",
+   "title": "Seoul Olympic Park from Lotte World Tower (cropped2).jpg",
+   "q": "Lotte World Tower Seoul"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: Long Vũ, 2019, CC BY 3.0",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:2018-2019_New_Year_Fireworks_in_Sydney_Australia_from_Milsons_Point.webm",
+   "title": "2018-2019 New Year Fireworks in Sydney Australia from Milsons Point.webm",
+   "q": "Sydney Harbour fireworks",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: Long Vũ, 2019, CC BY 3.0",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:2018-2019_New_Year_Fireworks_in_Sydney_Australia_from_Milsons_Point.webm",
+   "title": "2018-2019 New Year Fireworks in Sydney Australia from Milsons Point.webm",
+   "q": "Sydney Harbour fireworks",
+   "seg": 1
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "FILE FOOTAGE: Long Vũ, 2019, CC BY 3.0",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:2018-2019_New_Year_Fireworks_in_Sydney_Australia_from_Milsons_Point.webm",
+   "title": "2018-2019 New Year Fireworks in Sydney Australia from Milsons Point.webm",
+   "q": "Sydney Harbour fireworks",
+   "seg": 2
+  }
+ ],
+ "ms_voice": "en-US-Serena:DragonHDLatestNeural",
+ "ms_fallback": "en-US-SerenaMultilingualNeural",
+ "ms_rate": "+0%",
+ "ms_pitch": "+0Hz",
+ "ms_volume": "+0%",
+ "ms_punch": "soft"
+}
