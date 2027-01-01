@@ -1,0 +1,213 @@
+{
+ "id": "0739-short",
+ "flavor": "news",
+ "format": "short",
+ "style": "editorial",
+ "tone": "conflict",
+ "comp": "studio",
+ "voice": "ms:en-US-SerenaMultilingualNeural",
+ "date": "Jan 1, 2027",
+ "region": "Mar-a-Lago",
+ "title": "Trump Says Nothing Imminent On Iran Strikes #shorts",
+ "story": "Trump says 'nothing imminent' on Iran strikes as Tehran seeks regional talks",
+ "sources": [
+  "Telangana Today: https://telanganatoday.com/trump-says-no-iran-strikes-imminent",
+  "Arab News: https://www.arabnews.com/middle-east/donald-trump-says-iran-strikes-not-imminent-as-tehran-seeks-regional-talks-3018466",
+  "Newcastle Herald: https://www.newcastleherald.com.au/story/9415907/nothing-imminent-trump-cagey-on-iran-strikes/",
+  "Israel National News: https://www.israelnationalnews.com/news/440161",
+  "Yahoo: https://www.yahoo.com/news/politics/articles/trump-says-nothing-imminent-renewed-061826753.html"
+ ],
+ "image_queries": [
+  "Mar-a-Lago resort",
+  "Abbas Araqchi"
+ ],
+ "footage_queries": [
+  "Mar-a-Lago club",
+  "Donald Trump Florida",
+  "White House briefing room",
+  "Tehran street",
+  "Persian Gulf tanker",
+  "US Capitol building",
+  "Jerusalem street",
+  "Saudi Arabia city",
+  "Strait of Hormuz",
+  "United Nations flag"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "US President Donald Trump stated that nothing is imminent regarding new military strikes against Iran.",
+   "src": "Arab News",
+   "vis": {
+    "type": "headline",
+    "kicker": "US IRAN TENSION",
+    "big": "Nothing Imminent | On Strikes",
+    "sub": "Trump speaks on Iran",
+    "subAt": "Trump",
+    "photo": "clip-0.mp4",
+    "see": "Donald Trump",
+    "credit": "Footage: The White House, 2026, Public domain"
+   }
+  },
+  {
+   "id": "01-photo",
+   "text": "Trump met with his national security team at Mar-a-Lago to discuss military operations in the Middle East.",
+   "src": "Telangana Today",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-1.mp4",
+    "see": "Mar-a-Lago",
+    "caption": "Security meeting at Mar-a-Lago",
+    "at": "Mar-a-Lago",
+    "credit": "Footage: The White House, 2026, Public domain"
+   }
+  },
+  {
+   "id": "02-number",
+   "text": "Trump maintained that Iran is misbehaving as oil prices rose five percent on Thursday.",
+   "src": "Arab News",
+   "vis": {
+    "type": "number",
+    "title": "Oil Price Change",
+    "items": [
+     {
+      "value": "5%",
+      "label": "oil price rise",
+      "at": "five"
+     }
+    ],
+    "bg": "clip-2.mp4",
+    "credit": "Footage: The White House, 2026, Public domain"
+   }
+  },
+  {
+   "id": "03-quote",
+   "text": "Iran Foreign Minister Abbas Araqchi said, \"Do not threaten us. We are ready for war, more ready than any time before.\"",
+   "src": "Arab News, Newcastle Herald",
+   "vis": {
+    "type": "quote",
+    "quote": "Do not threaten us. We are ready for war, more ready than any time before",
+    "who": "Abbas Araqchi, Foreign Minister",
+    "at": "war",
+    "bg": "clip-4.mp4",
+    "credit": "FILE FOOTAGE: omidabouei, 2012, CC BY 3.0"
+   },
+   "say": "Iran Foreign Minister Abbas Ah-rahk-kee said, \"Do not threaten us. We are ready for war, more ready than any time before.\""
+  },
+  {
+   "id": "04-headline",
+   "text": "Iran plans to host a meeting with regional foreign ministers on Sunday.",
+   "src": "Arab News",
+   "vis": {
+    "type": "headline",
+    "kicker": "REGIONAL TALKS",
+    "big": "Iran Hosts | Regional Talks",
+    "sub": "Meeting on Sunday",
+    "subAt": "Sunday",
+    "photo": "clip-3.mp4",
+    "see": "Tehran",
+    "credit": "FILE FOOTAGE: omidabouei, 2012, CC BY 3.0"
+   }
+  },
+  {
+   "id": "05-outro",
+   "text": "How can regional talks prevent further escalation in the Middle East? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How can regional talks prevent further escalation?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Kevin McCarthy, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Kevin_McCarthy_visits_Mar-a-Lago_(January_3,_2020)_01.jpg",
+   "title": "Kevin McCarthy visits Mar-a-Lago (January 3, 2020) 01.jpg",
+   "q": "Mar-a-Lago"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "Footage: The White House, 2026, Public domain",
+   "old": false,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:President_Trump_Greets_the_President_of_the_Republic_of_Korea,_Dec._18,_2026.webm",
+   "title": "President Trump Greets the President of the Republic of Korea, Dec. 18, 2026.webm",
+   "q": "Donald Trump",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "Footage: The White House, 2026, Public domain",
+   "old": false,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:President_Trump_Greets_the_President_of_the_Republic_of_Korea,_Dec._18,_2026.webm",
+   "title": "President Trump Greets the President of the Republic of Korea, Dec. 18, 2026.webm",
+   "q": "Donald Trump",
+   "seg": 1
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "Footage: The White House, 2026, Public domain",
+   "old": false,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:President_Trump_Greets_the_President_of_the_Republic_of_Korea,_Dec._18,_2026.webm",
+   "title": "President Trump Greets the President of the Republic of Korea, Dec. 18, 2026.webm",
+   "q": "Donald Trump",
+   "seg": 2
+  },
+  {
+   "file": "clip-3.mp4",
+   "credit": "FILE FOOTAGE: omidabouei, 2012, CC BY 3.0",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Tehran_streets,_a_2012_video.webm",
+   "title": "Tehran streets, a 2012 video.webm",
+   "q": "Tehran",
+   "seg": 0
+  },
+  {
+   "file": "clip-4.mp4",
+   "credit": "FILE FOOTAGE: omidabouei, 2012, CC BY 3.0",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Tehran_streets,_a_2012_video.webm",
+   "title": "Tehran streets, a 2012 video.webm",
+   "q": "Tehran",
+   "seg": 1
+  },
+  {
+   "file": "clip-5.mp4",
+   "credit": "FILE FOOTAGE: omidabouei, 2012, CC BY 3.0",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Tehran_streets,_a_2012_video.webm",
+   "title": "Tehran streets, a 2012 video.webm",
+   "q": "Tehran",
+   "seg": 2
+  },
+  {
+   "file": "clip-6.mp4",
+   "credit": "FILE FOOTAGE: U.S. Central Command Public Affairs, 2026, Public domain (US government, DVIDS)",
+   "old": true,
+   "rel": true,
+   "page": "https://www.dvidshub.net/video/1014392/centcom-completes-another-wave-strikes-against-iran",
+   "title": "CENTCOM Completes Another Wave of Strikes Against Iran",
+   "q": "Strait of Hormuz",
+   "seg": 0
+  }
+ ],
+ "ipa": {
+  "Ah-rahk-kee": "ɑːɹˈɑːkki"
+ },
+ "ms_voice": "en-US-Serena:DragonHDLatestNeural",
+ "ms_fallback": "en-US-SerenaMultilingualNeural",
+ "ms_rate": "+0%",
+ "ms_pitch": "+0Hz",
+ "ms_volume": "+0%",
+ "ms_punch": "soft"
+}
