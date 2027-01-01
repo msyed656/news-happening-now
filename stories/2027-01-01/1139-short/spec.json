@@ -1,0 +1,315 @@
+{
+ "id": "1139-short",
+ "flavor": "care",
+ "format": "short",
+ "style": "editorial",
+ "tone": "conflict",
+ "comp": "studio",
+ "voice": "ms:en-US-BrianNeural",
+ "date": "Jan 1, 2027",
+ "region": "Washington",
+ "title": "Trump Weighs Iran Escalation As Oil Prices Surge #shorts",
+ "story": "As Trump Weighs Escalation Against Iran, Some Republicans Warn Him Not to",
+ "sources": [
+  "The Seattle Times: https://www.seattletimes.com/nation-world/nation-politics/as-trump-weighs-escalation-against-iran-some-republicans-warn-him-not-to/",
+  "Yahoo: https://www.yahoo.com/news/politics/articles/trump-weighs-fresh-iran-strikes-030216076.html",
+  "BBC: https://www.bbc.co.uk/news/articles/ckeqqr4qwpv7o?at_medium=RSS&at_campaign=rss",
+  "CNBC: https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html",
+  "Fox News: https://www.foxnews.com/world/tehran-says-revenge-khamenei-killing-certain-trump-weighs-iran-dust-off"
+ ],
+ "image_queries": [
+  "Donald Trump",
+  "Strait of Hormuz"
+ ],
+ "footage_queries": [
+  "Donald Trump",
+  "Mar-a-Lago",
+  "Strait of Hormuz",
+  "oil tanker",
+  "White House",
+  "US Capitol",
+  "Tehran",
+  "Iran military",
+  "Brent crude",
+  "Persian Gulf"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "President Trump considered a fresh wave of major military strikes against Iran at Mar-a-Lago.",
+   "src": "BBC, Fox News",
+   "vis": {
+    "type": "headline",
+    "kicker": "IRAN STRIKES",
+    "big": "Trump Weighs | Fresh Strikes",
+    "sub": "Mar-a-Lago meetings",
+    "subAt": "Mar-a-Lago",
+    "photo": "clip-4.mp4",
+    "see": "Mar-a-Lago",
+    "credit": "Footage: The White House, 2026, Public domain"
+   },
+   "say": "President Trump considered a fresh wave of major military strikes against Eye-rahn at Mah-ruh-lah-go."
+  },
+  {
+   "id": "01-number",
+   "text": "Oil prices surged after the reports, with Brent crude jumping 7 percent to close at $90.33 a barrel.",
+   "src": "CNBC",
+   "vis": {
+    "type": "number",
+    "title": "Brent Crude Price",
+    "items": [
+     {
+      "value": "7%",
+      "label": "price jump",
+      "at": "7"
+     },
+     {
+      "value": "$90.33",
+      "label": "per barrel",
+      "at": "$90.33"
+     }
+    ],
+    "bg": "clip-6.mp4",
+    "credit": "Footage: The White House, 2026, Public domain"
+   }
+  },
+  {
+   "id": "02-quote",
+   "text": "Iranian Foreign Minister Abbas Araghchi warned that their armed forces are locked and loaded for war.",
+   "src": "BBC, CNBC",
+   "vis": {
+    "type": "quote",
+    "quote": "Our Powerful Armed Forces are locked and loaded.",
+    "who": "Abbas Araghchi, Foreign Minister",
+    "at": "loaded",
+    "bg": "clip-7.mp4",
+    "credit": "Footage: The White House, 2026, Public domain"
+   },
+   "say": "Iranian Foreign Minister Ahb-ahs Ah-rahg-chee warned that their armed forces are locked and loaded for war."
+  },
+  {
+   "id": "03-headline",
+   "text": "Some Republicans warned Trump not to escalate, with Peter T. King saying the average voter is really tired of what’s happening in Iran.",
+   "src": "The Seattle Times",
+   "vis": {
+    "type": "headline",
+    "kicker": "REPUBLICAN WARNING",
+    "big": "GOP Warns | Against Escalation",
+    "sub": "Voters are tired",
+    "subAt": "warned",
+    "photo": "clip-5.mp4",
+    "see": "US Capitol",
+    "credit": "Footage: The White House, 2026, Public domain"
+   },
+   "say": "Some Republicans warned Trump not to escalate, with Peter T. King saying the average voter is really tired of what’s happening in Eye-rahn."
+  },
+  {
+   "id": "04-photo",
+   "text": "Trump publicly downplayed imminent action, saying Iran is misbehaving.",
+   "src": "BBC, Fox News",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-3.mp4",
+    "caption": "Trump downplays imminent action",
+    "at": "downplayed",
+    "see": "Donald Trump",
+    "credit": "Footage: The White House, 2026, Public domain"
+   },
+   "say": "Trump publicly downplayed imminent action, saying Eye-rahn is misbehaving."
+  },
+  {
+   "id": "05-outro",
+   "text": "How can diplomacy stop this crisis? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How can diplomacy stop this crisis?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Kevin McCarthy, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Kevin_McCarthy_visits_Mar-a-Lago_(January_3,_2020)_01.jpg",
+   "title": "Kevin McCarthy visits Mar-a-Lago (January 3, 2020) 01.jpg",
+   "q": "Mar-a-Lago"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: Martin Falbisoner, CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:US_Capitol_west_side.JPG",
+   "title": "US Capitol west side.JPG",
+   "q": "US Capitol"
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: The White House, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Donald_Trump_swearing_in_ceremony.jpg",
+   "title": "Donald Trump swearing in ceremony.jpg",
+   "q": "Donald Trump"
+  },
+  {
+   "file": "img-3.jpg",
+   "credit": "File photo: Almajidy, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Strait_of_Hormuz_ARZ.png",
+   "title": "Strait of Hormuz ARZ.png",
+   "q": "Strait of Hormuz"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: The White House, 2026, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:President_Trump_Gaggles_with_Press_at_a_Halloween_Party_at_Mar-a-Lago,_Oct._31,_2026.webm",
+   "title": "President Trump Gaggles with Press at a Halloween Party at Mar-a-Lago, Oct. 31, 2026.webm",
+   "q": "Mar-a-Lago",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: The White House, 2026, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:President_Trump_Gaggles_with_Press_at_a_Halloween_Party_at_Mar-a-Lago,_Oct._31,_2026.webm",
+   "title": "President Trump Gaggles with Press at a Halloween Party at Mar-a-Lago, Oct. 31, 2026.webm",
+   "q": "Mar-a-Lago",
+   "seg": 1
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "FILE FOOTAGE: The White House, 2026, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:President_Trump_Gaggles_with_Press_at_a_Halloween_Party_at_Mar-a-Lago,_Oct._31,_2026.webm",
+   "title": "President Trump Gaggles with Press at a Halloween Party at Mar-a-Lago, Oct. 31, 2026.webm",
+   "q": "Mar-a-Lago",
+   "seg": 2
+  },
+  {
+   "file": "clip-3.mp4",
+   "credit": "Footage: The White House, 2026, Public domain",
+   "old": false,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:President_Trump_and_the_First_Lady_Greet_G20_Leaders_and_Spouses.webm",
+   "title": "President Trump and the First Lady Greet G20 Leaders and Spouses.webm",
+   "q": "Donald Trump",
+   "seg": 0
+  },
+  {
+   "file": "clip-4.mp4",
+   "credit": "Footage: The White House, 2026, Public domain",
+   "old": false,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:President_Trump_and_the_First_Lady_Greet_G20_Leaders_and_Spouses.webm",
+   "title": "President Trump and the First Lady Greet G20 Leaders and Spouses.webm",
+   "q": "Donald Trump",
+   "seg": 1
+  },
+  {
+   "file": "clip-5.mp4",
+   "credit": "Footage: The White House, 2026, Public domain",
+   "old": false,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:President_Trump_and_the_First_Lady_Greet_G20_Leaders_and_Spouses.webm",
+   "title": "President Trump and the First Lady Greet G20 Leaders and Spouses.webm",
+   "q": "Donald Trump",
+   "seg": 2
+  },
+  {
+   "file": "clip-6.mp4",
+   "credit": "Footage: The White House, 2026, Public domain",
+   "old": false,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:President_Trump_Participates_in_a_G20_Welcome_Ceremony_and_Family_Photo,_Dec._14,_2026.webm",
+   "title": "President Trump Participates in a G20 Welcome Ceremony and Family Photo, Dec. 14, 2026.webm",
+   "q": "Donald Trump",
+   "seg": 0
+  },
+  {
+   "file": "clip-7.mp4",
+   "credit": "Footage: The White House, 2026, Public domain",
+   "old": false,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:President_Trump_Participates_in_a_G20_Welcome_Ceremony_and_Family_Photo,_Dec._14,_2026.webm",
+   "title": "President Trump Participates in a G20 Welcome Ceremony and Family Photo, Dec. 14, 2026.webm",
+   "q": "Donald Trump",
+   "seg": 1
+  },
+  {
+   "file": "clip-8.mp4",
+   "credit": "Footage: The White House, 2026, Public domain",
+   "old": false,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:President_Trump_Participates_in_a_G20_Welcome_Ceremony_and_Family_Photo,_Dec._14,_2026.webm",
+   "title": "President Trump Participates in a G20 Welcome Ceremony and Family Photo, Dec. 14, 2026.webm",
+   "q": "Donald Trump",
+   "seg": 2
+  },
+  {
+   "file": "clip-9.mp4",
+   "credit": "FILE FOOTAGE: U.S. Central Command Public Affairs, 2026, Public domain (US government, DVIDS)",
+   "old": true,
+   "rel": true,
+   "page": "https://www.dvidshub.net/video/1014392/centcom-completes-another-wave-strikes-against-iran",
+   "title": "CENTCOM Completes Another Wave of Strikes Against Iran",
+   "q": "Strait of Hormuz",
+   "seg": 0
+  },
+  {
+   "file": "clip-10.mp4",
+   "credit": "FILE FOOTAGE: United States Coast Guard, 2025, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:United_States_military_personnel_boarding_the_oil_tanker_Skipper.webm",
+   "title": "United States military personnel boarding the oil tanker Skipper.webm",
+   "q": "oil tanker",
+   "seg": 0
+  },
+  {
+   "file": "clip-11.mp4",
+   "credit": "FILE FOOTAGE: United States Coast Guard, 2025, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:United_States_military_personnel_boarding_the_oil_tanker_Skipper.webm",
+   "title": "United States military personnel boarding the oil tanker Skipper.webm",
+   "q": "oil tanker",
+   "seg": 1
+  },
+  {
+   "file": "clip-12.mp4",
+   "credit": "FILE FOOTAGE: United States Coast Guard, 2025, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:United_States_military_personnel_boarding_the_oil_tanker_Skipper.webm",
+   "title": "United States military personnel boarding the oil tanker Skipper.webm",
+   "q": "oil tanker",
+   "seg": 2
+  },
+  {
+   "file": "clip-13.mp4",
+   "credit": "FILE FOOTAGE: The Trump White House, 2025, Public domain",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:The_White_House_FIFA_Task_Force,_May_6,_2025.webm",
+   "title": "The White House FIFA Task Force, May 6, 2025.webm",
+   "q": "White House",
+   "seg": 0
+  }
+ ],
+ "ipa": {
+  "Eye-rahn": "aɪɹˈɑːn",
+  "Mah-ruh-lah-go": "mɑːɹəˈlɑːɡoʊ",
+  "Ahb-ahs": "ɑːbˈɑːs",
+  "Ah-rahg-chee": "ɑːɹˈɑːɡtʃi"
+ },
+ "ms_voice": "en-US-Brian:DragonHDLatestNeural",
+ "ms_fallback": "en-US-BrianNeural",
+ "ms_rate": "+0%",
+ "ms_pitch": "+0Hz",
+ "ms_volume": "+0%",
+ "ms_punch": "soft"
+}
