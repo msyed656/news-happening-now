@@ -1,0 +1,174 @@
+{
+ "id": "1309-short",
+ "flavor": "care",
+ "format": "short",
+ "style": "editorial",
+ "tone": "tragedy",
+ "comp": "studio",
+ "voice": "ms:en-US-SerenaMultilingualNeural",
+ "date": "Jan 1, 2027",
+ "region": "Gaza",
+ "title": "Israeli Strikes In Gaza Kill 15 Including Children #shorts",
+ "story": "Israeli attacks in Gaza kill 15, including two children",
+ "sources": [
+  "Arab News: https://www.arabnews.com/middle-east/israeli-strikes-in-gaza-kill-15-including-two-children-rescue-services-3018470",
+  "Fakti.bg: https://fakti.bg/en/world/1116538-more-than-10-killed-in-israeli-strikes-in-gaza-including-two-children",
+  "Egyptian Streets: https://egyptianstreets.com/2027/01/01/israeli-strikes-gaza-new-years-day-2027/",
+  "BBC: https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
+  "France 24: https://www.france24.com/en/14-killed-in-israeli-strikes-on-gaza"
+ ],
+ "image_queries": [
+  "Gaza Strip rubble",
+  "Deir al-Balah"
+ ],
+ "footage_queries": [
+  "Gaza rubble",
+  "Deir al-Balah",
+  "Jabalia refugee camp",
+  "Gaza City",
+  "Al-Shifa Hospital",
+  "Nuseirat refugee camp",
+  "Gaza rescue workers",
+  "Gaza medical services",
+  "Gaza street damage",
+  "Gaza humanitarian aid"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "Israeli strikes across Gaza killed 15 people on Friday, including two children, Arab News reports.",
+   "src": "Arab News",
+   "vis": {
+    "type": "headline",
+    "kicker": "GAZA ATTACKS",
+    "big": "15 Killed In Strikes",
+    "sub": "Children among the dead",
+    "subAt": "children",
+    "photo": "img-0.jpg",
+    "see": "Gaza Strip rubble",
+    "credit": "File photo: Ashraf Amra, CC BY-SA 3.0 igo"
+   }
+  },
+  {
+   "id": "01-photo",
+   "text": "Arab News reports that seven members of the Al-Khalili family died in a single house strike in Gaza City.",
+   "src": "Arab News",
+   "vis": {
+    "type": "photo",
+    "photo": "img-1.jpg",
+    "caption": "Strike hits Gaza City family",
+    "at": "strike",
+    "see": "Gaza City",
+    "credit": "File photo: OneArmedMan, Public domain"
+   }
+  },
+  {
+   "id": "02-quote",
+   "text": "A mourner told reporters, We lost a little boy.",
+   "src": "Arab News",
+   "vis": {
+    "type": "quote",
+    "quote": "We lost a little boy",
+    "who": "Ola Al-Khalili, mourner",
+    "at": "boy"
+   }
+  },
+  {
+   "id": "03-headline",
+   "text": "The Israeli military confirmed carrying out strikes against targets it identified as militants in Deir al-Balah and Gaza City.",
+   "src": "Egyptian Streets",
+   "vis": {
+    "type": "headline",
+    "kicker": "MILITARY ACTION",
+    "big": "Strikes Hit Deir al-Balah",
+    "sub": "Army targets militants",
+    "subAt": "targets",
+    "photo": "img-2.jpg",
+    "see": "Deir al-Balah",
+    "credit": "File photo: Voice of America, Public domain"
+   }
+  },
+  {
+   "id": "04-number",
+   "text": "Egyptian Streets notes that Defense Minister Avigdor Liberman gave international mediators until April 15 before Israel acts freely.",
+   "src": "Egyptian Streets",
+   "vis": {
+    "type": "number",
+    "title": "Deadline set",
+    "items": [
+     {
+      "value": "15",
+      "label": "April deadline",
+      "at": "15"
+     }
+    ]
+   }
+  },
+  {
+   "text": "Fakti.bg reports that seven members of the Al-Khalili family died in a single house strike in Gaza City on December 31, 2026.",
+   "src": "Fakti.bg",
+   "vis": {
+    "type": "photo",
+    "photo": "img-3.jpg",
+    "caption": "Al-Khalili Family Strike",
+    "see": "Al-Khalili family home",
+    "credit": "File photo: Ashraf Amra, CC BY-SA 3.0 igo"
+   },
+   "id": "05-photo"
+  },
+  {
+   "id": "06-outro",
+   "text": "How can diplomatic talks prevent these daily civilian casualties? Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How can talks prevent civilian casualties?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Ashraf Amra, CC BY-SA 3.0 igo",
+   "page": "https://commons.wikimedia.org/wiki/File:Palestinians_under_the_rubble_after_Israeli_airstrike_of_homes_in_the_Gaza_Strip.jpg",
+   "title": "Palestinians under the rubble after Israeli airstrike of homes in the Gaza Strip.jpg",
+   "q": "Gaza Strip rubble"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: OneArmedMan, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Gaza_City.JPG",
+   "title": "Gaza City.JPG",
+   "q": "Gaza City"
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: Voice of America, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Drone_Shows_Airstrike_Aftermath_in_Deir_al-Balah_1.png",
+   "title": "Drone Shows Airstrike Aftermath in Deir al-Balah 1.png",
+   "q": "Deir al-Balah"
+  },
+  {
+   "file": "img-3.jpg",
+   "credit": "File photo: Ashraf Amra, CC BY-SA 3.0 igo",
+   "page": "https://commons.wikimedia.org/wiki/File:Displaced_children_sit_on_the_rubble_of_their_destroyed_home_in_Nuseirat_camp,_Gaza_Strip.jpg",
+   "title": "Displaced children sit on the rubble of their destroyed home in Nuseirat camp, Gaza Strip.jpg",
+   "q": "Gaza Strip rubble"
+  },
+  {
+   "file": "img-4.jpg",
+   "credit": "File photo: Voice of America, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Drone_Shows_Airstrike_Aftermath_in_Deir_al-Balah_2.png",
+   "title": "Drone Shows Airstrike Aftermath in Deir al-Balah 2.png",
+   "q": "Deir al-Balah"
+  }
+ ],
+ "clips": [],
+ "ms_voice": "en-US-Serena:DragonHDLatestNeural",
+ "ms_fallback": "en-US-SerenaMultilingualNeural",
+ "ms_rate": "+0%",
+ "ms_pitch": "+0Hz",
+ "ms_volume": "+0%",
+ "ms_punch": "soft"
+}
