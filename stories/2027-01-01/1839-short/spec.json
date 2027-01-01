@@ -1,0 +1,167 @@
+{
+ "id": "1839-short",
+ "flavor": "mystery",
+ "format": "short",
+ "style": "editorial",
+ "tone": "tragedy",
+ "comp": "studio",
+ "voice": "ms:en-US-SerenaMultilingualNeural",
+ "date": "Jan 1, 2027",
+ "region": "Switzerland",
+ "title": "Mourners Mark Anniversary of Fatal Swiss Ski Resort Nightclub Fire #shorts",
+ "story": "Mourners gather at Swiss Alpine ski resort to mark anniversary of deadly nightclub fire",
+ "sources": [
+  "ABC News: https://abcnews.com/International/wireStory/mourners-gather-swiss-alpine-ski-resort-mark-anniversary-139295723",
+  "United News of Bangladesh: https://unb.com.bd/category/World/mourners-gather-in-swiss-resort-to-mark-anniversary-of-deadly-nightclub-fire/204096",
+  "France 24: https://www.france24.com/en/survivors-bereaved-mark-anniversary-of-deadly-crans-montana-bar-fire"
+ ],
+ "image_queries": [
+  "Crans-Montana",
+  "Swiss Alps"
+ ],
+ "footage_queries": [
+  "Switzerland ski resort",
+  "Swiss Alps",
+  "Crans-Montana village",
+  "Switzerland memorial",
+  "Swiss police",
+  "Switzerland mountains",
+  "Switzerland winter",
+  "Swiss town",
+  "Switzerland streets",
+  "Swiss landscape"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "Sparklers ignited acoustic foam on a ceiling less than 90 minutes into 2026, causing a deadly inferno.",
+   "src": "ABC News",
+   "vis": {
+    "type": "headline",
+    "kicker": "SWISS TRAGEDY",
+    "big": "Deadly Nightclub Fire | One Year Later",
+    "sub": "Sparklers sparked the blaze",
+    "subAt": "Sparklers",
+    "see": "Crans-Montana"
+   }
+  },
+  {
+   "id": "01-photo",
+   "text": "Mourners gathered in Crans-Montana on Friday to mark the anniversary with songs and memorial services.",
+   "src": "France 24",
+   "vis": {
+    "type": "photo",
+    "caption": "Services held in Crans-Montana",
+    "at": "Crans-Montana",
+    "see": "Swiss Alps",
+    "bg": "clip-0.mp4",
+    "credit": "FILE FOOTAGE: U.S. Department of State, 2019, Public domain (US government, DVIDS)"
+   }
+  },
+  {
+   "id": "02-number",
+   "text": "ABC News reports that 41 people were killed and 115 injured in the underground space.",
+   "src": "ABC News",
+   "vis": {
+    "type": "number",
+    "title": "Casualties",
+    "items": [
+     {
+      "value": "41",
+      "label": "killed",
+      "at": "41"
+     },
+     {
+      "value": "115",
+      "label": "injured",
+      "at": "115"
+     }
+    ]
+   }
+  },
+  {
+   "id": "03-quote",
+   "text": "Swiss President Ignazio Cassis said during the memorial that victims have a right to the truth and justice.",
+   "src": "ABC News",
+   "vis": {
+    "type": "quote",
+    "quote": "You have the right to the truth. You have the right to justice.",
+    "who": "Ignazio Cassis, Swiss President",
+    "at": "truth",
+    "photo": "clip-0.mp4",
+    "see": "Ignazio Cassis",
+    "credit": "FILE FOOTAGE: U.S. Department of State, 2019, Public domain (US government, DVIDS)",
+    "bg": "clip-0.mp4"
+   },
+   "say": "Swiss President eeg-NAHT-see-oh kuh-SEESE said during the memorial that victims have a right to the truth and justice."
+  },
+  {
+   "id": "04-number",
+   "text": "ABC News and United News of Bangladesh note that required annual fire safety checks had not been conducted since 2019.",
+   "src": "ABC News; United News of Bangladesh",
+   "vis": {
+    "type": "number",
+    "title": "Safety Checks",
+    "items": [
+     {
+      "value": "2019",
+      "label": "last check year",
+      "at": "2019"
+     }
+    ]
+   }
+  },
+  {
+   "id": "05-number",
+   "text": "Seventeen people are under investigation, and no charges have been filed yet.",
+   "src": "ABC News",
+   "vis": {
+    "type": "number",
+    "title": "Investigation",
+    "items": [
+     {
+      "value": "17",
+      "label": "under investigation",
+      "at": "Seventeen"
+     }
+    ]
+   }
+  },
+  {
+   "id": "06-outro",
+   "text": "How do we stop simple safety failures from costing lives? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How do we stop safety failures?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: U.S. Department of State, 2019, Public domain (US government, DVIDS)",
+   "old": true,
+   "rel": true,
+   "page": "https://www.dvidshub.net/video/658647/secretary-pompeo-meets-with-swiss-foreign-minister-ignazio-cassis",
+   "title": "Secretary Pompeo meets with Swiss Foreign Minister Ignazio Cassis",
+   "q": "Ignazio Cassis",
+   "seg": 0
+  }
+ ],
+ "ipa": {
+  "eeg-NAHT-see-oh": "iːɡnˈɑːtsioʊ",
+  "kuh-SEESE": "kæˈsiːs"
+ },
+ "pronunciation_hold": [
+  "Crans-Montana"
+ ],
+ "ms_voice": "en-US-Serena:DragonHDLatestNeural",
+ "ms_fallback": "en-US-SerenaMultilingualNeural",
+ "ms_rate": "+0%",
+ "ms_pitch": "+0Hz",
+ "ms_volume": "+0%",
+ "ms_punch": "soft"
+}
