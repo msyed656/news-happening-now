@@ -1,0 +1,189 @@
+{
+ "id": "0839-short",
+ "flavor": "care",
+ "format": "short",
+ "style": "journalism",
+ "tone": "tragedy",
+ "comp": "studio",
+ "voice": "ms:en-US-BrianNeural",
+ "date": "Jan 1, 2027",
+ "region": "Gurez Valley",
+ "title": "Kashmir Avalanche Buries Gurez Village Leaving Dozens Dead #shorts",
+ "story": "Kashmir avalanche: More than 30 dead and dozens missing after avalanche buries Gurez village",
+ "sources": [
+  "BBC: https://www.bbc.com/news/articles/cwlyy8dexke3o",
+  "BBC: https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
+  "The Guardian: https://www.theguardian.com/world/2026/dec/31/people-dead-in-kashmir-avalanche-gg-sheikh-heaviest-snowfall-in-decades",
+  "DW: https://www.dw.com/en/india-news-dozens-dead-after-avalanche-buries-kashmir-village/live-80323748?maca=en-rss-en-all-1573-rdf",
+  "Swarajya: https://swarajyamag.com/states/over-65-dead-many-missing-as-massive-avalanche-buries-village-in-jks-gurez-valley"
+ ],
+ "image_queries": [
+  "Gurez valley",
+  "Kashmir snow"
+ ],
+ "footage_queries": [
+  "Kashmir snow",
+  "Gurez valley",
+  "Indian army rescue",
+  "Kashmir avalanche",
+  "Jammu and Kashmir snow",
+  "Himalayan snowstorm",
+  "NDRF rescue",
+  "Indian Air Force helicopter",
+  "Bandipora district",
+  "Gund Gul Sheikh village"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "A massive avalanche has buried an entire village in the Gurez valley of Kashmir, leaving dozens dead.",
+   "src": "BBC",
+   "vis": {
+    "type": "headline",
+    "kicker": "KASHMIR AVALANCHE",
+    "big": "Village Buried | Dozens Dead",
+    "sub": "Remote Gurez valley struck",
+    "subAt": "Gurez",
+    "photo": "img-0.jpg",
+    "see": "Gurez valley",
+    "credit": "File photo: Journo Mohsin, CC BY-SA 4.0"
+   },
+   "say": "A massive avalanche has buried an entire village in the Goo-rez valley of Kashmir, leaving dozens dead."
+  },
+  {
+   "id": "01-number",
+   "text": "The Guardian and Swarajya report 28 bodies recovered, while more than 60 people remain missing.",
+   "src": "The Guardian, Swarajya",
+   "vis": {
+    "type": "number",
+    "title": "Casualties reported",
+    "items": [
+     {
+      "value": "30",
+      "label": "bodies recovered"
+     },
+     {
+      "value": "60",
+      "label": "missing people",
+      "at": "60"
+     }
+    ]
+   },
+   "say": "The Guardian and Swuh-rah-juh report 28 bodies recovered, while more than 60 people remain missing."
+  },
+  {
+   "id": "02-quote",
+   "text": "Chief Minister Omar Abdullah says, \"The death toll caused by the avalanche in GG Sheikh village is yet to be ascertained but all indications are that it will be around 60\"",
+   "src": "The Guardian",
+   "vis": {
+    "type": "quote",
+    "quote": "The death toll caused by the avalanche in GG Sheikh village is yet to be ascertained but all indications are that it will be around 60",
+    "who": "Omar Abdullah, Chief Minister",
+    "at": "60"
+   },
+   "say": "Chief Minister Omar Ab-doo-luh says, \"The death toll caused by the avalanche in GG Sheikh village is yet to be ascertained but all indications are that it will be around 60\""
+  },
+  {
+   "id": "03-photo",
+   "text": "Rescuers from the army, police, and disaster response forces are rushing to the remote Gund Gul Sheikh village.",
+   "src": "Swarajya",
+   "vis": {
+    "type": "photo",
+    "photo": "img-2.jpg",
+    "see": "Indian army snow rescue",
+    "caption": "Rescue teams deployed in deep snow",
+    "at": "rescuers",
+    "credit": "File photo: Journo Mohsin, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "04-list",
+   "text": "The BBC, The Guardian, DW, and Swarajya report that blocked roads, poor visibility, communication outages, and heavy snow are severely hampering rescue operations.",
+   "src": "BBC",
+   "vis": {
+    "type": "list",
+    "title": "Rescue hurdles",
+    "items": [
+     {
+      "label": "Blocked roads",
+      "at": "roads"
+     },
+     {
+      "label": "Poor visibility",
+      "at": "outages"
+     },
+     {
+      "label": "Heavy snow",
+      "at": "snow"
+     }
+    ]
+   },
+   "say": "The BBC, The Guardian, DW, and Swuh-rah-juh report that blocked roads, poor visibility, communication outages, and heavy snow are severely hampering rescue operations."
+  },
+  {
+   "id": "05-photo",
+   "text": "Protests broke out as residents allege slow government response, while officials hope improved weather will aid search efforts.",
+   "src": "BBC",
+   "vis": {
+    "type": "photo",
+    "photo": "img-1.jpg",
+    "see": "Kashmir winter",
+    "caption": "Weather delays search efforts",
+    "at": "weather",
+    "credit": "File photo: AdilAru, CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "06-outro",
+   "text": "How can authorities better protect remote mountain villages from extreme winter avalanches? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How to protect mountain villages from avalanches?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Journo Mohsin, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Gurez_Valley_06.jpg",
+   "title": "Gurez Valley 06.jpg",
+   "q": "Gurez valley"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: AdilAru, CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Aru_Valley_Kashmir_in_winter_view.jpg",
+   "title": "Aru Valley Kashmir in winter view.jpg",
+   "q": "Kashmir winter"
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: Journo Mohsin, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Gurez_Valley_01.jpg",
+   "title": "Gurez Valley 01.jpg",
+   "q": "Gurez valley"
+  },
+  {
+   "file": "img-3.jpg",
+   "credit": "File photo: Zahoor Bhat, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Snow_Clad_Hut_in_Gulmarg,_Jammu_%26_Kashmir.jpg",
+   "title": "Snow Clad Hut in Gulmarg, Jammu & Kashmir.jpg",
+   "q": "Kashmir snow"
+  }
+ ],
+ "clips": [],
+ "ipa": {
+  "Goo-rez": "ɡʊˈɹɛz",
+  "Swuh-rah-juh": "swəˈɹɑːdʒə",
+  "Ab-doo-luh": "æbˈdʊlə"
+ },
+ "ms_voice": "en-US-Brian:DragonHDLatestNeural",
+ "ms_fallback": "en-US-BrianNeural",
+ "ms_rate": "+0%",
+ "ms_pitch": "+0Hz",
+ "ms_volume": "+0%",
+ "ms_punch": "soft"
+}
