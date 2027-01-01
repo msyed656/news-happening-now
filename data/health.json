@@ -1,31 +1,6 @@
 {
  "checks": [
   {
-   "at": "2026-12-27T02:55:08.862Z",
-   "ok": false,
-   "problems": [
-    {
-     "what": "Run 52037437087 failed",
-     "detail": "The script did not pass the format gate.",
-     "fix": "retry",
-     "log": "make\tMake the video\t2026-12-27T02:44:13.7540464Z if (!out) throw new Error('script failed the format gate');\nmake\tMake the video\t2026-12-27T02:44:13.7542598Z Error: script failed the format gate\nmake\tMake the video\t2026-12-27T02:44:13.7643850Z ##[error]Process completed with exit code 1."
-    },
-    {
-     "what": "Run 52029243001 failed",
-     "detail": "No story passed the fact check this hour (fewer than 2 independent outlets). Nothing was published, on purpose.",
-     "fix": "retry",
-     "log": "make\tUNKNOWN STEP\t2026-12-27T00:38:48.8742969Z (node:3474) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.\nmake\tUNKNOWN STEP\t2026-12-27T00:39:14.0268049Z if (!story) throw new Error('no candidate had 2+ independent sources; nothing made');\nmake\tUNKNOWN STEP\t2026-12-27T00:39:14.0268960Z Error: no candidate had 2+ independent sources; nothing made\nmake\tUNKNOWN STEP\t2026-12-27T00:39:14.0364455Z ##[error]Process completed with exit code 1.\nmake\tUNKNOWN STEP\t2026-12-27T00:39:14.6673515Z ^[[36;1mgit commit -qm \"story: $(cat .last-story 2>/dev/null || echo failed run)\"^[[0m\nmake\tUNKNOWN STEP\t2026-12-27T00:39:14.6674283Z ^[[36;1m# several runs can finish together: retry, and on a clash keep this run's records (never fails the run)^[[0m"
-    },
-    {
-     "what": "Run 52028679848 failed",
-     "detail": "The script did not pass the format gate.",
-     "fix": "retry",
-     "log": " is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.\nmake\tUNKNOWN STEP\t2026-12-27T01:25:27.5221180Z if (!out) throw new Error('script failed the format gate');\nmake\tUNKNOWN STEP\t2026-12-27T01:25:27.5222005Z Error: script failed the format gate\nmake\tUNKNOWN STEP\t2026-12-27T01:25:27.5324868Z ##[error]Process completed with exit code 1.\nmake\tUNKNOWN STEP\t2026-12-27T01:25:28.1518565Z ^[[36;1mgit commit -qm \"story: $(cat .last-story 2>/dev/null || echo failed run)\"^[[0m\nmake\tUNKNOWN STEP\t2026-12-27T01:25:28.1519106Z ^[[36;1m# several runs can finish together: retry, and on a clash keep this run's records (never fails the run)^[[0m"
-    }
-   ],
-   "actions": []
-  },
-  {
    "at": "2026-12-27T03:10:25.489Z",
    "ok": false,
    "problems": [
@@ -9777,6 +9752,19 @@
      "detail": "Network or Gemini rate-limit hiccup.",
      "fix": "retry",
      "log": "make\tMake the video\t2027-01-01T16:09:44.2979166Z [TypeError: fetch failed] {\nmake\tMake the video\t2027-01-01T16:09:44.2982717Z   [cause]: HeadersTimeoutError: Headers Timeout Error\nmake\tMake the video\t2027-01-01T16:09:44.3077698Z ##[error]Process completed with exit code 1."
+    }
+   ],
+   "actions": []
+  },
+  {
+   "at": "2027-01-01T17:22:48.442Z",
+   "ok": false,
+   "problems": [
+    {
+     "what": "Run 53153433298 failed",
+     "detail": "Network or Gemini rate-limit hiccup.",
+     "fix": "retry",
+     "log": "make\tUNKNOWN STEP\t2027-01-01T16:04:19.6353217Z (node:4109) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.\nmake\tUNKNOWN STEP\t2027-01-01T16:09:44.2979169Z [TypeError: fetch failed] {\nmake\tUNKNOWN STEP\t2027-01-01T16:09:44.2982726Z   [cause]: HeadersTimeoutError: Headers Timeout Error\nmake\tUNKNOWN STEP\t2027-01-01T16:09:44.3077707Z ##[error]Process completed with exit code 1.\nmake\tUNKNOWN STEP\t2027-01-01T16:09:44.9362776Z ^[[36;1mgit commit -qm \"story: $(cat .last-story 2>/dev/null || echo failed run)\"^[[0m\nmake\tUNKNOWN STEP\t2027-01-01T16:09:44.9363125Z ^[[36;1m# several runs can finish together: retry, and on a clash keep this run's records (never fails the run)^[[0m"
     }
    ],
    "actions": []
