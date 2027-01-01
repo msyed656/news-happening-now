@@ -1,0 +1,267 @@
+{
+ "id": "0939-short",
+ "flavor": "mystery",
+ "format": "short",
+ "style": "journalism",
+ "tone": "tragedy",
+ "comp": "studio",
+ "voice": "ms:en-US-SerenaMultilingualNeural",
+ "date": "Jan 1, 2027",
+ "region": "Ukraine",
+ "title": "Russia Made Almost No Territorial Advances In Ukraine In 2026 #shorts",
+ "story": "Ukraine war briefing: Russia made almost no battlefield advances in 2026, analysis shows",
+ "sources": [
+  "The Guardian: https://www.theguardian.com/world/2027/jan/01/ukraine-war-briefing-russia-made-almost-no-battlefield-advances-in-2026-isw-analysis",
+  "Euronews: https://www.euronews.com/2027/01/01/russia-made-almost-no-advances-in-ukraine-in-2026-analysis-of-isw-data-shows",
+  "The Independent: https://www.independent.co.uk/news/world/europe/ukraine-russia-war-live-putin-zelensky-frontline-gains-ceasefire-b3110927.html"
+ ],
+ "image_queries": [
+  "Volodymyr Zelenskyy",
+  "Kyiv skyline"
+ ],
+ "footage_queries": [
+  "Kyiv street",
+  "Ukraine frontline",
+  "Donetsk oblast",
+  "Kharkiv street",
+  "Moscow Kremlin",
+  "Belarus border",
+  "EU flag Brussels",
+  "Ukrainian soldier",
+  "Russian soldier",
+  "Zelenskyy address"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "Russia made less than 70 square kilometres of territorial advances in Ukraine in 2026.",
+   "src": "The Guardian",
+   "vis": {
+    "type": "headline",
+    "kicker": "BATTLEFIELD DATA",
+    "big": "Under 70 Sq Km | Gained In 2026",
+    "sub": "Smallest annual advance since invasion",
+    "subAt": "70",
+    "photo": "img-0.jpg",
+    "see": "Ukraine frontline",
+    "credit": "File photo: L-BBE, CC BY 3.0"
+   },
+   "say": "Russia made less than 70 square kuh-lah-muh-terz of territorial advances in Ukraine in 2026."
+  },
+  {
+   "id": "01-photo",
+   "text": "And a US-brokered New Year ceasefire went into effect, though both sides accused each other of violations.",
+   "src": "The Guardian",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-3.mp4",
+    "see": "Kyiv street",
+    "caption": "New Year ceasefire",
+    "at": "ceasefire",
+    "credit": "FILE FOOTAGE: State Emergency Service of Ukraine, 2022, CC BY 4.0"
+   }
+  },
+  {
+   "id": "02-headline",
+   "text": "Ukraine's army says ceasefire violations killed six civilians and injured 15 others.",
+   "src": "The Independent",
+   "vis": {
+    "type": "headline",
+    "kicker": "VIOLATIONS",
+    "big": "Army Reports | 6 Civilians Killed",
+    "sub": "Ongoing attacks on positions",
+    "subAt": "killed",
+    "photo": "clip-0.mp4",
+    "see": "Ukrainian soldier",
+    "credit": "FILE FOOTAGE: State Emergency Service of Ukraine, 2022, CC BY 4.0"
+   }
+  },
+  {
+   "id": "03-photo",
+   "text": "Moscow says a total of 420 violations were recorded by Russia.",
+   "src": "The Guardian",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-1.mp4",
+    "see": "Moscow Kremlin",
+    "caption": "Moscow statement",
+    "at": "Moscow",
+    "credit": "FILE FOOTAGE: State Emergency Service of Ukraine, 2022, CC BY 4.0"
+   }
+  },
+  {
+   "id": "04-photo",
+   "text": "Russia and Ukraine also conducted large-scale prisoner exchanges, returning thousands of personnel home.",
+   "src": "Eurornews",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-2.mp4",
+    "see": "Belarus border",
+    "caption": "Prisoner exchanges",
+    "at": "exchanges",
+    "credit": "FILE FOOTAGE: State Emergency Service of Ukraine, 2022, CC BY 4.0"
+   }
+  },
+  {
+   "id": "05-photo",
+   "text": "Meanwhile, the European Union ended imports of Russian liquefied natural gas.",
+   "src": "The Guardian",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-4.mp4",
+    "see": "EU flag Brussels",
+    "caption": "EU ends LNG imports",
+    "at": "Union",
+    "credit": "FILE FOOTAGE: State Emergency Service of Ukraine, 2022, CC BY 4.0"
+   }
+  },
+  {
+   "id": "06-outro",
+   "text": "What does this static frontline mean for the conflict next year? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "What does this static frontline mean?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: L-BBE, CC BY 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Ukraine_frontline_-_panoramio.jpg",
+   "title": "Ukraine frontline - panoramio.jpg",
+   "q": "Ukraine frontline"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: RajatonRakkaus, CC0",
+   "page": "https://commons.wikimedia.org/wiki/File:Kyiv_Zhylianska_street_sign_03.jpg",
+   "title": "Kyiv Zhylianska street sign 03.jpg",
+   "q": "Kyiv street"
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: iMahesh, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Brussels_Town_Hall_-_Close-up_view_of_the_lower_tower_base_and_facade_with_the_Belgian_and_EU_flags.jpg",
+   "title": "Brussels Town Hall - Close-up view of the lower tower base and facade with the Belgian and EU flags.jpg",
+   "q": "EU flag Brussels"
+  },
+  {
+   "file": "img-3.jpg",
+   "credit": "File photo: Ministry of Foreign Affairs Republic of Poland, CC BY 3.0 pl",
+   "page": "https://commons.wikimedia.org/wiki/File:Volodymyr_Zelenskyy,_Rados%C5%82aw_Sikorski.jpg",
+   "title": "Volodymyr Zelenskyy, Radosław Sikorski.jpg",
+   "q": "Volodymyr Zelenskyy"
+  },
+  {
+   "file": "img-4.jpg",
+   "credit": "File photo: Sergey Galyonkin from Raleigh, USA, CC BY-SA 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Kyiv_skyline_(15688086793).jpg",
+   "title": "Kyiv skyline (15688086793).jpg",
+   "q": "Kyiv skyline"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: State Emergency Service of Ukraine, 2022, CC BY 4.0",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Main_Directorate_of_the_State_Emergency_Service_of_Ukraine_in_Donetsk_Oblast_after_Russian_shelling.webm",
+   "title": "Main Directorate of the State Emergency Service of Ukraine in Donetsk Oblast after Russian shelling.webm",
+   "q": "Donetsk oblast",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: State Emergency Service of Ukraine, 2022, CC BY 4.0",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Main_Directorate_of_the_State_Emergency_Service_of_Ukraine_in_Donetsk_Oblast_after_Russian_shelling.webm",
+   "title": "Main Directorate of the State Emergency Service of Ukraine in Donetsk Oblast after Russian shelling.webm",
+   "q": "Donetsk oblast",
+   "seg": 1
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "FILE FOOTAGE: State Emergency Service of Ukraine, 2022, CC BY 4.0",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Main_Directorate_of_the_State_Emergency_Service_of_Ukraine_in_Donetsk_Oblast_after_Russian_shelling.webm",
+   "title": "Main Directorate of the State Emergency Service of Ukraine in Donetsk Oblast after Russian shelling.webm",
+   "q": "Donetsk oblast",
+   "seg": 2
+  },
+  {
+   "file": "clip-3.mp4",
+   "credit": "FILE FOOTAGE: State Emergency Service of Ukraine, 2022, CC BY 4.0",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:House_in_Kharkiv_(8_Svobody_Street)_after_Russian_shelling_on_14_March_2022.webm",
+   "title": "House in Kharkiv (8 Svobody Street) after Russian shelling on 14 March 2022.webm",
+   "q": "Kharkiv street",
+   "seg": 0
+  },
+  {
+   "file": "clip-4.mp4",
+   "credit": "FILE FOOTAGE: State Emergency Service of Ukraine, 2022, CC BY 4.0",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:House_in_Kharkiv_(8_Svobody_Street)_after_Russian_shelling_on_14_March_2022.webm",
+   "title": "House in Kharkiv (8 Svobody Street) after Russian shelling on 14 March 2022.webm",
+   "q": "Kharkiv street",
+   "seg": 1
+  },
+  {
+   "file": "clip-5.mp4",
+   "credit": "FILE FOOTAGE: State Emergency Service of Ukraine, 2022, CC BY 4.0",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:House_in_Kharkiv_(8_Svobody_Street)_after_Russian_shelling_on_14_March_2022.webm",
+   "title": "House in Kharkiv (8 Svobody Street) after Russian shelling on 14 March 2022.webm",
+   "q": "Kharkiv street",
+   "seg": 2
+  },
+  {
+   "file": "clip-6.mp4",
+   "credit": "FILE FOOTAGE: Ukrinform TV, 2023, CC BY 3.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Volodymyr_Zelenskyy_met_with_Justin_Trudeau_-_%D0%92%D0%BE%D0%BB%D0%BE%D0%B4%D0%B8%D0%BC%D0%B8%D1%80_%D0%97%D0%B5%D0%BB%D0%B5%D0%BD%D1%81%D1%8C%D0%BA%D0%B8%D0%B9_%D0%B7%D1%83%D1%81%D1%82%D1%80%D1%96%D0%B2%D1%81%D1%8F_%D0%B7_%D0%94%D0%B6%D0%B0%D1%81%D1%82%D1%96%D0%BD%D0%BE%D0%BC_%D0%A2%D1%80%D1%8E%D0%B4%D0%BE.webm",
+   "title": "Volodymyr Zelenskyy met with Justin Trudeau - Володимир Зеленський зустрівся з Джастіном Трюдо.webm",
+   "q": "Volodymyr Zelenskyy",
+   "seg": 0
+  },
+  {
+   "file": "clip-7.mp4",
+   "credit": "FILE FOOTAGE: Ukrinform TV, 2023, CC BY 3.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Volodymyr_Zelenskyy_met_with_Justin_Trudeau_-_%D0%92%D0%BE%D0%BB%D0%BE%D0%B4%D0%B8%D0%BC%D0%B8%D1%80_%D0%97%D0%B5%D0%BB%D0%B5%D0%BD%D1%81%D1%8C%D0%BA%D0%B8%D0%B9_%D0%B7%D1%83%D1%81%D1%82%D1%80%D1%96%D0%B2%D1%81%D1%8F_%D0%B7_%D0%94%D0%B6%D0%B0%D1%81%D1%82%D1%96%D0%BD%D0%BE%D0%BC_%D0%A2%D1%80%D1%8E%D0%B4%D0%BE.webm",
+   "title": "Volodymyr Zelenskyy met with Justin Trudeau - Володимир Зеленський зустрівся з Джастіном Трюдо.webm",
+   "q": "Volodymyr Zelenskyy",
+   "seg": 1
+  },
+  {
+   "file": "clip-8.mp4",
+   "credit": "FILE FOOTAGE: Ukrinform TV, 2023, CC BY 3.0",
+   "old": true,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Volodymyr_Zelenskyy_met_with_Justin_Trudeau_-_%D0%92%D0%BE%D0%BB%D0%BE%D0%B4%D0%B8%D0%BC%D0%B8%D1%80_%D0%97%D0%B5%D0%BB%D0%B5%D0%BD%D1%81%D1%8C%D0%BA%D0%B8%D0%B9_%D0%B7%D1%83%D1%81%D1%82%D1%80%D1%96%D0%B2%D1%81%D1%8F_%D0%B7_%D0%94%D0%B6%D0%B0%D1%81%D1%82%D1%96%D0%BD%D0%BE%D0%BC_%D0%A2%D1%80%D1%8E%D0%B4%D0%BE.webm",
+   "title": "Volodymyr Zelenskyy met with Justin Trudeau - Володимир Зеленський зустрівся з Джастіном Трюдо.webm",
+   "q": "Volodymyr Zelenskyy",
+   "seg": 2
+  }
+ ],
+ "ipa": {
+  "kuh-lah-muh-terz": "kəˈlɑːmətəɹz"
+ },
+ "ms_voice": "en-US-Serena:DragonHDLatestNeural",
+ "ms_fallback": "en-US-SerenaMultilingualNeural",
+ "ms_rate": "+0%",
+ "ms_pitch": "+0Hz",
+ "ms_volume": "+0%",
+ "ms_punch": "soft"
+}
