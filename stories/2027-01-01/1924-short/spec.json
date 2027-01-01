@@ -1,0 +1,207 @@
+{
+ "id": "1924-short",
+ "flavor": "news",
+ "format": "short",
+ "style": "editorial",
+ "tone": "conflict",
+ "comp": "studio",
+ "voice": "ms:en-US-SerenaMultilingualNeural",
+ "date": "Jan 1, 2027",
+ "region": "Cuba",
+ "title": "US Strikes Cuba Drone Facility As Trump Claims Offensive Program #shorts",
+ "story": "Cuba says drones built at bombed military site were strictly for defense",
+ "sources": [
+  "LBC: https://www.lbc.co.uk/article/cuba-trump-drone-bombed-military-5HjdqBq_2/",
+  "CBS News: https://www.cbsnews.com/news/cuba-says-drones-bombed-military-site-defensive/",
+  "Outlook India: https://www.outlookindia.com/international/cuba-says-drones-built-at-us-bombed-military-site-were-for-defence-not-attack",
+  "NBC 6 South Florida: https://www.nbcmiami.com/news/local/cuba/cuba-confirms-it-was-manufacturing-drones-at-site-bombed-by-u-s/3906332/",
+  "RTÉ Ireland: https://www.rte.ie/news/world/2027/0101/1604479-cuba-castro/"
+ ],
+ "image_queries": [
+  "Havana skyline",
+  "Port of Havana"
+ ],
+ "footage_queries": [
+  "Havana shipyard Cuba",
+  "Granma military complex Cuba",
+  "Regla Havana Cuba",
+  "Revolution Square Havana",
+  "F-35 fighter jet",
+  "US military airstrike",
+  "Port of Havana Cuba",
+  "Havana Cuba streets",
+  "Cuban flag Havana",
+  "Havana military parade"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "Four F-35 fighter jets bombed a military complex in Havana.",
+   "src": "CBS News",
+   "vis": {
+    "type": "headline",
+    "kicker": "HAVANA STRIKES",
+    "big": "F-35 Jets Bomb | Military Complex",
+    "sub": "Four warplanes dropped 16 bombs in the early hours.",
+    "subAt": "Four",
+    "photo": "img-0.jpg",
+    "see": "Port of Havana",
+    "credit": "File photo: Detroit Publishing Co., Public domain"
+   }
+  },
+  {
+   "id": "01-headline",
+   "text": "Cuba confirmed for the first time that drones were made at the site.",
+   "src": "Outlook India",
+   "vis": {
+    "type": "headline",
+    "kicker": "DRONE PRODUCTION",
+    "big": "Cuba Confirms | Drone Facility",
+    "sub": "Wreckage was partially removed by trucks before journalists arrived.",
+    "subAt": "drones",
+    "photo": "img-1.jpg",
+    "see": "Havana skyline",
+    "credit": "File photo: Flickr User: Kuhnmi, CC BY 2.0"
+   }
+  },
+  {
+   "id": "02-quote",
+   "text": "Capt. Lazaro Hernandez Gomez stated the technology was purely defensive and not offensive.",
+   "src": "RTÉ Ireland",
+   "vis": {
+    "type": "headline",
+    "big": "Capt. Lazaro Hernandez Gomez",
+    "sub": "",
+    "photo": "clip-1.mp4",
+    "see": "Capt. Lazaro Hernandez Gomez",
+    "credit": "Footage: The White House, 2027, Public domain"
+   }
+  },
+  {
+   "id": "03-number",
+   "text": "The facility held up to 30 air and 50 naval drones.",
+   "src": "NBC 6 South Florida",
+   "vis": {
+    "type": "number",
+    "title": "Facility Drones",
+    "items": [
+     {
+      "value": "30",
+      "label": "air drones",
+      "at": "30"
+     },
+     {
+      "value": "50",
+      "label": "naval drones",
+      "at": "50"
+     }
+    ],
+    "bg": "clip-0.mp4",
+    "credit": "Footage: The White House, 2027, Public domain"
+   }
+  },
+  {
+   "id": "04-photo",
+   "text": "President Trump stated the United States could take further action if talks fail.",
+   "src": "CBS News",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-0.mp4",
+    "caption": "U.S. warning of further action",
+    "see": "Donald Trump",
+    "at": "further",
+    "credit": "Footage: The White House, 2027, Public domain"
+   }
+  },
+  {
+   "text": "According to CBS News, human rights groups reported the detentions of seven dissidents following the December airstrike in Regla.",
+   "src": "CBS News",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-2.mp4",
+    "caption": "Dissident Detentions Reported",
+    "see": "dissidents detained",
+    "credit": "Footage: The White House, 2027, Public domain"
+   },
+   "id": "05-photo"
+  },
+  {
+   "id": "06-outro",
+   "text": "What does this escalation change for US-Cuba relations? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "What does this escalation change?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Detroit Publishing Co., Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Havana_-_Entrance_to_the_port_(1900).jpg",
+   "title": "Havana - Entrance to the port (1900).jpg",
+   "q": "Port of Havana"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: Flickr User: Kuhnmi, CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Skyline_of_Vedado_Neighborhood_in_Havana,_Cuba.jpg",
+   "title": "Skyline of Vedado Neighborhood in Havana, Cuba.jpg",
+   "q": "Havana skyline"
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: Elizabeth K. Joseph from San Francisco, United States, CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Skyline_of_Havana_DSC01711_(37621328844).jpg",
+   "title": "Skyline of Havana DSC01711 (37621328844).jpg",
+   "q": "Havana skyline"
+  },
+  {
+   "file": "img-3.jpg",
+   "credit": "File photo: Wiki.cullin, CC0",
+   "page": "https://commons.wikimedia.org/wiki/File:Street_view_toward_the_Port_of_Havana_building,_Old_Havana.jpg",
+   "title": "Street view toward the Port of Havana building, Old Havana.jpg",
+   "q": "Port of Havana"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "Footage: The White House, 2027, Public domain",
+   "old": false,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:President_Trump_Attends_a_New_Year%27s_Eve_Celebration.webm",
+   "title": "President Trump Attends a New Year's Eve Celebration.webm",
+   "q": "Donald Trump",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "Footage: The White House, 2027, Public domain",
+   "old": false,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:President_Trump_Attends_a_New_Year%27s_Eve_Celebration.webm",
+   "title": "President Trump Attends a New Year's Eve Celebration.webm",
+   "q": "Donald Trump",
+   "seg": 1
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "Footage: The White House, 2027, Public domain",
+   "old": false,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:President_Trump_Attends_a_New_Year%27s_Eve_Celebration.webm",
+   "title": "President Trump Attends a New Year's Eve Celebration.webm",
+   "q": "Donald Trump",
+   "seg": 2
+  }
+ ],
+ "ms_voice": "en-US-Serena:DragonHDLatestNeural",
+ "ms_fallback": "en-US-SerenaMultilingualNeural",
+ "ms_rate": "+0%",
+ "ms_pitch": "+0Hz",
+ "ms_volume": "+0%",
+ "ms_punch": "soft"
+}
