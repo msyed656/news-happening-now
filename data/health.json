@@ -1,31 +1,6 @@
 {
  "checks": [
   {
-   "at": "2026-12-27T03:39:26.303Z",
-   "ok": false,
-   "problems": [
-    {
-     "what": "Run 52048454980 failed",
-     "detail": "No story passed the fact check this hour (fewer than 2 independent outlets). Nothing was published, on purpose.",
-     "fix": "retry",
-     "log": "make\tMake the video\t2026-12-27T03:38:31.1873748Z if (!story) throw new Error('no candidate had 2+ independent sources; nothing made');\nmake\tMake the video\t2026-12-27T03:38:31.1874872Z Error: no candidate had 2+ independent sources; nothing made\nmake\tMake the video\t2026-12-27T03:38:31.1997740Z ##[error]Process completed with exit code 1."
-    },
-    {
-     "what": "Run 52045380427 failed",
-     "detail": "No story passed the fact check this hour (fewer than 2 independent outlets). Nothing was published, on purpose.",
-     "fix": "retry",
-     "log": "make\tMake the video\t2026-12-27T03:09:18.9230816Z if (!cands.length && !process.env.BRIEF) throw new Error('no new trending world story found');\nmake\tMake the video\t2026-12-27T03:09:18.9231521Z Error: no new trending world story found\nmake\tMake the video\t2026-12-27T03:09:18.9277987Z ##[error]Process completed with exit code 1."
-    },
-    {
-     "what": "Run 52037437087 failed",
-     "detail": "The script did not pass the format gate.",
-     "fix": "retry",
-     "log": "make\tMake the video\t2026-12-27T02:44:13.7540464Z if (!out) throw new Error('script failed the format gate');\nmake\tMake the video\t2026-12-27T02:44:13.7542598Z Error: script failed the format gate\nmake\tMake the video\t2026-12-27T02:44:13.7643850Z ##[error]Process completed with exit code 1."
-    }
-   ],
-   "actions": []
-  },
-  {
    "at": "2026-12-27T03:51:12.751Z",
    "ok": false,
    "problems": [
@@ -9762,7 +9737,13 @@
     }
    ],
    "actions": []
+  },
+  {
+   "at": "2027-01-01T17:57:54.374Z",
+   "ok": true,
+   "problems": [],
+   "actions": []
   }
  ],
- "status": "Run 53153433298 failed"
+ "status": "healthy"
 }
