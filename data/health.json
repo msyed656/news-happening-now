@@ -1,29 +1,6 @@
 {
  "checks": [
   {
-   "at": "2026-12-27T06:41:33.679Z",
-   "ok": false,
-   "problems": [
-    {
-     "what": "4-hourly long-form is late",
-     "detail": "last one uploaded 6.8 h ago: https://youtube.com/shorts/g64-UtsWJeE"
-    },
-    {
-     "what": "Run 52066935705 failed",
-     "detail": "No story passed the fact check this hour (fewer than 2 independent outlets). Nothing was published, on purpose.",
-     "fix": "retry",
-     "log": "make\tMake the video\t2026-12-27T06:38:44.2874330Z if (!story) throw new Error('no candidate had 2+ independent sources; nothing made');\nmake\tMake the video\t2026-12-27T06:38:44.2875793Z Error: no candidate had 2+ independent sources; nothing made\nmake\tMake the video\t2026-12-27T06:38:44.2981322Z ##[error]Process completed with exit code 1."
-    },
-    {
-     "what": "Run 52054107586 failed",
-     "detail": "Azure voice failed: check AZURE_SPEECH_KEY / region, or the free monthly limit.",
-     "fix": "human",
-     "log": "make\tUNKNOWN STEP\t2026-12-27T05:23:18.0669868Z (node:4389) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.\nmake\tUNKNOWN STEP\t2026-12-27T05:24:38.3673410Z if (!out) throw new Error('script failed the format gate');\nmake\tUNKNOWN STEP\t2026-12-27T05:24:38.3675129Z Error: script failed the format gate\nmake\tUNKNOWN STEP\t2026-12-27T05:24:38.3754699Z ##[error]Process completed with exit code 1.\nmake\tUNKNOWN STEP\t2026-12-27T05:24:39.2007327Z ^[[36;1mgit commit -qm \"story: $(cat .last-story 2>/dev/null || echo failed run)\"^[[0m\nmake\tUNKNOWN STEP\t2026-12-27T05:24:39.2008214Z ^[[36;1m# several runs can finish together: retry, and on a clash keep this run's records (never fails the run)^[[0m"
-    }
-   ],
-   "actions": []
-  },
-  {
    "at": "2026-12-27T06:45:13.393Z",
    "ok": false,
    "problems": [
@@ -9643,7 +9620,26 @@
     }
    ],
    "actions": []
+  },
+  {
+   "at": "2027-01-01T20:07:25.959Z",
+   "ok": false,
+   "problems": [
+    {
+     "what": "Run 53190115339 failed",
+     "detail": "The script did not pass the format gate.",
+     "fix": "retry",
+     "log": "make\tMake the video\t2027-01-01T19:50:43.2321604Z if (!out) throw new Error('script failed the format gate');\nmake\tMake the video\t2027-01-01T19:50:43.2322265Z Error: script failed the format gate\nmake\tMake the video\t2027-01-01T19:50:43.2434564Z ##[error]Process completed with exit code 1."
+    },
+    {
+     "what": "Run 53182317958 failed",
+     "detail": "No story passed the fact check this hour (fewer than 2 independent outlets). Nothing was published, on purpose.",
+     "fix": "retry",
+     "log": "make\tMake the video\t2027-01-01T20:04:48.7923758Z if (!story) throw new Error('no candidate had 2+ independent sources; nothing made');\nmake\tMake the video\t2027-01-01T20:04:48.7925681Z Error: no candidate had 2+ independent sources; nothing made\nmake\tMake the video\t2027-01-01T20:04:48.8003983Z ##[error]Process completed with exit code 1."
+    }
+   ],
+   "actions": []
   }
  ],
- "status": "Run 53190115339 failed; Run 53177975972 failed; Run 53172541288 failed"
+ "status": "Run 53190115339 failed; Run 53182317958 failed"
 }
