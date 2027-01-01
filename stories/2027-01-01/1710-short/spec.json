@@ -1,0 +1,270 @@
+{
+ "id": "1710-short",
+ "flavor": "mystery",
+ "format": "short",
+ "style": "journalism",
+ "tone": "conflict",
+ "comp": "studio",
+ "voice": "ms:en-US-SerenaMultilingualNeural",
+ "date": "Jan 1, 2027",
+ "region": "Cuba",
+ "title": "Trump Expects Castros To Leave Cuba After Havana Port Strikes #shorts",
+ "story": "Trump says he expects Castros to leave Cuba at New Year's Eve bash",
+ "sources": [
+  "Yahoo: https://www.yahoo.com/news/politics/articles/trump-castros-leave-cuba-102501534.html",
+  "1news.az: https://1news.az/en/news/20270101092505990-Trump-expects-the-Castro-family-to-leave-Cuba",
+  "BBC: https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
+  "France 24: https://www.france24.com/en/americas/20270101-raul-castro-says-cuba-can-overcome-as-trump-warns-castros-will-leave",
+  "The Independent: https://www.independent.co.uk/news/world/americas/cuba-trump-strikes-havana-live-updates-b3110941.html"
+ ],
+ "image_queries": [
+  "Havana harbor",
+  "Donald Trump"
+ ],
+ "footage_queries": [
+  "Havana port",
+  "Mar-a-Lago",
+  "Donald Trump",
+  "Raul Castro",
+  "Miguel Diaz-Canel",
+  "Havana skyline",
+  "US Navy ship",
+  "Cuba flag",
+  "Havana shipyard",
+  "White House"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "US President Donald Trump says he expects the Castro family to leave Cuba after strikes hit a Havana shipyard.",
+   "src": "Yahoo",
+   "vis": {
+    "type": "headline",
+    "kicker": "HAVANA STRIKES",
+    "big": "Castros Expected|To Leave Cuba",
+    "sub": "Trump speaks out",
+    "subAt": "Trump",
+    "photo": "clip-3.mp4",
+    "see": "Havana port",
+    "credit": "Footage: C-SPAN, 2026, Public domain"
+   }
+  },
+  {
+   "id": "01-photo",
+   "text": "The US military carried out strikes at the port of Havana naval shipyard earlier in the week, Yahoo reports.",
+   "src": "Yahoo",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-4.mp4",
+    "see": "Havana shipyard",
+    "caption": "Naval shipyard struck",
+    "at": "strikes",
+    "credit": "Footage: C-SPAN, 2026, Public domain"
+   }
+  },
+  {
+   "id": "02-quote",
+   "text": "Trump stated that all options are open, including using ground troops, according to The Independent.",
+   "src": "The Independent",
+   "vis": {
+    "type": "quote",
+    "quote": "all options are open",
+    "who": "Donald Trump, US President",
+    "at": "open",
+    "bg": "clip-7.mp4",
+    "credit": "Footage: The White House, 2026, Public domain"
+   }
+  },
+  {
+   "id": "03-number",
+   "text": "Project Dynamo estimated between 5000 and 12000 Americans could be stranded in Cuba, Yahoo reports.",
+   "src": "Yahoo",
+   "vis": {
+    "type": "number",
+    "title": "Stranded Americans",
+    "items": [
+     {
+      "value": "12,000",
+      "label": "Max stranded estimate",
+      "at": "12000"
+     }
+    ],
+    "bg": "clip-8.mp4",
+    "credit": "Footage: The White House, 2026, Public domain"
+   }
+  },
+  {
+   "id": "04-headline",
+   "text": "Meanwhile, 95 year old Raúl Castro issued a New Year message of confidence and defiance.",
+   "src": "BBC",
+   "vis": {
+    "type": "headline",
+    "kicker": "CUBA DEFIANT",
+    "big": "Raúl Castro|Issues Message",
+    "sub": "95 years old",
+    "subAt": "Raúl",
+    "photo": "clip-5.mp4",
+    "see": "Raul Castro",
+    "credit": "Footage: C-SPAN, 2026, Public domain"
+   }
+  },
+  {
+   "id": "05-photo",
+   "text": "Current President Miguel Díaz-Canel called on X for respectful and serious dialogue.",
+   "src": "BBC",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-6.mp4",
+    "see": "Miguel Diaz-Canel",
+    "caption": "President Díaz-Canel on X",
+    "at": "dialogue",
+    "credit": "Footage: The White House, 2026, Public domain"
+   }
+  },
+  {
+   "id": "06-outro",
+   "text": "How can the US and Cuba resolve this crisis safely? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How can the US and Cuba resolve this crisis safely?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Wiki.cullin, CC0",
+   "page": "https://commons.wikimedia.org/wiki/File:Street_view_toward_the_Port_of_Havana_building,_Old_Havana.jpg",
+   "title": "Street view toward the Port of Havana building, Old Havana.jpg",
+   "q": "Havana port"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: Detroit Publishing Company, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Tallapiedra_wharf_in_Havana,_Cuba_with_the_schooner_Bessie_Parker_in_Havana_shipyard_circa_1905.jpg",
+   "title": "Tallapiedra wharf in Havana, Cuba with the schooner Bessie Parker in Havana shipyard circa 1905.jpg",
+   "q": "Havana shipyard"
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: White House, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Obama_and_Raul_Castro_baseball.jpg",
+   "title": "Obama and Raul Castro baseball.jpg",
+   "q": "Raul Castro"
+  },
+  {
+   "file": "img-3.jpg",
+   "credit": "File photo: El divo de placetas, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Miguel_Diaz-Canel_on_July_7,_2025_(cropped).jpg",
+   "title": "Miguel Diaz-Canel on July 7, 2025 (cropped).jpg",
+   "q": "Miguel Diaz-Canel"
+  },
+  {
+   "file": "img-4.jpg",
+   "credit": "File photo: Wikimedia Commons, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Havana_Harbor_from_a_wharf_I.jpg",
+   "title": "Havana Harbor from a wharf I.jpg",
+   "q": "Havana harbor"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: The White House, 2026, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:President_Trump_Gaggles_with_Press_at_a_Halloween_Party_at_Mar-a-Lago,_Oct._31,_2026.webm",
+   "title": "President Trump Gaggles with Press at a Halloween Party at Mar-a-Lago, Oct. 31, 2026.webm",
+   "q": "Mar-a-Lago",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: The White House, 2026, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:President_Trump_Gaggles_with_Press_at_a_Halloween_Party_at_Mar-a-Lago,_Oct._31,_2026.webm",
+   "title": "President Trump Gaggles with Press at a Halloween Party at Mar-a-Lago, Oct. 31, 2026.webm",
+   "q": "Mar-a-Lago",
+   "seg": 1
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "FILE FOOTAGE: The White House, 2026, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:President_Trump_Gaggles_with_Press_at_a_Halloween_Party_at_Mar-a-Lago,_Oct._31,_2026.webm",
+   "title": "President Trump Gaggles with Press at a Halloween Party at Mar-a-Lago, Oct. 31, 2026.webm",
+   "q": "Mar-a-Lago",
+   "seg": 2
+  },
+  {
+   "file": "clip-3.mp4",
+   "credit": "Footage: C-SPAN, 2026, Public domain",
+   "old": false,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Trump_VETOES_Epstein_Files_Release.webm",
+   "title": "Trump VETOES Epstein Files Release.webm",
+   "q": "Donald Trump",
+   "seg": 0
+  },
+  {
+   "file": "clip-4.mp4",
+   "credit": "Footage: C-SPAN, 2026, Public domain",
+   "old": false,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Trump_VETOES_Epstein_Files_Release.webm",
+   "title": "Trump VETOES Epstein Files Release.webm",
+   "q": "Donald Trump",
+   "seg": 1
+  },
+  {
+   "file": "clip-5.mp4",
+   "credit": "Footage: C-SPAN, 2026, Public domain",
+   "old": false,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Trump_VETOES_Epstein_Files_Release.webm",
+   "title": "Trump VETOES Epstein Files Release.webm",
+   "q": "Donald Trump",
+   "seg": 2
+  },
+  {
+   "file": "clip-6.mp4",
+   "credit": "Footage: The White House, 2026, Public domain",
+   "old": false,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:President_Trump_Hosts_a_Hanukkah_Reception,_Dec._9,_2026.webm",
+   "title": "President Trump Hosts a Hanukkah Reception, Dec. 9, 2026.webm",
+   "q": "Donald Trump",
+   "seg": 0
+  },
+  {
+   "file": "clip-7.mp4",
+   "credit": "Footage: The White House, 2026, Public domain",
+   "old": false,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:President_Trump_Hosts_a_Hanukkah_Reception,_Dec._9,_2026.webm",
+   "title": "President Trump Hosts a Hanukkah Reception, Dec. 9, 2026.webm",
+   "q": "Donald Trump",
+   "seg": 1
+  },
+  {
+   "file": "clip-8.mp4",
+   "credit": "Footage: The White House, 2026, Public domain",
+   "old": false,
+   "rel": false,
+   "page": "https://commons.wikimedia.org/wiki/File:President_Trump_Hosts_a_Hanukkah_Reception,_Dec._9,_2026.webm",
+   "title": "President Trump Hosts a Hanukkah Reception, Dec. 9, 2026.webm",
+   "q": "Donald Trump",
+   "seg": 2
+  }
+ ],
+ "ms_voice": "en-US-Serena:DragonHDLatestNeural",
+ "ms_fallback": "en-US-SerenaMultilingualNeural",
+ "ms_rate": "+0%",
+ "ms_pitch": "+0Hz",
+ "ms_volume": "+0%",
+ "ms_punch": "soft"
+}
