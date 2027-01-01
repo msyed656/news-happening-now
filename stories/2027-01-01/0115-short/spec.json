@@ -1,0 +1,119 @@
+{
+ "id": "0115-short",
+ "flavor": "care",
+ "format": "short",
+ "style": "editorial",
+ "tone": "tragedy",
+ "comp": "studio",
+ "voice": "ms:en-US-BrianNeural",
+ "date": "Jan 1, 2027",
+ "region": "Zalaszentbalázs, Hungary",
+ "title": "9-Year-Old Roma Girl Shot in Hungary Home By Neighbor #shorts",
+ "story": "Man kills 9-year-old Roma girl in Hungary shooting, shocking nation",
+ "sources": [
+  "TimesLIVE: https://www.timeslive.co.za/news/world/2026-12-31-man-kills-nine-year-old-roma-girl-in-hungary/",
+  "CNN: https://www.cnn.com/2026/12/31/europe/hungary-man-shoots-roma-girl-intl",
+  "DW: https://www.dw.com/en/hungary-man-shoots-dead-9-year-old-roma-girl/a-80326055?maca=en-rss-en-all-1573-rdf",
+  "ABC News: https://abcnews.com/International/wireStory/man-fatally-shoots-9-year-roma-girl-hungary-139270268",
+  "Euronews: https://www.euronews.com/2026/12/31/hungarys-pm-peter-magyar-urges-calm-after-nine-year-old-roma-girls-horrific-killing"
+ ],
+ "image_queries": [
+  "Zalaszentbalázs Hungary",
+  "Hungary parliament building Budapest"
+ ],
+ "footage_queries": [
+  "Zalaszentbalázs Hungary village",
+  "Hungary police investigation",
+  "Budapest parliament building",
+  "Zalaszentbalázs houses",
+  "Hungary village street",
+  "Budapest street view",
+  "Hungary police car",
+  "Zalaszentbalázs rural area",
+  "Hungary court building",
+  "Budapest vigil crowd"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "A 56-year-old man walked into his neighbor's home and shot a 9-year-old Roma girl in the head.",
+   "src": "ABC News",
+   "vis": {
+    "type": "headline",
+    "kicker": "HUNGARY TRAGEDY",
+    "big": "Girl Shot | In Home",
+    "sub": "Suspect used illegal weapon",
+    "subAt": "weapon",
+    "see": "Zalaszentbalázs Hungary"
+   }
+  },
+  {
+   "id": "01-photo",
+   "text": "CNN notes the girl was lying between her parents watching television when the attack happened.",
+   "src": "CNN",
+   "vis": {
+    "type": "photo",
+    "caption": "Zalaszentbalázs village",
+    "see": "Zalaszentbalázs Hungary",
+    "at": "television"
+   }
+  },
+  {
+   "id": "02-quote",
+   "text": "Prime Minister Péter Magyar says investigators must check for potential racist motives in the crime.",
+   "src": "DW",
+   "vis": {
+    "type": "quote",
+    "quote": "As potential racist motives have emerged related to this horrible, incomprehensible and inexplicable crime, this must be thoroughly investigated",
+    "who": "Péter Magyar, Prime Minister",
+    "at": "motives"
+   }
+  },
+  {
+   "id": "03-number",
+   "text": "Police seized at least four illegally held firearms and ammunition at the suspect's property.",
+   "src": "Euronews",
+   "vis": {
+    "type": "number",
+    "title": "Illegal firearms seized",
+    "items": [
+     {
+      "value": "4",
+      "label": "firearms seized",
+      "at": "four"
+     }
+    ]
+   }
+  },
+  {
+   "id": "04-headline",
+   "text": "Interior Minister Gábor Pósfai ordered an increased police presence in the village and online threat monitoring.",
+   "src": "Euronews",
+   "vis": {
+    "type": "headline",
+    "kicker": "POLICE RESPONSE",
+    "big": "Increased Patrols | In Village",
+    "sub": "Monitoring online threats",
+    "subAt": "threats",
+    "see": "Zalaszentbalázs Hungary"
+   }
+  },
+  {
+   "id": "05-outro",
+   "vis": {
+    "type": "outro",
+    "q": "How do we stop hate from turning deadly?",
+    "cta": "Follow for news every hour"
+   },
+   "text": "How do we stop hate from turning deadly? Tell us in the comments. Follow for news every hour."
+  }
+ ],
+ "photos": [],
+ "clips": [],
+ "ms_voice": "en-US-Brian:DragonHDLatestNeural",
+ "ms_fallback": "en-US-BrianNeural",
+ "ms_rate": "+0%",
+ "ms_pitch": "+0Hz",
+ "ms_volume": "+0%",
+ "ms_punch": "soft"
+}
