@@ -245,7 +245,7 @@ out.scenes.forEach((s, i) => {
   if (v.sub && String(v.sub).trim().split(/\s+/).length < 2) delete v.sub; // the writer sometimes puts the cue word ("warn") here
   if (v.type === 'number') v.items = (v.items || [v]).filter((it) => { const d = String(it.value).replace(/[^\d.]/g, ''); return d && factsN.includes(d.replace(/\.0+$/, '')); });
   if (v.type === 'number' && !v.items.length) s.vis = { type: 'photo', photo: 'auto', caption: v.title || '', see: v.see };
-  if (v.type === 'quote' && !story.facts.includes(String(v.quote).slice(0, 25))) s.vis = { type: 'headline', big: v.who || 'What they said', sub: '', photo: 'auto', see: v.see || String(v.who || '').split(',')[0] };
+  if (v.type === 'quote' && (String(v.quote || '').trim().length < 8 || !story.facts.includes(String(v.quote).slice(0, 25)))) s.vis = { type: 'headline', big: v.who || 'What they said', sub: '', photo: 'auto', see: v.see || String(v.who || '').split(',')[0] };
   if (i < n - 1 && !s.src) s.src = story.sources[0].outlet;
 });
 { const o = out.scenes.at(-1); if (!/follow for news every hour/i.test(o.text)) o.text = o.text.trim() + ' Follow for news every hour.'; if (!o.text.includes('?')) o.text = o.text.replace(/\s*Follow for news every hour\.?\s*$/i, '') + ' What do you think? Tell us in the comments. Follow for news every hour.';
