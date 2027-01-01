@@ -1,25 +1,6 @@
 {
  "checks": [
   {
-   "at": "2026-12-26T09:32:06.535Z",
-   "ok": false,
-   "problems": [
-    {
-     "what": "Hourly Short is late",
-     "detail": "last one uploaded 1.5 h ago: https://youtube.com/shorts/BvkhtYDPecY"
-    },
-    {
-     "what": "Run 51916474705 failed",
-     "detail": "No story passed the fact check this hour (fewer than 2 independent outlets). Nothing was published, on purpose.",
-     "fix": "retry",
-     "log": "make\tUNKNOWN STEP\t2026-12-26T08:08:24.6402562Z (node:4053) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.\nmake\tUNKNOWN STEP\t2026-12-26T08:08:46.4551426Z if (!story) throw new Error('no candidate had 2+ independent sources; nothing made');\nmake\tUNKNOWN STEP\t2026-12-26T08:08:46.4552776Z Error: no candidate had 2+ independent sources; nothing made\nmake\tUNKNOWN STEP\t2026-12-26T08:08:46.4630347Z ##[error]Process completed with exit code 1.\nmake\tUNKNOWN STEP\t2026-12-26T08:08:47.2021262Z ^[[36;1mgit commit -qm \"story: $(cat .last-story 2>/dev/null || echo failed run)\"^[[0m\nmake\tUNKNOWN STEP\t2026-12-26T08:08:47.2021863Z ^[[36;1m# several runs can finish together: retry, and on a clash keep this run's records (never fails the run)^[[0m"
-    }
-   ],
-   "actions": [
-    "restarted the hourly Short chain"
-   ]
-  },
-  {
    "at": "2026-12-26T09:37:53.459Z",
    "ok": false,
    "problems": [
@@ -9693,7 +9674,36 @@
     }
    ],
    "actions": []
+  },
+  {
+   "at": "2027-01-01T00:07:51.678Z",
+   "ok": false,
+   "problems": [
+    {
+     "what": "4-hourly long-form is late",
+     "detail": "last one uploaded 8.4 h ago: https://youtube.com/shorts/ofXmhSJRC94"
+    },
+    {
+     "what": "Run 53050158118 failed",
+     "detail": "The script did not pass the format gate.",
+     "fix": "retry",
+     "log": "make\tMake the video\t2027-01-01T00:06:03.8355567Z if (!out) throw new Error('script failed the format gate');\nmake\tMake the video\t2027-01-01T00:06:03.8356401Z Error: script failed the format gate\nmake\tMake the video\t2027-01-01T00:06:03.8460207Z ##[error]Process completed with exit code 1."
+    },
+    {
+     "what": "Run 53049574055 failed",
+     "detail": "No story passed the fact check this hour (fewer than 2 independent outlets). Nothing was published, on purpose.",
+     "fix": "retry",
+     "log": "make\tMake the video\t2026-12-31T23:09:43.9735140Z if (!story) throw new Error('no candidate had 2+ independent sources; nothing made');\nmake\tMake the video\t2026-12-31T23:09:43.9735958Z Error: no candidate had 2+ independent sources; nothing made\nmake\tMake the video\t2026-12-31T23:09:43.9807507Z ##[error]Process completed with exit code 1."
+    },
+    {
+     "what": "Run 53040363590 failed",
+     "detail": "The script did not pass the format gate.",
+     "fix": "retry",
+     "log": "make\tUNKNOWN STEP\t2026-12-31T22:51:04.9984090Z if (!out) throw new Error('script failed the format gate');\nmake\tUNKNOWN STEP\t2026-12-31T22:51:04.9985752Z Error: script failed the format gate\nmake\tUNKNOWN STEP\t2026-12-31T22:51:05.0082526Z ##[error]Process completed with exit code 1.\nmake\tUNKNOWN STEP\t2026-12-31T22:51:05.5836832Z ^[[36;1mgit commit -qm \"story: $(cat .last-story 2>/dev/null || echo failed run)\"^[[0m\nmake\tUNKNOWN STEP\t2026-12-31T22:51:05.5837167Z ^[[36;1m# several runs can finish together: retry, and on a clash keep this run's records (never fails the run)^[[0m"
+    }
+   ],
+   "actions": []
   }
  ],
- "status": "4-hourly long-form is late; Run 53049574055 failed; Run 53040363590 failed"
+ "status": "4-hourly long-form is late; Run 53050158118 failed; Run 53049574055 failed; Run 53040363590 failed"
 }
