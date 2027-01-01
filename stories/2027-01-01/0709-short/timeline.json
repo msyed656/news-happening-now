@@ -1,0 +1,1005 @@
+{
+ "fps": 30,
+ "total": 56.677,
+ "width": 1080,
+ "height": 1920,
+ "style": "journalism",
+ "tone": "conflict",
+ "backdrop": "img-0.jpg",
+ "scenes": [
+  {
+   "id": "00-headline",
+   "start": 0,
+   "voStart": 0.55,
+   "dur": 8.134,
+   "text": "U.S. strikes hit a naval shipyard in Havana after President Trump claimed Cuban drones could reach Mar-a-Lago.",
+   "src": "Newsweek, SBS News",
+   "file": "stories/2027-01-01/0709-short/vo/scene-0.wav",
+   "sentences": [
+    {
+     "text": "U.S. strikes hit a naval shipyard in Havana after President Trump claimed Cuban drones could reach Mar-a-Lago.",
+     "start": 0.55,
+     "end": 7.914
+    }
+   ],
+   "words": [
+    {
+     "w": "U.S.",
+     "k": "us",
+     "start": 0.55,
+     "end": 0.885
+    },
+    {
+     "w": "strikes",
+     "k": "strikes",
+     "start": 0.885,
+     "end": 1.42
+    },
+    {
+     "w": "hit",
+     "k": "hit",
+     "start": 1.42,
+     "end": 1.688
+    },
+    {
+     "w": "a",
+     "k": "a",
+     "start": 1.688,
+     "end": 1.822
+    },
+    {
+     "w": "naval",
+     "k": "naval",
+     "start": 1.822,
+     "end": 2.224
+    },
+    {
+     "w": "shipyard",
+     "k": "shipyard",
+     "start": 2.224,
+     "end": 2.826
+    },
+    {
+     "w": "in",
+     "k": "in",
+     "start": 2.826,
+     "end": 3.027
+    },
+    {
+     "w": "Havana",
+     "k": "havana",
+     "start": 3.027,
+     "end": 3.496
+    },
+    {
+     "w": "after",
+     "k": "after",
+     "start": 3.496,
+     "end": 3.897
+    },
+    {
+     "w": "President",
+     "k": "president",
+     "start": 3.897,
+     "end": 4.567
+    },
+    {
+     "w": "Trump",
+     "k": "trump",
+     "start": 4.567,
+     "end": 4.968
+    },
+    {
+     "w": "claimed",
+     "k": "claimed",
+     "start": 4.968,
+     "end": 5.504
+    },
+    {
+     "w": "Cuban",
+     "k": "cuban",
+     "start": 5.504,
+     "end": 5.906
+    },
+    {
+     "w": "drones",
+     "k": "drones",
+     "start": 5.906,
+     "end": 6.374
+    },
+    {
+     "w": "could",
+     "k": "could",
+     "start": 6.374,
+     "end": 6.776
+    },
+    {
+     "w": "reach",
+     "k": "reach",
+     "start": 6.776,
+     "end": 7.178
+    },
+    {
+     "w": "Mar-a-Lago.",
+     "k": "maralago",
+     "start": 7.178,
+     "end": 7.914
+    }
+   ],
+   "vis": {
+    "type": "headline",
+    "kicker": "CUBA STRIKES",
+    "big": "Drones Could Reach | Mar-a-Lago",
+    "sub": "U.S. targets Havana shipyard",
+    "subAt": "Havana",
+    "photo": "img-0.jpg",
+    "see": "Havana port Cuba",
+    "credit": "File photo: tommietheturtle from Palm Beach, United States, CC BY 2.0"
+   }
+  },
+  {
+   "id": "01-photo",
+   "start": 8.134,
+   "voStart": 8.234,
+   "dur": 8.547,
+   "text": "President Trump said on NBC that his Florida estate is in range, but added it is not dangerous because defense systems know about it.",
+   "src": "SBS News",
+   "file": "stories/2027-01-01/0709-short/vo/scene-1.wav",
+   "sentences": [
+    {
+     "text": "President Trump said on NBC that his Florida estate is in range, but added it is not dangerous because defense systems know about it.",
+     "start": 8.234,
+     "end": 16.461
+    }
+   ],
+   "words": [
+    {
+     "w": "President",
+     "k": "president",
+     "start": 8.234,
+     "end": 8.853
+    },
+    {
+     "w": "Trump",
+     "k": "trump",
+     "start": 8.853,
+     "end": 9.224
+    },
+    {
+     "w": "said",
+     "k": "said",
+     "start": 9.224,
+     "end": 9.533
+    },
+    {
+     "w": "on",
+     "k": "on",
+     "start": 9.533,
+     "end": 9.719
+    },
+    {
+     "w": "NBC",
+     "k": "nbc",
+     "start": 9.719,
+     "end": 9.966
+    },
+    {
+     "w": "that",
+     "k": "that",
+     "start": 9.966,
+     "end": 10.275
+    },
+    {
+     "w": "his",
+     "k": "his",
+     "start": 10.275,
+     "end": 10.523
+    },
+    {
+     "w": "Florida",
+     "k": "florida",
+     "start": 10.523,
+     "end": 11.018
+    },
+    {
+     "w": "estate",
+     "k": "estate",
+     "start": 11.018,
+     "end": 11.451
+    },
+    {
+     "w": "is",
+     "k": "is",
+     "start": 11.451,
+     "end": 11.636
+    },
+    {
+     "w": "in",
+     "k": "in",
+     "start": 11.636,
+     "end": 11.822
+    },
+    {
+     "w": "range,",
+     "k": "range",
+     "start": 11.822,
+     "end": 12.255
+    },
+    {
+     "w": "but",
+     "k": "but",
+     "start": 12.255,
+     "end": 12.502
+    },
+    {
+     "w": "added",
+     "k": "added",
+     "start": 12.502,
+     "end": 12.873
+    },
+    {
+     "w": "it",
+     "k": "it",
+     "start": 12.873,
+     "end": 13.059
+    },
+    {
+     "w": "is",
+     "k": "is",
+     "start": 13.059,
+     "end": 13.244
+    },
+    {
+     "w": "not",
+     "k": "not",
+     "start": 13.244,
+     "end": 13.492
+    },
+    {
+     "w": "dangerous",
+     "k": "dangerous",
+     "start": 13.492,
+     "end": 14.11
+    },
+    {
+     "w": "because",
+     "k": "because",
+     "start": 14.11,
+     "end": 14.605
+    },
+    {
+     "w": "defense",
+     "k": "defense",
+     "start": 14.605,
+     "end": 15.1
+    },
+    {
+     "w": "systems",
+     "k": "systems",
+     "start": 15.1,
+     "end": 15.595
+    },
+    {
+     "w": "know",
+     "k": "know",
+     "start": 15.595,
+     "end": 15.904
+    },
+    {
+     "w": "about",
+     "k": "about",
+     "start": 15.904,
+     "end": 16.275
+    },
+    {
+     "w": "it.",
+     "k": "it",
+     "start": 16.275,
+     "end": 16.461
+    }
+   ],
+   "vis": {
+    "type": "photo",
+    "photo": "clip-1.mp4",
+    "see": "Mar-a-Lago Palm Beach",
+    "caption": "Mar-a-Lago in range",
+    "at": "range",
+    "credit": "FILE FOOTAGE: The White House, 2026, Public domain"
+   }
+  },
+  {
+   "id": "02-headline",
+   "start": 16.681,
+   "voStart": 16.781,
+   "dur": 8.953,
+   "text": "Secretary of State Marco Rubio shared photos of drones from Cuba, including the hobbyist Skywalker X8.",
+   "src": "PRIMETIMER",
+   "file": "stories/2027-01-01/0709-short/vo/scene-2.wav",
+   "sentences": [
+    {
+     "text": "Secretary of State Marco Rubio shared photos of drones from Cuba, including the hobbyist Skywalker X8.",
+     "start": 16.781,
+     "end": 25.414
+    }
+   ],
+   "words": [
+    {
+     "w": "Secretary",
+     "k": "secretary",
+     "start": 16.781,
+     "end": 17.627
+    },
+    {
+     "w": "of",
+     "k": "of",
+     "start": 17.627,
+     "end": 17.881
+    },
+    {
+     "w": "State",
+     "k": "state",
+     "start": 17.881,
+     "end": 18.389
+    },
+    {
+     "w": "Marco",
+     "k": "marco",
+     "start": 18.389,
+     "end": 18.897
+    },
+    {
+     "w": "Rubio",
+     "k": "rubio",
+     "start": 18.897,
+     "end": 19.405
+    },
+    {
+     "w": "shared",
+     "k": "shared",
+     "start": 19.405,
+     "end": 19.997
+    },
+    {
+     "w": "photos",
+     "k": "photos",
+     "start": 19.997,
+     "end": 20.59
+    },
+    {
+     "w": "of",
+     "k": "of",
+     "start": 20.59,
+     "end": 20.844
+    },
+    {
+     "w": "drones",
+     "k": "drones",
+     "start": 20.844,
+     "end": 21.436
+    },
+    {
+     "w": "from",
+     "k": "from",
+     "start": 21.436,
+     "end": 21.859
+    },
+    {
+     "w": "Cuba,",
+     "k": "cuba",
+     "start": 21.859,
+     "end": 22.367
+    },
+    {
+     "w": "including",
+     "k": "including",
+     "start": 22.367,
+     "end": 23.213
+    },
+    {
+     "w": "the",
+     "k": "the",
+     "start": 23.213,
+     "end": 23.552
+    },
+    {
+     "w": "hobbyist",
+     "k": "hobbyist",
+     "start": 23.552,
+     "end": 24.314
+    },
+    {
+     "w": "Skywalker",
+     "k": "skywalker",
+     "start": 24.314,
+     "end": 25.16
+    },
+    {
+     "w": "X8.",
+     "k": "x8",
+     "start": 25.16,
+     "end": 25.414
+    }
+   ],
+   "vis": {
+    "type": "headline",
+    "kicker": "DRONE PHOTOS",
+    "big": "Skywalker X8 | Displayed",
+    "sub": "Admin shares images",
+    "subAt": "Skywalker",
+    "photo": "clip-2.mp4",
+    "see": "Donald Trump press conference",
+    "credit": "FILE FOOTAGE: The White House, 2026, Public domain"
+   }
+  },
+  {
+   "id": "03-versus",
+   "start": 25.634,
+   "voStart": 25.734,
+   "dur": 6.968,
+   "text": "But a CIA assessment reported by CNN revealed that Cuba's homemade drones could not reach the U.S.",
+   "src": "PRIMETIMER",
+   "file": "stories/2027-01-01/0709-short/vo/scene-3.wav",
+   "sentences": [
+    {
+     "text": "But a CIA assessment reported by CNN revealed that Cuba's homemade drones could not reach the U.S.",
+     "start": 25.734,
+     "end": 32.382
+    }
+   ],
+   "words": [
+    {
+     "w": "But",
+     "k": "but",
+     "start": 25.734,
+     "end": 26.005
+    },
+    {
+     "w": "a",
+     "k": "a",
+     "start": 26.005,
+     "end": 26.141
+    },
+    {
+     "w": "CIA",
+     "k": "cia",
+     "start": 26.141,
+     "end": 26.412
+    },
+    {
+     "w": "assessment",
+     "k": "assessment",
+     "start": 26.412,
+     "end": 27.159
+    },
+    {
+     "w": "reported",
+     "k": "reported",
+     "start": 27.159,
+     "end": 27.769
+    },
+    {
+     "w": "by",
+     "k": "by",
+     "start": 27.769,
+     "end": 27.973
+    },
+    {
+     "w": "CNN",
+     "k": "cnn",
+     "start": 27.973,
+     "end": 28.244
+    },
+    {
+     "w": "revealed",
+     "k": "revealed",
+     "start": 28.244,
+     "end": 28.854
+    },
+    {
+     "w": "that",
+     "k": "that",
+     "start": 28.854,
+     "end": 29.194
+    },
+    {
+     "w": "Cuba's",
+     "k": "cubas",
+     "start": 29.194,
+     "end": 29.669
+    },
+    {
+     "w": "homemade",
+     "k": "homemade",
+     "start": 29.669,
+     "end": 30.279
+    },
+    {
+     "w": "drones",
+     "k": "drones",
+     "start": 30.279,
+     "end": 30.754
+    },
+    {
+     "w": "could",
+     "k": "could",
+     "start": 30.754,
+     "end": 31.161
+    },
+    {
+     "w": "not",
+     "k": "not",
+     "start": 31.161,
+     "end": 31.432
+    },
+    {
+     "w": "reach",
+     "k": "reach",
+     "start": 31.432,
+     "end": 31.839
+    },
+    {
+     "w": "the",
+     "k": "the",
+     "start": 31.839,
+     "end": 32.111
+    },
+    {
+     "w": "U.S.",
+     "k": "us",
+     "start": 32.111,
+     "end": 32.382
+    }
+   ],
+   "vis": {
+    "type": "versus",
+    "left": {
+     "label": "Trump",
+     "value": "Within range"
+    },
+    "right": {
+     "label": "CIA",
+     "value": "Cannot reach U.S.",
+     "at": "CIA"
+    },
+    "bg": "clip-0.mp4",
+    "credit": "FILE FOOTAGE: The White House, 2026, Public domain"
+   }
+  },
+  {
+   "id": "04-photo",
+   "start": 32.602,
+   "voStart": 32.702,
+   "dur": 8.532,
+   "text": "Cuban President Miguel Díaz-Canel denied that his government possessed offensive weapons intended to attack the U.S.",
+   "src": "Newsweek",
+   "file": "stories/2027-01-01/0709-short/vo/scene-4.wav",
+   "sentences": [
+    {
+     "text": "Cuban President Miguel Díaz-Canel denied that his government possessed offensive weapons intended to attack the U.S.",
+     "start": 32.702,
+     "end": 40.914
+    }
+   ],
+   "words": [
+    {
+     "w": "Cuban",
+     "k": "cuban",
+     "start": 32.702,
+     "end": 33.127
+    },
+    {
+     "w": "President",
+     "k": "president",
+     "start": 33.127,
+     "end": 33.835
+    },
+    {
+     "w": "Miguel",
+     "k": "miguel",
+     "start": 33.835,
+     "end": 34.33
+    },
+    {
+     "w": "Díaz-Canel",
+     "k": "díazcanel",
+     "start": 34.33,
+     "end": 35.109
+    },
+    {
+     "w": "denied",
+     "k": "denied",
+     "start": 35.109,
+     "end": 35.605
+    },
+    {
+     "w": "that",
+     "k": "that",
+     "start": 35.605,
+     "end": 35.958
+    },
+    {
+     "w": "his",
+     "k": "his",
+     "start": 35.958,
+     "end": 36.242
+    },
+    {
+     "w": "government",
+     "k": "government",
+     "start": 36.242,
+     "end": 37.02
+    },
+    {
+     "w": "possessed",
+     "k": "possessed",
+     "start": 37.02,
+     "end": 37.728
+    },
+    {
+     "w": "offensive",
+     "k": "offensive",
+     "start": 37.728,
+     "end": 38.436
+    },
+    {
+     "w": "weapons",
+     "k": "weapons",
+     "start": 38.436,
+     "end": 39.003
+    },
+    {
+     "w": "intended",
+     "k": "intended",
+     "start": 39.003,
+     "end": 39.64
+    },
+    {
+     "w": "to",
+     "k": "to",
+     "start": 39.64,
+     "end": 39.852
+    },
+    {
+     "w": "attack",
+     "k": "attack",
+     "start": 39.852,
+     "end": 40.348
+    },
+    {
+     "w": "the",
+     "k": "the",
+     "start": 40.348,
+     "end": 40.631
+    },
+    {
+     "w": "U.S.",
+     "k": "us",
+     "start": 40.631,
+     "end": 40.914
+    }
+   ],
+   "vis": {
+    "type": "photo",
+    "photo": "clip-0.mp4",
+    "see": "Havana military facility",
+    "caption": "Havana denies offensive weapons",
+    "at": "denied",
+    "credit": "FILE FOOTAGE: The White House, 2026, Public domain"
+   }
+  },
+  {
+   "id": "05-number",
+   "start": 41.134,
+   "voStart": 41.234,
+   "dur": 5.58,
+   "text": "And the U.S. is now working to evacuate up to 12,000 Americans currently staying in Cuba.",
+   "src": "SBS News",
+   "file": "stories/2027-01-01/0709-short/vo/scene-5.wav",
+   "sentences": [
+    {
+     "text": "And the U.S. is now working to evacuate up to 12,000 Americans currently staying in Cuba.",
+     "start": 41.234,
+     "end": 46.494
+    }
+   ],
+   "words": [
+    {
+     "w": "And",
+     "k": "and",
+     "start": 41.234,
+     "end": 41.47
+    },
+    {
+     "w": "the",
+     "k": "the",
+     "start": 41.47,
+     "end": 41.707
+    },
+    {
+     "w": "U.S.",
+     "k": "us",
+     "start": 41.707,
+     "end": 42.002
+    },
+    {
+     "w": "is",
+     "k": "is",
+     "start": 42.002,
+     "end": 42.18
+    },
+    {
+     "w": "now",
+     "k": "now",
+     "start": 42.18,
+     "end": 42.416
+    },
+    {
+     "w": "working",
+     "k": "working",
+     "start": 42.416,
+     "end": 42.889
+    },
+    {
+     "w": "to",
+     "k": "to",
+     "start": 42.889,
+     "end": 43.066
+    },
+    {
+     "w": "evacuate",
+     "k": "evacuate",
+     "start": 43.066,
+     "end": 43.598
+    },
+    {
+     "w": "up",
+     "k": "up",
+     "start": 43.598,
+     "end": 43.775
+    },
+    {
+     "w": "to",
+     "k": "to",
+     "start": 43.775,
+     "end": 43.953
+    },
+    {
+     "w": "12,000",
+     "k": "12000",
+     "start": 43.953,
+     "end": 44.366
+    },
+    {
+     "w": "Americans",
+     "k": "americans",
+     "start": 44.366,
+     "end": 44.957
+    },
+    {
+     "w": "currently",
+     "k": "currently",
+     "start": 44.957,
+     "end": 45.548
+    },
+    {
+     "w": "staying",
+     "k": "staying",
+     "start": 45.548,
+     "end": 46.021
+    },
+    {
+     "w": "in",
+     "k": "in",
+     "start": 46.021,
+     "end": 46.198
+    },
+    {
+     "w": "Cuba.",
+     "k": "cuba",
+     "start": 46.198,
+     "end": 46.494
+    }
+   ],
+   "vis": {
+    "type": "number",
+    "title": "Americans in Cuba",
+    "items": [
+     {
+      "value": "12,000",
+      "label": "Americans staying locally",
+      "at": "12,000"
+     }
+    ],
+    "bg": "clip-2.mp4",
+    "credit": "FILE FOOTAGE: The White House, 2026, Public domain"
+   }
+  },
+  {
+   "id": "06-outro",
+   "start": 46.714,
+   "voStart": 46.814,
+   "dur": 9.963,
+   "text": "How can intelligence agencies resolve conflicting threat assessments before military strikes happen? Follow for news every hour.",
+   "src": "",
+   "file": "stories/2027-01-01/0709-short/vo/scene-6.wav",
+   "sentences": [
+    {
+     "text": "How can intelligence agencies resolve conflicting threat assessments before military strikes happen? Follow for news every hour.",
+     "start": 46.814,
+     "end": 55.577
+    }
+   ],
+   "words": [
+    {
+     "w": "How",
+     "k": "how",
+     "start": 46.814,
+     "end": 47.088
+    },
+    {
+     "w": "can",
+     "k": "can",
+     "start": 47.088,
+     "end": 47.362
+    },
+    {
+     "w": "intelligence",
+     "k": "intelligence",
+     "start": 47.362,
+     "end": 48.252
+    },
+    {
+     "w": "agencies",
+     "k": "agencies",
+     "start": 48.252,
+     "end": 48.868
+    },
+    {
+     "w": "resolve",
+     "k": "resolve",
+     "start": 48.868,
+     "end": 49.416
+    },
+    {
+     "w": "conflicting",
+     "k": "conflicting",
+     "start": 49.416,
+     "end": 50.237
+    },
+    {
+     "w": "threat",
+     "k": "threat",
+     "start": 50.237,
+     "end": 50.716
+    },
+    {
+     "w": "assessments",
+     "k": "assessments",
+     "start": 50.716,
+     "end": 51.538
+    },
+    {
+     "w": "before",
+     "k": "before",
+     "start": 51.538,
+     "end": 52.017
+    },
+    {
+     "w": "military",
+     "k": "military",
+     "start": 52.017,
+     "end": 52.633
+    },
+    {
+     "w": "strikes",
+     "k": "strikes",
+     "start": 52.633,
+     "end": 53.181
+    },
+    {
+     "w": "happen?",
+     "k": "happen",
+     "start": 53.181,
+     "end": 53.729
+    },
+    {
+     "w": "Follow",
+     "k": "follow",
+     "start": 53.729,
+     "end": 54.208
+    },
+    {
+     "w": "for",
+     "k": "for",
+     "start": 54.208,
+     "end": 54.482
+    },
+    {
+     "w": "news",
+     "k": "news",
+     "start": 54.482,
+     "end": 54.824
+    },
+    {
+     "w": "every",
+     "k": "every",
+     "start": 54.824,
+     "end": 55.235
+    },
+    {
+     "w": "hour.",
+     "k": "hour",
+     "start": 55.235,
+     "end": 55.577
+    }
+   ],
+   "vis": {
+    "type": "outro",
+    "q": "How can intelligence agencies resolve conflicting threat assessments?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "cues": {
+  "boom": {
+   "t": 0,
+   "sfx": "boom"
+  },
+  "01-photo.in": {
+   "t": 8.134,
+   "sfx": "whoosh"
+  },
+  "02-headline.in": {
+   "t": 16.681,
+   "sfx": "whoosh"
+  },
+  "02-headline.big": {
+   "t": 16.731,
+   "sfx": "thud"
+  },
+  "03-versus.in": {
+   "t": 25.634,
+   "sfx": "whoosh"
+  },
+  "03-versus.r": {
+   "t": 26.141,
+   "sfx": "stamp"
+  },
+  "04-photo.in": {
+   "t": 32.602,
+   "sfx": "whoosh"
+  },
+  "05-number.in": {
+   "t": 41.134,
+   "sfx": "whoosh"
+  },
+  "05-number.n0": {
+   "t": 43.953,
+   "sfx": "ticks12"
+  },
+  "05-number.n0end": {
+   "t": 44.953,
+   "sfx": "stamp"
+  },
+  "06-outro.in": {
+   "t": 46.714,
+   "sfx": "whoosh"
+  },
+  "06-outro.q": {
+   "t": 46.814,
+   "sfx": "stamp"
+  },
+  "06-outro.cta": {
+   "t": 46.814,
+   "sfx": "pop"
+  }
+ },
+ "sources": [
+  "Newsweek: https://www.newsweek.com/map-cuban-drones-reach-us-trump-strikes-12895631",
+  "SBS News: https://news.sbs.co.kr/english/article.do?news_id=N1008919127",
+  "PRIMETIMER: https://www.primetimer.com/news/cia-finds-that-cuba-s-homemade-drones-could-not-reach-the-us-and-some-members-of-their-government-were-wary-of-developing-long-range-weapons"
+ ],
+ "date": "Jan 1, 2027",
+ "region": "Cuba",
+ "tension": "03-versus"
+}

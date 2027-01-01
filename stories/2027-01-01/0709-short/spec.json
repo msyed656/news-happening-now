@@ -1,0 +1,193 @@
+{
+ "id": "0709-short",
+ "flavor": "care",
+ "format": "short",
+ "style": "journalism",
+ "tone": "conflict",
+ "comp": "studio",
+ "voice": "ms:en-US-BrianNeural",
+ "date": "Jan 1, 2027",
+ "region": "Cuba",
+ "title": "Trump Says Cuban Drones Could Reach Mar-a-Lago #shorts",
+ "story": "Cuban drones could reach Mar-a-Lago, Trump says",
+ "sources": [
+  "Newsweek: https://www.newsweek.com/map-cuban-drones-reach-us-trump-strikes-12895631",
+  "SBS News: https://news.sbs.co.kr/english/article.do?news_id=N1008919127",
+  "PRIMETIMER: https://www.primetimer.com/news/cia-finds-that-cuba-s-homemade-drones-could-not-reach-the-us-and-some-members-of-their-government-were-wary-of-developing-long-range-weapons"
+ ],
+ "image_queries": [
+  "Mar-a-Lago estate",
+  "Havana naval shipyard"
+ ],
+ "footage_queries": [
+  "Havana port Cuba",
+  "Donald Trump press conference",
+  "Mar-a-Lago Palm Beach",
+  "US Capitol building",
+  "Havana military facility",
+  "White House briefing room",
+  "Key West Florida coastline",
+  "Miami Florida skyline",
+  "Truth Social app logo",
+  "US Embassy Havana"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "U.S. strikes hit a naval shipyard in Havana after President Trump claimed Cuban drones could reach Mar-a-Lago.",
+   "src": "Newsweek, SBS News",
+   "vis": {
+    "type": "headline",
+    "kicker": "CUBA STRIKES",
+    "big": "Drones Could Reach | Mar-a-Lago",
+    "sub": "U.S. targets Havana shipyard",
+    "subAt": "Havana",
+    "photo": "img-0.jpg",
+    "see": "Havana port Cuba",
+    "credit": "File photo: tommietheturtle from Palm Beach, United States, CC BY 2.0"
+   }
+  },
+  {
+   "id": "01-photo",
+   "text": "President Trump said on NBC that his Florida estate is in range, but added it is not dangerous because defense systems know about it.",
+   "src": "SBS News",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-1.mp4",
+    "see": "Mar-a-Lago Palm Beach",
+    "caption": "Mar-a-Lago in range",
+    "at": "range",
+    "credit": "FILE FOOTAGE: The White House, 2026, Public domain"
+   }
+  },
+  {
+   "id": "02-headline",
+   "text": "Secretary of State Marco Rubio shared photos of drones from Cuba, including the hobbyist Skywalker X8.",
+   "src": "PRIMETIMER",
+   "vis": {
+    "type": "headline",
+    "kicker": "DRONE PHOTOS",
+    "big": "Skywalker X8 | Displayed",
+    "sub": "Admin shares images",
+    "subAt": "Skywalker",
+    "photo": "clip-2.mp4",
+    "see": "Donald Trump press conference",
+    "credit": "FILE FOOTAGE: The White House, 2026, Public domain"
+   }
+  },
+  {
+   "id": "03-versus",
+   "text": "But a CIA assessment reported by CNN revealed that Cuba's homemade drones could not reach the U.S.",
+   "src": "PRIMETIMER",
+   "vis": {
+    "type": "versus",
+    "left": {
+     "label": "Trump",
+     "value": "Within range"
+    },
+    "right": {
+     "label": "CIA",
+     "value": "Cannot reach U.S.",
+     "at": "CIA"
+    },
+    "bg": "clip-0.mp4",
+    "credit": "FILE FOOTAGE: The White House, 2026, Public domain"
+   }
+  },
+  {
+   "id": "04-photo",
+   "text": "Cuban President Miguel Díaz-Canel denied that his government possessed offensive weapons intended to attack the U.S.",
+   "src": "Newsweek",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-0.mp4",
+    "see": "Havana military facility",
+    "caption": "Havana denies offensive weapons",
+    "at": "denied",
+    "credit": "FILE FOOTAGE: The White House, 2026, Public domain"
+   }
+  },
+  {
+   "id": "05-number",
+   "text": "And the U.S. is now working to evacuate up to 12,000 Americans currently staying in Cuba.",
+   "src": "SBS News",
+   "vis": {
+    "type": "number",
+    "title": "Americans in Cuba",
+    "items": [
+     {
+      "value": "12,000",
+      "label": "Americans staying locally",
+      "at": "12,000"
+     }
+    ],
+    "bg": "clip-2.mp4",
+    "credit": "FILE FOOTAGE: The White House, 2026, Public domain"
+   }
+  },
+  {
+   "id": "06-outro",
+   "text": "How can intelligence agencies resolve conflicting threat assessments before military strikes happen? Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How can intelligence agencies resolve conflicting threat assessments?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: tommietheturtle from Palm Beach, United States, CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Mar-a-Lago_estate_gate_in_Palm_Beach,_Forida_(14606506904).jpg",
+   "title": "Mar-a-Lago estate gate in Palm Beach, Forida (14606506904).jpg",
+   "q": "Mar-a-Lago Palm Beach"
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: Gotfryd, Bernard, photographer, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Doug_Flutie,_Donald_Trump,_Generals_football_press_conference.jpg",
+   "title": "Doug Flutie, Donald Trump, Generals football press conference.jpg",
+   "q": "Donald Trump press conference"
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: The White House, 2026, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:President_Trump_Gaggles_with_Press_upon_Arrival_at_the_Capitol_Building,_Jun._24,_2026.webm",
+   "title": "President Trump Gaggles with Press upon Arrival at the Capitol Building, Jun. 24, 2026.webm",
+   "q": "US Capitol building",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: The White House, 2026, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:President_Trump_Gaggles_with_Press_upon_Arrival_at_the_Capitol_Building,_Jun._24,_2026.webm",
+   "title": "President Trump Gaggles with Press upon Arrival at the Capitol Building, Jun. 24, 2026.webm",
+   "q": "US Capitol building",
+   "seg": 1
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "FILE FOOTAGE: The White House, 2026, Public domain",
+   "old": true,
+   "rel": true,
+   "page": "https://commons.wikimedia.org/wiki/File:President_Trump_Gaggles_with_Press_upon_Arrival_at_the_Capitol_Building,_Jun._24,_2026.webm",
+   "title": "President Trump Gaggles with Press upon Arrival at the Capitol Building, Jun. 24, 2026.webm",
+   "q": "US Capitol building",
+   "seg": 2
+  }
+ ],
+ "ms_voice": "en-US-Brian:DragonHDLatestNeural",
+ "ms_fallback": "en-US-BrianNeural",
+ "ms_rate": "+0%",
+ "ms_pitch": "+0Hz",
+ "ms_volume": "+0%",
+ "ms_punch": "soft"
+}
