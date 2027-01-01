@@ -1,31 +1,6 @@
 {
  "checks": [
   {
-   "at": "2026-12-26T09:59:44.095Z",
-   "ok": false,
-   "problems": [
-    {
-     "what": "Run 51925937959 failed",
-     "detail": "Network or Gemini rate-limit hiccup.",
-     "fix": "retry",
-     "log": "make\tMake the video\t2026-12-26T09:40:39.2120558Z   12.0  Japan defense minister admits communication failures as army death scandal widens (AP News, BBC, The Japan Times, Reuters)\nmake\tMake the video\t2026-12-26T09:40:42.8266385Z research \"Japan defense minister admits communication failures as army death scandal widens\": 4 independent articles (abcnews.com, bbc.co.uk, ua.news, kenya-today.com)\nmake\tMake the video\t2026-12-26T09:42:41.3444788Z   throw new Error('Gemini kept failing');\nmake\tMake the video\t2026-12-26T09:42:41.3445724Z Error: Gemini kept failing\nmake\tMake the video\t2026-12-26T09:42:41.3555898Z ##[error]Process completed with exit code 1."
-    },
-    {
-     "what": "Run 51919037061 failed",
-     "detail": "The script did not pass the format gate.",
-     "fix": "retry",
-     "log": "make\tMake the video\t2026-12-26T09:33:13.0524026Z   12.0  Japan defense minister admits communication failures as army death scandal widens (AP News, BBC, The Japan Times, Reuters)\nmake\tMake the video\t2026-12-26T09:33:16.4639999Z research \"Japan defense minister admits communication failures as army death scandal widens\": 4 independent articles (abcnews.com, bbc.co.uk, ua.news, kenya-today.com)\nmake\tMake the video\t2026-12-26T09:36:27.3891269Z if (long ? spoken < 1100 : spoken < 80 || spoken > 160) throw new Error(`bad length ${spoken} words`);\nmake\tMake the video\t2026-12-26T09:36:27.3892162Z Error: bad length 1089 words\nmake\tMake the video\t2026-12-26T09:36:27.3979176Z ##[error]Process completed with exit code 1."
-    },
-    {
-     "what": "Run 51916474705 failed",
-     "detail": "No story passed the fact check this hour (fewer than 2 independent outlets). Nothing was published, on purpose.",
-     "fix": "retry",
-     "log": "make\tUNKNOWN STEP\t2026-12-26T08:08:24.6402562Z (node:4053) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.\nmake\tUNKNOWN STEP\t2026-12-26T08:08:46.4551426Z if (!story) throw new Error('no candidate had 2+ independent sources; nothing made');\nmake\tUNKNOWN STEP\t2026-12-26T08:08:46.4552776Z Error: no candidate had 2+ independent sources; nothing made\nmake\tUNKNOWN STEP\t2026-12-26T08:08:46.4630347Z ##[error]Process completed with exit code 1.\nmake\tUNKNOWN STEP\t2026-12-26T08:08:47.2021262Z ^[[36;1mgit commit -qm \"story: $(cat .last-story 2>/dev/null || echo failed run)\"^[[0m\nmake\tUNKNOWN STEP\t2026-12-26T08:08:47.2021863Z ^[[36;1m# several runs can finish together: retry, and on a clash keep this run's records (never fails the run)^[[0m"
-    }
-   ],
-   "actions": []
-  },
-  {
    "at": "2026-12-26T10:24:36.981Z",
    "ok": false,
    "problems": [
@@ -9696,6 +9671,35 @@
      "detail": "The script did not pass the format gate.",
      "fix": "retry",
      "log": "make\tMake the video\t2027-01-01T00:06:03.8355567Z if (!out) throw new Error('script failed the format gate');\nmake\tMake the video\t2027-01-01T00:06:03.8356401Z Error: script failed the format gate\nmake\tMake the video\t2027-01-01T00:06:03.8460207Z ##[error]Process completed with exit code 1."
+    },
+    {
+     "what": "Run 53049574055 failed",
+     "detail": "No story passed the fact check this hour (fewer than 2 independent outlets). Nothing was published, on purpose.",
+     "fix": "retry",
+     "log": "make\tUNKNOWN STEP\t2026-12-31T23:09:43.9735143Z if (!story) throw new Error('no candidate had 2+ independent sources; nothing made');\nmake\tUNKNOWN STEP\t2026-12-31T23:09:43.9735961Z Error: no candidate had 2+ independent sources; nothing made\nmake\tUNKNOWN STEP\t2026-12-31T23:09:43.9807533Z ##[error]Process completed with exit code 1.\nmake\tUNKNOWN STEP\t2026-12-31T23:09:44.7906898Z ^[[36;1mgit commit -qm \"story: $(cat .last-story 2>/dev/null || echo failed run)\"^[[0m\nmake\tUNKNOWN STEP\t2026-12-31T23:09:44.7907393Z ^[[36;1m# several runs can finish together: retry, and on a clash keep this run's records (never fails the run)^[[0m"
+    }
+   ],
+   "actions": []
+  },
+  {
+   "at": "2027-01-01T01:10:11.955Z",
+   "ok": false,
+   "problems": [
+    {
+     "what": "4-hourly long-form is late",
+     "detail": "last one uploaded 9.5 h ago: https://youtube.com/shorts/ofXmhSJRC94"
+    },
+    {
+     "what": "Run 53059776545 failed",
+     "detail": "No story passed the fact check this hour (fewer than 2 independent outlets). Nothing was published, on purpose.",
+     "fix": "retry",
+     "log": "make\tMake the video\t2027-01-01T00:39:34.8305219Z if (!story) throw new Error('no candidate had 2+ independent sources; nothing made');\nmake\tMake the video\t2027-01-01T00:39:34.8306446Z Error: no candidate had 2+ independent sources; nothing made\nmake\tMake the video\t2027-01-01T00:39:34.8418856Z ##[error]Process completed with exit code 1."
+    },
+    {
+     "what": "Run 53050158118 failed",
+     "detail": "The script did not pass the format gate.",
+     "fix": "retry",
+     "log": "make\tUNKNOWN STEP\t2027-01-01T00:06:03.8355572Z if (!out) throw new Error('script failed the format gate');\nmake\tUNKNOWN STEP\t2027-01-01T00:06:03.8356404Z Error: script failed the format gate\nmake\tUNKNOWN STEP\t2027-01-01T00:06:03.8460233Z ##[error]Process completed with exit code 1.\nmake\tUNKNOWN STEP\t2027-01-01T00:06:04.6261295Z ^[[36;1mgit commit -qm \"story: $(cat .last-story 2>/dev/null || echo failed run)\"^[[0m\nmake\tUNKNOWN STEP\t2027-01-01T00:06:04.6261792Z ^[[36;1m# several runs can finish together: retry, and on a clash keep this run's records (never fails the run)^[[0m"
     },
     {
      "what": "Run 53049574055 failed",
