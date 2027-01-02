@@ -1,0 +1,152 @@
+{
+ "id": "1439-short",
+ "flavor": "care",
+ "format": "short",
+ "style": "journalism",
+ "tone": "tragedy",
+ "comp": "studio",
+ "voice": "ms:en-US-SerenaMultilingualNeural",
+ "date": "Jan 2, 2027",
+ "region": "Kashmir",
+ "title": "Kashmir Avalanches Death Toll Rises to 72 #shorts",
+ "story": "Kashmir avalanches death toll rises to 72, several still missing",
+ "sources": [
+  "ABC News: https://abcnews.com/International/wireStory/kashmir-avalanches-death-toll-rises-72-missing-139310236",
+  "RTÉ Ireland: https://www.rte.ie/news/world/2027/0101/1604478-kashmir-avalanche-toll/",
+  "Yahoo: https://www.yahoo.com/news/weather-news/articles/death-toll-rises-kashmir-villages-171829984.html",
+  "Millat Times: https://millattimes.com/kashmir-death-toll-in-gurez-avalanches-rises-to-72-as-10-remain-missing-fresh-bodies-recovered/",
+  "Syrian Arab News Agency: https://sana.sy/en/international/2373148/"
+ ],
+ "image_queries": [
+  "Gurez Valley Kashmir",
+  "Kashmir snowstorm avalanche"
+ ],
+ "footage_queries": [
+  "Kashmir snowstorm",
+  "Gurez Valley",
+  "Indian army rescue Kashmir",
+  "Kashmir avalanches",
+  "snow clearing Kashmir",
+  "Gund Gul Sheikh",
+  "Kashmir heavy snow",
+  "Indian Air Force Kashmir",
+  "Bandipora Kashmir",
+  "Kashmir mountains snow"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "Seventy-two people are confirmed dead after heavy avalanches struck remote mountain villages in Kashmir.",
+   "src": "RTÉ Ireland",
+   "vis": {
+    "type": "headline",
+    "kicker": "KASHMIR AVALANCHES",
+    "big": "72 Dead In | Remote Villages",
+    "sub": "Death toll rises after heavy snow and storms",
+    "subAt": "dead",
+    "photo": "img-0.jpg",
+    "see": "Gurez Valley Kashmir",
+    "credit": "File photo: Kausar Akhoon, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "01-photo",
+   "text": "ABC News says the region faced its worst winter storm in more than fifty years.",
+   "src": "ABC News",
+   "vis": {
+    "type": "photo",
+    "photo": "img-1.jpg",
+    "see": "Kashmir snowstorm",
+    "caption": "Worst winter storm in decades",
+    "at": "storm",
+    "credit": "File photo: MODIS Land Rapid Response Team, NASA GSFC, Public domain"
+   }
+  },
+  {
+   "id": "02-number",
+   "text": "Police say forty-seven bodies were recovered in Gund Gul Sheikh alone, with several people still missing.",
+   "src": "RTÉ Ireland",
+   "vis": {
+    "number": "Death toll by village",
+    "items": [
+     {
+      "value": "47",
+      "label": "Gund Gul Sheikh bodies",
+      "at": "forty-seven"
+     }
+    ],
+    "type": "number"
+   }
+  },
+  {
+   "id": "03-quote",
+   "text": "Chief Minister Omar Abdullah says this is perhaps the heaviest snowfall since nineteen ninety.",
+   "src": "RTÉ Ireland",
+   "vis": {
+    "quote": "This is perhaps the heaviest snowfall since 1990",
+    "who": "Omar Abdullah, Chief Minister",
+    "at": "nineteen",
+    "type": "quote"
+   }
+  },
+  {
+   "id": "04-photo",
+   "text": "The army and air force are using troops and aircraft for round-the-clock rescue operations.",
+   "src": "RTÉ Ireland",
+   "vis": {
+    "type": "photo",
+    "photo": "img-2.jpg",
+    "see": "Indian army rescue Kashmir",
+    "caption": "Round-the-clock rescue operations",
+    "at": "aircraft",
+    "credit": "File photo: Journo Mohsin, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "05-outro",
+   "text": "How can remote mountain communities be better protected from avalanche risks? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How to protect mountain villages from avalanches?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Kausar Akhoon, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Markoot_Village,_Gurez_Valley,_Kashmir.jpg",
+   "title": "Markoot Village, Gurez Valley, Kashmir.jpg",
+   "q": "Gurez Valley Kashmir",
+   "kind": "view",
+   "whole": false
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: MODIS Land Rapid Response Team, NASA GSFC, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Snow_in_Jammu_and_Kashmir_(MODIS_2018-12-22).jpg",
+   "title": "Snow in Jammu and Kashmir (MODIS 2018-12-22).jpg",
+   "q": "Kashmir snowstorm",
+   "kind": "view",
+   "whole": false
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: Journo Mohsin, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Gurez_Valley_03.jpg",
+   "title": "Gurez Valley 03.jpg",
+   "q": "Gurez Valley Kashmir",
+   "kind": "view",
+   "whole": false
+  }
+ ],
+ "clips": [],
+ "ms_voice": "en-US-Serena:DragonHDLatestNeural",
+ "ms_fallback": "en-US-SerenaMultilingualNeural",
+ "ms_rate": "+0%",
+ "ms_pitch": "+0Hz",
+ "ms_volume": "+0%",
+ "ms_punch": "soft"
+}
