@@ -1,0 +1,255 @@
+{
+ "id": "1509-short",
+ "flavor": "news",
+ "format": "short",
+ "style": "editorial",
+ "tone": "conflict",
+ "comp": "studio",
+ "voice": "ms:en-US-BrianNeural",
+ "date": "Jan 2, 2027",
+ "region": "Iran",
+ "title": "Eisenkot and Trump Launch Renewed Strikes on Iran #shorts",
+ "story": "Only 22 days in office, Israel’s Eisenkot takes risk of renewed war on Iran",
+ "sources": [
+  "Euronews: https://www.euronews.com/2027/01/02/analysis-why-gadi-eisenkot-took-israel-back-to-war-with-iran",
+  "BBC: https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss",
+  "DW: https://www.dw.com/en/iran-retaliates-after-us-israel-launch-new-strikes/live-80333504?maca=en-rss-en-all-1573-rdf"
+ ],
+ "image_queries": [
+  "Gadi Eisenkot",
+  "Iran nuclear facilities"
+ ],
+ "footage_queries": [
+  "Iran military base",
+  "Tehran street",
+  "Natanz nuclear facility",
+  "Persian Gulf oil tankers",
+  "US Central Command",
+  "Israel air force",
+  "Abadan oil refinery",
+  "Farsi island",
+  "Isfahan city",
+  "Jordan capital"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "Just 22 days into office, Israel's Prime Minister Gadi Eisenkot has reignited the war with Iran.",
+   "src": "BBC",
+   "vis": {
+    "type": "headline",
+    "kicker": "RENEWED WAR",
+    "big": "Eisenkot Ignites | Iran Strikes",
+    "sub": "22 days in office",
+    "subAt": "22",
+    "photo": "clip-3.mp4",
+    "see": "Gadi Eisenkot",
+    "credit": "Footage: U.S. Central Command Public Affairs, 2027, Public domain (US government, DVIDS)"
+   }
+  },
+  {
+   "id": "01-headline",
+   "text": "The US and Israel launched major combat operations targeting Iranian military sites and nuclear facilities.",
+   "src": "DW",
+   "vis": {
+    "type": "headline",
+    "kicker": "MILITARY ACTION",
+    "big": "Strikes Hit | Nuclear Sites",
+    "sub": "US and Israel",
+    "subAt": "Israel",
+    "photo": "clip-0.mp4",
+    "see": "Natanz nuclear facility",
+    "credit": "FILE FOOTAGE: Glimpse of Tehran, 2023, CC BY 3.0"
+   }
+  },
+  {
+   "id": "02-number",
+   "text": "Over 200 Israeli aircraft took part, while a massive ordinance air blast bomb was dropped on Farsi island.",
+   "src": "BBC",
+   "vis": {
+    "type": "number",
+    "title": "Air Power",
+    "items": [
+     {
+      "value": "200",
+      "label": "Israeli aircraft",
+      "at": "200"
+     }
+    ],
+    "bg": "clip-2.mp4",
+    "credit": "FILE FOOTAGE: Glimpse of Tehran, 2023, CC BY 3.0"
+   }
+  },
+  {
+   "id": "03-number",
+   "text": "Iranian state media report 97 deaths and almost 400 injuries from the wave of attacks.",
+   "src": "BBC",
+   "vis": {
+    "type": "number",
+    "title": "Casualties Reported",
+    "items": [
+     {
+      "value": "97",
+      "label": "deaths in Iran",
+      "at": "97"
+     },
+     {
+      "value": "400",
+      "label": "people injured",
+      "at": "400"
+     }
+    ],
+    "bg": "clip-0.mp4",
+    "credit": "FILE FOOTAGE: Glimpse of Tehran, 2023, CC BY 3.0"
+   }
+  },
+  {
+   "id": "04-headline",
+   "text": "Iran retaliated with missile strikes across Israel and the Gulf, and the Revolutionary Guard warned oil tankers to move away from terminals.",
+   "src": "DW",
+   "vis": {
+    "type": "headline",
+    "kicker": "RETALIATION",
+    "big": "Iran Fires | Missiles",
+    "sub": "Gulf oil tanker warning",
+    "subAt": "Iran",
+    "photo": "clip-1.mp4",
+    "see": "Persian Gulf",
+    "credit": "FILE FOOTAGE: Glimpse of Tehran, 2023, CC BY 3.0"
+   }
+  },
+  {
+   "id": "05-outro",
+   "text": "What changes now that regional talks have failed? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "What changes now that talks failed?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Elad Malka, CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Gadi_Eisenkot_1.jpg",
+   "title": "Gadi Eisenkot 1.jpg",
+   "q": "Gadi Eisenkot",
+   "kind": "portrait",
+   "whole": true
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: WeatherWriter, CC BY-SA 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Israeli_Airstrikes_on_the_Natanz_Nuclear_Facility_during_Operation_Rising_Lion.png",
+   "title": "Israeli Airstrikes on the Natanz Nuclear Facility during Operation Rising Lion.png",
+   "q": "Natanz nuclear facility",
+   "kind": "view",
+   "whole": false
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: NASA, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:PersianGulf_vue_satellite_du_golfe_persique.jpg",
+   "title": "PersianGulf vue satellite du golfe persique.jpg",
+   "q": "Persian Gulf",
+   "kind": "view",
+   "whole": false
+  },
+  {
+   "file": "img-3.jpg",
+   "credit": "File photo: יהב טרודלר (Yahav Trudler - Yahav Studio‬‏), CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Gadi_Eisenkot_2.jpg",
+   "title": "Gadi Eisenkot 2.jpg",
+   "q": "Gadi Eisenkot",
+   "kind": "portrait",
+   "whole": false
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: Glimpse of Tehran, 2023, CC BY 3.0",
+   "old": true,
+   "rel": true,
+   "kind": "view",
+   "page": "https://commons.wikimedia.org/wiki/File:Tehran_Morning_Drive_in_Nowrooz,_Seoul_Street,_Chamran_%26_Sadr_Highway.webm",
+   "title": "Tehran Morning Drive in Nowrooz, Seoul Street, Chamran & Sadr Highway.webm",
+   "q": "Tehran street",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: Glimpse of Tehran, 2023, CC BY 3.0",
+   "old": true,
+   "rel": true,
+   "kind": "view",
+   "page": "https://commons.wikimedia.org/wiki/File:Tehran_Morning_Drive_in_Nowrooz,_Seoul_Street,_Chamran_%26_Sadr_Highway.webm",
+   "title": "Tehran Morning Drive in Nowrooz, Seoul Street, Chamran & Sadr Highway.webm",
+   "q": "Tehran street",
+   "seg": 1
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "FILE FOOTAGE: Glimpse of Tehran, 2023, CC BY 3.0",
+   "old": true,
+   "rel": true,
+   "kind": "view",
+   "page": "https://commons.wikimedia.org/wiki/File:Tehran_Morning_Drive_in_Nowrooz,_Seoul_Street,_Chamran_%26_Sadr_Highway.webm",
+   "title": "Tehran Morning Drive in Nowrooz, Seoul Street, Chamran & Sadr Highway.webm",
+   "q": "Tehran street",
+   "seg": 2
+  },
+  {
+   "file": "clip-3.mp4",
+   "credit": "Footage: U.S. Central Command Public Affairs, 2027, Public domain (US government, DVIDS)",
+   "old": false,
+   "rel": true,
+   "kind": "view",
+   "page": "https://www.dvidshub.net/video/1034786/us-forces-drop-gbu-43-massive-ordnance-air-blast-munition-iranian-island",
+   "title": "U.S. Forces Drop GBU-43 Massive Ordnance Air Blast Munition on Iranian island",
+   "q": "US Central Command",
+   "seg": 0
+  },
+  {
+   "file": "clip-4.mp4",
+   "credit": "FILE FOOTAGE: Amit Agronov, 2022, CC BY-SA 3.0",
+   "old": true,
+   "rel": true,
+   "kind": "portrait",
+   "page": "https://commons.wikimedia.org/wiki/File:Israeli_Air_Force_Assembly,_October_2022._I.webm",
+   "title": "Israeli Air Force Assembly, October 2022. I.webm",
+   "q": "Israel air force",
+   "seg": 0
+  },
+  {
+   "file": "clip-5.mp4",
+   "credit": "FILE FOOTAGE: Amit Agronov, 2022, CC BY-SA 3.0",
+   "old": true,
+   "rel": true,
+   "kind": "portrait",
+   "page": "https://commons.wikimedia.org/wiki/File:Israeli_Air_Force_Assembly,_October_2022._I.webm",
+   "title": "Israeli Air Force Assembly, October 2022. I.webm",
+   "q": "Israel air force",
+   "seg": 1
+  },
+  {
+   "file": "clip-6.mp4",
+   "credit": "FILE FOOTAGE: Amit Agronov, 2022, CC BY-SA 3.0",
+   "old": true,
+   "rel": true,
+   "kind": "portrait",
+   "page": "https://commons.wikimedia.org/wiki/File:Israeli_Air_Force_Assembly,_October_2022._I.webm",
+   "title": "Israeli Air Force Assembly, October 2022. I.webm",
+   "q": "Israel air force",
+   "seg": 2
+  }
+ ],
+ "ms_voice": "en-US-Brian:DragonHDLatestNeural",
+ "ms_fallback": "en-US-BrianNeural",
+ "ms_rate": "+0%",
+ "ms_pitch": "+0Hz",
+ "ms_volume": "+0%",
+ "ms_punch": "soft"
+}
