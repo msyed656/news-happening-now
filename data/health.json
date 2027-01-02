@@ -1,12 +1,6 @@
 {
  "checks": [
   {
-   "at": "2026-12-27T14:48:44.149Z",
-   "ok": true,
-   "problems": [],
-   "actions": []
-  },
-  {
    "at": "2026-12-27T15:03:15.157Z",
    "ok": false,
    "problems": [
@@ -9806,6 +9800,35 @@
     {
      "what": "4-hourly long-form is late",
      "detail": "last one uploaded 9.4 h ago: https://youtube.com/shorts/pAyM1ehzObE"
+    },
+    {
+     "what": "Run 53239866442 failed",
+     "detail": "No story passed the fact check this hour (fewer than 2 independent outlets). Nothing was published, on purpose.",
+     "fix": "retry",
+     "log": "make\tMake the video\t2027-01-02T03:42:24.6272936Z if (!story) throw new Error('no candidate had 2+ independent sources; nothing made');\nmake\tMake the video\t2027-01-02T03:42:24.6274067Z Error: no candidate had 2+ independent sources; nothing made\nmake\tMake the video\t2027-01-02T03:42:24.6342895Z ##[error]Process completed with exit code 1."
+    },
+    {
+     "what": "Run 53237313418 failed",
+     "detail": "No story passed the fact check this hour (fewer than 2 independent outlets). Nothing was published, on purpose.",
+     "fix": "retry",
+     "log": "make\tMake the video\t2027-01-02T04:05:01.3747105Z if (!story) throw new Error('no candidate had 2+ independent sources; nothing made');\nmake\tMake the video\t2027-01-02T04:05:01.3747972Z Error: no candidate had 2+ independent sources; nothing made\nmake\tMake the video\t2027-01-02T04:05:01.3852415Z ##[error]Process completed with exit code 1."
+    },
+    {
+     "what": "Run 53230472850 failed",
+     "detail": "No story passed the fact check this hour (fewer than 2 independent outlets). Nothing was published, on purpose.",
+     "fix": "retry",
+     "log": "make\tUNKNOWN STEP\t2027-01-02T02:09:20.8411835Z (node:3781) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.\nmake\tUNKNOWN STEP\t2027-01-02T02:09:42.0208656Z if (!story) throw new Error('no candidate had 2+ independent sources; nothing made');\nmake\tUNKNOWN STEP\t2027-01-02T02:09:42.0210621Z Error: no candidate had 2+ independent sources; nothing made\nmake\tUNKNOWN STEP\t2027-01-02T02:09:42.0329159Z ##[error]Process completed with exit code 1.\nmake\tUNKNOWN STEP\t2027-01-02T02:09:43.2216512Z ^[[36;1mgit commit -qm \"story: $(cat .last-story 2>/dev/null || echo failed run)\"^[[0m\nmake\tUNKNOWN STEP\t2027-01-02T02:09:43.2217274Z ^[[36;1m# several runs can finish together: retry, and on a clash keep this run's records (never fails the run)^[[0m"
+    }
+   ],
+   "actions": []
+  },
+  {
+   "at": "2027-01-02T04:22:28.488Z",
+   "ok": false,
+   "problems": [
+    {
+     "what": "4-hourly long-form is late",
+     "detail": "last one uploaded 9.7 h ago: https://youtube.com/shorts/pAyM1ehzObE"
     },
     {
      "what": "Run 53239866442 failed",
