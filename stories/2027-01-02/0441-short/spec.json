@@ -1,0 +1,212 @@
+{
+ "id": "0441-short",
+ "flavor": "news",
+ "format": "short",
+ "style": "journalism",
+ "tone": "conflict",
+ "comp": "studio",
+ "voice": "ms:en-US-BrianNeural",
+ "date": "Jan 2, 2027",
+ "region": "Cuba",
+ "title": "US Intelligence Chiefs Reveal Cuba Expanded Drone Program #shorts",
+ "story": "Cuba expanded drone program after Venezuela raid, spy chiefs tell Congress",
+ "sources": [
+  "Yahoo: https://www.yahoo.com/news/us/articles/intel-cubas-drone-program-threatens-161739058.html",
+  "Newsweek: https://www.newsweek.com/five-revelations-from-us-intel-chiefs-cuba-drone-letter-12910726"
+ ],
+ "image_queries": [
+  "Miguel Díaz-Canel",
+  "Port of Havana"
+ ],
+ "footage_queries": [
+  "Cuba military",
+  "Havana harbor",
+  "US Capitol",
+  "Donald Trump",
+  "drone technology",
+  "Cuba naval",
+  "US intelligence",
+  "Venezuela Caracas",
+  "Nicaragua military",
+  "US military"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "U.S. intelligence chiefs say Cuba has been actively building its own drone program since at least 2019.",
+   "src": "Yahoo; Newsweek",
+   "vis": {
+    "type": "headline",
+    "kicker": "CUBA DRONES",
+    "big": "CUBA EXPANDED|DRONE PROGRAM",
+    "sub": "Program started in 2019",
+    "subAt": "2019",
+    "photo": "img-0.jpg",
+    "see": "Port of Havana",
+    "credit": "File photo: Wiki.cullin, CC0"
+   }
+  },
+  {
+   "id": "01-photo",
+   "text": "The report comes after U.S. military strikes hit the Port of Havana in late December.",
+   "src": "Yahoo; Newsweek",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-1.mp4",
+    "see": "Port of Havana",
+    "caption": "Port of Havana facility",
+    "at": "Havana",
+    "credit": "FILE FOOTAGE: QuinteroP, Vicente Quintero, 2018, CC BY 3.0"
+   }
+  },
+  {
+   "id": "02-versus",
+   "text": "Cuban President Miguel Díaz-Canel condemned the U.S. raid as a \"criminal attack\" and \"state terrorism,\" and dismissed U.S. concerns that Cuba posed a direct threat.",
+   "src": "Newsweek",
+   "vis": {
+    "type": "versus",
+    "left": {
+     "label": "U.S. Officials",
+     "value": "Direct threat",
+     "at": "threat"
+    },
+    "right": {
+     "label": "Cuba",
+     "value": "State terrorism",
+     "at": "terrorism"
+    },
+    "bg": "clip-1.mp4",
+    "credit": "FILE FOOTAGE: QuinteroP, Vicente Quintero, 2018, CC BY 3.0"
+   }
+  },
+  {
+   "id": "03-photo",
+   "text": "Meanwhile, Cuban military Captain Lazaro Hernandez Gomez stated their small drones \"could not in any way be offensive.\"",
+   "src": "Newsweek",
+   "vis": {
+    "type": "photo",
+    "photo": "img-2.jpg",
+    "see": "Miguel Díaz-Canel",
+    "caption": "Cuban military officials",
+    "at": "drones",
+    "credit": "File photo: Khamenei.ir, CC BY 4.0",
+    "whole": true
+   },
+   "say": "Meanwhile, Cuban military Captain Lah-zuh-ro Hernandez Gomez stated their small drones \"could not in any way be offensive.\""
+  },
+  {
+   "id": "04-headline",
+   "text": "U.S. intelligence officials acknowledge that the U.S. ability to assess the status of Cuba's unmanned systems program remains \"limited.\"",
+   "src": "Yahoo; Newsweek",
+   "vis": {
+    "type": "headline",
+    "kicker": "LIMITED DATA",
+    "big": "ASSESSMENT|REMAINS LIMITED",
+    "sub": "Status of systems unclear",
+    "subAt": "limited",
+    "photo": "img-3.jpg",
+    "see": "US Capitol",
+    "credit": "File photo: Martin Falbisoner, CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "05-outro",
+   "text": "How should the U.S. respond to these advancing military technologies in the region? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How should the U.S. respond to these technologies?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Wiki.cullin, CC0",
+   "page": "https://commons.wikimedia.org/wiki/File:Street_view_toward_the_Port_of_Havana_building,_Old_Havana.jpg",
+   "title": "Street view toward the Port of Havana building, Old Havana.jpg",
+   "q": "Port of Havana",
+   "kind": "view",
+   "whole": false
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: kuhnmi, CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Havana_Port_(40389777970).jpg",
+   "title": "Havana Port (40389777970).jpg",
+   "q": "Port of Havana",
+   "kind": "view",
+   "whole": false
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: Khamenei.ir, CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Visit_by_Cuban_President_Miguel_D%C3%ADaz-Canel_to_Khamenei%27s_office_in_2023_(8)_(cropped).jpg",
+   "title": "Visit by Cuban President Miguel Díaz-Canel to Khamenei's office in 2023 (8) (cropped).jpg",
+   "q": "Miguel Díaz-Canel",
+   "kind": "portrait",
+   "whole": true
+  },
+  {
+   "file": "img-3.jpg",
+   "credit": "File photo: Martin Falbisoner, CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:US_Capitol_west_side.JPG",
+   "title": "US Capitol west side.JPG",
+   "q": "US Capitol",
+   "kind": "view",
+   "whole": false
+  },
+  {
+   "file": "img-4.jpg",
+   "credit": "File photo: The Russian Presidential Press and Information Office, CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Miguel_D%C3%ADaz-Canel_(2018-11-02).jpg",
+   "title": "Miguel Díaz-Canel (2018-11-02).jpg",
+   "q": "Miguel Díaz-Canel",
+   "kind": "portrait",
+   "whole": false
+  },
+  {
+   "file": "img-5.jpg",
+   "credit": "File photo: Christopher Holt from Saltspring Island, Canada, CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Port_halls_in_Havana_(10109741346).jpg",
+   "title": "Port halls in Havana (10109741346).jpg",
+   "q": "Port of Havana",
+   "kind": "view",
+   "whole": false
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: Fort Hood Public Affairs Office, 2026, Public domain (US government, DVIDS)",
+   "old": true,
+   "rel": true,
+   "kind": "portrait",
+   "page": "https://www.dvidshub.net/video/1028038/us-army-demonstrates-emerging-autonomous-breaching-technology-fort-hood",
+   "title": "U.S. Army Demonstrates Emerging Autonomous Breaching Technology at Fort Hood",
+   "q": "drone technology",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: QuinteroP, Vicente Quintero, 2018, CC BY 3.0",
+   "old": true,
+   "rel": true,
+   "kind": "view",
+   "page": "https://commons.wikimedia.org/wiki/File:Sabana_Grande_Caracas._People_walking_on_the_Boulevard_of_Sabana_Grande,_famous_in_Caracas,_Venezuela.webm",
+   "title": "Sabana Grande Caracas. People walking on the Boulevard of Sabana Grande, famous in Caracas, Venezuela.webm",
+   "q": "Venezuela Caracas",
+   "seg": 0
+  }
+ ],
+ "ipa": {
+  "Lah-zuh-ro": "ˈlɑːzəɹoʊ"
+ },
+ "ms_voice": "en-US-Brian:DragonHDLatestNeural",
+ "ms_fallback": "en-US-BrianNeural",
+ "ms_rate": "+0%",
+ "ms_pitch": "+0Hz",
+ "ms_volume": "+0%",
+ "ms_punch": "soft"
+}
