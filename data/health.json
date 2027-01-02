@@ -1,19 +1,6 @@
 {
  "checks": [
   {
-   "at": "2026-12-27T23:37:17.513Z",
-   "ok": false,
-   "problems": [
-    {
-     "what": "Run 52173404042 failed",
-     "detail": "The script did not pass the format gate.",
-     "fix": "retry",
-     "log": "make\tMake the video\t2026-12-27T22:45:28.8923408Z if (!out) throw new Error('script failed the format gate');\nmake\tMake the video\t2026-12-27T22:45:28.8924165Z Error: script failed the format gate\nmake\tMake the video\t2026-12-27T22:45:28.9026307Z ##[error]Process completed with exit code 1."
-    }
-   ],
-   "actions": []
-  },
-  {
    "at": "2026-12-27T23:52:01.557Z",
    "ok": false,
    "problems": [
@@ -10092,7 +10079,13 @@
     }
    ],
    "actions": []
+  },
+  {
+   "at": "2027-01-02T13:56:18.486Z",
+   "ok": true,
+   "problems": [],
+   "actions": []
   }
  ],
- "status": "Run 53286118216 failed; Run 53285610648 failed"
+ "status": "healthy"
 }
