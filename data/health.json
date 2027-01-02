@@ -1,12 +1,6 @@
 {
  "checks": [
   {
-   "at": "2026-12-27T15:53:32.454Z",
-   "ok": true,
-   "problems": [],
-   "actions": []
-  },
-  {
    "at": "2026-12-27T16:04:27.496Z",
    "ok": true,
    "problems": [],
@@ -9896,6 +9890,35 @@
   },
   {
    "at": "2027-01-02T05:50:20.746Z",
+   "ok": false,
+   "problems": [
+    {
+     "what": "4-hourly long-form is late",
+     "detail": "last one uploaded 11.2 h ago: https://youtube.com/shorts/pAyM1ehzObE"
+    },
+    {
+     "what": "Run 53249114454 failed",
+     "detail": "No story passed the fact check this hour (fewer than 2 independent outlets). Nothing was published, on purpose.",
+     "fix": "retry",
+     "log": "make\tMake the video\t2027-01-02T05:10:49.2363414Z if (!story) throw new Error('no candidate had 2+ independent sources; nothing made');\nmake\tMake the video\t2027-01-02T05:10:49.2364323Z Error: no candidate had 2+ independent sources; nothing made\nmake\tMake the video\t2027-01-02T05:10:49.2487517Z ##[error]Process completed with exit code 1."
+    },
+    {
+     "what": "Run 53245526695 failed",
+     "detail": "Azure voice failed: check AZURE_SPEECH_KEY / region, or the free monthly limit.",
+     "fix": "human",
+     "log": "make\tMake the video\t2027-01-02T05:26:57.1538925Z if (!out) throw new Error('script failed the format gate');\nmake\tMake the video\t2027-01-02T05:26:57.1539870Z Error: script failed the format gate\nmake\tMake the video\t2027-01-02T05:26:57.1605595Z ##[error]Process completed with exit code 1."
+    },
+    {
+     "what": "Run 53239866442 failed",
+     "detail": "No story passed the fact check this hour (fewer than 2 independent outlets). Nothing was published, on purpose.",
+     "fix": "retry",
+     "log": "make\tUNKNOWN STEP\t2027-01-02T03:42:24.6272938Z if (!story) throw new Error('no candidate had 2+ independent sources; nothing made');\nmake\tUNKNOWN STEP\t2027-01-02T03:42:24.6274070Z Error: no candidate had 2+ independent sources; nothing made\nmake\tUNKNOWN STEP\t2027-01-02T03:42:24.6342911Z ##[error]Process completed with exit code 1.\nmake\tUNKNOWN STEP\t2027-01-02T03:42:25.2471814Z ^[[36;1mgit commit -qm \"story: $(cat .last-story 2>/dev/null || echo failed run)\"^[[0m\nmake\tUNKNOWN STEP\t2027-01-02T03:42:25.2472276Z ^[[36;1m# several runs can finish together: retry, and on a clash keep this run's records (never fails the run)^[[0m"
+    }
+   ],
+   "actions": []
+  },
+  {
+   "at": "2027-01-02T05:54:04.002Z",
    "ok": false,
    "problems": [
     {
