@@ -1,0 +1,220 @@
+{
+ "id": "0239-short",
+ "flavor": "care",
+ "format": "short",
+ "style": "poster",
+ "tone": "serious",
+ "comp": "studio",
+ "voice": "ms:en-US-SerenaMultilingualNeural",
+ "date": "Jan 2, 2027",
+ "region": "Florida",
+ "title": "JetBlue Flight Emergency Landing in Florida Leaves Five Injured #shorts",
+ "story": "Ground stop ordered after JetBlue flight crash lands at Florida airport",
+ "sources": [
+  "NBC New York: https://www.nbcnewyork.com/news/national-international/ground-stop-fort-lauderdale-international-airport-faa/6590573/",
+  "Yahoo: https://www.yahoo.com/news/weather-news/articles/jetblue-flight-evacuated-runway-florida-224223698.html",
+  "New York Post: https://nypost.com/2027/01/01/us-news/3-injured-in-jetblue-crash-at-fort-lauderdale-airport/",
+  "The Economic Times: https://economictimes.indiatimes.com/world/us/watch-jetblue-flight-makes-emergency-landing-at-florida-airport-after-its-landing-gear-collapsed-on-runway-dramatic-moments-caught-on-video/articleshow/137237238.cms",
+  "WIS News 10: https://www.wistv.com/2027/01/01/airport-closed-after-jetblue-flights-nose-gear-collapses-officials-say/"
+ ],
+ "image_queries": [
+  "Fort Lauderdale-Hollywood International Airport",
+  "JetBlue Airbus A320"
+ ],
+ "footage_queries": [
+  "Fort Lauderdale airport runway",
+  "JetBlue airplane",
+  "emergency landing",
+  "airport fire rescue",
+  "airplane landing gear",
+  "Fort Lauderdale terminal",
+  "emergency slide",
+  "airport tarmac",
+  "commercial aircraft",
+  "airplane fuselage"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "A JetBlue flight made an emergency landing after its nose landing gear failed to deploy.",
+   "src": "NBC New York, Yahoo, New York Post, The Economic Times, WIS News 10",
+   "vis": {
+    "type": "headline",
+    "kicker": "EMERGENCY LANDING",
+    "big": "JetBlue Plane | Slides Off Runway",
+    "sub": "Flight 1784 at Fort Lauderdale",
+    "subAt": "Fort",
+    "photo": "img-0.jpg",
+    "see": "Fort Lauderdale-Hollywood International Airport",
+    "credit": "File photo: Alpha1702, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "01-number",
+   "text": "The Airbus A320 was arriving from Cartagena with 135 passengers and 6 crew members on Friday at approximately 4:50 p.m.",
+   "src": "NBC New York, Yahoo, New York Post, The Economic Times, WIS News 10",
+   "vis": {
+    "type": "number",
+    "title": "Total People On Board",
+    "items": [
+     {
+      "value": "141",
+      "label": "souls on board"
+     }
+    ],
+    "bg": "clip-2.mp4",
+    "credit": "FILE FOOTAGE: Binary Koala, 2011, CC BY-SA 2.0"
+   },
+   "say": "The Airbus A320 was arriving from Cartah-hayna with 135 passengers and 6 crew members on Friday at approximately 4:50 p.m."
+  },
+  {
+   "id": "02-photo",
+   "text": "The pilot reported hydraulic issues and smoke in the cockpit before the plane slid off the runway.",
+   "src": "The Economic Times",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-1.mp4",
+    "caption": "Mechanical issues reported",
+    "at": "smoke",
+    "see": "Airbus A320",
+    "credit": "FILE FOOTAGE: Binary Koala, 2011, CC BY-SA 2.0"
+   }
+  },
+  {
+   "id": "03-photo",
+   "text": "Passengers and crew evacuated the aircraft using emergency slides after the gear collapsed.",
+   "src": "NBC New York, Yahoo, New York Post, The Economic Times, WIS News 10",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-0.mp4",
+    "caption": "Emergency evacuation underway",
+    "at": "slides",
+    "see": "Emergency slide",
+    "credit": "FILE FOOTAGE: Binary Koala, 2011, CC BY-SA 2.0"
+   }
+  },
+  {
+   "id": "04-number",
+   "text": "Five people were transported to a hospital following the incident, officials say.",
+   "src": "NBC New York, Yahoo, New York Post",
+   "vis": {
+    "type": "number",
+    "title": "Hospitalized",
+    "items": [
+     {
+      "value": "5",
+      "label": "people injured",
+      "at": "Five"
+     }
+    ],
+    "bg": "clip-0.mp4",
+    "credit": "FILE FOOTAGE: Binary Koala, 2011, CC BY-SA 2.0"
+   }
+  },
+  {
+   "id": "05-quote",
+   "text": "The FAA is investigating the cause, while the airport has partially reopened flight operations. JetBlue says, \"Safety is our #1 priority. We have activated our care team.\"",
+   "src": "Yahoo, WIS News 10, The Economic Times, NBC New York, New York Post",
+   "vis": {
+    "type": "quote",
+    "quote": "Safety is our #1 priority. We have activated our care team.",
+    "who": "JetBlue",
+    "at": "investigating",
+    "bg": "clip-2.mp4",
+    "credit": "FILE FOOTAGE: Binary Koala, 2011, CC BY-SA 2.0"
+   }
+  },
+  {
+   "id": "06-outro",
+   "text": "How can airlines better ensure landing gear systems remain reliable during long-haul flights? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How can airlines ensure landing gear reliability?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Alpha1702, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Fort_Lauderdale-Hollywood_International_Airport_(cropped).JPG",
+   "title": "Fort Lauderdale-Hollywood International Airport (cropped).JPG",
+   "q": "Fort Lauderdale-Hollywood International Airport",
+   "kind": "view",
+   "whole": false
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: Julian Herzog (Website), CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Lufthansa_Airbus_A320-211_D-AIQT_01.jpg",
+   "title": "Lufthansa Airbus A320-211 D-AIQT 01.jpg",
+   "q": "Airbus A320",
+   "kind": "view",
+   "whole": false
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: Sharon Hahn Darlin, CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Fort_Lauderdale-Hollywood_International_Airport,_Florida_-_View_June_2021.jpg",
+   "title": "Fort Lauderdale-Hollywood International Airport, Florida - View June 2021.jpg",
+   "q": "Fort Lauderdale-Hollywood International Airport",
+   "kind": "view",
+   "whole": false
+  },
+  {
+   "file": "img-3.jpg",
+   "credit": "File photo: formulanone, CC BY-SA 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:JetBlue_N627JB_Airbus_A320_ATL1022.jpg",
+   "title": "JetBlue N627JB Airbus A320 ATL1022.jpg",
+   "q": "JetBlue Airbus A320",
+   "kind": "view",
+   "whole": false
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: Binary Koala, 2011, CC BY-SA 2.0",
+   "old": true,
+   "rel": true,
+   "kind": "view",
+   "page": "https://commons.wikimedia.org/wiki/File:Airplane_wheel_during_landing.webm",
+   "title": "Airplane wheel during landing.webm",
+   "q": "airplane landing gear",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: Binary Koala, 2011, CC BY-SA 2.0",
+   "old": true,
+   "rel": true,
+   "kind": "view",
+   "page": "https://commons.wikimedia.org/wiki/File:Airplane_wheel_during_landing.webm",
+   "title": "Airplane wheel during landing.webm",
+   "q": "airplane landing gear",
+   "seg": 1
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "FILE FOOTAGE: Binary Koala, 2011, CC BY-SA 2.0",
+   "old": true,
+   "rel": true,
+   "kind": "view",
+   "page": "https://commons.wikimedia.org/wiki/File:Airplane_wheel_during_landing.webm",
+   "title": "Airplane wheel during landing.webm",
+   "q": "airplane landing gear",
+   "seg": 2
+  }
+ ],
+ "ipa": {
+  "Cartah-hayna": "ˌkɑːɹtəˈheɪnə"
+ },
+ "ms_voice": "en-US-Serena:DragonHDLatestNeural",
+ "ms_fallback": "en-US-SerenaMultilingualNeural",
+ "ms_rate": "+0%",
+ "ms_pitch": "+0Hz",
+ "ms_volume": "+0%",
+ "ms_punch": "soft"
+}
