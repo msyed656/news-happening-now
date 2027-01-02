@@ -1,0 +1,173 @@
+{
+ "id": "0609-short",
+ "flavor": "news",
+ "format": "short",
+ "style": "journalism",
+ "tone": "serious",
+ "comp": "studio",
+ "voice": "ms:en-US-BrianNeural",
+ "date": "Jan 2, 2027",
+ "region": "UK",
+ "title": "UK Enacts Law to Create a Smoke-Free Generation #shorts",
+ "story": "Britain enacts groundbreaking law to create a smoke-free generation",
+ "sources": [
+  "PBS News: https://www.pbs.org/newshour/world/britain-enacts-groundbreaking-law-to-create-a-smoke-free-generation",
+  "Euronews: https://www.euronews.com/2027/01/01/lifetime-smoking-ban-for-under-18s-creating-smoke-free-generation-comes-into-force-in-uk"
+ ],
+ "image_queries": [
+  "United Kingdom Parliament",
+  "Cigarette pack warning label"
+ ],
+ "footage_queries": [
+  "United Kingdom Parliament",
+  "London street life",
+  "Tobacco cigarettes",
+  "Hospital medical equipment",
+  "UK health official",
+  "London pharmacy",
+  "UK retail shop",
+  "London public health",
+  "Westminster Palace",
+  "UK government building"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "The United Kingdom has officially launched a plan to create a smoke-free generation, which Health Secretary Yvette Cooper called a \"historic milestone.\"",
+   "src": "PBS News, Euronews",
+   "vis": {
+    "type": "headline",
+    "kicker": "HISTORIC LAW",
+    "big": "UK BANS | TOBACCO SALES",
+    "sub": "For those born after 2008",
+    "subAt": "born",
+    "photo": "img-2.jpg",
+    "see": "Palace of Westminster",
+    "credit": "File photo: David Jackmanson, CC BY 2.0"
+   }
+  },
+  {
+   "id": "01-photo",
+   "text": "Starting now, the law bans selling tobacco, herbal smoking products, and cigarette papers to anyone born on or after January 1, 2009.",
+   "src": "PBS News, Euronews",
+   "vis": {
+    "type": "photo",
+    "photo": "img-0.jpg",
+    "caption": "New tobacco restrictions",
+    "at": "tobacco",
+    "see": "Cigarette",
+    "credit": "File photo: LoMit, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "02-number",
+   "text": "Retailers must post signs and verify customer age or face a £200 on-the-spot fine or possible prosecution.",
+   "src": "Euronews",
+   "vis": {
+    "type": "number",
+    "title": "Retailer Penalties",
+    "items": [
+     {
+      "value": "200",
+      "label": "pound fine",
+      "at": "200"
+     }
+    ]
+   }
+  },
+  {
+   "id": "03-quote",
+   "text": "England’s Chief Medical Officer Chris Whitty says, \"Smoking has been the greatest preventable health disaster short of war over the last 150 years.\"",
+   "src": "PBS News",
+   "vis": {
+    "type": "quote",
+    "quote": "Smoking has been the greatest preventable health disaster short of war over the last 150 years.",
+    "who": "Chris Whitty, Chief Medical Officer",
+    "at": "disaster"
+   }
+  },
+  {
+   "id": "04-photo",
+   "text": "Health Secretary Yvette Cooper says, \"Ending the sale of tobacco to anyone born after the end of 2008 means stopping addiction before it starts for a new generation.\"",
+   "src": "PBS News",
+   "vis": {
+    "type": "photo",
+    "photo": "img-1.jpg",
+    "caption": "Health Secretary Yvette Cooper",
+    "at": "Cooper",
+    "see": "Yvette Cooper",
+    "credit": "File photo: David Woolfall, CC BY 3.0",
+    "whole": true
+   }
+  },
+  {
+   "id": "05-list",
+   "text": "The government also plans to ban advertising and sponsorship by vaping and tobacco brands this June.",
+   "src": "Euronews",
+   "vis": {
+    "type": "list",
+    "title": "Next Steps",
+    "items": [
+     {
+      "label": "Vaping brand ban",
+      "at": "vaping"
+     },
+     {
+      "label": "Sponsorship restrictions",
+      "at": "sponsorship"
+     }
+    ]
+   },
+   "say": "The Guv-er-munt also plans to ban advertising and sponsorship by vaping and tobacco brands this June."
+  },
+  {
+   "id": "06-outro",
+   "text": "How will this law change public health outcomes in the coming decades? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How will this change public health outcomes?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: LoMit, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:L%26M_Finely_Cut_cigarettes_02.jpg",
+   "title": "L&M Finely Cut cigarettes 02.jpg",
+   "q": "Cigarette",
+   "kind": "view",
+   "whole": false
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: David Woolfall, CC BY 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Official_portrait_of_Rt_Hon_Yvette_Cooper_MP_crop_2.jpg",
+   "title": "Official portrait of Rt Hon Yvette Cooper MP crop 2.jpg",
+   "q": "Yvette Cooper",
+   "kind": "portrait",
+   "whole": true
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: David Jackmanson, CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Non-Compliant_Cigarettes.jpg",
+   "title": "Non-Compliant Cigarettes.jpg",
+   "q": "Cigarette pack warning label",
+   "kind": "view",
+   "whole": false
+  }
+ ],
+ "clips": [],
+ "ipa": {
+  "Guv-er-munt": "ˈɡʌvəɹmənt"
+ },
+ "ms_voice": "en-US-Brian:DragonHDLatestNeural",
+ "ms_fallback": "en-US-BrianNeural",
+ "ms_rate": "+0%",
+ "ms_pitch": "+0Hz",
+ "ms_volume": "+0%",
+ "ms_punch": "soft"
+}
