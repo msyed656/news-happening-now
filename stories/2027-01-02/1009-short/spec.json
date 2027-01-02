@@ -1,0 +1,204 @@
+{
+ "id": "1009-short",
+ "flavor": "care",
+ "format": "short",
+ "style": "editorial",
+ "tone": "conflict",
+ "comp": "studio",
+ "voice": "ms:en-US-SerenaMultilingualNeural",
+ "date": "Jan 2, 2027",
+ "region": "Saudi Arabia",
+ "title": "Saudi Arabia Intercepts Seven Iranian Missiles And Reserves Right To Respond #shorts",
+ "story": "Saudi Arabia says it intercepts seven missiles launched from Iran, reserves right to respond",
+ "sources": [
+  "Yahoo: https://www.yahoo.com/news/articles/saudi-arabia-says-intercepts-five-030113316.html",
+  "Saudi Gazette: https://saudigazette.com.sa/article/667389/saudi-arabia/saudi-arabia-intercepts-seven-iranian-ballistic-missiles-reserves-right-to-respond",
+  "Emirates 24/7: https://www.emirates247.com/world/saudi-arabia-intercepts-ballistic-missiles-launched-from-iran-towards-al-kharj/9491",
+  "Middle East Eye: https://www.middleeasteye.net/live-blog/live-blog-update/jordan-says-seven-missiles-intercepted-irgc-hits-bases-saudi-uae"
+ ],
+ "image_queries": [
+  "Riyadh skyline",
+  "Tehran city"
+ ],
+ "footage_queries": [
+  "Saudi Arabia flag",
+  "Iran flag",
+  "Al-Kharj governorate",
+  "Riyadh city",
+  "US military base",
+  "Middle East map",
+  "Saudi Ministry of Defense",
+  "Iran Islamic Revolutionary Guard Corps",
+  "Dammam Saudi Arabia",
+  "Al Khobar"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "Saudi Arabia says air defenses intercepted seven ballistic missiles launched from Iran on Saturday.",
+   "src": "Yahoo",
+   "vis": {
+    "type": "headline",
+    "kicker": "SAUDI ARABIA",
+    "big": "Seven Missiles | Intercepted",
+    "sub": "Fired from Iran",
+    "subAt": "Iran",
+    "photo": "img-0.jpg",
+    "see": "Saudi Arabia flag",
+    "credit": "File photo: Aerra Carnicom, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "01-photo",
+   "text": "The missiles targeted the Al-Kharj governorate southeast of Riyadh.",
+   "src": "Yahoo",
+   "vis": {
+    "type": "photo",
+    "photo": "img-2.jpg",
+    "see": "Al-Kharj governorate",
+    "caption": "Al-Kharj governorate targeted",
+    "at": "Al-Kharj",
+    "credit": "File photo: REZA GHANBARZADEH, CC0"
+   },
+   "say": "The missiles targeted the Al-Kharj Guv-ern-uh-rit southeast of Ree-ahd."
+  },
+  {
+   "id": "02-headline",
+   "text": "Iran's Islamic Revolutionary Guard Corps stated it attacked US military infrastructure at the Al-Kharj base.",
+   "src": "Middle East Eye",
+   "vis": {
+    "type": "headline",
+    "kicker": "IRGC CLAIM",
+    "big": "Attacked US | Infrastructure",
+    "sub": "At Al-Kharj base",
+    "subAt": "Al-Kharj",
+    "photo": "img-3.jpg",
+    "see": "US military base",
+    "credit": "File photo: Unknown authorUnknown author, CC0"
+   }
+  },
+  {
+   "id": "03-photo",
+   "text": "Civil Defence also issued danger alerts for Al Khobar and Dammam, which were later cleared.",
+   "src": "Middle East Eye",
+   "vis": {
+    "type": "photo",
+    "photo": "img-1.jpg",
+    "see": "Dammam Saudi Arabia",
+    "caption": "Alerts cleared in Dammam",
+    "at": "Dammam",
+    "credit": "File photo: NASA Johnson Space Center, Public domain"
+   },
+   "say": "Civil Defence also issued danger alerts for Al Koh-bar and Duh-mahm, which were later cleared."
+  },
+  {
+   "id": "04-headline",
+   "text": "Saudi Arabia says it reserves the right to respond at the appropriate time and place.",
+   "src": "Emirates 24/7",
+   "vis": {
+    "type": "headline",
+    "kicker": "RIYADH SAYS",
+    "big": "Reserves Right | To Respond",
+    "sub": "Appropriate time and place",
+    "subAt": "respond",
+    "photo": "img-4.jpg",
+    "see": "Saudi Ministry of Defense",
+    "credit": "File photo: AAlsaiad, CC BY 3.0"
+   }
+  },
+  {
+   "text": "Middle East Eye reported that danger alerts were issued by Civil Defence for Al Khobar and Dammam governorates.",
+   "src": "Middle East Eye",
+   "vis": {
+    "type": "photo",
+    "photo": "img-5.jpg",
+    "caption": "Danger Alerts Issued",
+    "see": "Civil Defence alert",
+    "credit": "File photo: AAlsaiad, CC BY 3.0"
+   },
+   "id": "05-photo",
+   "say": "Middle East Eye reported that danger alerts were issued by Civil Defence for Al Koh-bar and Duh-mahm Guv-ern-uh-rits."
+  },
+  {
+   "id": "06-outro",
+   "text": "How can diplomacy prevent further missile exchanges in the region? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How can diplomacy prevent further missile exchanges?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Aerra Carnicom, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:CGI_Saudi_Arabia_Flag.png",
+   "title": "CGI Saudi Arabia Flag.png",
+   "q": "Saudi Arabia flag",
+   "kind": "view",
+   "whole": false
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: NASA Johnson Space Center, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:The_port_city_of_Dammam,_Saudi_Arabia,_pictured_at_night_(iss073e0134562).jpg",
+   "title": "The port city of Dammam, Saudi Arabia, pictured at night (iss073e0134562).jpg",
+   "q": "Dammam Saudi Arabia",
+   "kind": "view",
+   "whole": false
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: REZA GHANBARZADEH, CC0",
+   "page": "https://commons.wikimedia.org/wiki/File:Tehran_is_the_capital_city_of_Iran,.jpg",
+   "title": "Tehran is the capital city of Iran,.jpg",
+   "q": "Tehran city",
+   "kind": "view",
+   "whole": false
+  },
+  {
+   "file": "img-3.jpg",
+   "credit": "File photo: Unknown authorUnknown author, CC0",
+   "page": "https://commons.wikimedia.org/wiki/File:Shia_Saudi_flag.jpg",
+   "title": "Shia Saudi flag.jpg",
+   "q": "Saudi Arabia flag",
+   "kind": "view",
+   "whole": false
+  },
+  {
+   "file": "img-4.jpg",
+   "credit": "File photo: AAlsaiad, CC BY 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Dammam_Saudi_Arabia_-_panoramio.jpg",
+   "title": "Dammam Saudi Arabia - panoramio.jpg",
+   "q": "Dammam Saudi Arabia",
+   "kind": "view",
+   "whole": false
+  },
+  {
+   "file": "img-5.jpg",
+   "credit": "File photo: AAlsaiad, CC BY 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Dammam_Saudi_Arabia_-_panoramio_(6).jpg",
+   "title": "Dammam Saudi Arabia - panoramio (6).jpg",
+   "q": "Dammam Saudi Arabia",
+   "kind": "view",
+   "whole": false
+  }
+ ],
+ "clips": [],
+ "ipa": {
+  "Arabia": "əˈɹeɪbiə",
+  "Guv-ern-uh-rit": "ˈɡʌvəɹnəɹɪt",
+  "Ree-ahd": "ɹiˈɑːd",
+  "Koh-bar": "koʊˈbɑːɹ",
+  "Duh-mahm": "dæˈmɑːm",
+  "Guv-ern-uh-rits": "ˈɡʌvəɹnəɹɪts"
+ },
+ "ms_voice": "en-US-Serena:DragonHDLatestNeural",
+ "ms_fallback": "en-US-SerenaMultilingualNeural",
+ "ms_rate": "+0%",
+ "ms_pitch": "+0Hz",
+ "ms_volume": "+0%",
+ "ms_punch": "soft"
+}
