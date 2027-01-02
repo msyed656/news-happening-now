@@ -1,0 +1,237 @@
+{
+ "id": "0139-short",
+ "flavor": "news",
+ "format": "short",
+ "style": "editorial",
+ "tone": "conflict",
+ "comp": "studio",
+ "voice": "ms:en-US-BrianNeural",
+ "date": "Jan 2, 2027",
+ "region": "Iran",
+ "title": "US and Israel Launch Major Operations Against Iran #shorts",
+ "story": "Scoop: Trump, Eisenkot speak ahead of New Year's Day U.S. meeting on Iran",
+ "sources": [
+  "CNBC: https://www.cnbc.com/2027/01/01/us-launches-airstrikes-against-iran.html",
+  "The Independent: https://www.independent.co.uk/news/world/americas/us-politics/trump-new-year-mar-a-lago-iran-b3111075.html",
+  "Euronews: https://www.euronews.com/2027/01/01/mystery-explosions-rock-iran-on-new-years-night-as-trump-accuses-tehran-of-misbehaving",
+  "Fox News: https://www.foxnews.com/world/us-launches-new-strikes-against-iran-after-trump-eisenkot-talks-escalating-pressure-tehran"
+ ],
+ "image_queries": [
+  "Donald Trump",
+  "Gadi Eisenkot"
+ ],
+ "footage_queries": [
+  "Iran military base",
+  "US Air Force fighter jet",
+  "Israel Air Force F-35",
+  "Iran missile launch site",
+  "Tehran city",
+  "US Navy warship",
+  "Donald Trump",
+  "Gadi Eisenkot",
+  "Iran landscape",
+  "Middle East map"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "The United States and Israel have launched major joint combat operations against Iran.",
+   "src": "CNBC",
+   "vis": {
+    "type": "headline",
+    "kicker": "MAJOR OPERATION",
+    "big": "US AND ISRAEL | STRIKE IRAN",
+    "sub": "Operations launched across the country",
+    "subAt": "launched",
+    "photo": "img-0.jpg",
+    "see": "Iran",
+    "credit": "File photo: مانفی, CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "01-number",
+   "text": "Hundreds of warplanes are involved in what the IDF calls Operation True Alliance.",
+   "src": "Fox News",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-0.mp4",
+    "caption": "Warplanes involved",
+    "credit": "FILE FOOTAGE: Z110, 2023, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "02-quote",
+   "text": "Donald Trump says: \"In a missile, aerial, and drone attack, the likes of which has rarely been seen in the Modern Day Military Era.\"",
+   "src": "CNBC",
+   "vis": {
+    "type": "quote",
+    "quote": "In a missile, aerial, and drone attack, the likes of which has rarely been seen in the Modern Day Military Era.",
+    "who": "Donald Trump, US President",
+    "at": "seen",
+    "bg": "clip-2.mp4",
+    "credit": "FILE FOOTAGE: Z110, 2023, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "03-versus",
+   "text": "Iranian Foreign Minister Seyed Abbas Araghchi says: \"Do not threaten us. We are ready for war, more ready than any time before.\"",
+   "src": "Euronews",
+   "vis": {
+    "type": "versus",
+    "left": {
+     "label": "US Position",
+     "value": "Iran will never have a nuke"
+    },
+    "right": {
+     "label": "Iran Position",
+     "value": "We are ready for war",
+     "at": "war"
+    },
+    "bg": "clip-3.mp4",
+    "credit": "FILE FOOTAGE: Z110, 2024, CC BY-SA 4.0"
+   },
+   "say": "Iranian Foreign Minister Say-yedd Abbas Ah-rahk-chee says: \"Do not threaten us. We are ready for war, more ready than any time before.\""
+  },
+  {
+   "id": "04-headline",
+   "text": "Israeli PM Gadi Eisenkot reports 440 kilograms of highly enriched uranium remain unaccounted for.",
+   "src": "Fox News",
+   "vis": {
+    "type": "headline",
+    "kicker": "URANIUM CONCERN",
+    "big": "440 KG | UNACCOUNTED",
+    "sub": "Reported by Israeli officials",
+    "subAt": "unaccounted",
+    "photo": "clip-1.mp4",
+    "see": "Gadi Eisenkot",
+    "credit": "FILE FOOTAGE: Z110, 2023, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "05-outro",
+   "text": "How can the international community effectively manage nuclear proliferation risks during active military conflicts? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How can we manage nuclear risks during war?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: مانفی, CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Iranian_Tiles_1.JPG",
+   "title": "Iranian Tiles 1.JPG",
+   "q": "Iran",
+   "kind": "view",
+   "whole": false
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: יהב טרודלר (Yahav Trudler - Yahav Studio‬‏), CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Gadi_Eisenkot_2_(cropped2).jpg",
+   "title": "Gadi Eisenkot 2 (cropped2).jpg",
+   "q": "Gadi Eisenkot",
+   "kind": "portrait",
+   "whole": true
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: Ali Shaker/VOA, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Donald_Trump_RNC_July_2016.jpg",
+   "title": "Donald Trump RNC July 2016.jpg",
+   "q": "Donald Trump",
+   "kind": "portrait",
+   "whole": false
+  },
+  {
+   "file": "img-3.jpg",
+   "credit": "File photo: JesusGY, CC0",
+   "page": "https://commons.wikimedia.org/wiki/File:Gadi_Eisenkot_IMG_8003.png",
+   "title": "Gadi Eisenkot IMG 8003.png",
+   "q": "Gadi Eisenkot",
+   "kind": "portrait",
+   "whole": false
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: Z110, 2023, CC BY-SA 4.0",
+   "old": true,
+   "rel": true,
+   "kind": "view",
+   "page": "https://commons.wikimedia.org/wiki/File:Snowy_path_in_Bidakhavid_village,_Yazd,_Iran.webm",
+   "title": "Snowy path in Bidakhavid village, Yazd, Iran.webm",
+   "q": "Iran",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: Z110, 2023, CC BY-SA 4.0",
+   "old": true,
+   "rel": true,
+   "kind": "view",
+   "page": "https://commons.wikimedia.org/wiki/File:Snowy_path_in_Bidakhavid_village,_Yazd,_Iran.webm",
+   "title": "Snowy path in Bidakhavid village, Yazd, Iran.webm",
+   "q": "Iran",
+   "seg": 1
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "FILE FOOTAGE: Z110, 2023, CC BY-SA 4.0",
+   "old": true,
+   "rel": true,
+   "kind": "view",
+   "page": "https://commons.wikimedia.org/wiki/File:Snowy_path_in_Bidakhavid_village,_Yazd,_Iran.webm",
+   "title": "Snowy path in Bidakhavid village, Yazd, Iran.webm",
+   "q": "Iran",
+   "seg": 2
+  },
+  {
+   "file": "clip-3.mp4",
+   "credit": "FILE FOOTAGE: Z110, 2024, CC BY-SA 4.0",
+   "old": true,
+   "rel": true,
+   "kind": "view",
+   "page": "https://commons.wikimedia.org/wiki/File:Mountainous_Landscape_of_Bidakhavid_Pass,_Yazd_Province,_Iran.webm",
+   "title": "Mountainous Landscape of Bidakhavid Pass, Yazd Province, Iran.webm",
+   "q": "Iran landscape",
+   "seg": 0
+  },
+  {
+   "file": "clip-4.mp4",
+   "credit": "FILE FOOTAGE: Z110, 2024, CC BY-SA 4.0",
+   "old": true,
+   "rel": true,
+   "kind": "view",
+   "page": "https://commons.wikimedia.org/wiki/File:Mountainous_Landscape_of_Bidakhavid_Pass,_Yazd_Province,_Iran.webm",
+   "title": "Mountainous Landscape of Bidakhavid Pass, Yazd Province, Iran.webm",
+   "q": "Iran landscape",
+   "seg": 1
+  },
+  {
+   "file": "clip-5.mp4",
+   "credit": "FILE FOOTAGE: Z110, 2024, CC BY-SA 4.0",
+   "old": true,
+   "rel": true,
+   "kind": "view",
+   "page": "https://commons.wikimedia.org/wiki/File:Mountainous_Landscape_of_Bidakhavid_Pass,_Yazd_Province,_Iran.webm",
+   "title": "Mountainous Landscape of Bidakhavid Pass, Yazd Province, Iran.webm",
+   "q": "Iran landscape",
+   "seg": 2
+  }
+ ],
+ "ipa": {
+  "Say-yedd": "ˈseɪjɛd",
+  "Ah-rahk-chee": "ɑːˈɹɑːktʃi"
+ },
+ "ms_voice": "en-US-Brian:DragonHDLatestNeural",
+ "ms_fallback": "en-US-BrianNeural",
+ "ms_rate": "+0%",
+ "ms_pitch": "+0Hz",
+ "ms_volume": "+0%",
+ "ms_punch": "soft"
+}
