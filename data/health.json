@@ -1,19 +1,6 @@
 {
  "checks": [
   {
-   "at": "2026-12-27T16:52:47.660Z",
-   "ok": false,
-   "problems": [
-    {
-     "what": "Run 52126892299 failed",
-     "detail": "No story passed the fact check this hour (fewer than 2 independent outlets). Nothing was published, on purpose.",
-     "fix": "retry",
-     "log": "make\tMake the video\t2026-12-27T16:24:12.6925708Z if (!story) throw new Error('no candidate had 2+ independent sources; nothing made');\nmake\tMake the video\t2026-12-27T16:24:12.6926570Z Error: no candidate had 2+ independent sources; nothing made\nmake\tMake the video\t2026-12-27T16:24:12.7034362Z ##[error]Process completed with exit code 1."
-    }
-   ],
-   "actions": []
-  },
-  {
    "at": "2026-12-27T17:01:14.893Z",
    "ok": false,
    "problems": [
@@ -9987,6 +9974,35 @@
     {
      "what": "4-hourly long-form is late",
      "detail": "last one uploaded 12.2 h ago: https://youtube.com/shorts/pAyM1ehzObE"
+    },
+    {
+     "what": "Run 53258038688 failed",
+     "detail": "No story passed the fact check this hour (fewer than 2 independent outlets). Nothing was published, on purpose.",
+     "fix": "retry",
+     "log": "make\tMake the video\t2027-01-02T06:42:12.4887573Z if (!cands.length && !process.env.BRIEF) throw new Error('no new trending world story found');\nmake\tMake the video\t2027-01-02T06:42:12.4888544Z Error: no new trending world story found\nmake\tMake the video\t2027-01-02T06:42:12.4944796Z ##[error]Process completed with exit code 1."
+    },
+    {
+     "what": "Run 53253608279 failed",
+     "detail": "Azure voice failed: check AZURE_SPEECH_KEY / region, or the free monthly limit.",
+     "fix": "human",
+     "log": "make\tMake the video\t2027-01-02T06:46:38.1243449Z if (!out) throw new Error('script failed the format gate');\nmake\tMake the video\t2027-01-02T06:46:38.1244036Z Error: script failed the format gate\nmake\tMake the video\t2027-01-02T06:46:38.1311147Z ##[error]Process completed with exit code 1."
+    },
+    {
+     "what": "Run 53249114454 failed",
+     "detail": "No story passed the fact check this hour (fewer than 2 independent outlets). Nothing was published, on purpose.",
+     "fix": "retry",
+     "log": "make\tUNKNOWN STEP\t2027-01-02T05:10:28.3774778Z (node:3591) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.\nmake\tUNKNOWN STEP\t2027-01-02T05:10:49.2363418Z if (!story) throw new Error('no candidate had 2+ independent sources; nothing made');\nmake\tUNKNOWN STEP\t2027-01-02T05:10:49.2364938Z Error: no candidate had 2+ independent sources; nothing made\nmake\tUNKNOWN STEP\t2027-01-02T05:10:49.2487548Z ##[error]Process completed with exit code 1.\nmake\tUNKNOWN STEP\t2027-01-02T05:10:49.8992164Z ^[[36;1mgit commit -qm \"story: $(cat .last-story 2>/dev/null || echo failed run)\"^[[0m\nmake\tUNKNOWN STEP\t2027-01-02T05:10:49.8992517Z ^[[36;1m# several runs can finish together: retry, and on a clash keep this run's records (never fails the run)^[[0m"
+    }
+   ],
+   "actions": []
+  },
+  {
+   "at": "2027-01-02T07:17:50.541Z",
+   "ok": false,
+   "problems": [
+    {
+     "what": "4-hourly long-form is late",
+     "detail": "last one uploaded 12.6 h ago: https://youtube.com/shorts/pAyM1ehzObE"
     },
     {
      "what": "Run 53258038688 failed",
