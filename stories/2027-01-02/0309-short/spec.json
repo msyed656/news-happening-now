@@ -1,0 +1,193 @@
+{
+ "id": "0309-short",
+ "flavor": "news",
+ "format": "short",
+ "style": "journalism",
+ "tone": "tragedy",
+ "comp": "studio",
+ "voice": "ms:en-US-BrianNeural",
+ "date": "Jan 2, 2027",
+ "region": "Pasadena",
+ "title": "Rose Bowl and Parade Postponed Due to Historic California Storm #shorts",
+ "story": "California Storm Live Updates: Rose Bowl Postponed as Rain Pummels Southern California",
+ "sources": [
+  "KPCW: https://www.kpcw.org/npr-news/2027-01-01/rose-bowl-game-postponed-as-severe-weather-pummels-southern-california",
+  "Yahoo Sports: https://sports.yahoo.com/college-football/breaking-news/article/rose-bowl-postponed-to-saturday-due-to-heavy-rain-battering-southern-california-190206116.html",
+  "Los Angeles Times: https://www.latimes.com/california/live/extreme-storms-slam-into-southern-california",
+  "PBS News: https://www.pbs.org/newshour/nation/rose-bowl-postponed-until-saturday-due-to-southern-california-storms-and-flooding",
+  "France 24: https://www.france24.com/en/powerful-storm-batters-california"
+ ],
+ "image_queries": [
+  "Rose Bowl Stadium",
+  "Flooding in California"
+ ],
+ "footage_queries": [
+  "Pasadena Rose Bowl",
+  "California heavy rain",
+  "California flooding",
+  "Mojave River",
+  "Victorville flooding",
+  "Altadena landscape",
+  "Emergency rescue boats",
+  "California storm clouds",
+  "Rose Parade route",
+  "Southern California infrastructure"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "For the first time in their respective histories, both the Rose Bowl game and the Rose Parade are postponed.",
+   "src": "KPCW, PBS News",
+   "vis": {
+    "type": "headline",
+    "kicker": "HISTORIC POSTPONEMENT",
+    "big": "ROSE BOWL | AND PARADE | DELAYED",
+    "sub": "Storm forces historic change",
+    "subAt": "postponed",
+    "see": "Rose Bowl Stadium"
+   }
+  },
+  {
+   "id": "01-photo",
+   "text": "A powerful atmospheric river storm brought torrential rain and tornado threats to Southern California.",
+   "src": "KPCW, Yahoo Sports, LA Times",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-0.mp4",
+    "see": "Atmospheric river",
+    "caption": "Powerful storm hits region",
+    "at": "storm",
+    "credit": "FILE FOOTAGE: NASA's Scientific Visualization Studio - NASA/GSFC/Greg Shir, 25 J, Public domain"
+   },
+   "say": "A powerful atmospheric river storm brought tawRENshul rain and tornado threats to Southern California."
+  },
+  {
+   "id": "02-number",
+   "text": "Forecasts ranged from 8 to 16 inches of rain in metro and valley areas, causing flooding.",
+   "src": "KPCW, PBS News, France 24",
+   "vis": {
+    "type": "number",
+    "title": "Rainfall Forecast",
+    "items": [
+     {
+      "value": "16",
+      "label": "inches of rain",
+      "at": "16"
+     }
+    ],
+    "bg": "clip-2.mp4",
+    "credit": "FILE FOOTAGE: NASA's Scientific Visualization Studio - NASA/GSFC/Greg Shir, 25 J, Public domain"
+   }
+  },
+  {
+   "id": "03-quote",
+   "text": "Organizers say, \"The storm's impact extends well beyond the stadium, affecting travel and access, stadium operations and demands on local public safety resources.\"",
+   "src": "KPCW, PBS News",
+   "vis": {
+    "type": "quote",
+    "quote": "The storm's impact extends well beyond the stadium, affecting travel and access, stadium operations and demands on local public safety resources",
+    "who": "Rose Bowl Organizers",
+    "at": "stadium",
+    "bg": "clip-3.mp4",
+    "credit": "FILE FOOTAGE: U.S. Army Corps of Engineers, Los Angeles District, 2025, Public domain (US government, DVIDS)"
+   }
+  },
+  {
+   "id": "04-number",
+   "text": "In Victorville, crews rescued 120 people from a wellness center as water levels rose.",
+   "src": "LA Times",
+   "vis": {
+    "type": "number",
+    "title": "Victorville Rescues",
+    "items": [
+     {
+      "value": "120",
+      "label": "people rescued",
+      "at": "120"
+     }
+    ],
+    "bg": "clip-1.mp4",
+    "credit": "FILE FOOTAGE: NASA's Scientific Visualization Studio - NASA/GSFC/Greg Shir, 25 J, Public domain"
+   }
+  },
+  {
+   "id": "05-photo",
+   "text": "The Rose Bowl will now kick off at 1 p.m. this Saturday.",
+   "src": "KPCW, PBS News",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-1.mp4",
+    "see": "American football",
+    "caption": "Game moves to Saturday",
+    "at": "Saturday",
+    "credit": "FILE FOOTAGE: NASA's Scientific Visualization Studio - NASA/GSFC/Greg Shir, 25 J, Public domain"
+   }
+  },
+  {
+   "id": "06-outro",
+   "text": "How should cities improve infrastructure to handle record-breaking rainfall? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How can cities better prepare for extreme rain?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: NASA's Scientific Visualization Studio - NASA/GSFC/Greg Shir, 25 J, Public domain",
+   "old": true,
+   "rel": true,
+   "kind": "view",
+   "page": "https://commons.wikimedia.org/wiki/File:A_3D_View_of_an_Atmospheric_River_from_an_Earth_System_Model_(SVS4960_-_atmos_river_HD).webm",
+   "title": "A 3D View of an Atmospheric River from an Earth System Model (SVS4960 - atmos river HD).webm",
+   "q": "Atmospheric river",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: NASA's Scientific Visualization Studio - NASA/GSFC/Greg Shir, 25 J, Public domain",
+   "old": true,
+   "rel": true,
+   "kind": "view",
+   "page": "https://commons.wikimedia.org/wiki/File:A_3D_View_of_an_Atmospheric_River_from_an_Earth_System_Model_(SVS4960_-_atmos_river_HD).webm",
+   "title": "A 3D View of an Atmospheric River from an Earth System Model (SVS4960 - atmos river HD).webm",
+   "q": "Atmospheric river",
+   "seg": 1
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "FILE FOOTAGE: NASA's Scientific Visualization Studio - NASA/GSFC/Greg Shir, 25 J, Public domain",
+   "old": true,
+   "rel": true,
+   "kind": "view",
+   "page": "https://commons.wikimedia.org/wiki/File:A_3D_View_of_an_Atmospheric_River_from_an_Earth_System_Model_(SVS4960_-_atmos_river_HD).webm",
+   "title": "A 3D View of an Atmospheric River from an Earth System Model (SVS4960 - atmos river HD).webm",
+   "q": "Atmospheric river",
+   "seg": 2
+  },
+  {
+   "file": "clip-3.mp4",
+   "credit": "FILE FOOTAGE: U.S. Army Corps of Engineers, Los Angeles District, 2025, Public domain (US government, DVIDS)",
+   "old": true,
+   "rel": true,
+   "kind": "view",
+   "page": "https://www.dvidshub.net/video/952616/heavy-rains-slow-debris-removal-work",
+   "title": "Heavy rains slow debris removal work",
+   "q": "California heavy rain",
+   "seg": 0
+  }
+ ],
+ "ipa": {
+  "tawRENshul": "tɔˈɹɛnʃəl"
+ },
+ "ms_voice": "en-US-Brian:DragonHDLatestNeural",
+ "ms_fallback": "en-US-BrianNeural",
+ "ms_rate": "+0%",
+ "ms_pitch": "+0Hz",
+ "ms_volume": "+0%",
+ "ms_punch": "soft"
+}
