@@ -1,0 +1,244 @@
+{
+ "id": "0939-short",
+ "flavor": "mystery",
+ "format": "short",
+ "style": "journalism",
+ "tone": "conflict",
+ "comp": "studio",
+ "voice": "ms:en-US-SerenaMultilingualNeural",
+ "date": "Jan 2, 2027",
+ "region": "United States",
+ "title": "US Bans Chinese Cars Until 2042 And China Vows To Retaliate #shorts",
+ "story": "China vows to retaliate after U.S. bans Chinese cars for at least 15 years",
+ "sources": [
+  "CBS News: https://www.cbsnews.com/news/connected-vehicle-security-act-china-car-ban/",
+  "The Independent: https://www.independent.co.uk/news/world/americas/us-politics/cars-made-in-china-retaliation-trump-us-law-b3111074.html",
+  "BBC: https://www.bbc.co.uk/news/articles/c6kgxrvmg0m7o?at_medium=RSS&at_campaign=rss",
+  "Yahoo: https://www.yahoo.com/news/politics/articles/china-vows-countermeasures-over-u-084842391.html",
+  "The Paper of Montgomery County: https://thepaper24-7.com/2027/01/china-retaliation-us-chinese-car-ban/"
+ ],
+ "image_queries": [
+  "Donald Trump",
+  "Ministry of Commerce of the People's Republic of China"
+ ],
+ "footage_queries": [
+  "US Capitol building",
+  "White House exterior",
+  "BYD electric vehicle",
+  "Chinese electric vehicle",
+  "US Capitol flag",
+  "Beijing street",
+  "US flag",
+  "electric car charging",
+  "freeway traffic",
+  "cargo port"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "President Trump signed a law banning cars from China until at least 2042.",
+   "src": "CBS News",
+   "vis": {
+    "type": "headline",
+    "kicker": "BAN UNTIL 2042",
+    "big": "U.S. Bans | Chinese Cars",
+    "sub": "Signed by President Trump",
+    "subAt": "Trump",
+    "photo": "img-0.jpg",
+    "see": "Donald Trump",
+    "credit": "File photo: Shealeah Craighead, Public domain",
+    "whole": true
+   }
+  },
+  {
+   "id": "01-number",
+   "text": "Chinese cars were already subject to a 100% tariff in the U.S.",
+   "src": "BBC",
+   "vis": {
+    "type": "number",
+    "title": "Prior U.S. Tariff",
+    "items": [
+     {
+      "value": "100%",
+      "label": "tariff on cars",
+      "at": "100%"
+     }
+    ],
+    "bg": "clip-0.mp4",
+    "credit": "FILE FOOTAGE: U.S. Department of Energy, 2012, Public domain"
+   }
+  },
+  {
+   "id": "02-quote",
+   "text": "China vowed to retaliate and take countermeasures against the U.S. law.",
+   "src": "CBS News",
+   "vis": {
+    "type": "quote",
+    "quote": "China will announce its countermeasures at an appropriate time.",
+    "who": "China Commerce Ministry Spokesperson",
+    "at": "retaliate",
+    "bg": "clip-2.mp4",
+    "credit": "FILE FOOTAGE: U.S. Department of Energy, 2012, Public domain"
+   }
+  },
+  {
+   "id": "03-photo",
+   "text": "Mao Ning said the U.S. has politicised and weaponised economic issues.",
+   "src": "BBC",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-1.mp4",
+    "see": "Ministry of Foreign Affairs of the People's Republic of China",
+    "caption": "China Foreign Affairs Spokesperson",
+    "at": "said",
+    "credit": "FILE FOOTAGE: U.S. Department of Energy, 2012, Public domain"
+   }
+  },
+  {
+   "id": "04-headline",
+   "text": "Sen. Elissa Slotkin called the influx an extinction level event for the auto industry.",
+   "src": "The Independent",
+   "vis": {
+    "type": "headline",
+    "kicker": "AUTO INDUSTRY",
+    "big": "Extinction Level | Event",
+    "sub": "Sen. Elissa Slotkin says",
+    "subAt": "Slotkin",
+    "photo": "clip-2.mp4",
+    "see": "Elissa Slotkin",
+    "credit": "FILE FOOTAGE: U.S. Department of Energy, 2012, Public domain"
+   }
+  },
+  {
+   "id": "05-list",
+   "text": "Specific details and timelines of China exact countermeasures remain unconfirmed.",
+   "src": "CBS News",
+   "vis": {
+    "type": "list",
+    "title": "Status Report",
+    "items": [
+     {
+      "label": "Ban signed into law",
+      "at": "details"
+     },
+     {
+      "label": "Retaliation promised",
+      "at": "timelines"
+     }
+    ],
+    "bg": "clip-1.mp4",
+    "credit": "FILE FOOTAGE: U.S. Department of Energy, 2012, Public domain"
+   }
+  },
+  {
+   "text": "BBC reported that in 2025, electric vehicles accounted for over thirty five percent of all Chinese car exports, increasing from about twenty percent the previous year.",
+   "src": "BBC",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-0.mp4",
+    "caption": "Export Growth",
+    "see": "electric vehicles",
+    "credit": "FILE FOOTAGE: U.S. Department of Energy, 2012, Public domain"
+   },
+   "id": "06-photo"
+  },
+  {
+   "id": "07-outro",
+   "text": "What should automakers do now? Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "What should automakers do now?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Shealeah Craighead, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Donald_Trump_official_portrait.jpg",
+   "title": "Donald Trump official portrait.jpg",
+   "q": "Donald Trump",
+   "kind": "portrait",
+   "whole": true
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: EditQ, CC0",
+   "page": "https://commons.wikimedia.org/wiki/File:Ministry_of_Foreign_Affairs_of_the_People%27s_Republic_of_China_headquarters.jpg",
+   "title": "Ministry of Foreign Affairs of the People's Republic of China headquarters.jpg",
+   "q": "Ministry of Foreign Affairs of the People's Republic of China",
+   "kind": "view",
+   "whole": false
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: U.S. Senate Photographic Studio, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Elissa_Slotkin_119th_Congress.jpg",
+   "title": "Elissa Slotkin 119th Congress.jpg",
+   "q": "Elissa Slotkin",
+   "kind": "portrait",
+   "whole": true
+  },
+  {
+   "file": "img-3.jpg",
+   "credit": "File photo: The White House from Washington, DC, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:President_Trump_Visits_St._John%27s_Episcopal_Church_(49963649028).jpg",
+   "title": "President Trump Visits St. John's Episcopal Church (49963649028).jpg",
+   "q": "Donald Trump",
+   "kind": "portrait",
+   "whole": false
+  },
+  {
+   "file": "img-4.jpg",
+   "credit": "File photo: EditQ, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Ministry_of_Commerce_of_the_People%27s_Republic_of_China_1.jpg",
+   "title": "Ministry of Commerce of the People's Republic of China 1.jpg",
+   "q": "Ministry of Commerce of the People's Republic of China",
+   "kind": "view",
+   "whole": false
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: U.S. Department of Energy, 2012, Public domain",
+   "old": true,
+   "rel": true,
+   "kind": "view",
+   "page": "https://commons.wikimedia.org/wiki/File:Energy_101-_Electric_Vehicles.webm",
+   "title": "Energy 101- Electric Vehicles.webm",
+   "q": "electric vehicles",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: U.S. Department of Energy, 2012, Public domain",
+   "old": true,
+   "rel": true,
+   "kind": "view",
+   "page": "https://commons.wikimedia.org/wiki/File:Energy_101-_Electric_Vehicles.webm",
+   "title": "Energy 101- Electric Vehicles.webm",
+   "q": "electric vehicles",
+   "seg": 1
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "FILE FOOTAGE: U.S. Department of Energy, 2012, Public domain",
+   "old": true,
+   "rel": true,
+   "kind": "view",
+   "page": "https://commons.wikimedia.org/wiki/File:Energy_101-_Electric_Vehicles.webm",
+   "title": "Energy 101- Electric Vehicles.webm",
+   "q": "electric vehicles",
+   "seg": 2
+  }
+ ],
+ "ms_voice": "en-US-Serena:DragonHDLatestNeural",
+ "ms_fallback": "en-US-SerenaMultilingualNeural",
+ "ms_rate": "+0%",
+ "ms_pitch": "+0Hz",
+ "ms_volume": "+0%",
+ "ms_punch": "soft"
+}
