@@ -1,19 +1,6 @@
 {
  "checks": [
   {
-   "at": "2026-12-27T10:31:11.942Z",
-   "ok": false,
-   "problems": [
-    {
-     "what": "Run 52085725010 failed",
-     "detail": "The script did not pass the format gate.",
-     "fix": "retry",
-     "log": "make\tMake the video\t2026-12-27T09:39:12.6161853Z if (!out) throw new Error('script failed the format gate');\nmake\tMake the video\t2026-12-27T09:39:12.6163284Z Error: script failed the format gate\nmake\tMake the video\t2026-12-27T09:39:12.6270552Z ##[error]Process completed with exit code 1."
-    }
-   ],
-   "actions": []
-  },
-  {
    "at": "2026-12-27T10:50:48.959Z",
    "ok": false,
    "problems": [
@@ -9655,7 +9642,30 @@
     }
    ],
    "actions": []
+  },
+  {
+   "at": "2027-01-02T00:07:29.175Z",
+   "ok": false,
+   "problems": [
+    {
+     "what": "4-hourly long-form is late",
+     "detail": "last one uploaded 5.5 h ago: https://youtube.com/shorts/pAyM1ehzObE"
+    },
+    {
+     "what": "Run 53211015728 failed",
+     "detail": "The script did not pass the format gate.",
+     "fix": "retry",
+     "log": "make\tMake the video\t2027-01-02T00:05:27.5366086Z if (!out) throw new Error('script failed the format gate');\nmake\tMake the video\t2027-01-02T00:05:27.5366504Z Error: script failed the format gate\nmake\tMake the video\t2027-01-02T00:05:27.5453911Z ##[error]Process completed with exit code 1."
+    },
+    {
+     "what": "Run 53201583842 failed",
+     "detail": "The script did not pass the format gate.",
+     "fix": "retry",
+     "log": "make\tUNKNOWN STEP\t2027-01-01T22:47:39.3873511Z if (!out) throw new Error('script failed the format gate');\nmake\tUNKNOWN STEP\t2027-01-01T22:47:39.3874434Z Error: script failed the format gate\nmake\tUNKNOWN STEP\t2027-01-01T22:47:39.3988739Z ##[error]Process completed with exit code 1.\nmake\tUNKNOWN STEP\t2027-01-01T22:47:40.2130525Z ^[[36;1mgit commit -qm \"story: $(cat .last-story 2>/dev/null || echo failed run)\"^[[0m\nmake\tUNKNOWN STEP\t2027-01-01T22:47:40.2131051Z ^[[36;1m# several runs can finish together: retry, and on a clash keep this run's records (never fails the run)^[[0m"
+    }
+   ],
+   "actions": []
   }
  ],
- "status": "4-hourly long-form is late; Run 53201583842 failed"
+ "status": "4-hourly long-form is late; Run 53211015728 failed; Run 53201583842 failed"
 }
