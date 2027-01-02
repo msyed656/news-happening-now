@@ -1,29 +1,6 @@
 {
  "checks": [
   {
-   "at": "2026-12-28T01:30:27.299Z",
-   "ok": false,
-   "problems": [
-    {
-     "what": "4-hourly long-form is late",
-     "detail": "last one uploaded 5.8 h ago: https://youtube.com/shorts/5yjgkAk5qkc"
-    },
-    {
-     "what": "Run 52191927739 failed",
-     "detail": "Azure voice failed: check AZURE_SPEECH_KEY / region, or the free monthly limit.",
-     "fix": "human",
-     "log": "make\tMake the video\t2026-12-28T01:23:51.4596969Z   7.5  Mayor Brandon Johnson, Chicago City Council fails to pass budget vote in special meeting ahead of government shutdown deadline (ABC7 Chicago, Chicago Tribune, Chicago Sun-Times, WGN-TV)\nmake\tMake the video\t2026-12-28T01:24:16.3390515Z research \"Mayor Brandon Johnson, Chicago City Council fails to pass budget vote in special meeting ahead of government shutdown deadline\": 3 independent articles (chicago.suntimes.com, blockclubchicago.org, nbcchicago.com)\nmake\tMake the video\t2026-12-28T01:25:12.8036844Z if (!out) throw new Error('script failed the format gate');\nmake\tMake the video\t2026-12-28T01:25:12.8041883Z Error: script failed the format gate\nmake\tMake the video\t2026-12-28T01:25:12.8136910Z ##[error]Process completed with exit code 1."
-    },
-    {
-     "what": "Run 52182834006 failed",
-     "detail": "The script did not pass the format gate.",
-     "fix": "retry",
-     "log": "make\tUNKNOWN STEP\t2026-12-28T00:05:08.9158554Z if (!out) throw new Error('script failed the format gate');\nmake\tUNKNOWN STEP\t2026-12-28T00:05:08.9159282Z Error: script failed the format gate\nmake\tUNKNOWN STEP\t2026-12-28T00:05:08.9225322Z ##[error]Process completed with exit code 1.\nmake\tUNKNOWN STEP\t2026-12-28T00:05:09.4355280Z ^[[36;1mgit commit -qm \"story: $(cat .last-story 2>/dev/null || echo failed run)\"^[[0m\nmake\tUNKNOWN STEP\t2026-12-28T00:05:09.4355725Z ^[[36;1m# several runs can finish together: retry, and on a clash keep this run's records (never fails the run)^[[0m"
-    }
-   ],
-   "actions": []
-  },
-  {
    "at": "2026-12-28T01:53:54.426Z",
    "ok": false,
    "problems": [
@@ -10012,7 +9989,26 @@
     }
    ],
    "actions": []
+  },
+  {
+   "at": "2027-01-02T15:42:40.147Z",
+   "ok": false,
+   "problems": [
+    {
+     "what": "Run 53316772362 failed",
+     "detail": "No story passed the fact check this hour (fewer than 2 independent outlets). Nothing was published, on purpose.",
+     "fix": "retry",
+     "log": "make\tMake the video\t2027-01-02T15:40:29.6313438Z if (!story) throw new Error('no candidate had 2+ independent sources; nothing made');\nmake\tMake the video\t2027-01-02T15:40:29.6314429Z Error: no candidate had 2+ independent sources; nothing made\nmake\tMake the video\t2027-01-02T15:40:29.6416072Z ##[error]Process completed with exit code 1."
+    },
+    {
+     "what": "Run 53315081136 failed",
+     "detail": "No story passed the fact check this hour (fewer than 2 independent outlets). Nothing was published, on purpose.",
+     "fix": "retry",
+     "log": "make\tMake the video\t2027-01-02T15:28:32.6160001Z if (!story) throw new Error('no candidate had 2+ independent sources; nothing made');\nmake\tMake the video\t2027-01-02T15:28:32.6161963Z Error: no candidate had 2+ independent sources; nothing made\nmake\tMake the video\t2027-01-02T15:28:32.6271572Z ##[error]Process completed with exit code 1."
+    }
+   ],
+   "actions": []
   }
  ],
- "status": "Run 53315081136 failed"
+ "status": "Run 53316772362 failed; Run 53315081136 failed"
 }
