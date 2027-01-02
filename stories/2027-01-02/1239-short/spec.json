@@ -1,0 +1,217 @@
+{
+ "id": "1239-short",
+ "flavor": "mystery",
+ "format": "short",
+ "style": "journalism",
+ "tone": "serious",
+ "comp": "studio",
+ "voice": "ms:en-US-SerenaMultilingualNeural",
+ "date": "Jan 2, 2027",
+ "region": "California",
+ "title": "Winter Storm Batters California With Tornadoes And Flooding #shorts",
+ "story": "Winter storm batters California, spawns tornadoes, cuts power as flooding threatens",
+ "sources": [
+  "PBS News: https://www.pbs.org/newshour/show/storm-system-brings-flooding-tornadoes-to-southern-california",
+  "Yahoo: https://www.yahoo.com/news/weather-news/articles/storm-batters-california-flash-floods-105147380.html"
+ ],
+ "image_queries": [
+  "Los Angeles flooded street",
+  "California snow mountains"
+ ],
+ "footage_queries": [
+  "California flooded street",
+  "Oxnard tornado damage",
+  "Los Angeles rain storm",
+  "Altadena storm damage",
+  "California snowstorm",
+  "Mojave River flood",
+  "Los Angeles river water",
+  "California downed power lines",
+  "Lake Tahoe snow",
+  "California emergency rescue"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "A brief tornado touched down with 70 mph winds early Friday in Oxnard as a powerful winter storm battered California.",
+   "src": "Yahoo",
+   "vis": {
+    "type": "headline",
+    "kicker": "TORNADO STRIKES",
+    "big": "70 mph winds | hit Oxnard",
+    "sub": "Tornado touched down",
+    "subAt": "Oxnard",
+    "photo": "img-0.jpg",
+    "see": "Oxnard California",
+    "credit": "File photo: Alfred Twu, CC0"
+   }
+  },
+  {
+   "id": "01-photo",
+   "text": "Los Angeles fire officials say rescue crews performed over 30 rescues from homes and vehicles over a thirty-six hour period.",
+   "src": "Yahoo",
+   "vis": {
+    "type": "photo",
+    "photo": "img-1.jpg",
+    "see": "Los Angeles emergency rescue",
+    "caption": "Crews perform water rescues",
+    "at": "rescues",
+    "credit": "File photo: Issac I Navarro, CC BY 4.0"
+   }
+  },
+  {
+   "id": "02-quote",
+   "text": "Los Angeles Mayor Nithya Raman says residents should stay off the roads unless travel is absolutely necessary.",
+   "src": "Yahoo",
+   "vis": {
+    "type": "quote",
+    "quote": "Unless you absolutely need to travel, stay off the roads.",
+    "who": "Nithya Raman, Los Angeles Mayor",
+    "at": "travel",
+    "photo": "img-2.jpg",
+    "see": "Nithya Raman",
+    "credit": "Footage: U.S. Customs and Border Protection Office of Public Affairs , 2026, Public domain (US government, DVIDS)",
+    "whole": true,
+    "bg": "clip-0.mp4"
+   }
+  },
+  {
+   "id": "03-number",
+   "text": "Yahoo reports that about eighteen thousand homes and businesses lost power while more than ten thousand people faced evacuation warnings.",
+   "src": "Yahoo",
+   "vis": {
+    "type": "number",
+    "title": "Power Outages",
+    "items": [
+     {
+      "value": "18,000",
+      "label": "homes without power",
+      "at": "eighteen"
+     },
+     {
+      "value": "10,000",
+      "label": "evacuation warnings",
+      "at": "ten"
+     }
+    ],
+    "bg": "clip-1.mp4",
+    "credit": "FILE FOOTAGE: Forest Service, 2026, Public domain (US government, DVIDS)"
+   }
+  },
+  {
+   "id": "04-headline",
+   "text": "PBS News reports that the historic Rose Parade and Rose Bowl game faced an unprecedented postponement due to the deluge.",
+   "src": "PBS News",
+   "vis": {
+    "type": "headline",
+    "kicker": "ROSE BOWL DELAY",
+    "big": "Historic parade | postponed",
+    "sub": "Unprecedented delay",
+    "subAt": "postponement",
+    "photo": "clip-0.mp4",
+    "see": "Rose Parade Pasadena",
+    "credit": "Footage: U.S. Customs and Border Protection Office of Public Affairs , 2026, Public domain (US government, DVIDS)"
+   }
+  },
+  {
+   "id": "05-photo",
+   "text": "The Sierra Avalanche Center issued an extreme avalanche danger warning for the mountains near Lake Tahoe.",
+   "src": "PBS News",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-1.mp4",
+    "see": "Lake Tahoe snow",
+    "caption": "Extreme avalanche danger",
+    "at": "avalanche",
+    "credit": "FILE FOOTAGE: Forest Service, 2026, Public domain (US government, DVIDS)"
+   }
+  },
+  {
+   "id": "06-outro",
+   "text": "How can cities better prepare for extreme weather events like this? Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How can cities better prepare for extreme weather?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Alfred Twu, CC0",
+   "page": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_farms_in_Oxnard,_California.jpg",
+   "title": "Aerial view of farms in Oxnard, California.jpg",
+   "q": "Oxnard California",
+   "kind": "view",
+   "whole": false
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: Issac I Navarro, CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Los_Angeles_County_Fire_Museum_12.jpg",
+   "title": "Los Angeles County Fire Museum 12.jpg",
+   "q": "Los Angeles emergency rescue",
+   "kind": "view",
+   "whole": false
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: Nithya Raman, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Nithya_Raman,_2022.jpg",
+   "title": "Nithya Raman, 2022.jpg",
+   "q": "Nithya Raman",
+   "kind": "portrait",
+   "whole": true
+  },
+  {
+   "file": "img-3.jpg",
+   "credit": "File photo: Levi Clancy, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Area_under_the_Colorado_Street_Bridge_in_Pasadena,_Los_Angeles,_California._34.jpg",
+   "title": "Area under the Colorado Street Bridge in Pasadena, Los Angeles, California. 34.jpg",
+   "q": "Los Angeles flooded street",
+   "kind": "view",
+   "whole": false
+  },
+  {
+   "file": "img-4.jpg",
+   "credit": "File photo: Zink Dawg at English Wikipedia, CC BY 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Snow_on_the_mountains_of_Southern_California.jpg",
+   "title": "Snow on the mountains of Southern California.jpg",
+   "q": "California snow mountains",
+   "kind": "view",
+   "whole": false
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "Footage: U.S. Customs and Border Protection Office of Public Affairs , 2026, Public domain (US government, DVIDS)",
+   "old": false,
+   "rel": true,
+   "kind": "event",
+   "page": "https://www.dvidshub.net/video/1034107/us-border-patrol-agents-brave-severe-weather-treacherous-mountain-terrain-rescue-unresponsive-woman",
+   "title": "U.S. Border Patrol agents brave severe weather, treacherous mountain terrain to rescue unresponsive woman",
+   "q": "California emergency rescue",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: Forest Service, 2026, Public domain (US government, DVIDS)",
+   "old": true,
+   "rel": true,
+   "kind": "view",
+   "page": "https://www.dvidshub.net/video/998733/aerial-view-mount-shasta",
+   "title": "Aerial View of Mount Shasta",
+   "q": "California snow mountains",
+   "seg": 0
+  }
+ ],
+ "ms_voice": "en-US-Serena:DragonHDLatestNeural",
+ "ms_fallback": "en-US-SerenaMultilingualNeural",
+ "ms_rate": "+0%",
+ "ms_pitch": "+0Hz",
+ "ms_volume": "+0%",
+ "ms_punch": "soft"
+}
