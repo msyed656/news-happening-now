@@ -1,25 +1,6 @@
 {
  "checks": [
   {
-   "at": "2026-12-27T22:40:52.730Z",
-   "ok": false,
-   "problems": [
-    {
-     "what": "Run 52163774570 failed",
-     "detail": "The script did not pass the format gate.",
-     "fix": "retry",
-     "log": "make\tUNKNOWN STEP\t2026-12-27T21:24:13.9026486Z research \"Trump banning money transfers from US to Somalia as he blasts 'scammers' funding terror overseas\": 5 independent articles (nypost.com, yahoo.com, euronews.com, riotimesonline.com, thehill.com)\nmake\tUNKNOWN STEP\t2026-12-27T21:25:00.3130649Z if (!out) throw new Error('script failed the format gate');\nmake\tUNKNOWN STEP\t2026-12-27T21:25:00.3131807Z Error: script failed the format gate\nmake\tUNKNOWN STEP\t2026-12-27T21:25:00.3211778Z ##[error]Process completed with exit code 1.\nmake\tUNKNOWN STEP\t2026-12-27T21:25:01.0673624Z ^[[36;1mgit commit -qm \"story: $(cat .last-story 2>/dev/null || echo failed run)\"^[[0m\nmake\tUNKNOWN STEP\t2026-12-27T21:25:01.0674668Z ^[[36;1m# several runs can finish together: retry, and on a clash keep this run's records (never fails the run)^[[0m"
-    },
-    {
-     "what": "Run 52162808667 failed",
-     "detail": "No story passed the fact check this hour (fewer than 2 independent outlets). Nothing was published, on purpose.",
-     "fix": "retry",
-     "log": "make\tUNKNOWN STEP\t2026-12-27T20:09:12.0598809Z (node:3522) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.\nmake\tUNKNOWN STEP\t2026-12-27T20:09:33.6910260Z if (!story) throw new Error('no candidate had 2+ independent sources; nothing made');\nmake\tUNKNOWN STEP\t2026-12-27T20:09:33.6911167Z Error: no candidate had 2+ independent sources; nothing made\nmake\tUNKNOWN STEP\t2026-12-27T20:09:33.6993143Z ##[error]Process completed with exit code 1.\nmake\tUNKNOWN STEP\t2026-12-27T20:09:34.2234966Z ^[[36;1mgit commit -qm \"story: $(cat .last-story 2>/dev/null || echo failed run)\"^[[0m\nmake\tUNKNOWN STEP\t2026-12-27T20:09:34.2235602Z ^[[36;1m# several runs can finish together: retry, and on a clash keep this run's records (never fails the run)^[[0m"
-    }
-   ],
-   "actions": []
-  },
-  {
    "at": "2026-12-27T22:48:57.612Z",
    "ok": false,
    "problems": [
@@ -10070,6 +10051,25 @@
   },
   {
    "at": "2027-01-02T12:25:57.099Z",
+   "ok": false,
+   "problems": [
+    {
+     "what": "Run 53286118216 failed",
+     "detail": "No story passed the fact check this hour (fewer than 2 independent outlets). Nothing was published, on purpose.",
+     "fix": "retry",
+     "log": "make\tMake the video\t2027-01-02T12:05:44.5575242Z if (!cands.length && !process.env.BRIEF) throw new Error('no new trending world story found');\nmake\tMake the video\t2027-01-02T12:05:44.5575873Z Error: no new trending world story found\nmake\tMake the video\t2027-01-02T12:05:44.5644827Z ##[error]Process completed with exit code 1."
+    },
+    {
+     "what": "Run 53285610648 failed",
+     "detail": "No story passed the fact check this hour (fewer than 2 independent outlets). Nothing was published, on purpose.",
+     "fix": "retry",
+     "log": "rning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.\nmake\tUNKNOWN STEP\t2027-01-02T11:10:08.2369787Z if (!story) throw new Error('no candidate had 2+ independent sources; nothing made');\nmake\tUNKNOWN STEP\t2027-01-02T11:10:08.2371811Z Error: no candidate had 2+ independent sources; nothing made\nmake\tUNKNOWN STEP\t2027-01-02T11:10:08.2491380Z ##[error]Process completed with exit code 1.\nmake\tUNKNOWN STEP\t2027-01-02T11:10:08.8677336Z ^[[36;1mgit commit -qm \"story: $(cat .last-story 2>/dev/null || echo failed run)\"^[[0m\nmake\tUNKNOWN STEP\t2027-01-02T11:10:08.8677689Z ^[[36;1m# several runs can finish together: retry, and on a clash keep this run's records (never fails the run)^[[0m"
+    }
+   ],
+   "actions": []
+  },
+  {
+   "at": "2027-01-02T12:35:03.154Z",
    "ok": false,
    "problems": [
     {
