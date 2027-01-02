@@ -1,0 +1,255 @@
+{
+ "id": "1409-short",
+ "flavor": "mystery",
+ "format": "short",
+ "style": "editorial",
+ "tone": "tragedy",
+ "comp": "studio",
+ "voice": "ms:en-US-SerenaMultilingualNeural",
+ "date": "Jan 2, 2027",
+ "region": "Iran",
+ "title": "US And Israel Target Iran Leadership As Strikes Kill 16 In Gulf #shorts",
+ "story": "US and Israel target Iran’s leaders as Tehran’s retaliation kills at least 16 across Gulf",
+ "sources": [
+  "Daily Press: https://www.dailypress.com/2027/01/02/us-israel-iran-joint-strikes/",
+  "The Kathmandu Post: https://kathmandupost.com/world/2027/01/02/us-israel-renew-strikes-on-iran-as-tehran-threatens-retaliation-across-middle-east",
+  "Dayton Daily News: https://www.daytondailynews.com/nation-world/12-killed-and-13-wounded-in-riyadh-by-falling-debris-from-two-iranian-ballistic-missiles/article_5cd9b481-bd9f-50c8-ad8b-d7b0d2b34407.html",
+  "BBC: https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss",
+  "DW: https://www.dw.com/en/iran-retaliates-after-us-israel-launch-new-strikes/live-80333504?maca=en-rss-en-all-1573-rdf"
+ ],
+ "image_queries": [
+  "Tehran skyline",
+  "White House Washington DC"
+ ],
+ "footage_queries": [
+  "Tehran military site",
+  "Israel Air Force jets",
+  "Gulf Arab states city",
+  "U.S. embassy Baghdad",
+  "Natanz nuclear facility",
+  "Saudi Arabia Riyadh skyline",
+  "Iran Islamic Revolutionary Guard Corps",
+  "Persian Gulf oil tankers",
+  "White House press briefing",
+  "Jerusalem Israeli flag"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "BBC reports US and Israeli aircraft launched joint strikes targeting top leaders in Iran.",
+   "src": "BBC",
+   "vis": {
+    "type": "headline",
+    "kicker": "IRAN STRIKES",
+    "big": "US And Israel | Target Leaders",
+    "sub": "BBC reports",
+    "subAt": "BBC",
+    "photo": "img-0.jpg",
+    "see": "Tehran skyline",
+    "credit": "File photo: Mhsheikholeslami, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "01-number",
+   "text": "Daily Press reports at least 97 people were killed and 389 wounded across Iran.",
+   "src": "Daily Press",
+   "vis": {
+    "type": "number",
+    "title": "Casualties in Iran",
+    "items": [
+     {
+      "value": "97",
+      "label": "people killed",
+      "at": "97"
+     },
+     {
+      "value": "389",
+      "label": "wounded",
+      "at": "389"
+     }
+    ],
+    "bg": "clip-2.mp4",
+    "credit": "FILE FOOTAGE: AsuhsWorld, 2019, CC BY 3.0"
+   }
+  },
+  {
+   "id": "02-headline",
+   "text": "And Daily Press reports Iranian drone debris killed at least 16 people across the Gulf Arab states.",
+   "src": "Daily Press",
+   "vis": {
+    "type": "headline",
+    "kicker": "GULF ATTACKS",
+    "big": "Drone Debris | Kills 16",
+    "sub": "Daily Press reports",
+    "subAt": "Press",
+    "photo": "clip-0.mp4",
+    "see": "Persian Gulf",
+    "credit": "FILE FOOTAGE: AsuhsWorld, 2019, CC BY 3.0"
+   }
+  },
+  {
+   "id": "03-photo",
+   "text": "The Kathmandu Post reports the fate of Supreme Leader Ayatollah Mojtaba Khamenei remains unknown.",
+   "src": "The Kathmandu Post",
+   "vis": {
+    "type": "photo",
+    "photo": "clip-3.mp4",
+    "caption": "Supreme Leader status unknown",
+    "at": "fate",
+    "see": "Ayatollah Ali Khamenei",
+    "credit": "FILE FOOTAGE: Unknown authorUnknown author, 2018, CC BY 4.0"
+   },
+   "say": "The katman-doo Post reports the fate of Supreme Leader Ayatollah mozh-tuh-bah hah-meh-nay remains unknown."
+  },
+  {
+   "id": "04-quote",
+   "text": "BBC reports President Trump stated there is a \"50-50, maybe 70-30\" chance that Khamenei and the IRGC head were killed.",
+   "src": "BBC",
+   "vis": {
+    "type": "quote",
+    "quote": "50-50, maybe 70-30",
+    "who": "Donald Trump, US President",
+    "at": "chance",
+    "bg": "clip-4.mp4",
+    "credit": "FILE FOOTAGE: Unknown authorUnknown author, 2018, CC BY 4.0"
+   },
+   "say": "BBC reports President Trump stated there is a \"50-50, maybe 70-30\" chance that hah-meh-nay and the IRGC head were killed."
+  },
+  {
+   "id": "05-headline",
+   "text": "DW reports IRGC head Ahmad Vahidi warned they would retaliate forcefully.",
+   "src": "DW",
+   "vis": {
+    "type": "headline",
+    "kicker": "TEHRAN RESPONSE",
+    "big": "Vahidi Vows | Forceful Response",
+    "sub": "DW reports",
+    "subAt": "reports",
+    "photo": "clip-1.mp4",
+    "see": "Tehran street",
+    "credit": "FILE FOOTAGE: AsuhsWorld, 2019, CC BY 3.0"
+   },
+   "say": "DW reports IRGC head ah-mahd vuh-hee-dee warned they would retaliate forcefully."
+  },
+  {
+   "id": "06-outro",
+   "text": "What steps can diplomatic leaders take to de-escalate this war? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How can leaders de-escalate this war?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Mhsheikholeslami, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Tehran_skyline-_Alborz_Mountains_on_background-20150401.jpg",
+   "title": "Tehran skyline- Alborz Mountains on background-20150401.jpg",
+   "q": "Tehran skyline",
+   "kind": "view",
+   "whole": false
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: Ninara from Helsinki, Finland, CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:North_of_Tehran_Skyline_view.jpg",
+   "title": "North of Tehran Skyline view.jpg",
+   "q": "Tehran skyline",
+   "kind": "view",
+   "whole": false
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: G. Edward Johnson, CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:2026-09-09_construction_at_the_White_House_Washington_DC_12-38-13.jpg",
+   "title": "2026-09-09 construction at the White House Washington DC 12-38-13.jpg",
+   "q": "White House Washington DC",
+   "kind": "view",
+   "whole": false
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: AsuhsWorld, 2019, CC BY 3.0",
+   "old": true,
+   "rel": true,
+   "kind": "view",
+   "page": "https://commons.wikimedia.org/wiki/File:Iran,_drive_along_the_persian_gulf.webm",
+   "title": "Iran, drive along the persian gulf.webm",
+   "q": "Persian Gulf",
+   "seg": 0
+  },
+  {
+   "file": "clip-1.mp4",
+   "credit": "FILE FOOTAGE: AsuhsWorld, 2019, CC BY 3.0",
+   "old": true,
+   "rel": true,
+   "kind": "view",
+   "page": "https://commons.wikimedia.org/wiki/File:Iran,_drive_along_the_persian_gulf.webm",
+   "title": "Iran, drive along the persian gulf.webm",
+   "q": "Persian Gulf",
+   "seg": 1
+  },
+  {
+   "file": "clip-2.mp4",
+   "credit": "FILE FOOTAGE: AsuhsWorld, 2019, CC BY 3.0",
+   "old": true,
+   "rel": true,
+   "kind": "view",
+   "page": "https://commons.wikimedia.org/wiki/File:Iran,_drive_along_the_persian_gulf.webm",
+   "title": "Iran, drive along the persian gulf.webm",
+   "q": "Persian Gulf",
+   "seg": 2
+  },
+  {
+   "file": "clip-3.mp4",
+   "credit": "FILE FOOTAGE: Unknown authorUnknown author, 2018, CC BY 4.0",
+   "old": true,
+   "rel": true,
+   "kind": "portrait",
+   "page": "https://commons.wikimedia.org/wiki/File:Ayatollah_Khamenei_Visits_Medalists_of_Iran%27s_Sports_convoy.webm",
+   "title": "Ayatollah Khamenei Visits Medalists of Iran's Sports convoy.webm",
+   "q": "Ayatollah Ali Khamenei",
+   "seg": 0
+  },
+  {
+   "file": "clip-4.mp4",
+   "credit": "FILE FOOTAGE: Unknown authorUnknown author, 2018, CC BY 4.0",
+   "old": true,
+   "rel": true,
+   "kind": "portrait",
+   "page": "https://commons.wikimedia.org/wiki/File:Ayatollah_Khamenei_Visits_Medalists_of_Iran%27s_Sports_convoy.webm",
+   "title": "Ayatollah Khamenei Visits Medalists of Iran's Sports convoy.webm",
+   "q": "Ayatollah Ali Khamenei",
+   "seg": 1
+  },
+  {
+   "file": "clip-5.mp4",
+   "credit": "FILE FOOTAGE: Unknown authorUnknown author, 2018, CC BY 4.0",
+   "old": true,
+   "rel": true,
+   "kind": "portrait",
+   "page": "https://commons.wikimedia.org/wiki/File:Ayatollah_Khamenei_Visits_Medalists_of_Iran%27s_Sports_convoy.webm",
+   "title": "Ayatollah Khamenei Visits Medalists of Iran's Sports convoy.webm",
+   "q": "Ayatollah Ali Khamenei",
+   "seg": 2
+  }
+ ],
+ "ipa": {
+  "katman-doo": "kætmənˈduː",
+  "mozh-tuh-bah": "mɒʒtəˈbɑː",
+  "hah-meh-nay": "xɑːmɛˈneɪ",
+  "ah-mahd": "ɑːˈmɑːd",
+  "vuh-hee-dee": "vəˈhiːdi"
+ },
+ "ms_voice": "en-US-Serena:DragonHDLatestNeural",
+ "ms_fallback": "en-US-SerenaMultilingualNeural",
+ "ms_rate": "+0%",
+ "ms_pitch": "+0Hz",
+ "ms_volume": "+0%",
+ "ms_punch": "soft"
+}

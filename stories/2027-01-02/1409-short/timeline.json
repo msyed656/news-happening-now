@@ -1,0 +1,942 @@
+{
+ "fps": 30,
+ "total": 53.14,
+ "width": 1080,
+ "height": 1920,
+ "style": "editorial",
+ "tone": "tragedy",
+ "backdrop": "img-0.jpg",
+ "scenes": [
+  {
+   "id": "00-headline",
+   "start": 0,
+   "voStart": 0.55,
+   "dur": 7.035,
+   "text": "BBC reports US and Israeli aircraft launched joint strikes targeting top leaders in Iran.",
+   "src": "BBC",
+   "file": "stories/2027-01-02/1409-short/vo/scene-0.wav",
+   "sentences": [
+    {
+     "text": "BBC reports US and Israeli aircraft launched joint strikes targeting top leaders in Iran.",
+     "start": 0.55,
+     "end": 6.815
+    }
+   ],
+   "words": [
+    {
+     "w": "BBC",
+     "k": "bbc",
+     "start": 0.55,
+     "end": 0.832
+    },
+    {
+     "w": "reports",
+     "k": "reports",
+     "start": 0.832,
+     "end": 1.395
+    },
+    {
+     "w": "US",
+     "k": "us",
+     "start": 1.395,
+     "end": 1.606
+    },
+    {
+     "w": "and",
+     "k": "and",
+     "start": 1.606,
+     "end": 1.887
+    },
+    {
+     "w": "Israeli",
+     "k": "israeli",
+     "start": 1.887,
+     "end": 2.451
+    },
+    {
+     "w": "aircraft",
+     "k": "aircraft",
+     "start": 2.451,
+     "end": 3.084
+    },
+    {
+     "w": "launched",
+     "k": "launched",
+     "start": 3.084,
+     "end": 3.718
+    },
+    {
+     "w": "joint",
+     "k": "joint",
+     "start": 3.718,
+     "end": 4.14
+    },
+    {
+     "w": "strikes",
+     "k": "strikes",
+     "start": 4.14,
+     "end": 4.703
+    },
+    {
+     "w": "targeting",
+     "k": "targeting",
+     "start": 4.703,
+     "end": 5.407
+    },
+    {
+     "w": "top",
+     "k": "top",
+     "start": 5.407,
+     "end": 5.689
+    },
+    {
+     "w": "leaders",
+     "k": "leaders",
+     "start": 5.689,
+     "end": 6.252
+    },
+    {
+     "w": "in",
+     "k": "in",
+     "start": 6.252,
+     "end": 6.463
+    },
+    {
+     "w": "Iran.",
+     "k": "iran",
+     "start": 6.463,
+     "end": 6.815
+    }
+   ],
+   "vis": {
+    "type": "headline",
+    "kicker": "IRAN STRIKES",
+    "big": "US And Israel | Target Leaders",
+    "sub": "BBC reports",
+    "subAt": "BBC",
+    "photo": "img-0.jpg",
+    "see": "Tehran skyline",
+    "credit": "File photo: Mhsheikholeslami, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "01-number",
+   "start": 7.035,
+   "voStart": 7.135,
+   "dur": 6.48,
+   "text": "Daily Press reports at least 97 people were killed and 389 wounded across Iran.",
+   "src": "Daily Press",
+   "file": "stories/2027-01-02/1409-short/vo/scene-1.wav",
+   "sentences": [
+    {
+     "text": "Daily Press reports at least 97 people were killed and 389 wounded across Iran.",
+     "start": 7.135,
+     "end": 13.295
+    }
+   ],
+   "words": [
+    {
+     "w": "Daily",
+     "k": "daily",
+     "start": 7.135,
+     "end": 7.603
+    },
+    {
+     "w": "Press",
+     "k": "press",
+     "start": 7.603,
+     "end": 8.071
+    },
+    {
+     "w": "reports",
+     "k": "reports",
+     "start": 8.071,
+     "end": 8.694
+    },
+    {
+     "w": "at",
+     "k": "at",
+     "start": 8.694,
+     "end": 8.928
+    },
+    {
+     "w": "least",
+     "k": "least",
+     "start": 8.928,
+     "end": 9.396
+    },
+    {
+     "w": "97",
+     "k": "97",
+     "start": 9.396,
+     "end": 9.63
+    },
+    {
+     "w": "people",
+     "k": "people",
+     "start": 9.63,
+     "end": 10.176
+    },
+    {
+     "w": "were",
+     "k": "were",
+     "start": 10.176,
+     "end": 10.566
+    },
+    {
+     "w": "killed",
+     "k": "killed",
+     "start": 10.566,
+     "end": 11.112
+    },
+    {
+     "w": "and",
+     "k": "and",
+     "start": 11.112,
+     "end": 11.424
+    },
+    {
+     "w": "389",
+     "k": "389",
+     "start": 11.424,
+     "end": 11.736
+    },
+    {
+     "w": "wounded",
+     "k": "wounded",
+     "start": 11.736,
+     "end": 12.359
+    },
+    {
+     "w": "across",
+     "k": "across",
+     "start": 12.359,
+     "end": 12.905
+    },
+    {
+     "w": "Iran.",
+     "k": "iran",
+     "start": 12.905,
+     "end": 13.295
+    }
+   ],
+   "vis": {
+    "type": "number",
+    "title": "Casualties in Iran",
+    "items": [
+     {
+      "value": "97",
+      "label": "people killed",
+      "at": "97"
+     },
+     {
+      "value": "389",
+      "label": "wounded",
+      "at": "389"
+     }
+    ],
+    "bg": "clip-2.mp4",
+    "credit": "FILE FOOTAGE: AsuhsWorld, 2019, CC BY 3.0"
+   }
+  },
+  {
+   "id": "02-headline",
+   "start": 13.515,
+   "voStart": 13.615,
+   "dur": 7.113,
+   "text": "And Daily Press reports Iranian drone debris killed at least 16 people across the Gulf Arab states.",
+   "src": "Daily Press",
+   "file": "stories/2027-01-02/1409-short/vo/scene-2.wav",
+   "sentences": [
+    {
+     "text": "And Daily Press reports Iranian drone debris killed at least 16 people across the Gulf Arab states.",
+     "start": 13.615,
+     "end": 20.408
+    }
+   ],
+   "words": [
+    {
+     "w": "And",
+     "k": "and",
+     "start": 13.615,
+     "end": 13.889
+    },
+    {
+     "w": "Daily",
+     "k": "daily",
+     "start": 13.889,
+     "end": 14.301
+    },
+    {
+     "w": "Press",
+     "k": "press",
+     "start": 14.301,
+     "end": 14.713
+    },
+    {
+     "w": "reports",
+     "k": "reports",
+     "start": 14.713,
+     "end": 15.262
+    },
+    {
+     "w": "Iranian",
+     "k": "iranian",
+     "start": 15.262,
+     "end": 15.811
+    },
+    {
+     "w": "drone",
+     "k": "drone",
+     "start": 15.811,
+     "end": 16.222
+    },
+    {
+     "w": "debris",
+     "k": "debris",
+     "start": 16.222,
+     "end": 16.703
+    },
+    {
+     "w": "killed",
+     "k": "killed",
+     "start": 16.703,
+     "end": 17.183
+    },
+    {
+     "w": "at",
+     "k": "at",
+     "start": 17.183,
+     "end": 17.389
+    },
+    {
+     "w": "least",
+     "k": "least",
+     "start": 17.389,
+     "end": 17.801
+    },
+    {
+     "w": "16",
+     "k": "16",
+     "start": 17.801,
+     "end": 18.006
+    },
+    {
+     "w": "people",
+     "k": "people",
+     "start": 18.006,
+     "end": 18.487
+    },
+    {
+     "w": "across",
+     "k": "across",
+     "start": 18.487,
+     "end": 18.967
+    },
+    {
+     "w": "the",
+     "k": "the",
+     "start": 18.967,
+     "end": 19.242
+    },
+    {
+     "w": "Gulf",
+     "k": "gulf",
+     "start": 19.242,
+     "end": 19.585
+    },
+    {
+     "w": "Arab",
+     "k": "arab",
+     "start": 19.585,
+     "end": 19.928
+    },
+    {
+     "w": "states.",
+     "k": "states",
+     "start": 19.928,
+     "end": 20.408
+    }
+   ],
+   "vis": {
+    "type": "headline",
+    "kicker": "GULF ATTACKS",
+    "big": "Drone Debris | Kills 16",
+    "sub": "Daily Press reports",
+    "subAt": "Press",
+    "photo": "clip-0.mp4",
+    "see": "Persian Gulf",
+    "credit": "FILE FOOTAGE: AsuhsWorld, 2019, CC BY 3.0"
+   }
+  },
+  {
+   "id": "03-photo",
+   "start": 20.628,
+   "voStart": 20.728,
+   "dur": 7.696,
+   "text": "The Kathmandu Post reports the fate of Supreme Leader Ayatollah Mojtaba Khamenei remains unknown.",
+   "src": "The Kathmandu Post",
+   "file": "stories/2027-01-02/1409-short/vo/scene-3.wav",
+   "sentences": [
+    {
+     "text": "The Kathmandu Post reports the fate of Supreme Leader Ayatollah Mojtaba Khamenei remains unknown.",
+     "start": 20.728,
+     "end": 28.104
+    }
+   ],
+   "words": [
+    {
+     "w": "The",
+     "k": "the",
+     "start": 20.728,
+     "end": 21.032
+    },
+    {
+     "w": "Kathmandu",
+     "k": "kathmandu",
+     "start": 21.032,
+     "end": 21.793
+    },
+    {
+     "w": "Post",
+     "k": "post",
+     "start": 21.793,
+     "end": 22.173
+    },
+    {
+     "w": "reports",
+     "k": "reports",
+     "start": 22.173,
+     "end": 22.781
+    },
+    {
+     "w": "the",
+     "k": "the",
+     "start": 22.781,
+     "end": 23.085
+    },
+    {
+     "w": "fate",
+     "k": "fate",
+     "start": 23.085,
+     "end": 23.465
+    },
+    {
+     "w": "of",
+     "k": "of",
+     "start": 23.465,
+     "end": 23.694
+    },
+    {
+     "w": "Supreme",
+     "k": "supreme",
+     "start": 23.694,
+     "end": 24.302
+    },
+    {
+     "w": "Leader",
+     "k": "leader",
+     "start": 24.302,
+     "end": 24.834
+    },
+    {
+     "w": "Ayatollah",
+     "k": "ayatollah",
+     "start": 24.834,
+     "end": 25.595
+    },
+    {
+     "w": "Mojtaba",
+     "k": "mojtaba",
+     "start": 25.595,
+     "end": 26.203
+    },
+    {
+     "w": "Khamenei",
+     "k": "khamenei",
+     "start": 26.203,
+     "end": 26.887
+    },
+    {
+     "w": "remains",
+     "k": "remains",
+     "start": 26.887,
+     "end": 27.496
+    },
+    {
+     "w": "unknown.",
+     "k": "unknown",
+     "start": 27.496,
+     "end": 28.104
+    }
+   ],
+   "vis": {
+    "type": "photo",
+    "photo": "clip-3.mp4",
+    "caption": "Supreme Leader status unknown",
+    "at": "fate",
+    "see": "Ayatollah Ali Khamenei",
+    "credit": "FILE FOOTAGE: Unknown authorUnknown author, 2018, CC BY 4.0"
+   }
+  },
+  {
+   "id": "04-quote",
+   "start": 28.324,
+   "voStart": 28.424,
+   "dur": 9.529,
+   "text": "BBC reports President Trump stated there is a \"50-50, maybe 70-30\" chance that Khamenei and the IRGC head were killed.",
+   "src": "BBC",
+   "file": "stories/2027-01-02/1409-short/vo/scene-4.wav",
+   "sentences": [
+    {
+     "text": "BBC reports President Trump stated there is a \"50-50, maybe 70-30\" chance that Khamenei and the IRGC head were killed.",
+     "start": 28.424,
+     "end": 37.633
+    }
+   ],
+   "words": [
+    {
+     "w": "BBC",
+     "k": "bbc",
+     "start": 28.424,
+     "end": 28.736
+    },
+    {
+     "w": "reports",
+     "k": "reports",
+     "start": 28.736,
+     "end": 29.361
+    },
+    {
+     "w": "President",
+     "k": "president",
+     "start": 29.361,
+     "end": 30.141
+    },
+    {
+     "w": "Trump",
+     "k": "trump",
+     "start": 30.141,
+     "end": 30.609
+    },
+    {
+     "w": "stated",
+     "k": "stated",
+     "start": 30.609,
+     "end": 31.155
+    },
+    {
+     "w": "there",
+     "k": "there",
+     "start": 31.155,
+     "end": 31.624
+    },
+    {
+     "w": "is",
+     "k": "is",
+     "start": 31.624,
+     "end": 31.858
+    },
+    {
+     "w": "a",
+     "k": "a",
+     "start": 31.858,
+     "end": 32.014
+    },
+    {
+     "w": "\"50-50,",
+     "k": "5050",
+     "start": 32.014,
+     "end": 32.638
+    },
+    {
+     "w": "maybe",
+     "k": "maybe",
+     "start": 32.638,
+     "end": 33.107
+    },
+    {
+     "w": "70-30\"",
+     "k": "7030",
+     "start": 33.107,
+     "end": 33.653
+    },
+    {
+     "w": "chance",
+     "k": "chance",
+     "start": 33.653,
+     "end": 34.199
+    },
+    {
+     "w": "that",
+     "k": "that",
+     "start": 34.199,
+     "end": 34.589
+    },
+    {
+     "w": "Khamenei",
+     "k": "khamenei",
+     "start": 34.589,
+     "end": 35.292
+    },
+    {
+     "w": "and",
+     "k": "and",
+     "start": 35.292,
+     "end": 35.604
+    },
+    {
+     "w": "the",
+     "k": "the",
+     "start": 35.604,
+     "end": 35.916
+    },
+    {
+     "w": "IRGC",
+     "k": "irgc",
+     "start": 35.916,
+     "end": 36.306
+    },
+    {
+     "w": "head",
+     "k": "head",
+     "start": 36.306,
+     "end": 36.696
+    },
+    {
+     "w": "were",
+     "k": "were",
+     "start": 36.696,
+     "end": 37.087
+    },
+    {
+     "w": "killed.",
+     "k": "killed",
+     "start": 37.087,
+     "end": 37.633
+    }
+   ],
+   "vis": {
+    "type": "quote",
+    "quote": "50-50, maybe 70-30",
+    "who": "Donald Trump, US President",
+    "at": "chance",
+    "bg": "clip-4.mp4",
+    "credit": "FILE FOOTAGE: Unknown authorUnknown author, 2018, CC BY 4.0"
+   }
+  },
+  {
+   "id": "05-headline",
+   "start": 37.853,
+   "voStart": 37.953,
+   "dur": 5.948,
+   "text": "DW reports IRGC head Ahmad Vahidi warned they would retaliate forcefully.",
+   "src": "DW",
+   "file": "stories/2027-01-02/1409-short/vo/scene-5.wav",
+   "sentences": [
+    {
+     "text": "DW reports IRGC head Ahmad Vahidi warned they would retaliate forcefully.",
+     "start": 37.953,
+     "end": 43.581
+    }
+   ],
+   "words": [
+    {
+     "w": "DW",
+     "k": "dw",
+     "start": 37.953,
+     "end": 38.184
+    },
+    {
+     "w": "reports",
+     "k": "reports",
+     "start": 38.184,
+     "end": 38.801
+    },
+    {
+     "w": "IRGC",
+     "k": "irgc",
+     "start": 38.801,
+     "end": 39.187
+    },
+    {
+     "w": "head",
+     "k": "head",
+     "start": 39.187,
+     "end": 39.572
+    },
+    {
+     "w": "Ahmad",
+     "k": "ahmad",
+     "start": 39.572,
+     "end": 40.035
+    },
+    {
+     "w": "Vahidi",
+     "k": "vahidi",
+     "start": 40.035,
+     "end": 40.574
+    },
+    {
+     "w": "warned",
+     "k": "warned",
+     "start": 40.574,
+     "end": 41.114
+    },
+    {
+     "w": "they",
+     "k": "they",
+     "start": 41.114,
+     "end": 41.499
+    },
+    {
+     "w": "would",
+     "k": "would",
+     "start": 41.499,
+     "end": 41.962
+    },
+    {
+     "w": "retaliate",
+     "k": "retaliate",
+     "start": 41.962,
+     "end": 42.733
+    },
+    {
+     "w": "forcefully.",
+     "k": "forcefully",
+     "start": 42.733,
+     "end": 43.581
+    }
+   ],
+   "vis": {
+    "type": "headline",
+    "kicker": "TEHRAN RESPONSE",
+    "big": "Vahidi Vows | Forceful Response",
+    "sub": "DW reports",
+    "subAt": "reports",
+    "photo": "clip-1.mp4",
+    "see": "Tehran street",
+    "credit": "FILE FOOTAGE: AsuhsWorld, 2019, CC BY 3.0"
+   }
+  },
+  {
+   "id": "06-outro",
+   "start": 43.801,
+   "voStart": 43.901,
+   "dur": 9.339,
+   "text": "What steps can diplomatic leaders take to de-escalate this war? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "file": "stories/2027-01-02/1409-short/vo/scene-6.wav",
+   "sentences": [
+    {
+     "text": "What steps can diplomatic leaders take to de-escalate this war? Tell us in the comments. Follow for news every hour.",
+     "start": 43.901,
+     "end": 52.04
+    }
+   ],
+   "words": [
+    {
+     "w": "What",
+     "k": "what",
+     "start": 43.901,
+     "end": 44.252
+    },
+    {
+     "w": "steps",
+     "k": "steps",
+     "start": 44.252,
+     "end": 44.673
+    },
+    {
+     "w": "can",
+     "k": "can",
+     "start": 44.673,
+     "end": 44.953
+    },
+    {
+     "w": "diplomatic",
+     "k": "diplomatic",
+     "start": 44.953,
+     "end": 45.725
+    },
+    {
+     "w": "leaders",
+     "k": "leaders",
+     "start": 45.725,
+     "end": 46.287
+    },
+    {
+     "w": "take",
+     "k": "take",
+     "start": 46.287,
+     "end": 46.637
+    },
+    {
+     "w": "to",
+     "k": "to",
+     "start": 46.637,
+     "end": 46.848
+    },
+    {
+     "w": "de-escalate",
+     "k": "deescalate",
+     "start": 46.848,
+     "end": 47.69
+    },
+    {
+     "w": "this",
+     "k": "this",
+     "start": 47.69,
+     "end": 48.041
+    },
+    {
+     "w": "war?",
+     "k": "war",
+     "start": 48.041,
+     "end": 48.391
+    },
+    {
+     "w": "Tell",
+     "k": "tell",
+     "start": 48.391,
+     "end": 48.742
+    },
+    {
+     "w": "us",
+     "k": "us",
+     "start": 48.742,
+     "end": 48.953
+    },
+    {
+     "w": "in",
+     "k": "in",
+     "start": 48.953,
+     "end": 49.163
+    },
+    {
+     "w": "the",
+     "k": "the",
+     "start": 49.163,
+     "end": 49.444
+    },
+    {
+     "w": "comments.",
+     "k": "comments",
+     "start": 49.444,
+     "end": 50.146
+    },
+    {
+     "w": "Follow",
+     "k": "follow",
+     "start": 50.146,
+     "end": 50.637
+    },
+    {
+     "w": "for",
+     "k": "for",
+     "start": 50.637,
+     "end": 50.917
+    },
+    {
+     "w": "news",
+     "k": "news",
+     "start": 50.917,
+     "end": 51.268
+    },
+    {
+     "w": "every",
+     "k": "every",
+     "start": 51.268,
+     "end": 51.689
+    },
+    {
+     "w": "hour.",
+     "k": "hour",
+     "start": 51.689,
+     "end": 52.04
+    }
+   ],
+   "vis": {
+    "type": "outro",
+    "q": "How can leaders de-escalate this war?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "cues": {
+  "boom": {
+   "t": 0,
+   "sfx": "boom"
+  },
+  "01-number.in": {
+   "t": 7.035,
+   "sfx": "whoosh"
+  },
+  "01-number.n0": {
+   "t": 9.396,
+   "sfx": "ticks12"
+  },
+  "01-number.n0end": {
+   "t": 10.396,
+   "sfx": "stamp"
+  },
+  "01-number.n1": {
+   "t": 11.424,
+   "sfx": "ticks12"
+  },
+  "01-number.n1end": {
+   "t": 12.424,
+   "sfx": "stamp"
+  },
+  "02-headline.in": {
+   "t": 13.515,
+   "sfx": "whoosh"
+  },
+  "02-headline.big": {
+   "t": 13.565,
+   "sfx": "thud"
+  },
+  "03-photo.in": {
+   "t": 20.628,
+   "sfx": "whoosh"
+  },
+  "04-quote.in": {
+   "t": 28.324,
+   "sfx": "whoosh"
+  },
+  "04-quote.q": {
+   "t": 33.653,
+   "sfx": "stamp"
+  },
+  "05-headline.in": {
+   "t": 37.853,
+   "sfx": "whoosh"
+  },
+  "05-headline.big": {
+   "t": 37.903,
+   "sfx": "thud"
+  },
+  "06-outro.in": {
+   "t": 43.801,
+   "sfx": "whoosh"
+  },
+  "06-outro.q": {
+   "t": 43.901,
+   "sfx": "stamp"
+  },
+  "06-outro.cta": {
+   "t": 43.901,
+   "sfx": "pop"
+  }
+ },
+ "sources": [
+  "Daily Press: https://www.dailypress.com/2027/01/02/us-israel-iran-joint-strikes/",
+  "The Kathmandu Post: https://kathmandupost.com/world/2027/01/02/us-israel-renew-strikes-on-iran-as-tehran-threatens-retaliation-across-middle-east",
+  "Dayton Daily News: https://www.daytondailynews.com/nation-world/12-killed-and-13-wounded-in-riyadh-by-falling-debris-from-two-iranian-ballistic-missiles/article_5cd9b481-bd9f-50c8-ad8b-d7b0d2b34407.html",
+  "BBC: https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss",
+  "DW: https://www.dw.com/en/iran-retaliates-after-us-israel-launch-new-strikes/live-80333504?maca=en-rss-en-all-1573-rdf"
+ ],
+ "date": "Jan 2, 2027",
+ "region": "Iran",
+ "tension": "03-photo"
+}
