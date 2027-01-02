@@ -1,0 +1,173 @@
+{
+ "id": "0409-short",
+ "flavor": "care",
+ "format": "short",
+ "style": "editorial",
+ "tone": "tragedy",
+ "comp": "studio",
+ "voice": "ms:en-US-SerenaMultilingualNeural",
+ "date": "Jan 2, 2027",
+ "region": "Ukraine",
+ "title": "Missile Alerts Across Ukraine After Ceasefire Ends #shorts",
+ "story": "Missile alerts across Ukraine minutes after U.S.-brokered New Year ceasefire ends",
+ "sources": [
+  "LBC: https://www.lbc.co.uk/article/missile-alerts-ukraine-minutes-ceasefire-expires-5HjdqBw_2/",
+  "France 24: https://www.france24.com/en/europe/20270101-russia-ukraine-accuse-each-other-violations-fragile-new-year-ceasefire-ends",
+  "The Guardian: https://www.theguardian.com/world/2027/jan/01/russia-violated-new-year-ceasefire-killing-six-people-says-ukraine"
+ ],
+ "image_queries": [
+  "Kyiv cityscape",
+  "Kharkiv street"
+ ],
+ "footage_queries": [
+  "Kyiv air raid",
+  "Kharkiv street",
+  "Ukraine parliament",
+  "Kremlin Moscow",
+  "White House Washington",
+  "Ukraine frontline",
+  "Donbas region",
+  "Zaporizhzhia nuclear",
+  "Odessa port",
+  "Lviv city"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "Missile alerts rang out across Ukraine just minutes after a New Year ceasefire ended.",
+   "src": "LBC",
+   "vis": {
+    "type": "headline",
+    "kicker": "CEASEFIRE ENDS",
+    "big": "Missile Alerts | Across Ukraine",
+    "sub": "Alerts in Kyiv",
+    "subAt": "Ukraine",
+    "photo": "img-0.jpg",
+    "see": "Kyiv cityscape",
+    "credit": "File photo: Moahim, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "01-number",
+   "text": "The Ukrainian army says Russia committed 5,726 violations during the brief truce.",
+   "src": "France 24",
+   "vis": {
+    "type": "number",
+    "title": "Reported Violations",
+    "items": [
+     {
+      "value": "5,726",
+      "label": "violations",
+      "at": "5726"
+     }
+    ]
+   }
+  },
+  {
+   "id": "02-number",
+   "text": "The Ukrainian army says six civilians were killed and 15 were injured in the attacks.",
+   "src": "The Guardian",
+   "vis": {
+    "type": "number",
+    "title": "Casualties",
+    "items": [
+     {
+      "value": "6",
+      "label": "killed",
+      "at": "six"
+     },
+     {
+      "value": "15",
+      "label": "injured"
+     }
+    ]
+   }
+  },
+  {
+   "id": "03-number",
+   "text": "France 24 and The Guardian report 1,400 fighters were exchanged over the two days.",
+   "src": "France 24, The Guardian",
+   "vis": {
+    "type": "number",
+    "title": "Prisoner Exchange",
+    "items": [
+     {
+      "value": "1,400",
+      "label": "fighters"
+     }
+    ]
+   }
+  },
+  {
+   "id": "04-photo",
+   "text": "A third U.S.-brokered ceasefire is planned for January 6–8 to mark Orthodox Christmas.",
+   "src": "France 24, The Guardian",
+   "vis": {
+    "type": "photo",
+    "photo": "img-1.jpg",
+    "caption": "Next Ceasefire Planned",
+    "see": "Orthodox church Kiev",
+    "at": "January",
+    "credit": "File photo: Xsandriel, CC BY-SA 4.0"
+   }
+  },
+  {
+   "text": "LBC reports that a child was killed in a drone strike in Kharkiv, while Russia claims 4,007 violations occurred during the 48-hour ceasefire period that ended Friday.",
+   "src": "LBC",
+   "vis": {
+    "type": "photo",
+    "photo": "img-2.jpg",
+    "caption": "Casualties and violations",
+    "see": "Kharkiv drone strike",
+    "credit": "File photo: Ryzhkov Oleksandr, CC BY-SA 4.0"
+   },
+   "id": "05-photo"
+  },
+  {
+   "id": "06-outro",
+   "text": "What would actually make a lasting ceasefire hold? Tell us in the comments. Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "What would make a lasting ceasefire hold?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Moahim, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:2017_-_%D0%9A%D0%B8%D1%97%D0%B2_-_%D0%9C%D1%96%D1%81%D1%8F%D1%87%D0%BD%D0%B8%D0%B9_%D0%B2%D0%B5%D1%87%D1%96%D1%80_%D0%BD%D0%B0_%D0%97%D0%B0%D0%BC%D0%BA%D0%BE%D0%B2%D1%96%D0%B9_%D0%B3%D0%BE%D1%80%D1%96.jpg",
+   "title": "2017 - Київ - Місячний вечір на Замковій горі.jpg",
+   "q": "Kyiv cityscape",
+   "kind": "view",
+   "whole": false
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: Xsandriel, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Saint_Andrew_church_(Kiev_Orthodox),_Kyiv.jpg",
+   "title": "Saint Andrew church (Kiev Orthodox), Kyiv.jpg",
+   "q": "Orthodox church Kiev",
+   "kind": "view",
+   "whole": false
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: Ryzhkov Oleksandr, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:%D0%A7%D0%B5%D1%80%D0%B2%D0%BE%D0%BD%D0%B8%D0%B9_%D0%BA%D0%BE%D1%80%D0%BF%D1%83%D1%81_%D0%BD%D0%B0_%D0%B7%D0%B0%D1%85%D0%BE%D0%B4%D1%96_%D1%81%D0%BE%D0%BD%D1%86%D1%8F.jpg",
+   "title": "Червоний корпус на заході сонця.jpg",
+   "q": "Kyiv cityscape",
+   "kind": "view",
+   "whole": false
+  }
+ ],
+ "clips": [],
+ "ms_voice": "en-US-Serena:DragonHDLatestNeural",
+ "ms_fallback": "en-US-SerenaMultilingualNeural",
+ "ms_rate": "+0%",
+ "ms_pitch": "+0Hz",
+ "ms_volume": "+0%",
+ "ms_punch": "soft"
+}
