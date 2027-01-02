@@ -1,25 +1,6 @@
 {
  "checks": [
   {
-   "at": "2026-12-27T12:23:42.051Z",
-   "ok": false,
-   "problems": [
-    {
-     "what": "Run 52096499392 failed",
-     "detail": "No story passed the fact check this hour (fewer than 2 independent outlets). Nothing was published, on purpose.",
-     "fix": "retry",
-     "log": "make\tMake the video\t2026-12-27T12:03:49.5166604Z if (!story) throw new Error('no candidate had 2+ independent sources; nothing made');\nmake\tMake the video\t2026-12-27T12:03:49.5167465Z Error: no candidate had 2+ independent sources; nothing made\nmake\tMake the video\t2026-12-27T12:03:49.5284316Z ##[error]Process completed with exit code 1."
-    },
-    {
-     "what": "Run 52095952787 failed",
-     "detail": "No story passed the fact check this hour (fewer than 2 independent outlets). Nothing was published, on purpose.",
-     "fix": "retry",
-     "log": "make\tUNKNOWN STEP\t2026-12-27T11:08:17.8654625Z (node:4069) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.\nmake\tUNKNOWN STEP\t2026-12-27T11:08:34.9315406Z if (!story) throw new Error('no candidate had 2+ independent sources; nothing made');\nmake\tUNKNOWN STEP\t2026-12-27T11:08:34.9315990Z Error: no candidate had 2+ independent sources; nothing made\nmake\tUNKNOWN STEP\t2026-12-27T11:08:34.9409464Z ##[error]Process completed with exit code 1.\nmake\tUNKNOWN STEP\t2026-12-27T11:08:35.5810497Z ^[[36;1mgit commit -qm \"story: $(cat .last-story 2>/dev/null || echo failed run)\"^[[0m\nmake\tUNKNOWN STEP\t2026-12-27T11:08:35.5810859Z ^[[36;1m# several runs can finish together: retry, and on a clash keep this run's records (never fails the run)^[[0m"
-    }
-   ],
-   "actions": []
-  },
-  {
    "at": "2026-12-27T12:49:56.404Z",
    "ok": false,
    "problems": [
@@ -9674,6 +9655,35 @@
     {
      "what": "4-hourly long-form is late",
      "detail": "last one uploaded 7.2 h ago: https://youtube.com/shorts/pAyM1ehzObE"
+    },
+    {
+     "what": "Run 53223945300 failed",
+     "detail": "Azure voice failed: check AZURE_SPEECH_KEY / region, or the free monthly limit.",
+     "fix": "human",
+     "log": "make\tMake the video\t2027-01-02T01:14:25.5991664Z ERROR: [youtube] XRVQMbPGzGI: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies\nmake\tMake the video\t2027-01-02T01:14:26.3900722Z ERROR: [youtube] Djn09HekpAs: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies\nmake\tMake the video\t2027-01-02T01:19:55.2779424Z if (recent.items.some((x) => x.snippet.title === pkg.title && x.snippet.resourceId?.videoId !== process.env.REPLACES)) throw new Error('a video with this title is already on the channel');\nmake\tMake the video\t2027-01-02T01:19:55.2781773Z Error: a video with this title is already on the channel\nmake\tMake the video\t2027-01-02T01:19:55.2858003Z UPLOAD FAILED: \nmake\tMake the video\t2027-01-02T01:19:55.3169553Z ##[error]Process completed with exit code 1."
+    },
+    {
+     "what": "Run 53220644094 failed",
+     "detail": "No story passed the fact check this hour (fewer than 2 independent outlets). Nothing was published, on purpose.",
+     "fix": "retry",
+     "log": "make\tUNKNOWN STEP\t2027-01-02T00:41:41.4047507Z if (!story) throw new Error('no candidate had 2+ independent sources; nothing made');\nmake\tUNKNOWN STEP\t2027-01-02T00:41:41.4048487Z Error: no candidate had 2+ independent sources; nothing made\nmake\tUNKNOWN STEP\t2027-01-02T00:41:41.4122249Z ##[error]Process completed with exit code 1.\nmake\tUNKNOWN STEP\t2027-01-02T00:41:42.3245599Z ^[[36;1mgit commit -qm \"story: $(cat .last-story 2>/dev/null || echo failed run)\"^[[0m\nmake\tUNKNOWN STEP\t2027-01-02T00:41:42.3246803Z ^[[36;1m# several runs can finish together: retry, and on a clash keep this run's records (never fails the run)^[[0m"
+    },
+    {
+     "what": "Run 53220088221 failed",
+     "detail": "Azure voice failed: check AZURE_SPEECH_KEY / region, or the free monthly limit.",
+     "fix": "human",
+     "log": "make\tMake the video\t2027-01-02T01:25:11.7926957Z if (!out) throw new Error('script failed the format gate');\nmake\tMake the video\t2027-01-02T01:25:11.7927802Z Error: script failed the format gate\nmake\tMake the video\t2027-01-02T01:25:11.8011023Z ##[error]Process completed with exit code 1."
+    }
+   ],
+   "actions": []
+  },
+  {
+   "at": "2027-01-02T02:04:25.572Z",
+   "ok": false,
+   "problems": [
+    {
+     "what": "4-hourly long-form is late",
+     "detail": "last one uploaded 7.4 h ago: https://youtube.com/shorts/pAyM1ehzObE"
     },
     {
      "what": "Run 53223945300 failed",
