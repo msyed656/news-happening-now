@@ -1,0 +1,9 @@
+file:///home/runner/work/news-happening-now/news-happening-now/tools/upload.mjs:23
+if (recent.items.some((x) => x.snippet.title === pkg.title && x.snippet.resourceId?.videoId !== process.env.REPLACES)) throw new Error('a video with this title is already on the channel');
+                                                                                                                             ^
+
+Error: a video with this title is already on the channel
+    at file:///home/runner/work/news-happening-now/news-happening-now/tools/upload.mjs:23:126
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+
+Node.js v24.24.0

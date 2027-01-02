@@ -1,13 +1,6 @@
 {
  "covered": [
   {
-   "title": "Dominican Republic seizes 70,000 gallons of diesel from ship headed to Cuba",
-   "topic": "us cuba relations",
-   "kind": "short",
-   "flavor": "news",
-   "at": "2026-12-27T22:45:54.208Z"
-  },
-  {
    "title": "Ukraine strikes Russia with domestic ballistic missiles for first time",
    "topic": "",
    "kind": "short",
@@ -1399,23 +1392,19 @@
    "kind": "short",
    "flavor": "news",
    "at": "2027-01-02T00:19:00.130Z"
+  },
+  {
+   "title": "Iran issues vehement threat to US as Trump renews strikes: ‘Unprecedented global economic crisis’",
+   "topic": "trump iran policy",
+   "kind": "short",
+   "flavor": "care",
+   "at": "2027-01-02T01:19:55.302Z"
   }
  ],
- "styleIdx": 2,
- "lastStyle": "editorial",
- "voice": "brian",
+ "styleIdx": 0,
+ "lastStyle": "journalism",
+ "voice": "serena",
  "log": [
-  {
-   "at": "2026-12-25T07:50:12.268Z",
-   "kind": "short",
-   "flavor": "news",
-   "dir": "stories/2026-12-25/0741-short",
-   "style": "journalism",
-   "comp": "studio",
-   "voice": "brian",
-   "youtube": "https://youtube.com/shorts/J803LB1iy8c",
-   "upload_error": null
-  },
   {
    "at": "2026-12-25T09:05:10.601Z",
    "kind": "long",
@@ -4737,6 +4726,17 @@
    "voice": "brian",
    "youtube": "https://youtube.com/shorts/WWMaHxUTPV0",
    "upload_error": null
+  },
+  {
+   "at": "2027-01-02T01:19:55.303Z",
+   "kind": "short",
+   "flavor": "care",
+   "dir": "stories/2027-01-02/0109-short",
+   "style": "journalism",
+   "comp": "studio",
+   "voice": "serena",
+   "youtube": null,
+   "upload_error": "                                             ^\n\nError: a video with this title is already on the channel\n    at file:///home/runner/work/news-happening-now/news-happening-now/tools/upload.mjs:23:126\n    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)\n\nNode.js v24.24.0\n"
   }
  ]
 }
