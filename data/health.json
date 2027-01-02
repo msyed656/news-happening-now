@@ -1,29 +1,6 @@
 {
  "checks": [
   {
-   "at": "2026-12-28T02:53:14.753Z",
-   "ok": false,
-   "problems": [
-    {
-     "what": "4-hourly long-form is late",
-     "detail": "last one uploaded 7.2 h ago: https://youtube.com/shorts/5yjgkAk5qkc"
-    },
-    {
-     "what": "Run 52201697165 failed",
-     "detail": "The script did not pass the format gate.",
-     "fix": "retry",
-     "log": "make\tMake the video\t2026-12-28T02:44:59.6474192Z if (!out) throw new Error('script failed the format gate');\nmake\tMake the video\t2026-12-28T02:44:59.6475104Z Error: script failed the format gate\nmake\tMake the video\t2026-12-28T02:44:59.6545467Z ##[error]Process completed with exit code 1."
-    },
-    {
-     "what": "Run 52191927739 failed",
-     "detail": "Azure voice failed: check AZURE_SPEECH_KEY / region, or the free monthly limit.",
-     "fix": "human",
-     "log": "make\tUNKNOWN STEP\t2026-12-28T01:24:16.3390556Z research \"Mayor Brandon Johnson, Chicago City Council fails to pass budget vote in special meeting ahead of government shutdown deadline\": 3 independent articles (chicago.suntimes.com, blockclubchicago.org, nbcchicago.com)\nmake\tUNKNOWN STEP\t2026-12-28T01:25:12.8036848Z if (!out) throw new Error('script failed the format gate');\nmake\tUNKNOWN STEP\t2026-12-28T01:25:12.8041892Z Error: script failed the format gate\nmake\tUNKNOWN STEP\t2026-12-28T01:25:12.8136922Z ##[error]Process completed with exit code 1.\nmake\tUNKNOWN STEP\t2026-12-28T01:25:13.4925874Z ^[[36;1mgit commit -qm \"story: $(cat .last-story 2>/dev/null || echo failed run)\"^[[0m\nmake\tUNKNOWN STEP\t2026-12-28T01:25:13.4926367Z ^[[36;1m# several runs can finish together: retry, and on a clash keep this run's records (never fails the run)^[[0m"
-    }
-   ],
-   "actions": []
-  },
-  {
    "at": "2026-12-28T03:24:02.077Z",
    "ok": false,
    "problems": [
@@ -10010,6 +9987,31 @@
   },
   {
    "at": "2027-01-02T16:54:19.673Z",
+   "ok": false,
+   "problems": [
+    {
+     "what": "Run 53316772362 failed",
+     "detail": "No story passed the fact check this hour (fewer than 2 independent outlets). Nothing was published, on purpose.",
+     "fix": "retry",
+     "log": "make\tUNKNOWN STEP\t2027-01-02T15:40:07.6244327Z (node:3525) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.\nmake\tUNKNOWN STEP\t2027-01-02T15:40:29.6313441Z if (!story) throw new Error('no candidate had 2+ independent sources; nothing made');\nmake\tUNKNOWN STEP\t2027-01-02T15:40:29.6315145Z Error: no candidate had 2+ independent sources; nothing made\nmake\tUNKNOWN STEP\t2027-01-02T15:40:29.6416091Z ##[error]Process completed with exit code 1.\nmake\tUNKNOWN STEP\t2027-01-02T15:40:30.4177720Z ^[[36;1mgit commit -qm \"story: $(cat .last-story 2>/dev/null || echo failed run)\"^[[0m\nmake\tUNKNOWN STEP\t2027-01-02T15:40:30.4178243Z ^[[36;1m# several runs can finish together: retry, and on a clash keep this run's records (never fails the run)^[[0m"
+    },
+    {
+     "what": "Run 53315081136 failed",
+     "detail": "No story passed the fact check this hour (fewer than 2 independent outlets). Nothing was published, on purpose.",
+     "fix": "retry",
+     "log": "make\tUNKNOWN STEP\t2027-01-02T15:27:58.5883084Z (node:4121) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.\nmake\tUNKNOWN STEP\t2027-01-02T15:28:32.6160006Z if (!story) throw new Error('no candidate had 2+ independent sources; nothing made');\nmake\tUNKNOWN STEP\t2027-01-02T15:28:32.6161968Z Error: no candidate had 2+ independent sources; nothing made\nmake\tUNKNOWN STEP\t2027-01-02T15:28:32.6271598Z ##[error]Process completed with exit code 1.\nmake\tUNKNOWN STEP\t2027-01-02T15:28:33.6691449Z ^[[36;1mgit commit -qm \"story: $(cat .last-story 2>/dev/null || echo failed run)\"^[[0m\nmake\tUNKNOWN STEP\t2027-01-02T15:28:33.6692091Z ^[[36;1m# several runs can finish together: retry, and on a clash keep this run's records (never fails the run)^[[0m"
+    },
+    {
+     "what": "Run 53314912450 failed",
+     "detail": "The script did not pass the format gate.",
+     "fix": "retry",
+     "log": "make\tMake the video\t2027-01-02T16:37:35.3803889Z   12.5  Reported levee failure causes life-threatening flooding in Victorville, Hesperia along Mojave River (ABC7 Los Angeles, The Guardian, Yahoo, FOX Weather)\nmake\tMake the video\t2027-01-02T16:37:36.5506764Z research \"Reported levee failure causes life-threatening flooding in Victorville, Hesperia along Mojave River\": 1 independent articles (adigitalboom.com)\nmake\tMake the video\t2027-01-02T16:39:06.3038364Z if (!out) throw new Error('script failed the format gate');\nmake\tMake the video\t2027-01-02T16:39:06.3039456Z Error: script failed the format gate\nmake\tMake the video\t2027-01-02T16:39:06.3140015Z ##[error]Process completed with exit code 1."
+    }
+   ],
+   "actions": []
+  },
+  {
+   "at": "2027-01-02T17:21:23.369Z",
    "ok": false,
    "problems": [
     {
