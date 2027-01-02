@@ -1,0 +1,170 @@
+{
+ "id": "1339-short",
+ "flavor": "news",
+ "format": "short",
+ "style": "journalism",
+ "tone": "serious",
+ "comp": "studio",
+ "voice": "ms:en-US-BrianNeural",
+ "date": "Jan 2, 2027",
+ "region": "California",
+ "title": "California Battered By New Year Storm With Floods And Tornadoes #shorts",
+ "story": "New Year's storm batters California with flash floods, tornadoes and a mountain blizzard",
+ "sources": [
+  "CBS News: https://www.cbsnews.com/news/california-weather-storm-west-coast-rose-bowl/",
+  "DW: https://www.dw.com/en/severe-storm-washes-out-new-year-celebrations-across-california/a-80333176?maca=en-rss-en-all-1573-rdf",
+  "PBS News: https://www.pbs.org/newshour/show/storm-system-brings-flooding-tornadoes-to-southern-california"
+ ],
+ "image_queries": [
+  "California storm flooding",
+  "Sierra Nevada blizzard"
+ ],
+ "footage_queries": [
+  "California flash floods",
+  "Los Angeles rain storm",
+  "Malibu mudslides",
+  "LA River flood",
+  "Ventura County tornado",
+  "Altadena storm damage",
+  "Sierra Nevada snow",
+  "Lake Tahoe blizzard",
+  "Rose Bowl stadium",
+  "Los Angeles firefighters"
+ ],
+ "scenes": [
+  {
+   "id": "00-headline",
+   "text": "A powerful winter storm battered California on New Year's Day with torrential rain and tornadoes.",
+   "src": "CBS News",
+   "vis": {
+    "type": "headline",
+    "kicker": "CALIFORNIA STORM",
+    "big": "Storm Batters | California",
+    "sub": "New Year Day disaster",
+    "subAt": "California",
+    "photo": "img-0.jpg",
+    "see": "California flooding",
+    "credit": "File photo: Planet Labs, Inc., CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "01-photo",
+   "text": "The National Weather Service confirmed that a tornado touched down in Oxnard and another hit Altadena.",
+   "src": "CBS News",
+   "vis": {
+    "type": "photo",
+    "photo": "img-1.jpg",
+    "caption": "Tornadoes touched down",
+    "at": "Altadena",
+    "see": "Oxnard California",
+    "credit": "File photo: Alfred Twu, CC0"
+   }
+  },
+  {
+   "id": "02-quote",
+   "text": "Los Angeles Mayor Nithya Raman said, Unless you absolutely need to travel, stay off the roads.",
+   "src": "PBS News",
+   "vis": {
+    "type": "quote",
+    "quote": "Unless you absolutely need to travel, stay off the roads.",
+    "who": "Nithya Raman, Mayor",
+    "at": "roads",
+    "photo": "clip-0.mp4",
+    "see": "Los Angeles Mayor",
+    "credit": "FILE FOOTAGE: GOES imagery: CSU/CIRA & NOAA, Take, Public domain",
+    "bg": "clip-0.mp4"
+   }
+  },
+  {
+   "id": "03-number",
+   "text": "Firefighters in Los Angeles responded to more than 200 storm calls on Friday morning alone.",
+   "src": "DW",
+   "vis": {
+    "type": "number",
+    "title": "Storm Calls",
+    "items": [
+     {
+      "value": "200",
+      "label": "calls responded to",
+      "at": "200"
+     }
+    ],
+    "bg": "clip-0.mp4",
+    "credit": "FILE FOOTAGE: GOES imagery: CSU/CIRA & NOAA, Take, Public domain"
+   }
+  },
+  {
+   "id": "04-headline",
+   "text": "The severe weather forced the unprecedented postponement of the 138th Rose Parade and the Rose Bowl Game.",
+   "src": "PBS News",
+   "vis": {
+    "type": "headline",
+    "kicker": "ROSE PARADE",
+    "big": "Parade And Game | Postponed",
+    "sub": "Historic postponement",
+    "subAt": "Postponed",
+    "photo": "img-2.jpg",
+    "see": "Rose Bowl stadium",
+    "credit": "File photo: NASA, Public domain"
+   }
+  },
+  {
+   "id": "05-outro",
+   "text": "How will California communities recover from these repeated severe weather disasters? Follow for news every hour.",
+   "src": "",
+   "vis": {
+    "type": "outro",
+    "q": "How will communities recover from severe weather?",
+    "cta": "Follow for news every hour"
+   }
+  }
+ ],
+ "photos": [
+  {
+   "file": "img-0.jpg",
+   "credit": "File photo: Planet Labs, Inc., CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Flooding_in_Outside_Colusa,_California_by_Planet_Labs.jpg",
+   "title": "Flooding in Outside Colusa, California by Planet Labs.jpg",
+   "q": "California flooding",
+   "kind": "view",
+   "whole": false
+  },
+  {
+   "file": "img-1.jpg",
+   "credit": "File photo: Alfred Twu, CC0",
+   "page": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_farms_in_Oxnard,_California_with_plastic-covered_fields.jpg",
+   "title": "Aerial view of farms in Oxnard, California with plastic-covered fields.jpg",
+   "q": "Oxnard California",
+   "kind": "view",
+   "whole": false
+  },
+  {
+   "file": "img-2.jpg",
+   "credit": "File photo: NASA, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:February_2005_California_winter_storm_on_2-11-2005.jpg",
+   "title": "February 2005 California winter storm on 2-11-2005.jpg",
+   "q": "California storm flooding",
+   "kind": "view",
+   "whole": false
+  }
+ ],
+ "clips": [
+  {
+   "file": "clip-0.mp4",
+   "credit": "FILE FOOTAGE: GOES imagery: CSU/CIRA & NOAA, Take, Public domain",
+   "old": true,
+   "rel": true,
+   "kind": "view",
+   "page": "https://commons.wikimedia.org/wiki/File:Blizzard_Arrives_in_the_Sierra_Nevada_Mountains_(CIRA_2024-03-01_-_nolabels_portrait).webm",
+   "title": "Blizzard Arrives in the Sierra Nevada Mountains (CIRA 2024-03-01 - nolabels portrait).webm",
+   "q": "Sierra Nevada blizzard",
+   "seg": 0
+  }
+ ],
+ "ms_voice": "en-US-Brian:DragonHDLatestNeural",
+ "ms_fallback": "en-US-BrianNeural",
+ "ms_rate": "+0%",
+ "ms_pitch": "+0Hz",
+ "ms_volume": "+0%",
+ "ms_punch": "soft"
+}
