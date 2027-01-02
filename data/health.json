@@ -1,25 +1,6 @@
 {
  "checks": [
   {
-   "at": "2026-12-27T19:51:21.532Z",
-   "ok": false,
-   "problems": [
-    {
-     "what": "Hourly Short is late",
-     "detail": "last one uploaded 1.6 h ago: https://youtube.com/shorts/2BCMZXE9jSg"
-    },
-    {
-     "what": "Run 52149834900 failed",
-     "detail": "No story passed the fact check this hour (fewer than 2 independent outlets). Nothing was published, on purpose.",
-     "fix": "retry",
-     "log": "make\tUNKNOWN STEP\t2026-12-27T18:39:03.6999988Z (node:3604) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.\nmake\tUNKNOWN STEP\t2026-12-27T18:39:26.4644269Z if (!story) throw new Error('no candidate had 2+ independent sources; nothing made');\nmake\tUNKNOWN STEP\t2026-12-27T18:39:26.4645089Z Error: no candidate had 2+ independent sources; nothing made\nmake\tUNKNOWN STEP\t2026-12-27T18:39:26.4709351Z ##[error]Process completed with exit code 1.\nmake\tUNKNOWN STEP\t2026-12-27T18:39:27.0168363Z ^[[36;1mgit commit -qm \"story: $(cat .last-story 2>/dev/null || echo failed run)\"^[[0m\nmake\tUNKNOWN STEP\t2026-12-27T18:39:27.0168826Z ^[[36;1m# several runs can finish together: retry, and on a clash keep this run's records (never fails the run)^[[0m"
-    }
-   ],
-   "actions": [
-    "restarted the hourly Short chain"
-   ]
-  },
-  {
    "at": "2026-12-27T19:54:49.102Z",
    "ok": false,
    "problems": [
@@ -10114,6 +10095,25 @@
   },
   {
    "at": "2027-01-02T09:44:59.318Z",
+   "ok": false,
+   "problems": [
+    {
+     "what": "Run 53269591786 failed",
+     "detail": "Network or Gemini rate-limit hiccup.",
+     "fix": "retry",
+     "log": "make\tMake the video\t2027-01-02T09:28:08.6716210Z   throw new Error('Gemini kept failing');\nmake\tMake the video\t2027-01-02T09:28:08.6717258Z Error: Gemini kept failing\nmake\tMake the video\t2027-01-02T09:28:08.6801731Z ##[error]Process completed with exit code 1."
+    },
+    {
+     "what": "Run 53264110637 failed",
+     "detail": "Azure voice failed: check AZURE_SPEECH_KEY / region, or the free monthly limit.",
+     "fix": "human",
+     "log": "make\tUNKNOWN STEP\t2027-01-02T07:50:29.7869636Z (node:5095) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.\nmake\tUNKNOWN STEP\t2027-01-02T07:50:32.5173605Z ^[[36;1mgit commit -qm \"story: $(cat .last-story 2>/dev/null || echo failed run)\"^[[0m\nmake\tUNKNOWN STEP\t2027-01-02T07:50:32.5174220Z ^[[36;1m# several runs can finish together: retry, and on a clash keep this run's records (never fails the run)^[[0m\nmake\tUNKNOWN STEP\t2027-01-02T07:50:33.3346784Z error: failed to push some refs to 'https://github.com/msyed656/news-happening-now'\nmake\tUNKNOWN STEP\t2027-01-02T07:50:33.3386696Z ##[error]Process completed with exit code 128."
+    }
+   ],
+   "actions": []
+  },
+  {
+   "at": "2027-01-02T09:55:03.783Z",
    "ok": false,
    "problems": [
     {
