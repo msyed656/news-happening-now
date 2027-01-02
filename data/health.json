@@ -1,19 +1,6 @@
 {
  "checks": [
   {
-   "at": "2026-12-27T15:03:15.157Z",
-   "ok": false,
-   "problems": [
-    {
-     "what": "Hourly Short is late",
-     "detail": "last one uploaded 2.2 h ago: https://youtube.com/shorts/3NQQy7C8blE"
-    }
-   ],
-   "actions": [
-    "restarted the hourly Short chain"
-   ]
-  },
-  {
    "at": "2026-12-27T15:07:13.619Z",
    "ok": false,
    "problems": [
@@ -9850,7 +9837,30 @@
     }
    ],
    "actions": []
+  },
+  {
+   "at": "2027-01-02T04:54:23.872Z",
+   "ok": false,
+   "problems": [
+    {
+     "what": "4-hourly long-form is late",
+     "detail": "last one uploaded 10.2 h ago: https://youtube.com/shorts/pAyM1ehzObE"
+    },
+    {
+     "what": "Run 53239866442 failed",
+     "detail": "No story passed the fact check this hour (fewer than 2 independent outlets). Nothing was published, on purpose.",
+     "fix": "retry",
+     "log": "make\tUNKNOWN STEP\t2027-01-02T03:42:24.6272938Z if (!story) throw new Error('no candidate had 2+ independent sources; nothing made');\nmake\tUNKNOWN STEP\t2027-01-02T03:42:24.6274070Z Error: no candidate had 2+ independent sources; nothing made\nmake\tUNKNOWN STEP\t2027-01-02T03:42:24.6342911Z ##[error]Process completed with exit code 1.\nmake\tUNKNOWN STEP\t2027-01-02T03:42:25.2471814Z ^[[36;1mgit commit -qm \"story: $(cat .last-story 2>/dev/null || echo failed run)\"^[[0m\nmake\tUNKNOWN STEP\t2027-01-02T03:42:25.2472276Z ^[[36;1m# several runs can finish together: retry, and on a clash keep this run's records (never fails the run)^[[0m"
+    },
+    {
+     "what": "Run 53237313418 failed",
+     "detail": "No story passed the fact check this hour (fewer than 2 independent outlets). Nothing was published, on purpose.",
+     "fix": "retry",
+     "log": "make\tMake the video\t2027-01-02T04:05:01.3747105Z if (!story) throw new Error('no candidate had 2+ independent sources; nothing made');\nmake\tMake the video\t2027-01-02T04:05:01.3747972Z Error: no candidate had 2+ independent sources; nothing made\nmake\tMake the video\t2027-01-02T04:05:01.3852415Z ##[error]Process completed with exit code 1."
+    }
+   ],
+   "actions": []
   }
  ],
- "status": "4-hourly long-form is late; Run 53239866442 failed; Run 53237313418 failed; Run 53230472850 failed"
+ "status": "4-hourly long-form is late; Run 53239866442 failed; Run 53237313418 failed"
 }
