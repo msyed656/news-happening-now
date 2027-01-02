@@ -1,23 +1,6 @@
 {
  "checks": [
   {
-   "at": "2026-12-28T01:18:25.939Z",
-   "ok": false,
-   "problems": [
-    {
-     "what": "4-hourly long-form is late",
-     "detail": "last one uploaded 5.6 h ago: https://youtube.com/shorts/5yjgkAk5qkc"
-    },
-    {
-     "what": "Run 52182834006 failed",
-     "detail": "The script did not pass the format gate.",
-     "fix": "retry",
-     "log": "make\tUNKNOWN STEP\t2026-12-28T00:05:08.9158554Z if (!out) throw new Error('script failed the format gate');\nmake\tUNKNOWN STEP\t2026-12-28T00:05:08.9159282Z Error: script failed the format gate\nmake\tUNKNOWN STEP\t2026-12-28T00:05:08.9225322Z ##[error]Process completed with exit code 1.\nmake\tUNKNOWN STEP\t2026-12-28T00:05:09.4355280Z ^[[36;1mgit commit -qm \"story: $(cat .last-story 2>/dev/null || echo failed run)\"^[[0m\nmake\tUNKNOWN STEP\t2026-12-28T00:05:09.4355725Z ^[[36;1m# several runs can finish together: retry, and on a clash keep this run's records (never fails the run)^[[0m"
-    }
-   ],
-   "actions": []
-  },
-  {
    "at": "2026-12-28T01:26:38.256Z",
    "ok": false,
    "problems": [
@@ -10030,6 +10013,12 @@
   },
   {
    "at": "2027-01-02T15:24:30.196Z",
+   "ok": true,
+   "problems": [],
+   "actions": []
+  },
+  {
+   "at": "2027-01-02T15:27:21.340Z",
    "ok": true,
    "problems": [],
    "actions": []
